@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<style id="tm-ui-v2-style">
+  #tm-ui-root{position:fixed;inset:0;z-index:2147483000;display:none;flex-direction:column;background:#0f1115;color:#e9edf3;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;}
+  #tm-ui-root.tm-open{display:flex;}
+  #tm-ui-root *{box-sizing:border-box;}
+  #tm-ui-bar{display:flex;gap:8px;align-items:center;padding:10px 14px;flex-wrap:wrap;background:#161a22;border-bottom:1px solid rgba(255,255,255,.08);}
+  #tm-ui-bar h1{font-size:15px;margin:0;font-weight:700;}
+  #tm-ui-bar .tm-spacer{flex:1 1 auto;}
+  .tm-btn{cursor:pointer;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);color:inherit;padding:8px 12px;border-radius:10px;font-size:13px;line-height:1;transition:.15s;}
+  .tm-btn:hover{background:rgba(255,255,255,.1);}
+  .tm-btn[disabled]{opacity:.35;cursor:not-allowed;}
+  .tm-btn.tm-primary{background:linear-gradient(135deg,#3a7bd5,#00d2ff);color:#04121e;border-color:transparent;font-weight:700;}
+  .tm-btn.tm-ok{background:rgba(46,204,113,.16);border-color:rgba(46,204,113,.5);color:#9ff5c3;}
+  .tm-btn.tm-ghost{background:transparent;}
+  #tm-ui-scroll{flex:1 1 auto;overflow:auto;padding:18px 18px 90px;}
+  #tm-ui-home{max-width:1180px;margin:0 auto;}
+  .tm-home-head{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:14px;}
+  .tm-search{flex:1 1 260px;position:relative;}
+  .tm-search input{width:100%;padding:12px 14px 12px 38px;border-radius:12px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.05);color:inherit;font-size:14px;outline:none;}
+  .tm-search::before{content:"🔎";position:absolute;left:12px;top:50%;transform:translateY(-50%);opacity:.7;}
+  .tm-filters{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0 18px;}
+  .tm-filters label{font-size:11px;text-transform:uppercase;letter-spacing:.6px;opacity:.65;display:flex;flex-direction:column;gap:4px;}
+  .tm-filters select{background:rgba(255,255,255,.05);color:inherit;border:1px solid rgba(255,255,255,.14);border-radius:8px;padding:7px 9px;font-size:13px;min-width:120px;}
+  .tm-rutas{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));margin-bottom:22px;}
+  .tm-ruta{background:#161a22;border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:8px;}
+  .tm-ruta h3{margin:0;font-size:14px;}
+  .tm-ruta p{margin:0;font-size:12px;opacity:.72;line-height:1.4;}
+  .tm-progress{height:6px;border-radius:6px;background:rgba(255,255,255,.1);overflow:hidden;}
+  .tm-progress > i{display:block;height:100%;background:linear-gradient(90deg,#3a7bd5,#00d2ff);}
+  .tm-ruta-foot{display:flex;justify-content:space-between;align-items:center;font-size:12px;opacity:.8;}
+  .tm-grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));}
+  .tm-card{position:relative;background:#161a22;border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:12px;cursor:pointer;transition:.15s;display:flex;flex-direction:column;gap:6px;}
+  .tm-card:hover{border-color:#3a7bd5;transform:translateY(-1px);}
+  .tm-card h4{margin:0;font-size:13px;line-height:1.3;}
+  .tm-card .tm-meta{font-size:11px;opacity:.65;display:flex;gap:6px;flex-wrap:wrap;}
+  .tm-chip{background:rgba(255,255,255,.08);border-radius:999px;padding:2px 7px;font-size:10px;}
+  .tm-card .tm-res{font-size:11.5px;opacity:.7;line-height:1.35;}
+  .tm-card.tm-done{border-color:rgba(46,204,113,.55);}
+  .tm-card.tm-done::after{content:"✓";position:absolute;top:6px;right:8px;font-size:11px;color:#9ff5c3;}
+  #tm-ui-study{display:none;max-width:1000px;margin:0 auto;}
+  #tm-ui-study.tm-active{display:block;}
+  .tm-layer{border-radius:14px;padding:14px 16px;margin-bottom:12px;border:1px solid rgba(255,255,255,.08);}
+  .tm-layer h2{font-size:15px;margin:0 0 8px;}
+  .tm-layer h3{font-size:13px;margin:0 0 6px;opacity:.9;}
+  .tm-layer.ejercicio{background:rgba(58,123,213,.12);border-color:rgba(58,123,213,.4);}
+  .tm-layer.explica{background:rgba(255,255,255,.03);}
+  .tm-layer details{background:rgba(255,255,255,.03);border-radius:14px;padding:10px 14px;border:1px solid rgba(255,255,255,.08);}
+  .tm-layer details summary{cursor:pointer;font-weight:600;font-size:13px;}
+  .tm-layer pre{white-space:pre-wrap;font-family:system-ui,sans-serif;font-size:12.5px;line-height:1.5;margin:0;}
+  .tm-tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px;}
+  .tm-tag{cursor:pointer;font-size:11px;padding:3px 9px;border-radius:999px;background:rgba(58,123,213,.18);border:1px solid rgba(58,123,213,.4);color:#a9d1ff;}
+  .tm-audio{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0;}
+  #tm-ui-studybar{position:fixed;left:0;right:0;bottom:0;z-index:2147483001;display:none;gap:8px;padding:10px 14px;background:#161a22;border-top:1px solid rgba(255,255,255,.08);align-items:center;flex-wrap:wrap;}
+  #tm-ui-studybar.tm-active{display:flex;}
+  #tm-ui-studybar .tm-spacer{flex:1 1 auto;}
+  .tm-nav-info{font-size:12px;opacity:.7;}
+  body.tm-ui-active .tm-orig-nav{display:none !important;}
+</style>
+
+<script id="tm-ui-v2-script">
+(function(){
+"use strict";
+if(window.__TM_UI_V2__)return;window.__TM_UI_V2__=true;
+function $(s,r){return (r||document).querySelector(s)}
+function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))}
+function esc(s){return s==null?"":String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function norm(s){return (s||"").toString().toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")}
+
+var DATA=`func|Análisis funcional: Tónica, Subdominante, Dominante|b10|Guest / Felts|pt|analisisfuncional|Identificar funciones de tónica, subdominante y dominante.
+fnt|Biblioteca de fuentes|b11|App|t|modalogyglosario|Consultar bibliografía y fuentes citadas por sección.
+cad|Cadencias|b10|Gabis|pt|cadencias|Reconocer cadencias auténticas, plagales, rotas y modales.
+lut|Cómo amplifica el cuerpo del violín|b11|Pagliaro|c|cuerdasarco|Puente, alma y efes del violín.
+cif|Detective de cifrados|b10|Levine|pt|lecturacifrado|Interpretar cifrados alternativos y tensiones.
+crk|El mapa de las tonalidades cercanas|b11|Ligon|t|tonalidadescercanas|Relaciones entre tonalidades cercanas.
+modgloss|Glosario de términos propios|b10|Brent / Barkley|t|modalogyglosario|Terminología del sistema modal.
+orq|Instrumentos de la orquesta|b11|Guest|t|orquestacion|Clasificación y transposición de instrumentos.
+fammet|La familia de los metales|b11|Pagliaro|v|metales|De la trompeta a la tuba.
+seriearm|La serie armónica y los acordes perfectos|b10|Brent / Barkley|t|seriearmonica|Serie armónica y acordes perfectos.
+percot|Las demás percusiones|b11|Berlioz / Strauss|e|percusionorq|Percusión de altura fija e indefinida.
+que|Mapa|b11|App|t|analisisfuncional,armarprogresion|Mapa general de contenidos y rutas.
+fun|Movimiento de fundamentales|b10|Persichetti|pt|movfundamentales|Fuerza armónica según movimiento de fundamentales.
+rec|Otros recursos|b10|App|t|rutinapractica|Utilidades complementarias de estudio.
+menorpor|Por qué existen la armónica y la melódica|b10|Brent|pt|escalasmenores|Origen funcional de armónica y melódica.
+realirreal|Acordes y tonalidades reales e irreales|b20|Brent|pt|realirreal|Reales frente a teóricas.
+dorcent|Alteraciones dorio-céntricas|b20|Brent / Barkley|pt|doriocentrico|Alteraciones tomando el dórico como centro.
+modtetra|Armar escalas con tetracordes|b20|Brent / Barkley|pt|tetracordios|Escalas con tetracordios combinados.
+lib|Biblioteca: estudios completos|b20|App|pt|analisisfuncional|Piezas y progresiones completas.
+bkcopref|Coltrane: tonalidades, métrica y blues|b21|Baker|pt|preferenciascoltrane|Hábitos formales de Coltrane.
+carld|Carácter expresivo de la lengüeta doble|b21|Berlioz / Strauss|v|lenguetadoble|Oboe, corno inglés y fagot.
+ciclomenor|El ciclo de las 4 escalas menores|b20|Brent / Barkley|pt|escalasmenores|Ciclo entre las cuatro escalas menores.
+circroto|El círculo roto: la armonía menor no cierra|b20|Brent|pt|cadenciamodal|Por qué el modo menor rompe el círculo.
+lenged|La lengüeta doble: cómo se hace|b21|Pagliaro|v|lengueta|Fabricación y variantes de lengüetas dobles.
+salaorq|La sala y el tamaño de la orquesta|b21|Berlioz / Strauss|t|orquestacion|Acústica de sala y proporciones.
+rmsis|Los cuatro grupos armónicos, y los tres modales|b21|Miller|pt|grupoarmonico|Familias armónicas y modales.
+valv|Metales naturales y con válvulas|b21|Berlioz / Strauss|v|metalesorq|Serie armónica y válvulas.
+metsor|Metales: sordinas y recursos de color|b21|Adler|v|sordinasmetales,metales|Timbres de sordinas.
+tetra|Modos a partir de combinar dos tetracordios|b20|App|pt|tetracordios|Modos con pares de tetracordios.
+acusv|Por qué cada viento rompe distinto|b21|Pagliaro|v|acusticaviento|Tubos abiertos, cerrados, cónicos y cilíndricos.
+claracus|Por qué el clarinete sube una 12ª|b21|Pagliaro|v|clarinete|Salto de duodécima del clarinete.
+timb|Timbales: afinación, enlaces y acordes|b21|Berlioz / Strauss|e|percusionorq|Afinación y escritura de timbales.
+cla|Tratados clásicos|b20|Goetschius / Martin|t|contrapunto|Reglas clásicas del contrapunto.
+modarbol|El árbol de escalas por simetría radial|b30|Brent|pt|simetriaradial|Relaciones escalares por simetría.
+rusgrav|Gravedad tonal y las siete escalas principales|b31|Russell|pt|lidiocromatico|Concepto lidio-cromático.
+cokhtp|Rutina diaria: las 18 actividades de Coker|t11|Coker|t|rutinapractica|Práctica diaria en 18 actividades.
+bjo|Bajo: técnica específica|t10|Del Puerto / Willis|b|bajoelectrico,anticipacion,genealogia|Técnica, groove y anticipación.
+cuetec|Cuerdas: arco, pizzicato y efectos|t11|Adler|c|cuerdasarco|Golpes de arco y efectos.
+diapason|Diapasón: cada nota de la escala|t11|App|gb|diapasoninteractivo|Notas y modos sobre guitarra y bajo.
+oid|Ejercicios de oído|t10|App|t|analisisfuncional|Intervalos, acordes y cadencias.
+tecbaj|Técnica básica de bajo (Hal Leonard)|t10|Friedland|b|tecbasica|Postura y digitación en bajo.
+tecflt|Técnica básica de flauta dulce contralto|t10|Videla|v|tecbasica|Digitaciones de flauta dulce.
+tecgui|Técnica básica de guitarra (Leavitt)|t10|Leavitt|g|tecbasica|Púa alternada y posiciones.
+tecpia|Técnica básica de piano (Hanon)|t10|Hanon|p|tecbasica|Agilidad e independencia de dedos.
+tectrp|Técnica básica de trompeta (Arban)|t10|Arban|v|tecbasica|Embocadura y articulación.
+gts|Tríadas de guitarra por set de cuerdas|t11|Crespo / Valdez|g|gtstriada|Tríadas por cuerdas.
+mehsil|Agrupamientos irregulares (cinco dedos)|t20|Mehegan|p|agrupairreg|Igualar los cinco dedos.
+armon|Armónicos naturales y artificiales|t21|Adler|c|armonicos|Ejecución y notación.
+bgson|Catálogo de matices: cómo tocás lo que tocás|t21|Bergonzi|t|matizsonoro|Articulación, dinámica y timbre.
+dig|Coker: patrones digitales en 12 tonalidades|t20|Coker|pt|patronesjazz|Patrones digitales transpuestos.
+direc|Dirección orquestal: la batuta|t21|Berlioz / Strauss|t|direccion|Técnica de batuta.
+vioeftg|Efectos de percusión del violín en el tango|t21|Gallo|c|efectospercusionviolin|Efectos percusivos del violín.
+sxi|Inflexión y efectos en el saxo|t21|Polanuer|v|inflexionsax|Inflexiones y ataques del saxo.
+wnd|Instrumentos melódicos: trompeta y saxo|t20|Dorsey|v|tecnicaviento|Registros y articulación.
+mehl1|Niveles de tiempo y superposición rítmica|t20|Mehegan|pt|nivelestiempo|Superposición de subdivisiones.
+osc|Oscar Peterson: ejercicios|t20|Peterson|p|pianojazzjoven|Acentos y walking bass tipo Peterson.
+mehl2|Síncopa simple, compuesta y múltiple|t20|Mehegan|pt|sincopajazz|Síncopa en jazz.
+tecgui2|Técnica de guitarra clásica (Carcassi)|t20|Carcassi|g|tecbasica|Alternancia e independencia.
+tecpia2|Técnica de piano: velocidad (Czerny)|t20|Czerny|p|tecbasica|Velocidad y agilidad.
+tectrp2|Técnica de trompeta (Clarke)|t20|Clarke|v|tecbasica|Resistencia y flexibilidad.
+tec|Técnica: piano y guitarra|t20|Gambale / Antik|pg|tecnicapiano,sweep,manouche,notaevitada|Independencia, sweep y manouche.
+bjtri|Tríadas en el bajo por posición (Guin)|t20|Guin|b|triadasbajo|Tríadas en posición fija.
+lfbsc|Una escala-acorde, doce tonalidades|t20|Lefkowitz-Brown|pt|patronesjazz|Escala-acorde en las 12.
+bjotap|Tapping a dos manos (bajo, EMPA)|t30|EMPA|b|tappingbajo|Martillo y ligado.
+prg|Armar una progresión|a10|App|pt|armarprogresion|Crear y oír progresiones.
+batest|Batería: patrones básicos por estilo|a10|App|e|patronesbateria|Ritmos por estilo.
+pvc|Disposición en el piano|a10|Levine|p|disposicionacordes|Registro óptimo del acorde.
+mnu|El menú de voicings|a10|Levine|p|menuvoicings|Voicings esenciales por acorde.
+ras|Rasguidos de guitarra|a10|App|g|rasguidos|Rasguidos folklóricos.
+sla|Acordes con barra|a20|Levine / Jaffe|pt|acordesbarra|Acordes híbridos con barra.
+modquart|Acordes cuartales|a20|Brent|p|cuartal|Acordes cuartales de 3 notas.
+gtarea|Armonización por tríadas de área|a20|Bellora|g|triadasarea|Tríadas por área tonal.
+bajcrom|Bajos cromáticos|a20|UNLP|b|domsecundario,inversionacordes|Bajos cromáticos ascendentes/descendentes.
+bgw|Boogie-woogie: bajo y mano derecha|a20|Davey / Poloney|p|boogiewoogie|Ostinato de bajo y frases.
+bordgt|Bordoneos en la guitarra de tango|a20|Graciano|g|guitarratango|Bordoneos y rellenos.
+cdb|Candombe: patrones de piano|a20|UNLP|pe|candombe|Patrones de piano de candombe.
+clv|Clave contra instrumentos|a20|Campos / Marchand|ep|salsapiano,clave|Cáscara, campana, tumbao y montuno.
+gtcomp|Comping percusivo finger click|a20|Beato|g|compperc|Comping percusivo.
+cmp|Comping y bajo en dos (Soria)|a20|Soria|p|comping|Patrones de comping.
+txt|Construir el acompañamiento|a20|Arreseygor|p|textura|Bajo y plano intermedio.
+gtdom|Dominantes y sensibles secundarios (guitarra)|a20|Ozán|g|domsecundario|Sobre el mástil.
+d2|Drop 2 y bloque|a20|Levine / Lindsay|pt|drop2,bigband|De cerrado a drop 2.
+gtdrp|Drop 2, drop 3 e inversiones (guitarra)|a20|Bellora|g|drop2|Inversiones en el diapasón.
+ritmtg|Lenguaje rítmico del tango: 3-3-2|a20|Colli / Fain|pt|ritmotango,clave,desplazamiento,anticipacion,genealogia|Marcatos y síncopas.
+fas|Fascio: II–V–I y bloques|a20|Fascio|p|blockchord|Bloques cerrados y abiertos.
+fvo|Fascio: voicings|a20|Fascio|p|cuartal|Voicings modernos.
+fla|Flamenco al piano|a20|Fernández Marín|p|flamenco|Compás, modo y cadencia.
+fk|Folklore en el piano|a20|Paulucci / Garay|p|folkloreargentino|Zamba, chacarera, cueca.
+fmz|Formas completas|a20|Arriazu|p|sustitucion|Acompañamiento sobre formas.
+mez|Género + melodía|a20|App|p|armarprogresion|Bases de géneros sobre melodía.
+gen|Géneros en el piano|a20|Fascio|p|generosiiv|II-V-I por géneros.
+gtgt|Guide-tone chords y tríadas sobre el bajo|a20|Peckham / Goodrick|g|triadasbajo,guidetone|Notas guía sobre el bajo.
+batertg|La batería en el tango moderno|a21|Piazzolla|e|bateriatango|Rol de la batería en tango moderno.
+mehp60|Las sesenta tríadas|a21|Mehegan|p|sesentaacordes|Un acorde por combinación.
+bln|Ligon: diez patrones de bajo|a20|Ligon|bp|patronesjazz|Walking bass con diez patrones.
+gtbassline|Líneas de bajo para comping (guitarra)|a20|Beato|g|bajoacerc|Bajos diatónicos y cromáticos.
+gx|Más géneros (blues, rock, samba…)|a20|Varios|p|masgeneros|Patrones de varios géneros.
+neo|Neo soul (Kellman)|a21|Kellman|p|neosoul|Progresiones y color del neo soul.
+brp|Piano brasileño: célula del garfo|a20|Santos Neto|p|pianobrasileno|Célula rítmica del garfo.
+tgo|Piano tango: los recursos|a21|De Elia–Trepiana|p|pianotango,ritmotango|Marcato, síncopa, bordoneo.
+izq|Recursos de mano izquierda (Soria)|a20|Soria|p|comping,bajoacerc|Mano izquierda para standards.
+ritmgt|Ritmos de acompañamiento (guitarra de tango)|a20|Graciano|g|guitarratango|Marcato y 3-3-2.
+sal|Salsa y timba: clave, montuno, tumbao|a20|Blanco / Mauleón|pe|salsapiano,clave|Montunos y tumbaos.
+tan|Tango: piano y guitarra|a20|Mercado|pg|tangoinstrumentos|Acompañamiento de tango.
+ten|Tensiones: posiciones A y B (Soria)|a21|Soria|p|tensiones,enlaceacordes|Sin fundamental.
+inv|Voces internas|a20|Greene / Hill|pg|vocesinternas|Mover voces internas.
+vx|Voicings y escalas: explorador|a20|Varios|p|menuvoicings,escalaporacorde|Voicings y escalas interactivos.
+mehshe|Acordes en bloque: Shearing|a30|Mehegan|p|bloqueshearing|Melodía en octavas + 3 voces.
+acbajo|Acordes en el contrabajo|a30|Pereira|b|contrabajoacordes|Dobles, omisiones y afinaciones.
+cua|Armonía cuartal (Soria)|a30|Soria|p|cuartal|Voicings cuartales.
+bajoacgt|Bajo caminante + acordes (guitarra de tango)|a30|Graciano|g|guitarratango|Bajo y acordes simultáneos.
+mehtat|Bajo caminante hacia el acorde pivote|a30|Mehegan|p|acordepivote|Tres caminos.
+gtbhd|Barry Harris en el diapasón (guitarra)|a30|Kingstone|g|barryharris|Drop voicings.
+bpp|Block chord paso a paso (Soria)|a30|Soria|p|blockchord|Bajo la melodía.
+cme|Chord melody en el piano|a30|Varios|p|chordmelody|Melodía, bajo y acordes.
+par|Cuartas y pares de tríadas|a30|Arriazu|p|pardostriadas,cuartal|Sobre distintos acordes.
+mehw|Décimas de escala-tono: bajo swing|a30|Mehegan|p|decimasswing|Décimas en mano izquierda.
+ust|Estructuras superiores|a30|Levine / Terefenko|p|estructurasuperior|Sobre tritonos en dominantes.
+mehpow|Fragmentación armónica: acorde pivote|a30|Mehegan|p|acordepivote|Cáscaras hacia el pivote.
+cuainv|Inversiones de acordes cuartales|a30|Pease|p|cuartalinv|Conducción de voces suave.
+gtmonk|Monk Moves: pasos cromáticos entre terceras|a30|Kingstone|g|barryharris|Estilo Monk.
+nomec|Técnicas no-mecánicas en bloque|a30|Guest / Nestico|p|estructurasuperior|Cuartas, clusters y TES.
+pentmenor|Las tres cadencias desde la pentatónica menor|i10|Brent|pt|pentatonica|Cadencias de pentatónica menor.
+mel|Melodía y acorde|i10|ILMT / Rodríguez|pt|notasajenas|Notas de melodía contra acorde.
+pen|Pentatónicas|i10|Lefkowitz-Brown / Herrera|pt|pentatonica|Mayores y menores sobre acordes.
+pregresp|Pregunta, respuesta y enunciado|i10|Kane|pt|preguntarespuesta|Estructurar solos.
+aje|Reales, extensiones y ajenos|i10|ILMT / Bergonzi|pt|notasajenas|Diferenciar notas reales y ajenas.
+pentraiz|Tendencias de raíz en la pentatónica mayor|i10|Brent|pt|pentatonica|Raíces en pentatónica.
+apx|Aproximaciones|i20|Ligon / Titlebaum|pt|aproximaciones|Resolver hacia notas de acorde.
+ext|Arpegios extendidos|i20|Arriazu|p|arpegioextendido|9ª, 11ª, 13ª por modo.
+bjoac|Bajo: arpegios de acorde y tensiones|i20|Appleman / Viola|b|arpegioacorde,digitacionbajo,tensiones|Arpegios con tensiones.
+bh|Barry Harris|i20|Harris / Clavell|pt|barryharris|Regla del semitono.
+bbp|Bebop: escalas y lenguaje|i20|Baker / Coker|pt|patronesjazz|Escalas bebop.
+celtem|Células temáticas: 13 maneras|i20|Ruggieri|pt|celulamotivica|Desarrollo de una idea.
+lfbph|Cinco acercamientos a un II–V–I mayor|i20|Lefkowitz-Brown|pt|patronesjazz|Cinco aproximaciones.
+bkpkrit|Cinco patrones rítmicos de Parker|i20|Baker|pt|ritmobebop|Ritmos característicos.
+rmpent|Construir una pentatónica|i21|Miller|pt|pentgen|Borrar el tritono o sumar tricordios.
+deanresp|Copiar, complementar, contrastar|i20|Dean|pt|deanimprov|Interacción con el ensamble.
+ritcon|Corridas de notas consecutivas|i20|Bergonzi|pt|ritmomelodico|Corridas de notas.
+deanjazz|Cuatro recursos para improvisar sobre jazz|i20|Dean|pt|deanimprov|Cuatro recursos.
+deanrit|Cuatro recursos rítmicos|i20|Dean|pt|deanimprov|Recursos rítmicos.
+bgsin|Diseños melódicos por intervalos|i21|Bergonzi|pt|disenointervalico|Diseños direccionales.
+eje|Ejercicios de escala y acordes|i20|Galliano|pt|barryharris|Escalas y acordes.
+mehpkc|El centro tonal temporario de cada acorde|i21|Mehegan|p|centrotonal|Escala temporal por función.
+gnm|El método de la nota meta (Berg)|i20|Berg|pt|goalnote|Notas meta estructurales.
+motrit|El motivo rítmico: contrapunto y variación|i20|Colli|pt|motivo|Contrapunto rítmico.
+galfm|El pickup hacia la nota meta|i20|Galper|pt|notameta|Pickups hacia la nota meta.
+lfban|Encierros y notas de aproximación|i20|Lefkowitz-Brown|pt|patronesjazz,aproximaciones|Por calidad de acorde.
+esa|Escala para cada acorde|i20|UNLP|pt|escalaporacorde|Escala adecuada por acorde.
+fns|Escalas de cuatro notas|i20|Levine|pt|escala4notas|Células simétricas de 4 notas.
+enc|Escalas encadenadas|i20|Levine|pt|escalasencadenadas|Modos consecutivos.
+frascic|Frasear sobre una base cíclica|i20|Colli|pt|formasolo|Inicio y cierre sobre vamps.
+frastg|Fraseo del tango: cerrado, abierto, extendido|i20|García|pt|pianotango|Tres estilos de fraseo.
+markinlm|Frases preparadas y leitmotivs desplazados|i20|Markin|pt|celulamotivica|Leitmotivs sobre cambios.
+bhm|Harris: escala y acorde|i20|Rees / Harris|pt|barryharris|Sexta disminuida.
+odev|Ligon: dispositivos para adornar outlines|i20|Ligon|pt|outlinemelodico|Bordaduras y cromatismos.
+linimp|Ligon: líneas implícitas de la armonía|i20|Ligon|pt|vocesinternas|Líneas guía implícitas.
+outl|Ligon: los tres outlines melódicos básicos|i20|Ligon|pt|outlinemelodico|Conectar acordes.
+phm|Modelos de frase|i20|Terefenko|pt|modelosfrase|Frases equilibradas.
+gtmodos|Modos de la escala mayor (guitarra)|i20|Malosetti|g|modosmayor|Modos y acordes.
+nordb|Modos folclóricos: nordestino, blues|i20|Guest|pt|modosfolkloricos|Un acorde por modo.
+mot|Motivo y su desarrollo|i20|Moguilevsky / Rodríguez|pt|motivo|Repetición, inversión, variación.
+orn3|Ornamentación en 3 pasos (Schlesinger)|i20|Schlesinger|pt|ornamentacion|Tres pasos progresivos.
+iiv|Patrones sobre II–V–I|i20|Baker|pt|patronesjazz,bebop|Frases idiomáticas.
+formasolo|Planificar la forma de un solo|i20|Kane|pt|formasolo|Arco dinámico.
+bakdram|Recursos dramáticos para improvisar|i20|Baker|pt|recursosdramaticos|Climax y contraste.
+bgmot|Secuenciar un motivo a través del modo|i20|Bergonzi|pt|secuenciamodal,motivo|Secuencia modal.
+ims|Serie de improvisación (hojas)|i21|Levine / Terry|pt|escalaporacorde,patronesjazz|Imitar, asimilar, innovar.
+tpe|Sistema pentatónico|i20|Terefenko|pt|pentatonica|Pentatónicas desplazadas.
+bk3niv|Tres niveles de especificidad|i20|Baker|pt|nivelesarmonicos|Tres niveles sobre cambios.
+deantec|Tres técnicas generales de improvisación|i20|Dean|pt|deanimprov|Tres técnicas transversales.
+gtbbp|Bebop en una cuerda y 3 a la b9|i30|Christiansen|g|bebop,patronesjazz|Líneas por una cuerda.
+bakav|Conceptos avanzados para el improvisador moderno|i30|Baker|pt|recursosdramaticos|Conceptos avanzados.
+pnocpt|Contrapunto improvisado al piano (Olmstead)|i30|Olmstead|p|cpopia,contrapunto|Bajo y melodía en dos manos.
+bgcbl|Cruzar el compás sin cortar la dirección|i30|Bergonzi|pt|bebop|Frases a través de la barra.
+deantimbre|Cuando el ritmo se vuelve altura|i30|Dean|pt|deanimprov|Densidades como altura.
+bgst|Empezar por una nota ajena: doble cromático|i30|Bergonzi|pt|bebop,aproximaciones|Doble aproximación cromática.
+bgsos|Escala ajena: el color por sustitución|i30|Bergonzi|pt|bebop,sustitucion|Escalas ajenas.
+hextri|Hexatónicas: pares de tríadas sin notas comunes|i30|Bergonzi / Campbell|pt|hexatonica,pardostriadas|Tríadas disjuntas.
+wrik|La escala aumentada: tres entradas|i30|Weiskopf / Ricker|pt|aumentada|Entradas simétricas.
+dimesc|La escala diminuta: cuatro puertas|i30|Guest / Berg|pt|escaladisminuta|Simetría en cuatro centros.
+hexopc|Ligon: opciones hexatónicas|i30|Ligon|pt|hexatonica|Hexatónicas sobre cambios.
+trsp|Ligon: superposición de tríadas|i30|Ligon|pt|pardostriadas|Color moderno.
+dgint|Líneas por salto fijo|i30|Diorio|p|disenointervalico|Diseños interválicos.
+modcrom|Los doce modos cromáticos|i30|Brent / Barkley|pt|modoscromaticos|Doce modos cromáticos.
+rusly|Los siete modos de la lidia madre|i30|Russell|pt|lidiocromatico|Modos de la lidia madre.
+mtx|Matrix Key|i30|Fascio / Terefenko|p|matrixkey|Conexiones rápidas.
+ritmet|Métrica cruzada: hemiolas|i30|Bergonzi|pt|ritmomelodico|Hemiolas y polirritmos.
+baktens|Psicología de la tensión|i30|Baker|pt|recursosdramaticos|Tensión y liberación.
+dimp|Acordes disminuidos: preparación|r20|Guest / Felts|pt|disminuidopreparacion|Disminuidos de paso.
+rmnom|Acordes no modales|r21|Miller|pt|acordenomodal|Sus y ambiguos.
+analreilly|Análisis armónico (Jack Reilly)|r20|Reilly|pt|analisisarmonico|Frase, región y dominante.
+aprx|Aproximación armónica en bloque|r20|Guest|p|aproximaciones|Bloques aproximados.
+armtg|Armonía del tango|r20|Martin Vidal / Púa Reyes|pt|armoniatango,intercambiomodal|Progresiones y alteraciones.
+moo|Armonizar sobre el bajo|r20|Moody|pt|armonizarbajo|Acordes desde el bajo.
+cadmod|Cadencias modales|r20|Brent / Felts|pt|cadenciamodal|Qué acorde tira a la tónica.
+dcont|Dominantes contiguos|r21|Nettles & Graf|p|dominantescontiguos|Progresiones patrón.
+metgr|El color de cada grado (III–VII)|r21|Metcalf|pt|acordesporgrado|Catálogo de acordes.
+jba|El sistema de corchetes y flechas|r20|Jaffe|pt|corchetesflechas|Análisis funcional visual.
+men14|El tono menor: 14 acordes|r20|Guest|pt|tonomenor|Acordes y preparación.
+espart|Espejo perfecto de partituras|r21|App|pt|espejopartitura|Invertir melodías en espejo.
+girosgt|Giros armónicos de la guitarra de tango|r20|Graciano|g|guitarratango,sustitucion|Giros tangueros.
+domext|Guest: dominantes extendidos|r20|Guest|pt|sustitucion|Cadenas de dominantes.
+im|Intercambio modal|r20|Arriazu / Felts|pt|intercambiomodal|Acordes de modos paralelos.
+turn|Ligon: escalera de turnarounds|r20|Ligon / Felts|pt|sustitucion|Sustituciones encadenadas.
+mm|Menor melódica: sustitutos del V7|r20|Arriazu|pt|sustitucion|Sustitutos del dominante.
+piv|Nota pivote|r20|Arriazu|p|notapivote|Acordes bajo una nota fija.
+rmy|Rearmonizá tu melodía|r20|App|pt|rearmonizarmelodia|Rearmonizaciones interactivas.
+rfo|Rearmonizar en el folklore|r20|Bustos|pt|rearmonizarfolklore|Armonías del folklore.
+lvr|Rearmonizar según la melodía|r20|Levine|pt|sustitucion,rearmonizarmelodia|Acordes compatibles.
+rel|Relativos ampliados|r20|Colli|pt|relativosampliados|Noción ampliada de relativos.
+decept|Resoluciones decepcionantes|r20|Guest|p|resoluciondecept|Cadencias engañosas.
+rsr|Serie de rearmonización y voicings|r20|Varios|p|analisisfuncional,sustitucion,menuvoicings|Ejemplos guiados.
+sus|Técnicas de sustitución|r20|LaVerne / Felts|pt|sustitucion|Diatónicas, tritonales, cromáticas.
+gtsub|Two-fives con voicings (guitarra)|r20|Ozán|g|sustitucion|Sustitución por áreas.
+armiv|Armonía por intervalos|r30|Cope|p|cuartal|Cuartas, segundas y clusters.
+ar2|Arriazu, clase 2: dominantes ocultos|r30|Arriazu|pt|dominanteoculto|Menor melódica.
+mmx|Arriazu: otras escalas y grados|r30|Arriazu|pt|sustitucion,dominanteoculto|Escalas simétricas.
+cubocrom|El cubo cromático|r30|Brent|pt|simetriaradial|Ocho escalas de tres alteraciones.
+ec|Estructuras constantes|r30|Arriazu|p|estructurasconstantes|Movimiento paralelo.
+frm|Fascio: rearmonización|r30|Fascio|p|sustitucion|Sustituciones y tensiones.
+dcpook|POOK: orden politonal de tonalidades|r31|De Cosmo|pt|pook|Principio politonal.
+rmod|Rearmonización modal|r30|Guest|p|rearmonizacionmodal|Recursos modales.
+spi|Recursos spinetteanos|r30|Colli (UNLP)|pg|armonianofuncional|Acordes ambiguos estilo Spinetta.
+bkpksub|Sustituir el II–V7 entero|r31|Baker|pt|sustitucion|Tritono y 3ª menor.
+tsu|Tríadas superpuestas|r30|Campbell / Weiskopf|pt|pardostriadas,sustitucion|Sonoridades policordales.
+bto|Una estructura, muchos acordes|r30|Beato|pt|pardostriadas|Estructura sobre múltiples bajos.
+arrb|Escribir para la base: cifrado y batería|o11|Guest|pbe|base-arreglo|Sección rítmica.
+arrp|Forma y plan de un arreglo|o11|Guest|t|formaarreglo|Estructura y choruses.
+arrm|Análisis melódico: función de cada nota|o21|Guest / Alchourrón|t|funcionmelodica,analisismel|Real, tensión o aproximación.
+alcmult|Arreglo comodín|o21|Alchourrón|t|arrflex|Plantillas variables.
+balan|Balance orquestal|o21|Rimsky-Korsakov|t|balanceorquestal|Peso sonoro.
+basejd|Cómo anotar la base en un arreglo de jazz|o21|Dobbins|pbe|base-arreglo|Piano, bajo y batería.
+rmcont|Contorno armónico|o21|Miller|pt|contornoarmonico|Reposo, transición, clímax.
+cpt|Contrapunto|o20|Pilkington|pt|contrapunto|Contrario, oblicuo y paralelo.
+cte|Contrapunto con la escala|o20|UNLP / Donnelly|pt|contrapunto,contracanto|Contracantos simples.
+pnocrd|Del piano a las cuerdas|o20|Heacox / Wagner|pc|figuracionpianistica|Figuración pianística.
+dosvocd|Escribir para dos voces|o21|Dobbins / Nestico|t|escrituravoces|Armonización y contrapunto.
+tresvd|Escribir para tres voces|o21|Dobbins / Alchourrón|t|escrituravoces|Tríada, cuartal o cluster.
+endtag|Ligon: finales y extensiones de tag|o20|Ligon / Terefenko|pt|finalesjazz|Cerrar standards.
+nge|Notas guía, enlaces y spread|o20|UNLP|vt|enlaceacordes,spreadvientos,escrituravoces|Para vientos.
+bllin|Orquestar una línea|o21|Blatter|t|texturafuncional|Protagonista o acompañamiento.
+pstex|Reducir la textura a líneas funcionales|o21|Piston|t|texturafuncional|Líneas funcionales.
+sol|Solis: arreglo en bloque a 2 y 3 voces|o21|UNLP / Johansen|vt|soli|Solis armonizados.
+koevol|Volumen e intensidad no son lo mismo|o21|Koechlin|t|volintens|Volumen acústico vs intensidad.
+armmeld|Armonizar una melodía|o30|Dobbins|t|armonizacionmelodia|Paralelismo y tonicización.
+bkar|Bitonalidad|o30|Baker|t|bitonalidad|Tríadas bitonales.
+gtcpt|Contrapunto en la guitarra|o30|Assis-Brasil / Marshall|g|cpguit,contrapunto|Solo y dúo.
+kic|Contrapunto invertible|o31|Kennan|t|contrapuntoinvertible|Tabla de inversión.
+deangrupo|Grupo, dirección y partituras-marco|o31|Dean|t|deanimprov|Improvisación grupal.
+lndapr|Regla de la 9ª♭ y aproximación disminuida|o31|Lindsay|vt|bigband|Límites graves y ♭9.
+bg_v1_intro|Introduction (Vol. 1: Melodic Structures)|b11|Bergonzi|t|metodo_numerico,play_along|Método numérico y pistas play-along.
+bg_v1_cap01|Four Note Groupings 1 - 5|i10|Bergonzi|t|tetracordios,1_2_3_5,permutaciones|Grupos de cuatro notas y sus 24 permutaciones.
+bg_v1_cap02|Mixing Up Permutations|i10|Bergonzi|t|permutaciones,contorno|Mezcla libre priorizando dirección.
+bg_v1_cap03|Visualization|t10|Bergonzi|t|visualizacion,bloques,oido_interno|Visualización mental sin tocar.
+bg_v1_cap04|The Creative Imagination|i11|Bergonzi|t|imaginacion,timbre,mentalidad|Audio-imaginación interna e intención.
+bg_v1_cap05|Editing|i10|Bergonzi|t|editing,silencios,fraseo,ritmo|Omisiones, silencios y desplazamientos.
+bg_v1_cap06|Key Centers|i20|Bergonzi|t|centros_tonales,coltrane_changes|Grupos 1-5 en múltiples centros.
+bg_v1_cap07|Inversions|i20|Bergonzi|t|inversiones,tetracordios,contorno|Cuatro inversiones lineales.
+bg_v1_cap08|Practice Exercises & Review Skills|t20|Bergonzi|t|ciclos,rutina_diaria,autoevaluacion|Cuatro ciclos diarios de 12 acordes.
+bg_v1_cap09|Four Note Groupings 5 - 9|i20|Bergonzi|t|5_6_7_9,tensiones,permutaciones|Agrupaciones entre la 5ª y la 9ª.
+bg_v1_cap10|Avoid Notes|i20|Bergonzi|t|avoid_notes,resoluciones|Resolución del 4º mayor y 6º menor.
+bg_v1_cap11|Upper Structure Groupings 9 - 13|i20|Bergonzi|t|upper_structures,triadas_superiores|Estructuras superiores y tríadas.
+bg_v1_cap12|Additional Groupings|r20|Bergonzi|t|guide_tones,celulas_cromaticas|Grupos 3-7, 7-11, 4-8, 6-3 y células.
+bg_v1_cap13|Mixing Groupings|i30|Bergonzi|t|voice_leading,sintesis|Síntesis de grupos numéricos.
+bg_v1_apendice|Conclusion & Scale and Chord Charts|b11|Bergonzi|t|apendice,escalas,acordes|Tablas de escalas y acordes.
+bg_v2_intro|Introduction (Vol. 2: Pentatonics)|b11|Bergonzi|t|pentatonicas,play_along|Panorama del método pentatónico.
+bg_v2_cap01|Pentatonic Scales|t10|Bergonzi|t|pentatonica_menor,steps,skips|Pentatónicas menores y saltos.
+bg_v2_cap02|Creating Pentatonic Lines|t20|Bergonzi|t|formulas_pentatonicas,12_tonos|Ocho fórmulas en doce tonalidades.
+bg_v2_cap03|Rhythmic Variation (Pentatonics)|i20|Bergonzi|t|ritmica,3_sobre_4,sincopas|Patrones rítmicos y 3/4 sobre líneas.
+bg_v2_cap04|Chords and Pentatonics|i20|Bergonzi|t|tres_pentatonicas,dorico,mayor|Regla de tres pentatónicas.
+bg_v2_cap05|Developing Flexibility With Pentatonics|t20|Bergonzi|t|ciclos_cromaticos,grillas|Ciclos cromáticos desde los cinco grados.
+bg_v2_cap06|The Minor 6th Pentatonic Scale|i20|Bergonzi|t|menor_6,alterados,blues|Pentatónica menor 6 sobre varios acordes.
+bg_v2_cap07|More Patterns for Minor 6th Pentatonics|t30|Bergonzi|t|menor_6,double_skips|Fórmulas angulares con saltos amplios.
+bg_v2_cap08|The Major b6 Pentatonic Scale|i20|Bergonzi|t|mayor_b6,mayor_armonica|Pentatónica mayor b6.
+bg_v2_cap09|The Minor 7 b5 Pentatonic Scale|i20|Bergonzi|t|semidisminuido,maj7b5|Pentatónica m7b5.
+bg_v2_cap10|The Major b2 Pentatonic Scale|i20|Bergonzi|t|mayor_b2,7b9_13|Pentatónica mayor b2 sobre 7b9(13).
+bg_v2_cap11|Whole Tone Pentatonic Scales|i30|Bergonzi|t|tonos_enteros,lydian_b7|Pentatónica de tonos enteros.
+bg_v2_cap12|Other Pentatonic Scales|i30|Bergonzi|t|pentatonicas_hibridas|Siete pentatónicas asimétricas.
+bg_v2_cap13|Poly-Pentatonics & Conclusion|r30|Bergonzi|t|polipentatonismo,in_and_out|Polipentatonismo in-and-out.
+bg_v3_intro|Introduction (Vol. 3: Jazz Line)|b11|Bergonzi|t|bebop,cromatismo|Fraseo lineal con notas de paso.
+bg_v3_cap01|Major and Dominant Bebop Scales|i20|Bergonzi|t|escala_bebop,mayor,dominante|Escalas bebop mayor y dominante.
+bg_v3_cap02|Tonic Minor and Dom7b9b13 Bop Scales|i20|Bergonzi|t|escala_bebop,7b9b13|Bebop para menor y dominante alterado.
+bg_v3_cap03|Scale Segments – Using 5 or 7 Notes|i20|Bergonzi|t|segmentos,ii_v|Segmentos impares de 5 y 7 notas.
+bg_v3_cap04|Harmonic Anticipation|i20|Bergonzi|t|anticipacion,desplazamiento|Anticipación armónica cruzando la barra.
+bg_v3_cap05|Bop Scale Modes|i20|Bergonzi|t|modos_bebop,superposicion|Siete modos de la escala bebop.
+bg_v3_cap06|Bop Scale Modes for Tonic Minor and Dom7b9b13|i20|Bergonzi|t|modos_bebop,dominante_alterado|Modos sobre menor y dominante.
+bg_v3_cap07|Bop Scales Starting on the 9th|i20|Bergonzi|t|aproximacion,novena|Iniciar escalas bebop en la 9ª.
+bg_v3_cap08|Bop Scales Starting on the 11th|i20|Bergonzi|t|aproximacion,oncena|Iniciar en la 11ª.
+bg_v3_cap09|Bop Scales Starting on the 13th|i20|Bergonzi|t|aproximacion,trecena|Iniciar en la 13ª y 7ª mayor.
+bg_v3_cap10|Across the Bar Line|i30|Bergonzi|t|cruce_de_barra,voice_leading|Conexión cruzando la barra.
+bg_v3_cap11|Rhythmic Variations (Jazz Line)|i30|Bergonzi|t|tresillos,half_time,polimetria|Tresillos, half-time y 3/4.
+bg_v3_cap12|Melodic Variations – Tag Notes|i30|Bergonzi|t|tag_notes,aproximaciones|Entradas por aproximación y tag notes.
+bg_v3_cap13|Ten-Note Bop Scales|i30|Bergonzi|t|10_notas,cromatismo|Escalas bebop de diez notas.
+bg_v3_cap14|Practice Grids (Jazz Line)|t30|Bergonzi|t|grillas,12_tonos|Ocho grillas cromáticas.
+bg_v3_cap15|Crossing the Bar Line and Changing Direction|i30|Bergonzi|t|cambio_de_direccion,cruce_de_barra|Diez notas y giros.
+bg_v3_cap16|Scale on Scale|r30|Bergonzi|t|scale_on_scale,sustituciones|Superposición de escalas ajenas.
+bg_v3_cap17|Skipping Notes of the Bop Scale|i30|Bergonzi|t|saltos,omision|Omisión estratégica de notas.
+bg_v4_01_notes_per_bar|Notes Per Bar|i10|Bergonzi|t|notas_por_compas,restriccion|Cantidad exacta de notas por compás.
+bg_v4_02_22_rhythms|22 Rhythms|t10|Bergonzi|t|celulas_ritmicas,desplazamiento|Veintidós células rítmicas.
+bg_v4_03_eighth_note_rhythms|Eighth-Note Rhythms|t20|Bergonzi|t|4_corcheas,desplazamiento|Cuatro corcheas desplazadas.
+bg_v4_04_five_eighth_notes|Playing Five Consecutive Eighth Notes|t20|Bergonzi|t|5_corcheas,polimetria|Cinco corcheas consecutivas.
+bg_v4_05_six_eighth_notes|Playing Six Consecutive Eighth Notes|t20|Bergonzi|t|6_corcheas,cruce_de_barra|Seis corcheas consecutivas.
+bg_v4_06_seven_eighth_notes|Playing Seven Consecutive Eighth Notes|t20|Bergonzi|t|7_corcheas,11_4|Siete corcheas y ciclo 11/4.
+bg_v4_07_three_eighth_notes|Playing Three Consecutive Eighth Notes|t20|Bergonzi|t|3_corcheas,metros_impares|Tres corcheas en puntos métricos.
+bg_v4_08_two_eighth_notes|Playing Two Consecutive Eighth Notes|t20|Bergonzi|t|2_corcheas,espacio|Pares de corcheas.
+bg_v4_09_triplet_groupings|Triplet Groupings|t20|Bergonzi|t|tresillos,4_notas,sincopa|Cuatro notas en dos tiempos de tresillo.
+bg_v4_10_five_triplets|Five Consecutive Eighth-Note Triplets|t20|Bergonzi|t|tresillos,5_notas,acentos_cruzados|Cinco corcheas de tresillo.
+bg_v4_11_six_triplets|Six Consecutive Eighth-Note Triplets|t20|Bergonzi|t|tresillos,6_notas|Seis corcheas de tresillo.
+bg_v4_12_seven_triplets|Seven Consecutive Eighth-Note Triplets|t20|Bergonzi|t|tresillos,7_notas,10_4|Siete corcheas de tresillo.
+bg_v4_13_three_triplets|Three Consecutive Eighth-Note Triplets|t20|Bergonzi|t|tresillos,3_y_2_notas|Tres y dos corcheas de tresillo.
+bg_v4_14_mixing_groups|Mixing Up Different Groups|i20|Bergonzi|t|corcheas_quebradas,tresillos_quebrados|Combinar longitudes variables.
+bg_v4_15_consecutive_16th_notes|Consecutive 16th Notes|t20|Bergonzi|t|semicorcheas,double_time|Conversión a semicorcheas.
+bg_v4_16_hemiolas|Hemiolas|i30|Bergonzi|t|hemiolas,3_4_sobre_4_4|Quince ritmos de 3/4 sobre 4/4.
+bg_v4_17_five_four_over_four|5/4 Rhythms Over 4/4|i30|Bergonzi|t|5_4,polimetria|Ciclos de cinco compases.
+bg_v4_18_seven_four_over_four|7/4 Rhythms Over 4/4|i30|Bergonzi|t|7_4,mirror_rhythms|Ciclos de 7/4 y espejos.
+bg_v4_19_four_over_three|4/4 Rhythms Over 3/4|i30|Bergonzi|t|4_4_sobre_3_4,vals_jazz|Ritmos binarios sobre 3/4.
+bg_v4_20_in_the_pocket|In the Pocket|i20|Bergonzi|t|pocket,time_feel|Corcheas dentro del tresillo.
+bg_v4_21_half_time_triplet|Half-Time Quarter-Note Triplet Feel|i30|Bergonzi|t|tresillo_de_negra,half_time|Tresillos de negra.
+bg_v4_22_time_zones|Time Zones (Polyrhythms)|i30|Bergonzi|t|time_zones,polirritmias|Cinco marchas polirrítmicas.
+bg_v4_23_more_time_zones|More Time Zones|t30|Bergonzi|t|quintillos,septillos,nonillos|Doce zonas temporales.
+bg_v4_24_broken_tuplets|Broken Quintuplets, Septuplets, Nonuplets|i30|Bergonzi|t|polirritmias_quebradas,silencios|Silencios internos en subdivisiones.
+bg_v4_25_switching_gears|Switching Gears|t30|Bergonzi|t|cambio_de_marcha,bucles|Bucles para cambiar de subdivisión.
+bg_v4_26_contraction_expansion|Contraction and Expansion|i30|Bergonzi|t|contraccion,expansion|Estirar o comprimir motivos.
+bg_v4_27_downbeat_upbeat|Downbeat – Upbeat (Quarter-Note Playing)|i20|Bergonzi|t|negras,swing|Improvisar en negras.
+bg_v4_28_half_quarter_dotted|Half Note, Quarter, Dotted Quarter|i20|Bergonzi|t|menos_es_mas,espacio|Improvisación con figuras largas.
+bg_v4_29_accents|Accents|i20|Bergonzi|t|acentos,big_band|Acentos tipo big band.
+bg_v4_30_feeling_1_2_4|Feeling the Music in 1, 2, or 4|i20|Bergonzi|t|pulso,half_time|Percibir el pulso en 4, 2 o 1.
+bg_v4_31_the_metronome|The Metronome|t20|Bergonzi|t|metronomo,tiempo_interno|Desplazar el clic y tiempo interno.
+bg_v4_32_rhythmizing_sequences|Rhythmizing Scale Sequences|i20|Bergonzi|t|secuencias_modales,ritmizacion|Ritmizar secuencias escalares.
+bg_v4_33_conceptual_grammar|Conceptual Practice and Rhythmic Grammar|i21|Bergonzi|t|gramatica_ritmica,puntuacion|Dosificar el discurso.
+bg_v5_01_intro_uses|Introduction & Suggested Uses (Vol. 5)|b21|Bergonzi|t|sistema_intervalico,ear_training|Sistema interválico y aplicaciones.
+bg_v5_02_4_interval_melodies|4-Interval Melodies|t30|Bergonzi|t|4_intervalos,direcciones,permutaciones|492 melodías interválicas.
+bg_v5_03_3_interval_melodies|3-Interval Melodies|t20|Bergonzi|t|3_intervalos,whole_tone|Melodías de tres intervalos.
+bg_v5_04_5_interval_melodies|5-Interval Melodies|t30|Bergonzi|t|5_intervalos,direcciones|Melodías de cinco intervalos.
+bg_v5_05_suggested_articulations|Suggested Articulations|t20|Bergonzi|t|articulacion,ghost_notes|16 modelos de articulación.
+bg_v5_06_intervallic_warmups|Intervallic Warm-Ups|t20|Bergonzi|t|calentamiento,cromatismo|Calentamientos por intervalos.
+bg_v5_07_suggested_rhythms|Suggested Rhythms (Intervallic)|i30|Bergonzi|t|ritmos,compases_irregulares|Catálogo rítmico completo.
+bg_v5_08_retrogrades_krebs|Transposed Up Half-Step & Retrograde|t30|Bergonzi|t|retrogrado,krebs|Lectura retrógrada y transportada.
+bg_v5_09_play_along_tunes|Play-Along Tunes & Vamps (Vol. 5)|b30|Bergonzi|t|vamps,repertorio|Vamps y temas originales.
+bg_v6_chord_scales|Chord Scales|t20|Bergonzi|t|chord_scales,avoid_notes|Escalas acordales desde cualquier grado.
+bg_v6_chord_tones|Chord Tones and Target Notes|i20|Bergonzi|t|chord_tones,ear_training|Tonos cordales y 42 parejas.
+bg_v6_approach_notes|Target Notes and Approach Notes|i20|Bergonzi|t|approach_notes,target_notes|23 fórmulas de aproximación.
+bg_v6_scale_motives|Scale Motives or Modal Sequences|i20|Bergonzi|t|secuencias_modales,ritmizacion|70 motivos escalares.
+bg_v6_lines|Lines|i20|Bergonzi|t|lineas_bebop,dominantes|Siete líneas prototipo.
+bg_v6_motivic_lines|Motivic Lines and Shapes|i30|Bergonzi|t|desarrollo_motivico,retrogrado|Secuenciación modal y desplazamientos.
+bg_v6_harmonic_devices|Harmonic Devices (1–28)|r30|Bergonzi|t|dispositivos_armonicos,sustituciones|28 recursos armónicos.
+bg_v6_melodic_devices|Melodic Devices (1–43)|i30|Bergonzi|t|dispositivos_melodicos,shapes|43 recursos melódicos.
+bg_v6_rhythmic_devices|Rhythmic Devices (Vol. 6)|b21|Bergonzi|t|ritmo,referencia_vol_4|Puente a dispositivos rítmicos.
+bg_v6_sonic_devices|Sonic Devices or Nuances (1–36)|t30|Bergonzi|t|matices,articulacion,timbre|36 matices expresivos.
+bg_v6_conclusion|Conclusion (Vol. 6)|b21|Bergonzi|t|psicologia,creatividad|Integrar la técnica bajo el umbral.
+bg_v7_cap01_d_sobre_c|Hexatónica D/C (Mayor/Mayor +2)|i20|Bergonzi|t|hexatonicas,lidio|Color lidio sin séptima.
+bg_v7_cap02_bm_sobre_c|Hexatónica Bm/C (Menor/Mayor -2)|i20|Bergonzi|t|hexatonicas,lidio_maj7|Sonoridad lidia con séptima mayor.
+bg_v7_cap03_b_sobre_c|Hexatónica B/C (Mayor/Mayor -2)|i30|Bergonzi|t|hexatonicas,dominante_alterado|Maj7#9#11 y dominante alterada.
+bg_v7_cap04_b_aug_sobre_c_aug|Hexatónica B+/C+ (Aum./Aum. -2)|i30|Bergonzi|t|hexatonicas,aumentada_simetrica|Escala aumentada simétrica.
+bg_v7_cap05_f_sharp_sobre_c|Hexatónica F#/C (Mayor/Mayor TT)|i30|Bergonzi|t|hexatonicas,tritono|Tríadas mayores a tritono.
+bg_v7_cap06_dm_sobre_cm|Hexatónica Dm/Cm (Menor/Menor +2)|i20|Bergonzi|t|hexatonicas,dorico|Líneas dóricas abiertas.
+bg_v7_cap07_bb_sobre_cm|Hexatónica Bb/Cm (Mayor/Menor +2)|i20|Bergonzi|t|hexatonicas,menor_11|Menor once sin sexta natural.
+bg_v7_cap08_bm_sobre_cm|Hexatónica Bm/Cm (Menor/Menor -2)|i30|Bergonzi|t|hexatonicas,menor_maj7|Menor maj7 #11.
+bg_v7_cap09_d_sobre_cm|Hexatónica D/Cm (Mayor/Menor +2)|i30|Bergonzi|t|hexatonicas,dorico_#11|Dórico #11.
+bg_v7_cap10_fm_sharp_sobre_cm|Hexatónica F#m/Cm (Menor/Menor TT)|i30|Bergonzi|t|hexatonicas,disminuida|Escalas disminuidas.
+bg_v7_cap11_otras_hexatonicas|Otras hexatónicas (11–16)|i30|Bergonzi|t|hexatonicas,tonos_enteros,blues|Seis hexatónicas adicionales.`;
+
+var P={b:'biblioteca',t:'tecnica',a:'acompanamiento',i:'improvisacion',r:'rearmonizacion',o:'arreglo'};
+var IN={t:'todos',p:'piano',g:'guitarra',b:'bajo',v:'vientos',c:'cuerdas',e:'percusion'};
+var MAP={},ORDER=[];
+DATA.trim().split("\n").forEach(function(line){
+  var f=line.split("|");if(f.length<5)return;
+  var id=f[0].trim();if(!id||MAP[id])return;
+  var pnm=f[2]||"b10";
+  MAP[id]={id:id,titulo:f[1]||id,pilar:P[pnm.charAt(0)]||"biblioteca",nivel:parseInt(pnm.charAt(1),10)||1,modo:pnm.charAt(2)==="1"?"lectura":"practica",autor:f[3]||"",instrumento:(f[4]||"t").split("").map(function(c){return IN[c]||"todos"}),tags:(f[5]||"").split(",").filter(Boolean),resumen:f[6]||""};
+  ORDER.push(id);
+});
+
+var RUTAS=[
+ {id:"bergonzi",titulo:"Ruta Bergonzi Completa (Vol. 1 al 7)",descripcion:"Inside Improvisation: de estructuras melódicas a hexatónicas.",pasos:ORDER.filter(function(id){return /^bg_v/.test(id)})},
+ {id:"piano",titulo:"Piano: Comping, Tensiones y Voicings",descripcion:"Soria, Levine, Fascio.",pasos:["pvc","mnu","ten","cmp","izq","fvo","fas","d2","cua","bpp","ust","mtx"]},
+ {id:"tango",titulo:"Tango: Ritmo, Fraseo y Armonía",descripcion:"Fain, García, De Elia–Trepiana, Graciano.",pasos:["ritmtg","tgo","frastg","armtg","ritmgt","bordgt","girosgt","bajoacgt","batertg"]},
+ {id:"improv",titulo:"Improvisación: De Notas Guía a Bebop",descripcion:"Ligon, Barry Harris, Baker, Galper.",pasos:["mel","outl","odev","apx","galfm","linimp","bh","bhm","bbp","iiv","bkpkrit","bakav"]},
+ {id:"rearm",titulo:"Rearmonización y Armonía Moderna",descripcion:"Arriazu, Guest, Brent, Miller.",pasos:["func","im","men14","domext","mm","ar2","piv","rmnom","decept","cadmod","ec","rmod","cubocrom"]},
+ {id:"guitarra",titulo:"Guitarra y Arreglo/Orquestación",descripcion:"Bellora, Ozán, Kingstone, Guest, Dobbins.",pasos:["diapason","gts","gtarea","gtdrp","gtdom","gtbhd","gtcpt","arrp","orq","balan","nge","sol","armmeld","lndapr"]}
+];
+
+var LS="tm_progreso_v2",prog={};
+try{prog=JSON.parse(localStorage.getItem(LS)||"{}")||{}}catch(e){}
+function saveProg(){try{localStorage.setItem(LS,JSON.stringify(prog))}catch(e){}}
+function isDone(id){return !!(prog[id]&&prog[id].d)}
+
+var AC=null;
+function tone(f,t0,dur){try{var ctx=AC||(AC=new (window.AudioContext||window.webkitAudioContext)());var o=ctx.createOscillator(),g=ctx.createGain();o.type="triangle";o.frequency.value=f;g.gain.setValueAtTime(0.0001,ctx.currentTime+t0);g.gain.exponentialRampToValueAtTime(0.22,ctx.currentTime+t0+0.02);g.gain.exponentialRampToValueAtTime(0.0001,ctx.currentTime+t0+dur);o.connect(g);g.connect(ctx.destination);o.start(ctx.currentTime+t0);o.stop(ctx.currentTime+t0+dur+0.05)}catch(e){}}
+function playScale(){[261.63,293.66,329.63,349.23,392,440,493.88,523.25].forEach(function(f,i){tone(f,i*0.27,0.4)})}
+
+var filt={q:"",inst:"",pilar:"",nivel:"",modo:""};
+var cur=null,routeCtx=null;
+
+if($("#tm-ui-root"))return;
+var root=document.createElement("div");
+root.id="tm-ui-root";
+root.innerHTML=[
+ '<div id="tm-ui-bar"><button class="tm-btn tm-ghost" id="tm-btn-home">← Tablero</button><h1>Tablero de estudio</h1><div class="tm-spacer"></div><span class="tm-nav-info" id="tm-count-info"></span></div>',
+ '<div id="tm-ui-scroll"><div id="tm-ui-home">',
+  '<div class="tm-home-head"><button class="tm-btn tm-primary" id="tm-btn-rutina">🔥 Rutina de hoy</button><div class="tm-search"><input id="tm-search-input" type="search" placeholder="Buscar por título, autor, tag o ID…" autocomplete="off"></div></div>',
+  '<div class="tm-filters"><label>Instrumento<select id="f-inst"></select></label><label>Pilar<select id="f-pil"></select></label><label>Nivel<select id="f-niv"></select></label><label>Modo<select id="f-mod"></select></label></div>',
+  '<div id="tm-rutas-wrap"></div><div id="tm-grid-wrap"></div>',
+ '</div><div id="tm-ui-study"></div></div>',
+ '<div id="tm-ui-studybar"><button class="tm-btn tm-ghost" id="tm-btn-volver">← Volver</button><button class="tm-btn tm-ok" id="tm-btn-done">✓ Practicado hoy</button><div class="tm-spacer"></div><button class="tm-btn" id="tm-btn-prev" disabled>← Anterior</button><span class="tm-nav-info" id="tm-nav-info"></span><button class="tm-btn" id="tm-btn-next" disabled>Siguiente →</button></div>'
+].join("");
+document.body.appendChild(root);
+
+var uiHome=$("#tm-ui-home",root),uiStudy=$("#tm-ui-study",root),studyBar=$("#tm-ui-studybar",root),countInfo=$("#tm-count-info",root),searchInput=$("#tm-search-input",root);
+
+function optAll(sel,list,labels){sel.innerHTML='<option value="">Todos</option>';list.forEach(function(v){var o=document.createElement("option");o.value=v;o.textContent=(labels&&labels[v])||v;sel.appendChild(o)})}
+function fillFilters(){
+  var si={},sp={},sn={},sm={};
+  ORDER.forEach(function(id){var s=MAP[id];s.instrumento.forEach(function(i){si[i]=1});sp[s.pilar]=1;sn[s.nivel]=1;sm[s.modo]=1});
+  optAll($("#f-inst",root),Object.keys(si).sort(),IN);
+  optAll($("#f-pil",root),Object.keys(sp).sort(),{biblioteca:"Biblioteca",tecnica:"Técnica",acompanamiento:"Acompañamiento",improvisacion:"Improvisación",rearmonizacion:"Rearmonización",arreglo:"Arreglo"});
+  optAll($("#f-niv",root),Object.keys(sn).sort(),{1:"Nivel 1",2:"Nivel 2",3:"Nivel 3"});
+  optAll($("#f-mod",root),Object.keys(sm).sort(),{practica:"Práctica",lectura:"Lectura"});
+}
+function match(s){
+  if(filt.inst&&s.instrumento.indexOf(filt.inst)<0)return false;
+  if(filt.pilar&&s.pilar!==filt.pilar)return false;
+  if(filt.nivel&&String(s.nivel)!==filt.nivel)return false;
+  if(filt.modo&&s.modo!==filt.modo)return false;
+  if(filt.q){var q=norm(filt.q);var hay=norm([s.titulo,s.id,s.autor,s.tags.join(" "),s.resumen].join(" "));if(hay.indexOf(q)<0)return false}
+  return true;
+}
+function render(){
+  var list=ORDER.filter(function(id){return match(MAP[id])});
+  countInfo.textContent=list.length+" de "+ORDER.length+" temas";
+  $("#tm-grid-wrap",root).innerHTML=list.length?'<div class="tm-grid">'+list.map(function(id){var s=MAP[id];return '<div class="tm-card'+(isDone(id)?" tm-done":"")+'" data-id="'+esc(id)+'"><h4>'+esc(s.titulo)+'</h4><div class="tm-meta"><span class="tm-chip">'+esc(s.autor||"—")+'</span><span class="tm-chip">N'+s.nivel+'</span><span class="tm-chip">'+esc(s.modo)+'</span></div><div class="tm-res">'+esc(s.resumen||id)+'</div></div>'}).join("")+'</div>':'<div class="tm-layer"><h3>Sin resultados</h3></div>';
+  $$(".tm-card",root).forEach(function(c){c.onclick=function(){openStudy(c.getAttribute("data-id"))}});
+}
+function renderRutas(){
+  var wrap=$("#tm-rutas-wrap",root);
+  wrap.innerHTML='<div class="tm-rutas">'+RUTAS.map(function(r){
+    var doneN=0;r.pasos.forEach(function(id){if(isDone(id))doneN++});
+    var pct=r.pasos.length?Math.round(doneN/r.pasos.length*100):0;
+    var next=r.pasos.find(function(id){return !isDone(id)})||r.pasos[0];
+    return '<div class="tm-ruta"><h3>'+esc(r.titulo)+'</h3><p>'+esc(r.descripcion)+'</p><div class="tm-progress"><i style="width:'+pct+'%"></i></div><div class="tm-ruta-foot"><span>'+doneN+'/'+r.pasos.length+' pasos</span><button class="tm-btn tm-ghost" data-ruta="'+r.id+'" data-next="'+esc(next||"")+'">Continuar →</button></div></div>';
+  }).join("")+'</div>';
+  $$("[data-ruta]",root).forEach(function(b){b.onclick=function(){
+    var r=RUTAS.find(function(x){return x.id===b.getAttribute("data-ruta")});
+    if(!r)return;var n=b.getAttribute("data-next");if(n){routeCtx={id:r.id,pasos:r.pasos};openStudy(n)}
+  }});
+}
+function openStudy(id){
+  var s=MAP[id];if(!s)return;
+  cur=id;
+  uiHome.style.display="none";uiStudy.classList.add("tm-active");studyBar.classList.add("tm-active");
+  var tags=(s.tags||[]).map(function(t){return '<span class="tm-tag" data-tag="'+esc(t)+'">#'+esc(t)+'</span>'}).join(" ");
+  uiStudy.innerHTML=
+   '<div class="tm-layer ejercicio"><h2>✏️ '+esc(s.titulo)+'</h2>'+
+   '<div class="tm-audio"><button class="tm-btn tm-primary" data-a="play">▶ Escuchar en Do</button><button class="tm-btn" data-a="kb">🎹 Teclado</button><button class="tm-btn" data-a="fb">🎸 Diapasón</button></div>'+
+   '<h3>Ejercicio para mecanizar</h3><p>'+esc(s.resumen||"Practicá este concepto en Do y transportalo a las 12 tonalidades.")+'</p>'+
+   '<p style="font-size:12px;opacity:.7">Tocá lento en Do y después pasalo por el círculo de cuartas: Do · Fa · Si♭ · Mi♭ · La♭ · Re♭ · Sol♭ · Si · Mi · La · Re · Sol.</p></div>'+
+   '<div class="tm-layer explica"><h2>Explicación esencial</h2><p><b>'+esc(s.titulo)+'</b></p><p>'+esc(s.resumen||"")+'</p>'+
+   '<p style="font-size:12px;opacity:.75">'+esc(s.autor||"")+' · Nivel '+s.nivel+' · '+esc(s.modo)+' · '+esc(s.pilar)+'</p></div>'+
+   '<div class="tm-layer"><details><summary>Teoría extendida, tags y ficha completa</summary>'+
+   '<p style="font-size:12.5px">ID: <code>'+esc(s.id)+'</code> · Instrumento: '+esc((s.instrumento||[]).join(", "))+'</p>'+
+   '<pre>'+esc(JSON.stringify({titulo:s.titulo,autor:s.autor,pilar:s.pilar,nivel:s.nivel,modo:s.modo,resumen:s.resumen,tags:s.tags},null,1))+'</pre>'+
+   '<div class="tm-tags">'+tags+'</div></details></div>';
+  $$(".tm-tag",uiStudy).forEach(function(t){t.onclick=function(){searchInput.value=t.getAttribute("data-tag");filt.q=t.getAttribute("data-tag");closeStudy();render()}});
+  $$("[data-a]",uiStudy).forEach(function(b){b.onclick=function(){
+    if(b.getAttribute("data-a")==="play"){playScale();return}
+    var t=b.getAttribute("data-a")==="kb"?"teclado":"diapason";
+    var o=$$("button,a").find(function(x){return new RegExp(t,"i").test(x.textContent||"")});
+    if(o){try{o.click()}catch(e){}}else playScale();
+  }});
+  var ob=$$("[onclick]").find(function(el){return (el.getAttribute("onclick")||"").indexOf(id)>=0});
+  if(ob){try{ob.click()}catch(e){}}
+  updateBar();$("#tm-ui-scroll",root).scrollTop=0;
+}
+function updateBar(){
+  var info=$("#tm-nav-info",root);
+  if(routeCtx&&cur){var idx=routeCtx.pasos.indexOf(cur);info.textContent="Paso "+(idx+1)+" / "+routeCtx.pasos.length;$("#tm-btn-prev",root).disabled=idx<=0;$("#tm-btn-next",root).disabled=idx<0||idx>=routeCtx.pasos.length-1}
+  else{info.textContent="";$("#tm-btn-prev",root).disabled=true;$("#tm-btn-next",root).disabled=true}
+}
+function closeStudy(){
+  uiStudy.classList.remove("tm-active");studyBar.classList.remove("tm-active");uiHome.style.display="";cur=null;routeCtx=null;updateBar();
+}
+
+searchInput.oninput=function(e){filt.q=e.target.value;render()};
+$("#f-inst",root).onchange=function(e){filt.inst=e.target.value;render()};
+$("#f-pil",root).onchange=function(e){filt.pilar=e.target.value;render()};
+$("#f-niv",root).onchange=function(e){filt.nivel=e.target.value;render()};
+$("#f-mod",root).onchange=function(e){filt.modo=e.target.value;render()};
+
+$("#tm-btn-rutina",root).onclick=function(){
+  var rb=$$("button,a,[role='button']").find(function(el){return /rutina\s+de\s+hoy/i.test(el.textContent||"")&&!root.contains(el)});
+  if(rb){try{rb.click()}catch(e){};return}
+  uiHome.style.display="none";uiStudy.classList.add("tm-active");studyBar.classList.add("tm-active");routeCtx=null;cur=null;updateBar();
+  var html='<div class="tm-layer ejercicio"><h2>🔥 Rutina de hoy (sugerida)</h2><p>Un paso pendiente de cada ruta:</p></div>';
+  RUTAS.forEach(function(r){var n=r.pasos.find(function(id){return !isDone(id)});if(n&&MAP[n]){html+='<div class="tm-layer"><h3>'+esc(r.titulo)+'</h3><p>'+esc(MAP[n].titulo)+'</p><button class="tm-btn tm-primary" data-open="'+esc(n)+'">Abrir →</button></div>'}});
+  uiStudy.innerHTML=html;
+  $$("[data-open]",uiStudy).forEach(function(b){b.onclick=function(){openStudy(b.getAttribute("data-open"))}});
+};
+
+$("#tm-btn-home",root).onclick=closeStudy;
+$("#tm-btn-volver",root).onclick=closeStudy;
+$("#tm-btn-done",root).onclick=function(){
+  if(!cur)return;prog[cur]={d:1,ts:Date.now()};saveProg();render();renderRutas();
+  var b=this;b.textContent="✓ Guardado";setTimeout(function(){b.textContent="✓ Practicado hoy"},1200);
+};
+$("#tm-btn-prev",root).onclick=function(){if(!routeCtx||!cur)return;var i=routeCtx.pasos.indexOf(cur);if(i>0)openStudy(routeCtx.pasos[i-1])};
+$("#tm-btn-next",root).onclick=function(){if(!routeCtx||!cur)return;var i=routeCtx.pasos.indexOf(cur);if(i>=0&&i<routeCtx.pasos.length-1)openStudy(routeCtx.pasos[i+1])};
+
+function boot(){fillFilters();renderRutas();render();root.classList.add("tm-open");document.body.classList.add("tm-ui-active")}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",boot);else boot();
+window.TM_UI_V2={open:function(){root.classList.add("tm-open")},close:function(){root.classList.remove("tm-open")},openStudy:openStudy,map:MAP};
+})();
+</script>
+</body>
+</html>

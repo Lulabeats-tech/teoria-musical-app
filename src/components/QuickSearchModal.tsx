@@ -83,7 +83,7 @@ export function QuickSearchModal({
             type="text"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Buscar entre 251 secciones, autores o 176 conceptos…"
+            placeholder={`Buscar entre ${ALL_SECTIONS.length} secciones, autores o ${GLOSSARY_LIST.length} conceptos…`}
             className="flex-1 bg-transparent text-sm text-ink placeholder:text-muted focus:outline-none"
           />
           {query && (

@@ -14,6 +14,8 @@ export interface NavSection {
   autor: string;
   tags: string[];
   resumen: string;
+  relacionados?: string[];
+  vol?: number;
 }
 
 export interface RutaEstudio {
@@ -21,6 +23,8 @@ export interface RutaEstudio {
   titulo: string;
   descripcion: string;
   pasos: string[];
+  niveles: Nivel[];
+  enfoque: string;
 }
 
 export const PILAR_ORDER: Pilar[] = ["biblioteca", "tecnica", "acompanamiento", "improvisacion", "rearmonizacion", "arreglo"];
@@ -316,10 +320,52 @@ export const APP_NAV_MAP: Record<string, NavSection> = {
 export const ORDERED_SECTION_IDS: string[] = Object.keys(APP_NAV_MAP);
 
 export const RUTAS_ESTUDIO: RutaEstudio[] = [
-  { id: "piano_comping_voicings", titulo: "Piano: Comping y Voicings", descripcion: "De las disposiciones básicas a voicings cuartales y block chords.", pasos: ["pvc","mnu","ten","cmp","d2","bpp"] },
-  { id: "tango_ritmo_armonia", titulo: "Tango: Ritmo y Armonía", descripcion: "Lenguaje rítmico, acompañamiento pianístico, guitarra y fraseo tanguero.", pasos: ["tgo","ritmtg","armtg","frastg","ritmgt","bajoacgt"] },
-  { id: "improv_notas_guia_bebop", titulo: "Improvisación: De notas guía a Bebop", descripcion: "Construcción de líneas desde notas reales hasta lenguaje bebop.", pasos: ["mel","outl","odev","iiv","bgst","bgsos"] },
-  { id: "armonia_moderna_rearmonizacion", titulo: "Armonía Moderna y Rearmonización", descripcion: "Análisis funcional, intercambio modal, sustituciones y estructuras superiores.", pasos: ["func","im","sus","piv","ust","ec"] },
-  { id: "guitarra_diapason_acordes", titulo: "Guitarra: Diapasón y Acordes", descripcion: "Visualización del mástil, tríadas, drop voicings y estilo Barry Harris.", pasos: ["diapason","gts","gtarea","gtdrp","gtdom","gtbhd"] },
-  { id: "arreglo_y_orquestacion", titulo: "Arreglo y Orquestación", descripcion: "Planificación formal, balance sonoro, enlaces y armonización de melodías.", pasos: ["arrp","orq","nge","balan","armmeld","lndapr"] }
+  {
+    id: "ruta_bergonzi_completa",
+    titulo: "Serie Bergonzi Completa (Vol. 1 al 7)",
+    descripcion: "Recorrido integral por los 7 volúmenes de Inside Improvisation: estructuras melódicas, pentatónicas, jazz line/bebop, ritmos melódicos, diseños interválicos, lenguaje del jazz y hexatónicas.",
+    niveles: [1, 2, 3],
+    enfoque: "Improvisación · 7 volúmenes en orden",
+    pasos: [] // Se completa dinámicamente con los 111 capítulos en orden (Vol. 1 al 7) desde data.ts
+  },
+  {
+    id: "ruta_piano_comping_voicings",
+    titulo: "Piano: Comping y Voicings",
+    descripcion: "Progresión completa desde la disposición básica en el teclado hasta tensiones A/B, drop 2, voicings cuartales, block chords y estructuras superiores.",
+    niveles: [1, 2, 3],
+    enfoque: "Piano · Acompañamiento",
+    pasos: ["pvc", "mnu", "tecpia", "cmp", "izq", "ten", "fas", "fvo", "d2", "cua", "cuainv", "bpp", "mehshe", "ust"]
+  },
+  {
+    id: "ruta_tango_ritmo_armonia",
+    titulo: "Tango: Ritmo y Armonía",
+    descripcion: "Lenguaje rítmico del 3-3-2, marcatos y síncopas, recursos de piano, bordoneos en guitarra, armonía típica y fraseo tanguero.",
+    niveles: [1, 2, 3],
+    enfoque: "Tango · Ritmo y estilo",
+    pasos: ["ras", "ritmtg", "tgo", "tan", "armtg", "ritmgt", "bordgt", "frastg", "vioeftg", "batertg", "bajoacgt"]
+  },
+  {
+    id: "ruta_improvisacion_guias_bebop",
+    titulo: "Improvisación: Notas Guía a Bebop",
+    descripcion: "De las notas reales y pentatónicas hasta aproximaciones, notas meta, escala bebop y recursos avanzados de fraseo.",
+    niveles: [1, 2, 3],
+    enfoque: "Improvisación · Lenguaje",
+    pasos: ["mel", "aje", "pen", "pentmenor", "pregresp", "apx", "gnm", "galfm", "bbp", "bh", "bgst", "bgcbl", "bgsos", "hextri"]
+  },
+  {
+    id: "ruta_rearmonizacion_armonia_moderna",
+    titulo: "Rearmonización y Armonía Moderna",
+    descripcion: "Análisis funcional, cadencias y movimiento de fundamentales hacia intercambio modal, sustituciones, nota pivote y simetría radial.",
+    niveles: [1, 2, 3],
+    enfoque: "Armonía · Rearmonización",
+    pasos: ["func", "cad", "fun", "menorpor", "crk", "realirreal", "circroto", "im", "sus", "piv", "sla", "ust", "ec", "modarbol"]
+  },
+  {
+    id: "ruta_guitarra_arreglo_orquestacion",
+    titulo: "Guitarra, Arreglo y Orquestación",
+    descripcion: "Del mapa del diapasón y familias orquestales hasta drop voicings, planificación formal, balance, armonización de melodías y contrapunto.",
+    niveles: [1, 2, 3],
+    enfoque: "Guitarra y Arreglo",
+    pasos: ["diapason", "gts", "orq", "tecgui", "gtarea", "gtdrp", "gtdom", "arrp", "nge", "balan", "armmeld", "gtbhd", "gtcpt", "lndapr"]
+  }
 ];

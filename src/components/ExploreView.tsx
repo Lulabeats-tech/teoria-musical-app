@@ -194,7 +194,7 @@ export function ExploreView({
             Explorar biblioteca
           </h1>
           <p className="mt-2 text-sm md:text-[15px] text-muted">
-            Las 251 secciones clasificadas, filtrables y ordenables por pilar, instrumento, nivel, modo, estilo o autor.
+            Las {ALL_SECTIONS.length} secciones clasificadas (incluyendo los 7 volúmenes de Bergonzi), filtrables y ordenables por pilar, instrumento, nivel, modo, estilo o autor.
           </p>
         </div>
         <p className="text-sm text-muted tabular-nums whitespace-nowrap shrink-0">
@@ -395,7 +395,7 @@ export function ExploreView({
             onClick={() => onChangeFilters(DEFAULT_FILTERS)}
             className="mt-5 px-4 py-2 text-xs font-semibold text-white bg-accent hover:bg-accent-hover rounded-lg cursor-pointer"
           >
-            Mostrar las 251 secciones
+            Mostrar las {ALL_SECTIONS.length} secciones
           </button>
         </div>
       ) : (
@@ -453,6 +453,12 @@ export function ExploreView({
                           <span>{instText}</span>
                           <span aria-hidden="true">·</span>
                           <span>{sec.autor}</span>
+                          {sec.vol && (
+                            <>
+                              <span aria-hidden="true">·</span>
+                              <span className="text-accent font-medium">Vol. {sec.vol}</span>
+                            </>
+                          )}
                           <span aria-hidden="true">·</span>
                           <span className="font-mono text-[11px]">{sec.id}</span>
                         </p>
