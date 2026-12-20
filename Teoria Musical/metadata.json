@@ -1,0 +1,6 @@
+{
+  "name": "Teoría Musical",
+  "description": "Biblioteca organizada de teoría musical, armonía, improvisación, acompañamiento, arreglo y entrenamiento auditivo con 251 secciones, 176 conceptos y 6 rutas guiadas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
