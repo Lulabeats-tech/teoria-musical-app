@@ -1,4 +1,5 @@
 // Local storage helpers for study progress, personal notes, routines, spaced repetition, key mastery, custom cells, and JSON backup
+import { resolveLegacyId } from "../catalog/masterCatalog";
 
 export interface EarItemStat {
   ok: number;
@@ -830,4 +831,45 @@ export function triggerDownloadJSON(filename: string, content: string): void {
   a.download = filename;
   a.click();
   URL.revokeObjectURL(url);
+}
+
+export function migrateProgressIdsWithCatalog(progress: StudyProgress): StudyProgress {
+  try {
+    const migratedCompleted = Array.from(new Set(progress.completed.map((id) => resolveLegacyId(id))));
+    const migratedBookmarked = Array.from(new Set(progress.bookmarked.map((id) => resolveLegacyId(id))));
+    const migratedLast = progress.lastSectionId ? resolveLegacyId(progress.lastSectionId) : null;
+
+    const migratedConceptMastery: Record<string, any> = {};
+    for (const [k, v] of Object.entries(progress.conceptMastery || {})) {
+      migratedConceptMastery[resolveLegacyId(k)] = v;
+    }
+
+    const migratedCardStatus: Record<string, any> = {};
+    for (const [k, v] of Object.entries(progress.cardStatus || {})) {
+      migratedCardStatus[resolveLegacyId(k)] = v;
+    }
+
+    const migratedKeyMastery: Record<string, number[]> = {};
+    for (const [k, v] of Object.entries(progress.keyMastery || {})) {
+      migratedKeyMastery[resolveLegacyId(k)] = v;
+    }
+
+    const routineState = { ...progress.routineState };
+    if (routineState.completedTodayIds) {
+      routineState.completedTodayIds = Array.from(new Set(routineState.completedTodayIds.map((id) => resolveLegacyId(id))));
+    }
+
+    return {
+      ...progress,
+      completed: migratedCompleted,
+      bookmarked: migratedBookmarked,
+      lastSectionId: migratedLast,
+      conceptMastery: migratedConceptMastery,
+      cardStatus: migratedCardStatus,
+      keyMastery: migratedKeyMastery,
+      routineState
+    };
+  } catch {
+    return progress;
+  }
 }

@@ -1,8 +1,3 @@
-// src/components/BookCombinerPanel.tsx
-// Combinador y Análisis Cruzado de Libros ("Libros que se complementan"):
-// Sugerencias por afinidad e influencias, vista comparativa paralela lado a lado
-// y notas de traducción entre autores guardadas en storage.ts.
-
 import { useEffect, useMemo, useState } from "react";
 import {
   ArrowLeftRight,
@@ -11,7 +6,8 @@ import {
   Layers,
   Play,
   StickyNote,
-  X
+  X,
+  Sparkles
 } from "lucide-react";
 import { BOOK_BY_ID, BOOK_CATALOG, getSectionSourceMeta, type BookWork } from "../lib/bookCatalog";
 import { findComplementaryBooks } from "../lib/authorCatalog";
@@ -110,6 +106,27 @@ export function BookCombinerPanel({
     [primaryBook.id]
   );
 
+  // Concept alignment analysis between primaryBook and rightBook
+  const conceptAlignment = useMemo(() => {
+    if (!rightBook) return { shared: [], leftOnly: [], rightOnly: [] };
+    const leftTags = new Set(primaryBook.chapters.flatMap((ch) => ch.tags || []));
+    const rightTags = new Set(rightBook.chapters.flatMap((ch) => ch.tags || []));
+
+    const shared: string[] = [];
+    const leftOnly: string[] = [];
+    const rightOnly: string[] = [];
+
+    for (const t of leftTags) {
+      if (rightTags.has(t)) shared.push(t);
+      else leftOnly.push(t);
+    }
+    for (const t of rightTags) {
+      if (!leftTags.has(t)) rightOnly.push(t);
+    }
+
+    return { shared, leftOnly, rightOnly };
+  }, [primaryBook, rightBook]);
+
   const selectSuggestion = (bookId: string, suggestedSecId?: string) => {
     setRightBookId(bookId);
     const bk = BOOK_BY_ID[bookId];
@@ -126,13 +143,13 @@ export function BookCombinerPanel({
         <div>
           <p className="font-mono text-[11px] font-medium text-accent inline-flex items-center gap-1.5">
             <Layers className="w-3.5 h-3.5" aria-hidden="true" />
-            <span>Combinar / Analizar con otros libros</span>
+            <span>Combinar / Analizar con otros libros (Alineación Semántica)</span>
           </p>
           <h3 className="mt-1 font-display text-lg md:text-xl font-semibold text-ink">
-            Libros que se complementan con {primaryBook.title}
+            Tratados en diálogo con {primaryBook.title}
           </h3>
           <p className="text-xs text-muted mt-0.5">
-            Compará en paralelo cómo abordan este principio otros maestros y guardá notas de traducción entre autores.
+            Alineación automática por conceptos compartidos, diferencias y notas de traducción entre autores.
           </p>
         </div>
 
@@ -146,107 +163,84 @@ export function BookCombinerPanel({
           }`}
         >
           <ArrowLeftRight className="w-3.5 h-3.5" aria-hidden="true" />
-          <span>{showCompare ? "Ocultar comparador paralelo" : "Abrir comparador paralelo"}</span>
+          <span>{showCompare ? "Ocultar comparador" : "Abrir comparador y alineación"}</span>
         </button>
       </div>
 
       {/* Affinity & Influence Suggestions */}
-      {suggestions.length === 0 ? (
-        <p className="text-xs text-muted">
-          No hay coincidencias directas automáticas; usá el selector del comparador para cruzar con cualquier libro del catálogo.
-        </p>
-      ) : (
-        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3">
-          {suggestions.slice(0, 6).map((match) => {
-            const isSelected = match.book.id === rightBookId && showCompare;
-            const pairKey = getCrossBookNoteKey(primaryBook.id, match.book.id);
-            const hasSavedNote = Boolean(crossBookNotes[pairKey]?.note?.trim());
-            return (
-              <div
-                key={match.book.id}
-                className={`p-3.5 rounded-lg border flex flex-col justify-between gap-2.5 transition-colors ${
-                  isSelected
-                    ? "bg-accent-soft/55 border-accent/40"
-                    : "bg-canvas border-line hover:border-ink/25"
-                }`}
-              >
-                <div className="space-y-1">
-                  <p className="text-[11px] font-medium text-accent truncate">
-                    {match.relationshipLabel}
-                  </p>
-                  <h4 className="text-xs font-semibold text-ink leading-snug line-clamp-2">
-                    {match.book.title}
-                  </h4>
-                  <p className="text-[11px] text-muted truncate">
-                    {match.book.author} · {match.book.chapters.length} caps.
-                    {hasSavedNote ? " · Nota guardada" : ""}
-                  </p>
-                  <p className="text-[11px] text-muted/90 leading-relaxed line-clamp-2">
-                    {match.sharedConcepts.length > 0
-                      ? `Comparte: ${match.sharedConcepts.join(", ")}`
-                      : match.rationale}
-                  </p>
-                </div>
-
-                <div className="flex items-center justify-between gap-2 pt-2 border-t border-line/70">
-                  <button
-                    type="button"
-                    onClick={() => selectSuggestion(match.book.id, match.suggestedChapter?.secId)}
-                    className="inline-flex items-center gap-1 text-[11px] font-semibold text-accent hover:underline cursor-pointer"
-                  >
-                    <ArrowLeftRight className="w-3 h-3" aria-hidden="true" />
-                    <span>Comparar lado a lado</span>
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => onOpenBook(match.book.id, match.suggestedChapter?.secId)}
-                    className="text-[11px] font-medium text-muted hover:text-ink cursor-pointer"
-                  >
-                    Modo Libro →
-                  </button>
-                </div>
+      <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3">
+        {suggestions.slice(0, 6).map((match) => {
+          const isSelected = match.book.id === rightBookId && showCompare;
+          const pairKey = getCrossBookNoteKey(primaryBook.id, match.book.id);
+          const hasSavedNote = Boolean(crossBookNotes[pairKey]?.note?.trim());
+          return (
+            <div
+              key={match.book.id}
+              className={`p-3.5 rounded-lg border flex flex-col justify-between gap-2.5 transition-colors ${
+                isSelected
+                  ? "bg-accent-soft/55 border-accent/40"
+                  : "bg-canvas border-line hover:border-ink/25"
+              }`}
+            >
+              <div className="space-y-1">
+                <p className="text-[11px] font-medium text-accent truncate">
+                  {match.relationshipLabel}
+                </p>
+                <h4 className="text-xs font-semibold text-ink leading-snug line-clamp-2">
+                  {match.book.title}
+                </h4>
+                <p className="text-[11px] text-muted truncate">
+                  {match.book.author} · {match.book.chapters.length} caps.
+                  {hasSavedNote ? " · Nota guardada" : ""}
+                </p>
+                <p className="text-[11px] text-muted/90 leading-relaxed line-clamp-2">
+                  {match.sharedConcepts.length > 0
+                    ? `Conceptos comunes: ${match.sharedConcepts.join(", ")}`
+                    : match.rationale}
+                </p>
               </div>
-            );
-          })}
-        </div>
-      )}
 
-      {/* Parallel Split Comparison + Cross-Book Translation Notes */}
+              <div className="flex items-center justify-between gap-2 pt-2 border-t border-line/70">
+                <button
+                  type="button"
+                  onClick={() => selectSuggestion(match.book.id, match.suggestedChapter?.secId)}
+                  className="inline-flex items-center gap-1 text-[11px] font-semibold text-accent hover:underline cursor-pointer"
+                >
+                  <ArrowLeftRight className="w-3 h-3" aria-hidden="true" />
+                  <span>Alinear y comparar</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => onOpenBook(match.book.id, match.suggestedChapter?.secId)}
+                  className="text-[11px] font-medium text-muted hover:text-ink cursor-pointer"
+                >
+                  Modo Libro →
+                </button>
+              </div>
+            </div>
+          );
+        })}
+      </div>
+
+      {/* Parallel Split Comparison + Concept Alignment Matrix */}
       {showCompare && rightBook && (
         <div className="pt-4 border-t border-line space-y-5">
-          {/* Cross-book selector bar */}
-          <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 bg-canvas border border-line rounded-lg p-3.5">
-            <div className="text-xs text-muted">
-              <strong className="text-ink">Cruce activo:</strong> {primaryBook.title}{" "}
-              <span aria-hidden="true">↔</span> {rightBook.title}
-              {activeSuggestion && (
-                <span className="block text-[11px] text-accent mt-0.5">
-                  {activeSuggestion.rationale}
-                </span>
-              )}
+          {/* Concept Alignment Summary Bar */}
+          <div className="p-4 bg-canvas border border-line rounded-xl space-y-2">
+            <div className="flex items-center gap-2 text-xs font-semibold text-ink">
+              <Sparkles className="w-4 h-4 text-accent" />
+              <span>Alineación Semántica por Conceptos ({primaryBook.title} vs {rightBook.title})</span>
             </div>
-            <div className="flex items-center gap-2 shrink-0">
-              <label htmlFor="compare-right-book" className="text-[11px] font-medium text-muted whitespace-nowrap">
-                Segundo libro:
-              </label>
-              <select
-                id="compare-right-book"
-                value={rightBookId}
-                onChange={(e) => {
-                  const nextId = e.target.value;
-                  setRightBookId(nextId);
-                  const nb = BOOK_BY_ID[nextId];
-                  const matchSug = suggestions.find((s) => s.book.id === nextId);
-                  setRightSecId(matchSug?.suggestedChapter?.secId ?? nb?.chapters[0]?.secId ?? "");
-                }}
-                className="max-w-[260px] px-2.5 py-1.5 text-xs bg-surface border border-line rounded-md text-ink"
-              >
-                {otherBooksWithChapters.map((bk) => (
-                  <option key={bk.id} value={bk.id}>
-                    {bk.title} ({bk.author})
-                  </option>
-                ))}
-              </select>
+            <div className="flex flex-wrap gap-2 text-xs">
+              <span className="px-2.5 py-1 bg-emerald-50 text-emerald-800 border border-emerald-200 rounded-md font-medium">
+                Comunes ({conceptAlignment.shared.length}): {conceptAlignment.shared.slice(0, 4).join(", ") || "—"}
+              </span>
+              <span className="px-2.5 py-1 bg-blue-50 text-blue-800 border border-blue-200 rounded-md font-medium">
+                Exclusivos {primaryBook.author} ({conceptAlignment.leftOnly.length})
+              </span>
+              <span className="px-2.5 py-1 bg-purple-50 text-purple-800 border border-purple-200 rounded-md font-medium">
+                Exclusivos {rightBook.author} ({conceptAlignment.rightOnly.length})
+              </span>
             </div>
           </div>
 
@@ -294,9 +288,7 @@ export function BookCombinerPanel({
                     ))}
                   </div>
                 ) : (
-                  <p className="text-xs text-muted italic">
-                    Obra de referencia general sin capítulos divididos.
-                  </p>
+                  <p className="text-xs text-muted italic">Obra general sin capítulos.</p>
                 )}
               </div>
 
@@ -374,9 +366,7 @@ export function BookCombinerPanel({
                     ))}
                   </div>
                 ) : (
-                  <p className="text-xs text-muted italic">
-                    Obra de referencia general sin capítulos divididos.
-                  </p>
+                  <p className="text-xs text-muted italic">Obra general sin capítulos.</p>
                 )}
               </div>
 
@@ -441,14 +431,14 @@ export function BookCombinerPanel({
                 )
               }
               rows={3}
-              placeholder={`Anotá cómo traducir un concepto entre ${primaryBook.author} y ${rightBook.author} (ej. cómo un voicing A/B de Levine equivale a un Drop 2 de Ted Greene)...`}
+              placeholder={`Anotá cómo traducir un concepto entre ${primaryBook.author} y ${rightBook.author}...`}
               className="w-full px-3 py-2 text-xs leading-relaxed text-ink bg-surface border border-line rounded-lg placeholder:text-muted focus:outline-none focus:border-accent resize-y"
             />
           </div>
         </div>
       )}
 
-      {/* Concept Popover inside comparer */}
+      {/* Concept Popover */}
       {popoverConcept && (
         <div
           role="dialog"

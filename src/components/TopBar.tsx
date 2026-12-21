@@ -1,4 +1,4 @@
-import { Menu, PanelLeftClose, PanelLeftOpen, Search } from "lucide-react";
+import { Menu, PanelLeftClose, PanelLeftOpen, Search, ShieldAlert } from "lucide-react";
 import { NOTE_NAMES } from "../lib/audio";
 import {
   INSTRUMENT_PROFILE_OPTIONS,
@@ -26,6 +26,7 @@ interface TopBarProps {
   onToggleSidebar: () => void;
   onNavigateHome: () => void;
   onOpenSearch: () => void;
+  onOpenQA?: () => void;
 }
 
 const TAB_TITLES: Record<AppTab, string> = {
@@ -49,6 +50,7 @@ export function TopBar({
   onToggleSidebar,
   onNavigateHome,
   onOpenSearch,
+  onOpenQA,
 }: TopBarProps) {
   const {
     instrumentProfile,
@@ -137,6 +139,18 @@ export function TopBar({
               </option>
             ))}
           </select>
+
+          {onOpenQA && (
+            <button
+              type="button"
+              onClick={onOpenQA}
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-ink bg-subtle hover:bg-line border border-line rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+              title="Abrir panel de auditoría y calidad del catálogo"
+            >
+              <ShieldAlert className="w-3.5 h-3.5 text-accent" aria-hidden="true" />
+              <span className="hidden sm:inline">QA Catálogo</span>
+            </button>
+          )}
 
           <button
             type="button"

@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { Search, X, ArrowRight } from "lucide-react";
-import { NIVEL_LABELS, PILAR_LABELS } from "../data/navMap";
-import { ALL_SECTIONS, GLOSSARY_LIST } from "../lib/data";
+import { Search, X, ArrowRight, BookOpen, User, Sparkles, Layers, FileText } from "lucide-react";
+import { getAllSearchIndexItems } from "../catalog/projections/searchIndex";
+import { SearchIndexItem, NodeType } from "../catalog/schema";
 
 interface QuickSearchModalProps {
   open: boolean;
@@ -11,11 +11,23 @@ interface QuickSearchModalProps {
 }
 
 function norm(s: string): string {
-  return s
+  return (s || "")
     .toLowerCase()
     .normalize("NFD")
     .replace(/\p{Diacritic}/gu, "");
 }
+
+type FilterChip = "todos" | "concept" | "section" | "author" | "work" | "standard" | "material";
+
+const CHIPS: Array<{ id: FilterChip; label: string }> = [
+  { id: "todos", label: "Todos" },
+  { id: "concept", label: "Conceptos" },
+  { id: "section", label: "Secciones" },
+  { id: "author", label: "Autores" },
+  { id: "work", label: "Libros" },
+  { id: "standard", label: "Estándares" },
+  { id: "material", label: "Materiales" }
+];
 
 export function QuickSearchModal({
   open,
@@ -24,6 +36,7 @@ export function QuickSearchModal({
   onOpenConcept
 }: QuickSearchModalProps) {
   const [query, setQuery] = useState("");
+  const [activeChip, setActiveChip] = useState<FilterChip>("todos");
   const inputRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
@@ -31,6 +44,7 @@ export function QuickSearchModal({
       setTimeout(() => inputRef.current?.focus(), 40);
     } else {
       setQuery("");
+      setActiveChip("todos");
     }
   }, [open]);
 
@@ -43,47 +57,73 @@ export function QuickSearchModal({
     return () => window.removeEventListener("keydown", onKey);
   }, [open, onClose]);
 
-  const { sectionHits, conceptHits } = useMemo(() => {
+  const allItems = useMemo(() => getAllSearchIndexItems(), []);
+
+  const filteredItems = useMemo(() => {
     const q = norm(query.trim());
-    if (!q) {
-      return {
-        sectionHits: ALL_SECTIONS.slice(0, 8),
-        conceptHits: GLOSSARY_LIST.slice(0, 6)
-      };
-    }
-    const sHits = ALL_SECTIONS.filter((s) =>
-      norm(`${s.titulo} ${s.id} ${s.autor} ${s.resumen} ${s.tags.join(" ")}`).includes(q)
-    ).slice(0, 12);
-
-    const cHits = GLOSSARY_LIST.filter((g) =>
-      norm(`${g.id} ${g.def}`).includes(q)
-    ).slice(0, 6);
-
-    return { sectionHits: sHits, conceptHits: cHits };
-  }, [query]);
+    return allItems.filter((item) => {
+      if (activeChip !== "todos" && item.nodeType !== activeChip) {
+        return false;
+      }
+      if (!q) return true;
+      return item.normalizedText.includes(q) || norm(item.title).includes(q);
+    }).slice(0, 30);
+  }, [allItems, query, activeChip]);
 
   if (!open) return null;
 
+  const handleSelectItem = (item: SearchIndexItem) => {
+    if (item.sectionId || item.nodeType === "section") {
+      onOpenSection(item.sectionId || item.id);
+    } else if (item.conceptId || item.nodeType === "concept" || item.nodeType === "glossaryTerm") {
+      onOpenConcept(item.conceptId || item.id);
+    } else if (item.sectionId) {
+      onOpenSection(item.sectionId);
+    } else {
+      onOpenConcept(item.id);
+    }
+    onClose();
+  };
+
+  const getNodeIcon = (type: NodeType) => {
+    switch (type) {
+      case "concept":
+      case "glossaryTerm":
+        return <Sparkles className="w-4 h-4 text-accent shrink-0" />;
+      case "author":
+        return <User className="w-4 h-4 text-emerald-500 shrink-0" />;
+      case "work":
+      case "series":
+      case "volume":
+      case "chapter":
+        return <BookOpen className="w-4 h-4 text-blue-500 shrink-0" />;
+      case "standard":
+        return <Layers className="w-4 h-4 text-purple-500 shrink-0" />;
+      default:
+        return <FileText className="w-4 h-4 text-amber-500 shrink-0" />;
+    }
+  };
+
   return (
     <div
-      className="fixed inset-0 z-50 flex items-start justify-center pt-[10vh] px-4 bg-ink/40 backdrop-blur-[2px]"
+      className="fixed inset-0 z-50 flex items-start justify-center pt-[8vh] px-4 bg-ink/50 backdrop-blur-[3px]"
       onClick={onClose}
       role="dialog"
       aria-modal="true"
-      aria-label="Buscador rápido de secciones y conceptos"
+      aria-label="Buscador inteligente unificado"
     >
       <div
-        className="w-full max-w-2xl bg-surface border border-line rounded-xl overflow-hidden shadow-xl"
+        className="w-full max-w-2xl bg-surface border border-line rounded-xl overflow-hidden shadow-2xl flex flex-col max-h-[82vh]"
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="flex items-center gap-3 px-4 py-3.5 border-b border-line">
+        <div className="flex items-center gap-3 px-4 py-3.5 border-b border-line bg-subtle/40">
           <Search className="w-4 h-4 text-muted shrink-0" aria-hidden="true" />
           <input
             ref={inputRef}
             type="text"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder={`Buscar entre ${ALL_SECTIONS.length} secciones, autores o ${GLOSSARY_LIST.length} conceptos…`}
+            placeholder={`Buscar en ${allItems.length} elementos del catálogo unificado…`}
             className="flex-1 bg-transparent text-sm text-ink placeholder:text-muted focus:outline-none"
           />
           {query && (
@@ -105,69 +145,63 @@ export function QuickSearchModal({
           </button>
         </div>
 
-        <div className="max-h-[62vh] overflow-y-auto divide-y divide-line">
-          <div className="p-3">
-            <p className="px-2 py-1 text-xs font-medium text-muted">
-              {query.trim() ? `Secciones (${sectionHits.length})` : "Secciones sugeridas"}
-            </p>
-            {sectionHits.length === 0 ? (
-              <p className="px-2 py-4 text-sm text-muted">
-                No se encontraron secciones con ese término.
-              </p>
-            ) : (
-              <ul className="mt-1 space-y-0.5">
-                {sectionHits.map((s) => (
-                  <li key={s.id}>
-                    <button
-                      type="button"
-                      onClick={() => {
-                        onOpenSection(s.id);
-                        onClose();
-                      }}
-                      className="w-full px-3 py-2.5 rounded-lg text-left hover:bg-subtle flex items-center justify-between gap-4 cursor-pointer transition-colors"
-                    >
+        {/* Filter Chips */}
+        <div className="flex items-center gap-1.5 px-4 py-2 border-b border-line overflow-x-auto bg-surface">
+          {CHIPS.map((chip) => (
+            <button
+              key={chip.id}
+              type="button"
+              onClick={() => setActiveChip(chip.id)}
+              className={`px-3 py-1 rounded-full text-xs font-medium cursor-pointer transition-colors whitespace-nowrap ${
+                activeChip === chip.id
+                  ? "bg-accent text-white shadow-xs"
+                  : "bg-subtle text-muted hover:text-ink hover:bg-subtle/80"
+              }`}
+            >
+              {chip.label}
+            </button>
+          ))}
+        </div>
+
+        <div className="flex-1 overflow-y-auto p-3 divide-y divide-line">
+          {filteredItems.length === 0 ? (
+            <div className="py-12 text-center text-sm text-muted">
+              No se encontraron elementos que coincidan con la búsqueda.
+            </div>
+          ) : (
+            <ul className="space-y-1">
+              {filteredItems.map((item) => (
+                <li key={`${item.nodeType}-${item.id}`}>
+                  <button
+                    type="button"
+                    onClick={() => handleSelectItem(item)}
+                    className="w-full px-3 py-2.5 rounded-lg text-left hover:bg-subtle flex items-center justify-between gap-4 cursor-pointer transition-colors group"
+                  >
+                    <div className="flex items-start gap-3 min-w-0">
+                      <div className="mt-0.5 p-1.5 rounded-md bg-surface border border-line group-hover:border-accent/40 transition-colors">
+                        {getNodeIcon(item.nodeType)}
+                      </div>
                       <div className="min-w-0">
-                        <p className="text-sm font-medium text-ink truncate">{s.titulo}</p>
+                        <p className="text-sm font-medium text-ink truncate group-hover:text-accent transition-colors">
+                          {item.title}
+                        </p>
                         <p className="text-xs text-muted truncate mt-0.5">
-                          {PILAR_LABELS[s.pilar].label} · {NIVEL_LABELS[s.nivel]} · {s.autor}
+                          {item.subtitle}
+                        </p>
+                        <p className="text-[10px] text-accent/80 font-mono mt-1">
+                          {item.breadcrumbs.join(" › ")}
                         </p>
                       </div>
-                      <ArrowRight className="w-3.5 h-3.5 text-muted shrink-0" aria-hidden="true" />
-                    </button>
-                  </li>
-                ))}
-              </ul>
-            )}
-          </div>
-
-          <div className="p-3">
-            <p className="px-2 py-1 text-xs font-medium text-muted">
-              {query.trim() ? `Conceptos del glosario (${conceptHits.length})` : "Conceptos frecuentes"}
-            </p>
-            {conceptHits.length === 0 ? (
-              <p className="px-2 py-3 text-sm text-muted">
-                Sin coincidencias en el glosario.
-              </p>
-            ) : (
-              <ul className="mt-1 space-y-0.5">
-                {conceptHits.map((c) => (
-                  <li key={c.id}>
-                    <button
-                      type="button"
-                      onClick={() => {
-                        onOpenConcept(c.id);
-                        onClose();
-                      }}
-                      className="w-full px-3 py-2 rounded-lg text-left hover:bg-subtle cursor-pointer transition-colors"
-                    >
-                      <p className="text-sm font-medium text-accent">{c.id}</p>
-                      <p className="text-xs text-muted truncate mt-0.5">{c.def}</p>
-                    </button>
-                  </li>
-                ))}
-              </ul>
-            )}
-          </div>
+                    </div>
+                    <div className="flex items-center gap-1 text-xs font-medium text-muted group-hover:text-accent shrink-0">
+                      <span>Abrir</span>
+                      <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+                    </div>
+                  </button>
+                </li>
+              ))}
+            </ul>
+          )}
         </div>
       </div>
     </div>

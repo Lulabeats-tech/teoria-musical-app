@@ -29,6 +29,7 @@ import {
   type ConnectionsTarget,
 } from "./components/ConnectionsDrawer";
 import { CreateExerciseModal } from "./components/CreateExerciseModal";
+import { CatalogQualityPanel } from "./components/CatalogQualityPanel";
 import type { RutaEstudio } from "./data/navMap";
 import type { SkillNodeDef } from "./data/skillTreeData";
 import {
@@ -70,6 +71,7 @@ function AppContent() {
   }>({ group: "rearm", tool: "rearm", nonce: 0 });
 
   const [searchOpen, setSearchOpen] = useState(false);
+  const [qaModalOpen, setQaModalOpen] = useState(false);
   const [sidebarOpen, setSidebarOpen] = useState<boolean>(() =>
     typeof window !== "undefined" ? window.innerWidth >= 1024 : true
   );
@@ -537,6 +539,7 @@ function AppContent() {
         onToggleSidebar={() => setSidebarOpen((v) => !v)}
         onNavigateHome={() => navigateTab("ruta")}
         onOpenSearch={() => setSearchOpen(true)}
+        onOpenQA={() => setQaModalOpen(true)}
       />
 
       <div className="flex-1 flex min-w-0">
@@ -746,6 +749,14 @@ function AppContent() {
         onSave={saveCustomExercise}
         onImportExercises={importCustomExercises}
       />
+
+      {qaModalOpen && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/50 backdrop-blur-xs animate-in fade-in duration-200">
+          <div className="w-full max-w-4xl max-h-[90vh] overflow-y-auto bg-surface rounded-xl shadow-2xl border border-line">
+            <CatalogQualityPanel onClose={() => setQaModalOpen(false)} />
+          </div>
+        </div>
+      )}
     </div>
   );
 }
