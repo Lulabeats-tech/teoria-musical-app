@@ -30,19 +30,29 @@ export function CatalogDetailDrawer({
   const breadcrumbs = getBreadcrumbsForNode(node.id);
 
   const handleLaunchClick = () => {
-    const spec: PracticeLaunchSpec = {
+    const nodeLaunch = node.type === "section" ? node.launchSpec : undefined;
+    const spec: PracticeLaunchSpec = nodeLaunch ?? {
       conceptId: node.type === "concept" ? node.id : undefined,
       sourceNodeId: node.id,
       reason: `Práctica lanzada desde ficha canónica: ${node.labels?.[0]?.text || node.id}`
     };
 
+    const targetTab =
+      spec.mode === "ritmo"
+        ? "ritmo"
+        : spec.toolId === "backing"
+        ? "progresiones"
+        : selectedInst === "guitar" || selectedInst === "bass"
+        ? "diapason"
+        : "piano";
+
     if (selectedInst && selectedKey !== undefined) {
       const config: PracticeConfig = {
-        tab: selectedInst === "guitar" || selectedInst === "bass" ? "diapason" : "piano",
+        tab: targetTab,
         focusInstrument: selectedInst,
         rootPc: selectedKey,
         sourceTitle: node.labels?.[0]?.text || node.id,
-        practiceGuide: "Práctica guiada desde el catálogo unificado"
+        practiceGuide: spec.reason || "Práctica guiada desde el catálogo unificado"
       };
       onStartPracticeWithSpec(spec, config);
       onClose();
@@ -54,12 +64,20 @@ export function CatalogDetailDrawer({
 
   const confirmMiniSelector = () => {
     if (!pendingSpec) return;
+    const targetTab =
+      pendingSpec.mode === "ritmo"
+        ? "ritmo"
+        : pendingSpec.toolId === "backing"
+        ? "progresiones"
+        : selectedInst === "guitar" || selectedInst === "bass"
+        ? "diapason"
+        : "piano";
     const config: PracticeConfig = {
-      tab: selectedInst === "guitar" || selectedInst === "bass" ? "diapason" : "piano",
+      tab: targetTab,
       focusInstrument: selectedInst,
       rootPc: selectedKey,
       sourceTitle: node.labels?.[0]?.text || node.id,
-      practiceGuide: "Práctica guiada con selector contextual"
+      practiceGuide: pendingSpec.reason || "Práctica guiada con selector contextual"
     };
     onStartPracticeWithSpec(pendingSpec, config);
     setShowMiniSelector(false);

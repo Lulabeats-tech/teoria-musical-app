@@ -427,6 +427,70 @@ export const ROUTINE_MATERIALS: RoutineMaterial[] = [
     sectionId: "bgsin",
     practiceBase: { tab: "celulas", cellId: "b1_1235", melodicApproach: "lefkowitz", melodicTransposition: "Bb", focusInstrument: "melodic" }
   },
+  {
+    id: "ritmo_percusion_corporal_fase_a",
+    track: "lineas",
+    titulo: "Percusión corporal, señas y pulso interno",
+    categoria: "Ritmo & Cuerpo",
+    descripcion: "Pulso, contratiempo, disociación corporal (Ritmática, BAPNE, Filz, López) y señas dinámicas (Vázquez).",
+    defaultActive: false,
+    levels: [
+      { level: 1, label: "Pulso en pies + ataques en 2/4 (Ritmática)", criterion: "Sin perder el 1 al apagar el clic", bpm: 72, practiceOverride: { tab: "ritmo", timeSig: 4 } },
+      { level: 2, label: "Contrapulso y desplazamiento en corcheas", criterion: "4 vueltas estables", bpm: 84, practiceOverride: { tab: "ritmo", timeSig: 4 } },
+      { level: 3, label: "Independencia parado (BAPNE / Filz)", criterion: "Cambiar roles sin cortar el pulso", bpm: 92, practiceOverride: { tab: "ritmo", timeSig: 4 } }
+    ],
+    conceptIds: ["percusioncorporal", "disociacion"],
+    sectionId: "percot",
+    practiceBase: { tab: "ritmo", timeSig: 4 }
+  },
+  {
+    id: "ritmo_claves_polirritmia_fase_a",
+    track: "lineas",
+    titulo: "Claves, timelines euclidianas y polirritmia",
+    categoria: "Clave & Polirritmia",
+    descripcion: "Son 3-2/2-3, Rumba, Afro/Bembé 6/8, timelines euclidianas (Toussaint) y relaciones 3:2 / 4:3 (Magadini, Hoenig).",
+    defaultActive: false,
+    levels: [
+      { level: 1, label: "Clave de son 3-2 y 2-3 con pulso en pies", criterion: "Cantar la clave sin correr el tempo", bpm: 88, practiceOverride: { tab: "ritmo", timeSig: 4 } },
+      { level: 2, label: "Afro 6/8 y Bembé con cáscara", criterion: "Balance parejo entre clave y pulso", bpm: 96, practiceOverride: { tab: "ritmo", timeSig: 3 } },
+      { level: 3, label: "Polirritmia 3:2 y morphing hacia tresillo", criterion: "Fluidez en ambos sentidos", bpm: 76, practiceOverride: { tab: "ritmo", timeSig: 3 } }
+    ],
+    conceptIds: ["clave", "polirritmia"],
+    sectionId: "clv",
+    practiceBase: { tab: "ritmo", timeSig: 4 }
+  },
+  {
+    id: "ritmo_folklore_bombometro_fase_a",
+    track: "color",
+    titulo: "Folklore 6/8–3/4, Tango 3-3-2 y Flamenco",
+    categoria: "Ritmos Populares",
+    descripcion: "Chacarera, Zamba, Vidala, Chaya, Chamamé, Candombe 3-3-2, Huayno (Bombómetro, Ferraudi), Tango moderno (Piazzolla) y Flamenco (Migues).",
+    defaultActive: false,
+    levels: [
+      { level: 1, label: "Chacarera y Zamba: pulso 3/4 vs 6/8", criterion: "Separar aro/parche sin empastar", bpm: 105, practiceOverride: { tab: "ritmo", timeSig: 3 } },
+      { level: 2, label: "Tango 3-3-2 y desplazamiento de acentos", criterion: "Mantener semicorcheas parejas", bpm: 96, practiceOverride: { tab: "ritmo", timeSig: 4 } },
+      { level: 3, label: "Candombe, Chamamé y compás de 12 (Flamenco)", criterion: "Acentos característicos claros", bpm: 112, practiceOverride: { tab: "ritmo", timeSig: 3 } }
+    ],
+    conceptIds: ["folklore", "tango", "flamenco"],
+    sectionId: "gen",
+    practiceBase: { tab: "ritmo", timeSig: 3 }
+  },
+  {
+    id: "ritmo_konnakkol_rcs_fase_a",
+    track: "oido",
+    titulo: "Konnakkol, ritmo negativo y modulación métrica",
+    categoria: "Entrenamiento Rítmico",
+    descripcion: "Gatis/talas (Nelson, Young, Rodríguez), transformaciones RCS (∅ neg, ×3/2, ×2/3) y elasticidad (KingMetronome).",
+    defaultActive: false,
+    levels: [
+      { level: 1, label: "Gatis 3, 4, 5 y 7 sobre pulso constante", criterion: "Sílabas claras sin acelerar", bpm: 72, practiceOverride: { tab: "ritmo", timeSig: 4 } },
+      { level: 2, label: "Ritmo negativo (positivo ↔ negativo)", criterion: "Entrar exacto en los huecos", bpm: 86, practiceOverride: { tab: "ritmo", timeSig: 4 } },
+      { level: 3, label: "Transiciones 4→5, 4→6 y aumentación ×3/2", criterion: "Pulso común firme", bpm: 80, practiceOverride: { tab: "ritmo", timeSig: 4 } }
+    ],
+    conceptIds: ["konnakkol", "ritmonegativo", "modulacionmetrica"],
+    sectionId: "motrit",
+    practiceBase: { tab: "ritmo", timeSig: 4 }
+  },
   ...EXTRA_HTML_ROUTINE_MATERIALS
 ];
 

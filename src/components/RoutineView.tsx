@@ -19,6 +19,7 @@ import {
   X
 } from "lucide-react";
 import { IdiomaticTranslationModal } from "./IdiomaticTranslationModal";
+import { BodyPercussionRoutineLab } from "./rhythm/BodyPercussionRoutineLab";
 import {
   DAILY_KEY_GROUPS,
   INTEGRAL_8_LAYERS,
@@ -455,7 +456,10 @@ export function RoutineView({
   );
   const quickDoneCount = QUICK_SESSION_20.filter((q) => isDoneToday(q.id)).length;
 
+  const [showBodyRoutine, setShowBodyRoutine] = useState(false);
+
   const setModeTab = (tab: RoutineModeTab) => {
+    setShowBodyRoutine(false);
     onUpdateRoutine((prev) => ({ ...prev, activeTab: tab }));
   };
 
@@ -988,7 +992,7 @@ export function RoutineView({
               type="button"
               onClick={() => setModeTab(m.id)}
               className={`px-3.5 py-2 text-xs font-semibold rounded-md whitespace-nowrap cursor-pointer transition-colors ${
-                rs.activeTab === m.id
+                !showBodyRoutine && rs.activeTab === m.id
                   ? "bg-surface text-accent shadow-xs"
                   : "text-muted hover:text-ink"
               }`}
@@ -996,9 +1000,20 @@ export function RoutineView({
               {m.label}
             </button>
           ))}
+          <button
+            type="button"
+            onClick={() => setShowBodyRoutine(true)}
+            className={`px-3.5 py-2 text-xs font-semibold rounded-md whitespace-nowrap cursor-pointer transition-colors ${
+              showBodyRoutine
+                ? "bg-surface text-accent shadow-xs"
+                : "text-muted hover:text-ink"
+            }`}
+          >
+            Percusión Corporal (Rutina Rítmica)
+          </button>
         </div>
 
-        {rs.activeTab === "plan" && (
+        {!showBodyRoutine && rs.activeTab === "plan" && (
           <button
             type="button"
             onClick={() => setShowCatalogModal(true)}
@@ -1009,7 +1024,7 @@ export function RoutineView({
           </button>
         )}
 
-        {rs.activeTab === "integral" && (
+        {!showBodyRoutine && rs.activeTab === "integral" && (
           <div className="flex items-center gap-1 p-1 bg-subtle rounded-lg self-start">
             <button
               type="button"
@@ -1033,8 +1048,11 @@ export function RoutineView({
         )}
       </div>
 
+      {/* MODE 0: PERCUSIÓN CORPORAL (RUTINA RÍTMICA) */}
+      {showBodyRoutine && <BodyPercussionRoutineLab />}
+
       {/* MODE 1: PLAN POR PESTAÑAS (6 RECORRIDOS) */}
-      {rs.activeTab === "plan" && (
+      {!showBodyRoutine && rs.activeTab === "plan" && (
         <section className="space-y-6">
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2">
             {ROUTINE_TRACKS.map((tr) => {
@@ -1324,7 +1342,7 @@ export function RoutineView({
       )}
 
       {/* MODE 2: RUTINA INTEGRAL 8 CAPAS */}
-      {rs.activeTab === "integral" && (
+      {!showBodyRoutine && rs.activeTab === "integral" && (
         <section className="space-y-5">
           <div className="bg-surface border border-line rounded-xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div>
@@ -1418,7 +1436,7 @@ export function RoutineView({
       )}
 
       {/* MODE 3: SESIÓN RÁPIDA 20 MIN + REPASO ESPACIADO */}
-      {rs.activeTab === "rapida" && (
+      {!showBodyRoutine && rs.activeTab === "rapida" && (
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
           <section className="lg:col-span-7 space-y-4">
             <div className="flex items-center justify-between">

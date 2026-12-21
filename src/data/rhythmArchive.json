@@ -1,0 +1,2886 @@
+{
+  "version": 1,
+  "extractedAt": "2026-12-21",
+  "sources": [
+    "Rutina Rítmica.html",
+    "Laboratorio Rítmico.html",
+    "Bombómetro — Metrónomo con loops de folklore.html",
+    "Entrenador RCS.html",
+    "transf.js.descarga",
+    "manifiesto.json",
+    "KingMetronome (14 módulos)"
+  ],
+  "rutinaRitmica": {
+    "stages": [
+      [
+        "Base",
+        "Para empezar: pulso, lectura, independencia simple y las sílabas.",
+        [
+          "pul",
+          "lec",
+          "ipa",
+          "kon",
+          "eu"
+        ]
+      ],
+      [
+        "Intermedio",
+        "Sistemas de música real: técnica de manos, congas, clave, contrapulso, polirritmias, amalgamas, folklore, flamenco y grooves.",
+        [
+          "tec",
+          "cng",
+          "cla",
+          "dis",
+          "pol",
+          "ama",
+          "fol",
+          "fla",
+          "tra",
+          "bp"
+        ]
+      ],
+      [
+        "Avanzado",
+        "Independencia de 4 extremidades, Gramani, modulación, swing y pulso interno.",
+        [
+          "ise",
+          "gra",
+          "hoe",
+          "mod",
+          "sw",
+          "tmp"
+        ]
+      ]
+    ],
+    "bodyPercussion": {
+      "parado": {
+        "md": [
+          "Mano derecha: palmada (o pecho)",
+          "pal"
+        ],
+        "mi": [
+          "Mano izquierda: muslo",
+          "mi"
+        ],
+        "mm": [
+          "Manos: palmas alternadas (D/I)",
+          "pal"
+        ],
+        "pd": [
+          "Pies: pisada",
+          "pie"
+        ],
+        "pi": [
+          "Voz: «ts» (o pie izquierdo)",
+          "voz"
+        ]
+      },
+      "sentado": {
+        "md": [
+          "Mano derecha: muslo derecho",
+          "md"
+        ],
+        "mi": [
+          "Mano izquierda: muslo izquierdo",
+          "mi"
+        ],
+        "mm": [
+          "Manos: muslos alternados (D/I)",
+          "md"
+        ],
+        "pd": [
+          "Pie derecho: talón",
+          "pd"
+        ],
+        "pi": [
+          "Pie izquierdo (o voz «ts»)",
+          "pi"
+        ]
+      }
+    },
+    "glossary": [
+      {
+        "id": "pulso",
+        "term": "Pulso",
+        "definition": "El latido regular de la música: lo que marcás con el pie. Todo lo demás se mide contra él.",
+        "source": "Concepto general (Hindemith, Ritmática)"
+      },
+      {
+        "id": "subdivisi",
+        "term": "Subdivisión",
+        "definition": "Las partes iguales en que dividís cada pulso: 2 (corcheas), 3 (tresillos), 4 (semicorcheas)…",
+        "source": "Concepto general; en Konnakkol se llama gati"
+      },
+      {
+        "id": "compás",
+        "term": "Compás",
+        "definition": "Un grupo de pulsos que se repite con el primero más fuerte (el «1»).",
+        "source": "Concepto general"
+      },
+      {
+        "id": "acent",
+        "term": "Acento",
+        "definition": "Una nota más fuerte que las demás. En la grilla, la caja oscura.",
+        "source": "Concepto general"
+      },
+      {
+        "id": "contratiempo",
+        "term": "Contratiempo",
+        "definition": "La mitad del pulso: el «y». Suena entre los pulsos.",
+        "source": "Ritmática, Módulo 2"
+      },
+      {
+        "id": "contrapulso",
+        "term": "Contrapulso",
+        "definition": "En López: tocar justo en los lugares donde la lectura no toca (el Cuadrado).",
+        "source": "Horacio López · El contrapulso"
+      },
+      {
+        "id": "ostinato",
+        "term": "Ostinato",
+        "definition": "Un patrón corto que se repite sin cambiar mientras otra parte varía.",
+        "source": "Concepto general (Gramani, Filz, Chester)"
+      },
+      {
+        "id": "secuencia",
+        "term": "Secuencia (Ritmática)",
+        "definition": "Cuántas veces repetís un ataque antes de moverlo: secuencia 4 = cuatro veces.",
+        "source": "Ritmática · Vivencia 1"
+      },
+      {
+        "id": "desplaza",
+        "term": "Desplazamiento",
+        "definition": "Mover un ataque o una frase a otro lugar del compás sin cambiar sus figuras.",
+        "source": "Ritmática; Vázquez; Hoenig («Rhythmic Displacements»)"
+      },
+      {
+        "id": "polirritm",
+        "term": "Polirritmia",
+        "definition": "Dos divisiones iguales del mismo tiempo a la vez: 3 contra 2, 4 contra 3.",
+        "source": "Magadini; Piazzolla; Hoenig"
+      },
+      {
+        "id": "polimetr",
+        "term": "Polimetría",
+        "definition": "Dos compases distintos con el mismo pulso: 3/4 sobre 4/4.",
+        "source": "KingMetronome; Gramani"
+      },
+      {
+        "id": "clave",
+        "term": "Clave",
+        "definition": "Ritmo de dos compases que ordena toda la música cubana. «Está siempre presente, aunque no se toque».",
+        "source": "Horacio «El Negro» Hernández"
+      },
+      {
+        "id": "cáscara",
+        "term": "Cáscara",
+        "definition": "Patrón que se toca en el casco del timbal o el aro; también se le dice palito.",
+        "source": "Hernández; Dicciani; El Peje"
+      },
+      {
+        "id": "timeline",
+        "term": "Timeline",
+        "definition": "Patrón fijo (casi siempre de campana o clave) que organiza la música de un estilo.",
+        "source": "Godfried Toussaint"
+      },
+      {
+        "id": "gati",
+        "term": "Gati",
+        "definition": "En Konnakkol: la subdivisión del pulso (tisra 3, chatusra 4, khanda 5, misra 7, sankirna 9).",
+        "source": "Lisa Young; Mastrogiannidis"
+      },
+      {
+        "id": "jathi",
+        "term": "Jathi",
+        "definition": "En Konnakkol: acentos regulares sobre el gati que forman un ciclo más largo.",
+        "source": "Lisa Young; Mastrogiannidis"
+      },
+      {
+        "id": "tala",
+        "term": "Tala",
+        "definition": "En la música del sur de la India: el ciclo que se marca con las manos (palmas, dedos, vuelta).",
+        "source": "Rodríguez; Nelson"
+      },
+      {
+        "id": "solkattu",
+        "term": "Solkattu",
+        "definition": "Las sílabas rítmicas (ta, ta-ka, ta-ki-te…).",
+        "source": "Rodríguez; Nelson"
+      },
+      {
+        "id": "konnakkol",
+        "term": "Konnakkol",
+        "definition": "El arte de recitar ritmos con solkattu, del sur de la India.",
+        "source": "Rodríguez; Nelson; Lisa Young"
+      },
+      {
+        "id": "akshara",
+        "term": "Akshara",
+        "definition": "La unidad de tiempo dentro de un tala. En la grilla de los chapu talas, cada caja.",
+        "source": "Rodríguez"
+      },
+      {
+        "id": "yati",
+        "term": "Yati",
+        "definition": "Una forma que se va achicando (o agrandando) para cerrar una frase en el 1.",
+        "source": "Rodríguez"
+      },
+      {
+        "id": "trikala",
+        "term": "Trikala",
+        "definition": "«Tres velocidades»: decir 1, 2, 3 y 4 sílabas por pulso y volver, sin cambiar el pulso.",
+        "source": "Rodríguez; Nelson"
+      },
+      {
+        "id": "negativo",
+        "term": "Negativo",
+        "definition": "Los lugares vacíos de un ritmo, tocados como un ritmo nuevo.",
+        "source": "Jazz Lab · Negative Rhythms; Toussaint (ritmos complementarios)"
+      },
+      {
+        "id": "amalgama",
+        "term": "Amalgama",
+        "definition": "Compás armado sumando grupos desiguales de 2 y 3 (por ejemplo 7 = 2+2+3).",
+        "source": "Piazzolla; Peñalver (ritmo aditivo)"
+      },
+      {
+        "id": "swing",
+        "term": "Swing",
+        "definition": "Correr la segunda nota de cada par hacia atrás: de recto (50 %) a tresillo (67 %).",
+        "source": "Hernández (elasticidad); Hoenig; Piazzolla"
+      },
+      {
+        "id": "core rhythm",
+        "term": "Core rhythm",
+        "definition": "Una subdivisión agrupada (corcheas de a 3 = negra con puntillo) que se superpone al compás.",
+        "source": "Hoenig y Weidenmueller"
+      },
+      {
+        "id": "modulaci",
+        "term": "Modulación métrica",
+        "definition": "Cambiar de tempo haciendo que una figura del tempo viejo valga una figura del nuevo.",
+        "source": "Hoenig y Weidenmueller; Rodríguez"
+      },
+      {
+        "id": "série",
+        "term": "Série (Gramani)",
+        "definition": "Una secuencia de compases que crece con una regla (2-1 / 2-11 / 2-111…).",
+        "source": "José Eduardo Gramani"
+      },
+      {
+        "id": "longa",
+        "term": "Longas",
+        "definition": "En Gramani, las notas largas de la série: ahí caen los apoyos.",
+        "source": "Gramani"
+      },
+      {
+        "id": "disocia",
+        "term": "Disociación",
+        "definition": "Que cada parte del cuerpo haga algo distinto a la vez.",
+        "source": "López; BAPNE"
+      },
+      {
+        "id": "independ",
+        "term": "Independencia",
+        "definition": "Sostener una parte mientras otra cambia.",
+        "source": "Chester; Dahlgren y Fine; Hernández"
+      },
+      {
+        "id": "fill",
+        "term": "Fill",
+        "definition": "Un corte que interrumpe el groove para marcar un cambio de parte.",
+        "source": "Filz"
+      },
+      {
+        "id": "groove",
+        "term": "Groove",
+        "definition": "El patrón base que hace «andar» un estilo.",
+        "source": "Filz; Kettner"
+      },
+      {
+        "id": "system 1",
+        "term": "System 1",
+        "definition": "Clave en la mano derecha, pie izquierdo en el 1 de cada compás y la voz en corcheas.",
+        "source": "Hernández"
+      },
+      {
+        "id": "mōrā",
+        "term": "Mōrā",
+        "definition": "Frase repetida tres veces con espacios iguales, que termina en el sam (el 1).",
+        "source": "David P. Nelson · Solkattu Manual"
+      },
+      {
+        "id": "sam",
+        "term": "Sam",
+        "definition": "El primer tiempo del tala, donde se cierra el ciclo.",
+        "source": "Nelson; Rodríguez"
+      },
+      {
+        "id": "6/8",
+        "term": "6/8 y 3/4",
+        "definition": "Dos formas de agrupar 6 corcheas: 3+3 (6/8) o 2+2+2 (3/4). Juntos son la base del folklore argentino.",
+        "source": "Ferraudi · Ritmos del Folclore"
+      },
+      {
+        "id": "compás de 12",
+        "term": "Compás de 12",
+        "definition": "El ciclo de 12 tiempos del flamenco (soleá, bulería, seguiriya).",
+        "source": "Jordan Migues"
+      },
+      {
+        "id": "delay",
+        "term": "Delay",
+        "definition": "Repetir una célula 3 o 4 veces cada vez más suave, como un eco.",
+        "source": "Santiago Vázquez"
+      },
+      {
+        "id": "paradiddle",
+        "term": "Paradiddle",
+        "definition": "Sticking cuya segunda mitad es la opuesta de la primera: RLRR LRLL.",
+        "source": "Pete Lockett; rudimento tradicional"
+      },
+      {
+        "id": "sticking",
+        "term": "Sticking",
+        "definition": "El orden de manos (R/L o D/I) para tocar un ritmo.",
+        "source": "Stone; Lockett"
+      },
+      {
+        "id": "marcha",
+        "term": "Marcha / tumbao",
+        "definition": "El acompañamiento básico de la conga en el son.",
+        "source": "Diego Silbermanas"
+      },
+      {
+        "id": "abanico",
+        "term": "Abanico",
+        "definition": "Frase típica del timbal para entrar a una sección.",
+        "source": "El Peje; Márquez"
+      }
+    ],
+    "studyGuide": [
+      {
+        "id": "g1",
+        "n": 1,
+        "t": "Cimientos del pulso",
+        "sub": "Lo que todo lo demás da por sabido: un pulso estable y saber dónde está el 1",
+        "pasos": [
+          {
+            "id": "1-1",
+            "t": "El pulso y los puntos de apoyo",
+            "idea": "El pulso es la grilla invisible sobre la que se ordena todo. Antes de leer o de independizar, cada ataque tiene que caer sobre un punto de apoyo sabiendo cuál es. Vázquez arranca por acá: ataques sobre los tiempos de un 2/4, con el cuerpo.",
+            "abrir": [
+              [
+                "Ataques en 2/4",
+                "pul",
+                "Ataques sobre los puntos de apoyo en 2/4"
+              ]
+            ],
+            "prac": [
+              "Marcá el pulso con los pies y decí los números en voz alta.",
+              "Tocá con palmas las variantes del día sin dejar de caminar el pulso.",
+              "Apagá el clic un compás y volvé a encontrarlo."
+            ],
+            "listo": "tocás las 3 variantes del día con el clic y sin el clic, y el 1 no se te corre.",
+            "libro": "Vázquez · Manual de ritmo y percusión con señas"
+          },
+          {
+            "id": "1-2",
+            "t": "La subdivisión sola",
+            "idea": "La subdivisión son los pulsos chiquitos que llenan cada tiempo: 2, 3, 4, 5, 6… Sentirla es lo que permite que una figura caiga en su lugar y no «más o menos».",
+            "abrir": [
+              [
+                "Subdivisión sola",
+                "lec",
+                "Subdivisión sola"
+              ],
+              [
+                "Lectura en la subdivisión",
+                "lec",
+                "Lectura en la subdivisión"
+              ]
+            ],
+            "prac": [
+              "Marcá negras con el pie y contá la subdivisión en voz alta (1-y, 1-y-a, 1-e-y-a).",
+              "Cambiá de subdivisión cada 4 compases sin parar."
+            ],
+            "listo": "pasás de 2 a 3 a 4 por tiempo sin que el pie se mueva.",
+            "libro": "Gramani · Rítmica (prólogo); Chaffee · Rhythm & Meter Patterns"
+          },
+          {
+            "id": "1-3",
+            "t": "Medir tu propio tiempo",
+            "idea": "Todos aceleramos o atrasamos. Medir cuánto te desviás cuando el clic se apaga es el punto de partida del pulso interno.",
+            "abrir": [
+              [
+                "Medí tu desfase",
+                "tmp",
+                "Medí tu desfase"
+              ],
+              [
+                "Un compás mudo",
+                "tmp",
+                "Un compás mudo"
+              ]
+            ],
+            "prac": [
+              "Tocá negras con el clic, apagalo 4 compases y fijate dónde caés.",
+              "Anotá el desfase de cada día."
+            ],
+            "listo": "al volver el clic estás encima de él, sin acomodarte.",
+            "libro": "Entrenador RCS · KingMetronome (compases mudos)"
+          },
+          {
+            "id": "1-4",
+            "t": "Una parte fija, otra que lee",
+            "idea": "La independencia empieza con dos cosas: una que no cambia (el ostinato) y otra que lee. Parado, con pies y palmas, es la versión más simple.",
+            "abrir": [
+              [
+                "Una fija, otra lee",
+                "ipa",
+                "Una fija, otra lee"
+              ]
+            ],
+            "prac": [
+              "Pies en negras, palmas leen la variante del día.",
+              "Después al revés: palmas fijas, pies leen."
+            ],
+            "listo": "la parte fija no se mueve aunque la otra cambie.",
+            "libro": "BAPNE · Body Percussion; Ritmática"
+          }
+        ]
+      },
+      {
+        "id": "g2",
+        "n": 2,
+        "t": "Lectura y subdivisión",
+        "sub": "Leer figuras sabiendo exactamente dónde cae cada una",
+        "pasos": [
+          {
+            "id": "2-1",
+            "t": "Lectura en la grilla",
+            "idea": "Cada figura se ubica en una casilla de la subdivisión. Leer es saber en qué casilla cae cada ataque, no adivinar el ritmo.",
+            "abrir": [
+              [
+                "Lectura en la grilla",
+                "lec",
+                "Lectura en la grilla"
+              ]
+            ],
+            "prac": [
+              "Leé la variante contando en voz alta.",
+              "Leé sin contar, con el pie en negras."
+            ],
+            "listo": "leés una grilla nueva a primera vista sin parar.",
+            "libro": "Ritmática; Gramani · Rítmica"
+          },
+          {
+            "id": "2-2",
+            "t": "Cambiar de subdivisión",
+            "idea": "Pasar de corcheas a tresillos o a semicorcheas sin que el pulso cambie es la base de toda la música que mezcla binario y ternario.",
+            "abrir": [
+              [
+                "Cambiar de subdivisión",
+                "lec",
+                "Cambiar de subdivisión"
+              ],
+              [
+                "Recto y tresillo",
+                "sw",
+                "Recto y tresillo"
+              ]
+            ],
+            "prac": [
+              "Un compás de cada subdivisión, sin parar.",
+              "Después cambiá cada 2 tiempos."
+            ],
+            "listo": "el cambio no se nota en el pie.",
+            "libro": "Chaffee · Rhythm & Meter Patterns"
+          },
+          {
+            "id": "2-3",
+            "t": "Figuras sobre un tiempo (Chaffee)",
+            "idea": "Un tiempo se divide naturalmente en 2, 4 u 8, pero también en 3, 5, 6 o 7. En 5:4, el primer número son las notas y el segundo el tiempo que ocupan.",
+            "abrir": [
+              [
+                "Figuras sobre un tiempo",
+                "lec",
+                "Figuras sobre un tiempo (Chaffee)"
+              ]
+            ],
+            "prac": [
+              "Primero los ejercicios 1–7 (iguales en los dos tiempos).",
+              "Después 8–12, que combinan 2 con 3, 4, 5, 6 y 7."
+            ],
+            "listo": "tocás 2+5 y 2+7 parejo entre ♩=60 y 96.",
+            "libro": "Chaffee · Rhythm & Meter Patterns, Sección I, Parte 1"
+          },
+          {
+            "id": "2-4",
+            "t": "Agrupar: Cooper y Meyer",
+            "idea": "Las notas se agrupan en unidades (yambo, troqueo, anfíbraco…) que dan sentido al ritmo. Es la diferencia entre leer notas y leer frases.",
+            "abrir": [
+              [
+                "Agrupamientos",
+                "lec",
+                "Agrupamientos de Cooper y Meyer"
+              ]
+            ],
+            "prac": [
+              "Cantá la variante marcando el acento del grupo.",
+              "Tocala con dos sonidos: fuerte y débil."
+            ],
+            "listo": "escuchás un ritmo y decís qué agrupamiento tiene.",
+            "libro": "Cooper y Meyer · The Rhythmic Structure of Music"
+          },
+          {
+            "id": "2-5",
+            "t": "Sílabas: solkattu",
+            "idea": "El konnakkol da una sílaba a cada cantidad de notas (ta, ta-ka, ta-ki-ta, ta-ka-di-mi…). Cantar la subdivisión la fija en el cuerpo.",
+            "abrir": [
+              [
+                "Solkattus con tala",
+                "kon",
+                "Solkattus básicos con tala"
+              ]
+            ],
+            "prac": [
+              "Marcá el tala con la mano y cantá las sílabas.",
+              "Cambiá de sílaba sin perder el tala."
+            ],
+            "listo": "cantás 3, 4 y 5 por tiempo marcando el tala sin dudar.",
+            "libro": "Nelson · Solkattu Manual"
+          }
+        ]
+      },
+      {
+        "id": "g3",
+        "n": 3,
+        "t": "Técnica de manos",
+        "sub": "Las piezas con las que se arma todo el vocabulario de manos",
+        "pasos": [
+          {
+            "id": "3-1",
+            "t": "Stick Control",
+            "idea": "Las 24 combinaciones de golpes simples y dobles de Stone. Son el abecedario: todo sticking es una mezcla de estas.",
+            "abrir": [
+              [
+                "Stick Control 1–24",
+                "tec",
+                "Stick Control 1–24"
+              ],
+              [
+                "Lento → rápido → lento",
+                "tec",
+                "Lento → rápido → lento"
+              ]
+            ],
+            "prac": [
+              "3 combinaciones por día, 20 veces cada una.",
+              "Subí el tempo sólo si sale parejo."
+            ],
+            "listo": "las 24 seguidas sin parar.",
+            "libro": "Stone · Stick Control, p. 5"
+          },
+          {
+            "id": "3-2",
+            "t": "Rudimentos",
+            "idea": "Paradiddles, redobles de 5 y 6, dobles: los rudimentos estándar (N.A.R.D., P.A.S.) aplicados al tambor y al set.",
+            "abrir": [
+              [
+                "Rudimentos",
+                "tec",
+                "Rudimentos (Magadini)"
+              ],
+              [
+                "Paradiddles de Lockett",
+                "tec",
+                "Paradiddles de Lockett"
+              ]
+            ],
+            "prac": [
+              "En el muslo, después en un tambor, después repartidos."
+            ],
+            "listo": "los 8 del ciclo 20 veces sin cortar a ♩=70.",
+            "libro": "Magadini · Complete Drumset Rudiments; Lockett · Symmetrical Stickings"
+          },
+          {
+            "id": "3-3",
+            "t": "Alturas y acentos (Down-Up)",
+            "idea": "Chaffee: 6 alturas de palo = 6 dinámicas. Los golpes Full, Down, Up y Tap permiten acentuar sin esfuerzo y sin perder parejura.",
+            "abrir": [
+              [
+                "Alturas y dinámicas",
+                "tec",
+                "Alturas y dinámicas (Chaffee, Down-Up)"
+              ],
+              [
+                "Acentos con Down-Up",
+                "tec",
+                "Acentos con Down-Up (Chaffee, Sticking Patterns)"
+              ]
+            ],
+            "prac": [
+              "Exagerá las alturas: acentos a 75–90°, lo demás a 15–30°.",
+              "Mirá la letra debajo de cada nota y hacé ese movimiento."
+            ],
+            "listo": "acentuás cada 3, 5 y 7 sin que se te tense la mano.",
+            "libro": "Chaffee · Rhythm & Meter Patterns; Sticking Patterns"
+          },
+          {
+            "id": "3-4",
+            "t": "Resistencia y notas por mano",
+            "idea": "La misma mano repitiendo 3 a 8 notas, y frases que suman fusas: fuerza y control del rebote.",
+            "abrir": [
+              [
+                "Notas por mano",
+                "tec",
+                "Notas por mano (Chaffee)"
+              ],
+              [
+                "Resistencia",
+                "tec",
+                "Resistencia (Chaffee)"
+              ]
+            ],
+            "prac": [
+              "1 minuto cada uno, sin tensión."
+            ],
+            "listo": "las 16 frases de resistencia subiendo y bajando a ♩=80.",
+            "libro": "Chaffee · Technique Patterns"
+          },
+          {
+            "id": "3-5",
+            "t": "La mano débil",
+            "idea": "Todo lo anterior empezando con la otra mano. The Weaker Side: 1 minuto por ejercicio; si hay dolor, parar.",
+            "abrir": [
+              [
+                "La mano débil",
+                "tec",
+                "La mano débil"
+              ]
+            ],
+            "prac": [
+              "Rutina 1: sólo manos. Rutina 2: sólo pies, talones abajo."
+            ],
+            "listo": "no se nota qué mano empezó.",
+            "libro": "Famularo y Chamberland · The Weaker Side"
+          }
+        ]
+      },
+      {
+        "id": "g4",
+        "n": 4,
+        "t": "Contratiempo y desplazamiento",
+        "sub": "Tocar fuera del tiempo sin perder el tiempo",
+        "pasos": [
+          {
+            "id": "4-1",
+            "t": "Desplazamiento ascendente y descendente",
+            "idea": "La misma figura corrida una subdivisión cada vez: el oído la escucha distinta aunque sea igual.",
+            "abrir": [
+              [
+                "Ascendente",
+                "pul",
+                "Desplazamiento ascendente en 4/4"
+              ],
+              [
+                "Descendente",
+                "pul",
+                "Desplazamiento descendente"
+              ]
+            ],
+            "prac": [
+              "Decí los números mientras tocás.",
+              "Sin decirlos, con el pie."
+            ],
+            "listo": "pasás por todos los desplazamientos sin parar.",
+            "libro": "Vázquez · Manual de ritmo y percusión con señas"
+          },
+          {
+            "id": "4-2",
+            "t": "Contratiempo con el cuerpo y la voz",
+            "idea": "Pies en el tiempo, palmas o voz en el contratiempo. Después se invierten los roles.",
+            "abrir": [
+              [
+                "Pies y palmas",
+                "pul",
+                "Contratiempo: pies y palmas"
+              ],
+              [
+                "Con fonemas de konnakkol",
+                "pul",
+                "Contratiempo con fonemas de Konnakkol"
+              ],
+              [
+                "Inversión de roles",
+                "pul",
+                "Inversión de roles voz/palmas"
+              ]
+            ],
+            "prac": [
+              "Primero lento, después a ♩=100."
+            ],
+            "listo": "el contratiempo no se te «da vuelta».",
+            "libro": "Vázquez; Konnakkol (seminario FDA UNLP)"
+          },
+          {
+            "id": "4-3",
+            "t": "Semicorcheas desplazadas",
+            "idea": "Contar desde otra semicorchea del tiempo: el 1 sigue en su lugar, pero vos empezás en la «e», la «y» o la «a».",
+            "abrir": [
+              [
+                "Desplazamiento de semicorcheas",
+                "pul",
+                "Desplazamiento de semicorcheas"
+              ],
+              [
+                "Cuenta fija en otra semicorchea",
+                "pul",
+                "Cuenta fija en otra semicorchea"
+              ]
+            ],
+            "prac": [
+              "Con clic en negras; después clic en la «y»."
+            ],
+            "listo": "tocás la frase desde las 4 semicorcheas sin perder el 1.",
+            "libro": "Vázquez"
+          },
+          {
+            "id": "4-4",
+            "t": "Ilusión rítmica (Harrison)",
+            "idea": "Desplazar un groove entero: vos estás en Estado A (sabés dónde está el 1) y el oyente escucha Estado B (otro 1).",
+            "abrir": [
+              [
+                "Desplazamiento",
+                "tra",
+                "Ilusión rítmica: desplazamiento (Harrison)"
+              ]
+            ],
+            "prac": [
+              "2 compases normales, 2 desplazados.",
+              "Grabate y escuchá cómo suena desde afuera."
+            ],
+            "listo": "volvés al groove original justo en el 1.",
+            "libro": "Harrison · Rhythmic Illusions, cap. 1–3"
+          }
+        ]
+      },
+      {
+        "id": "g5",
+        "n": 5,
+        "t": "Independencia con el cuerpo",
+        "sub": "Parado, con pies, palmas y voz: polirritmias y patrones que viajan",
+        "pasos": [
+          {
+            "id": "5-1",
+            "t": "Cambiar de roles y alternar",
+            "idea": "La parte que leía pasa a ser fija y al revés. Después las partes se alternan sin superponerse.",
+            "abrir": [
+              [
+                "Cambiar de roles",
+                "ipa",
+                "Cambiar de roles"
+              ],
+              [
+                "Alternar sin superponer",
+                "ipa",
+                "Alternar sin superponer"
+              ]
+            ],
+            "prac": [
+              "4 compases cada rol."
+            ],
+            "listo": "el cambio de rol no te hace perder el pulso.",
+            "libro": "BAPNE; Ritmática"
+          },
+          {
+            "id": "5-2",
+            "t": "El patrón viaja",
+            "idea": "Un mismo patrón pasa de las palmas a los pies y a la voz; o se desplaza mientras lo demás queda quieto.",
+            "abrir": [
+              [
+                "Pasar el patrón",
+                "ipa",
+                "Pasar el patrón"
+              ],
+              [
+                "Desplazar",
+                "ipa",
+                "Desplazar"
+              ],
+              [
+                "Con clave fija",
+                "ipa",
+                "Con clave fija"
+              ]
+            ],
+            "prac": [
+              "Cambiá de extremidad cada 2 compases."
+            ],
+            "listo": "pasás el patrón por las 3 partes sin cortar.",
+            "libro": "BAPNE"
+          },
+          {
+            "id": "5-3",
+            "t": "Polirritmias",
+            "idea": "Dos pulsos a la vez: 3 contra 2, 4 contra 3… Primero entre las manos, después voz y mano, después pies y manos.",
+            "abrir": [
+              [
+                "Dos manos",
+                "pol",
+                "Dos manos"
+              ],
+              [
+                "Voz + mano",
+                "pol",
+                "Voz + mano"
+              ],
+              [
+                "Pies + manos",
+                "pol",
+                "Pies + manos"
+              ],
+              [
+                "Base muda",
+                "pol",
+                "Base muda"
+              ]
+            ],
+            "prac": [
+              "Decí la frase que resulta de las dos partes juntas.",
+              "Escuchá una parte mientras tocás la otra."
+            ],
+            "listo": "cada parte suena pareja por sí sola.",
+            "libro": "Konnakkol; Vázquez"
+          },
+          {
+            "id": "5-4",
+            "t": "Grooves de percusión corporal",
+            "idea": "Estilos completos en el cuerpo: groove, fill y acompañamiento.",
+            "abrir": [
+              [
+                "Eighth-Note Workout",
+                "bp",
+                "Eighth-Note Workout sobre ostinato"
+              ],
+              [
+                "Groove + fill",
+                "bp",
+                "Groove + fill"
+              ]
+            ],
+            "prac": [
+              "Versión 1 de cada estilo; después versiones 2 y 3."
+            ],
+            "listo": "4 compases de groove + fill sin cortar.",
+            "libro": "Body Percussion: Sounds and Rhythms (A, B, C)"
+          }
+        ]
+      },
+      {
+        "id": "g6",
+        "n": 6,
+        "t": "Ciclos: konnakkol y timelines",
+        "sub": "Pensar el ritmo como ciclos que vuelven al 1",
+        "pasos": [
+          {
+            "id": "6-1",
+            "t": "Trikala y gatis",
+            "idea": "La misma frase a una, dos y cuatro velocidades (trikala). El gati es la subdivisión del tiempo; el acento que se mueve hace oír otros agrupamientos.",
+            "abrir": [
+              [
+                "Trikala",
+                "kon",
+                "Trikala"
+              ],
+              [
+                "Gati con acento móvil",
+                "kon",
+                "Gati con acento móvil"
+              ]
+            ],
+            "prac": [
+              "Tala con la mano, sílabas con la voz."
+            ],
+            "listo": "pasás por las tres velocidades sin perder el tala.",
+            "libro": "Nelson · Solkattu Manual; Konnakkol Manual"
+          },
+          {
+            "id": "6-2",
+            "t": "Jathis y chapu talas",
+            "idea": "Los jathis son los agrupamientos (tisra 3, chatusra 4, khanda 5, misra 7, sankirna 9). Los chapu talas son ciclos cortos irregulares.",
+            "abrir": [
+              [
+                "Jathis",
+                "kon",
+                "Jathis"
+              ],
+              [
+                "Chapu talas",
+                "kon",
+                "Chapu talas"
+              ]
+            ],
+            "prac": [
+              "Cada jathi sobre Adi tala."
+            ],
+            "listo": "cantás 5 y 7 sobre el tala sin contar.",
+            "libro": "Nelson"
+          },
+          {
+            "id": "6-3",
+            "t": "Mōrā",
+            "idea": "Una frase repetida 3 veces con un espacio, calculada para caer exactamente en el 1. Es el cierre típico de la música carnática.",
+            "abrir": [
+              [
+                "Mōrā",
+                "kon",
+                "Mōrā"
+              ],
+              [
+                "Tres velocidades",
+                "kon",
+                "Laya Rathna: tres velocidades"
+              ]
+            ],
+            "prac": [
+              "Calculá cuánto ocupa la frase y el espacio antes de tocar."
+            ],
+            "listo": "el mōrā termina justo en el 1.",
+            "libro": "Nelson · Konnakkol Manual"
+          },
+          {
+            "id": "6-4",
+            "t": "Timelines",
+            "idea": "Las timelines africanas y afroamericanas (son, bembé…) reparten unos pocos golpes lo más parejo posible en el ciclo: son ritmos euclidianos.",
+            "abrir": [
+              [
+                "La timeline sola",
+                "eu",
+                "La timeline sola"
+              ],
+              [
+                "El negativo",
+                "eu",
+                "El negativo"
+              ],
+              [
+                "Rotaciones",
+                "eu",
+                "Rotaciones"
+              ]
+            ],
+            "prac": [
+              "Timeline con palmas, pulso con pies.",
+              "Tocá sólo los huecos (el negativo)."
+            ],
+            "listo": "tocás timeline y negativo a la vez.",
+            "libro": "Toussaint · The Geometry of Musical Rhythm"
+          }
+        ]
+      },
+      {
+        "id": "g7",
+        "n": 7,
+        "t": "Ritmos de Latinoamérica",
+        "sub": "Clave, congas, folklore y flamenco con sus propias reglas",
+        "pasos": [
+          {
+            "id": "7-1",
+            "t": "La clave",
+            "idea": "Son y rumba, 3-2 y 2-3. La clave ordena todo lo demás: cada patrón tiene un lado.",
+            "abrir": [
+              [
+                "Las cuatro claves",
+                "cla",
+                "Las cuatro claves"
+              ],
+              [
+                "Clave + subdivisión",
+                "cla",
+                "Clave + subdivisión"
+              ],
+              [
+                "Cáscara",
+                "cla",
+                "Cáscara"
+              ]
+            ],
+            "prac": [
+              "Clave con palmas, subdivisión con la voz."
+            ],
+            "listo": "cambiás de 3-2 a 2-3 sin parar.",
+            "libro": "Hernández · Conversations in Clave"
+          },
+          {
+            "id": "7-2",
+            "t": "Golpes de conga",
+            "idea": "Abierto, tapado (slap), bajo, punta y presionado. Cinco sonidos claros son la base de todo.",
+            "abrir": [
+              [
+                "Un sonido por vez",
+                "cng",
+                "Un sonido por vez"
+              ],
+              [
+                "Técnica cubana",
+                "cng",
+                "Técnica cubana (Tomás Cruz)"
+              ],
+              [
+                "Abiertos y tapados",
+                "cng",
+                "Abiertos y tapados (Silbermanas, ej. 13)"
+              ]
+            ],
+            "prac": [
+              "1 minuto por ejercicio, limpio y parejo."
+            ],
+            "listo": "los 5 sonidos se distinguen con los ojos cerrados.",
+            "libro": "Tomás Cruz · Conga Method I; Silbermanas"
+          },
+          {
+            "id": "7-3",
+            "t": "Marcha, guaguancó y bembé",
+            "idea": "El tumbao en una conga, después en dos; el guaguancó sobre clave de rumba; el bembé en 6/8.",
+            "abrir": [
+              [
+                "Marcha",
+                "cng",
+                "Marcha (Silbermanas, ej. 27–29)"
+              ],
+              [
+                "Guaguancó",
+                "cng",
+                "Guaguancó (Silbermanas, ej. 34 y 36)"
+              ],
+              [
+                "Relleno y bembé",
+                "cng",
+                "Relleno y bembé (Silbermanas, ej. 40–41)"
+              ]
+            ],
+            "prac": [
+              "Con la clave sonando aparte."
+            ],
+            "listo": "2 minutos de cada uno sin cortar.",
+            "libro": "Silbermanas · Técnica, ritmos y rudimentos en las congas"
+          },
+          {
+            "id": "7-4",
+            "t": "Batá en las congas",
+            "idea": "Toques de batá adaptados: cada mano con su propia parte.",
+            "abrir": [
+              [
+                "Chachalokafun",
+                "cng",
+                "Batá en las congas: Chachalokafun (Silbermanas, ej. 46)"
+              ],
+              [
+                "Obanlá y Oduduwa",
+                "cng",
+                "Batá en las congas: Obanlá y Oduduwa (Silbermanas, ej. 47–48)"
+              ]
+            ],
+            "prac": [
+              "Primero cada mano sola."
+            ],
+            "listo": "las dos manos suenan independientes.",
+            "libro": "Silbermanas"
+          },
+          {
+            "id": "7-5",
+            "t": "Folklore y flamenco",
+            "idea": "El 6/8 y el 3/4 a la vez (sesquiáltera) y el compás de 12 del flamenco con sus acentos.",
+            "abrir": [
+              [
+                "Los dos estratos",
+                "fol",
+                "Los dos estratos"
+              ],
+              [
+                "Zamba",
+                "fol",
+                "Zamba"
+              ],
+              [
+                "Contar los 12",
+                "fla",
+                "Contar los 12"
+              ]
+            ],
+            "prac": [
+              "Pies en un estrato, palmas en el otro."
+            ],
+            "listo": "cambiás de estrato sin perder el ciclo.",
+            "libro": "Ferraudi; Migues"
+          }
+        ]
+      },
+      {
+        "id": "g8",
+        "n": 8,
+        "t": "Independencia en la batería",
+        "sub": "Cuatro extremidades y la voz",
+        "pasos": [
+          {
+            "id": "8-1",
+            "t": "De a 2, de a 3, de a 4",
+            "idea": "Primero dos extremidades, una fija y otra que lee; después tres; después cuatro, siempre con una que se mueve.",
+            "abrir": [
+              [
+                "De a 2",
+                "ise",
+                "De a 2: una fija, otra lee"
+              ],
+              [
+                "De a 3",
+                "ise",
+                "De a 3: dos fijas, una se mueve"
+              ],
+              [
+                "De a 4",
+                "ise",
+                "De a 4: tres fijas, una se mueve"
+              ]
+            ],
+            "prac": [
+              "Cambiá cuál se mueve cada día."
+            ],
+            "listo": "las fijas no se mueven cuando entra la que lee.",
+            "libro": "Chapin; Hernández"
+          },
+          {
+            "id": "8-2",
+            "t": "Ostinato de platillo (Chaffee)",
+            "idea": "El platillo repite, el redoblante en 2 y 4 y el bombo hace figuras. El método: elegir ostinato, decidir cómo tocarlo, recorrer y después improvisar sin el libro.",
+            "abrir": [
+              [
+                "Fat-Back",
+                "ise",
+                "Ostinato de platillo: Fat-Back (Chaffee)"
+              ]
+            ],
+            "prac": [
+              "Las 4 formas de tocar el ostinato.",
+              "Tanto tiempo improvisando como haciendo los ejercicios."
+            ],
+            "listo": "las 22 figuras sin pausa entre una y otra.",
+            "libro": "Chaffee · Time Functioning Patterns, Sección I"
+          },
+          {
+            "id": "8-3",
+            "t": "Jazz: Chapin y los tipos de tiempo",
+            "idea": "El ride con el hi-hat en 2 y 4 y la mano izquierda leyendo; después, del straight al broken time.",
+            "abrir": [
+              [
+                "Ride + caja",
+                "ise",
+                "Ride de jazz + caja (Chapin)"
+              ],
+              [
+                "Tipos de tiempo",
+                "ise",
+                "Tipos de tiempo de jazz (Chaffee)"
+              ]
+            ],
+            "prac": [
+              "Cantá el ride mientras leés."
+            ],
+            "listo": "el ride no se cae con ninguna figura.",
+            "libro": "Chapin · Advanced Techniques; Chaffee · Time Functioning, Sección II"
+          },
+          {
+            "id": "8-4",
+            "t": "Latina en la batería",
+            "idea": "System 1, cáscara, timbal y batería cubana: la clave repartida en las cuatro extremidades.",
+            "abrir": [
+              [
+                "System 1",
+                "ise",
+                "System 1 (Hernández)"
+              ],
+              [
+                "Cáscara fija",
+                "ise",
+                "Cáscara fija (Lázaro)"
+              ],
+              [
+                "Batería cubana",
+                "ise",
+                "Batería cubana: timbal + drums (El Peje)"
+              ]
+            ],
+            "prac": [
+              "Primero cada voz sola con la clave."
+            ],
+            "listo": "el groove completo con la clave en el pie izquierdo.",
+            "libro": "Hernández; Lázaro; El Peje"
+          }
+        ]
+      },
+      {
+        "id": "g9",
+        "n": 9,
+        "t": "Lineal y orquestación",
+        "sub": "Ninguna voz al mismo tiempo que otra",
+        "pasos": [
+          {
+            "id": "9-1",
+            "t": "Lineal en 5 pasos (Johnston)",
+            "idea": "Manos y pie; mano derecha al hi-hat; acento y nota fantasma; derecha al tom de piso; sumar el hi-hat con el pie.",
+            "abrir": [
+              [
+                "Lineal",
+                "tec",
+                "Lineal (Johnston y Chaffee)"
+              ]
+            ],
+            "prac": [
+              "Los 5 pasos de un patrón seguidos."
+            ],
+            "listo": "los 5 pasos a ♩=70 sin cortar.",
+            "libro": "Johnston · Linear Drumming; Chaffee · Linear Time Playing"
+          },
+          {
+            "id": "9-2",
+            "t": "Frases lineales (Chaffee)",
+            "idea": "Grupos de 3 a 8 notas (impares con 1 bombo, pares con 2) combinados en frases de un compás. Se tocan tal cual, con acentos y con adornos.",
+            "abrir": [
+              [
+                "Frases lineales",
+                "tec",
+                "Frases lineales (Chaffee)"
+              ]
+            ],
+            "prac": [
+              "3 compases de groove + 1 de fill."
+            ],
+            "listo": "cada frase del día como groove y como fill.",
+            "libro": "Chaffee · Time Functioning Patterns, Sección III"
+          },
+          {
+            "id": "9-3",
+            "t": "Orquestar",
+            "idea": "El mismo sticking repartido por los tambores y los platillos suena a otra cosa.",
+            "abrir": [
+              [
+                "Orquestar el sticking",
+                "tec",
+                "Orquestar el sticking"
+              ],
+              [
+                "Stickings simétricos",
+                "tec",
+                "Stickings simétricos"
+              ]
+            ],
+            "prac": [
+              "Acentos en un tambor, lo demás en otro."
+            ],
+            "listo": "orquestás 3 stickings distintos sin pensar.",
+            "libro": "Lockett; Chaffee"
+          }
+        ]
+      },
+      {
+        "id": "g10",
+        "n": 10,
+        "t": "Transformar la frase",
+        "sub": "Herramientas para variar cualquier ritmo",
+        "pasos": [
+          {
+            "id": "10-1",
+            "t": "Adición, sustracción, aumentación",
+            "idea": "Correr la frase ±1 o ±2 semicorcheas; estirarla o achicarla; al doble y a la mitad.",
+            "abrir": [
+              [
+                "Adición y sustracción",
+                "tra",
+                "Adición y sustracción"
+              ],
+              [
+                "Aumentación y disminución",
+                "tra",
+                "Aumentación y disminución"
+              ],
+              [
+                "Doble y mitad",
+                "tra",
+                "Doble y mitad"
+              ]
+            ],
+            "prac": [
+              "Una frase de 1 compás, todas las transformaciones."
+            ],
+            "listo": "transformás una frase nueva sin escribirla.",
+            "libro": "Vázquez"
+          },
+          {
+            "id": "10-2",
+            "t": "Negativo, acentos y espacios",
+            "idea": "Tocar los huecos; quitar o mover acentos (Piazzolla); delay, multiplicar y loops irregulares.",
+            "abrir": [
+              [
+                "Negativo",
+                "tra",
+                "Negativo"
+              ],
+              [
+                "Acentos y espacios",
+                "tra",
+                "Acentos y espacios (Piazzolla)"
+              ],
+              [
+                "Delay",
+                "tra",
+                "Delay (Vázquez)"
+              ],
+              [
+                "Loop irregular",
+                "tra",
+                "Multiplicar y loop irregular (Vázquez)"
+              ]
+            ],
+            "prac": [
+              "Elegí una frase y aplicá una transformación por día."
+            ],
+            "listo": "pasás de una transformación a otra en vivo.",
+            "libro": "Vázquez; Piazzolla (rítmica)"
+          },
+          {
+            "id": "10-3",
+            "t": "Gramani: séries",
+            "idea": "Una voz fija y otra que suma y resta en series. Las tres fases: tocar, cantar una parte, cantar todo.",
+            "abrir": [
+              [
+                "La série del día",
+                "gra",
+                "La série del día"
+              ],
+              [
+                "Tres fases",
+                "gra",
+                "Tres fases"
+              ],
+              [
+                "Leituras",
+                "gra",
+                "Leituras de las séries"
+              ]
+            ],
+            "prac": [
+              "Primero lento, en las tres fases."
+            ],
+            "listo": "la série entera en las 3 fases.",
+            "libro": "Gramani · Rítmica"
+          }
+        ]
+      },
+      {
+        "id": "g11",
+        "n": 11,
+        "t": "Métrica avanzada",
+        "sub": "Compases irregulares, modulación y polimetría",
+        "pasos": [
+          {
+            "id": "11-1",
+            "t": "Amalgamas",
+            "idea": "Compases hechos de grupos de 2 y 3. Se cuentan por grupos, no por semicorcheas.",
+            "abrir": [
+              [
+                "Contar los grupos",
+                "ama",
+                "Contar los grupos"
+              ],
+              [
+                "5/16 en uno",
+                "ama",
+                "5/16 «en uno» (Chaffee, estudio 24)"
+              ]
+            ],
+            "prac": [
+              "Decí los grupos (1-2, 1-2-3).",
+              "Sentí el compás entero como un pulso."
+            ],
+            "listo": "tocás 5/16 y 7/8 sin contar en voz alta.",
+            "libro": "Chaffee · Rhythm & Meter Patterns (Meter Studies)"
+          },
+          {
+            "id": "11-2",
+            "t": "Modulación métrica",
+            "idea": "Una subdivisión del tempo viejo se vuelve el pulso del tempo nuevo.",
+            "abrir": [
+              [
+                "Subdivisión y reagrupamiento",
+                "mod",
+                "Subdivisión y reagrupamiento"
+              ],
+              [
+                "Pies al tempo nuevo",
+                "mod",
+                "Pies al tempo nuevo"
+              ],
+              [
+                "Ida y vuelta",
+                "mod",
+                "Ida y vuelta"
+              ],
+              [
+                "Como ilusión (Harrison)",
+                "mod",
+                "Modulación como ilusión (Harrison)"
+              ]
+            ],
+            "prac": [
+              "Con el clic en el tempo viejo; después en el nuevo."
+            ],
+            "listo": "vas y volvés sin que el tempo viejo se corra.",
+            "libro": "Chaffee; Harrison · Rhythmic Illusions"
+          },
+          {
+            "id": "11-3",
+            "t": "Polimetría y polipulsos",
+            "idea": "Dos compases distintos a la vez, que se juntan cada tanto.",
+            "abrir": [
+              [
+                "Polimetría",
+                "mod",
+                "Polimetría"
+              ],
+              [
+                "Polipulsos",
+                "kon",
+                "Polipulsos"
+              ]
+            ],
+            "prac": [
+              "Contá cuándo vuelven a coincidir."
+            ],
+            "listo": "cada parte suena en su compás hasta el reencuentro.",
+            "libro": "Konnakkol; Chaffee"
+          }
+        ]
+      },
+      {
+        "id": "g12",
+        "n": 12,
+        "t": "Tiempo y feel",
+        "sub": "Swing, elasticidad y pulso interno",
+        "pasos": [
+          {
+            "id": "12-1",
+            "t": "Swing",
+            "idea": "Entre la corchea recta y el tresillo hay muchos grados. El swing es elegir cuál.",
+            "abrir": [
+              [
+                "Los grados del medio",
+                "sw",
+                "Los grados del medio"
+              ],
+              [
+                "Semicorchea swing",
+                "sw",
+                "Semicorchea swing"
+              ],
+              [
+                "Elastic Phrase",
+                "sw",
+                "Elastic Phrase y Microritmo"
+              ]
+            ],
+            "prac": [
+              "Mové el deslizador de swing y tocá encima."
+            ],
+            "listo": "tocás 3 grados de swing distintos a pedido.",
+            "libro": "Hoenig; Elastic Phrase"
+          },
+          {
+            "id": "12-2",
+            "t": "Core rhythms sobre la forma",
+            "idea": "El clic se va corriendo (4 tiempos, 2 y 4, sólo el 1, tu pie) hasta que el tiempo lo llevás vos.",
+            "abrir": [
+              [
+                "Clic en 2 y 4",
+                "hoe",
+                "Clic en 2 y 4"
+              ],
+              [
+                "Clic sólo en el 1",
+                "hoe",
+                "Clic sólo en el 1"
+              ],
+              [
+                "Clic desplazado",
+                "hoe",
+                "Clic desplazado"
+              ]
+            ],
+            "prac": [
+              "Cantá el core rhythm."
+            ],
+            "listo": "el clic desplazado no te arrastra.",
+            "libro": "Hoenig · Core rhythms"
+          },
+          {
+            "id": "12-3",
+            "t": "Pulso interno",
+            "idea": "Compases mudos cada vez más largos y tempos que cambian: el metrónomo pasa a ser un control.",
+            "abrir": [
+              [
+                "Tres compases mudos",
+                "tmp",
+                "Tres compases mudos"
+              ],
+              [
+                "Plan con tempo creciente",
+                "tmp",
+                "Plan con tempo creciente"
+              ],
+              [
+                "Microritmo",
+                "tmp",
+                "Microritmo"
+              ]
+            ],
+            "prac": [
+              "Anotá cuánto te corrés."
+            ],
+            "listo": "3 compases mudos y volvés justo.",
+            "libro": "Entrenador RCS; KingMetronome"
+          }
+        ]
+      },
+      {
+        "id": "g13",
+        "n": 13,
+        "t": "Improvisar",
+        "sub": "El último nivel de cada material: usar todo",
+        "pasos": [
+          {
+            "id": "13-1",
+            "t": "Improvisar sobre una base",
+            "idea": "Una parte fija (clave, timeline, marcha) y encima frases que siempre sepan dónde está el 1.",
+            "abrir": [
+              [
+                "Sobre la clave",
+                "cla",
+                "Improvisar sobre la clave"
+              ],
+              [
+                "Sobre la timeline",
+                "eu",
+                "Improvisar sobre la timeline"
+              ],
+              [
+                "Dentro de la marcha",
+                "cng",
+                "Improvisar dentro de la marcha"
+              ]
+            ],
+            "prac": [
+              "2 minutos sin parar."
+            ],
+            "listo": "cada vez que llega el 1, estás en tu lugar.",
+            "libro": "Todas las fuentes"
+          },
+          {
+            "id": "13-2",
+            "t": "Improvisar con herramientas",
+            "idea": "Desplazar, transformar, modular: usar las herramientas como ideas para improvisar.",
+            "abrir": [
+              [
+                "Con desplazamientos",
+                "pul",
+                "Improvisar con desplazamientos"
+              ],
+              [
+                "Transformando",
+                "tra",
+                "Improvisar transformando"
+              ],
+              [
+                "Modulando",
+                "mod",
+                "Improvisar modulando"
+              ]
+            ],
+            "prac": [
+              "Elegí una sola herramienta por día."
+            ],
+            "listo": "el que escucha reconoce la frase original transformada.",
+            "libro": "Vázquez; Harrison"
+          },
+          {
+            "id": "13-3",
+            "t": "Improvisar con todo el cuerpo o el set",
+            "idea": "Stickings, independencia y lineal al servicio de la frase.",
+            "abrir": [
+              [
+                "Con stickings",
+                "tec",
+                "Improvisar con stickings"
+              ],
+              [
+                "Con las 5",
+                "ise",
+                "Improvisar con las 5"
+              ],
+              [
+                "En Adi tala",
+                "kon",
+                "Improvisar en Adi tala"
+              ]
+            ],
+            "prac": [
+              "3 compases de tiempo y 1 de solo; después 2 y 2; después 4 y 4."
+            ],
+            "listo": "tocás 4 y 4 sin perder la forma.",
+            "libro": "Chaffee; Nelson"
+          }
+        ]
+      }
+    ],
+    "materials": [
+      {
+        "id": "pul",
+        "title": "Pulso, contratiempo y desplazamiento",
+        "src": "Ritmática · Vivencia 1 (Módulos 1–3)",
+        "description": "Reconocer los puntos de apoyo del compás, el contratiempo y la semicorchea, moviendo los ataques por todo el compás.",
+        "expHtml": "<h3>Qué es</h3><p>Ritmática organiza la Vivencia 1 en tres módulos: <b>reconocer los tres ejes</b> (pulso, compás, ataques), la <b>división binaria del pulso</b> (el contratiempo) y la <b>subdivisión</b> (semicorcheas).</p>\n <p>Una <b>secuencia</b> es cuántas veces repetís cada ataque antes de moverlo: secuencia 4 = cuatro veces; secuencia 1 = una vez. El <b>desplazamiento ascendente</b> mueve el ataque hacia adelante por los puntos de apoyo; el <b>descendente</b>, hacia atrás.</p>\n <h3>Cómo practicarlo</h3><p>Pies en el pulso, palmas en los ataques, voz contando. Ritmática pide repetir con diferentes velocidades, cambiar timbres y roles, y trabajar solo y en grupo. En el Módulo 2 la cuenta puede ser numérica o con fonemas del Konnakkol.</p>\n <h3>Para improvisar</h3><p>Cuando los desplazamientos salen sin pensar, cada posición del compás es un lugar al que podés ir a propósito: improvisar es elegir cuál, manteniendo pies y cuenta.</p>",
+        "sourcesList": [
+          "Ritmática (Argentina) · Vivencia 1, Módulo 1, ejercicios 1.1–1.3",
+          "Ritmática (Argentina) · Vivencia 1, Módulo 1, ejercicios 1.4–1.7",
+          "Ritmática (Argentina) · Vivencia 1, Módulo 1, ejercicios 1.8–1.11",
+          "Ritmática (Argentina) · Vivencia 1, Módulo 1, ejercicios 1.12–1.13",
+          "Ritmática (Argentina) · Vivencia 1, Módulo 2, ejercicios 2.4–2.7 (opción a)",
+          "Ritmática (Argentina) · Vivencia 1, Módulo 2, ejercicios 2.4–2.7 (opción b, fonemas de Konnakkol)",
+          "Ritmática (Argentina) · Vivencia 1, Módulo 2, ejercicio 2.8",
+          "Ritmática (Argentina) · Vivencia 1, Módulo 3, ejercicios 3.4–3.10",
+          "Ritmática (Argentina) · Vivencia 1, Módulo 3, ejercicios 3.13–3.16",
+          "Aplicación libre de Ritmática (Argentina) · Vivencia 1"
+        ],
+        "explBullets": [
+          "<b>Puntos de apoyo.</b> El compás tiene lugares fijos donde puede caer un ataque: los pulsos y, si subdividís, las partes de cada pulso. Ritmática empieza por reconocerlos uno por uno en 2/4, con un compás de espera para que escuches dónde estás antes de volver a tocar. <b>Para qué:</b> saber siempre en qué lugar del compás estás.",
+          "<b>Desplazamiento ascendente.</b> El mismo ataque se corre un lugar hacia adelante cada vez. La <b>secuencia</b> dice cuántas veces lo repetís antes de moverlo (secuencia 4 = cuatro veces). <b>Para qué:</b> que cada posición del compás se vuelva un lugar conocido y no un accidente.",
+          "<b>Desplazamiento descendente.</b> Igual que el anterior pero hacia atrás. Cuesta más porque el oído tiende a anticipar. <b>Para qué:</b> mover una idea en las dos direcciones sin perder el 1.",
+          "<b>Superposición de ciclos.</b> Dos desplazamientos a la vez: uno sube y otro baja. Se cruzan en el medio del ciclo. <b>Para qué:</b> sostener tu parte mientras otra se mueve de otra manera (la base del tocar en grupo).",
+          "<b>Contratiempo.</b> Es la mitad del pulso, la parte «y». Los pies marcan el pulso, las palmas el contratiempo y la voz recorre división, pulso y contratiempo. <b>Para qué:</b> sentir el pulso aunque no lo toques: el contratiempo sólo existe en relación con él.",
+          "<b>Contar con fonemas.</b> Lo mismo, pero en vez de números usás sílabas del Konnakkol (ta-ka). Las sílabas dan un sonido a cada subdivisión. <b>Para qué:</b> pensar el ritmo como lenguaje y conectar con el material de Konnakkol.",
+          "<b>Inversión de roles.</b> Ahora la voz queda fija en el contratiempo («Tha») y las palmas son las que se mueven. <b>Para qué:</b> que ninguna parte del cuerpo «mande»: cualquiera puede llevar la base o la variación.",
+          "<b>Semicorcheas.</b> La subdivisión en cuatro: cada pulso tiene cuatro lugares (1 e y a). El desplazamiento recorre los dieciséis lugares del compás. <b>Para qué:</b> precisión fina; es la grilla de casi toda la música popular actual.",
+          "<b>Cuenta fija desplazada.</b> La voz cuenta, pero no en el pulso: en la 2ª, 3ª o 4ª semicorchea. El oído tiene que mantener el pulso real aunque la voz diga otra cosa. <b>Para qué:</b> resistir la tendencia a «mover el 1» cuando algo suena desplazado.",
+          "<b>Improvisar con desplazamientos.</b> Con pies y cuenta firmes, elegís a propósito en qué lugar del compás atacar. <b>Para qué:</b> transformar lo que estudiaste en decisiones musicales."
+        ]
+      },
+      {
+        "id": "kon",
+        "title": "Konnakkol: gatis y jathis",
+        "src": "Rodríguez (Seminario FDA-UNLP) · Lisa Young · Mastrogiannidis · Nelson",
+        "description": "Recitar subdivisiones (gati) y acentos regulares sobre ellas (jathi), marcando el tala con las manos.",
+        "expHtml": "<h3>Qué es</h3><p><b>Solkattu</b> es el grupo de sílabas; <b>Konnakkol</b>, el arte rítmico de recitarlas (Rodríguez). El <b>gati</b> es la subdivisión igual del pulso: tisra 3 (ta-ki-te), chatusra 4 (ta-ke-di-mi), khanda 5 (ta-ke-ghi-na-ton), misra 7, sankirna 9 (Lisa Young). El <b>jathi</b> son acentos regulares sobre el gati que arman un ciclo más grande: «el jathi define cuántos golpes completan la frase; el gati, la cantidad de repeticiones» (Mastrogiannidis).</p>\n <h3>Cómo practicarlo</h3><p>Proceso de Lisa Young para tisra jathi 4: metrónomo a 50, tisra cuatro veces para fijar la velocidad, cambiar «ta-ki-te» por «ta-ke-di-mi» a la misma velocidad, acentuar los «ta», y después de 4 clics se completa un ciclo 3:4. Mastrogiannidis agrega: al principio acentuá exagerado para encontrar dónde cae el tiempo fuerte, después decí sólo los «Ta». Siempre staccato y con metrónomo.</p>\n <h3>Para improvisar</h3><p>Rodríguez trabaja el <b>yati</b> (Tha.Dhi.Thom.Nam.ThaKiTa, Dhi.Thom.Nam.ThaKiTa…) como forma que se achica hasta caer en el ciclo. Con gatis y jathis dominados podés recitar frases libres y usar un yati para cerrar en el 1.</p>",
+        "sourcesList": [
+          "Eduardo Adrián Rodríguez · Seminario de Konnakkol (FDA-UNLP), cuadros 1 y 2. Tradición carnática del sur de la India",
+          "Rodríguez · Seminario Konnakkol, Práctica A (Trikala). También en David Nelson, Solkattu Manual, Parte I",
+          "Christos Mastrogiannidis · Konnakol, Lección 2",
+          "Lisa Young · Konnakkol Manual («Jathis»); Mastrogiannidis, Lección 3",
+          "Rodríguez · Seminario Konnakkol, Práctica B (Polipulsos)",
+          "Rodríguez · Seminario Konnakkol, Apunte 2, Práctica D (Chapu Talas). También en Nelson, Konnakkol Manual, caps. 6–8",
+          "Lisa Young · Konnakkol Manual («Laya Rathna», tres velocidades)",
+          "David P. Nelson · Solkattu Manual, Parte I («mōrā series») y Parte II («Exercise Mōrās»)",
+          "Rodríguez · Seminario Konnakkol (Adi tala y yati)"
+        ],
+        "explBullets": [
+          "<b>Solkattu y tala.</b> Solkattu son las sílabas (ta, ta-ka, ta-ki-te, ta-ke-di-mi…); el tala es el ciclo que marcan las manos. Recitar mientras marcás une voz y cuerpo. <b>Para qué:</b> tener un nombre sonoro para cada agrupación.",
+          "<b>Trikala.</b> «Tres velocidades»: 1, 2, 3 y 4 sílabas por pulso, y de vuelta, sin que el pulso cambie (Rodríguez, Práctica A). <b>Para qué:</b> cambiar de subdivisión sin acelerar ni frenar.",
+          "<b>Gati.</b> Es la subdivisión igual del pulso: tisra 3, chatusra 4, khanda 5, misra 7, sankirna 9. Acentuar cada vez otra sílaba te obliga a sentir el grupo completo. <b>Para qué:</b> que cada subdivisión sea pareja y controlada.",
+          "<b>Jathi.</b> Son acentos regulares sobre el gati que arman un ciclo más grande. Tisra jathi 4: grupos de 4 sobre tresillos, y el ciclo cierra a los 4 pulsos (3:4). Lisa Young: fijá la velocidad, cambiá las sílabas y acentuá el «ta». <b>Para qué:</b> es la forma más clara de tocar polirritmias desde la voz.",
+          "<b>Polipulsos.</b> El recitado sigue igual y lo que cambia es la marcación: cada 2, 3 o 4 sílabas (Rodríguez, Práctica B). Aparece un pulso nuevo dentro del mismo tempo. <b>Para qué:</b> preparar la modulación métrica.",
+          "<b>Chapu talas.</b> Ciclos con pulsos largos y cortos en relación 2:1: Trishra 3 (corto-largo), Khanda 5 (largo-corto-largo), Mishra 7 (corto-largo-largo-largo). Cada caja es un akshara (la unidad). <b>Para qué:</b> sentir métricas impares como respiración natural.",
+          "<b>Laya Rathna.</b> La misma frase en tres velocidades (4, 6 y 9 por pulso) con el compás constante (Lisa Young). <b>Para qué:</b> aumentar y disminuir una idea sin perder el marco.",
+          "<b>Mōrā.</b> Una cadencia: la misma frase tres veces, separada por espacios iguales, calculada para terminar justo en el sam (el 1 del ciclo). Es la forma típica de cerrar una idea en la música carnática. <b>Para qué:</b> aprender a «aterrizar» en el 1 desde cualquier lugar, calculando.",
+          "<b>Improvisar en Adi tala.</b> Adi tala dura 8 pulsos: palma y tres dedos, palma y vuelta, palma y vuelta. Recitás libre y cerrás con un yati, una forma que se va achicando hasta caer en el 1. <b>Para qué:</b> armar frases con principio, desarrollo y final."
+        ]
+      },
+      {
+        "id": "cla",
+        "title": "Clave",
+        "src": "Horacio «El Negro» Hernández · Conversations in Clave · Dicciani · Rojas «El Peje» · Márquez · Vergara/Schläpfer · Seminara/Musotto · López · Toro",
+        "description": "Las cuatro claves de Hernández, el sistema de independencia sobre la clave y la cáscara, hasta improvisar encima.",
+        "expHtml": "<h3>Qué es</h3><p>Hernández: «La clave es un ritmo de dos compases que sirve de punto de referencia para todos los ritmos, melodías, formas y danzas de la música cubana. Está siempre presente, aunque no se toque». Hay <b>cuatro claves básicas</b>: son, rumba, 6/8 y bembé. La dirección puede ser 3-2 o 2-3, y una vez que arranca no cambia; la excepción es la clave bembé. En la grilla, los cuadros oscuros son la clave.</p>\n <p>La <b>rumba</b> se puede frasear con un «strict four feel», con un «six feel», o en algún punto entre el binario y el ternario: la notación no alcanza para escribirlo. Si tocás sólo la clave sobre el pie en dos, se escucha cierta <b>«elasticidad»</b>. Hernández lo compara con el ride de jazz (corchea con puntillo y semicorchea estricta o tresillo «laid back») y con el shuffle de Nueva Orleans, «entre los dos, en las grietas».</p>\n <h3>Cómo practicarlo</h3><p>El libro avanza así: Parte 1, las claves y el fraseo combinado (6/8 contra 2/2); Parte 2, el <b>System 1</b>: clave en la mano derecha, hi-hat con el pie en el primer tiempo de cada compás, y variaciones de una a siete notas en la mano izquierda, cantando las corcheas. Partes 3–4: la <b>cáscara</b>; Parte 5: el 6/8 afrocubano; Parte 6: sistemas avanzados; Parte 7: grooves (guaguancó, mambo, songo, mozambique, macuta…). Hernández pide tocarlo «hasta poder hacerlo dormido» y, una vez que sale, que el sonido y el feel sean lo principal. López lleva la clave al cuerpo (clave rítmica corporal).</p>\n <h3>Para improvisar</h3><p>Las Partes 4 y 5 cierran con <b>Applications in Improvisation</b>. Hernández sugiere improvisar repartiendo («breaking up») las variaciones de la mano izquierda por distintos sonidos, con la clave y el pie fijos.</p>",
+        "sourcesList": [
+          "Horacio «El Negro» Hernández · Conversations in Clave, Parte 1 («The Clave Rhythm»)",
+          "Hernández · Conversations in Clave, Parte 1 («Rumba Clave»)",
+          "Hernández · Conversations in Clave, Parte 1 («Combination Phrasing» y «Clave Phrasing: Rhythmic Analysis»)",
+          "Horacio López · Los Tres Golpes, Cuadernillo 1 («Claves rítmicas corporales»)",
+          "Hernández · Conversations in Clave, Parte 2 («System 1»)",
+          "Hernández · Conversations in Clave, Parte 2 («Rumba Clave With One-Note Variations» y siguientes)",
+          "Hernández · Conversations in Clave; Marc Dicciani · Intro to Afro-Cuban Mambo Rhythms («la clave no se da vuelta»)",
+          "Hernández · Conversations in Clave, Partes 3–4 («System 2»); Dicciani (cáscara o palito)",
+          "Juan Carlos Rojas «El Peje» · Timbal y Drums Cubano, Cap. I; Frank Márquez · Manual de Timbal",
+          "Aplicación de Hernández y López al pulso interno",
+          "Hernández · Conversations in Clave, Partes 4–5 («Applications in Improvisation»)"
+        ],
+        "explBullets": [
+          "<b>La clave.</b> Ritmo de dos compases que sirve de referencia para todo en la música cubana; está aunque no suene (Hernández). Hay cuatro básicas: son, rumba, 6/8 y bembé. 3-2 o 2-3 dicen qué lado va primero, y no cambia en una sección. <b>Para qué:</b> es la llave para frasear con autenticidad.",
+          "<b>Clave sobre la subdivisión.</b> Clave en una mano, subdivisiones suaves en la otra. Escuchás exactamente dónde cae cada golpe. <b>Para qué:</b> afinar el lugar de cada nota de la clave.",
+          "<b>Fraseo combinado.</b> La misma clave escrita en 6/8 y en 2/2: la música afrocubana puede ir «en cuatro», «en seis» o entre los dos. Hernández habla de una «elasticidad» que la notación no captura. <b>Para qué:</b> poder pasar de un feel al otro.",
+          "<b>Clave en el cuerpo.</b> López la llama clave rítmica corporal: pies, palmas y voz a la vez. <b>Para qué:</b> internalizarla con todo el cuerpo, no sólo con las manos.",
+          "<b>System 1.</b> El sistema de Hernández: clave en la mano derecha, pie izquierdo en el 1 de cada compás y la voz cantando corcheas. El pie da el ancla; la voz funciona como otra extremidad. <b>Para qué:</b> armar la base fija sobre la que se monta la independencia.",
+          "<b>Variaciones de 1 a 7 notas.</b> Sobre el System 1, la mano izquierda toca grupos de notas seguidas (1, 2… 7 corcheas) empezando en cada corchea del compás. <b>Para qué:</b> que cualquier figura en la mano libre conviva con la clave. Hernández: tocarlo «hasta poder hacerlo dormido».",
+          "<b>Dirección de la clave.</b> Pasar de 3-2 a 2-3 es empezar por el otro compás. En un tema no cambia, pero tenés que poder ubicarte en las dos. <b>Para qué:</b> entrar bien en cualquier arreglo.",
+          "<b>Cáscara.</b> Patrón que se toca sobre el casco del timbal (o el aro); también se lo llama palito (Dicciani). Hernández la usa en el System 2 con acentos marcados. <b>Para qué:</b> es el acompañamiento base de la salsa y el son en batería y timbal.",
+          "<b>Timbal.</b> El timbal (paila cubana) nace de los timbales europeos en el danzón (Márquez, El Peje). El abanico es su frase típica de entrada; la cáscara, el acompañamiento. <b>Para qué:</b> conocer el idioma del instrumento guía de la orquesta cubana.",
+          "<b>Pulso interno con clave.</b> El clic se calla y la clave tiene que estar en su lugar cuando vuelve. <b>Para qué:</b> que la clave viva en vos, no en el metrónomo.",
+          "<b>Improvisar sobre la clave.</b> Clave y pie fijos; la otra mano reparte variaciones por distintos sonidos («breaking them up», Hernández). <b>Para qué:</b> solar sin «cruzarse» de clave."
+        ]
+      },
+      {
+        "id": "dis",
+        "title": "Contrapulso y disociación",
+        "src": "Horacio López · Método de disociación rítmica corporal (El contrapulso)",
+        "description": "Tres funciones a la vez: leer (Círculo), rellenar el contrapulso (Cuadrado) y la base en los pies (Triángulos).",
+        "expHtml": "<h3>Qué es</h3><p>López usa tres símbolos: el <b>Círculo</b> lee el ritmo escrito, el <b>Cuadrado</b> toca el contrapulso (rellena los pulsos que el Círculo no toca) y los <b>Triángulos</b> son la base, alternando los pies. Las Lecturas Comodín se pueden intercambiar en los 34 ejercicios.</p>\n <h3>Cómo practicarlo</h3><p>El método empieza leyendo solo, suma el contrapulso, después la base, y al final las tres funciones juntas. Cierra con el Candombe aplicado a cuatro miembros como cuarteto de percusión.</p>\n <h3>Para improvisar</h3><p>Cuando base y contrapulso andan solos, el Círculo puede leer una lectura que inventás en el momento.</p>",
+        "sourcesList": [
+          "Horacio López · Método de disociación rítmica corporal (El contrapulso), Ejercicio 1",
+          "López · El contrapulso, Ejercicios 2–7",
+          "López · El contrapulso, Ejercicios 8–10",
+          "López · El contrapulso, Ejercicios 11–16",
+          "López · El contrapulso, Ejercicios 17–22",
+          "López · El contrapulso, Ejercicios 23–28",
+          "López · El contrapulso, Ejercicios 29–34",
+          "López · El contrapulso (Candombe a cuatro miembros)",
+          "Aplicación libre de López · El contrapulso"
+        ],
+        "explBullets": [
+          "<b>El Círculo: leer.</b> López usa tres símbolos; el Círculo es la lectura. Primero leer sola, en negras y en corcheas. <b>Para qué:</b> tener la lectura firme antes de sumar otras funciones.",
+          "<b>El Cuadrado: contrapulso.</b> El Cuadrado toca justo donde el Círculo no toca. Juntos completan todos los pulsos. <b>Para qué:</b> escuchar el espacio vacío tanto como el lleno.",
+          "<b>Contrapulso en corcheas.</b> Lo mismo con más resolución: la complementación se hace corchea por corchea. <b>Para qué:</b> precisión y velocidad de reacción.",
+          "<b>Los Triángulos: la base.</b> Los pies alternan derecho e izquierdo marcando el pulso (caminar consciente, en el prólogo de López). <b>Para qué:</b> que el pulso salga del cuerpo y quede libre la cabeza para leer.",
+          "<b>Base y lectura en corcheas.</b> Pies en el pulso, manos leyendo corcheas. <b>Para qué:</b> separar lo que hacen pies y manos.",
+          "<b>Las tres funciones.</b> Círculo, Cuadrado y Triángulos a la vez: leer, completar y marcar. <b>Para qué:</b> es la disociación completa del método.",
+          "<b>Tres funciones en corcheas.</b> Igual, con el contrapulso en corcheas. <b>Para qué:</b> llevar la disociación a la grilla de la música real.",
+          "<b>Candombe.</b> López lo usa como aplicación final: cada miembro, una voz del cuarteto de percusión. <b>Para qué:</b> ver que la disociación es tocar un ensamble con un solo cuerpo.",
+          "<b>Improvisar.</b> Base y contrapulso quedan fijos; el Círculo inventa la lectura. <b>Para qué:</b> improvisar con un piso firme."
+        ]
+      },
+      {
+        "id": "pol",
+        "title": "Polirritmias",
+        "src": "Magadini · Polyrhythms · Piazzolla (Polirritmia) · Lisa Young (Jathis) · KingMetronome",
+        "description": "Dos divisiones iguales del mismo compás a la vez, repartidas entre manos, pies y voz.",
+        "expHtml": "<h3>Qué es</h3><p>Una polirritmia divide el mismo tramo de tiempo en dos cantidades iguales distintas: 3 contra 2, 4 contra 3. En la grilla, la fila de arriba es la primera voz y la de abajo, la segunda; las dos coinciden en el 1.</p>\n <h3>Cómo practicarlo</h3><p>El glosario parte del 3 contra 2: el pie marca 2 y la mano 3. Piazzolla (Batería Contemporánea, «Polirritmia») recorre 2:3, 3:2, 4:3, 3:4, 6:4, 4:6, 2:5, 5:2, 4:5, 5:4, 5:3, 3:5, 3:7, 7:3, 7:4 y 4:7. Después cada mano una voz, después voz y mano, después pies y manos. En Lisa Young los jathis llegan a lo mismo desde el recitado: tisra jathi 4 es un ciclo 3:4.</p>\n <h3>Para improvisar</h3><p>Con una voz fija como base, la otra mano tiene una grilla nueva sobre la cual frasear.</p>",
+        "sourcesList": [
+          "Peter Magadini · Polyrhythms: The Musician's Guide; Daniel «Pipi» Piazzolla · Batería Contemporánea («Polirritmia»)",
+          "Magadini · Polyrhythms; Lisa Young · Konnakkol Manual (Jathis)",
+          "Magadini · Polyrhythms",
+          "Magadini · Polyrhythms; KingMetronome («Poliritmias»)",
+          "Aplicación libre de Magadini y Piazzolla"
+        ],
+        "explBullets": [
+          "<b>Polirritmia.</b> Dos divisiones iguales del mismo tramo de tiempo a la vez: 3 contra 2, 4 contra 3. La grilla tiene tantas cajas como el mínimo común múltiplo; las dos voces coinciden sólo en el 1. <b>Para qué:</b> es la base de la música africana y está en todo el jazz.",
+          "<b>Voz y mano.</b> Una voz cantada y la otra tocada. Cantar una de las dos la vuelve más fácil de escuchar. <b>Para qué:</b> internalizar la relación, no sólo coordinarla.",
+          "<b>Pies y manos.</b> La voz B en los pies. <b>Para qué:</b> que una de las dos sea un pulso estable desde el cuerpo.",
+          "<b>Base muda.</b> El metrónomo calla; las dos voces siguen solas. <b>Para qué:</b> sostener la polirritmia sin referencia externa.",
+          "<b>Improvisar.</b> Una mano sostiene una voz; la otra frasea usando la grilla de la otra. <b>Para qué:</b> usar la polirritmia como lenguaje."
+        ]
+      },
+      {
+        "id": "bp",
+        "title": "Grooves de percusión corporal",
+        "src": "Richard Filz · Body Percussion Sounds and Rhythms",
+        "description": "Estilos con el cuerpo como batería: rock, funk, shuffle, samba, baião, con fills y acompañamiento.",
+        "expHtml": "<h3>Qué es</h3><p>Filz imita la batería con el cuerpo: bombo en el pecho o pisando, redoblante con palmas, hi-hat con chasquidos. En samba y baião los sonidos imitan surdo, shaker, tamborim y agogó. El baião se apoya en el patrón 3-3-2.</p>\n <h3>Cómo practicarlo</h3><p>Cada ritmo por separado, lento, con metrónomo. El Eighth-Note Workout se canta en «ta» sobre un ostinato y después se toca. Los fills se practican solos y después se alternan con el groove: tres compases de groove y el fill en el cuarto.</p>\n <h3>Para improvisar</h3><p>Capítulo 5: el grupo toca tres compases y para en el 1 del cuarto, donde un solista improvisa el fill.</p>",
+        "sourcesList": [
+          "Richard Filz · Body Percussion: Sounds and Rhythms, Cap. 2 («Eighth-Note Workout», ostinatos)",
+          "Filz · Body Percussion, Cap. 3 (Versión 1 de cada estilo)",
+          "Filz · Body Percussion, Cap. 3 (Versiones 2 a 4)",
+          "Filz · Body Percussion, Cap. 3 («Fills»)",
+          "Filz · Body Percussion, Cap. 3 («Song Accompaniments»)",
+          "Filz · Body Percussion, Cap. 5 («Improvising fills»)",
+          "Filz · Body Percussion, Cap. 5; KingMetronome («Armá tu Groove», «Creator»)"
+        ],
+        "explBullets": [
+          "<b>Ostinato y lectura.</b> Filz: un ostinato que no cambia y encima una lectura de corcheas (Eighth-Note Workout), cantada en «ta» antes de tocarla. <b>Para qué:</b> la independencia básica del body percussion.",
+          "<b>Groove simple.</b> El cuerpo imita una batería: pecho = bombo, palmas = redoblante, chasquidos = hi-hat. Primero sólo bombo y redoblante. <b>Para qué:</b> sentir el «esqueleto» del estilo.",
+          "<b>Groove completo.</b> Se suma el hi-hat (chasquidos o shaker). <b>Para qué:</b> tocar el estilo completo con el cuerpo.",
+          "<b>Fill.</b> Interrupción del groove que marca el paso de una parte del tema a otra (Filz). Tres compases de groove y el fill en el cuarto. <b>Para qué:</b> organizar la forma de una canción.",
+          "<b>Acompañamiento.</b> Encadenar grooves y fills como acompañamiento de una canción. <b>Para qué:</b> tocar con otros en vivo.",
+          "<b>Fill improvisado.</b> Filz, capítulo 5: el grupo para en el 1 del cuarto compás y el solista improvisa. <b>Para qué:</b> improvisar sin perder la forma.",
+          "<b>Componer.</b> Armar tu propio groove con fill. <b>Para qué:</b> pasar de reproducir a crear."
+        ]
+      },
+      {
+        "id": "gra",
+        "title": "Gramani: séries y ostinatos",
+        "src": "José Eduardo Gramani · Rítmica",
+        "description": "Las séries del libro, de la lectura sola a la lectura contra ostinatos, en binario y ternario.",
+        "expHtml": "<h3>Cómo se arma una série</h3><p>Gramani: «Los números que dan nombre a la série indican la relación entre los valores»: en la 2-1, si la semicorchea es 1, la corchea es 2. La série tiene tres períodos de cuatro compases: 2-1 / 2-11 / 2-111 / 2-1111, después 22-1 … 22-1111 y 222-1 … 222-1111. Los compases cambian de largo y los apoyos caen siempre en las largas. Se estudia en tres fases: (1) cantar la série y palmear las largas; (2) cantar la série y batir con la mano una secuencia de valores iguales (corcheas, corcheas con puntillo o negras), sin que una voz se subordine a la otra; (3) además, marcar las largas con acentos en el aire con la otra mano, «como si dirigieras tu propia voz». Después, invertir.</p><h3>Qué es</h3><p>Gramani organiza <i>Rítmica</i> como un recorrido: primero las <b>Séries</b> (2-1, 3-1, 3-2-1, 4-2-3-1, 3-1-2-4, 3-2) con sus lecturas y con pausas; después las <b>Estruturas de Pulsações</b>; los <b>Divertimentos</b>, Pavanas y Alternando; las <b>lecturas con ostinato rítmico</b> y los ostinatos en estilo brasileño (Sambas I–V); 6/8, Valsa, 4/8 y 9/16; y al final acelerando, ralentando, cambios de andamento y ternario contra cuaternario.</p>\n <h3>Cómo practicarlo</h3><p>Seguí el orden del libro. El ejercicio del glosario lo resume en tres fases: cantá la serie, palmeá las notas largas, dirigí los acentos. Después, binario contra ternario con ostinato.</p>\n <h3>Para improvisar</h3><p>Con un ostinato en el cuerpo y las séries en la cabeza, podés cantar frases nuevas armadas con esas células.</p>",
+        "sourcesList": [
+          "José Eduardo Gramani (Brasil) · Rítmica, «Séries» – Como estudar, 1ª fase",
+          "Gramani · Rítmica, «Séries» – 2ª fase",
+          "Gramani · Rítmica, «Séries» – 3ª fase",
+          "Gramani · Rítmica, «Séries 2-1 e 3-1 com Pausas»",
+          "Gramani · Rítmica, «Estruturas de Pulsações I e II»",
+          "Gramani · Rítmica, «5(3+2), 7, 6 a 2 e a 3»",
+          "Gramani · Rítmica, «Divertimentos», «Pavanas», «Alternando»",
+          "Gramani · Rítmica, «Leituras com Ostinato Rítmico»",
+          "Gramani · Rítmica, «Exercícios sobre Ostinato em Estilo bem Brasileiro» y «Sambas I–V»",
+          "Gramani · Rítmica, «Melodia em 6/8», «Valsa», «Leituras em 4/8 e 9/16»",
+          "Gramani · Rítmica, «Acelerando e Ralentando», «Mudanças de Andamento»",
+          "Gramani · Rítmica, «Ternário e Quaternário»",
+          "Gramani · Rítmica («crie outras séries», «componha melodias»)"
+        ],
+        "explBullets": [
+          "<b>La série (fase 1).</b> Gramani: cantar la série y palmear las largas. Las palmas caen en los apoyos de cada estructura. <b>Para qué:</b> memorizar la série y respetar la acentuación natural de cada célula.",
+          "<b>Série y valores iguales (fase 2).</b> Cantás la série y la mano bate una secuencia regular (corcheas, corcheas con puntillo o negras). Son dos líneas independientes: «contrapunto, no armonía». <b>Para qué:</b> que una voz no se subordine a la otra.",
+          "<b>Los acentos (fase 3).</b> Además, la otra mano marca las largas con acentos en el aire, como si dirigieras tu voz. «El gesto tiene que mandar a la voz». <b>Para qué:</b> disciplina interior: tres planos a la vez.",
+          "<b>Pausas.</b> Cada compás de la série con pausas agregadas, que funcionan como elemento fijo. <b>Para qué:</b> medir el silencio con la misma precisión que el sonido.",
+          "<b>Estructuras de pulsaciones.</b> Un número de pulsos agrupado de distintas formas (8 = 3+3+2, 6 = 3+3 o 2+2+2) contra una marcación regular. <b>Para qué:</b> escuchar la agrupación sin perder la marcación.",
+          "<b>5 y 7.</b> Motivos en 5 (3+2) y 7 contrapuestos a la marcación regular, y el 6 pensado en 2 y en 3. <b>Para qué:</b> métricas impares con naturalidad.",
+          "<b>Compases que alternan.</b> Gramani contrapone la alternancia de compases a movimientos regulares (Divertimentos, Alternando). <b>Para qué:</b> cambiar de compás sin perder el flujo.",
+          "<b>Lectura contra ostinato.</b> Una lectura arriba y un ostinato fijo abajo. <b>Para qué:</b> independencia de lectura.",
+          "<b>Ostinato en 2.</b> Gramani tiene ejercicios sobre ostinato «em estilo bem brasileiro» y cinco Sambas. <b>Para qué:</b> leer sobre un groove.",
+          "<b>Binario y ternario.</b> Leer en 6/8 mientras las manos marcan la negra con puntillo y las corcheas. <b>Para qué:</b> sentir los dos niveles del compás compuesto.",
+          "<b>Cambios de tempo.</b> Acelerando, ralentando y cambios de andamento. <b>Para qué:</b> mantener las proporciones cuando el tempo cambia.",
+          "<b>Ternario contra cuaternario.</b> 3 y 4 notas en el mismo pulso: una polirritmia 3:4 dentro de cada tiempo. <b>Para qué:</b> el cierre del libro de Gramani.",
+          "<b>Improvisar.</b> Cantar frases nuevas con células de las séries sobre un ostinato. <b>Para qué:</b> Gramani sugiere crear otras séries y componer melodías con ellas."
+        ]
+      },
+      {
+        "id": "lec",
+        "title": "Lectura rítmica",
+        "src": "KingMetronome (Lectura Rítmica) · Entrenador RCS (Lectura) · Cooper y Meyer · Bellson · Langone",
+        "description": "Leer y tocar figuras en todas las subdivisiones, de corcheas a fusas y grupos irregulares.",
+        "expHtml": "<h3>Qué es</h3><p>El módulo de Lectura Rítmica de KingMetronome trabaja tresillos, quintillos, seisillos, fusas y más. En el Entrenador RCS, «Lectura» se hace en la grilla: ● grave, ▲ agudo y la celda vacía es silencio.</p>\n <h3>Cómo practicarlo</h3><p>Leé en voz alta la subdivisión del día con el clic, después tocá sólo las figuras escritas. Para cambiar de subdivisión sin perder el pulso, encadená dos variantes del día cada 4 compases.</p>\n <h3>Para improvisar</h3><p>Cada subdivisión que leés sin pensar es un color disponible para frasear.</p>",
+        "sourcesList": [
+          "KingMetronome («Metrónomo», «Lectura Rítmica»); Paul Hindemith · Adiestramiento elemental para músicos",
+          "KingMetronome («Lectura Rítmica»); Louis Bellson · Modern Reading Text in 4/4",
+          "Entrenador RCS de Santiago Camargo («Lectura», grilla ● ▲)",
+          "KingMetronome; Steve Langone · Advanced Rhythmic Concepts",
+          "Grosvenor Cooper y Leonard B. Meyer · The Rhythmic Structure of Music (1960)",
+          "Aplicación libre"
+        ],
+        "explBullets": [
+          "<b>Subdivisión.</b> Cuántas partes iguales tiene cada pulso: 2 corcheas, 3 tresillos, 4 semicorcheas, 5 quintillos… Primero decirla en voz alta. <b>Para qué:</b> tener la grilla en la cabeza antes de leer.",
+          "<b>Lectura.</b> Tocar sólo las figuras escritas, con la subdivisión pensada. <b>Para qué:</b> leer cualquier ritmo a primera vista.",
+          "<b>Grilla grave/agudo.</b> Como en el Entrenador RCS: ● grave, ▲ agudo, vacío = silencio. <b>Para qué:</b> leer timbre además de ritmo.",
+          "<b>Cambiar de subdivisión.</b> Un compás en cada subdivisión sin parar. <b>Para qué:</b> pasar de una grilla a otra sin que se mueva el pulso.",
+          "<b>Agrupamientos de Cooper y Meyer.</b> Los cinco pies rítmicos: yambo (débil-fuerte), troqueo (fuerte-débil), anapesto (débil-débil-fuerte), dáctilo (fuerte-débil-débil) y anfíbraco (débil-fuerte-débil). <b>Para qué:</b> escuchar que el ritmo se organiza en grupos con un acento, no en notas sueltas.",
+          "<b>Improvisar.</b> Pasar por las subdivisiones del día inventando. <b>Para qué:</b> usar cada subdivisión como un color."
+        ]
+      },
+      {
+        "id": "hoe",
+        "title": "Core rhythms sobre la forma",
+        "src": "Ari Hoenig y Johannes Weidenmueller · Intro to Polyrhythms (Vol. 1) y Metric Modulations (Vol. 2)",
+        "description": "Superponer un «core rhythm» al tiempo original sin perderlo, primero con el clic y después sólo con tu pie, sobre una forma.",
+        "expHtml": "<h3>Qué es</h3><p>Hoenig y Weidenmueller: la <b>modulación métrica</b> cambia el tempo de manera que el nuevo tenga una relación matemática con el original (por ejemplo, la blanca del tempo original pasa a ser la negra del nuevo: medio tiempo). En sus libros la aplican <b>superpuesta</b> sobre una forma cuya armonía y feel quedan intactos: se crea la ilusión de que el tempo cambia, cuando en realidad no cambia.</p>\n <p>Un <b>core rhythm</b> es una subdivisión agrupada: la negra con puntillo es corcheas de a tres. El Vol. 1 trabaja negras con puntillo, tresillos de corchea y tresillos de negra; el Vol. 2, corcheas de a 5 y de a 7, tresillos de a 4, 5 y 7, blancas, negras con puntillo en 5/4 y 7/4, y quintillos. Un <b>core groove</b> es un core rhythm tocado de a 2, 3, 4 o 5 (un swing, una samba o una bossa superpuesta a otro feel). Lo aplican sobre un blues de 12 compases en 4/4 y en 3/4, rhythm changes y una forma AABA de 32 compases, porque la forma da el marco para crear tensión y resolverla.</p>\n <h3>Cómo practicarlo</h3><p>Antes de tocarlo en el instrumento, palmealo, decilo o cantalo. Sea cual sea el core rhythm, el tiempo original sigue siendo tu referencia. Los autores proponen: palmear el core rhythm con el metrónomo en los cuatro tiempos, después en 2 y 4, después sólo en el 1, y después cambiar el metrónomo por el pie; luego cantarlo mientras palmeás 4, 2 y 4 o el 1; caminando, pensar los pasos como blancas o negras. En el Vol. 2 suman cantar la melodía de una canción mientras palmeás el core rhythm (sin cambiar el ritmo de la melodía), el metrónomo en contratiempo y, en rítmicas de tresillo, en la 3ª o la 2ª corchea del tresillo. Y practicarlo en muchos tempos, hasta justo debajo de donde todavía escuchás las subdivisiones.</p>\n <h3>Para improvisar</h3><p>Los autores piden aprender los ejemplos sobre todo de oído, para que las decisiones musicales las dicte la emoción y no la matemática. Sobre la forma, entrar y salir del core groove es una forma de crear tensión y resolverla.</p>",
+        "sourcesList": [
+          "Ari Hoenig y Johannes Weidenmueller · Intro to Polyrhythms (Vol. 1) y Metric Modulations (Vol. 2), «Practice Tips»",
+          "Hoenig y Weidenmueller, «Practice Tips» (metrónomo en 2 y 4)",
+          "Hoenig y Weidenmueller, «Practice Tips» (metrónomo en el 1)",
+          "Hoenig y Weidenmueller, «Practice Tips» (reemplazar el metrónomo por el pie)",
+          "Hoenig y Weidenmueller, «Practice Tips» (cantar el core rhythm)",
+          "Hoenig y Weidenmueller, Vol. 2, «Practice Tips» (sobre una melodía)",
+          "Hoenig y Weidenmueller, Vol. 2, «Advanced practice tips»",
+          "Hoenig y Weidenmueller («Forms»: blues de 12, rhythm changes, AABA)"
+        ],
+        "explBullets": [
+          "<b>Core rhythm.</b> Hoenig y Weidenmueller: una subdivisión agrupada (la negra con puntillo son corcheas de a 3). Superpuesta al compás, crea la ilusión de otro tempo. <b>Para qué:</b> es la base de la modulación métrica superpuesta del jazz actual.",
+          "<b>Clic en 2 y 4.</b> El clic sólo marca 2 y 4, como en el jazz. El 1 lo tenés que sentir vos. <b>Para qué:</b> depender menos del metrónomo.",
+          "<b>Clic sólo en el 1.</b> Menos referencias todavía. <b>Para qué:</b> sostener el compás entero desde adentro.",
+          "<b>Tu pie como metrónomo.</b> El clic se calla y el pie lleva el tiempo original. «El tiempo original tiene que seguir siendo tu referencia». <b>Para qué:</b> el metrónomo interno.",
+          "<b>Cantar el core rhythm.</b> La voz lo dice mientras las palmas marcan el pulso. <b>Para qué:</b> internalizarlo antes de llevarlo al instrumento.",
+          "<b>Sobre una melodía.</b> Cantar un tema que sepas mientras palmeás el core rhythm, sin cambiar el ritmo de la melodía. <b>Para qué:</b> superponer sin que la melodía se «acomode».",
+          "<b>Clic desplazado.</b> El clic suena en contratiempo o en la última corchea del tresillo. <b>Para qué:</b> no perderte cuando la referencia está corrida.",
+          "<b>Sobre la forma.</b> Aplicarlo sobre un blues de 12 compases: entrar al core groove crea tensión y volver al tiempo original la resuelve. <b>Para qué:</b> usarlo en un tema real."
+        ]
+      },
+      {
+        "id": "sw",
+        "title": "Swing y elasticidad",
+        "src": "Hernández (elasticidad de la clave) · Hoenig (rítmicas «swung») · Piazzolla (semicorchea swing) · Filz (Shuffle) · KingMetronome (Elastic Phrase, Microritmo, Binaria a Ternaria)",
+        "description": "El espacio entre el binario y el ternario: tocar recto, tocar en tresillo y todo lo que hay en el medio sin mover el pulso.",
+        "expHtml": "<h3>Qué es</h3><p>Hernández describe la rumba como una clave que se frasea «con un strict four feel», «con un six feel» o «en algún punto entre esos dos metros», y dice que la notación no puede capturarlo. Tocando sólo la clave sobre el pie en dos, se escucha cierta <b>«elasticidad»</b>. Lo mismo pasa en el jazz: el ride se puede tocar como corchea con puntillo y semicorchea estricta o con un tresillo más «laid back», y el shuffle de Nueva Orleans cae «entre los dos, en las grietas».</p>\n <p>En el metrónomo de abajo, el deslizador de <b>swing</b> mueve la segunda corchea de cada par: 50 % es recto; 67 % es tresillo; los valores intermedios son ese «entre». En semicorcheas, mueve la segunda de cada par de semicorcheas (la «semicorchea swing» de Piazzolla).</p>\n <h3>¿Elastic Phrase y Microritmo son swing?</h3><p>En parte. Por lo que muestra KingMetronome, <b>Microritmo</b> es un «slider de phrasing infinito entre el pulso recto y el groove cargado»: es lo más parecido al swing, y está basado en la Teoría General del Ritmo de Malcolm Braff (no está en tu biblioteca). <b>Elastic Phrase</b> es más amplio: «frases elásticas con subdivisiones y pesos personalizables», o sea que no sólo corre la corchea de atrás, sino que te deja darle a cada subdivisión un peso distinto. El swing es un caso de elasticidad; la elasticidad no es sólo swing.</p>\n <h3>Para improvisar</h3><p>Poder elegir dónde cae la subdivisión, sin mover el pulso, es una herramienta expresiva: la misma frase recta, cargada o en tresillo dice cosas distintas.</p>",
+        "sourcesList": [
+          "KingMetronome («Adaptación Binaria a Ternaria»)",
+          "KingMetronome («Microritmo»); Hernández (elasticidad)",
+          "Horacio «El Negro» Hernández · Conversations in Clave («Rumba Clave», «Combination Phrasing»)",
+          "Hoenig y Weidenmueller, Vol. 2 (metrónomo en la 3ª corchea del tresillo)",
+          "Daniel «Pipi» Piazzolla · Batería Contemporánea («semicorchea swing»); Filz («Shuffle»)",
+          "KingMetronome («Elastic Phrase», «Microritmo», basado en Malcolm Braff)",
+          "Aplicación libre"
+        ],
+        "explBullets": [
+          "<b>Recto y tresillo.</b> La segunda corchea de cada par puede caer en la mitad (50 %, recto) o en el último tercio (67 %, tresillo). <b>Para qué:</b> escuchar los dos extremos del swing.",
+          "<b>Los grados del medio.</b> Entre recto y tresillo hay infinitos puntos: eso es lo que distingue estilos y músicos. <b>Para qué:</b> elegir tu swing.",
+          "<b>La rumba elástica.</b> Hernández: la clave de rumba se frasea «en cuatro», «en seis» o entre los dos; la notación no alcanza. <b>Para qué:</b> entender que el swing también está en la música afrocubana.",
+          "<b>Clic en el tresillo.</b> Hoenig: para rítmicas con swing, el clic en la 3ª corchea del tresillo. <b>Para qué:</b> sentir el swing desde adentro.",
+          "<b>Semicorchea swing.</b> El swing aplicado a las semicorcheas (Piazzolla), como en el shuffle de Filz. <b>Para qué:</b> grooves con swing en semicorcheas.",
+          "<b>Elasticidad.</b> Elastic Phrase de KingMetronome deja dar peso distinto a cada subdivisión; Microritmo va de recto a «groove cargado». <b>Para qué:</b> ver que el swing es un caso de algo más amplio.",
+          "<b>Improvisar moviendo el swing.</b> Cambiar el swing en medio de la frase sin mover el pulso. <b>Para qué:</b> usar el microtiempo como expresión."
+        ]
+      },
+      {
+        "id": "ipa",
+        "title": "Independencia parado",
+        "src": "López (Disociación: Círculo, Cuadrado, Triángulos) · BAPNE (alternancias motoras, disociación) · Ritmática (superposición de ciclos) · Filz (ostinatos)",
+        "description": "Palmas, pies y voz: todas las combinaciones de a 2 y de a 3, con una parte fija y otra que se mueve, alternando y pasándose el patrón.",
+        "expHtml": "<h3>Qué es</h3><p>Independencia es poder sostener una parte mientras otra cambia, y poder pasar una parte de una extremidad a otra sin que se caiga nada. López lo organiza en tres funciones: la <b>base</b> (Triángulos, los pies), el <b>contrapulso</b> (Cuadrado) y la <b>lectura</b> (Círculo). BAPNE trabaja las <b>alternancias motoras</b> y la disociación entre extremidades y voz. Ritmática superpone ciclos desplazados.</p>\n <h3>Las 12 combinaciones</h3><p>Con palmas, pies y voz hay: 6 combinaciones de a 2 (una fija, la otra se mueve, en los dos sentidos), 3 de a 3 con dos fijas y una que se mueve, y 3 de a 3 con una fija y dos que se mueven. Son las variantes del ciclo: 3 por día, las 12 en 4 días.</p>\n <h3>Qué toca la parte fija y qué la que se mueve</h3><p>La parte fija empieza con el <b>pulso en negras</b>; cuando sale, pasa al <b>contrapulso</b> y después a la <b>clave</b> (son o rumba). La parte que se mueve <b>lee</b>: las Lecturas Comodín de López, una lectura de Bellson o cualquier lectura que ya domines. La voz puede contar, decir sílabas de Konnakkol o cantar la lectura.</p>\n <h3>Para improvisar</h3><p>Cuando cualquier combinación sale sin pensar, la parte que se mueve deja de leer y empieza a inventar.</p>",
+        "sourcesList": [
+          "Horacio López (Círculo, Cuadrado, Triángulos); método BAPNE de Javier Romero-Naranjo (disociación)",
+          "López; BAPNE (alternancias motoras)",
+          "López (contrapulso); BAPNE (alternancias motoras)",
+          "Filz (ostinatos); López",
+          "Ritmática (superposición de ciclos)",
+          "López (claves rítmicas corporales); Hernández",
+          "Aplicación libre"
+        ],
+        "explBullets": [
+          "<b>Una fija, otra se mueve.</b> Es la definición práctica de independencia: una parte sostiene y la otra varía. <b>Para qué:</b> el primer paso de toda disociación.",
+          "<b>Cambiar de roles.</b> Las dos partes intercambian lo que tocan sin cortar. <b>Para qué:</b> que ninguna extremidad sea «la que lleva el tiempo».",
+          "<b>Alternar sin superponer.</b> Una sola frase repartida entre dos o más partes: donde toca una, la otra calla (como el contrapulso de López o el hocket). <b>Para qué:</b> fluidez entre extremidades.",
+          "<b>Pasar el patrón.</b> La parte que se mueve viaja de una extremidad a otra. <b>Para qué:</b> mover una idea por el cuerpo.",
+          "<b>Desplazar.</b> La misma frase en dos partes, una corrida una corchea (la superposición de ciclos de Ritmática). <b>Para qué:</b> canon rítmico con tu propio cuerpo.",
+          "<b>Con clave fija.</b> La parte fija toca la clave. <b>Para qué:</b> unir independencia y fraseo afrocubano.",
+          "<b>Improvisar.</b> Lo fijo sostiene; lo que se mueve inventa. <b>Para qué:</b> improvisar sin que se caiga la base."
+        ]
+      },
+      {
+        "id": "ise",
+        "title": "Independencia sentado (4 extremidades + voz)",
+        "src": "Hernández (System 1) · Lázaro (Ejercicios de independencia con la cáscara) · Dicciani (cáscara con clave) · Kettner (Brazilian Rhythms) · Rojas «El Peje» (Timbal y Drums Cubano) · Chester · Dahlgren/Fine · López",
+        "description": "Mano derecha, mano izquierda, pie derecho, pie izquierdo y voz: de a 2, de a 3, de a 4 y las 5, manteniendo y moviendo partes.",
+        "expHtml": "<h3>Qué es</h3><p>Lo mismo que parado, con cinco voces: <b>MD, MI, PD, PI y voz</b>. Hay 10 pares, 10 tríos, 5 cuartetos y 1 quinteto. Cada nivel tiene su propio ciclo, así que las variantes del día cambian según en qué nivel estés.</p>\n <p>Es la lógica de los métodos de independencia de batería: Chester (The New Breed) trabaja un ostinato fijo con lectura encima; Dahlgren y Fine (4-Way Coordination), las cuatro extremidades. Hernández arma su <b>System 1</b> con la clave en la mano derecha y el hi-hat con el pie en el 1 de cada compás, mientras la mano izquierda toca variaciones y la voz canta las corcheas. Lázaro tiene 60 ejercicios de independencia con la <b>cáscara</b> fija. Dicciani: la clave es un ritmo «fijo», que no se da vuelta ni se permuta; la cáscara (o «palito») se toca con la clave y viene de tradiciones folklóricas. Kettner muestra cómo repartir los instrumentos de una batucada de maracatu entre las extremidades.</p>\n <h3>Qué toca la parte fija y qué la que se mueve</h3><p>Como parado: lo fijo empieza en negras, pasa a contrapulso y después a clave o cáscara; lo que se mueve lee (Lecturas de López, Bellson, Syncopation, los ejercicios de Lázaro). Sentado podés tocar sobre los muslos, el pecho y el piso, o en la batería.</p>\n <h3>Para improvisar</h3><p>Con cuatro partes firmes, la quinta es libre. El último nivel rota cuál improvisa.</p>",
+        "sourcesList": [
+          "Gary Chester · The New Breed; Marvin Dahlgren y Elliot Fine · 4-Way Coordination",
+          "Chester · The New Breed",
+          "Chester · The New Breed (ostinato + lectura)",
+          "Chester · The New Breed; López",
+          "Dahlgren y Fine · 4-Way Coordination",
+          "Dahlgren y Fine · 4-Way Coordination",
+          "Dahlgren y Fine · 4-Way Coordination",
+          "Horacio «El Negro» Hernández · Conversations in Clave, Parte 2 («System 1»)",
+          "Andrew A. Lázaro · Ejercicios de independencia con la cáscara (timbal); Hernández («System 2»)",
+          "Scott Kettner · Brazilian Rhythms for Drum Set (Maracatu)",
+          "Juan Carlos Rojas «El Peje» · Timbal y Drums Cubano, Caps. IV–V",
+          "Chester; Dahlgren y Fine",
+          "Aplicación libre"
+        ],
+        "explBullets": [
+          "<b>Pares.</b> Con cinco voces (MD, MI, PD, PI y voz) hay 10 pares. Una fija y otra lee, en los dos sentidos. <b>Para qué:</b> conocer cada par de extremidades por separado.",
+          "<b>Pasar el patrón entre dos.</b> La lectura cambia de extremidad en el segundo compás. <b>Para qué:</b> soltura entre lados del cuerpo.",
+          "<b>Tríos: dos fijas.</b> Dos ostinatos y una lectura encima, rotando cuál lee (como Chester en The New Breed). <b>Para qué:</b> ostinato doble con lectura.",
+          "<b>Tríos: una fija.</b> Una base y dos extremidades que se reparten la lectura. <b>Para qué:</b> fraseo entre extremidades sobre una base.",
+          "<b>El patrón viaja en tres.</b> La lectura recorre las tres extremidades del trío. <b>Para qué:</b> orquestar una idea.",
+          "<b>Cuartetos.</b> Tres fijas y una que lee: la batería completa (Dahlgren y Fine, 4-Way Coordination). <b>Para qué:</b> independencia de cuatro.",
+          "<b>El patrón viaja en cuatro.</b> La lectura pasa por las cuatro extremidades. <b>Para qué:</b> orquestar con todo el cuerpo.",
+          "<b>System 1 con las cinco.</b> Hernández: clave, pie en el 1, voz en corcheas y variaciones en la otra mano. <b>Para qué:</b> las cinco voces en un sistema musical real.",
+          "<b>Cáscara fija.</b> La cáscara en la mano derecha y lectura en la izquierda (Lázaro tiene 60 ejercicios así). <b>Para qué:</b> la independencia típica del timbal y la batería latina.",
+          "<b>Orquestar una batucada.</b> Kettner reparte el maracatu: alfaia en el bombo, caixa en el tambor, después gonguê en el hi-hat y agogô en el ride, dejando libre la mano derecha. <b>Para qué:</b> pensar las extremidades como instrumentos de un ensamble.",
+          "<b>Batería cubana.</b> El Peje fusiona timbal y drums: cáscara, abanico, bombo y hi-hat a la vez. <b>Para qué:</b> llevar la independencia a un estilo concreto.",
+          "<b>Las cinco.</b> Cuatro fijas y una que se mueve. <b>Para qué:</b> la independencia completa.",
+          "<b>Improvisar con las cinco.</b> Rota cuál improvisa cada 8 compases. <b>Para qué:</b> improvisar desde cualquier extremidad."
+        ]
+      },
+      {
+        "id": "eu",
+        "title": "Timelines y ritmos euclidianos",
+        "src": "Godfried Toussaint · The Geometry of Musical Rhythm · Jazz Lab (Negative Rhythms)",
+        "description": "Las seis timelines de Toussaint y los ritmos euclidianos en notación de cajas: tocarlas, rotarlas y tocar su negativo.",
+        "expHtml": "<h3>Qué es</h3><p>Toussaint escribe los ritmos en <b>notación de cajas</b>: cada caja es un pulso y las llenas son los golpes. Sobre 16 pulsos con 5 golpes hay 4368 ritmos posibles, pero seis se impusieron como <b>timelines</b> en el mundo: shiko [4-2-4-2-4], son [3-3-4-2-4], rumba [3-4-3-2-4], soukous [3-3-4-1-5], gahu [3-3-4-4-2] y bossa-nova [3-3-4-3-3]. Los números son las distancias entre golpes.</p>\n <p>Los <b>ritmos euclidianos</b> E(k,n) reparten k golpes en n pulsos de la forma más pareja posible, con el algoritmo de Euclides. El tresillo cubano es E(3,8); el cinquillo, E(5,8) [2-1-2-1-2]; E(5,12) [3-2-3-2-2] es una timeline de los pigmeos aka; E(7,12) [2-1-2-2-1-2-2], una campana de Ghana y Guinea; E(5,16) [3-3-3-3-4], una rotación de la bossa-nova.</p>\n <h3>Negativo y rotaciones</h3><p>El <b>negativo</b> son los pulsos vacíos (Toussaint los trata como ritmos complementarios; Jazz Lab propone tocar la timeline con una mano y su negativo con la otra). Una <b>rotación</b> es la misma timeline empezando en otro golpe: Toussaint lo llama collar (necklace).</p>\n <h3>Para improvisar</h3><p>Con la timeline fija, cualquier frase se mide contra ella, como con la clave.</p>",
+        "sourcesList": [
+          "Godfried T. Toussaint · The Geometry of Musical Rhythm, cap. 7 («Six Distinguished Rhythm Timelines»)",
+          "Toussaint, caps. 3 y 7 (timelines)",
+          "Toussaint, cap. 23 («Complementary Rhythms»); Jazz Lab · Negative Rhythms",
+          "Toussaint, cap. 14 («Necklaces and Bracelets»)",
+          "Toussaint; Jazz Lab («tocá el ritmo con una mano y el negativo con la otra»)",
+          "Aplicación libre"
+        ],
+        "explBullets": [
+          "<b>Notación en cajas.</b> Cada caja es un pulso; las llenas, golpes (Toussaint). Los números entre corchetes son las distancias entre golpes: el son es [3-3-4-2-4]. <b>Para qué:</b> leer cualquier timeline de un vistazo.",
+          "<b>Timeline.</b> Patrón fijo que organiza toda la música de un estilo (la clave es una). Con el pulso en los pies sentís cómo «tira» contra él. <b>Para qué:</b> tener una referencia como la clave en cualquier estilo.",
+          "<b>Negativo / complementario.</b> Los pulsos vacíos forman otro ritmo (Toussaint, ritmos complementarios; Jazz Lab). <b>Para qué:</b> llenar espacios con precisión.",
+          "<b>Rotaciones (collares).</b> La misma secuencia empezando en otro golpe: Toussaint muestra que muchas timelines del mundo son rotaciones de otras. <b>Para qué:</b> reconocer parentescos entre ritmos.",
+          "<b>Timeline y negativo juntos.</b> Una mano cada uno: se completan sin chocar. <b>Para qué:</b> independencia con un objetivo musical.",
+          "<b>Improvisar.</b> Sobre la timeline fija. <b>Para qué:</b> lo mismo que con la clave, en cualquier tradición."
+        ]
+      },
+      {
+        "id": "fol",
+        "title": "Folklore: 6/8 y 3/4 a la vez",
+        "src": "Eduardo Ferraudi · Ritmos del Folclore · Aguilar · Folklore para armar · Cruz y Rivero (bombo legüero)",
+        "description": "La polirritmia del folklore argentino: el agudo en 6/8 y el grave en 3/4, en vidala, zamba y chaya.",
+        "expHtml": "<h3>Qué es</h3><p>Ferraudi describe así la «característica polirrítmica» del folklore: «mientras que en la zona aguda (melodía e instrumentación de sonoridades agudas) predomina el compás de 6/8, en la zona grave (parche del bombo, instrumentación de sonoridades graves), predomina el compás de 3/4». Aclara que no es fijo: en momentos breves los compases se igualan o se intercambian.</p><p>En la grilla, las 6 cajas de cada compás son corcheas: el <b>6/8</b> acentúa la 1ª y la 4ª (dos grupos de 3); el <b>3/4</b> acentúa la 1ª, la 3ª y la 5ª (tres grupos de 2).</p><h3>Los ritmos</h3><p>Ferraudi: de la vidala se desprenden la zamba, la cueca y la chaya. En la <b>vidala</b> el acompañamiento acentúa la 1ª y la 3ª negra del 3/4, «como si se marcaran los acentos del parche del bombo». La <b>zamba</b> se diferencia en que «se acentúa el 2do tiempo del 3/4, con un levare de éste a modo de refuerzo». En la <b>chaya</b> predomina el 6/8 o pulsos sueltos de 3/8. Aguilar (Folklore para armar) trabaja la misma superposición en zamba, chacarera, gato, cueca, vidala y carnavalito; Cruz y Rivero la llevan al bombo legüero.</p><h3>Para improvisar</h3><p>Con un estrato fijo, el otro puede frasear libre sin perder el carácter del ritmo.</p>",
+        "sourcesList": [
+          "Eduardo Ferraudi · Ritmos del Folclore («característica polirrítmica»)",
+          "Ferraudi · Ritmos del Folclore",
+          "Ferraudi · Ritmos del Folclore («Estilos desprendidos del patrón rítmico de baguala y vidala»)",
+          "Ferraudi · Ritmos del Folclore («Patrón rítmico de zamba»)",
+          "Ferraudi · Ritmos del Folclore («Patrón rítmico de chaya»)",
+          "Aplicación libre de Ferraudi; Aguilar · Folklore para armar"
+        ],
+        "explBullets": [
+          "<b>Dos estratos.</b> Ferraudi: en el folklore argentino el agudo (melodía, sonidos agudos) va en 6/8 y el grave (parche del bombo) en 3/4. Los dos duran lo mismo: 6 corcheas. <b>Para qué:</b> es la base para tocar zamba, chacarera, cueca o vidala con el carácter correcto.",
+          "<b>Intercambio.</b> Ferraudi aclara que «en breves momentos estos compases pueden igualarse, e incluso intercambiarse». <b>Para qué:</b> no quedarte pegado a un solo estrato.",
+          "<b>Vidala.</b> Para Ferraudi es el patrón madre: de él se desprenden zamba, cueca y chaya. El grave marca la 1ª y la 3ª negra del 3/4. <b>Para qué:</b> el toque más simple sobre el que se arman los demás.",
+          "<b>Zamba.</b> «Lo único que diferencia a este ritmo con el de vidala es que en el de la zamba se acentúa el 2do tiempo del 3/4, con un levare» (Ferraudi). <b>Para qué:</b> acompañar zambas sabiendo de dónde sale el toque.",
+          "<b>Chaya.</b> «Predomina mayormente el compás de 6/8 o bien pulsos sueltos de 3/8» (Ferraudi). <b>Para qué:</b> conocer un ritmo donde el 6/8 manda.",
+          "<b>Improvisar.</b> El grave fijo en 3/4 y el agudo libre. <b>Para qué:</b> frasear en folklore sin perder la polirritmia."
+        ]
+      },
+      {
+        "id": "fla",
+        "title": "Flamenco: compás de 12",
+        "src": "Jordan Migues · Los Ritmos del Flamenco, eBook I (compás de 12: soleá y seguiriya)",
+        "description": "El compás de 12 tiempos del flamenco en palmas: las tres cuentas de Migues y la cuenta tradicional que empieza en el 12.",
+        "expHtml": "<h3>Qué es</h3><p>Migues: el compás de 12 tiempos es lo que suele aparecer como «barrera» al entrar al flamenco. En sus palmas plantea un patrón y tres formas de contarlo. <b>Ej. 1</b>: los 12 tiempos como 4 compases de 3/4 (12 negras). <b>Ej. 2</b>: los compases 3 y 4 contados como tres grupos de dos, «1, 2, 1, 2, 1, 2». <b>Ej. 3</b>: la <b>cuenta tradicional</b>, donde el patrón «comienza en el tiempo 12 y finaliza en el 11»; es la que se usa para tocar con otros artistas flamencos. <b>Ej. 4</b>: por practicidad se dice «2» en vez de «12» y «1» en vez de «11». <b>Ej. 5</b>: el acento del tiempo 6 pasa al 7.</p><p>Migues aclara que en el flamenco lo que define el palo es sobre todo el cante (o la guitarra), no el ritmo: con un mismo ritmo se acompañan varios palos.</p><h3>Para improvisar</h3><p>Con la cuenta tradicional en el cuerpo, las palmas pueden contestar y adornar sin perder el compás.</p>",
+        "sourcesList": [
+          "Jordan Migues · Los Ritmos del Flamenco, eBook I («Las Palmas», Ej. 1–5)",
+          "Migues · eBook I",
+          "Migues · eBook I («La Cuenta Tradicional»)",
+          "Aplicación libre de Migues"
+        ],
+        "explBullets": [
+          "<b>El compás de 12.</b> Migues: doce tiempos que se cuentan de distintas maneras; los acentos dan el carácter. El Ej. 1 los agrupa como 4 compases de 3/4. <b>Para qué:</b> entrar al flamenco por el ritmo.",
+          "<b>Pies y palmas.</b> Los pies en los acentos y las palmas en todos los tiempos. <b>Para qué:</b> sentir los acentos con el cuerpo.",
+          "<b>Sólo los acentos.</b> Contás los 12 por dentro y palmeás sólo los acentos. <b>Para qué:</b> internalizar el compás.",
+          "<b>Improvisar en el compás.</b> Con la cuenta tradicional fija. <b>Para qué:</b> acompañar y responder como se hace en el flamenco."
+        ]
+      },
+      {
+        "id": "tec",
+        "title": "Técnica de manos: stickings",
+        "src": "George Lawrence Stone · Stick Control · Pete Lockett · Symmetrical Stickings · Famularo y Chamberland · The Weaker Side · Gary Chaffee · Technique Patterns y Linear Time Playing · Mike Johnston · Linear Drumming · Peter Magadini · The Complete Drumset Rudiments",
+        "description": "Las 24 combinaciones de Stick Control y los paradiddles simétricos de Lockett, en el cuerpo, en un tambor o en la batería.",
+        "expHtml": "<h3>Qué es</h3><p><b>Stick Control</b> (George Lawrence Stone, 1935) es el libro de ejercicios de manos más usado de la percusión. Su página 5, «Single Beat Combinations», tiene 24 combinaciones de derecha (R) e izquierda (L) en corcheas. Stone: «cada ritmo se practica <b>20 veces sin parar</b>; después se pasa al siguiente. Esto es importante». Pide practicar con metrónomo a varias velocidades, de muy lento a muy rápido, y sin metrónomo «empezando muy lento, acelerando hasta la máxima velocidad y volviendo al tempo original», siempre con los músculos relajados: «parar ante la menor sensación de tensión». Llama a sus ritmos «acondicionadores».</p>\n <p><b>Pete Lockett</b> (Symmetrical Stickings, prólogo de Bill Bruford) parte del <b>paradiddle</b>: un sticking cuya segunda mitad es exactamente la opuesta de la primera (RLRR LRLL). Con esa idea arma stickings simétricos de cualquier largo, en 4/4, 6/8, 5/4 y 7/4, que trabajan las dos manos por igual. Aclara que los zurdos invierten todas las stickings.</p>\n <h3>Para improvisar</h3><p>Lockett: con estas stickings se arman grooves de funk, cortes de jazz o solos, repartiendo las manos por distintos sonidos.</p>",
+        "sourcesList": [
+          "George Lawrence Stone · Stick Control for the Snare Drummer (1935), p. 5 «Single Beat Combinations» e «How to practise»",
+          "Stone · Stick Control, «How to practise \"Stick Control\"»",
+          "Pete Lockett · Symmetrical Stickings for the Snare Drum («The Basic Paradiddle», «Starting in different places»)",
+          "Lockett · Symmetrical Stickings («Longer Theme and Inversion Sticking Patterns»: 4/4, 6/8, 5/4, 7/4)",
+          "Lockett (inversión para zurdos); Dom Famularo y Stéphane Chamberland · The Weaker Side",
+          "Lockett · Symmetrical Stickings («What can it add to my playing?»)",
+          "Aplicación libre de Stone y Lockett"
+        ],
+        "explBullets": [
+          "<b>Single Beat Combinations.</b> Las 24 combinaciones de la página 5 de Stick Control: todas las formas de repartir R y L en grupos de 4 corcheas. Stone las llama «acondicionadores»: dan control porque «el control empieza en una acción muscularmente relajada». <b>Para qué:</b> que cualquier combinación de manos salga pareja.",
+          "<b>Abierto y cerrado.</b> Stone pide tocar cada ritmo empezando muy lento, acelerando hasta el máximo y volviendo al tempo original, sin metrónomo. <b>Para qué:</b> control en todas las velocidades, no sólo en una.",
+          "<b>Paradiddle.</b> Lockett: «un sticking con la segunda mitad exactamente opuesta a la primera» (RLRR LRLL). Doble y triple agregan más notas simples al principio. Empezarlo desde otra nota da cuatro versiones. <b>Para qué:</b> Bruford dice que dominar el paradiddle borra la diferencia entre tocar todo alternado o todo de a dos: es una tercera forma.",
+          "<b>Simetría.</b> Lockett construye stickings de cualquier largo con la misma regla: la segunda mitad es el espejo de la primera. Así las dos manos hacen exactamente el mismo trabajo. <b>Para qué:</b> material infinito y equilibrado, en métricas pares e impares.",
+          "<b>Mano débil.</b> Invertir las stickings hace que la mano no dominante lleve el patrón. Lockett lo pide para los zurdos; Famularo y Chamberland le dedican un libro (The Weaker Side). <b>Para qué:</b> que las dos manos tengan el mismo control.",
+          "<b>Orquestar.</b> Lockett: las stickings crean «patrones complejos entre hi-hat y redoblante» y frases melódicas en los toms. <b>Para qué:</b> convertir un ejercicio de manos en un groove.",
+          "<b>Improvisar.</b> Las stickings como vocabulario. <b>Para qué:</b> solos y fills con control."
+        ]
+      },
+      {
+        "id": "cng",
+        "title": "Congas: golpes y marcha",
+        "src": "Diego Silbermanas · Introducción a las congas · Tomás Cruz · The Tomás Cruz Conga Method, Vol. I",
+        "description": "Los cinco sonidos de la conga, ejercicios técnicos y la marcha básica del son sobre la clave, hasta improvisar frases dentro de la marcha.",
+        "expHtml": "<h3>Qué es</h3><p>Diego Silbermanas (Córdoba) escribió <i>Introducción a las congas</i> como el «libro cero» de su colección <i>Técnica, ritmos y rudimentos en las congas</i>, para quien nunca leyó música. Define los sonidos: <b>bajo</b> (toda la palma en el centro, sin apoyar los dedos), <b>punta de dedos</b> (la mano apoyada en el centro, se levantan y se dejan caer las yemas), <b>tono abierto</b> (las dos primeras falanges de cuatro dedos, del borde hacia el centro), <b>seco o galleta</b> (la yema de los dedos, sin tensión y sin «carpa») y <b>tapado o presionado</b> (como el abierto, pero la mano presiona el cuero después).</p>\n <p>Su libro avanza en cuatro partes: lectura y claves; ejercicios técnicos (un golpe por mano, dos por mano, división binaria y ternaria, bajo-punta); ritmos (marcha del son, chachachá, bolero, cumbia, merengue, caballo, songo, guaguancó, 12/8); y la aplicación de los ejercicios técnicos «como frases dentro de la marcha». En la grilla: I = mano izquierda, D = mano derecha.</p>\n <h3>Para improvisar</h3><p>Silbermanas aclara que esas frases no se tocan todo el tiempo: se insertan dentro de la marcha cuando acompañás una canción.</p>",
+        "sourcesList": [
+          "Diego Silbermanas · Introducción a las congas, «Diferentes sonidos en las congas» y Cap. I",
+          "Silbermanas · Introducción a las congas, Cap. I («División ternaria»)",
+          "Silbermanas · Introducción a las congas, Cap. I («Combinación bajo-punta»)",
+          "Silbermanas · Introducción a las congas, Cap. II («Marcha básica y variaciones», ej. 63)",
+          "Silbermanas · Cap. II, ej. 64",
+          "Silbermanas · Cap. II (marcha sobre clave de son 2/3)",
+          "Stone · Stick Control; Lockett (stickings en congas)",
+          "Silbermanas · Introducción a las congas, Cap. III"
+        ],
+        "explBullets": [
+          "<b>Los sonidos.</b> Silbermanas define el bajo (toda la palma en el centro), el tono abierto (dos falanges, del borde al centro), el seco o galleta (las yemas, sin tensión) y la punta de dedos. Antes de cualquier ritmo, cada sonido tiene que salir limpio. <b>Para qué:</b> sin sonidos claros no hay ritmo afrocubano.",
+          "<b>Ternario.</b> El mismo trabajo en tresillos: la base de los ritmos en 12/8. <b>Para qué:</b> tocar 6/8 afro y bembé.",
+          "<b>Bajo y punta.</b> La mano izquierda «hamaca» entre palma y dedos: es el movimiento base de la marcha. <b>Para qué:</b> que la izquierda sea un motor estable.",
+          "<b>Marcha.</b> El acompañamiento básico del son en conga (también llamado tumbao): bajo y punta con la izquierda, seco y abiertos con la derecha. <b>Para qué:</b> es el ritmo con el que más vas a acompañar.",
+          "<b>Variación.</b> La izquierda completa los espacios con la punta: la marcha suena más llena. <b>Para qué:</b> variar sin perder el patrón.",
+          "<b>Con la clave.</b> La marcha siempre va dentro de la clave; Silbermanas la presenta sobre la clave de son 2-3. <b>Para qué:</b> tocar «en clave».",
+          "<b>Stickings en la conga.</b> Las combinaciones de Stick Control con D e I, en tono abierto. Lockett aplica sus stickings a la batería y a las congas. <b>Para qué:</b> técnica de manos en el tambor.",
+          "<b>Frases dentro de la marcha.</b> Silbermanas, Cap. III: los ejercicios técnicos se insertan como frases dentro de la marcha. <b>Para qué:</b> improvisar acompañando."
+        ]
+      },
+      {
+        "id": "ama",
+        "title": "Amalgamas y ritmos irregulares",
+        "src": "Piazzolla · Batería Contemporánea («Ritmos irregulares», «Claves en 5, 7, 9 y 11») · KingMetronome (Amalgamas) · Peñalver · Migues",
+        "description": "Las claves de Piazzolla para 5, 7, 9 y 11: grupos de 2 y 3 para no contar cada pulso.",
+        "expHtml": "<h3>Qué es</h3><p>Piazzolla: «Para tocar ritmos irregulares lo ideal es utilizar las distintas claves que cada métrica permite o subdividir en grupos de 2 y 3, para no tener la necesidad de contar cada pulso y lograr un mejor feeling». Sus claves: en 5 (3+3+2+2, 2+3+2+3, 2+2+3+3, 5+5), en 7 (4+4+3+3, 2+2+3, 4+3+4+3), en 9 (2+2+2+3, 3+3+2+2+4+4, 3+3+3) y en 11 (3+3+3+2, 6+5). Las variantes de hoy son esas claves, contadas en corcheas.</p>\n <p>Otro recurso suyo: un 4/4 atresillado es igual a un 12/8; un 5/4 atresillado, a un 15/8; un 7/4, a un 21/8; un 9/4, a un 27/8. Ejemplos que cita: 3+3+2+2 en «Torres de Boedo» (Escalandrum) y «Seven Days» (Sting); 2+2+3 y 4+4+3+3 en «Estados alterados» (Escalandrum). Peñalver los estudia como ritmos aditivos y Migues en el compás flamenco. The Drummer's Bible (Berry y Gianni) tiene un capítulo «Odd Times» con grooves en 5/8, 7/8, 9/8, 11/8, 13/8, 15/8 y 19/16 para llevar estas claves a estilos concretos.</p>\n <h3>Cómo practicarlo</h3><p>Pasos de Piazzolla: tocar corcheas y acentuar la clave; usar stickings; orquestar; armar grooves; usar distintos ostinatos, notas fantasmas y bombos; tocar el hi-hat pasando por encima del compás. El metrónomo acentúa el comienzo de cada grupo.</p>\n <h3>Para improvisar</h3><p>Con la clave del compás en el cuerpo, las manos frasean libres sin contar.</p>",
+        "sourcesList": [
+          "Piazzolla · Batería Contemporánea («Ritmos irregulares»); Joaquín Peñalver (ritmos aditivos); KingMetronome («Amalgamas»)",
+          "Piazzolla · «Claves en 5, 7, 9 y 11», paso «tocar corcheas y acentuar la clave»",
+          "Piazzolla, paso «usar stickings»",
+          "Piazzolla, pasos «orquestar» y «armar grooves»",
+          "Piazzolla, paso «tocar el hi-hat pasando por encima del compás»",
+          "KingMetronome («Desplazamientos»)",
+          "Aplicación libre"
+        ],
+        "explBullets": [
+          "<b>Ritmo aditivo.</b> El compás se arma sumando grupos de 2 y 3 (Peñalver). Contar cada grupo desde 1 evita contar todos los pulsos. <b>Para qué:</b> tocar 5, 7, 9 y 11 con feeling (Piazzolla).",
+          "<b>Acentuar la clave.</b> Todas las corcheas, con acento en el comienzo de cada grupo: esa es la «clave» del compás. <b>Para qué:</b> que el compás impar suene organizado.",
+          "<b>Stickings.</b> Repartir las manos (D/I) dentro de la clave. <b>Para qué:</b> llevarlo al instrumento con fluidez.",
+          "<b>Orquestar.</b> Acentos en un sonido (pecho), el resto en otro (muslos): nace un groove. <b>Para qué:</b> pasar de ejercicio a música.",
+          "<b>Ostinato que pasa por encima.</b> Un pie cada 4 mientras el compás es impar: el ostinato «cruza» la barra de compás. <b>Para qué:</b> polimetría dentro de la amalgama.",
+          "<b>Rotar la amalgama.</b> La misma clave empezando desde otro grupo. <b>Para qué:</b> reconocerla aunque empiece en otro lugar.",
+          "<b>Improvisar.</b> Con la clave del compás en los pies. <b>Para qué:</b> solar en métricas impares sin contar."
+        ]
+      },
+      {
+        "id": "tra",
+        "title": "Transformar la frase",
+        "src": "Entrenador RCS (Santiago Camargo) · KingMetronome · Vázquez (Señas) · Piazzolla (Ideas para la improvisación)",
+        "description": "Escuchás una frase y la devolvés cambiada: sumada, restada, aumentada, en negativo, repicada, leída con seña.",
+        "expHtml": "<h3>Qué es</h3><p>El Entrenador RCS («Ritmo con Señas») funciona así: «Escuchás una frase y la devolvés cambiada». Cada vuelta: suena la frase, esperás, respondés. Los ejercicios son <b>± adición y sustracción</b>, <b>× aumentación y disminución</b>, <b>doble y mitad</b>, <b>∅ negativo</b> (tocás lo que la frase no toca; Jazz Lab, <i>Negative Rhythms</i>: «llenar los espacios entre las notas», por ejemplo el negativo del tresillo 3+3+2, primero en corcheas y después en semicorcheas), <b>∥ repique</b> (la app sigue con la frase y vos tocás sólo los golpes del medio) y <b>lectura con seña</b> (se lee con una mano mientras la otra marca dónde suena la nota del medio).</p>\n <p>KingMetronome tiene los mismos ejes en módulos: Aumentación y Disminución («la misma frase más rápida o más lenta, sin perder el pulso»), Ritmo Negativo («tocá los espacios que deja la frase») y Adaptación Binaria a Ternaria («el mismo ritmo en otra subdivisión»).</p>\n <h3>Cómo practicarlo</h3><p>En RCS, modo Practicar con «Respuesta interactiva» prendida: respondés en el pad y la app mide la precisión. Ajustá el compás y la subdivisión a la variante del día.</p>\n <h3>Para improvisar</h3><p>Cada transformación es una forma de desarrollar una idea. Improvisar es tomar una frase propia y pasarla por las transformaciones que ya dominás.</p>",
+        "sourcesList": [
+          "Santiago Vázquez · Manual de Ritmo y Percusión con Señas («Desplazamientos por adición/sustracción»); Entrenador RCS de Santiago Camargo (±)",
+          "Vázquez («Aumentación y disminución»); Entrenador RCS (×); KingMetronome",
+          "Entrenador RCS («Doble»: ×2)",
+          "Henrique Eisenmann y Tim Lienhard · Negative Rhythms (Jazz Lab); Entrenador RCS (∅); KingMetronome («Ritmo Negativo»)",
+          "Entrenador RCS («Repique»)",
+          "KingMetronome («Adaptación Binaria a Ternaria»); Vázquez («Aumentación de binario a ternario»)",
+          "Vázquez (señas); Entrenador RCS («Lectura con seña»)",
+          "Entrenador RCS («Dictado», «Memoria»)",
+          "Daniel «Pipi» Piazzolla · Batería Contemporánea («Ideas para la improvisación», A)",
+          "Piazzolla · «Ideas para la improvisación», D",
+          "Santiago Vázquez · Manual de Ritmo y Percusión con Señas («Delay»)",
+          "Vázquez · Manual de Ritmo y Percusión con Señas («Multiplicar», «Loop irregular»)",
+          "Aplicación libre"
+        ],
+        "explBullets": [
+          "<b>Adición y sustracción = desplazamiento.</b> Vázquez lo define así: «se desplaza el siguiente ritmo una cantidad X de semicorcheas respecto de la frase anterior». <b>+1</b>: agregás una semicorchea de silencio antes de la frase, entonces toda la frase suena una semicorchea más tarde. <b>+2</b>: dos más tarde. <b>+4</b>: una negra más tarde. <b>−1</b> y <b>−2</b>: le quitás semicorcheas, entonces suena antes. La frase no cambia por dentro (mismas figuras, mismo orden) y el pulso y el compás tampoco: lo que cambia es dónde cae cada nota respecto del pulso. En Vázquez se marca con una seña de «+» o «−» y los dedos indican cuántas semicorcheas; el Entrenador RCS usa los mismos botones +1, +2, −1, −2. <b>Para qué:</b> tocar una idea que ya sabés en otro lugar del compás, que suena como otra idea nueva.",
+          "<b>Aumentación y disminución.</b> La misma frase al doble o a la mitad de largo con el pulso fijo. <b>Para qué:</b> desarrollar motivos, como en la composición.",
+          "<b>Doble.</b> Cada figura suena dos veces en su tiempo. <b>Para qué:</b> densidad sin cambiar la forma.",
+          "<b>Negativo.</b> Tocar los espacios que deja la frase (Jazz Lab). Mejora el tiempo y la precisión y da ideas nuevas. <b>Para qué:</b> grooves y líneas de bajo «entre» los golpes.",
+          "<b>Repique.</b> Sólo los golpes del medio de la frase. <b>Para qué:</b> escuchar la estructura interna.",
+          "<b>Binario a ternario.</b> El mismo ritmo pasado a tresillos. <b>Para qué:</b> llevar ideas entre estilos.",
+          "<b>Lectura con seña.</b> Una mano lee y la otra marca. <b>Para qué:</b> leer mientras dirigís.",
+          "<b>Dictado y memoria.</b> Escuchar y reproducir sin ver. <b>Para qué:</b> el oído rítmico.",
+          "<b>Acentos y espacios.</b> Piazzolla: una frase de 4 notas acentuada en la 1ª o la 2ª, o con espacios. <b>Para qué:</b> recursos rápidos para improvisar.",
+          "<b>Cambiar el valor.</b> La misma frase en semicorcheas, después en tresillo y de vuelta: «un extraño desplazamiento» (Piazzolla). <b>Para qué:</b> tensión rítmica en un solo.",
+          "<b>Delay.</b> Vázquez imita el efecto de un delay electrónico (muy usado en el dub): un fragmento se repite 3 o 4 veces, cada vez más suave. La distancia entre ecos se indica con una amalgama: 3 semicorcheas (corchea con puntillo) o 4 (negra). <b>Para qué:</b> crear texturas y respuestas a partir de una sola célula.",
+          "<b>Multiplicar y loop irregular.</b> Vázquez: «Multiplicar» repite una frase una cantidad definida de veces; el «Loop irregular» memoriza («samplea») un fragmento y lo repite con un ritmo de repeticiones irregular, «creando así nuevas frases». <b>Para qué:</b> armar frases largas a partir de una célula corta.",
+          "<b>Improvisar transformando.</b> Inventar una frase y pasarla por todas las transformaciones. <b>Para qué:</b> desarrollar una idea en vez de tocar ideas sueltas."
+        ]
+      },
+      {
+        "id": "mod",
+        "title": "Modulación métrica y polimetría",
+        "src": "Rodríguez («Relación entre tempos») · Hoenig/Weidenmueller · Piazzolla (Superimposed Metric Modulation) · KingMetronome (Modulación Métrica, Polimetría)",
+        "description": "Pasar a un tempo nuevo reagrupando la subdivisión, y tocar dos compases distintos sobre el mismo pulso.",
+        "expHtml": "<h3>Qué es</h3><p>Rodríguez explica la relación entre tempos con el Konnakkol: si dividís el pulso en un número de sílabas y las reagrupás de a otra cantidad, el grupo nuevo es el pulso nuevo. Su ejemplo: de 92 a 66 BPM pasando de 5 a 7. KingMetronome tiene el módulo Modulación Métrica («creá tus propias modulaciones») y el add-on Polimetría (dos compases a la vez con el mismo pulso).</p>\n <h3>Cómo practicarlo</h3><p>La variante «5 → 7» significa: recitá 5 sílabas por pulso y acentuá cada 7. El acento marca el tempo nuevo (lo ves calculado debajo del metrónomo). Cuando el acento sale firme, pasá los pies al tempo nuevo.</p>\n <h3>Para improvisar</h3><p>Una modulación dominada es una puerta: podés improvisar en un tempo y cruzar al otro cuando quieras.</p>",
+        "sourcesList": [
+          "Eduardo Adrián Rodríguez · «Sobre el ritmo – aportes desde el Konnakkol», 4. «Relación entre tempos»",
+          "Rodríguez; KingMetronome («Modulación Métrica»)",
+          "Rodríguez",
+          "Hoenig y Weidenmueller («Superimposed Metric Modulation»); Piazzolla («Superimposed Metric Modulation»)",
+          "KingMetronome («Polimetría»)",
+          "Aplicación libre"
+        ],
+        "explBullets": [
+          "<b>Reagrupar.</b> Subdividís el pulso en a partes y acentuás cada b: el acento es un pulso nuevo, con tempo = original × a / b (Rodríguez). <b>Para qué:</b> calcular y sentir una modulación.",
+          "<b>Los pies al pulso nuevo.</b> Cuando el acento sale firme, los pies se pasan a él: ya estás en el tempo nuevo. <b>Para qué:</b> la modulación real.",
+          "<b>Ida y vuelta.</b> Modular y volver al tempo original. <b>Para qué:</b> controlar las dos direcciones.",
+          "<b>Superpuesta.</b> Hoenig y Piazzolla: el groove suena más lento o más rápido, «pero el que la interpreta siempre tiene el pulso base internamente». <b>Para qué:</b> modular sin que la banda cambie de tempo.",
+          "<b>Polimetría.</b> Dos compases distintos sobre el mismo pulso: 3 sobre 4 coinciden cada 12 pulsos. <b>Para qué:</b> distinto de la polirritmia: acá el pulso es común y lo que cambia es el compás.",
+          "<b>Improvisar modulando.</b> Cruzar al otro tempo cuando quieras. <b>Para qué:</b> usar la modulación en un solo."
+        ]
+      },
+      {
+        "id": "tmp",
+        "title": "Pulso interno y microritmo",
+        "src": "KingMetronome (Tap Trainer, Elastic Phrase, Microritmo) · Entrenador RCS (Calibrar el pad, Plan de estudio)",
+        "description": "Que el pulso viva en vos: tocar sin clic, medir tu desfase y trabajar el ritmo entre los ritmos.",
+        "expHtml": "<h3>Qué es</h3><p>El Tap Trainer de KingMetronome trabaja «memoria de pulso y medición de pocket». En RCS, <b>Calibrar el pad</b> mide tu desfase: un metrónomo marca la entrada y después tocás doce golpes. El <b>Plan de estudio</b> de RCS sube el BPM por etapas solo.</p>\n <p>Dos add-ons de KingMetronome van más allá: <b>Elastic Phrase</b> (frases elásticas con subdivisiones y pesos personalizables) y <b>Microritmo</b>, «el ritmo entre los ritmos», un deslizador entre el pulso recto y el groove cargado, basado en la Teoría General del Ritmo de Malcolm Braff. Braff no está en tu biblioteca: el documento de Scribd no se pudo leer.</p>\n <h3>Cómo practicarlo</h3><p>Usá el metrónomo de abajo: calla compases y tenés que seguir. Los tempos del día recorren de 60 a 160.</p>\n <h3>Para improvisar</h3><p>Sin pulso interno no hay improvisación: es lo que te deja tocar libre y volver al 1.</p>",
+        "sourcesList": [
+          "Entrenador RCS («Calibrar el pad»); KingMetronome («Tap Trainer»)",
+          "Práctica de pulso interno con metrónomo mudo (KingMetronome; Hoenig: «dependerás cada vez menos del metrónomo externo»)",
+          "Ídem",
+          "Entrenador RCS («Plan de estudio»)",
+          "KingMetronome («Elastic Phrase»)",
+          "KingMetronome («Microritmo», basado en la Teoría General del Ritmo de Malcolm Braff)",
+          "Aplicación libre"
+        ],
+        "explBullets": [
+          "<b>Tu desfase.</b> Todos tocamos un poco antes o después del clic. Medirlo (RCS, Tap Trainer) te dice hacia dónde corregir. <b>Para qué:</b> conocer tu tendencia.",
+          "<b>Un compás mudo.</b> El clic calla un compás de cada dos. <b>Para qué:</b> empezar a sostener el pulso solo.",
+          "<b>Tres compases mudos.</b> Suena 1, calla 3. <b>Para qué:</b> pulso interno de verdad.",
+          "<b>Tempo creciente.</b> Subir el BPM por etapas con un plan (RCS). <b>Para qué:</b> progresar sin saltos que rompan la precisión.",
+          "<b>Frase elástica.</b> Pesos distintos en cada subdivisión. <b>Para qué:</b> fraseo con intención.",
+          "<b>Microritmo.</b> De recto a cargado sin perder el pulso. <b>Para qué:</b> el «groove» como decisión.",
+          "<b>Improvisar sin clic.</b> El clic aparece cada tanto y tenés que caer en el 1. <b>Para qué:</b> libertad con control."
+        ]
+      }
+    ]
+  },
+  "laboratorioRitmico": {
+    "claves": {
+      "son32": [
+        "Son 3-2",
+        "x..x..x...x.x...",
+        4
+      ],
+      "son23": [
+        "Son 2-3",
+        "..x.x...x..x..x.",
+        4
+      ],
+      "rum32": [
+        "Rumba 3-2",
+        "x..x...x..x.x...",
+        4
+      ],
+      "rum23": [
+        "Rumba 2-3",
+        "..x.x...x..x...x",
+        4
+      ],
+      "tango": [
+        "Tango 3-3-2",
+        "x..x..x.",
+        2
+      ],
+      "bossa": [
+        "Bossa nova",
+        "x..x..x...x..x..",
+        4
+      ],
+      "cascara": [
+        "Cáscara",
+        "x.xx.x.xx.x.x.x.",
+        4
+      ],
+      "bembe": [
+        "Bembé 6/8",
+        "x.x.xx.x.x.x",
+        3
+      ],
+      "seis8": [
+        "6/8 «clave»",
+        "x.x.x..x.x..",
+        3
+      ],
+      "gahu": [
+        "Gahu",
+        "x..x..x...x...x.",
+        4
+      ],
+      "soukous": [
+        "Soukous",
+        "x..x..x...xx....",
+        4
+      ],
+      "shiko": [
+        "Shiko",
+        "x...x.x...x.x...",
+        4
+      ]
+    },
+    "rudiments": [
+      [
+        "Single-stroke roll",
+        "RLRLRLRLRLRLRLRL"
+      ],
+      [
+        "Double-stroke roll",
+        "RRLLRRLLRRLLRRLL"
+      ],
+      [
+        "Five-stroke roll",
+        "RRLLRLLRRL"
+      ],
+      [
+        "Six-stroke roll",
+        "RLLRRLRLLRRL"
+      ],
+      [
+        "Paradiddle",
+        "RLRRLRLL"
+      ],
+      [
+        "Double paradiddle",
+        "RLRLRRLRLRLL"
+      ],
+      [
+        "Triple paradiddle",
+        "RLRLRLRRLRLRLRLL"
+      ],
+      [
+        "Paradiddle-diddle",
+        "RLRRLLRLRRLL"
+      ]
+    ],
+    "gatis": {
+      "3": [
+        "Tisra",
+        "ta ki ta"
+      ],
+      "4": [
+        "Chatusra",
+        "ta ka di mi"
+      ],
+      "5": [
+        "Khanda",
+        "ta di gi na tom"
+      ],
+      "7": [
+        "Misra",
+        "ta ki ta ta ka di mi"
+      ],
+      "9": [
+        "Sankirna",
+        "ta ka di mi ta di gi na tom"
+      ]
+    },
+    "talas": {
+      "adi": [
+        "Adi tala (8)",
+        [
+          "clap",
+          "1",
+          "2",
+          "3",
+          "clap",
+          "wave",
+          "clap",
+          "wave"
+        ]
+      ],
+      "rupaka": [
+        "Rupaka (3, forma moderna)",
+        [
+          "clap",
+          "wave",
+          "clap"
+        ]
+      ],
+      "misra": [
+        "Misra chapu (7: 3+2+2)",
+        [
+          "clap",
+          "·",
+          "·",
+          "clap",
+          "·",
+          "clap",
+          "·"
+        ]
+      ],
+      "khanda": [
+        "Khanda chapu (5: 2+1+2)",
+        [
+          "clap",
+          "·",
+          "clap",
+          "clap",
+          "·"
+        ]
+      ],
+      "tisra": [
+        "Tisra eka (3)",
+        [
+          "clap",
+          "1",
+          "2"
+        ]
+      ],
+      "chatusra": [
+        "Chatusra eka (4)",
+        [
+          "clap",
+          "1",
+          "2",
+          "3"
+        ]
+      ]
+    },
+    "tangoAccents": [
+      [
+        0,
+        6,
+        12
+      ],
+      [
+        0,
+        6,
+        10,
+        12
+      ],
+      [
+        0,
+        4,
+        6,
+        10,
+        12
+      ],
+      [
+        0,
+        6,
+        9,
+        12
+      ],
+      [
+        0,
+        3,
+        6,
+        12
+      ],
+      [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      [
+        0,
+        3,
+        5,
+        6,
+        9,
+        11,
+        12,
+        15
+      ],
+      [
+        0,
+        3,
+        8,
+        9,
+        12,
+        15
+      ],
+      [
+        0,
+        1,
+        6,
+        7,
+        12,
+        13
+      ],
+      [
+        0,
+        5,
+        6,
+        11,
+        12,
+        15
+      ]
+    ],
+    "senas": [
+      [
+        "FORTE",
+        "Un puño cerrado en el pecho",
+        "f"
+      ],
+      [
+        "FORTISSIMO",
+        "Dos puños en el pecho",
+        "ff"
+      ],
+      [
+        "PIANO",
+        "Pulgar e índice como tomando algo pequeño",
+        "p"
+      ],
+      [
+        "STACCATO",
+        "Pulgar e índice forman una «O»",
+        "st"
+      ],
+      [
+        "SUBDIVISIÓN BINARIA",
+        "Dos dedos hacia arriba, la otra mano en arco",
+        "s2"
+      ],
+      [
+        "SUBDIVISIÓN TERNARIA",
+        "Tres dedos hacia arriba, la otra mano en arco",
+        "s3"
+      ]
+    ],
+    "groovePresets": {
+      "fatback1": [
+        "Chaffee · Fat-Back ej. 1",
+        {
+          "hat": "x.x.x.x.x.x.x.x.",
+          "snare": "....x.......x...",
+          "kick": "x.......x......."
+        }
+      ],
+      "fatback11": [
+        "Chaffee · Fat-Back ej. 11",
+        {
+          "hat": "x.x.x.x.x.x.x.x.",
+          "snare": "....x.......x...",
+          "kick": "xxx.....xxx....."
+        }
+      ],
+      "tangohh": [
+        "Pipi Piazzolla · Groove en hi-hat (3-3-2)",
+        {
+          "hat": ">xxxxx>xxxxx>xxx",
+          "kick": "x.....x.....x..."
+        }
+      ],
+      "marcha": [
+        "Silbermanas · Marcha ej. 27 (bajo=bombo, punta=hi-hat, tapado=redoblante, abierto=conga)",
+        {
+          "kick": "x...x...x...x...",
+          "hat": ".x.x.x...x.x.x.x",
+          "snare": "..x.......x.....",
+          "conga": "......xx......x."
+        }
+      ],
+      "chapin": [
+        "Chapin · Ride de jazz (en semis)",
+        {
+          "hat": "x...x..xx...x..x",
+          "kick": "x...x...x...x..."
+        }
+      ]
+    },
+    "congaPresets": [
+      [
+        "Silbermanas ej. 13a",
+        "O.O.O.O.O.O.SSSS",
+        "D.D.I.I.D.D.IDID"
+      ],
+      [
+        "Silbermanas ej. 27: marcha (1 conga)",
+        "BPSPBPOOBPSPBPOP",
+        "IIDIIIDDIIDIIIDI"
+      ],
+      [
+        "Silbermanas ej. 28: marcha (2 congas)",
+        "BPSPBPOOBPSQQPOP",
+        "IIDIIIDDIIDDDIDI"
+      ],
+      [
+        "Silbermanas ej. 29: dos golpes por mano",
+        "BSSPBSOOBSSPBSOP",
+        "IIDDIIDDIIDDIIDD"
+      ],
+      [
+        "Silbermanas ej. 36: guaguancó (2 congas)",
+        "PSSBPSQSOBPOBPQB",
+        "DIDIDIDIDIIDIIDI"
+      ],
+      [
+        "Silbermanas ej. 40: relleno (clave de rumba)",
+        "SPBSPBPSBPSPSPBP",
+        "DIIDIIIDIIDIDIII"
+      ],
+      [
+        "Tomás Cruz ej. 10: abierto y slap",
+        "O.O.S.S.O.O.S.S.",
+        "D.I.D.I.D.I.D.I."
+      ],
+      [
+        "Tomás Cruz ej. 30: los cinco golpes",
+        "OOBBOOBBOOSSOOSS",
+        "DIDIDIDIDIDIDIDI"
+      ],
+      [
+        "Tomás Cruz ej. 29",
+        "O...O...A...A...",
+        "D...I...D...I..."
+      ]
+    ],
+    "bodyPresets": [
+      [
+        "Gramani: palmas en acentos, pies alternados, «karate»",
+        {
+          "palmas": "x.....x.....x...",
+          "pie": "x...x...x...x...",
+          "muslo": ".xxxx.xxxxx.xxxx"
+        }
+      ],
+      [
+        "Ritmática: pies pulso, palmas «y», voz cuenta",
+        {
+          "pie": "x...x...x...x...",
+          "palmas": "..x...x...x...x.",
+          "voz": "x...x...x...x..."
+        }
+      ],
+      [
+        "Tango 3-3-2 en el cuerpo",
+        {
+          "pie": "x.....x.....x...",
+          "palmas": "xxxxxxxxxxxxxxxx"
+        }
+      ],
+      [
+        "Clave de son en el cuerpo",
+        {
+          "palmas": "x..x..x...x.x...",
+          "pie": "x...x...x...x...",
+          "pecho": "....x.......x..."
+        }
+      ],
+      [
+        "Groove básico (pecho, palmas, muslos, pies)",
+        {
+          "pie": "x.......x.x.....",
+          "pecho": "....x.......x...",
+          "muslo": "x.x.x.x.x.x.x.x."
+        }
+      ]
+    ],
+    "metricPatterns": [
+      [
+        "4/4",
+        4,
+        [
+          2,
+          1,
+          1,
+          1
+        ]
+      ],
+      [
+        "3/4",
+        3,
+        [
+          2,
+          1,
+          1
+        ]
+      ],
+      [
+        "6/8 (2 tiempos ternarios)",
+        2,
+        [
+          2,
+          1
+        ],
+        3
+      ],
+      [
+        "Tango 3-3-2 (en corcheas)",
+        8,
+        [
+          2,
+          1,
+          1,
+          2,
+          1,
+          1,
+          2,
+          1
+        ]
+      ],
+      [
+        "Flamenco 12: soleá",
+        12,
+        [
+          1,
+          1,
+          2,
+          1,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2
+        ]
+      ],
+      [
+        "Adi tala (8)",
+        8,
+        [
+          2,
+          1,
+          1,
+          1,
+          2,
+          1,
+          2,
+          1
+        ]
+      ],
+      [
+        "Misra chapu (3+2+2)",
+        7,
+        [
+          2,
+          1,
+          1,
+          2,
+          1,
+          2,
+          1
+        ]
+      ],
+      [
+        "Khanda chapu (2+3)",
+        5,
+        [
+          2,
+          1,
+          2,
+          1,
+          1
+        ]
+      ],
+      [
+        "Folklore 6/8–3/4",
+        6,
+        [
+          2,
+          1,
+          2,
+          1,
+          2,
+          1
+        ]
+      ]
+    ]
+  },
+  "bombometro": {
+    "source": "Bombómetro — Metrónomo con loops de folklore.html",
+    "rhythms": [
+      "Chacarera",
+      "Zamba",
+      "Vidala",
+      "Chaya",
+      "Chamamé",
+      "Candombe 3-3-2",
+      "Huayno"
+    ],
+    "layers": [
+      "Shaker en dos",
+      "Bombo",
+      "Caja",
+      "Click 3/4",
+      "Click 6/8"
+    ],
+    "practiceFocus": "Superposición bimétrica 3/4 y 6/8 con equilibrio independiente entre bombo legüero, caja, shaker y pulso guía."
+  },
+  "entrenadorRcs": {
+    "voiceClipsCount": 646,
+    "transforms": [
+      {
+        "signal": "∅ neg",
+        "name": "Ritmo negativo",
+        "desc": "Invertir ataques y silencios de la frase sobre la misma subdivisión."
+      },
+      {
+        "signal": "×3/2",
+        "name": "Aumentación 3/2",
+        "desc": "Expansión métrica de la frase aumentando un 50% la duración relativa."
+      },
+      {
+        "signal": "×4/3",
+        "name": "Aumentación 4/3",
+        "desc": "Expansión métrica en relación cuatro a tres sobre el pulso base."
+      },
+      {
+        "signal": "×3/4",
+        "name": "Disminución 3/4",
+        "desc": "Compresión métrica de la frase reduciendo la duración a tres cuartos."
+      },
+      {
+        "signal": "×2/3",
+        "name": "Disminución 2/3",
+        "desc": "Compresión métrica en relación dos a tres (por ejemplo de binario a tresillo)."
+      },
+      {
+        "signal": "+1 / +2 / −1 / −2",
+        "name": "Desplazamiento",
+        "desc": "Correr la frase hacia adelante o atrás en unidades de la subdivisión activa."
+      }
+    ]
+  },
+  "kingMetronome": [
+    {
+      "id": "km_adapt",
+      "file": "Adaptación Binaria a Ternaria — KingMetronome.html",
+      "title": "Adaptación Binaria a Ternaria",
+      "summary": "Alternar entre subdivisiones binarias (corcheas/semicorcheas) y ternarias (tresillos) sobre el mismo pulso en ciclos de 1, 2 o 4 vueltas."
+    },
+    {
+      "id": "km_amalgamas",
+      "file": "Amalgamas — KingMetronome.html",
+      "title": "Amalgamas",
+      "summary": "Construcción de compases aditivos (como 4+3, 3+2+2) diferenciando acentos graves y agudos y su inversión."
+    },
+    {
+      "id": "km_groove",
+      "file": "Armá tu Groove — KingMetronome.html",
+      "title": "Armá tu Groove",
+      "summary": "Independencia de carriles donde cada voz del set (hi-hat, caja, bombo) puede operar con su propia subdivisión (÷1 a ÷8 o tresillo)."
+    },
+    {
+      "id": "km_claves",
+      "file": "Armá tus Claves — KingMetronome.html",
+      "title": "Armá tus Claves",
+      "summary": "Editor y generador euclídeo de claves regulares (Son 3-2/2-3, Rumba 3-2/2-3), ternarias (Afro 6/8, Bembé 6/8, Afro 12/8) e irregulares (Ruchenitsa 7/8, Lesnoto 7/8, Pajduško 5/8, Karşılama)."
+    },
+    {
+      "id": "km_braff",
+      "file": "Braff — KingMetronome.html",
+      "title": "Braff: Phrasing y Groove",
+      "summary": "Teoría de Braff sobre Energy y Balance: cuánta tensión acumula el patrón y hacia dónde tira (adelante/rushing o atrás/laid back). Presets: Swing 21, Gnawa 212, Cáscara 212, Clave 21121, Brazil 2112, African 2111."
+    },
+    {
+      "id": "km_desplaza",
+      "file": "Desplaza — KingMetronome.html",
+      "title": "Desplaza",
+      "summary": "Desplazamiento sistemático de un patrón en corcheas, tresillos, semicorcheas, quintillos y seisillos manteniendo el metrónomo de referencia."
+    },
+    {
+      "id": "km_elastic",
+      "file": "ELASTIC PHRASE — KingMetronome.html",
+      "title": "Elastic Phrase (Microritmo)",
+      "summary": "Desvío microtemporal en milisegundos respecto de la grilla pareja para entrenar fraseo elástico, swing progresivo y sensación de tempo."
+    },
+    {
+      "id": "km_mod",
+      "file": "Modulación Métrica — KingMetronome.html",
+      "title": "Modulación Métrica",
+      "summary": "Encadenamiento de bloques rítmicos con cambio explícito de subdivisión o pulso común entre secciones."
+    },
+    {
+      "id": "km_polymeter",
+      "file": "Polimetría — KingMetronome.html",
+      "title": "Polimetría",
+      "summary": "Superposición de compases distintos que comparten subdivisión (por ejemplo 3/4 contra 4/4 con ciclo común de 24 corcheas) marcando los cruces."
+    },
+    {
+      "id": "km_poly",
+      "file": "Poliritmias — KingMetronome.html",
+      "title": "Poliritmias",
+      "summary": "Superposición de dos proporciones sobre el mismo pulso (ej. 3:2) con morph gradual hacia el tresillo y escucha del ritmo resultante."
+    },
+    {
+      "id": "km_reader",
+      "file": "Rhythm Reader.html",
+      "title": "Rhythm Reader",
+      "summary": "Entrenamiento progresivo de lectura rítmica a primera vista."
+    },
+    {
+      "id": "km_negativo",
+      "file": "Ritmo Negativo — KingMetronome.html",
+      "title": "Ritmo Negativo",
+      "summary": "Estudio en tres modos: Positivo (la figura), Negativo (sus huecos) y Ambos alternados sobre el mismo compás."
+    },
+    {
+      "id": "km_tuplet",
+      "file": "Semicorcheas a Seisillos, Quintillos y Septillos — KingMetronome.html",
+      "title": "Semicorcheas a Quintillos, Seisillos y Septillos",
+      "summary": "Transiciones fluidas 4→5, 4→6 y 4→7 con aumentación/disminución y cambio de velocidad (½x, 1x, 2x)."
+    },
+    {
+      "id": "km_tap",
+      "file": "Tap Trainer — KingMetronome.html",
+      "title": "Tap Trainer",
+      "summary": "Entrenamiento de pulso interno escuchando X compases e internalizando el tempo mientras el clic se apaga progresivamente."
+    }
+  ]
+}

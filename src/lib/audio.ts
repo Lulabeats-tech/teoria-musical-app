@@ -1020,3 +1020,180 @@ export class AudioPrecisionScheduler {
   }
 }
 
+// ---------------------------------------------------------------------------
+// Fase B: Folklore Percussion Voices (Bombómetro), Spanish TTS & Euclidean Math
+// ---------------------------------------------------------------------------
+
+export function playBomboParche(accent = false, gainLevel = 0.42, scheduledTime?: number): void {
+  const ctx = getContext();
+  if (!ctx) return;
+  const now = scheduledTime !== undefined ? scheduledTime : ctx.currentTime;
+  const peak = accent ? gainLevel : gainLevel * 0.72;
+
+  const osc = ctx.createOscillator();
+  const gain = ctx.createGain();
+  osc.type = "sine";
+  osc.frequency.setValueAtTime(accent ? 128 : 108, now);
+  osc.frequency.exponentialRampToValueAtTime(52, now + 0.16);
+
+  gain.gain.setValueAtTime(0.0001, now);
+  gain.gain.linearRampToValueAtTime(peak, now + 0.006);
+  gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.34);
+
+  const lpf = ctx.createBiquadFilter();
+  lpf.type = "lowpass";
+  lpf.frequency.setValueAtTime(accent ? 360 : 280, now);
+
+  osc.connect(lpf);
+  lpf.connect(gain);
+  gain.connect(ctx.destination);
+  osc.start(now);
+  osc.stop(now + 0.36);
+}
+
+export function playBomboAro(accent = false, gainLevel = 0.28, scheduledTime?: number): void {
+  const ctx = getContext();
+  if (!ctx) return;
+  const now = scheduledTime !== undefined ? scheduledTime : ctx.currentTime;
+  const peak = accent ? gainLevel : gainLevel * 0.68;
+
+  const osc = ctx.createOscillator();
+  const gain = ctx.createGain();
+  osc.type = "triangle";
+  osc.frequency.setValueAtTime(accent ? 860 : 720, now);
+  osc.frequency.exponentialRampToValueAtTime(340, now + 0.03);
+
+  gain.gain.setValueAtTime(0.0001, now);
+  gain.gain.linearRampToValueAtTime(peak, now + 0.002);
+  gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.055);
+
+  const bp = ctx.createBiquadFilter();
+  bp.type = "bandpass";
+  bp.frequency.setValueAtTime(accent ? 1450 : 1200, now);
+  bp.Q.setValueAtTime(2.2, now);
+
+  osc.connect(bp);
+  bp.connect(gain);
+  gain.connect(ctx.destination);
+  osc.start(now);
+  osc.stop(now + 0.065);
+}
+
+export function playCaja(accent = false, gainLevel = 0.24, scheduledTime?: number): void {
+  const ctx = getContext();
+  if (!ctx) return;
+  const now = scheduledTime !== undefined ? scheduledTime : ctx.currentTime;
+  const dur = accent ? 0.14 : 0.095;
+  const bufferSize = Math.max(1, Math.floor(ctx.sampleRate * dur));
+  const buffer = ctx.createBuffer(1, bufferSize, ctx.sampleRate);
+  const data = buffer.getChannelData(0);
+  for (let i = 0; i < bufferSize; i++) {
+    data[i] = Math.random() * 2 - 1;
+  }
+
+  const noise = ctx.createBufferSource();
+  noise.buffer = buffer;
+
+  const bp = ctx.createBiquadFilter();
+  bp.type = "bandpass";
+  bp.frequency.setValueAtTime(accent ? 2400 : 1950, now);
+  bp.Q.setValueAtTime(1.1, now);
+
+  const nGain = ctx.createGain();
+  nGain.gain.setValueAtTime(0.0001, now);
+  nGain.gain.linearRampToValueAtTime(accent ? gainLevel : gainLevel * 0.65, now + 0.003);
+  nGain.gain.exponentialRampToValueAtTime(0.0001, now + dur);
+
+  noise.connect(bp);
+  bp.connect(nGain);
+  nGain.connect(ctx.destination);
+  noise.start(now);
+  noise.stop(now + dur + 0.01);
+
+  const body = ctx.createOscillator();
+  const bGain = ctx.createGain();
+  body.type = "triangle";
+  body.frequency.setValueAtTime(accent ? 225 : 195, now);
+  body.frequency.exponentialRampToValueAtTime(125, now + 0.045);
+  bGain.gain.setValueAtTime(0.0001, now);
+  bGain.gain.linearRampToValueAtTime(gainLevel * 0.45, now + 0.002);
+  bGain.gain.exponentialRampToValueAtTime(0.0001, now + 0.06);
+  body.connect(bGain);
+  bGain.connect(ctx.destination);
+  body.start(now);
+  body.stop(now + 0.07);
+}
+
+export function playShaker(accent = false, gainLevel = 0.12, scheduledTime?: number): void {
+  const ctx = getContext();
+  if (!ctx) return;
+  const now = scheduledTime !== undefined ? scheduledTime : ctx.currentTime;
+  const dur = accent ? 0.075 : 0.045;
+  const bufferSize = Math.max(1, Math.floor(ctx.sampleRate * dur));
+  const buffer = ctx.createBuffer(1, bufferSize, ctx.sampleRate);
+  const data = buffer.getChannelData(0);
+  for (let i = 0; i < bufferSize; i++) {
+    data[i] = Math.random() * 2 - 1;
+  }
+
+  const noise = ctx.createBufferSource();
+  noise.buffer = buffer;
+
+  const hp = ctx.createBiquadFilter();
+  hp.type = "highpass";
+  hp.frequency.setValueAtTime(accent ? 6200 : 7400, now);
+
+  const gain = ctx.createGain();
+  gain.gain.setValueAtTime(0.0001, now);
+  gain.gain.linearRampToValueAtTime(accent ? gainLevel : gainLevel * 0.55, now + 0.008);
+  gain.gain.exponentialRampToValueAtTime(0.0001, now + dur);
+
+  noise.connect(hp);
+  hp.connect(gain);
+  gain.connect(ctx.destination);
+  noise.start(now);
+  noise.stop(now + dur + 0.01);
+}
+
+export function speakSpanish(text: string, rate = 1.05): void {
+  if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
+  try {
+    window.speechSynthesis.cancel();
+    const utter = new SpeechSynthesisUtterance(text);
+    const voices = window.speechSynthesis.getVoices();
+    const preferred =
+      voices.find((v) => v.lang.toLowerCase() === "es-ar") ||
+      voices.find((v) => v.lang.toLowerCase().startsWith("es"));
+    if (preferred) utter.voice = preferred;
+    utter.lang = preferred?.lang || "es-AR";
+    utter.rate = Math.max(0.7, Math.min(1.5, rate));
+    window.speechSynthesis.speak(utter);
+  } catch {
+    // ignore speech errors in sandboxed iframes
+  }
+}
+
+export function cancelSpeech(): void {
+  if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
+  try {
+    window.speechSynthesis.cancel();
+  } catch {
+    // ignore
+  }
+}
+
+export function computeEuclideanRhythm(hits: number, steps: number, rotation = 0): boolean[] {
+  const n = Math.max(2, Math.min(32, Math.round(steps)));
+  const k = Math.max(0, Math.min(n, Math.round(hits)));
+  if (k === 0) return Array(n).fill(false);
+  const raw: boolean[] = [];
+  for (let i = 0; i < n; i++) {
+    const prev = i === 0 ? -1 : Math.floor(((i - 1) * k) / n);
+    const curr = Math.floor((i * k) / n);
+    raw.push(curr !== prev);
+  }
+  const rot = ((Math.round(rotation) % n) + n) % n;
+  return raw.map((_, i) => raw[(i - rot + n) % n]);
+}
+
+

@@ -1,11 +1,14 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { BookmarkPlus, CheckCircle2, Play, RefreshCw, Square, XCircle } from "lucide-react";
+import { BookmarkPlus, CheckCircle2, Play, RefreshCw, Square, Volume2, XCircle } from "lucide-react";
 import {
   AudioPrecisionScheduler,
+  cancelSpeech,
   playPercClave,
   playPercKick,
-  playPercRim
+  playPercRim,
+  speakSpanish
 } from "../lib/audio";
+import rhythmArchive from "../data/rhythmArchive.json";
 import {
   type DictationRound,
   type RhythmBeatToken,
@@ -202,7 +205,16 @@ function RhythmCellSvg({ cell }: { cell: RhythmCell }) {
   );
 }
 
+interface RcsTransformDef {
+  signal: string;
+  name: string;
+  desc: string;
+}
+
+const RCS_TRANSFORMS: RcsTransformDef[] = (rhythmArchive as any).entrenadorRcs.transforms;
+
 export function RhythmicDictationPanel() {
+  const [panelMode, setPanelMode] = useState<"dictado" | "rcs">("dictado");
   const [level, setLevel] = useState<1 | 2 | 3 | 4>(1);
   const [bpm, setBpm] = useState<number>(84);
   const [withPulseBed, setWithPulseBed] = useState<boolean>(true);
@@ -212,6 +224,8 @@ export function RhythmicDictationPanel() {
   const [isPlaying, setIsPlaying] = useState(false);
   const [countInBeat, setCountInBeat] = useState<number | null>(null);
   const [sentToFsrs, setSentToFsrs] = useState(false);
+  const [activeRcsSignal, setActiveRcsSignal] = useState<string>("orig");
+  const [rcsVoiceCues, setRcsVoiceCues] = useState<boolean>(true);
 
   const schedulerRef = useRef<AudioPrecisionScheduler | null>(null);
   const timersRef = useRef<number[]>([]);
@@ -237,6 +251,7 @@ export function RhythmicDictationPanel() {
     timersRef.current = [];
     setIsPlaying(false);
     setCountInBeat(null);
+    cancelSpeech();
   }, []);
 
   useEffect(() => {
@@ -311,6 +326,91 @@ export function RhythmicDictationPanel() {
     [bpm, stopPlayback, withPulseBed]
   );
 
+  const playRcsExercise = useCallback(
+    (cell: RhythmCell, signal: string) => {
+      stopPlayback();
+      setIsPlaying(true);
+
+      // Compute transformed 16-step onsets (negative / shift / ratio tempo feel)
+      const baseSet = new Set<number>(cell.onsets16);
+      let effectiveOnsets: number[] = [...cell.onsets16];
+      let effectiveBpm = bpm;
+      let cueLabel = "Original";
+
+      if (signal === "∅ neg") {
+        effectiveOnsets = Array.from({ length: 16 }, (_, i) => i).filter((i) => !baseSet.has(i));
+        cueLabel = "Ritmo negativo";
+      } else if (signal === "×3/2") {
+        effectiveBpm = Math.max(40, Math.round(bpm * (2 / 3)));
+        cueLabel = "Aumentación tres medios";
+      } else if (signal === "×4/3") {
+        effectiveBpm = Math.max(40, Math.round(bpm * (3 / 4)));
+        cueLabel = "Aumentación cuatro tercios";
+      } else if (signal === "×3/4") {
+        effectiveBpm = Math.min(200, Math.round(bpm * (4 / 3)));
+        cueLabel = "Disminución tres cuartos";
+      } else if (signal === "×2/3") {
+        effectiveBpm = Math.min(200, Math.round(bpm * (3 / 2)));
+        cueLabel = "Disminución dos tercios";
+      } else if (signal === "+1") {
+        effectiveOnsets = cell.onsets16.map((s) => (s + 1) % 16);
+        cueLabel = "Desplazamiento más uno";
+      } else if (signal === "−1") {
+        effectiveOnsets = cell.onsets16.map((s) => (s + 15) % 16);
+        cueLabel = "Desplazamiento menos uno";
+      }
+
+      if (rcsVoiceCues) {
+        speakSpanish(cueLabel, 1.05);
+      }
+
+      const beatSec = 60 / effectiveBpm;
+      const step16Sec = beatSec / 4;
+      const totalBeats = 8; // 4 count-in + 4 reading bar
+
+      const scheduler = new AudioPrecisionScheduler({
+        bpm: effectiveBpm,
+        swingFactor: 0.5,
+        metroSound: "silent",
+        bpmLadder: false,
+        subdivisionsPerBeat: 1,
+        beatsPerBar: 4,
+        onStep: (e) => {
+          const idx = e.stepIndex;
+          if (idx >= totalBeats) {
+            stopPlayback();
+            return;
+          }
+          if (idx < 4) {
+            playPercClave(idx === 0, idx === 0 ? 0.28 : 0.18, e.audioTime);
+            setCountInBeat(idx + 1);
+            return;
+          }
+          const patternBeat = idx - 4;
+          if (patternBeat === 0) setCountInBeat(null);
+          if (withPulseBed) {
+            playPercKick(patternBeat === 0, patternBeat === 0 ? 0.16 : 0.09, e.audioTime);
+          }
+          const subStart = patternBeat * 4;
+          effectiveOnsets
+            .filter((s) => s >= subStart && s < subStart + 4)
+            .forEach((s) => {
+              const offset = (s - subStart) * step16Sec;
+              playPercRim(s % 4 === 0, s % 4 === 0 ? 0.28 : 0.19, e.audioTime + offset);
+            });
+          if (patternBeat === 3) {
+            const t = window.setTimeout(() => stopPlayback(), Math.round(beatSec * 1000) + 120);
+            timersRef.current.push(t);
+          }
+        }
+      });
+
+      schedulerRef.current = scheduler;
+      scheduler.start(totalBeats + 1, 0);
+    },
+    [bpm, rcsVoiceCues, stopPlayback, withPulseBed]
+  );
+
   const handleChoose = (cell: RhythmCell) => {
     if (selectedId) return;
     setSelectedId(cell.id);
@@ -358,22 +458,61 @@ export function RhythmicDictationPanel() {
 
   return (
     <section className="rounded-2xl border border-line bg-surface p-5 shadow-xs space-y-5">
+      {/* Mode switcher */}
+      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-line pb-4">
+        <div className="inline-flex items-center gap-1 p-1 bg-subtle rounded-lg text-xs">
+          <button
+            type="button"
+            onClick={() => {
+              stopPlayback();
+              setPanelMode("dictado");
+            }}
+            className={`px-3 py-1.5 rounded-md font-semibold cursor-pointer transition ${
+              panelMode === "dictado" ? "bg-surface text-accent shadow-xs" : "text-muted hover:text-ink"
+            }`}
+          >
+            Dictado Rítmico
+          </button>
+          <button
+            type="button"
+            onClick={() => {
+              stopPlayback();
+              setPanelMode("rcs");
+            }}
+            className={`px-3 py-1.5 rounded-md font-semibold cursor-pointer transition ${
+              panelMode === "rcs" ? "bg-surface text-accent shadow-xs" : "text-muted hover:text-ink"
+            }`}
+          >
+            Lectura RCS / Rhythm Reader
+          </button>
+        </div>
+
+        <div className="flex items-center gap-3 text-xs font-mono">
+          {panelMode === "dictado" && (
+            <>
+              <span className="rounded-lg border border-line bg-canvas px-2.5 py-1 text-ink">
+                Precisión: <strong>{accuracy}%</strong> ({stats.correct}/{stats.total})
+              </span>
+              <span className="rounded-lg border border-line bg-canvas px-2.5 py-1 text-emerald-600 dark:text-emerald-400">
+                Racha: <strong>{stats.streak}</strong>
+              </span>
+            </>
+          )}
+        </div>
+      </div>
+
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div>
           <h3 className="text-base font-semibold text-ink">
-            Dictado Rítmico Progresivo (Chunking de 1 compás)
+            {panelMode === "dictado"
+              ? "Dictado Rítmico Progresivo (Chunking de 1 compás)"
+              : "Entrenador RCS / Rhythm Reader (Lectura a primera vista + transformaciones)"}
           </h3>
           <p className="text-xs text-muted mt-0.5">
-            Escucha 1 compás de cuenta previa + 1 compás de patrón y distingue la escritura correcta entre distractores cercanos.
+            {panelMode === "dictado"
+              ? "Escucha 1 compás de cuenta previa + 1 compás de patrón y distingue la escritura correcta entre distractores cercanos."
+              : "Lee la célula escrita en 4/4 y aplicá en vivo transformaciones de ritmo negativo, aumentación/disminución o desplazamiento."}
           </p>
-        </div>
-        <div className="flex items-center gap-3 text-xs font-mono">
-          <span className="rounded-lg border border-line bg-canvas px-2.5 py-1 text-ink">
-            Precisión: <strong>{accuracy}%</strong> ({stats.correct}/{stats.total})
-          </span>
-          <span className="rounded-lg border border-line bg-canvas px-2.5 py-1 text-emerald-600 dark:text-emerald-400">
-            Racha: <strong>{stats.streak}</strong>
-          </span>
         </div>
       </div>
 
@@ -422,85 +561,225 @@ export function RhythmicDictationPanel() {
       </div>
 
       {/* Playback trigger bar */}
-      <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-line bg-canvas p-4">
-        <div className="flex flex-wrap items-center gap-2">
-          <button
-            type="button"
-            onClick={() => (isPlaying ? stopPlayback() : playCell(round.target, true))}
-            className={`inline-flex items-center gap-1.5 rounded-lg px-4 py-2 text-xs font-semibold cursor-pointer transition ${
-              isPlaying ? "bg-rose-600 text-white hover:bg-rose-700" : "bg-accent text-white hover:opacity-90"
-            }`}
-          >
-            {isPlaying ? <Square className="h-3.5 w-3.5 fill-current" /> : <Play className="h-3.5 w-3.5 fill-current" />}
-            {isPlaying ? "Detener" : "Reproducir dictado (con cuenta)"}
-          </button>
-          <button
-            type="button"
-            onClick={() => playCell(round.target, false)}
-            className="inline-flex items-center gap-1.5 rounded-lg border border-line bg-subtle px-3 py-2 text-xs text-ink hover:bg-surface cursor-pointer"
-          >
-            Repetir sin cuenta
-          </button>
-          <button
-            type="button"
-            onClick={() => handleNextRound(level)}
-            className="inline-flex items-center gap-1.5 rounded-lg border border-line bg-subtle px-3 py-2 text-xs text-ink hover:bg-surface cursor-pointer"
-          >
-            <RefreshCw className="h-3.5 w-3.5" />
-            Siguiente celda
-          </button>
-        </div>
-
-        <div className="flex items-center gap-1.5">
-          {[1, 2, 3, 4].map((n) => (
-            <span
-              key={n}
-              className={`h-7 w-7 rounded-full flex items-center justify-center text-xs font-mono font-bold transition ${
-                countInBeat === n
-                  ? "bg-amber-400 text-slate-950 scale-110"
-                  : "bg-subtle text-muted"
+      {panelMode === "dictado" ? (
+        <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-line bg-canvas p-4">
+          <div className="flex flex-wrap items-center gap-2">
+            <button
+              type="button"
+              onClick={() => (isPlaying ? stopPlayback() : playCell(round.target, true))}
+              className={`inline-flex items-center gap-1.5 rounded-lg px-4 py-2 text-xs font-semibold cursor-pointer transition ${
+                isPlaying ? "bg-rose-600 text-white hover:bg-rose-700" : "bg-accent text-white hover:opacity-90"
               }`}
             >
-              {n}
-            </span>
-          ))}
-        </div>
-      </div>
-
-      {/* 4 notation cards */}
-      <div className="grid gap-3 sm:grid-cols-2">
-        {round.options.map((opt, idx) => {
-          const isPicked = selectedId === opt.id;
-          const isRight = opt.id === round.target.id;
-          let cls = "border-line bg-canvas hover:border-accent/60 hover:bg-subtle/60";
-          if (selectedId) {
-            if (isRight) cls = "border-emerald-500 bg-emerald-500/10";
-            else if (isPicked && !isRight) cls = "border-rose-500 bg-rose-500/10";
-            else cls = "border-line bg-canvas opacity-60";
-          }
-          return (
-            <button
-              key={opt.id}
-              type="button"
-              onClick={() => handleChoose(opt)}
-              className={`rounded-xl border-2 p-3 text-left transition cursor-pointer ${cls}`}
-            >
-              <div className="flex items-center justify-between text-[11px] font-mono text-muted mb-1">
-                <span>Opción {String.fromCharCode(65 + idx)}</span>
-                {selectedId && isRight && <CheckCircle2 className="h-4 w-4 text-emerald-500" />}
-                {selectedId && isPicked && !isRight && <XCircle className="h-4 w-4 text-rose-500" />}
-              </div>
-              <RhythmCellSvg cell={opt} />
-              {selectedId && (
-                <div className="text-[11px] text-muted mt-1">{opt.label}</div>
-              )}
+              {isPlaying ? <Square className="h-3.5 w-3.5 fill-current" /> : <Play className="h-3.5 w-3.5 fill-current" />}
+              {isPlaying ? "Detener" : "Reproducir dictado (con cuenta)"}
             </button>
-          );
-        })}
-      </div>
+            <button
+              type="button"
+              onClick={() => playCell(round.target, false)}
+              className="inline-flex items-center gap-1.5 rounded-lg border border-line bg-subtle px-3 py-2 text-xs text-ink hover:bg-surface cursor-pointer"
+            >
+              Repetir sin cuenta
+            </button>
+            <button
+              type="button"
+              onClick={() => handleNextRound(level)}
+              className="inline-flex items-center gap-1.5 rounded-lg border border-line bg-subtle px-3 py-2 text-xs text-ink hover:bg-surface cursor-pointer"
+            >
+              <RefreshCw className="h-3.5 w-3.5" />
+              Siguiente celda
+            </button>
+          </div>
+
+          <div className="flex items-center gap-1.5">
+            {[1, 2, 3, 4].map((n) => (
+              <span
+                key={n}
+                className={`h-7 w-7 rounded-full flex items-center justify-center text-xs font-mono font-bold transition ${
+                  countInBeat === n
+                    ? "bg-amber-400 text-slate-950 scale-110"
+                    : "bg-subtle text-muted"
+                }`}
+              >
+                {n}
+              </span>
+            ))}
+          </div>
+        </div>
+      ) : (
+        <div className="space-y-4">
+          <div className="rounded-xl border border-line bg-canvas p-5 space-y-3">
+            <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+              <span className="font-mono text-muted">
+                Célula de lectura N{round.target.level}: <strong className="text-ink">{round.target.label}</strong>
+              </span>
+              <span className="px-2 py-0.5 rounded-md bg-subtle font-mono text-[11px] text-accent font-semibold">
+                Señal activa: {activeRcsSignal === "orig" ? "Original" : activeRcsSignal}
+              </span>
+            </div>
+            <div className="py-2">
+              <RhythmCellSvg cell={round.target} />
+            </div>
+            <div className="grid grid-cols-16 gap-1">
+              {Array.from({ length: 16 }).map((_, step) => {
+                const origOn = round.target.onsets16.includes(step);
+                const isNeg = activeRcsSignal === "∅ neg";
+                const shifted =
+                  activeRcsSignal === "+1"
+                    ? round.target.onsets16.map((s) => (s + 1) % 16)
+                    : activeRcsSignal === "−1"
+                    ? round.target.onsets16.map((s) => (s + 15) % 16)
+                    : round.target.onsets16;
+                const activeOn = isNeg ? !origOn : shifted.includes(step);
+                return (
+                  <div
+                    key={step}
+                    className={`h-5 rounded-sm border text-[9px] font-mono flex items-center justify-center ${
+                      activeOn
+                        ? "bg-accent border-accent text-white"
+                        : step % 4 === 0
+                        ? "bg-surface border-line text-muted"
+                        : "bg-subtle/60 border-line/60 text-muted/60"
+                    }`}
+                  >
+                    {step % 4 === 0 ? Math.floor(step / 4) + 1 : "·"}
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-2">
+            <button
+              type="button"
+              onClick={() => setActiveRcsSignal("orig")}
+              className={`px-3 py-1.5 rounded-lg border text-xs font-semibold cursor-pointer transition ${
+                activeRcsSignal === "orig"
+                  ? "border-accent bg-accent text-white"
+                  : "border-line bg-canvas text-ink hover:border-accent"
+              }`}
+            >
+              Original
+            </button>
+            {[
+              { signal: "∅ neg", name: "Ritmo negativo" },
+              { signal: "×3/2", name: "Aument. 3/2" },
+              { signal: "×4/3", name: "Aument. 4/3" },
+              { signal: "×3/4", name: "Dismin. 3/4" },
+              { signal: "×2/3", name: "Dismin. 2/3" },
+              { signal: "+1", name: "Desplaza +1" },
+              { signal: "−1", name: "Desplaza −1" }
+            ].map((sig) => (
+              <button
+                key={sig.signal}
+                type="button"
+                onClick={() => setActiveRcsSignal(sig.signal)}
+                className={`px-3 py-1.5 rounded-lg border text-xs font-mono font-semibold cursor-pointer transition ${
+                  activeRcsSignal === sig.signal
+                    ? "border-accent bg-accent text-white"
+                    : "border-line bg-canvas text-ink hover:border-accent"
+                }`}
+              >
+                {sig.signal} <span className="font-sans font-normal opacity-80">· {sig.name}</span>
+              </button>
+            ))}
+          </div>
+
+          <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-line bg-canvas p-4">
+            <div className="flex flex-wrap items-center gap-2">
+              <button
+                type="button"
+                onClick={() => (isPlaying ? stopPlayback() : playRcsExercise(round.target, activeRcsSignal))}
+                className={`inline-flex items-center gap-1.5 rounded-lg px-4 py-2 text-xs font-semibold cursor-pointer transition ${
+                  isPlaying ? "bg-rose-600 text-white hover:bg-rose-700" : "bg-accent text-white hover:opacity-90"
+                }`}
+              >
+                {isPlaying ? <Square className="h-3.5 w-3.5 fill-current" /> : <Play className="h-3.5 w-3.5 fill-current" />}
+                {isPlaying ? "Detener" : "Reproducir lectura (con cuenta)"}
+              </button>
+              <button
+                type="button"
+                onClick={() => handleNextRound(level)}
+                className="inline-flex items-center gap-1.5 rounded-lg border border-line bg-subtle px-3 py-2 text-xs text-ink hover:bg-surface cursor-pointer"
+              >
+                <RefreshCw className="h-3.5 w-3.5" />
+                Siguiente ejercicio
+              </button>
+              <label className="inline-flex items-center gap-1.5 text-xs text-muted cursor-pointer ml-1">
+                <input
+                  type="checkbox"
+                  checked={rcsVoiceCues}
+                  onChange={(e) => setRcsVoiceCues(e.target.checked)}
+                  className="accent-indigo-500"
+                />
+                <Volume2 className="h-3.5 w-3.5" />
+                Voz de señal
+              </label>
+            </div>
+
+            <div className="flex items-center gap-1.5">
+              {[1, 2, 3, 4].map((n) => (
+                <span
+                  key={n}
+                  className={`h-7 w-7 rounded-full flex items-center justify-center text-xs font-mono font-bold transition ${
+                    countInBeat === n
+                      ? "bg-amber-400 text-slate-950 scale-110"
+                      : "bg-subtle text-muted"
+                  }`}
+                >
+                  {n}
+                </span>
+              ))}
+            </div>
+          </div>
+
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">
+            {RCS_TRANSFORMS.map((tr) => (
+              <div key={tr.signal} className="rounded-lg border border-line bg-subtle/40 p-2.5 text-xs">
+                <div className="font-mono font-bold text-accent">{tr.signal} — <span className="font-sans text-ink">{tr.name}</span></div>
+                <p className="text-[11px] text-muted mt-0.5 leading-snug">{tr.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
+
+      {/* 4 notation cards (dictation mode only) */}
+      {panelMode === "dictado" && (
+        <div className="grid gap-3 sm:grid-cols-2">
+          {round.options.map((opt, idx) => {
+            const isPicked = selectedId === opt.id;
+            const isRight = opt.id === round.target.id;
+            let cls = "border-line bg-canvas hover:border-accent/60 hover:bg-subtle/60";
+            if (selectedId) {
+              if (isRight) cls = "border-emerald-500 bg-emerald-500/10";
+              else if (isPicked && !isRight) cls = "border-rose-500 bg-rose-500/10";
+              else cls = "border-line bg-canvas opacity-60";
+            }
+            return (
+              <button
+                key={opt.id}
+                type="button"
+                onClick={() => handleChoose(opt)}
+                className={`rounded-xl border-2 p-3 text-left transition cursor-pointer ${cls}`}
+              >
+                <div className="flex items-center justify-between text-[11px] font-mono text-muted mb-1">
+                  <span>Opción {String.fromCharCode(65 + idx)}</span>
+                  {selectedId && isRight && <CheckCircle2 className="h-4 w-4 text-emerald-500" />}
+                  {selectedId && isPicked && !isRight && <XCircle className="h-4 w-4 text-rose-500" />}
+                </div>
+                <RhythmCellSvg cell={opt} />
+                {selectedId && (
+                  <div className="text-[11px] text-muted mt-1">{opt.label}</div>
+                )}
+              </button>
+            );
+          })}
+        </div>
+      )}
 
       {/* Post-answer feedback & FSRS export */}
-      {selectedId && (
+      {panelMode === "dictado" && selectedId && (
         <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-line bg-subtle p-3.5 text-xs">
           <div className="space-y-0.5">
             <div className={isAnsweredCorrect ? "font-semibold text-emerald-600 dark:text-emerald-400" : "font-semibold text-rose-600 dark:text-rose-400"}>

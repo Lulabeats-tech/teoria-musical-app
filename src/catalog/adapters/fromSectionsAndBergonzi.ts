@@ -2,7 +2,7 @@ import { ALL_SECTIONS } from "../../lib/data";
 import bergonziData from "../../data/bergonzi.json";
 import htmlArchiveData from "../../data/htmlArchive.json";
 import sourcesData from "../../data/sources.json";
-import { SectionNode, ChapterNode, VolumeNode, WorkNode, SeriesNode, LegacyAlias, Locator } from "../schema";
+import { SectionNode, ChapterNode, VolumeNode, WorkNode, SeriesNode, LegacyAlias, Locator, PracticeLaunchSpec } from "../schema";
 
 const BERGONZI_VOL_TITLES = [
   "Melodic Structures",
@@ -28,6 +28,59 @@ const INTERACTIVE_TOOL_SECTION_IDS = new Set([
   "rmy",
   "mez"
 ]);
+
+const RHYTHM_LAUNCH_SPECS: Record<string, Omit<PracticeLaunchSpec, "sourceNodeId" | "sourceLocator">> = {
+  percot: {
+    toolId: "radar",
+    mode: "ritmo",
+    reason: "Practicar percusión corporal, pulso y disociación en el Radar Rítmico."
+  },
+  timb: {
+    toolId: "claves",
+    mode: "ritmo",
+    reason: "Practicar patrones de congas, timbal, cáscara y timelines en Claves, Grooves y Polimetría."
+  },
+  batest: {
+    toolId: "subdivisiones",
+    mode: "ritmo",
+    reason: "Practicar subdivisiones irregulares, amalgamas y frase elástica (Braff)."
+  },
+  clv: {
+    toolId: "claves",
+    mode: "ritmo",
+    reason: "Practicar claves 3-2/2-3, Bembé y ritmos euclidianos en Claves, Grooves y Polimetría."
+  },
+  batertg: {
+    toolId: "desplaza",
+    mode: "ritmo",
+    reason: "Practicar desplazamiento de acentos, clave 3-3-2 y ritmo negativo en el laboratorio de Desplazamiento."
+  },
+  motrit: {
+    toolId: "desplaza",
+    mode: "ritmo",
+    reason: "Entrenar motivo rítmico, modulación métrica, ritmo negativo y Tap Trainer."
+  },
+  gen: {
+    toolId: "bombometro",
+    mode: "ritmo",
+    reason: "Practicar folklore argentino 6/8–3/4, señas y mezcla por capas en el Bombómetro."
+  },
+  ritcon: {
+    toolId: "dictado",
+    mode: "ritmo",
+    reason: "Entrenar relación del ritmo con el contexto en Dictado y Lectura RCS."
+  },
+  ritmet: {
+    toolId: "subdivisiones",
+    mode: "ritmo",
+    reason: "Practicar métrica, adaptación binaria a ternaria y subdivisiones irregulares."
+  },
+  tan: {
+    toolId: "bombometro",
+    mode: "ritmo",
+    reason: "Practicar roles rítmicos, 3-3-2 y acompañamientos en el Bombómetro."
+  }
+};
 
 function validAreaId(raw: string): string {
   const map: Record<string, string> = {
@@ -169,6 +222,15 @@ export function loadSectionsAndBergonzi(): {
 
     const primaryArea = validAreaId(s.pilar);
     const areaIds = [primaryArea];
+    const launchMeta = RHYTHM_LAUNCH_SPECS[sectionId];
+    const launchSpec: PracticeLaunchSpec | undefined = launchMeta
+      ? {
+          ...launchMeta,
+          conceptId: s.tags?.[0],
+          sourceNodeId: sectionId,
+          sourceLocator: locator
+        }
+      : undefined;
 
     const sectionNode: SectionNode = {
       id: sectionId,
@@ -186,6 +248,7 @@ export function loadSectionsAndBergonzi(): {
       tags: s.tags,
       locator,
       conceptIds: s.tags,
+      ...(launchSpec ? { launchSpec } : {}),
       editorialStatus: "active"
     };
 

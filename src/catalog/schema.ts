@@ -137,6 +137,7 @@ export interface SectionNode {
   tags: string[];
   locator: Locator;
   conceptIds: CatalogId[];
+  launchSpec?: PracticeLaunchSpec;
   editorialStatus: EditorialStatus;
 }
 

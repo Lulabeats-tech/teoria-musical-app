@@ -225,6 +225,7 @@ export const STORAGE_KEYS = {
   ACTIVE_KEY_PC: "teoria_active_key_pc_v1",
   DAILY_KEYS: "teoria_daily_keys_v1",
   PRE_RESTORE_SNAPSHOT: "teoria_musical_pre_restore_snapshot_v1",
+  BODY_RHYTHM_PROGRESS: "cm_body_rhythm_progress_v1",
 } as const;
 
 export const STORAGE_SYNC_EVENTS = {

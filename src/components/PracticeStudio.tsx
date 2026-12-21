@@ -92,6 +92,10 @@ import { FsrsReviewPanel } from "./FsrsReviewPanel";
 import { ChordFlashcardGym } from "./ChordFlashcardGym";
 import { StrumPatternBuilder } from "./StrumPatternBuilder";
 import { RhythmicDictationPanel } from "./RhythmicDictationPanel";
+import { SubdivisionsElasticLab } from "./rhythm/SubdivisionsElasticLab";
+import { DisplacementNegativeLab } from "./rhythm/DisplacementNegativeLab";
+import { ClavesGroovesPolyLab } from "./rhythm/ClavesGroovesPolyLab";
+import { BombometroFolkloreLab } from "./rhythm/BombometroFolkloreLab";
 import { StemMixerPanel } from "./StemMixerPanel";
 import { UniversalVoicingLab } from "./UniversalVoicingLab";
 import { PitchConstellationSVG } from "./PitchConstellationSVG";
@@ -1011,9 +1015,9 @@ export function PracticeStudio({
   );
   const [topicBanner, setTopicBanner] = useState<TopicBannerState | null>(null);
   const [category, setCategory] = useState<EarCategory>("intervalos");
-  const [ritmoViewMode, setRitmoViewMode] = useState<"radar" | "rasgueo" | "dictado">(() =>
-    instrumentProfile === "guitar" ? "rasgueo" : "radar"
-  );
+  const [ritmoViewMode, setRitmoViewMode] = useState<
+    "radar" | "subdivisiones" | "desplaza" | "claves" | "bombometro" | "rasgueo" | "dictado"
+  >(() => (instrumentProfile === "guitar" ? "rasgueo" : "radar"));
   const [level, setLevel] = useState<EarLevel>("basico");
   const [question, setQuestion] = useState<Question | null>(null);
   const [selectedAnswer, setSelectedAnswer] = useState<string | null>(null);
@@ -1544,6 +1548,10 @@ export function PracticeStudio({
       setTab("ritmo");
       if (
         navigationTarget.toolId === "radar" ||
+        navigationTarget.toolId === "subdivisiones" ||
+        navigationTarget.toolId === "desplaza" ||
+        navigationTarget.toolId === "claves" ||
+        navigationTarget.toolId === "bombometro" ||
         navigationTarget.toolId === "rasgueo" ||
         navigationTarget.toolId === "dictado"
       ) {
@@ -1592,7 +1600,15 @@ export function PracticeStudio({
       }
     } else if (externalFocus.group === "ritmo") {
       setTab("ritmo");
-      if (externalFocus.tool === "radar" || externalFocus.tool === "rasgueo" || externalFocus.tool === "dictado") {
+      if (
+        externalFocus.tool === "radar" ||
+        externalFocus.tool === "subdivisiones" ||
+        externalFocus.tool === "desplaza" ||
+        externalFocus.tool === "claves" ||
+        externalFocus.tool === "bombometro" ||
+        externalFocus.tool === "rasgueo" ||
+        externalFocus.tool === "dictado"
+      ) {
         setRitmoViewMode(externalFocus.tool);
       }
     } else if (externalFocus.group === "oido") {
@@ -1777,15 +1793,27 @@ export function PracticeStudio({
 
   const orderedRitmoTools = useMemo(() => {
     const all = [
-      { id: "radar" as const, label: "Radar Rítmico y Polirritmos" },
-      { id: "dictado" as const, label: "Dictado Rítmico" },
+      { id: "radar" as const, label: "Radar Rítmico" },
+      { id: "subdivisiones" as const, label: "Subdivisiones, Amalgamas y Elastic" },
+      { id: "desplaza" as const, label: "Desplazamiento, Ritmo Negativo y Modulación" },
+      { id: "claves" as const, label: "Claves, Grooves y Polimetría" },
+      { id: "bombometro" as const, label: "Bombómetro Folklore" },
+      { id: "dictado" as const, label: "Dictado y Lectura RCS" },
       { id: "rasgueo" as const, label: instrumentProfile === "percussion" ? "Grooves y Patrones" : "Constructor de Rasgueos" },
     ];
     const orderByInst: Record<string, Array<typeof all[number]["id"]>> = {
-      guitar: ["rasgueo", "radar", "dictado"],
-      percussion: ["radar", "dictado", "rasgueo"],
+      guitar: ["rasgueo", "bombometro", "claves", "subdivisiones", "desplaza", "radar", "dictado"],
+      percussion: ["claves", "subdivisiones", "desplaza", "bombometro", "radar", "dictado", "rasgueo"],
     };
-    const order = orderByInst[instrumentProfile] ?? ["radar", "rasgueo", "dictado"];
+    const order = orderByInst[instrumentProfile] ?? [
+      "radar",
+      "subdivisiones",
+      "desplaza",
+      "claves",
+      "bombometro",
+      "dictado",
+      "rasgueo",
+    ];
     return order.map((id) => all.find((t) => t.id === id)!);
   }, [instrumentProfile]);
 
@@ -3164,7 +3192,7 @@ export function PracticeStudio({
             title="Laboratorio de Ritmo, Subdivisión y Groove"
             goal="Desarrolla precisión rítmica interna, polirritmos, lectura de rasgueos idiomáticos y dictado rítmico por células."
             steps={[
-              "Elige entre Radar Rítmico, Constructor de Rasgueos o Dictado Rítmico.",
+              "Elige entre Radar, Subdivisiones/Amalgamas, Desplazamiento/Modulación, Claves/Polimetría, Bombómetro, Rasgueos o Dictado/RCS.",
               "Ajusta el tempo y el compás antes de pulsar Iniciar.",
               "Sigue la subdivisión visual en voz alta o tocando sobre el pulso.",
             ]}
@@ -3187,6 +3215,14 @@ export function PracticeStudio({
           </div>
           {ritmoViewMode === "radar" ? (
             <RhythmRadarPanel />
+          ) : ritmoViewMode === "subdivisiones" ? (
+            <SubdivisionsElasticLab />
+          ) : ritmoViewMode === "desplaza" ? (
+            <DisplacementNegativeLab />
+          ) : ritmoViewMode === "claves" ? (
+            <ClavesGroovesPolyLab />
+          ) : ritmoViewMode === "bombometro" ? (
+            <BombometroFolkloreLab />
           ) : ritmoViewMode === "rasgueo" ? (
             <StrumPatternBuilder />
           ) : (

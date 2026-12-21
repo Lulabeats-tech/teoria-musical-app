@@ -227,23 +227,77 @@ export function loadAuthorsAndSources(): {
     }
 
     if (text.includes(" — ")) {
-      const authorPart = text.split(" — ")[0].trim();
+      const [rawAuthorPart, rawTitlePart] = text.split(" — ");
+      const authorPart = rawAuthorPart.trim();
+      const titlePart = (rawTitlePart || "").trim();
       const individualAuthors = splitCompoundAuthors(authorPart);
-      if (individualAuthors.length > 1) {
-        const matchedCanonical = individualAuthors
-          .map((part) => aliases[norm(part)]?.canonicalId)
-          .find(Boolean);
-        if (matchedCanonical) {
-          aliases[norm(authorPart)] = {
-            legacyId: authorPart,
-            legacySource: "sources.bibliography.compoundAuthor",
-            canonicalId: matchedCanonical,
-            nodeType: "author",
-            match: "curated",
-            status: "active",
-            notes: `Coautores separados: ${individualAuthors.join(", ")}`
-          };
+      const primaryAuthorName = individualAuthors[0] || authorPart;
+
+      let matchedCanonical = individualAuthors
+        .map((part) => aliases[norm(part)]?.canonicalId)
+        .find(Boolean);
+
+      // Register primary author if not already present from AUTHOR_CATALOG
+      if (!matchedCanonical && primaryAuthorName.length >= 2) {
+        const isOrg = /c[aá]tedra|unlp|ilmt|empa|universidad|instituto|bapne|ritm[aá]tica|bomb[oó]metro|kingmetronome/i.test(primaryAuthorName);
+        const newAuthId = `author_${slugId(primaryAuthorName)}`;
+        if (!authorsMap.has(newAuthId)) {
+          authorsMap.set(newAuthId, {
+            id: newAuthId,
+            type: "author",
+            authorKind: isOrg ? "organization" : "person",
+            labels: [
+              { locale: "es", text: primaryAuthorName, kind: "preferred", status: "approved", source: "sources.json" }
+            ],
+            editorialStatus: "active"
+          });
         }
+        aliases[norm(primaryAuthorName)] = {
+          legacyId: primaryAuthorName,
+          legacySource: "sources.bibliography",
+          canonicalId: newAuthId,
+          nodeType: "author",
+          match: "exact",
+          status: "active"
+        };
+        matchedCanonical = newAuthId;
+      }
+
+      if (individualAuthors.length > 1 && matchedCanonical) {
+        aliases[norm(authorPart)] = {
+          legacyId: authorPart,
+          legacySource: "sources.bibliography.compoundAuthor",
+          canonicalId: matchedCanonical,
+          nodeType: "author",
+          match: "curated",
+          status: "active",
+          notes: `Coautores separados: ${individualAuthors.join(", ")}`
+        };
+      }
+
+      // Register work if not already deduplicated by normalized title alias
+      if (titlePart.length >= 4 && !aliases[norm(titlePart)]) {
+        const workId = `work_src_${slugId(titlePart)}`;
+        if (!worksMap.has(workId)) {
+          worksMap.set(workId, {
+            id: workId,
+            type: "work",
+            authorId: matchedCanonical,
+            labels: [
+              { locale: "es", text: titlePart, kind: "preferred", status: "approved", source: "sources.json" }
+            ],
+            volumeIds: [],
+            editorialStatus: "active"
+          });
+        }
+        aliases[norm(titlePart)] = {
+          legacyId: titlePart,
+          legacySource: "sources.bibliography",
+          canonicalId: workId,
+          nodeType: "work",
+          match: "exact",
+          status: "active"
+        };
       }
       continue;
     }
