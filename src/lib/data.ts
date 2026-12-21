@@ -391,7 +391,7 @@ export const PILAR_COUNTS: Record<Pilar, number> = ALL_SECTIONS.reduce(
 
 // Practice preset inference for "Practicar este tema ahora"
 export interface PracticeConfig {
-  tab: "oido" | "piano" | "ritmo" | "progresiones" | "celulas";
+  tab: "oido" | "piano" | "diapason" | "ritmo" | "progresiones" | "celulas";
   explorerMode?: "acorde" | "escala";
   rootPc?: number;
   presetId?: string;
@@ -403,36 +403,323 @@ export interface PracticeConfig {
   viewMode?: "piano" | "diapason" | "ambos";
   earCategory?: "intervalos" | "acordes" | "cadencias";
   earLevel?: "basico" | "completo";
+  focusInstrument?: "piano" | "guitar" | "bass" | "melodic" | "theory";
+  fretInstrument?: "guitar_6" | "guitar_7" | "drop_d" | "bass_4" | "bass_5";
+  fretSystem?:
+    | "all_neck"
+    | "pos_1"
+    | "pos_2"
+    | "pos_3"
+    | "pos_4"
+    | "pos_5"
+    | "pos_6"
+    | "pos_7"
+    | "diag_tl_br"
+    | "diag_tr_bl"
+    | "horiz_1"
+    | "horiz_2"
+    | "set_123"
+    | "set_234"
+    | "set_345"
+    | "set_456"
+    | "set_1234"
+    | "set_2345"
+    | "set_3456"
+    | "set_skip"
+    | "bass_low_pos"
+    | "bass_octaves";
+  guitarVoicingFamily?: "triads" | "drop2" | "drop3" | "drop24" | "system_v";
+  guitarStringSet?: "1-2-3" | "2-3-4" | "3-4-5" | "4-5-6" | "1-2-3-4" | "2-3-4-5" | "3-4-5-6" | "skip";
+  bassStyle?: "electric_1fpf" | "upright_simandl";
+  bassHarmonyPreset?: "tenths" | "shell_high" | "guide_tones" | "walking";
+  pianoVoicingMode?: "standard" | "drop2" | "drop3" | "lh_rh_split" | "shell" | "rootless_a" | "rootless_b" | "moody";
+  pianoScaleApproach?: "one_hand" | "two_hands_parallel" | "two_hands_contrary" | "thirds_sixths_tenths";
+  movementPattern?: "linear_up_down" | "thirds_step_up_down" | "thirds_all_up_then_down" | "broken_chords_up_down";
+  melodicTransposition?: "C" | "Bb" | "Eb" | "F";
+  melodicApproach?: "arpeggios" | "permutations" | "guide_tones" | "bergonzi" | "barry_harris" | "lefkowitz";
+  sourceSectionId?: string;
+  sourceTitle?: string;
+  practiceGuide?: string;
+}
+
+function detectRootPc(text: string): number {
+  if (/\b(g7|gΔ|gm7|gmaj7|en\s+sol|sol\s+mayor|sol\s+menor)\b/.test(text)) return 7;
+  if (/\b(f7|f#|fΔ|fm7|en\s+fa|fa\s+mayor|fa\s+menor)\b/.test(text)) return 5;
+  if (/\b(d7|d\/c|dm7|en\s+re|re\s+d[oó]rico|re\s+menor)\b/.test(text)) return 2;
+  if (/\b(a7|am7|aΔ|en\s+la|la\s+menor)\b/.test(text)) return 9;
+  if (/\b(e7|em7|eΔ|en\s+mi|mi\s+menor)\b/.test(text)) return 4;
+  if (/\b(si♭|bb|b♭)\b/.test(text)) return 10;
+  if (/\b(mi♭|eb|e♭)\b/.test(text)) return 3;
+  if (/\b(la♭|ab|a♭)\b/.test(text)) return 8;
+  return 0;
+}
+
+function detectTransposition(text: string): "C" | "Bb" | "Eb" | "F" {
+  if (/\b(saxo\s*alto|saxof[oó]n\s*alto|saxo\s*bar[ií]tono|mi♭|eb|e♭)\b/.test(text)) return "Eb";
+  if (/\b(corno\s*franc[eé]s|trompa|en\s+fa)\b/.test(text)) return "F";
+  if (/\b(trompeta|clarinete|saxo\s*tenor|tenor|soprano|si♭|bb|b♭)\b/.test(text)) return "Bb";
+  return "C";
+}
+
+function detectScalePreset(text: string): { presetId: string; label: string } | null {
+  if (/barry\s*harris|6[ªa]\s+disminuid/.test(text)) {
+    return { presetId: /menor|m6/.test(text) ? "bh_min6dim" : "bh_maj6dim", label: "Barry Harris 6ª disminuida" };
+  }
+  if (/lidia?\s+dominante|lidio\s*[♭b]7|bart[oó]k/.test(text)) return { presetId: "lyddom", label: "Lidia dominante" };
+  if (/alterad|superlocri/.test(text)) return { presetId: "altered", label: "Escala alterada" };
+  if (/frigia?\s+dominante|espa[nñ]ola/.test(text)) return { presetId: "phrygdom", label: "Frigia dominante" };
+  if (/tonos\s+enteros|hex[aá]tona/.test(text)) return { presetId: "wholetone", label: "Tonos enteros" };
+  if (/bebop\s+mayor/.test(text)) return { presetId: "bebopmaj", label: "Escala bebop mayor" };
+  if (/bebop\s+menor|bebop\s+d[oó]ric/.test(text)) return { presetId: "bebopmin", label: "Escala bebop menor" };
+  if (/bebop|bop\s+scale/.test(text)) return { presetId: "bebopdom", label: "Escala bebop dominante" };
+  if (/pentat[oó]nica\s+mayor/.test(text)) return { presetId: "pentmaj", label: "Pentatónica mayor" };
+  if (/pentat/.test(text)) return { presetId: "pentmin", label: "Pentatónica menor" };
+  if (/\bblues\b/.test(text)) return { presetId: "blues", label: "Escala blues" };
+  if (/d[oó]ric/.test(text)) return { presetId: "dorian", label: "Modo dórico" };
+  if (/frigi|flamenc/.test(text)) return { presetId: "phrygian", label: "Modo frigio" };
+  if (/lidi|russell|lidiocrom/.test(text)) return { presetId: "lydian", label: "Modo lidio" };
+  if (/mixolid/.test(text)) return { presetId: "mixolydian", label: "Modo mixolidio" };
+  if (/locri/.test(text)) return { presetId: "locrian", label: "Modo locrio" };
+  if (/e[oó]lic|menor\s+natural/.test(text)) return { presetId: "aeolian", label: "Modo eólico" };
+  if (/menor\s+mel[oó]dic/.test(text)) return { presetId: "melmin", label: "Menor melódica" };
+  if (/menor\s+arm[oó]nic/.test(text)) return { presetId: "harmmin", label: "Menor armónica" };
+  if (/mayor\s+arm[oó]nic/.test(text)) return { presetId: "harmmaj", label: "Mayor armónica" };
+  if (/disminuid|octat[oó]nic/.test(text)) return { presetId: "dimhw", label: "Disminuida S–T" };
+  if (/aumentad/.test(text)) return { presetId: "augmented", label: "Aumentada simétrica" };
+  return null;
+}
+
+function detectChordPreset(text: string): { presetId: string; label: string } | null {
+  if (/cuartal|so\s*what/.test(text)) return { presetId: "quartal", label: "Voicing cuartal" };
+  if (/alterad|\b7alt\b|estructura.*sup|\bust\b/.test(text)) return { presetId: "7alt", label: "Dominante alterado" };
+  if (/m7[♭b]5|semidismin/.test(text)) return { presetId: "m7b5", label: "Acorde m7♭5" };
+  if (/°7|disminuido\s*7|dim7/.test(text)) return { presetId: "dim7", label: "Acorde °7" };
+  if (/\bm9\b/.test(text)) return { presetId: "m9", label: "Voicing m9" };
+  if (/maj9|9[ªa]/.test(text)) return { presetId: "maj9", label: "Voicing Maj9" };
+  if (/maj7|Δ7/.test(text)) return { presetId: "maj7", label: "Acorde Maj7" };
+  if (/m7/.test(text)) return { presetId: "m7", label: "Acorde m7" };
+  if (/dominante|v7|\b7\b/.test(text)) return { presetId: "dom7", label: "Dominante 7" };
+  if (/drop\s*2|drop\s*3|drop\s*2\+4|sistema\s*v|ted\s*greene|c[aá]scara|shell|rootless/.test(text)) {
+    return { presetId: "maj7", label: "Voicing 4 notas (Drop/Sistema V)" };
+  }
+  if (/tr[ií]ada\s+menor/.test(text)) return { presetId: "min", label: "Tríada menor" };
+  if (/tr[ií]ada/.test(text)) return { presetId: "maj", label: "Tríada mayor" };
+  if (/voicing|block\s*chord|moody|comping|cifrado|acorde/.test(text)) {
+    return { presetId: "maj9", label: "Voicings y drops" };
+  }
+  return null;
 }
 
 export function inferPracticePresetFromConcept(entry: RichGlossaryEntry): PracticeConfig {
   const firstSec = entry.sectionIds.map((id) => SECTION_BY_ID[id]).find(Boolean);
-  if (firstSec) return { ...inferPracticePreset(firstSec), label: `Concepto: ${entry.label}` };
+  if (firstSec) {
+    return {
+      ...inferPracticePreset(firstSec),
+      label: `Concepto: ${entry.label}`,
+      sourceTitle: entry.label
+    };
+  }
   const t = `${entry.id} ${entry.label} ${entry.def}`.toLowerCase();
-  if (/terceras|3as\s+diat/.test(t)) return { tab: "celulas", cellId: "diat_3rds_maj", rootPc: 0, label: `Concepto: ${entry.label}` };
-  if (/barry\s*harris|6.*dismin/.test(t)) return { tab: "piano", explorerMode: "escala", presetId: "bh_maj6dim", rootPc: 0, label: `Concepto: ${entry.label}` };
-  if (/hexat|tr[ií]ada/.test(t)) return { tab: "celulas", cellId: "b7_dc", rootPc: 0, label: `Concepto: ${entry.label}` };
-  if (/ritm|clave|tango|s[ií]ncopa/.test(t)) return { tab: "ritmo", timeSig: 4, bpm: 108, rootPc: 0, label: `Concepto: ${entry.label}` };
-  if (/cadenc|funci/.test(t)) return { tab: "oido", earCategory: "cadencias", earLevel: "completo", rootPc: 0, label: `Concepto: ${entry.label}` };
-  if (/voicing|drop|cuartal|tensi/.test(t)) return { tab: "piano", explorerMode: "acorde", presetId: "maj9", rootPc: 0, label: `Concepto: ${entry.label}` };
-  return { tab: "piano", explorerMode: "escala", presetId: "dorian", rootPc: 0, label: `Concepto: ${entry.label}` };
+  const rootPc = detectRootPc(t);
+  if (/terceras|3as\s+diat/.test(t)) {
+    return {
+      tab: "celulas",
+      cellId: "diat_3rds_maj",
+      rootPc,
+      focusInstrument: "melodic",
+      melodicApproach: "bergonzi",
+      sourceTitle: entry.label,
+      practiceGuide: "Ejecutá las terceras diatónicas cuidando ligado y digitación pareja.",
+      label: `Concepto: ${entry.label}`
+    };
+  }
+  const scaleHit = detectScalePreset(t);
+  if (scaleHit) {
+    return {
+      tab: "piano",
+      explorerMode: "escala",
+      presetId: scaleHit.presetId,
+      rootPc,
+      sourceTitle: entry.label,
+      practiceGuide: `Practicá ${scaleHit.label} en las tonalidades del ciclo.`,
+      label: `Concepto: ${entry.label}`
+    };
+  }
+  const chordHit = detectChordPreset(t);
+  if (chordHit) {
+    return {
+      tab: "piano",
+      explorerMode: "acorde",
+      presetId: chordHit.presetId,
+      rootPc,
+      pianoVoicingMode: /drop\s*3/.test(t) ? "drop3" : /drop\s*2/.test(t) ? "drop2" : /shell/.test(t) ? "shell" : /moody/.test(t) ? "moody" : "rootless_a",
+      sourceTitle: entry.label,
+      practiceGuide: "Explorá el reparto LH/RH y la conducción mínima hacia el siguiente acorde.",
+      label: `Concepto: ${entry.label}`
+    };
+  }
+  if (/hexat|tr[ií]ada\s+superp/.test(t)) {
+    return {
+      tab: "celulas",
+      cellId: "b7_dc",
+      rootPc,
+      focusInstrument: "melodic",
+      sourceTitle: entry.label,
+      practiceGuide: "Alterná la tríada base con su tríada superior en tres tonalidades.",
+      label: `Concepto: ${entry.label}`
+    };
+  }
+  if (/cadenc|funci|o[ií]do/.test(t)) {
+    return {
+      tab: "oido",
+      earCategory: "cadencias",
+      earLevel: "completo",
+      rootPc,
+      sourceTitle: entry.label,
+      practiceGuide: "Cantá la fundamental y las notas guía antes de marcar tu respuesta.",
+      label: `Concepto: ${entry.label}`
+    };
+  }
+  return {
+    tab: "piano",
+    explorerMode: "escala",
+    presetId: "dorian",
+    rootPc,
+    sourceTitle: entry.label,
+    practiceGuide: `Trabajá "${entry.label}" en modo práctico.`,
+    label: `Concepto: ${entry.label}`
+  };
+}
+
+export function inferPracticePresetFromBook(
+  bookTitle: string,
+  author?: string,
+  sectionIds: string[] = []
+): PracticeConfig {
+  const firstSec = sectionIds.map((id) => SECTION_BY_ID[id]).find(Boolean);
+  if (firstSec) {
+    const base = inferPracticePreset(firstSec);
+    return {
+      ...base,
+      label: `${bookTitle} · ${firstSec.titulo}`,
+      sourceTitle: `${bookTitle}${author ? ` (${author})` : ""}`,
+      practiceGuide:
+        base.practiceGuide ??
+        `Practicá el enfoque de ${author ?? bookTitle} directamente en la cabina.`
+    };
+  }
+  const text = `${bookTitle} ${author ?? ""}`.toLowerCase();
+  const rootPc = detectRootPc(text);
+  const isGuitar = /guitar|greene|leavitt|crespo|kingstone|chord chemistry/.test(text);
+  const isBass = /bass|bajo|contrabajo|friedland|simandl|willis|del puerto/.test(text);
+  const isMelodic = /bergonzi|lefkowitz|arban|trompeta|saxo|flauta|clarinete|violin|cello|adler|viento/.test(text);
+
+  if (isGuitar) {
+    const chord = detectChordPreset(text);
+    const scale = detectScalePreset(text);
+    return {
+      tab: "diapason",
+      viewMode: "diapason",
+      focusInstrument: "guitar",
+      fretInstrument: "guitar_6",
+      explorerMode: chord ? "acorde" : "escala",
+      presetId: chord?.presetId ?? scale?.presetId ?? ( /greene|leavitt/.test(text) ? "maj7" : "dorian"),
+      guitarVoicingFamily: /drop\s*3/.test(text) ? "drop3" : /greene|sistema\s*v/.test(text) ? "system_v" : "drop2",
+      guitarStringSet: "1-2-3-4",
+      fretSystem: /leavitt/.test(text) ? "pos_1" : "diag_tl_br",
+      rootPc,
+      sourceTitle: bookTitle,
+      practiceGuide: "Recorré las inversiones por set de cuerdas o alterná posiciones verticales y diagonales en el mástil de 6 cuerdas.",
+      label: bookTitle
+    };
+  }
+
+  if (isBass) {
+    return {
+      tab: "diapason",
+      viewMode: "diapason",
+      focusInstrument: "bass",
+      fretInstrument: "bass_4",
+      explorerMode: /walking|friedland/.test(text) ? "escala" : "acorde",
+      presetId: /walking|friedland/.test(text) ? "mixolydian" : "m7",
+      fretSystem: /simandl/.test(text) ? "bass_low_pos" : "bass_octaves",
+      bassStyle: /simandl|contrabajo/.test(text) ? "upright_simandl" : "electric_1fpf",
+      bassHarmonyPreset: /walking|friedland/.test(text) ? "walking" : "tenths",
+      rootPc,
+      sourceTitle: bookTitle,
+      practiceGuide: "Practicá digitación limpia (1-2-4 o 1-2-3-4) y conducí fundamentales con notas guía.",
+      label: bookTitle
+    };
+  }
+
+  if (isMelodic) {
+    const transp = detectTransposition(text);
+    return {
+      tab: "celulas",
+      focusInstrument: "melodic",
+      melodicTransposition: transp,
+      melodicApproach: /lefkowitz/.test(text) ? "lefkowitz" : /bergonzi/.test(text) ? "bergonzi" : "arpeggios",
+      cellId: /vol\.?\s*7|triad/.test(text) ? "b7_dc" : /vol\.?\s*5/.test(text) ? "b5_int1" : "b1_1235",
+      rootPc,
+      bpm: 92,
+      sourceTitle: bookTitle,
+      practiceGuide: "Elegí tu transposición (Do, Si♭, Mi♭ o Fa) y practicá la línea con lectura en partitura.",
+      label: bookTitle
+    };
+  }
+
+  const scale = detectScalePreset(text);
+  const chord = detectChordPreset(text);
+  return {
+    tab: "piano",
+    focusInstrument: "piano",
+    explorerMode: chord ? "acorde" : "escala",
+    presetId: chord?.presetId ?? scale?.presetId ?? "maj9",
+    pianoVoicingMode: chord ? "rootless_a" : "standard",
+    rootPc,
+    sourceTitle: bookTitle,
+    practiceGuide: `Practicá el material de ${bookTitle} repartiendo voces o probando sus escalas.`,
+    label: bookTitle
+  };
 }
 
 export function inferPracticePreset(sec: FullSection): PracticeConfig {
-  const text = `${sec.titulo} ${sec.resumen} ${sec.tags.join(" ")}`.toLowerCase();
-  const isGuitar = sec.instrumento.includes("guitarra") && !sec.instrumento.includes("piano");
-  const isBass = sec.instrumento.includes("bajo") && !sec.instrumento.includes("piano");
-  const viewMode: "piano" | "diapason" | "ambos" = isGuitar || isBass ? "ambos" : "ambos";
+  const text = `${sec.titulo} ${sec.autor} ${sec.resumen} ${sec.categoriaOriginal} ${sec.tags.join(" ")}`.toLowerCase();
+  const rootPc = detectRootPc(text);
 
-  // Root detection (avoid false hits on Spanish word "re")
-  let rootPc = 0; // Do default
-  if (/\b(g7|gΔ|gm7|en\s+sol)\b/.test(text)) rootPc = 7;
-  else if (/\b(f7|f#|fΔ|fm7|en\s+fa)\b/.test(text)) rootPc = 5;
-  else if (/\b(d7|d\/c|dm7|en\s+re)\b/.test(text)) rootPc = 2;
-  else if (/\b(si♭|bb|b♭)\b/.test(text)) rootPc = 10;
-  else if (/\b(mi♭|eb|e♭)\b/.test(text)) rootPc = 3;
+  const isGuitar =
+    (sec.instrumento.includes("guitarra") && !sec.instrumento.includes("piano")) ||
+    /\b(guitarra|ted greene|sistema v|leavitt|caged|chord melody|manouche|flamenc|cuerdas 1-2-3|cuerdas 2-3-4)\b/.test(text);
+  const isBass =
+    (sec.instrumento.includes("bajo") && !sec.instrumento.includes("piano")) ||
+    /\b(bajo|contrabajo|walking bass|simandl|friedland|decimas en el bajo)\b/.test(text);
+  const isMelodic =
+    sec.instrumento.includes("vientos") ||
+    sec.instrumento.includes("cuerdas") ||
+    /\b(voz|canto)\b/.test(sec.instrumentoOriginal.toLowerCase()) ||
+    typeof sec.vol === "number" ||
+    /\b(bergonzi|lefkowitz|arban|trompeta|saxo|flauta|clarinete|violin|cello|valvula|transposi)\b/.test(text);
 
-  // 1. Specific diatonic / interval / melodic cell exercises FIRST
+  const focusInstrument: PracticeConfig["focusInstrument"] = isGuitar
+    ? "guitar"
+    : isBass
+    ? "bass"
+    : isMelodic
+    ? "melodic"
+    : sec.instrumento.includes("piano")
+    ? "piano"
+    : "theory";
+
+  const viewMode: "piano" | "diapason" | "ambos" =
+    isGuitar || isBass ? "diapason" : focusInstrument === "piano" ? "piano" : "ambos";
+
+  const baseMeta = {
+    focusInstrument,
+    sourceSectionId: sec.id,
+    sourceTitle: sec.titulo
+  };
+
+  // 1. Specific diatonic / interval / Bergonzi / Lefkowitz melodic cell exercises
   if (/terceras\s+diat|en\s+terceras|monk\s+moves|pasos\s+crom[aá]ticos\s+entre\s+terceras/.test(text)) {
     const cellId = /menor\s+mel[oó]d/.test(text)
       ? "diat_3rds_melmin"
@@ -442,65 +729,216 @@ export function inferPracticePreset(sec: FullSection): PracticeConfig {
       ? "diat_3rds_min"
       : "diat_3rds_maj";
     return {
-      tab: "celulas",
+      ...baseMeta,
+      tab: isGuitar || isBass ? "diapason" : "celulas",
       cellId,
+      movementPattern: "thirds_step_up_down",
+      fretInstrument: isBass ? "bass_4" : "guitar_6",
       rootPc,
       bpm: 88,
       viewMode,
+      melodicTransposition: detectTransposition(text),
+      practiceGuide: "Ejecutá terceras diatónicas manteniendo ligado uniforme y pulso estable.",
       label: `Terceras diatónicas · ${sec.titulo}`
     };
   }
   if (/sextas\s+diat|en\s+sextas/.test(text)) {
-    return { tab: "celulas", cellId: "diat_6ths_maj", rootPc, bpm: 84, viewMode, label: `Sextas diatónicas · ${sec.titulo}` };
+    return {
+      ...baseMeta,
+      tab: "celulas",
+      cellId: "diat_6ths_maj",
+      rootPc,
+      bpm: 84,
+      viewMode,
+      melodicTransposition: detectTransposition(text),
+      practiceGuide: "Practicá los saltos de sextas diatónicas sin tensar la mano o embocadura.",
+      label: `Sextas diatónicas · ${sec.titulo}`
+    };
   }
   if (/grupos\s+de\s+4|cuatrillos\s+diat/.test(text)) {
-    return { tab: "celulas", cellId: "diat_groups4_maj", rootPc, bpm: 92, viewMode, label: `Grupos de 4 notas · ${sec.titulo}` };
+    return {
+      ...baseMeta,
+      tab: "celulas",
+      cellId: "diat_groups4_maj",
+      rootPc,
+      bpm: 92,
+      viewMode,
+      melodicTransposition: detectTransposition(text),
+      practiceGuide: "Marcá suavemente la primera nota de cada grupo de cuatro.",
+      label: `Grupos de 4 notas · ${sec.titulo}`
+    };
   }
   if (/hexat|pares\s+de\s+tr[ií]adas|d\/c|f#\/c|b♭\/cm/.test(text)) {
     const cellId = /f#\/c|tritono/.test(text) ? "b7_fsc" : /b♭\/cm|d[oó]ric/.test(text) ? "b7_bbcm" : "b7_dc";
-    return { tab: "celulas", cellId, rootPc, bpm: 92, viewMode, label: `Hexatónica / Par de tríadas · ${sec.titulo}` };
+    return {
+      ...baseMeta,
+      tab: "celulas",
+      cellId,
+      rootPc,
+      bpm: 92,
+      viewMode,
+      melodicApproach: "bergonzi",
+      melodicTransposition: detectTransposition(text),
+      practiceGuide: "Alterná ambas tríadas sobre la fundamental para escuchar la hexatónica.",
+      label: `Hexatónica / Par de tríadas · ${sec.titulo}`
+    };
   }
   if (/bergonzi\s+vol\.\s*5|disenointervalico|salto\s+fijo/.test(text)) {
-    return { tab: "celulas", cellId: "b5_int1", rootPc, bpm: 96, viewMode, label: `Patrón interválico · ${sec.titulo}` };
-  }
-  if (/1-2-3-5|1–2–3–5|bergonzi\s+vol\.\s*1|permutaci/.test(text)) {
-    const cellId = /3-5-7-9|3–5–7–9/.test(text) ? "b1_3579" : /2-3-5-1/.test(text) ? "b1_2351" : "b1_1235";
-    return { tab: "celulas", cellId, rootPc, bpm: 96, viewMode, label: `Célula Bergonzi · ${sec.titulo}` };
-  }
-
-  // 2. Barry Harris 6th diminished scale (exact scale, not dimhw!)
-  if (/barry\s*harris|6[ªa]\s+disminuid/.test(text)) {
-    const presetId = /menor|m6/.test(text) ? "bh_min6dim" : "bh_maj6dim";
-    return { tab: "piano", explorerMode: "escala", rootPc, presetId, viewMode, label: `Barry Harris 6ª dism. · ${sec.titulo}` };
-  }
-
-  // 3. Rhythm / Metronome
-  if (/hemiola|5\/4|7\/4|ritmomelodico|corridas|polirr|time\s+zone|tango.*3-3-2|ritmtg|\bbater[ií]a\b/.test(text)) {
-    const timeSig: 3 | 4 | 5 | 7 = /5\/4/.test(text) ? 5 : /7\/4/.test(text) ? 7 : /3\/4|zamba|vals/.test(text) ? 3 : 4;
-    const bpm = /tango/.test(text) ? 116 : /bebop|fast/.test(text) ? 160 : 104;
     return {
-      tab: "ritmo",
+      ...baseMeta,
+      tab: "celulas",
+      cellId: "b5_int1",
       rootPc,
-      bpm,
-      timeSig,
-      label: `${timeSig}/4 a ${bpm} BPM · ${sec.titulo}`
+      bpm: 96,
+      viewMode,
+      melodicApproach: "bergonzi",
+      melodicTransposition: detectTransposition(text),
+      practiceGuide: "Respetá la dirección interválica exacta y subí con Auto-BPM.",
+      label: `Patrón interválico · ${sec.titulo}`
+    };
+  }
+  if (/1-2-3-5|1–2–3–5|bergonzi\s+vol\.\s*1|permutaci|lefkowitz|valvula|arban/.test(text)) {
+    const cellId = /3-5-7-9|3–5–7–9/.test(text) ? "b1_3579" : /2-3-5-1/.test(text) ? "b1_2351" : "b1_1235";
+    const melodicApproach: PracticeConfig["melodicApproach"] = /lefkowitz|valvula/.test(text)
+      ? "lefkowitz"
+      : /permutaci/.test(text)
+      ? "permutations"
+      : "bergonzi";
+    return {
+      ...baseMeta,
+      tab: "celulas",
+      cellId,
+      rootPc,
+      bpm: 96,
+      viewMode,
+      melodicApproach,
+      melodicTransposition: detectTransposition(text),
+      practiceGuide:
+        melodicApproach === "lefkowitz"
+          ? "Ajustá la transposición (Si♭/Mi♭/Fa/Do) y observá las digitaciones sugeridas."
+          : "Invertí o permutá la célula y adaptala al II–V–I desde el selector superior.",
+      label: `Célula melódica · ${sec.titulo}`
     };
   }
 
-  // 4. Ear training (tight word boundaries)
+  // 2. Guitar / Bass direct physical routing to Diapasón (before generic Piano fallback!)
+  if (isGuitar) {
+    const chord = detectChordPreset(text);
+    const scale = detectScalePreset(text);
+    const isDropOrTriad = Boolean(chord) || /drop|tr[ií]ada|voicing|acorde|sistema\s*v|greene|comping|chord\s*melody/.test(text);
+    const guitarVoicingFamily: PracticeConfig["guitarVoicingFamily"] = /sistema\s*v|greene/.test(text)
+      ? "system_v"
+      : /drop\s*2\+4|2\+4/.test(text)
+      ? "drop24"
+      : /drop\s*3/.test(text)
+      ? "drop3"
+      : /tr[ií]ada/.test(text)
+      ? "triads"
+      : "drop2";
+    const guitarStringSet: PracticeConfig["guitarStringSet"] = /4-5-6/.test(text)
+      ? "4-5-6"
+      : /3-4-5/.test(text)
+      ? "3-4-5"
+      : /2-3-4/.test(text)
+      ? "2-3-4"
+      : /1-2-3/.test(text)
+      ? isDropOrTriad && guitarVoicingFamily === "triads" ? "1-2-3" : "1-2-3-4"
+      : /salto|skip|6-4-3/.test(text)
+      ? "skip"
+      : "1-2-3-4";
+    const fretSystem: PracticeConfig["fretSystem"] = /horizontal|1\s*cuerda|2\s*cuerda/.test(text)
+      ? "horiz_2"
+      : /diagonal/.test(text)
+      ? "diag_tl_br"
+      : /set|grupo/.test(text)
+      ? "set_123"
+      : "pos_1";
+
+    return {
+      ...baseMeta,
+      tab: "diapason",
+      viewMode: "diapason",
+      explorerMode: isDropOrTriad ? "acorde" : "escala",
+      fretInstrument: /7\s*cuerdas/.test(text) ? "guitar_7" : /drop\s*d/.test(text) ? "drop_d" : "guitar_6",
+      fretSystem,
+      guitarVoicingFamily,
+      guitarStringSet,
+      presetId: isDropOrTriad ? (chord?.presetId ?? "maj7") : (scale?.presetId ?? "dorian"),
+      rootPc,
+      bpm: 88,
+      practiceGuide: isDropOrTriad
+        ? `Practicá ${guitarVoicingFamily.toUpperCase()} en el set ${guitarStringSet} recorriendo las inversiones.`
+        : "Alterná los 4 recorridos físicos en Guitarra: Vertical, Horizontal, Sets de cuerdas y Diagonal.",
+      label: `Guitarra · ${sec.titulo}`
+    };
+  }
+
+  if (isBass) {
+    const chord = detectChordPreset(text);
+    const scale = detectScalePreset(text);
+    const bassHarmonyPreset: PracticeConfig["bassHarmonyPreset"] = /walking|caminante|acercam/.test(text)
+      ? "walking"
+      : /d[eé]cima|10[ªa]/.test(text)
+      ? "tenths"
+      : /shell/.test(text)
+      ? "shell_high"
+      : "guide_tones";
+    const bassStyle: PracticeConfig["bassStyle"] = /contrabajo|simandl|1-2-4/.test(text)
+      ? "upright_simandl"
+      : "electric_1fpf";
+
+    return {
+      ...baseMeta,
+      tab: "diapason",
+      viewMode: "diapason",
+      explorerMode: chord || /d[eé]cima|shell|notas\s*gu[ií]a/.test(text) ? "acorde" : "escala",
+      fretInstrument: /5\s*cuerdas/.test(text) ? "bass_5" : "bass_4",
+      fretSystem: /octav/.test(text) ? "bass_octaves" : "bass_low_pos",
+      bassStyle,
+      bassHarmonyPreset,
+      presetId: chord?.presetId ?? scale?.presetId ?? "mixolydian",
+      rootPc,
+      bpm: 96,
+      practiceGuide:
+        "Usá digitación 1-2-4 en grave o 1-2-3-4 en eléctrico; mantené limpia la armonía abierta (10ªs y shells).",
+      label: `Bajo · ${sec.titulo}`
+    };
+  }
+
+  // 3. Barry Harris 6th diminished scale
+  if (/barry\s*harris|6[ªa]\s+disminuid/.test(text)) {
+    const presetId = /menor|m6/.test(text) ? "bh_min6dim" : "bh_maj6dim";
+    return {
+      ...baseMeta,
+      tab: isMelodic ? "celulas" : "piano",
+      cellId: "bh_6dim_cell",
+      explorerMode: "escala",
+      rootPc,
+      presetId,
+      viewMode,
+      melodicApproach: "barry_harris",
+      melodicTransposition: detectTransposition(text),
+      practiceGuide: "Alterná los tonos del acorde 6 y del °7 observando el semitono entre 5ª y 6ª.",
+      label: `Barry Harris 6ª dism. · ${sec.titulo}`
+    };
+  }
+
+  // 4. Ear training
   if (/\bo[ií]do\b|\bcadencias?\b|\ban[aá]lisis\s+funcional\b|\bmovimiento\s+de\s+fundamentales\b/.test(text)) {
     const earCategory = /\bcadencias?\b/.test(text) ? "cadencias" : /\bacordes\b/.test(text) ? "acordes" : "intervalos";
     return {
+      ...baseMeta,
       tab: "oido",
       earCategory,
       earLevel: sec.nivel >= 2 ? "completo" : "basico",
       rootPc,
+      practiceGuide: "Cantá primero el intervalo o la fundamental antes de responder.",
       label: `Entrenamiento auditivo (${earCategory}) · ${sec.titulo}`
     };
   }
 
-  // 5. Progressions / Backing tracks
-  if (/ii[–-]v[–-]i|blues|rearmon|sustituc|intercambio\s+modal|comping|walking|turnaround|progresi|c[ií]rculo|tango/.test(text)) {
+  // 5. Progressions / Backing tracks / Rhythm-harmonic studies
+  if (/ii[–-]v[–-]i|rearmon|sustituc|intercambio\s+modal|comping|turnaround|progresi|c[ií]rculo|tango|cadencia/.test(text)) {
     const progressionId = /tango/.test(text)
       ? "tango_minor"
       : /blues/.test(text)
@@ -513,70 +951,289 @@ export function inferPracticePreset(sec: FullSection): PracticeConfig {
       ? "modal_dorian"
       : "ii_v_i_maj";
     return {
+      ...baseMeta,
       tab: "progresiones",
       rootPc,
       progressionId,
-      bpm: 112,
-      label: `Backing track · ${sec.titulo}`
+      bpm: /tango/.test(text) ? 116 : 112,
+      practiceGuide: "Seguí el ciclo armónico en bucle enlazando notas guía (3ª → 7ª) por grado conjunto.",
+      label: `Progresión · ${sec.titulo}`
     };
   }
 
-  // 6. Specific scales
-  if (/pentat/.test(text)) {
-    return { tab: "piano", explorerMode: "escala", rootPc, presetId: "pentmin", viewMode, label: `Pentatónica · ${sec.titulo}` };
-  }
-  if (/bebop|bop\s+scale/.test(text)) {
-    return { tab: "piano", explorerMode: "escala", rootPc, presetId: "bebopdom", viewMode, label: `Escala bebop · ${sec.titulo}` };
-  }
-  if (/d[oó]ric/.test(text)) {
-    return { tab: "piano", explorerMode: "escala", rootPc, presetId: "dorian", viewMode, label: `Modo dórico · ${sec.titulo}` };
-  }
-  if (/frigi|flamenco/.test(text)) {
-    return { tab: "piano", explorerMode: "escala", rootPc, presetId: "phrygian", viewMode, label: `Modo frigio · ${sec.titulo}` };
-  }
-  if (/lidi/.test(text)) {
-    return { tab: "piano", explorerMode: "escala", rootPc, presetId: "lydian", viewMode, label: `Modo lidio · ${sec.titulo}` };
-  }
-  if (/mixolid/.test(text)) {
-    return { tab: "piano", explorerMode: "escala", rootPc, presetId: "mixolydian", viewMode, label: `Modo mixolidio · ${sec.titulo}` };
-  }
-  if (/locri/.test(text)) {
-    return { tab: "piano", explorerMode: "escala", rootPc, presetId: "locrian", viewMode, label: `Modo locrio · ${sec.titulo}` };
-  }
-  if (/menor\s+mel[oó]dic/.test(text)) {
-    return { tab: "piano", explorerMode: "escala", rootPc, presetId: "melmin", viewMode, label: `Menor melódica · ${sec.titulo}` };
-  }
-  if (/menor\s+arm[oó]nic/.test(text)) {
-    return { tab: "piano", explorerMode: "escala", rootPc, presetId: "harmmin", viewMode, label: `Menor armónica · ${sec.titulo}` };
-  }
-  if (/disminuid/.test(text)) {
-    return { tab: "piano", explorerMode: "escala", rootPc, presetId: "dimhw", viewMode, label: `Disminuida S–T · ${sec.titulo}` };
-  }
-  if (/aumentad/.test(text)) {
-    return { tab: "piano", explorerMode: "escala", rootPc, presetId: "augmented", viewMode, label: `Aumentada simétrica · ${sec.titulo}` };
+  // 6. Specific scales / modes
+  const scaleHit = detectScalePreset(text);
+  if (scaleHit) {
+    return {
+      ...baseMeta,
+      tab: isMelodic ? "celulas" : "piano",
+      explorerMode: "escala",
+      rootPc,
+      presetId: scaleHit.presetId,
+      cellId: "b1_1235",
+      viewMode,
+      melodicTransposition: detectTransposition(text),
+      pianoScaleApproach: /contrario/.test(text)
+        ? "two_hands_contrary"
+        : /terceras|sextas|d[eé]cimas/.test(text)
+        ? "thirds_sixths_tenths"
+        : "two_hands_parallel",
+      practiceGuide: `Explorá la sonoridad de ${scaleHit.label} y escuchá su grado característico sobre la fundamental.`,
+      label: `${scaleHit.label} · ${sec.titulo}`
+    };
   }
 
-  // 7. Chords / Voicings (NO blind catch-all on bare "piano"/"guitar"!)
-  if (/cuartal/.test(text)) {
-    return { tab: "piano", explorerMode: "acorde", rootPc, presetId: "quartal", viewMode, label: `Voicing cuartal · ${sec.titulo}` };
+  // 7. Chords / Voicings / Drops (Piano or Melodic broken arpeggios)
+  const chordHit = detectChordPreset(text);
+  if (chordHit) {
+    const pianoVoicingMode: PracticeConfig["pianoVoicingMode"] = /moody|sobre\s+el\s+bajo/.test(text)
+      ? "moody"
+      : /drop\s*3/.test(text)
+      ? "drop3"
+      : /drop\s*2/.test(text)
+      ? "drop2"
+      : /shell|c[aá]scara/.test(text)
+      ? "shell"
+      : /reparto|lh\/rh/.test(text)
+      ? "lh_rh_split"
+      : /rootless|sin\s+fundamental/.test(text)
+      ? /pos\.\s*b|\bb\b/.test(text)
+        ? "rootless_b"
+        : "rootless_a"
+      : "drop2";
+
+    if (isMelodic) {
+      return {
+        ...baseMeta,
+        tab: "celulas",
+        explorerMode: "acorde",
+        presetId: chordHit.presetId,
+        cellId: "b1_3579",
+        melodicApproach: "arpeggios",
+        melodicTransposition: detectTransposition(text),
+        rootPc,
+        practiceGuide: "Desplegá linealmente el acorde en arpegios y enlaces de notas guía (3ª → 7ª).",
+        label: `Armonía lineal · ${sec.titulo}`
+      };
+    }
+
+    return {
+      ...baseMeta,
+      tab: "piano",
+      explorerMode: "acorde",
+      rootPc,
+      presetId: chordHit.presetId,
+      pianoVoicingMode,
+      viewMode,
+      practiceGuide: `Trabajá la disposición (${pianoVoicingMode.replace("_", " ")}) en ambas manos buscando conducción mínima.`,
+      label: `${chordHit.label} · ${sec.titulo}`
+    };
   }
-  if (/alterad|\b7alt\b|estructura.*sup|\bust\b/.test(text)) {
-    return { tab: "piano", explorerMode: "acorde", rootPc, presetId: "7alt", viewMode, label: `Dominante alterado · ${sec.titulo}` };
-  }
-  if (/m7[♭b]5|semidismin/.test(text)) {
-    return { tab: "piano", explorerMode: "acorde", rootPc, presetId: "m7b5", viewMode, label: `Acorde m7♭5 · ${sec.titulo}` };
-  }
-  if (/voicing|drop\s*2|drop\s*3|block\s*chord|c[aá]scara|shell|tr[ií]ada/.test(text)) {
-    return { tab: "piano", explorerMode: "acorde", rootPc, presetId: "maj9", viewMode, label: `Voicing Maj9 · ${sec.titulo}` };
+
+  // 8. Melodic default (even when generic!) -> opens partiturador/células with transposition
+  if (isMelodic) {
+    return {
+      ...baseMeta,
+      tab: "celulas",
+      cellId: "b1_1235",
+      rootPc,
+      bpm: 92,
+      melodicApproach: "bergonzi",
+      melodicTransposition: detectTransposition(text),
+      practiceGuide: "Elegí tu transposición (Do, Si♭, Mi♭ o Fa) y ejecutá la frase cuidando articulación y afinación.",
+      label: `Melódicos · ${sec.titulo}`
+    };
   }
 
   return {
+    ...baseMeta,
     tab: "piano",
     explorerMode: "escala",
     rootPc,
     presetId: "ionian",
     viewMode,
+    practiceGuide: `Practicá "${sec.titulo}" combinando escucha activa y transporte por cuartas.`,
     label: sec.titulo
+  };
+}
+
+export function inferPracticePresetForBlock(
+  sec: FullSection,
+  blockHeading: string | undefined,
+  blockLines: string[],
+  activeFocus: "piano" | "guitar" | "bass" | "melodic" | "theory"
+): PracticeConfig {
+  const blockText = `${blockHeading ?? ""} ${blockLines.join(" ")}`.toLowerCase();
+  const base = inferPracticePreset(sec);
+  const rootPc = detectRootPc(blockText) || base.rootPc || 0;
+  const scaleHit = detectScalePreset(blockText);
+  const chordHit = detectChordPreset(blockText);
+
+  const shortTitle = blockHeading
+    ? `${sec.titulo} · ${blockHeading}`
+    : `${sec.titulo} · Bloque práctico`;
+
+  const exampleSnippet =
+    blockLines.find((l) => l.trim().length > 10)?.replace(/\*\*/g, "").slice(0, 140) ??
+    base.practiceGuide ??
+    `Practicá este apartado de "${sec.titulo}" en 12 tonalidades.`;
+
+  // Explicitly honor the concrete sub-block physics & user's active instrument focus
+  const mentionsBassOctaves = /bajo.*octav|octav.*bajo|guitarra.*octav|octav.*guitarra|bordoneo/i.test(blockText);
+  const mentionsTenths = /d[eé]cim|10[ªa]s|paralel.*d[eé]cim|d[eé]cimas\s+paralelas/i.test(blockText);
+  const mentionsDrop = /drop\s*2\+4|drop\s*3|drop\s*2|sistema\s*v|tr[ií]ada|voicing|acorde/i.test(blockText);
+
+  if (activeFocus === "guitar" || (/guitarra|m[aá]stil|cuerdas\s*\d-\d/.test(blockText) && activeFocus === "theory")) {
+    const isChord = Boolean(chordHit) || mentionsDrop;
+    return {
+      ...base,
+      tab: "diapason",
+      viewMode: "diapason",
+      focusInstrument: "guitar",
+      fretInstrument: "guitar_6",
+      explorerMode: isChord ? "acorde" : "escala",
+      presetId: isChord ? (chordHit?.presetId ?? "maj7") : (scaleHit?.presetId ?? base.presetId ?? "dorian"),
+      guitarVoicingFamily: /drop\s*3/.test(blockText)
+        ? "drop3"
+        : /drop\s*2\+4/.test(blockText)
+        ? "drop24"
+        : /sistema\s*v/.test(blockText)
+        ? "system_v"
+        : /tr[ií]ada/.test(blockText)
+        ? "triads"
+        : base.guitarVoicingFamily ?? "drop2",
+      guitarStringSet: /4-5-6/.test(blockText)
+        ? "4-5-6"
+        : /3-4-5/.test(blockText)
+        ? "3-4-5"
+        : /2-3-4/.test(blockText)
+        ? "2-3-4"
+        : "1-2-3-4",
+      fretSystem: mentionsBassOctaves
+        ? "horiz_2"
+        : /horizontal/.test(blockText)
+        ? "horiz_1"
+        : /diagonal/.test(blockText)
+        ? "diag_tl_br"
+        : base.fretSystem ?? "pos_1",
+      rootPc,
+      sourceSectionId: sec.id,
+      sourceTitle: shortTitle,
+      practiceGuide: `Guitarra (6 cuerdas) — ${exampleSnippet}`,
+      label: shortTitle
+    };
+  }
+
+  if (activeFocus === "bass" || (/bajo\s+con\s+|walking|simandl/.test(blockText) && activeFocus === "theory")) {
+    return {
+      ...base,
+      tab: "diapason",
+      viewMode: "diapason",
+      focusInstrument: "bass",
+      fretInstrument: "bass_4",
+      explorerMode: scaleHit && !mentionsTenths && !chordHit ? "escala" : "acorde",
+      presetId: scaleHit?.presetId ?? chordHit?.presetId ?? base.presetId ?? "m7",
+      fretSystem: mentionsBassOctaves ? "bass_octaves" : "bass_low_pos",
+      bassStyle: /contrabajo|simandl/.test(blockText) ? "upright_simandl" : "electric_1fpf",
+      bassHarmonyPreset: mentionsTenths
+        ? "tenths"
+        : /walking|caminant/.test(blockText)
+        ? "walking"
+        : /shell|agud/.test(blockText)
+        ? "shell_high"
+        : "guide_tones",
+      rootPc,
+      sourceSectionId: sec.id,
+      sourceTitle: shortTitle,
+      practiceGuide: `Bajo — ${exampleSnippet}`,
+      label: shortTitle
+    };
+  }
+
+  if (activeFocus === "melodic") {
+    return {
+      ...base,
+      tab: "celulas",
+      focusInstrument: "melodic",
+      explorerMode: chordHit ? "acorde" : "escala",
+      presetId: scaleHit?.presetId ?? chordHit?.presetId ?? base.presetId ?? "dorian",
+      melodicTransposition: detectTransposition(blockText) !== "C" ? detectTransposition(blockText) : (base.melodicTransposition ?? "C"),
+      melodicApproach: /lefkowitz/.test(blockText)
+        ? "lefkowitz"
+        : /barry\s*harris|harris/.test(blockText)
+        ? "barry_harris"
+        : /arpeg/.test(blockText)
+        ? "arpeggios"
+        : /gu[ií]a/.test(blockText)
+        ? "guide_tones"
+        : "bergonzi",
+      cellId: /tercera|3as|3\s*a/.test(blockText)
+        ? "diat_3rds_maj"
+        : /arpeg/.test(blockText)
+        ? "b1_3579"
+        : base.cellId ?? "b1_1235",
+      rootPc,
+      sourceSectionId: sec.id,
+      sourceTitle: shortTitle,
+      practiceGuide: `Melódicos — ${exampleSnippet}`,
+      label: shortTitle
+    };
+  }
+
+  if (activeFocus === "piano") {
+    const isProg = /ii\s*[–-]\s*v\s*[–-]\s*i|cadencia|turnaround|progresi[oó]n/.test(blockText);
+    if (isProg && !mentionsDrop && !mentionsTenths) {
+      return {
+        ...base,
+        tab: "progresiones",
+        focusInstrument: "piano",
+        progressionId: /menor|iiø/.test(blockText) ? "ii_v_i_min" : /tango/.test(blockText) ? "tango_minor" : "ii_v_i_maj",
+        rootPc,
+        sourceSectionId: sec.id,
+        sourceTitle: shortTitle,
+        practiceGuide: `Piano (Progresiones) — ${exampleSnippet}`,
+        label: shortTitle
+      };
+    }
+    const useScale = Boolean(scaleHit) && !mentionsDrop && !chordHit;
+    return {
+      ...base,
+      tab: "piano",
+      viewMode: "piano",
+      focusInstrument: "piano",
+      explorerMode: useScale ? "escala" : chordHit || mentionsDrop || mentionsTenths ? "acorde" : base.explorerMode ?? "escala",
+      presetId: useScale
+        ? scaleHit!.presetId
+        : chordHit?.presetId ?? scaleHit?.presetId ?? base.presetId ?? "maj7",
+      pianoVoicingMode: mentionsTenths || /sobre\s+el\s+bajo|moody/.test(blockText)
+        ? "moody"
+        : mentionsBassOctaves || /reparto|lh|mano\s+izquierda/.test(blockText)
+        ? "lh_rh_split"
+        : /drop\s*3/.test(blockText)
+        ? "drop3"
+        : /drop\s*2/.test(blockText)
+        ? "drop2"
+        : /shell|c[aá]scara/.test(blockText)
+        ? "shell"
+        : /rootless|sin\s+fundamental/.test(blockText)
+        ? "rootless_a"
+        : base.pianoVoicingMode ?? "drop2",
+      pianoScaleApproach: mentionsTenths ? "thirds_sixths_tenths" : base.pianoScaleApproach ?? "two_hands_parallel",
+      rootPc,
+      sourceSectionId: sec.id,
+      sourceTitle: shortTitle,
+      practiceGuide: `Piano — ${exampleSnippet}`,
+      label: shortTitle
+    };
+  }
+
+  return {
+    ...base,
+    rootPc,
+    sourceSectionId: sec.id,
+    sourceTitle: shortTitle,
+    practiceGuide: exampleSnippet,
+    label: shortTitle
   };
 }
 

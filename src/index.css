@@ -4,12 +4,13 @@
   --font-display: "Fraunces", Georgia, serif;
   --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
-  --color-canvas: #F8F9FB;
+  --color-canvas: #FAF8F5;
   --color-surface: #FFFFFF;
-  --color-subtle: #F1F3F7;
-  --color-line: #E3E7EE;
-  --color-ink: #121826;
-  --color-muted: #525D70;
+  --color-subtle: #F3EFE8;
+  --color-line: #E5E0D5;
+  --color-border: #E5E0D5;
+  --color-ink: #1B2028;
+  --color-muted: #5C6470;
   --color-accent: #1E3A8A;
   --color-accent-hover: #172E6E;
   --color-accent-soft: #EEF2FF;
@@ -59,3 +60,41 @@
   -ms-overflow-style: none;
   scrollbar-width: none;
 }
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 14mm;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+
+  body.printing-study-sheet .print-study-only {
+    display: block !important;
+  }
+
+  body.printing-study-sheet .screen-only-chrome {
+    display: none !important;
+  }
+
+  .atril-overlay {
+    position: static !important;
+    inset: auto !important;
+    background: #ffffff !important;
+    color: #0f172a !important;
+    height: auto !important;
+    overflow: visible !important;
+  }
+
+  .atril-overlay header,
+  .atril-overlay main {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    border-color: #cbd5e1 !important;
+  }
+}
+

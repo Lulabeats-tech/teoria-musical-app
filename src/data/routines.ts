@@ -361,6 +361,72 @@ export const ROUTINE_MATERIALS: RoutineMaterial[] = [
     sectionId: "cad",
     practiceBase: { tab: "oido", earCategory: "cadencias", earLevel: "basico" }
   },
+  {
+    id: "guitarra_4recorridos",
+    track: "escalas",
+    titulo: "Guitarra: 4 recorridos físicos y Sistema V",
+    categoria: "Guitarra",
+    descripcion: "Diferenciá CAGED/3NPS vertical, horizontal (1-2 cuerdas), grupos de cuerdas y desplazamiento diagonal.",
+    defaultActive: false,
+    levels: [
+      { level: 1, label: "Vertical CAGED / Posición 1 cerrada", criterion: "Sin desplazamiento lateral", bpm: 76, practiceOverride: { tab: "diapason", viewMode: "diapason", fretInstrument: "guitar_6", fretSystem: "pos_1", focusInstrument: "guitar", explorerMode: "escala", presetId: "dorian" } },
+      { level: 2, label: "Horizontal en 1 y 2 cuerdas (trastes 0–15)", criterion: "Visualizar intervalos lineales", bpm: 84, practiceOverride: { tab: "diapason", viewMode: "diapason", fretInstrument: "guitar_6", fretSystem: "horiz_2", focusInstrument: "guitar", explorerMode: "escala", presetId: "dorian" } },
+      { level: 3, label: "Por sets de cuerdas (1-2-3 y 2-3-4)", criterion: "Controlar cambio de púa", bpm: 92, practiceOverride: { tab: "diapason", viewMode: "diapason", fretInstrument: "guitar_6", fretSystem: "set_123", focusInstrument: "guitar", explorerMode: "escala", presetId: "dorian" } },
+      { level: 4, label: "Diagonal ascendente + Sistema V (Ted Greene)", criterion: "Conectar grave a agudo fluido", bpm: 104, practiceOverride: { tab: "diapason", viewMode: "diapason", fretInstrument: "guitar_6", fretSystem: "diag_tl_br", focusInstrument: "guitar", explorerMode: "acorde", presetId: "maj7", guitarVoicingFamily: "system_v", guitarStringSet: "1-2-3-4" } }
+    ],
+    conceptIds: ["gtstriada", "drop2"],
+    sectionId: "gtdrp",
+    practiceBase: { tab: "diapason", viewMode: "diapason", fretInstrument: "guitar_6", fretSystem: "pos_1", focusInstrument: "guitar", explorerMode: "escala", presetId: "dorian" }
+  },
+  {
+    id: "bajo_armonia_grave",
+    track: "acordes",
+    titulo: "Bajo: décimas abiertas, shell agudo y Simandl",
+    categoria: "Bajo",
+    descripcion: "Adaptá la armonía al registro grave sin empastar: 10ªs, shells en registro medio-agudo y técnica 1-2-4 vs 1-2-3-4.",
+    defaultActive: false,
+    levels: [
+      { level: 1, label: "Posición grave con digitación Simandl (1-2-4)", criterion: "Cero tensión en mano izquierda", bpm: 72, practiceOverride: { tab: "diapason", viewMode: "diapason", fretInstrument: "bass_4", fretSystem: "bass_low_pos", bassStyle: "upright_simandl", focusInstrument: "bass", explorerMode: "escala", presetId: "mixolydian" } },
+      { level: 2, label: "Décimas abiertas (1 + 10ª mayor/menor)", criterion: "Afinación limpia en ambas cuerdas", bpm: 80, practiceOverride: { tab: "diapason", viewMode: "diapason", fretInstrument: "bass_4", bassHarmonyPreset: "tenths", bassStyle: "electric_1fpf", focusInstrument: "bass", explorerMode: "acorde", presetId: "maj7" } },
+      { level: 3, label: "Shell 3ª–7ª en registro medio-agudo", criterion: "Resolución suave V7 → I", bpm: 92, practiceOverride: { tab: "diapason", viewMode: "diapason", fretInstrument: "bass_4", bassHarmonyPreset: "shell_high", bassStyle: "electric_1fpf", focusInstrument: "bass", explorerMode: "acorde", presetId: "dom7" } },
+      { level: 4, label: "Conexión de octavas + notas guía", criterion: "Desplazamiento fluido grave→agudo", bpm: 108, practiceOverride: { tab: "diapason", viewMode: "diapason", fretInstrument: "bass_4", fretSystem: "bass_octaves", bassHarmonyPreset: "guide_tones", focusInstrument: "bass", explorerMode: "escala", presetId: "dorian" } }
+    ],
+    conceptIds: ["bajoelectrico", "bajoacerc"],
+    sectionId: "bln",
+    practiceBase: { tab: "diapason", viewMode: "diapason", fretInstrument: "bass_4", fretSystem: "bass_low_pos", bassStyle: "upright_simandl", bassHarmonyPreset: "tenths", focusInstrument: "bass", explorerMode: "acorde", presetId: "maj7" }
+  },
+  {
+    id: "melodico_arpegios_guia",
+    track: "voces",
+    titulo: "Melódicos: arpegios desplegados y guía 3ª → 7ª",
+    categoria: "Vientos / Cuerdas",
+    descripcion: "Armonía lineal en instrumentos monofónicos: permutaciones de acorde y enlaces horizontales 3ª → 7ª en Do, Si♭, Mi♭ y Fa.",
+    defaultActive: false,
+    levels: [
+      { level: 1, label: "Arpegio 3-5-7-9 desplegado en Si♭/Do", criterion: "Respiración e igualación tímbrica", bpm: 80, practiceOverride: { tab: "celulas", cellId: "b1_3579", melodicApproach: "arpeggios", melodicTransposition: "Bb", focusInstrument: "melodic" } },
+      { level: 2, label: "Conducción horizontal de notas guía (3ª → 7ª)", criterion: "Oír el cambio sin acompañamiento", bpm: 92, practiceOverride: { tab: "celulas", cellId: "b1_1235", melodicApproach: "guide_tones", melodicTransposition: "Bb", focusInstrument: "melodic" } },
+      { level: 3, label: "Permutaciones espejo sobre II–V–I en Mi♭", criterion: "Sin pausas en los cambios", bpm: 104, practiceOverride: { tab: "celulas", cellId: "b1_2351", melodicApproach: "permutations", melodicTransposition: "Eb", focusInstrument: "melodic" } }
+    ],
+    conceptIds: ["guidetone", "arpegioacorde"],
+    sectionId: "bgsin",
+    practiceBase: { tab: "celulas", cellId: "b1_3579", melodicApproach: "arpeggios", melodicTransposition: "Bb", focusInstrument: "melodic" }
+  },
+  {
+    id: "melodico_lefkowitz_valvulas",
+    track: "escalas",
+    titulo: "Melódicos: Lefkowitz-Brown y transposición real",
+    categoria: "Vientos / Cuerdas",
+    descripcion: "Escalas-acorde aplicadas a trompeta, saxo, flauta y cuerdas con lectura en Do, Si♭, Mi♭ y Fa.",
+    defaultActive: false,
+    levels: [
+      { level: 1, label: "Célula 1-2-3-5 transpuesta en Si♭ (trompeta/tenor)", criterion: "Afinación centrada en todo el registro", bpm: 84, practiceOverride: { tab: "celulas", cellId: "b1_1235", melodicApproach: "lefkowitz", melodicTransposition: "Bb", focusInstrument: "melodic" } },
+      { level: 2, label: "Escala-acorde lidia y dórica en Mi♭ (saxo alto)", criterion: "Articulación legato/staccato", bpm: 96, practiceOverride: { tab: "celulas", cellId: "diat_3rds_dorian", melodicApproach: "lefkowitz", melodicTransposition: "Eb", focusInstrument: "melodic" } },
+      { level: 3, label: "Barry Harris + enfoque en Fa (corno)", criterion: "Control de tesitura y aire", bpm: 108, practiceOverride: { tab: "celulas", cellId: "bh_6dim_cell", melodicApproach: "barry_harris", melodicTransposition: "F", focusInstrument: "melodic" } }
+    ],
+    conceptIds: ["disenointervalico", "doriocentrico"],
+    sectionId: "bgsin",
+    practiceBase: { tab: "celulas", cellId: "b1_1235", melodicApproach: "lefkowitz", melodicTransposition: "Bb", focusInstrument: "melodic" }
+  },
   ...EXTRA_HTML_ROUTINE_MATERIALS
 ];
 

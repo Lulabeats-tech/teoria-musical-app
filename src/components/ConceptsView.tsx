@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
-import { ArrowRight, BookOpen, Play, RotateCcw, Search } from "lucide-react";
+import { ArrowRight, BookOpen, Play, RotateCcw, Search, Sparkles, Volume2 } from "lucide-react";
 import { NIVEL_LABELS } from "../data/navMap";
+import { SCALE_PRESETS, playChord, playTimedSequence } from "../lib/audio";
 import {
   CONCEPT_CATEGORIES,
   GLOSSARY_RICH_LIST,
@@ -10,10 +11,85 @@ import {
   type PracticeConfig
 } from "../lib/data";
 
+type GlossaryRichEntry = (typeof GLOSSARY_RICH_LIST)[number];
+import type { ConceptMasteryStatus } from "../lib/storage";
+import { usePractice } from "../context/PracticeContext";
+import type { ConnectionsTarget } from "./ConnectionsDrawer";
+
 interface ConceptsViewProps {
   initialConceptId?: string | null;
+  conceptMastery?: Record<string, ConceptMasteryStatus>;
+  onChangeConceptMastery?: (conceptId: string, status: ConceptMasteryStatus) => void;
   onOpenSection: (id: string, list: string[]) => void;
   onPracticeConfig: (config: PracticeConfig) => void;
+  onOpenConnections?: (target: ConnectionsTarget) => void;
+}
+
+type ConceptTab = "regla" | "comparador" | "cabina";
+
+const MASTERY_META: Array<{ id: ConceptMasteryStatus; label: string; cls: string }> = [
+  { id: "por_aprender", label: "Por aprender", cls: "bg-subtle text-muted border-line" },
+  { id: "en_practica", label: "En práctica", cls: "bg-amber-50 text-amber-800 border-amber-200" },
+  { id: "dominado", label: "Dominado", cls: "bg-emerald-50 text-emerald-800 border-emerald-200" }
+];
+
+function buildABComparison(concept: GlossaryRichEntry): {
+  labelA: string;
+  descA: string;
+  playA: () => void;
+  labelB: string;
+  descB: string;
+  playB: () => void;
+} {
+  const hay = norm(`${concept.label} ${concept.def} ${concept.category}`);
+  if (hay.includes("menor") || hay.includes("doric") || hay.includes("frigi") || hay.includes("eolic")) {
+    return {
+      labelA: "A · Mayor (referencia)",
+      descA: "C – E – G – B (3ª mayor y 7ª mayor)",
+      playA: () => playChord([60, 64, 67, 71], 1.2, 0.04),
+      labelB: "B · Color menor / modal",
+      descB: "C – E♭ – G – B♭ (♭3 y ♭7)",
+      playB: () => playChord([60, 63, 67, 70], 1.2, 0.04)
+    };
+  }
+  if (hay.includes("drop") || hay.includes("cuartal") || hay.includes("voicing") || hay.includes("tension")) {
+    return {
+      labelA: "A · Posición cerrada",
+      descA: "C – E – G – B en bloque compacto",
+      playA: () => playChord([60, 64, 67, 71], 1.2, 0.02),
+      labelB: "B · Voicing abierto / cuartal",
+      descB: "C – F – B♭ – D (sonoridad moderna)",
+      playB: () => playChord([48, 53, 58, 62], 1.3, 0.05)
+    };
+  }
+  if (hay.includes("tritono") || hay.includes("sustit") || hay.includes("alter") || hay.includes("dominante")) {
+    return {
+      labelA: "A · V7 → I directo",
+      descA: "G7 resolviendo a Cmaj7",
+      playA: () => playTimedSequence([{ midis: [55, 59, 65], duration: 0.7, offset: 0 }, { midis: [48, 52, 59], duration: 1.0, offset: 0.75 }]),
+      labelB: "B · ♭II7 → I (tritonal)",
+      descB: "D♭7 compartiendo tritono hacia Cmaj7",
+      playB: () => playTimedSequence([{ midis: [49, 53, 59], duration: 0.7, offset: 0 }, { midis: [48, 52, 59], duration: 1.0, offset: 0.75 }])
+    };
+  }
+  if (hay.includes("bebop") || hay.includes("cromat") || hay.includes("aproxim")) {
+    return {
+      labelA: "A · Diatónico puro",
+      descA: "Escala mayor ascendente (7 notas)",
+      playA: () => playTimedSequence([0, 2, 4, 5, 7, 9, 11, 12].map((s, i) => ({ midis: [60 + s], duration: 0.25, offset: i * 0.2 }))),
+      labelB: "B · Con nota de paso cromática",
+      descB: "Escala bebop (8 notas con ♭7 cromática)",
+      playB: () => playTimedSequence([0, 2, 4, 5, 7, 9, 10, 11, 12].map((s, i) => ({ midis: [60 + s], duration: 0.25, offset: i * 0.18 })))
+    };
+  }
+  return {
+    labelA: "A · Tónica estable (I)",
+    descA: "Cmaj7 (reposo armónico)",
+    playA: () => playChord([48, 52, 55, 59], 1.2, 0.04),
+    labelB: "B · Contraste (IV / Color)",
+    descB: "Fmaj7(♯11) (apertura lidia)",
+    playB: () => playChord([53, 57, 60, 64, 71], 1.3, 0.05)
+  };
 }
 
 function norm(s: string): string {
@@ -25,13 +101,45 @@ function norm(s: string): string {
 
 export function ConceptsView({
   initialConceptId,
+  conceptMastery = {},
+  onChangeConceptMastery,
   onOpenSection,
-  onPracticeConfig
+  onPracticeConfig,
+  onOpenConnections
 }: ConceptsViewProps) {
+  const { launchPractice } = usePractice();
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState<ConceptCategory | "todas">("todas");
+  const [masteryFilter, setMasteryFilter] = useState<ConceptMasteryStatus | "todos">("todos");
   const [letter, setLetter] = useState<string>("TODAS");
   const [selectedId, setSelectedId] = useState<string | null>(initialConceptId ?? null);
+  const [detailTab, setDetailTab] = useState<ConceptTab>("regla");
+
+  const getMastery = (id: string): ConceptMasteryStatus => conceptMastery[id] ?? "por_aprender";
+
+  const launchConceptInAtril = (concept: GlossaryRichEntry) => {
+    const preset = inferPracticePresetFromConcept(concept);
+    const scalePreset = SCALE_PRESETS.find((p) => p.id === preset.presetId);
+    const hay = norm(`${concept.label} ${concept.category}`);
+    const instrument = hay.includes("bajo")
+      ? "bass_4"
+      : hay.includes("guitarra") || hay.includes("diapason")
+      ? "guitar_6"
+      : "piano_88";
+    launchPractice({
+      title: `Concepto: ${concept.label}`,
+      rootPitchClass: preset.rootPc ?? 0,
+      scaleIntervals: scalePreset?.intervals ?? [0, 2, 4, 5, 7, 9, 11],
+      scaleName: scalePreset?.label ?? "Mayor",
+      instrument,
+      octaves: 1,
+      movementPattern: "linear_up_down",
+      fingeringSystem: "all_neck",
+      bpm: preset.bpm ?? 90,
+      atrilMode: true,
+      sourceConceptId: concept.id
+    });
+  };
 
   useEffect(() => {
     if (initialConceptId) {
@@ -65,13 +173,14 @@ export function ConceptsView({
     const q = norm(query.trim());
     return GLOSSARY_RICH_LIST.filter((g) => {
       if (category !== "todas" && g.category !== category) return false;
+      if (masteryFilter !== "todos" && getMastery(g.id) !== masteryFilter) return false;
       if (letter !== "TODAS" && norm(g.label).charAt(0).toUpperCase() !== letter) return false;
       if (q && !norm(`${g.id} ${g.label} ${g.def} ${g.category} ${g.example}`).includes(q)) {
         return false;
       }
       return true;
     }).sort((a, b) => a.label.localeCompare(b.label, "es"));
-  }, [query, category, letter]);
+  }, [query, category, masteryFilter, letter, conceptMastery]);
 
   const activeConcept = selectedId
     ? enriched.find((c) => c.id === selectedId) ??
@@ -79,11 +188,12 @@ export function ConceptsView({
       null
     : enriched[0] ?? null;
 
-  const hasFilters = query !== "" || category !== "todas" || letter !== "TODAS";
+  const hasFilters = query !== "" || category !== "todas" || masteryFilter !== "todos" || letter !== "TODAS";
 
   const resetFilters = () => {
     setQuery("");
     setCategory("todas");
+    setMasteryFilter("todos");
     setLetter("TODAS");
   };
 
@@ -175,6 +285,32 @@ export function ConceptsView({
             />
           </div>
 
+          <div className="flex flex-wrap items-center gap-1.5">
+            <button
+              type="button"
+              onClick={() => setMasteryFilter("todos")}
+              className={`px-2.5 py-1.5 text-[11px] font-semibold rounded-lg border cursor-pointer ${
+                masteryFilter === "todos"
+                  ? "bg-ink text-white border-ink"
+                  : "bg-surface text-muted border-line hover:text-ink"
+              }`}
+            >
+              Todos los estados
+            </button>
+            {MASTERY_META.map((m) => (
+              <button
+                key={m.id}
+                type="button"
+                onClick={() => setMasteryFilter(m.id)}
+                className={`px-2.5 py-1.5 text-[11px] font-semibold rounded-lg border cursor-pointer ${
+                  masteryFilter === m.id ? "ring-2 ring-accent/40 " + m.cls : "bg-surface text-muted border-line hover:text-ink"
+                }`}
+              >
+                {m.label}
+              </button>
+            ))}
+          </div>
+
           {hasFilters && (
             <button
               type="button"
@@ -261,18 +397,38 @@ export function ConceptsView({
                   </div>
 
                   <div className="flex items-center justify-between gap-2 pt-2 border-t border-line/70">
-                    <span className="font-mono text-[10px] text-muted">{c.id}</span>
-                    <button
-                      type="button"
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        onPracticeConfig(inferPracticePresetFromConcept(c));
-                      }}
-                      className="inline-flex items-center gap-1 text-[11px] font-semibold text-accent hover:underline cursor-pointer"
+                    <span
+                      className={`px-1.5 py-0.5 rounded border text-[10px] font-semibold ${
+                        MASTERY_META.find((m) => m.id === getMastery(c.id))?.cls ?? ""
+                      }`}
                     >
-                      <Play className="w-3 h-3" aria-hidden="true" />
-                      <span>Practicar</span>
-                    </button>
+                      {MASTERY_META.find((m) => m.id === getMastery(c.id))?.label}
+                    </span>
+                    <div className="flex items-center gap-2">
+                      <button
+                        type="button"
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          launchConceptInAtril(c);
+                        }}
+                        className="inline-flex items-center gap-1 text-[11px] font-semibold text-indigo-700 hover:underline cursor-pointer"
+                        title="Practicar en Modo Atril"
+                      >
+                        <Sparkles className="w-3 h-3" aria-hidden="true" />
+                        <span>Atril</span>
+                      </button>
+                      <button
+                        type="button"
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          onPracticeConfig(inferPracticePresetFromConcept(c));
+                        }}
+                        className="inline-flex items-center gap-1 text-[11px] font-semibold text-accent hover:underline cursor-pointer"
+                      >
+                        <Play className="w-3 h-3" aria-hidden="true" />
+                        <span>Practicar</span>
+                      </button>
+                    </div>
                   </div>
                 </article>
               );
@@ -290,31 +446,155 @@ export function ConceptsView({
                 <span className="font-mono text-[11px] text-muted">{activeConcept.id}</span>
               </div>
 
-              <h2 className="mt-2 font-display text-2xl font-semibold text-ink leading-snug">
-                {activeConcept.label}
-              </h2>
-
-              <p className="mt-3 text-[15px] text-ink/90 leading-relaxed">
-                {activeConcept.def}
-              </p>
-
-              {/* Practical example card */}
-              <div className="mt-5 p-4 rounded-lg bg-subtle/80 border border-line">
-                <p className="text-[11px] font-semibold text-ink inline-flex items-center gap-1.5 mb-1">
-                  <BookOpen className="w-3.5 h-3.5 text-accent" aria-hidden="true" />
-                  Ejemplo práctico
-                </p>
-                <p className="text-xs text-muted leading-relaxed">{activeConcept.example}</p>
+              <div className="mt-2 flex items-start justify-between gap-2">
+                <h2 className="font-display text-2xl font-semibold text-ink leading-snug">
+                  {activeConcept.label}
+                </h2>
+                {onOpenConnections && (
+                  <button
+                    type="button"
+                    onClick={() =>
+                      onOpenConnections({
+                        type: "concept",
+                        id: activeConcept.id,
+                        title: activeConcept.label,
+                        subtitle: activeConcept.category
+                      })
+                    }
+                    className="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-medium text-accent bg-accent-soft hover:bg-accent hover:text-white rounded-md cursor-pointer transition-colors shrink-0"
+                  >
+                    <BookOpen className="w-3.5 h-3.5" aria-hidden="true" />
+                    <span>Libros</span>
+                  </button>
+                )}
               </div>
 
-              <button
-                type="button"
-                onClick={() => onPracticeConfig(inferPracticePresetFromConcept(activeConcept))}
-                className="mt-4 w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 text-xs font-semibold text-white bg-accent hover:bg-accent-hover rounded-lg transition-colors cursor-pointer"
-              >
-                <Play className="w-3.5 h-3.5" aria-hidden="true" />
-                <span>Practicar «{activeConcept.label}»</span>
-              </button>
+              {/* Persisted mastery selector */}
+              <div className="mt-3 flex flex-wrap items-center gap-1.5">
+                {MASTERY_META.map((m) => {
+                  const isCurrent = getMastery(activeConcept.id) === m.id;
+                  return (
+                    <button
+                      key={m.id}
+                      type="button"
+                      onClick={() => onChangeConceptMastery?.(activeConcept.id, m.id)}
+                      className={`px-2.5 py-1 text-[11px] font-semibold rounded-md border cursor-pointer transition-colors ${
+                        isCurrent ? "ring-2 ring-accent/40 " + m.cls : "bg-canvas text-muted border-line hover:text-ink"
+                      }`}
+                    >
+                      {m.label}
+                    </button>
+                  );
+                })}
+              </div>
+
+              {/* 3 Quick Sub-tabs: Regla en 1 min | Comparador A/B | Entrenar en Cabina */}
+              <div className="mt-4 grid grid-cols-3 gap-1 p-1 bg-subtle rounded-lg">
+                {(
+                  [
+                    { id: "regla", label: "Regla en 1 min" },
+                    { id: "comparador", label: "Auditivo A/B" },
+                    { id: "cabina", label: "Cabina" }
+                  ] as Array<{ id: ConceptTab; label: string }>
+                ).map((t) => (
+                  <button
+                    key={t.id}
+                    type="button"
+                    onClick={() => setDetailTab(t.id)}
+                    className={`px-2 py-1.5 text-[11px] font-semibold rounded-md cursor-pointer transition-colors ${
+                      detailTab === t.id ? "bg-surface text-accent shadow-xs" : "text-muted hover:text-ink"
+                    }`}
+                  >
+                    {t.label}
+                  </button>
+                ))}
+              </div>
+
+              {detailTab === "regla" && (
+                <>
+                  <p className="mt-4 text-[15px] text-ink/90 leading-relaxed">
+                    {activeConcept.def}
+                  </p>
+                  <div className="mt-4 p-4 rounded-lg bg-subtle/80 border border-line">
+                    <p className="text-[11px] font-semibold text-ink inline-flex items-center gap-1.5 mb-1">
+                      <BookOpen className="w-3.5 h-3.5 text-accent" aria-hidden="true" />
+                      Ejemplo práctico
+                    </p>
+                    <p className="text-xs text-muted leading-relaxed">{activeConcept.example}</p>
+                  </div>
+                </>
+              )}
+
+              {detailTab === "comparador" && (() => {
+                const cmp = buildABComparison(activeConcept);
+                return (
+                  <div className="mt-4 space-y-2.5">
+                    <div className="p-3.5 rounded-lg bg-canvas border border-line flex items-center justify-between gap-3">
+                      <div className="min-w-0">
+                        <p className="text-xs font-semibold text-ink">{cmp.labelA}</p>
+                        <p className="text-[11px] text-muted mt-0.5">{cmp.descA}</p>
+                      </div>
+                      <button
+                        type="button"
+                        onClick={cmp.playA}
+                        className="inline-flex items-center gap-1 px-3 py-1.5 text-xs font-semibold text-ink bg-subtle hover:bg-line rounded-lg cursor-pointer shrink-0"
+                      >
+                        <Volume2 className="w-3.5 h-3.5" />
+                        <span>Oír A</span>
+                      </button>
+                    </div>
+                    <div className="p-3.5 rounded-lg bg-accent-soft/60 border border-accent/25 flex items-center justify-between gap-3">
+                      <div className="min-w-0">
+                        <p className="text-xs font-semibold text-accent">{cmp.labelB}</p>
+                        <p className="text-[11px] text-ink/75 mt-0.5">{cmp.descB}</p>
+                      </div>
+                      <button
+                        type="button"
+                        onClick={cmp.playB}
+                        className="inline-flex items-center gap-1 px-3 py-1.5 text-xs font-semibold text-white bg-accent hover:bg-accent-hover rounded-lg cursor-pointer shrink-0"
+                      >
+                        <Volume2 className="w-3.5 h-3.5" />
+                        <span>Oír B</span>
+                      </button>
+                    </div>
+                  </div>
+                );
+              })()}
+
+              {detailTab === "cabina" && (
+                <div className="mt-4 p-4 rounded-lg bg-indigo-50/80 border border-indigo-200 space-y-3">
+                  <p className="text-xs text-indigo-950 leading-relaxed">
+                    Llevá «<strong>{activeConcept.label}</strong>» directamente al Modo Atril para practicarlo con digitación en vivo, loop A/B, MIDI y exportación `.MID`.
+                  </p>
+                  <button
+                    type="button"
+                    onClick={() => launchConceptInAtril(activeConcept)}
+                    className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 text-xs font-semibold text-white bg-indigo-600 hover:bg-indigo-700 rounded-lg transition-colors cursor-pointer"
+                  >
+                    <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />
+                    <span>Practicar en Modo Atril</span>
+                  </button>
+                </div>
+              )}
+
+              <div className="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-2">
+                <button
+                  type="button"
+                  onClick={() => launchConceptInAtril(activeConcept)}
+                  className="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 text-xs font-semibold text-white bg-indigo-600 hover:bg-indigo-700 rounded-lg transition-colors cursor-pointer"
+                >
+                  <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />
+                  <span>Modo Atril</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => onPracticeConfig(inferPracticePresetFromConcept(activeConcept))}
+                  className="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 text-xs font-semibold text-accent bg-accent-soft hover:bg-accent hover:text-white rounded-lg transition-colors cursor-pointer"
+                >
+                  <Play className="w-3.5 h-3.5" aria-hidden="true" />
+                  <span>Abrir Cabina</span>
+                </button>
+              </div>
 
               <div className="mt-6 pt-5 border-t border-line">
                 <p className="text-xs font-semibold text-muted mb-3 tabular-nums">

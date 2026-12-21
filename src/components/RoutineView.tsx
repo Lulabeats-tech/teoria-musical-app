@@ -1,4 +1,4 @@
-import { useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import {
   ArrowLeft,
   ArrowRight,
@@ -9,12 +9,16 @@ import {
   Download,
   Flame,
   HelpCircle,
+  Pause,
   Play,
+  Radar,
   RotateCcw,
   SlidersHorizontal,
+  Sparkles,
   Upload,
   X
 } from "lucide-react";
+import { IdiomaticTranslationModal } from "./IdiomaticTranslationModal";
 import {
   DAILY_KEY_GROUPS,
   INTEGRAL_8_LAYERS,
@@ -22,24 +26,96 @@ import {
   ROUTINE_MATERIALS,
   ROUTINE_TRACKS,
   STUDY_METHODOLOGIES,
+  type RoutineLevel,
   type RoutineMaterial,
   type RoutineTrack
 } from "../data/routines";
-import { CIRCLE_OF_FOURTHS, NOTE_NAMES } from "../lib/audio";
+import { CIRCLE_OF_FOURTHS, NOTE_NAMES, SCALE_PRESETS } from "../lib/audio";
 import { GLOSSARY_RICH_MAP, type PracticeConfig } from "../lib/data";
 import {
   addDaysISO,
   applyLevel7Snapshot,
-  exportProgressJSON,
+  getElapsedTimerSeconds,
   LEVEL7_SEED_LEVEL,
   LEVEL7_SEED_MATERIAL_ID,
-  parseImportedProgress,
+  loadActiveTimer,
+  saveActiveTimer,
+  STORAGE_SYNC_EVENTS,
   todayISO,
   triggerDownloadJSON,
+  type ActivePracticeTimer,
   type RoutineModeTab,
   type RoutineState,
   type StudyProgress
 } from "../lib/storage";
+import {
+  exportUnifiedBackupJSON,
+  parseAndValidateUnifiedBackup,
+  restoreUnifiedBackup,
+  UNIFIED_BACKUP_SCHEMA_VERSION,
+} from "../lib/backupSystem";
+import {
+  usePractice,
+  type PracticeInstrument
+} from "../context/PracticeContext";
+import {
+  InstrumentFocusBar,
+  useInstrument,
+  type InstrumentFocus
+} from "../context/InstrumentContext";
+import { classifyRoutineInstruments } from "../lib/instrumentClassification";
+
+function inferInstrumentForMaterial(
+  mat: RoutineMaterial,
+  focus?: InstrumentFocus
+): PracticeInstrument {
+  if (focus === "bass") return "bass_4";
+  if (focus === "guitar") return "guitar_6";
+  if (focus === "piano") return "piano_88";
+  const hay = `${mat.id} ${mat.titulo} ${mat.categoria} ${mat.descripcion}`.toLowerCase();
+  if (hay.includes("bajo") || hay.includes("bass") || hay.includes("walking")) return "bass_4";
+  if (hay.includes("guitarra") || hay.includes("guitar") || hay.includes("diapasón") || hay.includes("diapason") || hay.includes("drop 2") || hay.includes("drop 3")) {
+    return "guitar_6";
+  }
+  return "piano_88";
+}
+
+function resolveScaleForMaterial(
+  mat: RoutineMaterial,
+  lvInfo: RoutineLevel
+): { intervals: number[]; scaleName: string } {
+  const cfg = lvInfo.practiceOverride ?? mat.practiceBase;
+  if (cfg.presetId) {
+    const preset = SCALE_PRESETS.find((p) => p.id === cfg.presetId);
+    if (preset) return { intervals: preset.intervals, scaleName: preset.label };
+  }
+  const hay = `${mat.titulo} ${lvInfo.label} ${mat.categoria}`.toLowerCase();
+  if (hay.includes("menor mel")) return { intervals: [0, 2, 3, 5, 7, 9, 11], scaleName: "Menor melódica" };
+  if (hay.includes("menor arm")) return { intervals: [0, 2, 3, 5, 7, 8, 11], scaleName: "Menor armónica" };
+  if (hay.includes("doric") || hay.includes("dóric")) return { intervals: [0, 2, 3, 5, 7, 9, 10], scaleName: "Dórica" };
+  if (hay.includes("mixolid")) return { intervals: [0, 2, 4, 5, 7, 9, 10], scaleName: "Mixolidia" };
+  if (hay.includes("lidi")) return { intervals: [0, 2, 4, 6, 7, 9, 11], scaleName: "Lidia" };
+  if (hay.includes("frigi")) return { intervals: [0, 1, 3, 5, 7, 8, 10], scaleName: "Frigia" };
+  if (hay.includes("blues")) return { intervals: [0, 3, 5, 6, 7, 10], scaleName: "Blues" };
+  if (hay.includes("pentat")) {
+    return hay.includes("menor")
+      ? { intervals: [0, 3, 5, 7, 10], scaleName: "Pentatónica menor" }
+      : { intervals: [0, 2, 4, 7, 9], scaleName: "Pentatónica mayor" };
+  }
+  if (hay.includes("bebop")) return { intervals: [0, 2, 4, 5, 7, 9, 10, 11], scaleName: "Bebop dominante" };
+  if (hay.includes("barry") || hay.includes("6ª dismin")) return { intervals: [0, 2, 4, 5, 7, 8, 9, 11], scaleName: "Barry Harris 6ª disminuida" };
+  if (hay.includes("menor")) return { intervals: [0, 2, 3, 5, 7, 8, 10], scaleName: "Menor natural" };
+  return { intervals: [0, 2, 4, 5, 7, 9, 11], scaleName: "Escala mayor" };
+}
+
+function formatHHMMSS(totalSec: number): string {
+  const s = Math.max(0, Math.floor(totalSec));
+  const hrs = Math.floor(s / 3600);
+  const mins = Math.floor((s % 3600) / 60);
+  const secs = s % 60;
+  const pad = (n: number) => String(n).padStart(2, "0");
+  return hrs > 0 ? `${pad(hrs)}:${pad(mins)}:${pad(secs)}` : `${pad(mins)}:${pad(secs)}`;
+}
 
 interface RoutineViewProps {
   progress: StudyProgress;
@@ -50,6 +126,7 @@ interface RoutineViewProps {
   onOpenSection: (sectionId: string) => void;
   onToggleKeyMastery: (materialId: string, pc: number) => void;
   onLogMinutes: (minutes: number) => void;
+  onOpenBackup?: () => void;
 }
 
 export function RoutineView({
@@ -60,14 +137,114 @@ export function RoutineView({
   onOpenConcept,
   onOpenSection,
   onToggleKeyMastery,
-  onLogMinutes
+  onLogMinutes,
+  onOpenBackup
 }: RoutineViewProps) {
+  const { launchPractice } = usePractice();
+  const { focus, meta } = useInstrument();
   const rs = progress.routineState;
   const [selectedTrack, setSelectedTrack] = useState<RoutineTrack>("escalas");
   const [showCatalogModal, setShowCatalogModal] = useState(false);
   const [showGuideModal, setShowGuideModal] = useState(false);
+  const [isIdiomModalOpen, setIsIdiomModalOpen] = useState(false);
   const [importMessage, setImportMessage] = useState<{ ok: boolean; text: string } | null>(null);
+  const [selectedRadarPc, setSelectedRadarPc] = useState<number>(0);
+  const [activeTimer, setActiveTimer] = useState<ActivePracticeTimer>(() => loadActiveTimer());
+  const [timerNow, setTimerNow] = useState<number>(() => Date.now());
   const fileInputRef = useRef<HTMLInputElement>(null);
+
+  useEffect(() => {
+    const onTimerSync = (e: Event) => {
+      const detail = (e as CustomEvent<ActivePracticeTimer>).detail;
+      if (detail) setActiveTimer(detail);
+    };
+    const onRestore = () => {
+      setActiveTimer(loadActiveTimer());
+    };
+    window.addEventListener(STORAGE_SYNC_EVENTS.TIMER_UPDATED, onTimerSync);
+    window.addEventListener(STORAGE_SYNC_EVENTS.BACKUP_RESTORED, onRestore);
+    return () => {
+      window.removeEventListener(STORAGE_SYNC_EVENTS.TIMER_UPDATED, onTimerSync);
+      window.removeEventListener(STORAGE_SYNC_EVENTS.BACKUP_RESTORED, onRestore);
+    };
+  }, []);
+
+  useEffect(() => {
+    if (activeTimer.startedAt === null) return;
+    const id = window.setInterval(() => setTimerNow(Date.now()), 1000);
+    return () => window.clearInterval(id);
+  }, [activeTimer.startedAt]);
+
+  const elapsedSeconds = getElapsedTimerSeconds(activeTimer, timerNow);
+
+  const toggleActiveTimer = () => {
+    const now = Date.now();
+    setTimerNow(now);
+    const next: ActivePracticeTimer =
+      activeTimer.startedAt !== null
+        ? {
+            ...activeTimer,
+            startedAt: null,
+            accumulatedSeconds: getElapsedTimerSeconds(activeTimer, now)
+          }
+        : {
+            ...activeTimer,
+            startedAt: now
+          };
+    setActiveTimer(next);
+    saveActiveTimer(next);
+  };
+
+  const resetActiveTimer = () => {
+    const next: ActivePracticeTimer = { startedAt: null, accumulatedSeconds: 0 };
+    setActiveTimer(next);
+    saveActiveTimer(next);
+    setTimerNow(Date.now());
+  };
+
+  const commitActiveTimer = () => {
+    const secs = getElapsedTimerSeconds(activeTimer, Date.now());
+    const mins = Math.max(1, Math.round(secs / 60));
+    if (secs >= 10) {
+      onLogMinutes(mins);
+      setImportMessage({ ok: true, text: `Registrados +${mins} min reales en tu meta semanal.` });
+      setTimeout(() => setImportMessage(null), 4000);
+    }
+    resetActiveTimer();
+  };
+
+  const launchMaterialInAtril = (mat: RoutineMaterial, lvNum: number, rootPc = primaryKeyPc) => {
+    const lvInfo = mat.levels[Math.min(mat.levels.length, Math.max(1, lvNum)) - 1];
+    const { intervals, scaleName } = resolveScaleForMaterial(mat, lvInfo);
+    const instrument = inferInstrumentForMaterial(mat, focus);
+    launchPractice({
+      title: `${mat.titulo} · N${lvNum} (${lvInfo.label})`,
+      sourceTitle: `${mat.titulo} (${meta.shortLabel})`,
+      sourceSectionId: mat.sectionId,
+      practiceGuide: `${lvInfo.label} · Criterio: ${lvInfo.criterion}`,
+      rootPitchClass: rootPc,
+      scaleIntervals: intervals,
+      scaleName,
+      instrument,
+      melodicTransposition: focus === "melodic" ? "Bb" : undefined,
+      octaves: mat.levels.length >= 6 && lvNum >= 4 ? 2 : 1,
+      movementPattern:
+        lvInfo.label.toLowerCase().includes("tercer")
+          ? "thirds_step_up_down"
+          : lvInfo.label.toLowerCase().includes("acorde") || lvInfo.label.toLowerCase().includes("arpeg")
+          ? "broken_chords_up_down"
+          : "linear_up_down",
+      fingeringSystem:
+        focus === "guitar"
+          ? "pos_1"
+          : focus === "bass"
+          ? "bass_low_pos"
+          : "all_neck",
+      bpm: lvInfo.bpm,
+      atrilMode: true,
+      routineLevelId: `${mat.id}:L${lvNum}`
+    });
+  };
 
   const keyGroup = DAILY_KEY_GROUPS[rs.cycleDay % DAILY_KEY_GROUPS.length];
   const primaryKeyPc = keyGroup.pcs[0];
@@ -187,8 +364,8 @@ export function RoutineView({
   };
 
   const handleExport = () => {
-    const payload = exportProgressJSON(progress);
-    triggerDownloadJSON(`teoria_musical_backup_${today}.json`, payload);
+    const payload = exportUnifiedBackupJSON(progress);
+    triggerDownloadJSON(`cuaderno-musical-backup-v${UNIFIED_BACKUP_SCHEMA_VERSION}-${today}.json`, payload);
   };
 
   const handleImportFile = (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -197,27 +374,50 @@ export function RoutineView({
     const reader = new FileReader();
     reader.onload = () => {
       const text = typeof reader.result === "string" ? reader.result : "";
-      const parsed = parseImportedProgress(text);
-      if (!parsed) {
-        setImportMessage({ ok: false, text: "El archivo no es un backup JSON válido." });
+      const validation = parseAndValidateUnifiedBackup(text);
+      if (!validation.ok || !validation.payload) {
+        setImportMessage({ ok: false, text: validation.error ?? "El archivo no es un backup JSON válido." });
       } else {
-        onImportProgress(parsed);
-        setImportMessage({ ok: true, text: "Progreso, rutinas y apuntes restaurados correctamente." });
+        const restored = restoreUnifiedBackup(validation.payload, {
+          preserveExistingUnspecifiedModules: true,
+          createSafetySnapshot: true,
+          currentProgress: progress,
+        });
+        onImportProgress(restored);
+        setImportMessage({
+          ok: true,
+          text: `Backup v${validation.schemaVersion} restaurado con todos los módulos y respaldo previo guardado.`,
+        });
       }
       if (fileInputRef.current) fileInputRef.current.value = "";
-      setTimeout(() => setImportMessage(null), 4000);
+      setTimeout(() => setImportMessage(null), 5000);
     };
     reader.readAsText(file);
   };
 
-  const activeTrackMaterials = useMemo(
-    () => ROUTINE_MATERIALS.filter((m) => m.track === selectedTrack && isActive(m)),
-    [selectedTrack, rs.activeMaterials]
+  const focusMaterials = useMemo(
+    () => ROUTINE_MATERIALS.filter((m) => classifyRoutineInstruments(m).includes(focus)),
+    [focus]
   );
 
-  // Spaced repetition queue: active materials due today or never reviewed
+  useEffect(() => {
+    const hasInTrack = focusMaterials.some((m) => m.track === selectedTrack && isActive(m));
+    if (!hasInTrack) {
+      const firstTrackWithItems = ROUTINE_TRACKS.find((tr) =>
+        focusMaterials.some((m) => m.track === tr.id && isActive(m))
+      );
+      if (firstTrackWithItems) setSelectedTrack(firstTrackWithItems.id);
+    }
+  }, [focusMaterials, selectedTrack, rs.activeMaterials]);
+
+  const activeTrackMaterials = useMemo(
+    () => focusMaterials.filter((m) => m.track === selectedTrack && isActive(m)),
+    [focusMaterials, selectedTrack, rs.activeMaterials]
+  );
+
+  // Spaced repetition queue: active focus materials due today or never reviewed
   const spacedQueue = useMemo(() => {
-    return ROUTINE_MATERIALS.filter((m) => isActive(m))
+    return focusMaterials.filter((m) => isActive(m))
       .filter((m) => {
         const entry = rs.spacedReview[m.id];
         if (!entry) return true;
@@ -229,13 +429,13 @@ export function RoutineView({
         return da.localeCompare(db);
       })
       .slice(0, 8);
-  }, [rs.activeMaterials, rs.spacedReview, today]);
+  }, [focusMaterials, rs.activeMaterials, rs.spacedReview, today]);
 
   const spacedStats = useMemo(() => {
     const boxes = [0, 0, 0, 0, 0];
     let due = 0;
     let overdue = 0;
-    for (const m of ROUTINE_MATERIALS) {
+    for (const m of focusMaterials) {
       if (!isActive(m)) continue;
       const entry = rs.spacedReview[m.id];
       const b = Math.min(5, Math.max(1, entry?.box ?? 1));
@@ -246,7 +446,7 @@ export function RoutineView({
       }
     }
     return { boxes, due, overdue };
-  }, [rs.activeMaterials, rs.spacedReview, today]);
+  }, [focusMaterials, rs.activeMaterials, rs.spacedReview, today]);
 
   const integralDoneCount = INTEGRAL_8_LAYERS.filter((l) => isDoneToday(l.id)).length;
   const integralTotalMinutes = INTEGRAL_8_LAYERS.reduce(
@@ -307,34 +507,61 @@ export function RoutineView({
             <span>Guía: Cómo dividir tu estudio</span>
           </button>
 
-          <button
-            type="button"
-            onClick={handleExport}
-            className="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-medium text-ink bg-surface border border-line hover:border-ink/30 rounded-lg cursor-pointer"
-            title="Descargar backup completo (.json)"
-          >
-            <Download className="w-3.5 h-3.5" aria-hidden="true" />
-            <span>Exportar .json</span>
-          </button>
+          {onOpenBackup ? (
+            <button
+              type="button"
+              onClick={onOpenBackup}
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-semibold text-ink bg-surface border border-line hover:border-accent/50 rounded-lg cursor-pointer"
+              title="Abrir Centro de Respaldo Integral y Validación"
+            >
+              <Download className="w-3.5 h-3.5 text-accent" aria-hidden="true" />
+              <span>Respaldo / Importar</span>
+            </button>
+          ) : (
+            <>
+              <button
+                type="button"
+                onClick={handleExport}
+                className="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-medium text-ink bg-surface border border-line hover:border-ink/30 rounded-lg cursor-pointer"
+                title="Descargar backup completo (.json)"
+              >
+                <Download className="w-3.5 h-3.5" aria-hidden="true" />
+                <span>Exportar .json</span>
+              </button>
 
-          <button
-            type="button"
-            onClick={() => fileInputRef.current?.click()}
-            className="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-medium text-ink bg-surface border border-line hover:border-ink/30 rounded-lg cursor-pointer"
-            title="Restaurar backup (.json)"
-          >
-            <Upload className="w-3.5 h-3.5" aria-hidden="true" />
-            <span>Importar</span>
-          </button>
-          <input
-            ref={fileInputRef}
-            type="file"
-            accept="application/json,.json"
-            onChange={handleImportFile}
-            className="hidden"
-          />
+              <button
+                type="button"
+                onClick={() => fileInputRef.current?.click()}
+                className="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-medium text-ink bg-surface border border-line hover:border-ink/30 rounded-lg cursor-pointer"
+                title="Restaurar backup (.json)"
+              >
+                <Upload className="w-3.5 h-3.5" aria-hidden="true" />
+                <span>Importar</span>
+              </button>
+              <input
+                ref={fileInputRef}
+                type="file"
+                accept="application/json,.json"
+                onChange={handleImportFile}
+                className="hidden"
+              />
+            </>
+          )}
         </div>
       </section>
+
+      <InstrumentFocusBar />
+
+      <div className="flex justify-end">
+        <button
+          type="button"
+          onClick={() => setIsIdiomModalOpen(true)}
+          className="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-semibold rounded-lg border border-accent/35 bg-accent-soft text-accent hover:bg-accent hover:text-white transition-colors cursor-pointer"
+        >
+          <Sparkles className="w-3.5 h-3.5" />
+          <span>Adaptar ejercicio a mi instrumento / Comparar en los 4 instrumentos</span>
+        </button>
+      </div>
 
       {importMessage && (
         <div
@@ -553,6 +780,197 @@ export function RoutineView({
             </div>
           </div>
         </div>
+
+        {/* Active Timer & 12-Key Radar */}
+        <div className="md:col-span-5 bg-surface border border-line rounded-xl p-5 flex flex-col justify-between gap-4">
+          <div className="flex items-start justify-between gap-3">
+            <div>
+              <p className="font-mono text-[11px] font-semibold text-accent uppercase tracking-wide">
+                Cronómetro activo de sesión
+              </p>
+              <p className="mt-1 font-mono text-3xl font-semibold text-ink tabular-nums">
+                {formatHHMMSS(elapsedSeconds)}
+              </p>
+              <p className="mt-1 text-xs text-muted">
+                Se mantiene guardado aunque cambies de pestaña o entres al Modo Atril.
+              </p>
+            </div>
+            <div className={`w-10 h-10 rounded-xl flex items-center justify-center shrink-0 ${activeTimer.startedAt !== null ? "bg-emerald-50 text-emerald-700" : "bg-accent-soft text-accent"}`}>
+              <Clock className="w-5 h-5" aria-hidden="true" />
+            </div>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-2">
+            <button
+              type="button"
+              onClick={toggleActiveTimer}
+              className={`inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-semibold rounded-lg cursor-pointer transition-colors ${
+                activeTimer.startedAt !== null
+                  ? "bg-amber-500 text-white hover:bg-amber-600"
+                  : "bg-accent text-white hover:bg-accent-hover"
+              }`}
+            >
+              {activeTimer.startedAt !== null ? (
+                <>
+                  <Pause className="w-3.5 h-3.5" />
+                  <span>Pausar</span>
+                </>
+              ) : (
+                <>
+                  <Play className="w-3.5 h-3.5" />
+                  <span>{elapsedSeconds > 0 ? "Reanudar" : "Iniciar"}</span>
+                </>
+              )}
+            </button>
+            <button
+              type="button"
+              onClick={commitActiveTimer}
+              disabled={elapsedSeconds < 10}
+              className="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-semibold text-emerald-800 bg-emerald-50 border border-emerald-200 hover:bg-emerald-100 rounded-lg cursor-pointer disabled:opacity-40"
+            >
+              <Check className="w-3.5 h-3.5" />
+              <span>Guardar minutos</span>
+            </button>
+            <button
+              type="button"
+              onClick={resetActiveTimer}
+              disabled={elapsedSeconds === 0}
+              className="px-2.5 py-2 text-xs font-medium text-muted hover:text-ink border border-line rounded-lg cursor-pointer disabled:opacity-40"
+            >
+              Reiniciar
+            </button>
+          </div>
+        </div>
+
+        {/* Radar de las 12 Tonalidades (filtrado por instrumento activo) */}
+        {(() => {
+          const totalMats = focusMaterials.length || 1;
+          const counts = CIRCLE_OF_FOURTHS.map((pc) => {
+            const doneCount = focusMaterials.filter((m) => (progress.keyMastery?.[m.id] ?? []).includes(pc)).length;
+            return { pc, doneCount, ratio: doneCount / totalMats };
+          });
+          const cx = 92;
+          const cy = 92;
+          const maxR = 68;
+          const points = counts.map((item, idx) => {
+            const angle = (idx / 12) * Math.PI * 2 - Math.PI / 2;
+            const r = Math.max(10, item.ratio * maxR);
+            return `${(cx + Math.cos(angle) * r).toFixed(1)},${(cy + Math.sin(angle) * r).toFixed(1)}`;
+          }).join(" ");
+          const selectedItem = counts.find((c) => c.pc === selectedRadarPc) ?? counts[0];
+
+          return (
+            <div className="md:col-span-7 bg-surface border border-line rounded-xl p-5 flex flex-col sm:flex-row items-center gap-5">
+              <svg viewBox="0 0 184 184" className="w-40 h-40 shrink-0" role="img" aria-label="Radar de dominio en las 12 tonalidades">
+                {[0.33, 0.66, 1].map((ring) => (
+                  <circle
+                    key={ring}
+                    cx={cx}
+                    cy={cy}
+                    r={maxR * ring}
+                    fill="none"
+                    stroke="currentColor"
+                    className="text-line"
+                    strokeWidth="1"
+                  />
+                ))}
+                {CIRCLE_OF_FOURTHS.map((pc, idx) => {
+                  const angle = (idx / 12) * Math.PI * 2 - Math.PI / 2;
+                  const lx = cx + Math.cos(angle) * (maxR + 15);
+                  const ly = cy + Math.sin(angle) * (maxR + 15);
+                  const isTodayKey = keyGroup.pcs.includes(pc);
+                  const isSel = selectedRadarPc === pc;
+                  return (
+                    <g key={pc} className="cursor-pointer" onClick={() => setSelectedRadarPc(pc)}>
+                      <line
+                        x1={cx}
+                        y1={cy}
+                        x2={cx + Math.cos(angle) * maxR}
+                        y2={cy + Math.sin(angle) * maxR}
+                        stroke="currentColor"
+                        className="text-line/60"
+                        strokeWidth="1"
+                      />
+                      <text
+                        x={lx}
+                        y={ly + 3}
+                        textAnchor="middle"
+                        fontSize="10"
+                        fontWeight={isSel || isTodayKey ? "700" : "500"}
+                        className={isSel ? "fill-indigo-700" : isTodayKey ? "fill-accent" : "fill-muted"}
+                      >
+                        {NOTE_NAMES[pc]}
+                      </text>
+                    </g>
+                  );
+                })}
+                <polygon
+                  points={points}
+                  fill="rgba(30, 58, 138, 0.2)"
+                  stroke="#1E3A8A"
+                  strokeWidth="2"
+                />
+                {counts.map((item, idx) => {
+                  const angle = (idx / 12) * Math.PI * 2 - Math.PI / 2;
+                  const r = Math.max(10, item.ratio * maxR);
+                  return (
+                    <circle
+                      key={item.pc}
+                      cx={cx + Math.cos(angle) * r}
+                      cy={cy + Math.sin(angle) * r}
+                      r={selectedRadarPc === item.pc ? 4.5 : 3}
+                      fill={selectedRadarPc === item.pc ? "#4F46E5" : "#1E3A8A"}
+                      className="cursor-pointer"
+                      onClick={() => setSelectedRadarPc(item.pc)}
+                    />
+                  );
+                })}
+              </svg>
+
+              <div className="flex-1 min-w-0 space-y-2.5 text-center sm:text-left">
+                <p className="font-mono text-[11px] font-semibold text-accent inline-flex items-center gap-1.5">
+                  <Radar className="w-3.5 h-3.5" aria-hidden="true" />
+                  <span>Radar de las 12 tonalidades</span>
+                </p>
+                <h3 className="font-display text-xl font-semibold text-ink">
+                  {NOTE_NAMES[selectedItem.pc]}: {selectedItem.doneCount}/{totalMats} materiales
+                </h3>
+                <p className="text-xs text-muted">
+                  Tocá cualquier tonalidad del círculo de cuartas para ver su cobertura y entrar directo a Modo Atril en esa clave.
+                </p>
+                <div className="flex flex-wrap justify-center sm:justify-start gap-1">
+                  {CIRCLE_OF_FOURTHS.map((pc) => (
+                    <button
+                      key={pc}
+                      type="button"
+                      onClick={() => setSelectedRadarPc(pc)}
+                      className={`px-2 py-0.5 rounded font-mono text-[10px] border cursor-pointer transition-colors ${
+                        selectedRadarPc === pc
+                          ? "bg-indigo-600 text-white border-indigo-600"
+                          : keyGroup.pcs.includes(pc)
+                          ? "bg-accent-soft text-accent border-accent/30"
+                          : "bg-canvas text-muted border-line hover:text-ink"
+                      }`}
+                    >
+                      {NOTE_NAMES[pc]}
+                    </button>
+                  ))}
+                </div>
+                <button
+                  type="button"
+                  onClick={() => {
+                    const targetMat = activeTrackMaterials[0] ?? focusMaterials[0] ?? ROUTINE_MATERIALS[0];
+                    launchMaterialInAtril(targetMat, getLevel(targetMat), selectedItem.pc);
+                  }}
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-white bg-indigo-600 hover:bg-indigo-700 rounded-lg cursor-pointer transition-colors"
+                >
+                  <Sparkles className="w-3.5 h-3.5" />
+                  <span>Practicar {NOTE_NAMES[selectedItem.pc]} en Modo Atril</span>
+                </button>
+              </div>
+            </div>
+          );
+        })()}
       </section>
 
       {/* Session Mode Switcher */}
@@ -618,10 +1036,9 @@ export function RoutineView({
       {/* MODE 1: PLAN POR PESTAÑAS (6 RECORRIDOS) */}
       {rs.activeTab === "plan" && (
         <section className="space-y-6">
-          {/* 6 track pills */}
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2">
             {ROUTINE_TRACKS.map((tr) => {
-              const items = ROUTINE_MATERIALS.filter((m) => m.track === tr.id && isActive(m));
+              const items = focusMaterials.filter((m) => m.track === tr.id && isActive(m));
               const done = items.filter((m) => isDoneToday(m.id)).length;
               const isSel = selectedTrack === tr.id;
               return (
@@ -796,59 +1213,109 @@ export function RoutineView({
                       })()}
                     </div>
 
-                    {/* Action buttons */}
-                    <div className="pt-4 border-t border-line flex flex-wrap items-center gap-2">
-                      <button
-                        type="button"
-                        onClick={() => toggleDoneToday(mat.id, true)}
-                        className={`inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-semibold rounded-lg transition-colors cursor-pointer ${
-                          done
-                            ? "bg-emerald-50 text-emerald-800 border border-emerald-200"
-                            : "bg-accent text-white hover:bg-accent-hover"
-                        }`}
-                      >
-                        <Check className="w-3.5 h-3.5" />
-                        <span>{done ? "Hecho hoy" : "Marcar hecho hoy"}</span>
-                      </button>
-
-                      <button
-                        type="button"
-                        onClick={() =>
-                          onOpenPractice({
-                            ...(lvInfo.practiceOverride ?? mat.practiceBase),
-                            rootPc: primaryKeyPc,
-                            bpm: lvInfo.bpm,
-                            label: `${mat.titulo} — ${lvInfo.label} · ${NOTE_NAMES[primaryKeyPc]} (${lvInfo.bpm} BPM)`
-                          })
-                        }
-                        className="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-semibold text-accent bg-accent-soft hover:bg-accent hover:text-white rounded-lg transition-colors cursor-pointer"
-                      >
-                        <Play className="w-3 h-3" />
-                        <span>Abrir ▸</span>
-                      </button>
-
-                      <div className="ml-auto flex items-center gap-1">
+                      {/* Action buttons + all-level Atril launcher */}
+                      <div className="pt-4 border-t border-line flex flex-wrap items-center gap-2">
                         <button
                           type="button"
-                          onClick={() => stepLevel(mat, -1)}
-                          disabled={lvNum <= 1}
-                          className="px-2.5 py-2 text-[11px] font-medium text-muted hover:text-ink border border-line rounded-lg cursor-pointer disabled:opacity-35"
-                          title="Volver un nivel"
+                          onClick={() => toggleDoneToday(mat.id, true)}
+                          className={`inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-semibold rounded-lg transition-colors cursor-pointer ${
+                            done
+                              ? "bg-emerald-50 text-emerald-800 border border-emerald-200"
+                              : "bg-accent text-white hover:bg-accent-hover"
+                          }`}
                         >
-                          ← Volver
+                          <Check className="w-3.5 h-3.5" />
+                          <span>{done ? "Hecho hoy" : "Marcar hecho hoy"}</span>
                         </button>
+
                         <button
                           type="button"
-                          onClick={() => stepLevel(mat, 1)}
-                          disabled={lvNum >= mat.levels.length}
-                          className="px-2.5 py-2 text-[11px] font-semibold text-ink hover:text-accent border border-line hover:border-accent/40 rounded-lg cursor-pointer disabled:opacity-35"
-                          title="Avanzar al siguiente nivel"
+                          onClick={() => launchMaterialInAtril(mat, lvNum, primaryKeyPc)}
+                          className="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-semibold text-white bg-indigo-600 hover:bg-indigo-700 rounded-lg transition-colors cursor-pointer"
+                          title={`Abrir ${mat.titulo} Nivel ${lvNum} en Modo Atril (${inferInstrumentForMaterial(mat, focus)})`}
                         >
-                          Ya lo domino →
+                          <Sparkles className="w-3 h-3" />
+                          <span>Practicar en Modo Atril</span>
                         </button>
+
+                        <button
+                          type="button"
+                          onClick={() =>
+                            onOpenPractice({
+                              ...(lvInfo.practiceOverride ?? mat.practiceBase),
+                              focusInstrument: focus,
+                              sourceSectionId: mat.sectionId,
+                              sourceTitle: `${mat.titulo} (${meta.shortLabel})`,
+                              practiceGuide: `${lvInfo.label} · ${lvInfo.criterion}`,
+                              rootPc: primaryKeyPc,
+                              bpm: lvInfo.bpm,
+                              label: `${mat.titulo} — ${lvInfo.label} · ${NOTE_NAMES[primaryKeyPc]} (${lvInfo.bpm} BPM)`
+                            })
+                          }
+                          className="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-semibold text-accent bg-accent-soft hover:bg-accent hover:text-white rounded-lg transition-colors cursor-pointer"
+                        >
+                          <Play className="w-3 h-3" />
+                          <span>Abrir ▸</span>
+                        </button>
+
+                        <div className="ml-auto flex items-center gap-1">
+                          <button
+                            type="button"
+                            onClick={() => stepLevel(mat, -1)}
+                            disabled={lvNum <= 1}
+                            className="px-2.5 py-2 text-[11px] font-medium text-muted hover:text-ink border border-line rounded-lg cursor-pointer disabled:opacity-35"
+                            title="Volver un nivel"
+                          >
+                            ← Volver
+                          </button>
+                          <button
+                            type="button"
+                            onClick={() => stepLevel(mat, 1)}
+                            disabled={lvNum >= mat.levels.length}
+                            className="px-2.5 py-2 text-[11px] font-semibold text-ink hover:text-accent border border-line hover:border-accent/40 rounded-lg cursor-pointer disabled:opacity-35"
+                            title="Avanzar al siguiente nivel"
+                          >
+                            Ya lo domino →
+                          </button>
+                        </div>
                       </div>
-                    </div>
-                  </article>
+
+                      {/* Expandable list of all levels of this material with direct Modo Atril button */}
+                      <details className="mt-2 pt-2 border-t border-line/60">
+                        <summary className="text-[11px] font-semibold text-muted hover:text-accent cursor-pointer select-none">
+                          Ver los {mat.levels.length} niveles y lanzar cualquiera en Modo Atril
+                        </summary>
+                        <ul className="mt-2 space-y-1.5 max-h-48 overflow-y-auto pr-1">
+                          {mat.levels.map((lvl, idx) => {
+                            const n = idx + 1;
+                            const isCurrent = n === lvNum;
+                            return (
+                              <li
+                                key={n}
+                                className={`flex items-center justify-between gap-2 px-2.5 py-1.5 rounded-md border text-[11px] ${
+                                  isCurrent
+                                    ? "bg-accent-soft/60 border-accent/30"
+                                    : "bg-canvas border-line"
+                                }`}
+                              >
+                                <span className="min-w-0 truncate text-ink">
+                                  <strong className="font-mono">N{n}</strong> · {lvl.label}{" "}
+                                  <span className="font-mono text-muted">({lvl.bpm} BPM)</span>
+                                </span>
+                                <button
+                                  type="button"
+                                  onClick={() => launchMaterialInAtril(mat, n, primaryKeyPc)}
+                                  className="shrink-0 inline-flex items-center gap-1 px-2 py-0.5 rounded bg-indigo-600 hover:bg-indigo-700 text-white font-semibold cursor-pointer"
+                                >
+                                  <Sparkles className="w-2.5 h-2.5" />
+                                  <span>Modo Atril</span>
+                                </button>
+                              </li>
+                            );
+                          })}
+                        </ul>
+                      </details>
+                    </article>
                 );
               })}
             </div>
@@ -1139,7 +1606,7 @@ export function RoutineView({
               </button>
             </div>
             <div className="p-6 overflow-y-auto space-y-2.5">
-              {ROUTINE_MATERIALS.map((mat) => {
+              {focusMaterials.map((mat) => {
                 const on = isActive(mat);
                 return (
                   <label
@@ -1247,6 +1714,13 @@ export function RoutineView({
           </div>
         </div>
       )}
+
+      <IdiomaticTranslationModal
+        isOpen={isIdiomModalOpen}
+        onClose={() => setIsIdiomModalOpen(false)}
+        exerciseTitle="Rutina Integral & Ciclo de Tonalidades"
+        conceptName="Traducción idiomática entre instrumentos"
+      />
     </div>
   );
 }

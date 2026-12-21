@@ -1,1 +1,0 @@
-if (mainContainer) mainContainer.style.display = "none";

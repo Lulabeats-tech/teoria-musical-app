@@ -2,6 +2,15 @@ import { useMemo, useState } from "react";
 import { Play, Search, ArrowRight, Sparkles, Compass, Music2, Layers, SlidersHorizontal, BookOpen } from "lucide-react";
 import { HTML_ARCHIVE, NOTE_NAMES_ES_SHARP } from "../data/htmlArchive";
 import {
+  DIATONIC_NEUTRAL_THIRD_TABLE,
+  FIGURED_BASS_TABLE,
+  JUST_CHORD_TUNINGS,
+  KEY_SIGNATURES_12,
+  NEO_RIEMANN_MAJOR,
+  NEO_RIEMANN_MINOR,
+  VOICINGS_GUIDE_12
+} from "../data/auditExtras";
+import {
   playChord,
   playFreqChord,
   playFreqNote,
@@ -9,10 +18,13 @@ import {
   playTimedSequence
 } from "../lib/audio";
 import type { PracticeConfig } from "../lib/data";
+import { usePractice } from "../context/PracticeContext";
+import { StandardsLensPanel } from "./StandardsLensPanel";
 
 export type AtlasSubTab =
   | "escalas"
   | "acordes"
+  | "estandares"
   | "progresiones"
   | "generos"
   | "ciclos"
@@ -29,6 +41,7 @@ interface HarmonyAtlasViewProps {
 
 const MAJOR_SCALE = [0, 2, 4, 5, 7, 9, 11];
 const SUB_TABS: Array<{ id: AtlasSubTab; label: string }> = [
+  { id: "estandares", label: "Estándares & Rearm. (10)" },
   { id: "escalas", label: "Escalas (80)" },
   { id: "acordes", label: "Acordes e inversiones" },
   { id: "progresiones", label: "Progresiones (48)" },
@@ -161,17 +174,19 @@ export function HarmonyAtlasView({
   onStartPractice,
   onOpenSection
 }: HarmonyAtlasViewProps) {
+  const { launchPractice } = usePractice();
   const [subTab, setSubTab] = useState<AtlasSubTab>(initialSubTab);
   const [rootPc, setRootPc] = useState(0);
   const [query, setQuery] = useState("");
   const [scaleBank, setScaleBank] = useState<"basicas" | "catalogo" | "messiaen">("basicas");
   const [selectedFamily, setSelectedFamily] = useState<string>("todas");
   const [selectedCycleId, setSelectedCycleId] = useState<string>(HTML_ARCHIVE.cycleDefs[3]?.id ?? "4jus");
-  const [selectedAfMode, setSelectedAfMode] = useState<"arm" | "justa" | "pit" | "edo24">("justa");
+  const [selectedAfMode, setSelectedAfMode] = useState<"arm" | "justa" | "pit" | "edo24" | "acordes">("justa");
   const [mirrorScaleIdx, setMirrorScaleIdx] = useState(0);
   const [mirrorChordIdx, setMirrorChordIdx] = useState(0);
   const [setPcs, setSetPcs] = useState<number[]>([0, 4, 7]);
   const [secondKeyPc, setSecondKeyPc] = useState<number>(7);
+  const [nrMode, setNrMode] = useState<"maj" | "min">("maj");
   const [guiaIdx, setGuiaIdx] = useState(0);
 
   const rootFreq = 261.6256 * Math.pow(2, rootPc / 12);
@@ -392,23 +407,45 @@ export function HarmonyAtlasView({
                       {notes.join(" · ")}
                     </p>
                     <p className="text-xs text-muted leading-relaxed flex-1">{sc.der}</p>
-                    <button
-                      type="button"
-                      onClick={() =>
-                        onStartPractice({
-                          tab: "piano",
-                          explorerMode: "escala",
-                          rootPc,
-                          presetId,
-                          viewMode: "ambos",
-                          label: `Escala ${sc.label}`
-                        })
-                      }
-                      className="text-xs font-semibold text-accent hover:underline inline-flex items-center gap-1 self-start cursor-pointer"
-                    >
-                      <span>Abrir en Piano y Mástil</span>
-                      <ArrowRight className="w-3.5 h-3.5" />
-                    </button>
+                    <div className="flex flex-wrap items-center gap-2">
+                      <button
+                        type="button"
+                        onClick={() =>
+                          launchPractice({
+                            title: `Atlas: ${sc.label}`,
+                            rootPitchClass: rootPc,
+                            scaleIntervals: sc.f.filter((v) => v < 12),
+                            scaleName: sc.label,
+                            instrument: "piano_88",
+                            octaves: 1,
+                            movementPattern: "linear_up_down",
+                            bpm: 90,
+                            atrilMode: true
+                          })
+                        }
+                        className="inline-flex items-center gap-1 px-2.5 py-1 text-[11px] font-semibold text-white bg-indigo-600 hover:bg-indigo-700 rounded-md cursor-pointer transition-colors"
+                      >
+                        <Sparkles className="w-3 h-3" />
+                        <span>Llevar a Cabina (Modo Atril)</span>
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() =>
+                          onStartPractice({
+                            tab: "piano",
+                            explorerMode: "escala",
+                            rootPc,
+                            presetId,
+                            viewMode: "ambos",
+                            label: `Escala ${sc.label}`
+                          })
+                        }
+                        className="text-[11px] font-semibold text-accent hover:underline inline-flex items-center gap-1 cursor-pointer"
+                      >
+                        <span>Piano y Mástil</span>
+                        <ArrowRight className="w-3 h-3" />
+                      </button>
+                    </div>
                   </div>
                 );
               })}
@@ -469,6 +506,26 @@ export function HarmonyAtlasView({
                         ))}
                       </div>
                     )}
+                    <button
+                      type="button"
+                      onClick={() =>
+                        launchPractice({
+                          title: `Atlas: ${sc.n}`,
+                          rootPitchClass: rootPc,
+                          scaleIntervals: semis.filter((v) => v < 12),
+                          scaleName: sc.n,
+                          instrument: "piano_88",
+                          octaves: 1,
+                          movementPattern: "linear_up_down",
+                          bpm: 88,
+                          atrilMode: true
+                        })
+                      }
+                      className="mt-1 inline-flex items-center gap-1.5 px-3 py-1.5 text-[11px] font-semibold text-white bg-indigo-600 hover:bg-indigo-700 rounded-md cursor-pointer self-start transition-colors"
+                    >
+                      <Sparkles className="w-3 h-3" />
+                      <span>Llevar a Cabina (Modo Atril)</span>
+                    </button>
                   </div>
                 );
               })}
@@ -512,6 +569,26 @@ export function HarmonyAtlasView({
                       {semis.map((s) => NOTE_NAMES_ES_SHARP[mod12(rootPc + s)]).join(" · ")}
                     </p>
                     <p className="text-xs text-muted leading-relaxed">{m.note}</p>
+                    <button
+                      type="button"
+                      onClick={() =>
+                        launchPractice({
+                          title: `Messiaen Modo ${m.n}: ${m.name}`,
+                          rootPitchClass: rootPc,
+                          scaleIntervals: semis,
+                          scaleName: m.name,
+                          instrument: "piano_88",
+                          octaves: 1,
+                          movementPattern: "linear_up_down",
+                          bpm: 84,
+                          atrilMode: true
+                        })
+                      }
+                      className="mt-1 inline-flex items-center gap-1.5 px-3 py-1.5 text-[11px] font-semibold text-white bg-indigo-600 hover:bg-indigo-700 rounded-md cursor-pointer self-start transition-colors"
+                    >
+                      <Sparkles className="w-3 h-3" />
+                      <span>Llevar a Cabina (Modo Atril)</span>
+                    </button>
                   </div>
                 );
               })}
@@ -627,7 +704,66 @@ export function HarmonyAtlasView({
               ))}
             </div>
           </section>
+
+          {/* Bajo cifrado e inversiones */}
+          <section className="bg-surface border border-line rounded-xl p-5 space-y-3">
+            <div>
+              <h2 className="font-display text-xl font-semibold text-ink">
+                Bajo cifrado e inversiones (cifrado clásico y americano)
+              </h2>
+              <p className="text-xs text-muted mt-1">
+                Compará de dónde salen los números del bajo cifrado (3, 4, 5, 6) según la nota que queda en el bajo. Tocá cualquier fila para escucharla.
+              </p>
+            </div>
+            <div className="overflow-x-auto">
+              <table className="w-full text-xs">
+                <thead className="bg-subtle text-muted">
+                  <tr>
+                    <th className="text-left p-2.5">Estado</th>
+                    <th className="text-left p-2.5">En el bajo</th>
+                    <th className="text-left p-2.5">Notas</th>
+                    <th className="text-left p-2.5">Intervalos sobre el bajo</th>
+                    <th className="text-left p-2.5">Cifrado completo</th>
+                    <th className="text-left p-2.5">Abreviado</th>
+                    <th className="text-left p-2.5">Americano</th>
+                    <th className="text-right p-2.5">Audio</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-line">
+                  {FIGURED_BASS_TABLE.map((fb) => (
+                    <tr key={fb.state} className="hover:bg-canvas">
+                      <td className="p-2.5 font-semibold text-ink">{fb.state}</td>
+                      <td className="p-2.5 text-muted">{fb.bass}</td>
+                      <td className="p-2.5 font-mono text-ink">{fb.notes}</td>
+                      <td className="p-2.5 text-muted">{fb.intervals}</td>
+                      <td className="p-2.5 font-mono font-semibold text-accent">{fb.fullCipher}</td>
+                      <td className="p-2.5 font-mono font-semibold text-ink">{fb.shortCipher}</td>
+                      <td className="p-2.5 font-mono text-ink">{fb.american}</td>
+                      <td className="p-2.5 text-right">
+                        <button
+                          type="button"
+                          onClick={() => playChord(fb.midis.map((m) => m + rootPc), 1.3)}
+                          className="px-2.5 py-1 text-xs font-semibold bg-accent text-white rounded cursor-pointer"
+                        >
+                          ▶
+                        </button>
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </section>
         </div>
+      )}
+
+      {/* 2B. ESTÁNDARES & LENTE DE REARMONIZACIÓN (10) */}
+      {subTab === "estandares" && (
+        <StandardsLensPanel
+          rootPc={rootPc}
+          onChangeRootPc={setRootPc}
+          onStartPractice={onStartPractice}
+        />
       )}
 
       {/* 3. PROGRESIONES (48) */}
@@ -863,6 +999,56 @@ export function HarmonyAtlasView({
               ))}
             </div>
           </div>
+
+          {/* Armaduras y relativas menores (12 tonalidades) */}
+          <div className="bg-surface border border-line rounded-xl p-5 space-y-3">
+            <div>
+              <h2 className="font-display text-xl font-semibold text-ink">
+                Armaduras y Relativas Menores (12 tonalidades)
+              </h2>
+              <p className="text-xs text-muted mt-1">
+                Ordenadas por el círculo de quintas. Tocá cualquier tonalidad para activar esa tónica y escuchar su tónica mayor.
+              </p>
+            </div>
+            <div className="overflow-x-auto">
+              <table className="w-full text-xs">
+                <thead className="bg-subtle text-muted">
+                  <tr>
+                    <th className="text-left p-2.5">Mayor</th>
+                    <th className="text-left p-2.5">Relativa menor</th>
+                    <th className="text-left p-2.5">Armadura</th>
+                    <th className="text-left p-2.5">Alteraciones</th>
+                    <th className="text-right p-2.5">Oír I + vi</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-line">
+                  {KEY_SIGNATURES_12.map((k) => (
+                    <tr key={k.major} className="hover:bg-canvas">
+                      <td className="p-2.5 font-semibold text-ink">{k.major}</td>
+                      <td className="p-2.5 text-muted">{k.relativeMinor}</td>
+                      <td className="p-2.5 font-mono text-accent font-semibold">{k.signature}</td>
+                      <td className="p-2.5 font-mono text-ink/90">{k.accidentals}</td>
+                      <td className="p-2.5 text-right">
+                        <button
+                          type="button"
+                          onClick={() => {
+                            setRootPc(k.rootPc);
+                            playTimedSequence([
+                              { midis: [60 + k.rootPc, 64 + k.rootPc, 67 + k.rootPc], offset: 0, duration: 0.7 },
+                              { midis: [57 + k.rootPc, 60 + k.rootPc, 64 + k.rootPc], offset: 0.72, duration: 0.9 }
+                            ]);
+                          }}
+                          className="px-2.5 py-1 text-xs font-semibold bg-accent-soft text-accent hover:bg-accent hover:text-white rounded cursor-pointer transition-colors"
+                        >
+                          ▶
+                        </button>
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
         </div>
       )}
 
@@ -875,7 +1061,8 @@ export function HarmonyAtlasView({
                 ["arm", "Serie armónica (1–16)"],
                 ["justa", "Justa vs Temperada (Hz y cents)"],
                 ["pit", "Pitagórica (quintas puras)"],
-                ["edo24", "Cuartos de tono (24-EDO)"]
+                ["edo24", "Cuartos de tono (24-EDO)"],
+                ["acordes", "Acordes justos & 3ª neutra"]
               ] as const
             ).map(([id, label]) => (
               <button
@@ -1089,6 +1276,107 @@ export function HarmonyAtlasView({
                     </button>
                   );
                 })}
+              </div>
+            </div>
+          )}
+
+          {selectedAfMode === "acordes" && (
+            <div className="space-y-6">
+              <div className="bg-surface border border-line rounded-xl p-5 space-y-4">
+                <div>
+                  <h2 className="font-display text-xl font-semibold text-ink">
+                    Afinación de Acordes por Voz (razones acústicas puras)
+                  </h2>
+                  <p className="text-xs text-muted mt-1">
+                    Ideal acústico en cents respecto al temperamento igual. La 7ª 7:4 (−31,2 c) es el color característico del blues y los cuartetos barbershop.
+                  </p>
+                </div>
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                  {JUST_CHORD_TUNINGS.map((ch) => (
+                    <div key={ch.id} className="bg-canvas border border-line rounded-xl p-4 space-y-2.5">
+                      <div className="flex items-center justify-between gap-2">
+                        <div>
+                          <h3 className="font-semibold text-sm text-ink">{ch.title}</h3>
+                          <p className="font-mono text-[11px] text-accent">Razón {ch.ratio}</p>
+                        </div>
+                        <button
+                          type="button"
+                          onClick={() => playFreqChord(ch.voices.map((v) => rootFreq * v.ratioNum), 1.6)}
+                          className="px-2.5 py-1 text-xs font-semibold bg-accent text-white rounded-md cursor-pointer"
+                        >
+                          ▶ Justo
+                        </button>
+                      </div>
+                      <table className="w-full text-[11px]">
+                        <thead className="text-muted border-b border-line">
+                          <tr>
+                            <th className="text-left py-1">Voz</th>
+                            <th className="text-left py-1">Nota</th>
+                            <th className="text-right py-1">Razón</th>
+                            <th className="text-right py-1">Cents</th>
+                          </tr>
+                        </thead>
+                        <tbody className="divide-y divide-line/60">
+                          {ch.voices.map((v) => (
+                            <tr key={v.voice}>
+                              <td className="py-1 text-ink">{v.voice}</td>
+                              <td className="py-1 text-muted">{v.note}</td>
+                              <td className="py-1 text-right font-mono">{v.ratio}</td>
+                              <td className="py-1 text-right font-mono text-accent">{v.cents}</td>
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              <div className="bg-surface border border-line rounded-xl p-5 space-y-3">
+                <div className="flex flex-wrap items-center justify-between gap-3">
+                  <div>
+                    <h2 className="font-display text-xl font-semibold text-ink">
+                      Progresión Afinada y Terceras Neutras (350 cents)
+                    </h2>
+                    <p className="text-xs text-muted mt-1">
+                      Comparación grado a grado entre corrección justa por voz y terceras neutras equidistantes entre mayor (400 c) y menor (300 c).
+                    </p>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() =>
+                      playFreqChord(
+                        [rootFreq, rootFreq * Math.pow(2, 350 / 1200), rootFreq * (3 / 2)],
+                        1.7
+                      )
+                    }
+                    className="px-3 py-1.5 text-xs font-semibold bg-accent text-white rounded-lg cursor-pointer shrink-0"
+                  >
+                    ▶ Oír tríada con 3ª neutra
+                  </button>
+                </div>
+                <div className="overflow-x-auto">
+                  <table className="w-full text-xs">
+                    <thead className="bg-subtle text-muted">
+                      <tr>
+                        <th className="text-left p-2.5">Grado</th>
+                        <th className="text-left p-2.5">Acorde</th>
+                        <th className="text-left p-2.5">Afinación justa · corrección por voz (cents)</th>
+                        <th className="text-left p-2.5">Con 3ª neutra</th>
+                      </tr>
+                    </thead>
+                    <tbody className="divide-y divide-line">
+                      {DIATONIC_NEUTRAL_THIRD_TABLE.map((row) => (
+                        <tr key={row.degree} className="hover:bg-canvas">
+                          <td className="p-2.5 font-mono font-semibold text-accent">{row.degree}</td>
+                          <td className="p-2.5 font-semibold text-ink">{row.chord}</td>
+                          <td className="p-2.5 font-mono text-muted">{row.justCorrection}</td>
+                          <td className="p-2.5 font-mono font-semibold text-ink">{row.neutralThird}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
               </div>
             </div>
           )}
@@ -1340,6 +1628,118 @@ export function HarmonyAtlasView({
               ))}
             </div>
           </div>
+
+          {/* Transformaciones Neo-Riemannianas (P, R, L) */}
+          <div className="bg-surface border border-line rounded-xl p-5 space-y-4">
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <h2 className="font-display text-xl font-semibold text-ink">
+                  Transformaciones Neo-Riemannianas (P · R · L) — 24 tríadas
+                </h2>
+                <p className="text-xs text-muted mt-1">
+                  Enlazá tríadas moviendo una sola voz por tono o semitono: <strong>P</strong> (paralela), <strong>R</strong> (relativa) y <strong>L</strong> (cambio de sensible). Ciclos hexatónicos: alternando P y L.
+                </p>
+              </div>
+              <div className="flex gap-1.5">
+                <button
+                  type="button"
+                  onClick={() => setNrMode("maj")}
+                  className={`px-3 py-1.5 text-xs font-semibold rounded-lg cursor-pointer ${
+                    nrMode === "maj" ? "bg-accent text-white" : "bg-subtle text-ink"
+                  }`}
+                >
+                  Desde Mayores (12)
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setNrMode("min")}
+                  className={`px-3 py-1.5 text-xs font-semibold rounded-lg cursor-pointer ${
+                    nrMode === "min" ? "bg-accent text-white" : "bg-subtle text-ink"
+                  }`}
+                >
+                  Desde Menores (12)
+                </button>
+              </div>
+            </div>
+            <div className="overflow-x-auto">
+              <table className="w-full text-xs">
+                <thead className="bg-subtle text-muted">
+                  <tr>
+                    <th className="text-left p-2.5">Acorde base</th>
+                    <th className="text-left p-2.5">P · Paralela</th>
+                    <th className="text-left p-2.5">R · Relativa</th>
+                    <th className="text-left p-2.5">L · Cambio de sensible</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-line">
+                  {(nrMode === "maj" ? NEO_RIEMANN_MAJOR : NEO_RIEMANN_MINOR).map((row) => {
+                    const baseMidis =
+                      row.quality === "maj"
+                        ? [60 + row.rootPc, 64 + row.rootPc, 67 + row.rootPc]
+                        : [60 + row.rootPc, 63 + row.rootPc, 67 + row.rootPc];
+                    return (
+                      <tr key={row.chord} className="hover:bg-canvas">
+                        <td className="p-2">
+                          <button
+                            type="button"
+                            onClick={() => playChord(baseMidis, 1.15)}
+                            className="font-semibold text-ink hover:text-accent cursor-pointer"
+                          >
+                            ▶ {row.chord}
+                          </button>
+                        </td>
+                        <td className="p-2">
+                          <button
+                            type="button"
+                            onClick={() =>
+                              playTimedSequence([
+                                { midis: baseMidis, offset: 0, duration: 0.65 },
+                                { midis: row.pMidis, offset: 0.68, duration: 0.9 }
+                              ])
+                            }
+                            className="text-left hover:text-accent cursor-pointer"
+                          >
+                            <span className="font-semibold text-ink">{row.pChord}</span>{" "}
+                            <span className="font-mono text-[11px] text-muted">{row.pNotes}</span>
+                          </button>
+                        </td>
+                        <td className="p-2">
+                          <button
+                            type="button"
+                            onClick={() =>
+                              playTimedSequence([
+                                { midis: baseMidis, offset: 0, duration: 0.65 },
+                                { midis: row.rMidis, offset: 0.68, duration: 0.9 }
+                              ])
+                            }
+                            className="text-left hover:text-accent cursor-pointer"
+                          >
+                            <span className="font-semibold text-ink">{row.rChord}</span>{" "}
+                            <span className="font-mono text-[11px] text-muted">{row.rNotes}</span>
+                          </button>
+                        </td>
+                        <td className="p-2">
+                          <button
+                            type="button"
+                            onClick={() =>
+                              playTimedSequence([
+                                { midis: baseMidis, offset: 0, duration: 0.65 },
+                                { midis: row.lMidis, offset: 0.68, duration: 0.9 }
+                              ])
+                            }
+                            className="text-left hover:text-accent cursor-pointer"
+                          >
+                            <span className="font-semibold text-ink">{row.lChord}</span>{" "}
+                            <span className="font-mono text-[11px] text-muted">{row.lNotes}</span>
+                          </button>
+                        </td>
+                      </tr>
+                    );
+                  })}
+                </tbody>
+              </table>
+            </div>
+          </div>
         </div>
       )}
 
@@ -1460,6 +1860,26 @@ export function HarmonyAtlasView({
                     </div>
                   );
                 })}
+              </div>
+            </div>
+
+            {/* Guía práctica en 12 puntos (referencia rápida) */}
+            <div className="bg-surface border border-line rounded-xl p-6 space-y-4">
+              <div>
+                <h2 className="font-display text-xl font-semibold text-ink">
+                  Guía práctica de escalas, acordes y estudio (12 puntos)
+                </h2>
+                <p className="text-xs text-muted mt-1">
+                  Indicaciones operativas sobre registro, tempo, bordón, ciclos, transposición, digitación y oído extraídas del manual original.
+                </p>
+              </div>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                {VOICINGS_GUIDE_12.map((pt) => (
+                  <div key={pt.title} className="bg-canvas border border-line rounded-lg p-3.5 space-y-1">
+                    <h3 className="text-xs font-semibold text-accent">{pt.title}</h3>
+                    <p className="text-xs text-ink/90 leading-relaxed">{pt.body}</p>
+                  </div>
+                ))}
               </div>
             </div>
           </div>

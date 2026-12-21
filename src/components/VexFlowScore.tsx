@@ -7,30 +7,170 @@ export interface VexScoreEvent {
   label?: string;
 }
 
+export interface WrittenKeyInfo {
+  writtenRootPc: number;
+  keySignature: string;
+  preferFlats: boolean;
+  /** Pitch class (0..11) -> human-readable written note name (e.g. "F♯", "B♭", "C") */
+  noteLabels: string[];
+  /** Pitch class (0..11) -> VexFlow key letter/accidental (e.g. { letter: "f", acc: "#" }) */
+  pcSpelling: Array<{ letter: string; acc: "#" | "b" | "" }>;
+  /** Map of diatonic letter ("c".."b") -> accidental imposed by the written key signature */
+  keyAccByLetter: Record<string, "#" | "b">;
+}
+
 interface VexFlowScoreProps {
   events: VexScoreEvent[];
   clef?: "treble" | "bass";
   timeSignature?: string;
   keySignature?: string;
+  concertRootPc?: number;
+  transposeSemitones?: number;
   activeIndex?: number;
   title?: string;
   subtitle?: string;
   preferFlats?: boolean;
   beamSize?: number;
   height?: number;
+  showClefToggle?: boolean;
+  onClefChange?: (clef: "treble" | "bass") => void;
   onNoteClick?: (index: number, midis: number[]) => void;
 }
 
-const SHARP_NAMES = ["c", "c#", "d", "d#", "e", "f", "f#", "g", "g#", "a", "a#", "b"];
-const FLAT_NAMES = ["c", "db", "d", "eb", "e", "f", "gb", "g", "ab", "a", "bb", "b"];
+const MAJOR_KEY_BY_PC: Record<number, { keySig: string; preferFlats: boolean }> = {
+  0: { keySig: "C", preferFlats: true },
+  1: { keySig: "Db", preferFlats: true },
+  2: { keySig: "D", preferFlats: false },
+  3: { keySig: "Eb", preferFlats: true },
+  4: { keySig: "E", preferFlats: false },
+  5: { keySig: "F", preferFlats: true },
+  6: { keySig: "Gb", preferFlats: true },
+  7: { keySig: "G", preferFlats: false },
+  8: { keySig: "Ab", preferFlats: true },
+  9: { keySig: "A", preferFlats: false },
+  10: { keySig: "Bb", preferFlats: true },
+  11: { keySig: "B", preferFlats: false }
+};
 
-function midiToVexKey(midi: number, preferFlats: boolean): { key: string; accidental: string | null } {
+const KEY_SIG_ACCIDENTALS: Record<string, Record<string, "#" | "b">> = {
+  C: {},
+  G: { f: "#" },
+  D: { f: "#", c: "#" },
+  A: { f: "#", c: "#", g: "#" },
+  E: { f: "#", c: "#", g: "#", d: "#" },
+  B: { f: "#", c: "#", g: "#", d: "#", a: "#" },
+  "F#": { f: "#", c: "#", g: "#", d: "#", a: "#", e: "#" },
+  F: { b: "b" },
+  Bb: { b: "b", e: "b" },
+  Eb: { b: "b", e: "b", a: "b" },
+  Ab: { b: "b", e: "b", a: "b", d: "b" },
+  Db: { b: "b", e: "b", a: "b", d: "b", g: "b" },
+  Gb: { b: "b", e: "b", a: "b", d: "b", g: "b", c: "b" }
+};
+
+const SHARP_SPELLING: Array<{ letter: string; acc: "#" | "" }> = [
+  { letter: "c", acc: "" },
+  { letter: "c", acc: "#" },
+  { letter: "d", acc: "" },
+  { letter: "d", acc: "#" },
+  { letter: "e", acc: "" },
+  { letter: "f", acc: "" },
+  { letter: "f", acc: "#" },
+  { letter: "g", acc: "" },
+  { letter: "g", acc: "#" },
+  { letter: "a", acc: "" },
+  { letter: "a", acc: "#" },
+  { letter: "b", acc: "" }
+];
+
+const FLAT_SPELLING: Array<{ letter: string; acc: "b" | "" }> = [
+  { letter: "c", acc: "" },
+  { letter: "d", acc: "b" },
+  { letter: "d", acc: "" },
+  { letter: "e", acc: "b" },
+  { letter: "e", acc: "" },
+  { letter: "f", acc: "" },
+  { letter: "g", acc: "b" },
+  { letter: "g", acc: "" },
+  { letter: "a", acc: "b" },
+  { letter: "a", acc: "" },
+  { letter: "b", acc: "b" },
+  { letter: "b", acc: "" }
+];
+
+const NATURAL_PC: Record<string, number> = {
+  c: 0,
+  d: 2,
+  e: 4,
+  f: 5,
+  g: 7,
+  a: 9,
+  b: 11
+};
+
+export function getWrittenKeyInfo(concertRootPc: number, transposeSemitones = 0): WrittenKeyInfo {
+  const writtenRootPc = (((concertRootPc + transposeSemitones) % 12) + 12) % 12;
+  const meta = MAJOR_KEY_BY_PC[writtenRootPc] ?? MAJOR_KEY_BY_PC[0];
+  const baseSpelling = meta.preferFlats ? FLAT_SPELLING : SHARP_SPELLING;
+  const keyAccByLetter = KEY_SIG_ACCIDENTALS[meta.keySig] ?? {};
+  const pcSpelling = baseSpelling.map((s) => ({ letter: s.letter, acc: s.acc as "#" | "b" | "" }));
+  const noteLabels = pcSpelling.map(
+    (s) => `${s.letter.toUpperCase()}${s.acc === "#" ? "♯" : s.acc === "b" ? "♭" : ""}`
+  );
+  return {
+    writtenRootPc,
+    keySignature: meta.keySig,
+    preferFlats: meta.preferFlats,
+    noteLabels,
+    pcSpelling,
+    keyAccByLetter
+  };
+}
+
+function resolveKeySignatureAccidentals(keySignature?: string, preferFlats = true): {
+  keyAccByLetter: Record<string, "#" | "b">;
+  useFlats: boolean;
+} {
+  if (!keySignature) {
+    return { keyAccByLetter: {}, useFlats: preferFlats };
+  }
+  const normalized = keySignature.trim();
+  const keyAccByLetter = KEY_SIG_ACCIDENTALS[normalized] ?? {};
+  const hasSharps = Object.values(keyAccByLetter).includes("#");
+  const hasFlats = Object.values(keyAccByLetter).includes("b");
+  const useFlats = hasFlats ? true : hasSharps ? false : preferFlats;
+  return { keyAccByLetter, useFlats };
+}
+
+function midiToVexKeyWithKeySig(
+  midi: number,
+  useFlats: boolean,
+  keyAccByLetter: Record<string, "#" | "b">
+): { key: string; accidental: string | null } {
   const clamped = Math.max(24, Math.min(96, Math.round(midi)));
   const pc = ((clamped % 12) + 12) % 12;
   const octave = Math.floor(clamped / 12) - 1;
-  const name = (preferFlats ? FLAT_NAMES : SHARP_NAMES)[pc];
-  const accidental = name.length > 1 ? name.slice(1) : null;
-  return { key: `${name}/${octave}`, accidental };
+  const spelling = (useFlats ? FLAT_SPELLING : SHARP_SPELLING)[pc];
+  const keyName = `${spelling.letter}${spelling.acc}/${octave}`;
+
+  // Determine accidental modifier strictly relative to the active key signature
+  const sigAcc = keyAccByLetter[spelling.letter];
+  let accidental: string | null = null;
+
+  if (Object.keys(keyAccByLetter).length === 0) {
+    // No key signature: display explicit sharps/flats normally
+    accidental = spelling.acc || null;
+  } else if (spelling.acc === "") {
+    // Natural note: only print natural sign if the key signature alters this letter
+    if (sigAcc && NATURAL_PC[spelling.letter] === pc) {
+      accidental = "n";
+    }
+  } else if (spelling.acc !== sigAcc) {
+    // Chromatic sharp/flat not covered by key signature
+    accidental = spelling.acc;
+  }
+
+  return { key: keyName, accidental };
 }
 
 function durationToBeats(dur: string): number {
@@ -46,12 +186,16 @@ export function VexFlowScore({
   clef = "treble",
   timeSignature,
   keySignature,
+  concertRootPc,
+  transposeSemitones = 0,
   activeIndex = -1,
   title,
   subtitle,
   preferFlats = true,
   beamSize = 0,
   height = 140,
+  showClefToggle = false,
+  onClefChange,
   onNoteClick
 }: VexFlowScoreProps) {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -63,7 +207,17 @@ export function VexFlowScore({
     if (!events || events.length === 0) return;
 
     const noteSpacing = events.length > 10 ? 48 : events.length > 6 ? 62 : 76;
-    const width = Math.max(360, events.length * noteSpacing + 110);
+    const width = Math.max(360, events.length * noteSpacing + 128);
+
+    const derivedKeyInfo =
+      typeof concertRootPc === "number"
+        ? getWrittenKeyInfo(concertRootPc, transposeSemitones)
+        : null;
+    const effectiveKeySignature = keySignature ?? derivedKeyInfo?.keySignature;
+    const { keyAccByLetter, useFlats } = resolveKeySignatureAccidentals(
+      effectiveKeySignature,
+      derivedKeyInfo ? derivedKeyInfo.preferFlats : preferFlats
+    );
 
     try {
       const renderer = new Renderer(el, Renderer.Backends.SVG);
@@ -72,11 +226,12 @@ export function VexFlowScore({
       context.setFillStyle("#1F2421");
       context.setStrokeStyle("#1F2421");
 
-      const stave = new Stave(12, Math.max(12, Math.floor((height - 96) / 2)), width - 24);
+      const staveY = Math.max(12, Math.floor((height - 96) / 2));
+      const stave = new Stave(12, staveY, width - 24);
       stave.addClef(clef);
-      if (keySignature) {
+      if (effectiveKeySignature && effectiveKeySignature !== "C") {
         try {
-          stave.addKeySignature(keySignature);
+          stave.addKeySignature(effectiveKeySignature);
         } catch {
           // ignore invalid key signature
         }
@@ -92,8 +247,11 @@ export function VexFlowScore({
 
       const staveNotes = events.map((ev, idx) => {
         const dur = ev.duration ?? "8";
-        const converted = (ev.midis.length > 0 ? ev.midis : [60]).map((m) =>
-          midiToVexKey(m, preferFlats)
+        const baseMidis = ev.midis.length > 0 ? ev.midis : [60];
+        const displayMidis =
+          transposeSemitones !== 0 ? baseMidis.map((m) => m + transposeSemitones) : baseMidis;
+        const converted = displayMidis.map((m) =>
+          midiToVexKeyWithKeySig(m, useFlats, keyAccByLetter)
         );
         const note = new StaveNote({
           clef,
@@ -142,9 +300,46 @@ export function VexFlowScore({
         beams.push(...auto);
       }
 
-      new Formatter().joinVoices([voice]).format([voice], Math.max(220, width - 110));
+      new Formatter().joinVoices([voice]).format([voice], Math.max(220, width - 132));
       voice.draw(context, stave);
       beams.forEach((b) => b.setContext(context).draw());
+
+      // Draw vertical highlight cursor behind the active notehead
+      const svg = el.querySelector("svg");
+      if (svg && activeIndex >= 0 && staveNotes[activeIndex]) {
+        const activeNote = staveNotes[activeIndex];
+        const centerX = activeNote.getAbsoluteX() + 5;
+        const rectW = 24;
+        const rectX = centerX - rectW / 2;
+        const topY = Math.max(4, stave.getYForLine(0) - 18);
+        const bottomY = Math.min(height - 24, stave.getYForLine(4) + 22);
+        const svgNS = "http://www.w3.org/2000/svg";
+
+        const cursorGroup = document.createElementNS(svgNS, "g");
+        cursorGroup.setAttribute("class", "vf-active-cursor");
+
+        const rect = document.createElementNS(svgNS, "rect");
+        rect.setAttribute("x", String(rectX));
+        rect.setAttribute("y", String(topY));
+        rect.setAttribute("width", String(rectW));
+        rect.setAttribute("height", String(Math.max(36, bottomY - topY)));
+        rect.setAttribute("rx", "6");
+        rect.setAttribute("fill", "rgba(30, 58, 138, 0.12)");
+        rect.setAttribute("stroke", "rgba(30, 58, 138, 0.38)");
+        rect.setAttribute("stroke-width", "1.2");
+        cursorGroup.appendChild(rect);
+
+        const cap = document.createElementNS(svgNS, "rect");
+        cap.setAttribute("x", String(rectX + 4));
+        cap.setAttribute("y", String(topY - 2));
+        cap.setAttribute("width", String(rectW - 8));
+        cap.setAttribute("height", "3.5");
+        cap.setAttribute("rx", "2");
+        cap.setAttribute("fill", "#1E3A8A");
+        cursorGroup.appendChild(cap);
+
+        svg.insertBefore(cursorGroup, svg.firstChild);
+      }
 
       // Draw optional compact labels below each notehead
       context.save();
@@ -158,30 +353,67 @@ export function VexFlowScore({
       });
       context.restore();
 
-      // Attach click handlers cleanly to rendered note groups
-      if (onNoteClick) {
-        const svg = el.querySelector("svg");
-        if (svg) {
-          const noteEls = svg.querySelectorAll(".vf-stavenote");
-          noteEls.forEach((node, idx) => {
-            if (!events[idx]) return;
-            const g = node as SVGGElement;
-            g.style.cursor = "pointer";
-            g.addEventListener("click", () => onNoteClick(idx, events[idx].midis));
-          });
-        }
+      // Attach click handlers cleanly returning ORIGINAL CONCERT PITCH events[idx].midis
+      if (onNoteClick && svg) {
+        const noteEls = svg.querySelectorAll(".vf-stavenote");
+        noteEls.forEach((node, idx) => {
+          if (!events[idx]) return;
+          const g = node as SVGGElement;
+          g.style.cursor = "pointer";
+          g.addEventListener("click", () => onNoteClick(idx, events[idx].midis));
+        });
       }
     } catch {
       // Fail gracefully without breaking surrounding layout
     }
-  }, [events, clef, timeSignature, keySignature, activeIndex, preferFlats, beamSize, height, onNoteClick]);
+  }, [
+    events,
+    clef,
+    timeSignature,
+    keySignature,
+    concertRootPc,
+    transposeSemitones,
+    activeIndex,
+    preferFlats,
+    beamSize,
+    height,
+    onNoteClick
+  ]);
+
+  const hasHeader = Boolean(title || subtitle || showClefToggle || onClefChange);
 
   return (
     <div className="bg-surface border border-line rounded-xl p-3 overflow-x-auto">
-      {(title || subtitle) && (
-        <div className="flex flex-wrap items-baseline justify-between gap-2 px-1 pb-1.5">
-          {title && <p className="text-xs font-semibold text-ink">{title}</p>}
-          {subtitle && <p className="text-[11px] text-muted">{subtitle}</p>}
+      {hasHeader && (
+        <div className="flex flex-wrap items-center justify-between gap-2 px-1 pb-2">
+          <div className="min-w-0">
+            {title && <p className="text-xs font-semibold text-ink">{title}</p>}
+            {subtitle && <p className="text-[11px] text-muted">{subtitle}</p>}
+          </div>
+          {(showClefToggle || onClefChange) && (
+            <div
+              className="flex items-center gap-1 p-0.5 bg-subtle rounded-md shrink-0"
+              role="group"
+              aria-label="Clave del pentagrama"
+            >
+              {(["treble", "bass"] as const).map((c) => {
+                const active = clef === c;
+                return (
+                  <button
+                    key={c}
+                    type="button"
+                    aria-pressed={active}
+                    onClick={() => onClefChange?.(c)}
+                    className={`px-2 py-1 text-[11px] font-semibold rounded transition-colors cursor-pointer whitespace-nowrap ${
+                      active ? "bg-surface text-accent shadow-xs" : "text-muted hover:text-ink"
+                    }`}
+                  >
+                    {c === "treble" ? "𝄞 Sol" : "𝄢 Fa"}
+                  </button>
+                );
+              })}
+            </div>
+          )}
         </div>
       )}
       <div ref={containerRef} className="min-w-fit flex items-center" />

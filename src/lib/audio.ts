@@ -79,11 +79,12 @@ export function playPianoNote(
   midi: number,
   duration = 1.15,
   startOffset = 0,
-  gainPeak = 0.22
+  gainPeak = 0.22,
+  scheduledTime?: number
 ): void {
   const ctx = getContext();
   if (!ctx) return;
-  const now = ctx.currentTime + Math.max(0, startOffset);
+  const now = scheduledTime !== undefined ? scheduledTime : ctx.currentTime + Math.max(0, startOffset);
   const freq = midiToFreq(midi);
 
   const master = ctx.createGain();
@@ -120,10 +121,10 @@ export function playPianoNote(
   osc2.stop(now + duration + 0.04);
 }
 
-export function playMetronomeClick(accent = false, gainLevel = 0.25): void {
+export function playMetronomeClick(accent = false, gainLevel = 0.25, scheduledTime?: number): void {
   const ctx = getContext();
   if (!ctx) return;
-  const now = ctx.currentTime;
+  const now = scheduledTime !== undefined ? scheduledTime : ctx.currentTime;
 
   const osc = ctx.createOscillator();
   const gain = ctx.createGain();
@@ -139,6 +140,281 @@ export function playMetronomeClick(accent = false, gainLevel = 0.25): void {
   gain.connect(ctx.destination);
   osc.start(now);
   osc.stop(now + 0.08);
+}
+
+export function playRideCymbal(scheduledTime?: number, accent = false, gainLevel = 0.12): void {
+  const ctx = getContext();
+  if (!ctx) return;
+  const now = scheduledTime !== undefined ? scheduledTime : ctx.currentTime;
+  const dur = accent ? 0.32 : 0.15;
+
+  // 1. High-pass and band-pass noise wash for jazz stick response
+  const bufferSize = Math.max(1, Math.floor(ctx.sampleRate * Math.min(0.35, dur)));
+  const buffer = ctx.createBuffer(1, bufferSize, ctx.sampleRate);
+  const data = buffer.getChannelData(0);
+  for (let i = 0; i < bufferSize; i++) {
+    data[i] = Math.random() * 2 - 1;
+  }
+
+  const noise = ctx.createBufferSource();
+  noise.buffer = buffer;
+
+  const hpFilter = ctx.createBiquadFilter();
+  hpFilter.type = "highpass";
+  hpFilter.frequency.setValueAtTime(accent ? 5600 : 7000, now);
+
+  const bpFilter = ctx.createBiquadFilter();
+  bpFilter.type = "bandpass";
+  bpFilter.frequency.setValueAtTime(accent ? 8400 : 9600, now);
+  bpFilter.Q.setValueAtTime(1.4, now);
+
+  const noiseGain = ctx.createGain();
+  noiseGain.gain.setValueAtTime(0.0001, now);
+  noiseGain.gain.linearRampToValueAtTime(accent ? gainLevel : gainLevel * 0.72, now + 0.002);
+  noiseGain.gain.exponentialRampToValueAtTime(0.0001, now + dur);
+
+  noise.connect(hpFilter);
+  hpFilter.connect(bpFilter);
+  bpFilter.connect(noiseGain);
+  noiseGain.connect(ctx.destination);
+
+  // 2. Metallic bronze ping resonance (characteristic of jazz ride bell / sweet spot)
+  const oscPing = ctx.createOscillator();
+  oscPing.type = "sine";
+  oscPing.frequency.setValueAtTime(accent ? 3150 : 3750, now);
+  const pingGain = ctx.createGain();
+  pingGain.gain.setValueAtTime(0.0001, now);
+  pingGain.gain.linearRampToValueAtTime(gainLevel * 0.42, now + 0.001);
+  pingGain.gain.exponentialRampToValueAtTime(0.0001, now + 0.04);
+
+  oscPing.connect(pingGain);
+  pingGain.connect(ctx.destination);
+
+  noise.start(now);
+  noise.stop(now + dur + 0.02);
+  oscPing.start(now);
+  oscPing.stop(now + 0.05);
+}
+
+export type PercVoice = "kick" | "rim" | "clave" | "cowbell";
+
+export function getAudioCurrentTime(): number | null {
+  const ctx = audioCtx;
+  if (!ctx) return null;
+  return ctx.currentTime;
+}
+
+export function playPercKick(accent = false, gainLevel = 0.34, scheduledTime?: number): void {
+  const ctx = getContext();
+  if (!ctx) return;
+  const now = scheduledTime !== undefined ? scheduledTime : ctx.currentTime;
+  const peak = accent ? gainLevel : gainLevel * 0.72;
+
+  const osc = ctx.createOscillator();
+  const gain = ctx.createGain();
+  osc.type = "sine";
+  osc.frequency.setValueAtTime(accent ? 155 : 132, now);
+  osc.frequency.exponentialRampToValueAtTime(46, now + 0.11);
+
+  gain.gain.setValueAtTime(0.0001, now);
+  gain.gain.linearRampToValueAtTime(peak, now + 0.004);
+  gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.22);
+
+  osc.connect(gain);
+  gain.connect(ctx.destination);
+  osc.start(now);
+  osc.stop(now + 0.24);
+}
+
+export function playPercRim(accent = false, gainLevel = 0.22, scheduledTime?: number): void {
+  const ctx = getContext();
+  if (!ctx) return;
+  const now = scheduledTime !== undefined ? scheduledTime : ctx.currentTime;
+  const peak = accent ? gainLevel : gainLevel * 0.68;
+
+  // Crisp wood body knock
+  const osc = ctx.createOscillator();
+  const oscGain = ctx.createGain();
+  osc.type = "triangle";
+  osc.frequency.setValueAtTime(accent ? 480 : 420, now);
+  osc.frequency.exponentialRampToValueAtTime(210, now + 0.025);
+  oscGain.gain.setValueAtTime(0.0001, now);
+  oscGain.gain.linearRampToValueAtTime(peak, now + 0.0015);
+  oscGain.gain.exponentialRampToValueAtTime(0.0001, now + 0.04);
+  osc.connect(oscGain);
+  oscGain.connect(ctx.destination);
+  osc.start(now);
+  osc.stop(now + 0.048);
+
+  // Short filtered click transient
+  const osc2 = ctx.createOscillator();
+  const g2 = ctx.createGain();
+  osc2.type = "square";
+  osc2.frequency.setValueAtTime(accent ? 1720 : 1480, now);
+  g2.gain.setValueAtTime(0.0001, now);
+  g2.gain.linearRampToValueAtTime(peak * 0.24, now + 0.001);
+  g2.gain.exponentialRampToValueAtTime(0.0001, now + 0.016);
+  const bp = ctx.createBiquadFilter();
+  bp.type = "bandpass";
+  bp.frequency.setValueAtTime(2100, now);
+  bp.Q.setValueAtTime(2.8, now);
+  osc2.connect(bp);
+  bp.connect(g2);
+  g2.connect(ctx.destination);
+  osc2.start(now);
+  osc2.stop(now + 0.022);
+}
+
+export function playPercClave(accent = false, gainLevel = 0.24, scheduledTime?: number): void {
+  const ctx = getContext();
+  if (!ctx) return;
+  const now = scheduledTime !== undefined ? scheduledTime : ctx.currentTime;
+  const peak = accent ? gainLevel : gainLevel * 0.72;
+
+  const osc1 = ctx.createOscillator();
+  const osc2 = ctx.createOscillator();
+  const gain = ctx.createGain();
+
+  osc1.type = "sine";
+  osc2.type = "sine";
+  osc1.frequency.setValueAtTime(accent ? 2680 : 2480, now);
+  osc2.frequency.setValueAtTime(accent ? 3020 : 2840, now);
+
+  gain.gain.setValueAtTime(0.0001, now);
+  gain.gain.linearRampToValueAtTime(peak, now + 0.002);
+  gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.055);
+
+  const g2 = ctx.createGain();
+  g2.gain.setValueAtTime(0.35, now);
+
+  osc1.connect(gain);
+  osc2.connect(g2);
+  g2.connect(gain);
+  gain.connect(ctx.destination);
+  osc1.start(now);
+  osc2.start(now);
+  osc1.stop(now + 0.068);
+  osc2.stop(now + 0.068);
+}
+
+export function playPercCowbell(accent = false, gainLevel = 0.16, scheduledTime?: number): void {
+  const ctx = getContext();
+  if (!ctx) return;
+  const now = scheduledTime !== undefined ? scheduledTime : ctx.currentTime;
+  const peak = accent ? gainLevel : gainLevel * 0.68;
+
+  const osc1 = ctx.createOscillator();
+  const osc2 = ctx.createOscillator();
+  osc1.type = "square";
+  osc2.type = "square";
+  osc1.frequency.setValueAtTime(accent ? 560 : 540, now);
+  osc2.frequency.setValueAtTime(accent ? 845 : 805, now);
+
+  const bp = ctx.createBiquadFilter();
+  bp.type = "bandpass";
+  bp.frequency.setValueAtTime(accent ? 1200 : 1050, now);
+  bp.Q.setValueAtTime(2.6, now);
+
+  const gain = ctx.createGain();
+  gain.gain.setValueAtTime(0.0001, now);
+  gain.gain.linearRampToValueAtTime(peak, now + 0.002);
+  gain.gain.exponentialRampToValueAtTime(0.0001, now + (accent ? 0.16 : 0.11));
+
+  osc1.connect(bp);
+  osc2.connect(bp);
+  bp.connect(gain);
+  gain.connect(ctx.destination);
+
+  osc1.start(now);
+  osc2.start(now);
+  osc1.stop(now + 0.18);
+  osc2.stop(now + 0.18);
+}
+
+export function playPercVoice(
+  voice: PercVoice,
+  accent = false,
+  gainLevel?: number,
+  scheduledTime?: number
+): void {
+  if (voice === "kick") playPercKick(accent, gainLevel ?? 0.34, scheduledTime);
+  else if (voice === "rim") playPercRim(accent, gainLevel ?? 0.22, scheduledTime);
+  else if (voice === "clave") playPercClave(accent, gainLevel ?? 0.24, scheduledTime);
+  else playPercCowbell(accent, gainLevel ?? 0.16, scheduledTime);
+}
+
+export function playAcousticBassNote(
+  midi: number,
+  duration = 0.52,
+  gainLevel = 0.32,
+  scheduledTime?: number
+): void {
+  const ctx = getContext();
+  if (!ctx) return;
+  const now = scheduledTime !== undefined ? scheduledTime : ctx.currentTime;
+  const freq = midiToFreq(Math.max(28, Math.min(64, midi)));
+
+  const filter = ctx.createBiquadFilter();
+  filter.type = "lowpass";
+  filter.frequency.setValueAtTime(Math.min(1200, freq * 6.5), now);
+  filter.frequency.exponentialRampToValueAtTime(Math.max(180, freq * 1.9), now + duration * 0.85);
+
+  const gain = ctx.createGain();
+  gain.gain.setValueAtTime(0.0001, now);
+  gain.gain.linearRampToValueAtTime(gainLevel, now + 0.012);
+  gain.gain.exponentialRampToValueAtTime(Math.max(0.0002, gainLevel * 0.48), now + 0.12);
+  gain.gain.exponentialRampToValueAtTime(0.0001, now + Math.max(0.24, duration));
+
+  // Warm upright body (sawtooth + fundamental sine sub)
+  const osc1 = ctx.createOscillator();
+  osc1.type = "sawtooth";
+  osc1.frequency.setValueAtTime(freq, now);
+
+  const osc2 = ctx.createOscillator();
+  osc2.type = "sine";
+  osc2.frequency.setValueAtTime(freq, now);
+  const subGain = ctx.createGain();
+  subGain.gain.setValueAtTime(0.55, now);
+
+  osc1.connect(filter);
+  osc2.connect(subGain);
+  subGain.connect(filter);
+  filter.connect(gain);
+  gain.connect(ctx.destination);
+
+  osc1.start(now);
+  osc2.start(now);
+  osc1.stop(now + duration + 0.04);
+  osc2.stop(now + duration + 0.04);
+}
+
+export function playHiHatChick(gainLevel = 0.085, scheduledTime?: number): void {
+  const ctx = getContext();
+  if (!ctx) return;
+  const now = scheduledTime !== undefined ? scheduledTime : ctx.currentTime;
+  const dur = 0.065;
+  const bufferSize = Math.max(1, Math.floor(ctx.sampleRate * dur));
+  const buffer = ctx.createBuffer(1, bufferSize, ctx.sampleRate);
+  const data = buffer.getChannelData(0);
+  for (let i = 0; i < bufferSize; i++) data[i] = Math.random() * 2 - 1;
+
+  const noise = ctx.createBufferSource();
+  noise.buffer = buffer;
+
+  const hp = ctx.createBiquadFilter();
+  hp.type = "highpass";
+  hp.frequency.setValueAtTime(7200, now);
+
+  const g = ctx.createGain();
+  g.gain.setValueAtTime(0.0001, now);
+  g.gain.linearRampToValueAtTime(gainLevel, now + 0.002);
+  g.gain.exponentialRampToValueAtTime(0.0001, now + dur);
+
+  noise.connect(hp);
+  hp.connect(g);
+  g.connect(ctx.destination);
+  noise.start(now);
+  noise.stop(now + dur + 0.01);
 }
 
 export function startDrone(rootPc: number, includeFifth = true, volume = 0.14): void {
@@ -220,10 +496,16 @@ export function playTimedSequence(
 
 export type GrooveStyle = "pad" | "swing" | "tango" | "bossa";
 
-export function playBassNote(midi: number, duration = 0.45, startOffset = 0, gainPeak = 0.24): void {
+export function playBassNote(
+  midi: number,
+  duration = 0.45,
+  startOffset = 0,
+  gainPeak = 0.24,
+  scheduledTime?: number
+): void {
   const ctx = getContext();
   if (!ctx) return;
-  const now = ctx.currentTime + Math.max(0, startOffset);
+  const now = scheduledTime !== undefined ? scheduledTime : ctx.currentTime + Math.max(0, startOffset);
   const freq = midiToFreq(midi);
 
   const master = ctx.createGain();
@@ -557,3 +839,184 @@ export const EAR_CADENCES: Array<{ id: string; label: string; steps: number[][];
   { id: "IV-iv-I", label: "IV–iv–I (Interc. modal)", steps: [[5, 9, 12], [5, 8, 12], [0, 4, 7]], basic: false },
   { id: "bVI-bVII-I", label: "♭VI–♭VII–I", steps: [[8, 12, 15], [10, 14, 17], [0, 4, 7]], basic: false }
 ];
+
+// ---------------------------------------------------------------------------
+// Precision Lookahead Scheduler with Adjustable Swing and Ride Cymbal
+// ---------------------------------------------------------------------------
+
+export type MetroSoundType = "click" | "ride" | "both" | "silent";
+
+export interface PrecisionSchedulerStepEvent {
+  stepIndex: number;
+  audioTime: number;
+  beatInBar: number;
+  isOffBeat: boolean;
+  bpm: number;
+}
+
+export interface PrecisionSchedulerConfig {
+  bpm: number;
+  swingFactor: number; // 0.50 = straight 8ths, 0.67 = triplet swing
+  metroSound: MetroSoundType;
+  bpmLadder: boolean; // if true: +5 BPM every 2 complete loops
+  subdivisionsPerBeat?: 1 | 2; // 1 = quarter notes, 2 = eighth notes
+  beatsPerBar?: number;
+  onStep: (e: PrecisionSchedulerStepEvent) => void;
+  onLoopComplete?: (completedLoops: number, currentBpm: number) => void;
+  onBpmChange?: (newBpm: number) => void;
+}
+
+export class AudioPrecisionScheduler {
+  private config: PrecisionSchedulerConfig;
+  private isRunning = false;
+  private nextNoteTime = 0;
+  private currentStep = 0;
+  private totalSteps = 0;
+  private completedLoops = 0;
+  private timerId: number | null = null;
+  private lookaheadMs = 25.0;
+  private scheduleAheadSec = 0.12;
+
+  constructor(config: PrecisionSchedulerConfig) {
+    this.config = {
+      subdivisionsPerBeat: 2,
+      beatsPerBar: 4,
+      ...config
+    };
+  }
+
+  public getBpm(): number {
+    return this.config.bpm;
+  }
+
+  public setBpm(newBpm: number): void {
+    this.config.bpm = Math.min(260, Math.max(30, Math.round(newBpm)));
+  }
+
+  public setSwingFactor(factor: number): void {
+    this.config.swingFactor = Math.min(0.75, Math.max(0.50, factor));
+  }
+
+  public setMetroSound(sound: MetroSoundType): void {
+    this.config.metroSound = sound;
+  }
+
+  public setBpmLadder(enabled: boolean): void {
+    this.config.bpmLadder = enabled;
+  }
+
+  public updateConfig(partial: Partial<PrecisionSchedulerConfig>): void {
+    this.config = { ...this.config, ...partial };
+  }
+
+  public start(totalSteps: number, startStepIndex = 0): void {
+    if (this.isRunning) return;
+    const ctx = getContext();
+    if (!ctx) return;
+    if (ctx.state === "suspended") {
+      void ctx.resume();
+    }
+    this.totalSteps = Math.max(1, totalSteps);
+    this.currentStep = startStepIndex % this.totalSteps;
+    this.completedLoops = 0;
+    this.isRunning = true;
+    this.nextNoteTime = ctx.currentTime + 0.04;
+    this.runLoop();
+  }
+
+  public stop(): void {
+    this.isRunning = false;
+    if (this.timerId !== null) {
+      window.clearTimeout(this.timerId);
+      this.timerId = null;
+    }
+  }
+
+  public isActive(): boolean {
+    return this.isRunning;
+  }
+
+  public getCurrentStep(): number {
+    return this.currentStep;
+  }
+
+  private runLoop = (): void => {
+    const ctx = getContext();
+    if (!ctx || !this.isRunning) return;
+
+    while (this.nextNoteTime < ctx.currentTime + this.scheduleAheadSec) {
+      this.scheduleCurrentStep(this.nextNoteTime);
+      this.advanceStep();
+    }
+
+    if (this.isRunning) {
+      this.timerId = window.setTimeout(this.runLoop, this.lookaheadMs);
+    }
+  };
+
+  private scheduleCurrentStep(time: number): void {
+    const subdivisions = this.config.subdivisionsPerBeat ?? 2;
+    const beatsPerBar = this.config.beatsPerBar ?? 4;
+    const isOffBeat = subdivisions === 2 && this.currentStep % 2 === 1;
+    const beatIndex = subdivisions === 2 ? Math.floor(this.currentStep / 2) : this.currentStep;
+    const beatInBar = beatIndex % beatsPerBar;
+
+    // Metronome / Jazz Ride Cymbal
+    const metro = this.config.metroSound;
+    if (metro !== "silent") {
+      if (metro === "click" || metro === "both") {
+        if (!isOffBeat) {
+          playMetronomeClick(beatInBar === 0, beatInBar === 0 ? 0.22 : 0.13, time);
+        }
+      }
+      if (metro === "ride" || metro === "both") {
+        // Authentic jazz ride pattern:
+        // Beats 2 and 4 have accent / wash
+        // Beats 1 and 3 have clean stick taps
+        // The swung off-beat skip note ("ding... ding-a-ding") occurs on the off-beat of 2 and 4
+        if (!isOffBeat) {
+          const isAccent = beatInBar === 1 || beatInBar === 3;
+          playRideCymbal(time, isAccent, isAccent ? 0.14 : 0.09);
+        } else if (beatInBar === 1 || beatInBar === 3) {
+          // Swung skip note on 2-and / 4-and
+          playRideCymbal(time, false, 0.07);
+        }
+      }
+    }
+
+    this.config.onStep({
+      stepIndex: this.currentStep,
+      audioTime: time,
+      beatInBar,
+      isOffBeat,
+      bpm: this.config.bpm
+    });
+  }
+
+  private advanceStep(): void {
+    const subdivisions = this.config.subdivisionsPerBeat ?? 2;
+    const secPerBeat = 60.0 / this.config.bpm;
+
+    if (subdivisions === 2) {
+      const isEven = this.currentStep % 2 === 0;
+      const stepDuration = isEven
+        ? secPerBeat * this.config.swingFactor
+        : secPerBeat * (1.0 - this.config.swingFactor);
+      this.nextNoteTime += stepDuration;
+    } else {
+      this.nextNoteTime += secPerBeat;
+    }
+
+    this.currentStep++;
+    if (this.currentStep >= this.totalSteps) {
+      this.currentStep = 0;
+      this.completedLoops++;
+      if (this.config.bpmLadder && this.completedLoops % 2 === 0) {
+        this.config.bpm = Math.min(240, this.config.bpm + 5);
+        this.config.onBpmChange?.(this.config.bpm);
+      }
+      this.config.onLoopComplete?.(this.completedLoops, this.config.bpm);
+    }
+  }
+}
+

@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { Play, Plus, Repeat, Square, Trash2, TrendingUp } from "lucide-react";
+import { Play, Plus, Repeat, Sparkles, Square, Trash2, TrendingUp } from "lucide-react";
 import {
   NOTE_NAMES,
   NOTE_NAMES_ES,
@@ -8,7 +8,39 @@ import {
   playPianoNote
 } from "../lib/audio";
 import type { CustomCell } from "../lib/storage";
-import { VexFlowScore } from "./VexFlowScore";
+import { getWrittenKeyInfo } from "./VexFlowScore";
+import { AdaptiveInstrumentScore } from "./AdaptiveInstrumentScore";
+import { usePractice } from "../context/PracticeContext";
+import {
+  GLOBAL_TRANSPOSITION_OPTIONS,
+  useInstrument,
+  type ScoreClef
+} from "../context/InstrumentContext";
+
+export type MelodicTransposition = "C" | "Bb" | "Eb" | "F";
+export type MelodicApproach =
+  | "arpeggios"
+  | "permutations"
+  | "guide_tones"
+  | "bergonzi"
+  | "barry_harris"
+  | "lefkowitz";
+
+export const TRANSPOSITION_OPTIONS: Array<{
+  id: MelodicTransposition;
+  label: string;
+  instruments: string;
+  semitonesUp: number;
+}> = [
+  { id: "C", label: "Do (Concert)", instruments: "Flauta, Violín, Cello, Voz, Piano", semitonesUp: 0 },
+  { id: "Bb", label: "Si♭", instruments: "Trompeta, Saxo Tenor, Clarinete", semitonesUp: 2 },
+  { id: "Eb", label: "Mi♭", instruments: "Saxo Alto, Saxo Barítono", semitonesUp: 9 },
+  { id: "F", label: "Fa", instruments: "Corno Francés / Corno Inglés", semitonesUp: 7 }
+];
+
+const VALVE_HINTS: Record<number, string> = {
+  0: "0", 1: "1-2-3", 2: "1-3", 3: "2-3", 4: "1-2", 5: "1", 6: "2", 7: "0", 8: "2-3", 9: "1-2", 10: "1", 11: "2"
+};
 
 export interface MelodicCellPreset {
   id: string;
@@ -68,6 +100,30 @@ export const MELODIC_CELL_PRESETS: MelodicCellPreset[] = [
     formula: "1–6 · 2–7 · 3–8 · 4–9 · 5–10 · 6–11",
     semitones: [0, 9, 2, 11, 4, 12, 5, 14, 7, 16, 9, 17],
     desc: "Saltos abiertos en sextas diatónicas para soltar mano derecha y ampliar el oído."
+  },
+  {
+    id: "mel_arp_maj7",
+    label: "Arpegio desplegado Maj7–9 (1-3-5-7-9)",
+    source: "Armonía lineal · Vientos / Cuerdas",
+    formula: "1 · 3 · 5 · 7 · 9 · 7 · 5 · 3",
+    semitones: [0, 4, 7, 11, 14, 11, 7, 4],
+    desc: "Despliega la tétrada con novena en instrumento monofónico cuidando homogeneidad tímbrica y afinación."
+  },
+  {
+    id: "mel_guide_251",
+    label: "Conducción de notas guía 3ª → 7ª (II–V–I)",
+    source: "Armonía lineal · Enlace horizontal",
+    formula: "♭3(ii) → 7(V) → 3(V) → 7(I) → 3(I)",
+    semitones: [5, 12, 11, 5, 11, 4, 2, 0],
+    desc: "Enlace horizontal puro entre 3ª y 7ª sobre II–V–I para delinear la armonía sin acompañamiento."
+  },
+  {
+    id: "lef_chord_scale",
+    label: "Lefkowitz-Brown: Escala-acorde + válvulas",
+    source: "Lefkowitz-Brown · Vientos / Metales",
+    formula: "1 · 2 · 3 · ♯4 · 5 · 6 · 7 · 8",
+    semitones: [0, 2, 4, 6, 7, 9, 11, 12],
+    desc: "Escala lidia sobre Maj7 mostrando digitación de válvulas transpuesta y flujo continuo de aire."
   },
   {
     id: "bh_6dim_cell",
@@ -155,6 +211,9 @@ interface MelodicCellPlayerProps {
   customCells: CustomCell[];
   onAddCustomCell: (cell: CustomCell) => void;
   onDeleteCustomCell: (id: string) => void;
+  transposition?: MelodicTransposition;
+  onChangeTransposition?: (t: MelodicTransposition) => void;
+  melodicApproach?: MelodicApproach;
 }
 
 const DEGREE_LABELS = ["1", "♭2", "2", "♭3", "3", "4", "♭5", "5", "♭6", "6", "♭7", "7"];
@@ -196,8 +255,20 @@ export function MelodicCellPlayer({
   onActiveMidiChange,
   customCells,
   onAddCustomCell,
-  onDeleteCustomCell
+  onDeleteCustomCell,
+  transposition: transpositionProp,
+  onChangeTransposition,
+  melodicApproach: melodicApproachProp
 }: MelodicCellPlayerProps) {
+  const { launchPractice } = usePractice();
+  const {
+    transpositionMeta,
+    setTranspositionPreset,
+    clef,
+    setClef,
+    instrumentProfile
+  } = useInstrument();
+
   const allPresets = useMemo<MelodicCellPreset[]>(() => {
     const customs: MelodicCellPreset[] = customCells.map((c) => ({
       ...c,
@@ -216,6 +287,29 @@ export function MelodicCellPlayer({
   const [progModeId, setProgModeId] = useState<string>("none");
   const [chordStepIdx, setChordStepIdx] = useState<number>(0);
   const [showFingers, setShowFingers] = useState(true);
+  const [approach, setApproach] = useState<MelodicApproach>(melodicApproachProp ?? "bergonzi");
+
+  useEffect(() => {
+    if (melodicApproachProp) setApproach(melodicApproachProp);
+  }, [melodicApproachProp]);
+
+  const activeTranspMeta = useMemo(() => {
+    if (!transpositionProp || transpositionProp === transpositionMeta.key) {
+      return transpositionMeta;
+    }
+    return (
+      GLOBAL_TRANSPOSITION_OPTIONS.find((o) => o.key === transpositionProp) ??
+      transpositionMeta
+    );
+  }, [transpositionProp, transpositionMeta]);
+
+  const handleSelectTranspositionPreset = (presetId: (typeof GLOBAL_TRANSPOSITION_OPTIONS)[number]["id"]) => {
+    const nextMeta =
+      GLOBAL_TRANSPOSITION_OPTIONS.find((o) => o.id === presetId) ??
+      GLOBAL_TRANSPOSITION_OPTIONS[0];
+    setTranspositionPreset(nextMeta.id);
+    onChangeTransposition?.(nextMeta.key);
+  };
 
   // Auto-BPM speed ramp
   const [rampEnabled, setRampEnabled] = useState(false);
@@ -250,6 +344,18 @@ export function MelodicCellPlayer({
     const base = 60 + effectiveRootPc;
     return transformedSemitones.map((s) => base + s);
   }, [transformedSemitones, effectiveRootPc]);
+
+  const clefDisplayShift = clef === "bass" ? -12 : 0;
+
+  const writtenKeyInfo = useMemo(
+    () => getWrittenKeyInfo(effectiveRootPc, activeTranspMeta.semitonesUp),
+    [effectiveRootPc, activeTranspMeta.semitonesUp]
+  );
+
+  const writtenMidis = useMemo(
+    () => midis.map((m) => m + activeTranspMeta.semitonesUp + clefDisplayShift),
+    [midis, activeTranspMeta.semitonesUp, clefDisplayShift]
+  );
 
   useEffect(() => {
     setChordStepIdx(0);
@@ -395,22 +501,106 @@ export function MelodicCellPlayer({
   const beamGroupSize = preset.id.includes("3rds") || preset.id.includes("6ths") ? 2 : 4;
   const vexEvents = useMemo(
     () =>
-      midis.map((midi, i) => {
-        const relSemi = ((midi - (60 + effectiveRootPc)) % 12 + 12) % 12;
-        const noteLbl = NOTE_NAMES[((midi % 12) + 12) % 12];
+      midis.map((concertMidi, i) => {
+        const wMidi = writtenMidis[i] ?? concertMidi;
+        const relSemi = ((concertMidi - (60 + effectiveRootPc)) % 12 + 12) % 12;
+        const writtenPc = ((wMidi % 12) + 12) % 12;
+        const displayPc = instrumentProfile === "melodic" ? writtenPc : ((concertMidi % 12) + 12) % 12;
+        const noteLbl =
+          instrumentProfile === "melodic"
+            ? writtenKeyInfo.noteLabels[writtenPc] ?? NOTE_NAMES[writtenPc]
+            : NOTE_NAMES[displayPc];
         const degLabel = DEGREE_LABELS[relSemi];
         const fingerHint = FINGER_HINTS_PIANO[i % FINGER_HINTS_PIANO.length];
+        const valveHint = VALVE_HINTS[displayPc];
+        const suffix =
+          approach === "lefkowitz" || preset.id === "lef_chord_scale"
+            ? `${degLabel}·v(${valveHint})`
+            : `${degLabel}·d${fingerHint}`;
         return {
-          midis: [midi],
+          midis: [concertMidi],
           duration: "8" as const,
-          label: showFingers ? `${noteLbl} (${degLabel}·d${fingerHint})` : noteLbl
+          label: showFingers ? `${noteLbl} (${suffix})` : noteLbl
         };
       }),
-    [midis, effectiveRootPc, showFingers]
+    [writtenMidis, midis, effectiveRootPc, writtenKeyInfo, showFingers, approach, preset.id, instrumentProfile]
   );
 
+  const APPROACH_BTNS: Array<{ id: MelodicApproach; label: string; defaultCell: string }> = [
+    { id: "bergonzi", label: "Bergonzi", defaultCell: "b1_1235" },
+    { id: "arpeggios", label: "Arpegios desplegados", defaultCell: "mel_arp_maj7" },
+    { id: "guide_tones", label: "Notas guía 3ª→7ª", defaultCell: "mel_guide_251" },
+    { id: "permutations", label: "Permutaciones", defaultCell: "b1_2351" },
+    { id: "barry_harris", label: "Barry Harris", defaultCell: "bh_6dim_cell" },
+    { id: "lefkowitz", label: "Lefkowitz-Brown", defaultCell: "lef_chord_scale" }
+  ];
+
   return (
-    <div className="space-y-5">
+    <div className="space-y-4">
+      {/* Transposition + Clef + Melodic Approach Bar */}
+      <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-2.5 p-3 bg-canvas border border-line rounded-xl">
+        <div className="flex flex-wrap items-center gap-2">
+          <span className="text-[11px] font-semibold text-muted">Transposición escrita:</span>
+          <div className="flex flex-wrap items-center gap-1 p-1 bg-subtle rounded-lg">
+            {GLOBAL_TRANSPOSITION_OPTIONS.map((t) => {
+              const active = activeTranspMeta.id === t.id;
+              return (
+                <button
+                  key={t.id}
+                  type="button"
+                  title={t.instruments}
+                  onClick={() => handleSelectTranspositionPreset(t.id)}
+                  className={`px-2.5 py-1 text-xs font-semibold rounded-md transition-colors cursor-pointer whitespace-nowrap shrink-0 ${
+                    active ? "bg-surface text-accent shadow-xs" : "text-muted hover:text-ink"
+                  }`}
+                >
+                  {t.shortLabel}
+                </button>
+              );
+            })}
+          </div>
+          <div className="flex items-center gap-1 p-1 bg-subtle rounded-lg" role="group" aria-label="Clave de lectura">
+            {(["treble", "bass"] as ScoreClef[]).map((c) => (
+              <button
+                key={c}
+                type="button"
+                aria-pressed={clef === c}
+                onClick={() => setClef(c)}
+                className={`px-2 py-1 text-[11px] font-semibold rounded-md transition-colors cursor-pointer whitespace-nowrap ${
+                  clef === c ? "bg-surface text-accent shadow-xs" : "text-muted hover:text-ink"
+                }`}
+              >
+                {c === "treble" ? "𝄞 Sol" : "𝄢 Fa"}
+              </button>
+            ))}
+          </div>
+          <span className="text-[11px] text-muted">{activeTranspMeta.instruments}</span>
+        </div>
+
+        <div className="flex flex-wrap items-center gap-1">
+          {APPROACH_BTNS.map((a) => (
+            <button
+              key={a.id}
+              type="button"
+              onClick={() => {
+                setApproach(a.id);
+                if (a.id === "permutations") setPermMode("espejo");
+                else setPermMode("original");
+                setPlaying(false);
+                onChangeCellId(a.defaultCell);
+              }}
+              className={`px-2.5 py-1 text-[11px] font-semibold rounded-md border transition-colors cursor-pointer whitespace-nowrap ${
+                approach === a.id
+                  ? "bg-accent text-white border-accent"
+                  : "bg-surface text-muted border-line hover:text-ink"
+              }`}
+            >
+              {a.label}
+            </button>
+          ))}
+        </div>
+      </div>
+
       {/* Main controls row */}
       <div className="flex flex-col xl:flex-row xl:items-center justify-between gap-3">
         <div className="flex flex-wrap items-center gap-2.5">
@@ -423,7 +613,7 @@ export function MelodicCellPlayer({
             }}
             className="px-3 py-2 text-xs font-medium bg-surface border border-line rounded-lg text-ink cursor-pointer"
           >
-            <optgroup label="Presets Bergonzi Vol. 1 · 5 · 7">
+            <optgroup label="Presets Melódicos y Bergonzi">
               {MELODIC_CELL_PRESETS.map((p) => (
                 <option key={p.id} value={p.id}>
                   {p.label}
@@ -495,21 +685,49 @@ export function MelodicCellPlayer({
           )}
         </div>
 
-        <button
-          type="button"
-          onClick={() => {
-            if (!playing) setRoundCount(0);
-            setPlaying((v) => !v);
-          }}
-          className={`inline-flex items-center justify-center gap-2 px-5 py-2.5 text-xs font-semibold rounded-lg transition-colors cursor-pointer shrink-0 ${
-            playing
-              ? "bg-ink text-white hover:bg-ink/90"
-              : "bg-accent text-white hover:bg-accent-hover"
-          }`}
-        >
-          {playing ? <Square className="w-3.5 h-3.5" /> : <Play className="w-3.5 h-3.5" />}
-          <span>{playing ? "Detener célula" : "Reproducir y sincronizar"}</span>
-        </button>
+        <div className="flex flex-wrap items-center gap-2 shrink-0">
+          <button
+            type="button"
+            onClick={() => {
+              const uniquePcs = Array.from(
+                new Set(transformedSemitones.map((s) => ((s % 12) + 12) % 12))
+              ).sort((a, b) => a - b);
+              launchPractice({
+                title: `Célula: ${preset.label}`,
+                rootPitchClass: effectiveRootPc,
+                scaleIntervals: uniquePcs.length > 0 ? uniquePcs : [0, 2, 4, 7],
+                scaleName: preset.label,
+                instrument: "piano_88",
+                octaves: 1,
+                movementPattern: "linear_up_down",
+                bpm,
+                atrilMode: true,
+                melodicTransposition: activeTranspMeta.key,
+                sourceTitle: preset.label
+              });
+            }}
+            className="inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 text-xs font-semibold text-white bg-indigo-600 hover:bg-indigo-700 rounded-lg transition-colors cursor-pointer"
+          >
+            <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />
+            <span>Llevar a Cabina (Modo Atril)</span>
+          </button>
+
+          <button
+            type="button"
+            onClick={() => {
+              if (!playing) setRoundCount(0);
+              setPlaying((v) => !v);
+            }}
+            className={`inline-flex items-center justify-center gap-2 px-5 py-2.5 text-xs font-semibold rounded-lg transition-colors cursor-pointer shrink-0 ${
+              playing
+                ? "bg-ink text-white hover:bg-ink/90"
+                : "bg-accent text-white hover:bg-accent-hover"
+            }`}
+          >
+            {playing ? <Square className="w-3.5 h-3.5" /> : <Play className="w-3.5 h-3.5" />}
+            <span>{playing ? "Detener célula" : "Reproducir y sincronizar"}</span>
+          </button>
+        </div>
       </div>
 
       {/* Tempo, loop, fingering & Auto-BPM Ramp strip */}
@@ -546,7 +764,7 @@ export function MelodicCellPlayer({
               onChange={(e) => setShowFingers(e.target.checked)}
               className="accent-[#1E3A8A]"
             />
-            <span>Grados y digitación</span>
+            <span>{approach === "lefkowitz" ? "Grados y válvulas" : "Grados y digitación"}</span>
           </label>
         </div>
 
@@ -653,12 +871,22 @@ export function MelodicCellPlayer({
           <p className="font-mono text-[11px] text-accent">
             {preset.source}
             {permMode !== "original" ? ` · ${permMode}` : ""}
+            {activeTranspMeta.semitonesUp !== 0
+              ? ` · Escrito en ${writtenKeyInfo.noteLabels[writtenKeyInfo.writtenRootPc]} (${activeTranspMeta.label})`
+              : ""}
           </p>
           <h3 className="font-display text-xl font-semibold text-ink">
-            {NOTE_NAMES[effectiveRootPc]} ({NOTE_NAMES_ES[effectiveRootPc]})
-            {currentChord ? currentChord.suffix : ""} · {preset.label}
+            Audio: Tono real {NOTE_NAMES[effectiveRootPc]} ({NOTE_NAMES_ES[effectiveRootPc]})
+            {currentChord ? currentChord.suffix : ""}
+            {activeTranspMeta.semitonesUp !== 0
+              ? ` → Escrito: ${writtenKeyInfo.noteLabels[writtenKeyInfo.writtenRootPc]} (${activeTranspMeta.shortLabel})`
+              : ""}{" "}
+            · {preset.label}
           </h3>
-          <p className="mt-1 text-xs text-muted">{preset.desc}</p>
+          <p className="mt-1 text-xs text-muted">
+            {preset.desc}
+            {clef === "bass" ? " · Mostrado en Clave de Fa (-8ª de lectura); audio sigue en tono real." : ""}
+          </p>
         </div>
         <p className="font-mono text-xs text-ink bg-subtle px-3 py-1.5 rounded-md shrink-0">
           {preset.formula}
@@ -697,30 +925,37 @@ export function MelodicCellPlayer({
         </div>
       )}
 
-      {/* Native VexFlow 5.12 Musical Score */}
-      <VexFlowScore
+      {/* Adaptive VexFlow 5.12 Score (Grand Staff / TAB / Wind Transposition / Percussion) */}
+      <AdaptiveInstrumentScore
         events={vexEvents}
-        clef="treble"
+        concertRootPc={effectiveRootPc}
         timeSignature={midis.length > 8 ? "4/4" : undefined}
         activeIndex={activeIdx}
         beamSize={beamGroupSize}
-        height={152}
-        title={`${preset.label} · ${NOTE_NAMES[effectiveRootPc]}`}
-        subtitle="Partitura VexFlow · Hacé clic en cualquier nota para escucharla y verla en Piano y Mástil"
-        onNoteClick={(idx, noteMidis) => {
-          const m = noteMidis[0];
+        showInteractiveInstrument={false}
+        scaleIntervals={Array.from(new Set(transformedSemitones.map((s) => ((s % 12) + 12) % 12)))}
+        scaleName={preset.label}
+        title={`${preset.label} · ${
+          instrumentProfile === "melodic" && activeTranspMeta.semitonesUp !== 0
+            ? `Escrito: ${writtenKeyInfo.noteLabels[writtenKeyInfo.writtenRootPc]} (${activeTranspMeta.label})`
+            : `Tono real: ${NOTE_NAMES[effectiveRootPc]}`
+        }`}
+        subtitle="Audio: Tono real (Do) · Partitura adaptada al instrumento global · Hacé clic en una nota para oírla"
+        onNoteClick={(idx, evMidis) => {
+          const concertMidi = evMidis[0] ?? midis[idx];
           setActiveIdx(idx);
-          onActiveMidiChange(m);
-          playPianoNote(m, 0.75);
+          onActiveMidiChange(concertMidi);
+          playPianoNote(concertMidi, 0.75);
         }}
       />
 
       <p className="text-xs text-muted">
         Podés{" "}
         <strong className="font-semibold text-ink">
-          adaptar cualquier célula a un II–V–I, Turnaround o Blues
-        </strong>
-        , invertirla o retrogradarla, activar el <strong className="font-semibold text-ink">Auto-BPM</strong> para subir velocidad cada vuelta y guardar tus propias células. Cada nota enciende en tiempo real el Piano y el Diapasón.
+          transponer la partitura a Do, Si♭, Mi♭ o Fa
+        </strong>{" "}
+        sin alterar el audio real de referencia, adaptar la célula a un II–V–I o activar{" "}
+        <strong className="font-semibold text-ink">Auto-BPM</strong> para ganar fluidez.
       </p>
     </div>
   );

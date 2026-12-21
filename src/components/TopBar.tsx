@@ -1,202 +1,153 @@
-import { Search, Menu, X } from "lucide-react";
-import { useState } from "react";
+import { Menu, PanelLeftClose, PanelLeftOpen, Search } from "lucide-react";
+import { NOTE_NAMES } from "../lib/audio";
+import {
+  INSTRUMENT_PROFILE_OPTIONS,
+  useInstrument,
+  type InstrumentProfile,
+} from "../context/InstrumentContext";
 
 export type AppTab =
-  | "hoy"
-  | "rutas"
-  | "explorar"
-  | "atlas"
-  | "labs"
+  | "ruta"
+  | "rutinas"
   | "conceptos"
-  | "practica"
-  | "fuentes";
-
-export type MainSection = "hoy" | "estudio" | "atlas" | "labs" | "practica";
+  | "libros"
+  | "autores"
+  | "combinador"
+  | "rutas"
+  | "mapa"
+  | "atlas"
+  | "practicar"
+  | "componer";
 
 interface TopBarProps {
   activeTab: AppTab;
-  onNavigate: (tab: AppTab) => void;
+  sectionSubtitle?: string;
+  sidebarOpen: boolean;
+  onToggleSidebar: () => void;
+  onNavigateHome: () => void;
   onOpenSearch: () => void;
-  onOpenIndex: () => void;
 }
 
-const MAIN_ITEMS: Array<{ id: MainSection; label: string; defaultTab: AppTab }> = [
-  { id: "hoy", label: "Hoy", defaultTab: "hoy" },
-  { id: "estudio", label: "Estudio", defaultTab: "rutas" },
-  { id: "atlas", label: "Atlas", defaultTab: "atlas" },
-  { id: "labs", label: "Labs", defaultTab: "labs" },
-  { id: "practica", label: "Práctica", defaultTab: "practica" }
-];
+const TAB_TITLES: Record<AppTab, string> = {
+  ruta: "Mi Ruta · Plan Diario",
+  rutinas: "Mi Ruta · Rutinas Clásicas y 12 Tonos",
+  conceptos: "Aprender · Conceptos por Tema y Subtema",
+  libros: "Aprender · Bibliografía y Libros",
+  autores: "Aprender · Autores y Tratados",
+  combinador: "Aprender · Combinador de Libros",
+  rutas: "Aprender · 6 Rutas Curriculares",
+  mapa: "Aprender · Mapa Visual de Habilidades",
+  atlas: "Aprender · Atlas Armónico",
+  practicar: "Practicar · Cabina Activa",
+  componer: "Componer & Arreglar",
+};
 
-const ESTUDIO_SUB_ITEMS: Array<{ id: AppTab; label: string }> = [
-  { id: "rutas", label: "Rutas (6)" },
-  { id: "explorar", label: "Biblioteca (362)" },
-  { id: "conceptos", label: "Conceptos (176)" },
-  { id: "fuentes", label: "Fuentes (639)" }
-];
-
-function getMainSection(tab: AppTab): MainSection {
-  if (tab === "hoy") return "hoy";
-  if (tab === "rutas" || tab === "explorar" || tab === "conceptos" || tab === "fuentes") {
-    return "estudio";
-  }
-  if (tab === "atlas") return "atlas";
-  if (tab === "labs") return "labs";
-  return "practica";
-}
-
-export function TopBar({ activeTab, onNavigate, onOpenSearch, onOpenIndex }: TopBarProps) {
-  const [mobileOpen, setMobileOpen] = useState(false);
-  const currentMain = getMainSection(activeTab);
-
-  const handleSelect = (tab: AppTab) => {
-    onNavigate(tab);
-    setMobileOpen(false);
-  };
+export function TopBar({
+  activeTab,
+  sectionSubtitle,
+  sidebarOpen,
+  onToggleSidebar,
+  onNavigateHome,
+  onOpenSearch,
+}: TopBarProps) {
+  const {
+    instrumentProfile,
+    setInstrumentProfile,
+    activeKeyPc,
+    setActiveKeyPc,
+    dailyKeys,
+  } = useInstrument();
+  const dailySet = new Set(dailyKeys);
+  const currentTitle = sectionSubtitle ?? TAB_TITLES[activeTab];
 
   return (
-    <header className="sticky top-0 z-40 bg-surface/95 backdrop-blur-sm border-b border-line">
-      <div className="max-w-[1280px] mx-auto px-4 md:px-8 h-16 flex items-center justify-between gap-4">
-        {/* Left: Collapsible Index button + Brand wordmark */}
-        <div className="flex items-center gap-3 shrink-0">
+    <header className="sticky top-0 z-40 bg-surface/95 backdrop-blur-sm border-b border-line print:hidden">
+      <div className="w-full px-4 md:px-6 min-h-16 py-2.5 flex items-center justify-between gap-3">
+        <div className="flex items-center gap-3 min-w-0 flex-1">
           <button
             type="button"
-            onClick={onOpenIndex}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-ink bg-subtle hover:bg-line rounded-lg transition-colors whitespace-nowrap cursor-pointer"
-            aria-label="Abrir índice lateral"
+            onClick={onToggleSidebar}
+            className="inline-flex items-center justify-center w-9 h-9 text-ink hover:bg-subtle rounded-lg transition-colors cursor-pointer shrink-0"
+            aria-label={sidebarOpen ? "Ocultar panel lateral" : "Mostrar panel lateral"}
+            title={sidebarOpen ? "Ocultar menú lateral" : "Mostrar menú lateral"}
           >
-            <Menu className="w-4 h-4" aria-hidden="true" />
-            <span className="hidden sm:inline">Índice</span>
+            <span className="hidden lg:inline-flex">
+              {sidebarOpen ? (
+                <PanelLeftClose className="w-4 h-4" aria-hidden="true" />
+              ) : (
+                <PanelLeftOpen className="w-4 h-4" aria-hidden="true" />
+              )}
+            </span>
+            <span className="lg:hidden inline-flex">
+              <Menu className="w-4 h-4" aria-hidden="true" />
+            </span>
           </button>
 
           <button
             type="button"
-            onClick={() => handleSelect("hoy")}
-            className="font-display text-lg md:text-xl font-semibold tracking-tight text-ink whitespace-nowrap shrink-0 cursor-pointer hover:text-accent transition-colors"
+            onClick={onNavigateHome}
+            className="font-display text-base md:text-lg font-semibold tracking-tight text-ink whitespace-nowrap cursor-pointer hover:text-accent transition-colors shrink-0 leading-snug"
           >
-            Teoría Musical
+            Cuaderno Musical
           </button>
+
+          <span className="hidden sm:inline text-muted/60 select-none shrink-0" aria-hidden="true">
+            ·
+          </span>
+
+          <span className="hidden sm:inline text-sm font-medium text-muted truncate leading-snug">
+            {currentTitle}
+          </span>
         </div>
 
-        {/* Center: 5 clean main navigation tabs */}
-        <nav aria-label="Navegación principal" className="hidden md:flex items-center gap-7">
-          {MAIN_ITEMS.map((item) => {
-            const isActive = currentMain === item.id;
-            return (
-              <button
-                key={item.id}
-                type="button"
-                onClick={() => handleSelect(item.defaultTab)}
-                className={`relative py-1 text-sm whitespace-nowrap shrink-0 cursor-pointer transition-colors ${
-                  isActive
-                    ? "text-accent font-semibold"
-                    : "text-muted font-medium hover:text-ink"
-                }`}
-              >
-                {item.label}
-                {isActive && (
-                  <span
-                    aria-hidden="true"
-                    className="absolute left-0 right-0 -bottom-[21px] h-[2px] bg-accent"
-                  />
-                )}
-              </button>
-            );
-          })}
-        </nav>
-
-        {/* Right: Search + mobile nav toggle */}
         <div className="flex items-center gap-2 shrink-0">
+          <label className="sr-only" htmlFor="topbar-active-key">
+            Tonalidad activa
+          </label>
+          <select
+            id="topbar-active-key"
+            value={activeKeyPc}
+            onChange={(e) => setActiveKeyPc(Number(e.target.value))}
+            title="Tonalidad activa global (★ = tonalidades del día)"
+            className="px-2.5 py-1.5 text-xs font-semibold bg-canvas border border-line rounded-lg text-ink cursor-pointer hover:border-accent/50"
+          >
+            {NOTE_NAMES.map((name, pc) => {
+              const isToday = dailySet.has(pc);
+              return (
+                <option key={name} value={pc}>
+                  Tono: {name}
+                  {isToday ? " ★" : ""}
+                </option>
+              );
+            })}
+          </select>
+
+          <label className="sr-only" htmlFor="topbar-instrument">
+            Instrumento principal
+          </label>
+          <select
+            id="topbar-instrument"
+            value={instrumentProfile}
+            onChange={(e) => setInstrumentProfile(e.target.value as InstrumentProfile)}
+            className="px-2.5 py-1.5 text-xs font-medium bg-canvas border border-line rounded-lg text-ink cursor-pointer hover:border-accent/50"
+          >
+            {INSTRUMENT_PROFILE_OPTIONS.map((opt) => (
+              <option key={opt.id} value={opt.id}>
+                {opt.shortLabel}
+              </option>
+            ))}
+          </select>
+
           <button
             type="button"
             onClick={onOpenSearch}
-            className="inline-flex items-center gap-2 px-3.5 py-2 text-xs font-semibold text-white bg-accent hover:bg-accent-hover rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+            className="inline-flex items-center gap-1.5 px-3.5 py-1.5 text-xs font-semibold text-white bg-accent hover:bg-accent-hover rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer"
           >
             <Search className="w-3.5 h-3.5" aria-hidden="true" />
             <span className="hidden sm:inline">Buscar</span>
           </button>
-
-          <button
-            type="button"
-            onClick={() => setMobileOpen((v) => !v)}
-            aria-label={mobileOpen ? "Cerrar menú" : "Abrir menú"}
-            aria-expanded={mobileOpen}
-            className="md:hidden inline-flex items-center justify-center w-9 h-9 rounded-lg text-ink hover:bg-subtle transition-colors cursor-pointer"
-          >
-            {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
-          </button>
         </div>
       </div>
-
-      {/* Contextual secondary bar for Estudio */}
-      {currentMain === "estudio" && (
-        <div className="border-t border-line bg-canvas/90">
-          <div className="max-w-[1280px] mx-auto px-4 md:px-8 h-11 flex items-center gap-2 overflow-x-auto no-scrollbar">
-            {ESTUDIO_SUB_ITEMS.map((sub) => {
-              const active = activeTab === sub.id;
-              return (
-                <button
-                  key={sub.id}
-                  type="button"
-                  onClick={() => handleSelect(sub.id)}
-                  className={`px-3 py-1 text-xs font-semibold rounded-md whitespace-nowrap shrink-0 cursor-pointer transition-colors ${
-                    active
-                      ? "bg-accent text-white"
-                      : "text-muted hover:text-ink hover:bg-subtle"
-                  }`}
-                >
-                  {sub.label}
-                </button>
-              );
-            })}
-          </div>
-        </div>
-      )}
-
-      {/* Mobile navigation drawer */}
-      {mobileOpen && (
-        <nav
-          aria-label="Navegación móvil"
-          className="md:hidden border-t border-line bg-surface px-5 py-3 flex flex-col gap-1"
-        >
-          {MAIN_ITEMS.map((item) => {
-            const isActive = currentMain === item.id;
-            return (
-              <div key={item.id} className="flex flex-col">
-                <button
-                  type="button"
-                  onClick={() => handleSelect(item.defaultTab)}
-                  className={`text-left px-3 py-2.5 rounded-lg text-sm cursor-pointer transition-colors ${
-                    isActive
-                      ? "bg-accent-soft text-accent font-semibold"
-                      : "text-ink hover:bg-subtle font-medium"
-                  }`}
-                >
-                  {item.label}
-                </button>
-                {item.id === "estudio" && (
-                  <div className="pl-4 py-1 flex flex-wrap gap-1.5">
-                    {ESTUDIO_SUB_ITEMS.map((sub) => (
-                      <button
-                        key={sub.id}
-                        type="button"
-                        onClick={() => handleSelect(sub.id)}
-                        className={`px-2.5 py-1 text-xs rounded-md cursor-pointer ${
-                          activeTab === sub.id
-                            ? "bg-accent text-white font-semibold"
-                            : "bg-subtle text-ink"
-                        }`}
-                      >
-                        {sub.label}
-                      </button>
-                    ))}
-                  </div>
-                )}
-              </div>
-            );
-          })}
-        </nav>
-      )}
     </header>
   );
 }
