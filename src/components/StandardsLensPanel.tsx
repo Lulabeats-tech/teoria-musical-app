@@ -8,7 +8,13 @@ import {
   Music2,
   GitCompareArrows,
   Search,
+  Lock,
+  Unlock,
+  Eye,
+  Radio,
 } from "lucide-react";
+import { analyzeGuideToneTransition, extractGuideTones } from "../lib/guideToneLens";
+import { useWebMidi } from "../hooks/useWebMidi";
 import {
   STANDARDS_CORPUS,
   type ReharmonizationLayerId,
@@ -20,6 +26,7 @@ import {
   AudioPrecisionScheduler,
   playBassNote,
   playChord,
+  STOP_ALL_AUDIO_EVENT,
   type MetroSoundType,
 } from "../lib/audio";
 import type { PracticeConfig } from "../lib/data";
@@ -95,6 +102,9 @@ export function StandardsLensPanel({
   const [styleFilter, setStyleFilter] = useState<"Todos" | StandardSong["style"]>("Todos");
   const [stdQuery, setStdQuery] = useState("");
   const [compareWithOriginal, setCompareWithOriginal] = useState(true);
+  const [showGuideTones, setShowGuideTones] = useState(true);
+  const [frozenChords, setFrozenChords] = useState<Record<number, StandardChord>>({});
+  const midi = useWebMidi({ enabled: true });
 
   // Audio scheduler controls (P1 engine)
   const [bpm, setBpm] = useState<number>(STANDARDS_CORPUS[0].defaultBpm);
@@ -115,6 +125,10 @@ export function StandardsLensPanel({
 
   const activeLayer = activeStd.layers[layerId] ?? activeStd.layers.original;
   const originalLayer = activeStd.layers.original;
+  const effectiveChords = useMemo(
+    () => activeLayer.chords.map((ch, idx) => frozenChords[idx] ?? ch),
+    [activeLayer.chords, frozenChords]
+  );
 
   const filteredStandards = useMemo(() => {
     const q = stdQuery
@@ -152,7 +166,13 @@ export function StandardsLensPanel({
   }, []);
 
   // Cleanup scheduler on unmount or when switching standard/layer/key/tempo
-  useEffect(() => () => stopPlayback(), [stopPlayback]);
+  useEffect(() => {
+    window.addEventListener(STOP_ALL_AUDIO_EVENT, stopPlayback);
+    return () => {
+      window.removeEventListener(STOP_ALL_AUDIO_EVENT, stopPlayback);
+      stopPlayback();
+    };
+  }, [stopPlayback]);
 
   useEffect(() => {
     stopPlayback();
@@ -165,13 +185,26 @@ export function StandardsLensPanel({
     setBpm(std.defaultBpm);
     onChangeRootPc(std.defaultKeyRoot);
     setActiveChordIdx(null);
+    setFrozenChords({});
+  };
+
+  const toggleFreezeChord = (idx: number, ch: StandardChord) => {
+    setFrozenChords((prev) => {
+      if (prev[idx]) {
+        const next = { ...prev };
+        delete next[idx];
+        return next;
+      }
+      return { ...prev, [idx]: ch };
+    });
   };
 
   const handlePlaySingleChord = (ch: StandardChord, idx: number) => {
     setActiveChordIdx(idx);
     const midis = ch.voicing.map((v) => 60 + rootPc + v);
-    const dur = Math.max(0.75, (ch.durationBeats * 60) / bpm * 0.55);
+    const dur = Math.max(0.75, ((ch.durationBeats * 60) / bpm) * 0.55);
     playChord(midis, dur, 0.02);
+    if (midi.midiOutEnabled) midi.sendChord(midis, 84, Math.round(dur * 900));
   };
 
   const handleTogglePlayback = () => {
@@ -180,7 +213,7 @@ export function StandardsLensPanel({
       return;
     }
 
-    const chords = activeLayer.chords;
+    const chords = effectiveChords;
     if (chords.length === 0) return;
 
     const totalBeats = Math.max(1, chords.reduce((acc, c) => acc + c.durationBeats, 0));
@@ -224,6 +257,7 @@ export function StandardsLensPanel({
           const midis = ch.voicing.map((v) => 60 + rootPc + v);
           const durSec = Math.max(0.55, (ch.durationBeats * 60) / bpm);
           playChord(midis, durSec * 0.9, 0.02);
+          if (midi.midiOutEnabled) midi.sendChord(midis, 80, Math.round(durSec * 850));
         } else if ((beatInCycle - chordStartBeat) % 2 === 0) {
           // Subtle bass pulse on beat 3 for jazz groove anchoring
           playBassNote(36 + mod12(rootPc + ch.rootOffset), 0.35, 0.14, audioTime);
@@ -438,20 +472,58 @@ export function StandardsLensPanel({
               <Layers className="w-4 h-4 text-accent" />
               <span>Lente Armónica — Compará rearmonizaciones por autor</span>
             </h3>
-            {layerId !== "original" && (
+            <div className="flex flex-wrap items-center gap-2">
               <button
                 type="button"
-                onClick={() => setCompareWithOriginal((v) => !v)}
+                onClick={() => setShowGuideTones((v) => !v)}
                 className={`inline-flex items-center gap-1.5 px-2.5 py-1 text-[11px] font-semibold rounded-md border cursor-pointer transition-colors ${
-                  compareWithOriginal
+                  showGuideTones
                     ? "bg-accent-soft border-accent/50 text-accent"
                     : "bg-surface border-line text-muted hover:text-ink"
                 }`}
               >
-                <GitCompareArrows className="w-3.5 h-3.5" />
-                <span>Comparar con Real Book</span>
+                <Eye className="w-3.5 h-3.5" />
+                <span>Lente de Tonos Guía (3ª y 7ª)</span>
               </button>
-            )}
+              {Object.keys(frozenChords).length > 0 && (
+                <button
+                  type="button"
+                  onClick={() => setFrozenChords({})}
+                  className="inline-flex items-center gap-1 px-2.5 py-1 text-[11px] font-semibold rounded-md border border-amber-500/40 bg-amber-500/10 text-amber-700 dark:text-amber-300 cursor-pointer"
+                >
+                  <Unlock className="w-3 h-3" />
+                  <span>Soltar fijados ({Object.keys(frozenChords).length})</span>
+                </button>
+              )}
+              {midi.outputs.length > 0 && (
+                <button
+                  type="button"
+                  onClick={() => midi.setMidiOutEnabled(!midi.midiOutEnabled)}
+                  className={`inline-flex items-center gap-1 px-2.5 py-1 text-[11px] font-semibold rounded-md border cursor-pointer ${
+                    midi.midiOutEnabled
+                      ? "bg-emerald-500/15 border-emerald-500 text-emerald-700 dark:text-emerald-300"
+                      : "bg-surface border-line text-muted hover:text-ink"
+                  }`}
+                >
+                  <Radio className="w-3 h-3" />
+                  <span>{midi.midiOutEnabled ? "MIDI Out ON" : "MIDI Out"}</span>
+                </button>
+              )}
+              {layerId !== "original" && (
+                <button
+                  type="button"
+                  onClick={() => setCompareWithOriginal((v) => !v)}
+                  className={`inline-flex items-center gap-1.5 px-2.5 py-1 text-[11px] font-semibold rounded-md border cursor-pointer transition-colors ${
+                    compareWithOriginal
+                      ? "bg-accent-soft border-accent/50 text-accent"
+                      : "bg-surface border-line text-muted hover:text-ink"
+                  }`}
+                >
+                  <GitCompareArrows className="w-3.5 h-3.5" />
+                  <span>Comparar con Real Book</span>
+                </button>
+              )}
+            </div>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2">
@@ -601,11 +673,22 @@ export function StandardsLensPanel({
           </div>
         </div>
 
-        {/* Chord Grid with Real-time Active Illumination */}
+        {/* Chord Grid with Real-time Active Illumination + Harmony Lens */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
-          {activeLayer.chords.map((ch, idx) => {
+          {effectiveChords.map((ch, idx) => {
             const isActive = idx === activeChordIdx;
+            const isFrozen = Boolean(frozenChords[idx]);
             const chordLabel = formatJazzChord(ch.rootOffset, rootPc, ch.suffix, ch.bassOffset);
+            const prevCh = idx > 0 ? effectiveChords[idx - 1] : null;
+            const prevLabel = prevCh
+              ? formatJazzChord(prevCh.rootOffset, rootPc, prevCh.suffix, prevCh.bassOffset)
+              : null;
+            const useFlats = FLAT_PREFERRED_KEYS.has(mod12(rootPc));
+            const guideInfo = showGuideTones ? extractGuideTones(chordLabel, useFlats) : null;
+            const transition =
+              showGuideTones && prevLabel
+                ? analyzeGuideToneTransition(prevLabel, chordLabel, useFlats)
+                : null;
             const origChord = originalLayer.chords[idx];
             const origLabel = origChord
               ? formatJazzChord(origChord.rootOffset, rootPc, origChord.suffix, origChord.bassOffset)
@@ -614,13 +697,22 @@ export function StandardsLensPanel({
               layerId !== "original" && origLabel !== null && origLabel !== chordLabel;
 
             return (
-              <button
+              <div
                 key={`${activeStd.id}-${layerId}-${ch.measure}-${idx}`}
-                type="button"
+                role="button"
+                tabIndex={0}
                 onClick={() => handlePlaySingleChord(ch, idx)}
+                onKeyDown={(e) => {
+                  if (e.key === "Enter" || e.key === " ") {
+                    e.preventDefault();
+                    handlePlaySingleChord(ch, idx);
+                  }
+                }}
                 className={`text-left p-4 rounded-xl border transition-all cursor-pointer flex flex-col gap-1.5 ${
                   isActive
                     ? "bg-accent-soft border-accent ring-2 ring-accent/30 shadow-xs"
+                    : isFrozen
+                    ? "bg-amber-500/5 border-amber-500/50"
                     : changedFromOrig && compareWithOriginal
                     ? "bg-canvas border-accent/40 hover:border-accent"
                     : "bg-canvas border-line hover:border-accent/60"
@@ -630,9 +722,27 @@ export function StandardsLensPanel({
                   <span className="font-mono text-[11px] font-semibold text-accent">
                     c.{ch.measure} · {ch.degree}
                   </span>
-                  <span className="font-mono text-[10px] text-muted tabular-nums">
-                    {ch.durationBeats} t
-                  </span>
+                  <div className="flex items-center gap-1.5">
+                    <span className="font-mono text-[10px] text-muted tabular-nums">
+                      {ch.durationBeats} t
+                    </span>
+                    <button
+                      type="button"
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        toggleFreezeChord(idx, ch);
+                      }}
+                      title={isFrozen ? "Desbloquear acorde" : "Fijar acorde al cambiar rearmonización"}
+                      aria-label={isFrozen ? `Desbloquear ${chordLabel}` : `Fijar ${chordLabel}`}
+                      className={`p-1 rounded border cursor-pointer transition ${
+                        isFrozen
+                          ? "bg-amber-500 border-amber-500 text-slate-950"
+                          : "bg-surface border-line text-muted hover:text-ink"
+                      }`}
+                    >
+                      {isFrozen ? <Lock className="w-3 h-3" /> : <Unlock className="w-3 h-3" />}
+                    </button>
+                  </div>
                 </div>
 
                 <div className="flex items-baseline justify-between gap-2">
@@ -645,6 +755,24 @@ export function StandardsLensPanel({
                     </span>
                   )}
                 </div>
+
+                {/* Guide Tones (3rd & 7th) Highlight */}
+                {showGuideTones && guideInfo && (
+                  <div className="flex flex-wrap items-center gap-1 pt-0.5">
+                    <span className="text-[10px] font-mono font-semibold px-1.5 py-0.5 rounded bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border border-emerald-500/30">
+                      {guideInfo.thirdLabel}: {guideInfo.thirdName}
+                    </span>
+                    <span className="text-[10px] font-mono font-semibold px-1.5 py-0.5 rounded bg-indigo-500/15 text-indigo-700 dark:text-indigo-300 border border-indigo-500/30">
+                      {guideInfo.seventhLabel}: {guideInfo.seventhName}
+                    </span>
+                  </div>
+                )}
+
+                {showGuideTones && transition && (
+                  <p className="text-[10px] text-ink/85 leading-snug bg-surface border border-line/70 rounded-md px-2 py-1">
+                    {transition.summary}
+                  </p>
+                )}
 
                 {compareWithOriginal && changedFromOrig && origLabel && (
                   <p className="text-[11px] font-mono text-muted">
@@ -663,7 +791,7 @@ export function StandardsLensPanel({
                     {ch.authorNote}
                   </p>
                 )}
-              </button>
+              </div>
             );
           })}
         </div>

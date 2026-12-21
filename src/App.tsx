@@ -32,6 +32,7 @@ import { CreateExerciseModal } from "./components/CreateExerciseModal";
 import { CatalogQualityPanel } from "./components/CatalogQualityPanel";
 import type { RutaEstudio } from "./data/navMap";
 import type { SkillNodeDef } from "./data/skillTreeData";
+import { stopAllAudio } from "./lib/audio";
 import {
   ALL_SECTIONS,
   BIBLIOGRAPHY,
@@ -99,6 +100,7 @@ function AppContent() {
   }, [progress]);
 
   const handleNavigateToPractice = useCallback(() => {
+    stopAllAudio();
     setReadingId(null);
     setReadingBook(null);
     setReadingAuthor(null);
@@ -327,6 +329,7 @@ function AppContent() {
   };
 
   const navigateTab = (tab: AppTab, subtitle?: string) => {
+    stopAllAudio();
     setReadingId(null);
     setReadingBook(null);
     setReadingAuthor(null);
@@ -355,6 +358,7 @@ function AppContent() {
   };
 
   const openSection = (id: string, list?: string[], route?: RutaEstudio | null) => {
+    stopAllAudio();
     setReadingBook(null);
     setReadingAuthor(null);
     setReturnBookContext(null);
@@ -366,6 +370,7 @@ function AppContent() {
   };
 
   const openBook = (bookId: string, secId?: string) => {
+    stopAllAudio();
     setReadingId(null);
     setReadingAuthor(null);
     setActiveRoute(null);
@@ -379,6 +384,7 @@ function AppContent() {
   };
 
   const openAuthor = (authorIdOrName: string) => {
+    stopAllAudio();
     setReadingId(null);
     setReadingBook(null);
     setActiveRoute(null);
@@ -389,6 +395,7 @@ function AppContent() {
   };
 
   const openConcept = (conceptId: string) => {
+    stopAllAudio();
     setSelectedConceptId(conceptId);
     setReadingId(null);
     setReadingBook(null);
@@ -623,6 +630,7 @@ function AppContent() {
             />
           ) : activeTab === "ruta" ? (
             <GuidedRoadmapView
+              progress={progress}
               onLogMinutes={logMinutes}
             />
           ) : activeTab === "rutinas" ? (
@@ -725,14 +733,20 @@ function AppContent() {
 
       <QuickSearchModal
         open={searchOpen}
-        onClose={() => setSearchOpen(false)}
+        onClose={() => {
+          stopAllAudio();
+          setSearchOpen(false);
+        }}
         onOpenSection={(id) => openSection(id, ALL_SECTIONS.map((s) => s.id), null)}
         onOpenConcept={openConcept}
       />
 
       <ConnectionsDrawer
         target={connectionsTarget}
-        onClose={() => setConnectionsTarget(null)}
+        onClose={() => {
+          stopAllAudio();
+          setConnectionsTarget(null);
+        }}
         onOpenSection={(id) => openSection(id, ALL_SECTIONS.map((s) => s.id), null)}
         onOpenConcept={openConcept}
         onOpenCreateExercise={openCreateExercise}
@@ -745,7 +759,10 @@ function AppContent() {
         open={createModalOpen}
         prefill={createPrefill}
         existingExercises={progress.customExercises}
-        onClose={() => setCreateModalOpen(false)}
+        onClose={() => {
+          stopAllAudio();
+          setCreateModalOpen(false);
+        }}
         onSave={saveCustomExercise}
         onImportExercises={importCustomExercises}
       />
@@ -753,7 +770,12 @@ function AppContent() {
       {qaModalOpen && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/50 backdrop-blur-xs animate-in fade-in duration-200">
           <div className="w-full max-w-4xl max-h-[90vh] overflow-y-auto bg-surface rounded-xl shadow-2xl border border-line">
-            <CatalogQualityPanel onClose={() => setQaModalOpen(false)} />
+            <CatalogQualityPanel
+              onClose={() => {
+                stopAllAudio();
+                setQaModalOpen(false);
+              }}
+            />
           </div>
         </div>
       )}

@@ -14,6 +14,7 @@ import {
   AudioPrecisionScheduler,
   getAudioCurrentTime,
   playPercVoice,
+  STOP_ALL_AUDIO_EVENT,
   type PercVoice
 } from "../lib/audio";
 import {
@@ -200,7 +201,11 @@ export function RhythmRadarPanel() {
   }, []);
 
   useEffect(() => {
-    return () => stopPlayback();
+    window.addEventListener(STOP_ALL_AUDIO_EVENT, stopPlayback);
+    return () => {
+      window.removeEventListener(STOP_ALL_AUDIO_EVENT, stopPlayback);
+      stopPlayback();
+    };
   }, [stopPlayback]);
 
   useEffect(() => {

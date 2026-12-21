@@ -7,8 +7,17 @@ import {
   playPercKick,
   playPercRim,
   speakSpanish,
-  cancelSpeech
+  cancelSpeech,
+  STOP_ALL_AUDIO_EVENT
 } from "../../lib/audio";
+import { useWebMidi } from "../../hooks/useWebMidi";
+import {
+  AUTO_UNLOCK_ACCURACY_PCT,
+  getWeakItems,
+  loadAdaptiveWeights,
+  recordAdaptiveAttempt,
+  type AdaptiveWeightsMap
+} from "../../lib/adaptiveRhythmWeights";
 
 type LabMode = "desplaza" | "negativo" | "modulacion" | "tap";
 
@@ -51,6 +60,10 @@ export function DisplacementNegativeLab() {
   const [isBarMuted, setIsBarMuted] = useState(false);
   const [tapFeedback, setTapFeedback] = useState<{ deltaMs: number; label: string } | null>(null);
   const [tapDeltas, setTapDeltas] = useState<number[]>([]);
+  const [adaptiveWeights, setAdaptiveWeights] = useState<AdaptiveWeightsMap>(loadAdaptiveWeights);
+  const [tapHits, setTapHits] = useState<number>(0);
+  const [tapAttempts, setTapAttempts] = useState<number>(0);
+  const [tapUnlockNote, setTapUnlockNote] = useState<string | null>(null);
 
   const timerRef = useRef<number | null>(null);
   const nextTimeRef = useRef<number>(0);
@@ -70,7 +83,13 @@ export function DisplacementNegativeLab() {
     setModBlock(0);
   }, []);
 
-  useEffect(() => () => stop(), [stop]);
+  useEffect(() => {
+    window.addEventListener(STOP_ALL_AUDIO_EVENT, stop);
+    return () => {
+      window.removeEventListener(STOP_ALL_AUDIO_EVENT, stop);
+      stop();
+    };
+  }, [stop]);
 
   const activeMod = MOD_RATIOS[modRatioIdx];
   const targetBpm = Math.round(bpm * activeMod.factor);
@@ -224,10 +243,45 @@ export function DisplacementNegativeLab() {
     const deltaMs = Math.round((now - closest) * 1000);
     const abs = Math.abs(deltaMs);
     const label = abs <= 20 ? "Clavado" : deltaMs > 0 ? "Atrás" : "Adelante";
+    const isHit = abs <= 45;
     setTapFeedback({ deltaMs, label });
     setTapDeltas((prev) => [...prev, abs].slice(-12));
     playPercRim(true, 0.18);
-  }, [playing, mode]);
+
+    const cfgKey = `${hearBars}o_${muteBars}s_${bpm}bpm`;
+    const cfgLabel = `${hearBars} oír / ${muteBars} sil. (${bpm} BPM)`;
+    setAdaptiveWeights((prev) =>
+      recordAdaptiveAttempt(prev, {
+        id: cfgKey,
+        label: cfgLabel,
+        scope: "tap",
+        isCorrect: isHit
+      })
+    );
+    setTapHits((prevH) => {
+      const nextH = prevH + (isHit ? 1 : 0);
+      setTapAttempts((prevA) => {
+        const nextA = prevA + 1;
+        if (nextA >= 8 && Math.round((nextH / nextA) * 100) >= AUTO_UNLOCK_ACCURACY_PCT) {
+          const nextBpm = Math.min(180, bpm + 5);
+          setBpm(nextBpm);
+          setTapUnlockNote(`¡${Math.round((nextH / nextA) * 100)}% de precisión! Subimos a ${nextBpm} BPM.`);
+          setTapHits(0);
+          return 0;
+        }
+        return nextA;
+      });
+      return nextH;
+    });
+  }, [playing, mode, hearBars, muteBars, bpm]);
+
+  // Plug & play Web MIDI input for Tap Trainer
+  const midi = useWebMidi({
+    enabled: true,
+    onNoteOn: () => {
+      if (playing && mode === "tap") registerTap();
+    }
+  });
 
   useEffect(() => {
     if (!playing || mode !== "tap") return;
@@ -528,6 +582,11 @@ export function DisplacementNegativeLab() {
               <span>TAP (Espacio)</span>
             </button>
             <div className="flex flex-wrap items-center justify-center gap-4 text-xs">
+              {midi.inputs.length > 0 && (
+                <span className="px-2 py-0.5 rounded-md border border-emerald-500/40 bg-emerald-500/10 font-mono text-emerald-700 dark:text-emerald-300">
+                  MIDI IN conectado
+                </span>
+              )}
               {tapFeedback && (
                 <span className="font-mono font-semibold text-accent">
                   Último: {tapFeedback.deltaMs > 0 ? `+${tapFeedback.deltaMs}` : tapFeedback.deltaMs} ms ({tapFeedback.label})
@@ -536,7 +595,31 @@ export function DisplacementNegativeLab() {
               {avgErrorMs !== null && (
                 <span className="font-mono text-muted">Desvío promedio: {avgErrorMs} ms</span>
               )}
+              {tapAttempts > 0 && (
+                <span className="font-mono text-ink">
+                  Precisión: <strong>{Math.round((tapHits / tapAttempts) * 100)}%</strong> ({tapHits}/{tapAttempts})
+                </span>
+              )}
             </div>
+            {tapUnlockNote && (
+              <p className="text-xs font-semibold text-emerald-600 dark:text-emerald-400">
+                {tapUnlockNote}
+              </p>
+            )}
+            {(() => {
+              const weakTaps = getWeakItems(adaptiveWeights, "tap", 3);
+              if (weakTaps.length === 0) return null;
+              return (
+                <div className="flex flex-wrap items-center justify-center gap-1.5 pt-2 text-[11px]">
+                  <span className="font-semibold text-amber-700 dark:text-amber-300">A reforzar:</span>
+                  {weakTaps.map((w) => (
+                    <span key={w.id} className="px-2 py-0.5 rounded bg-surface border border-amber-500/30 font-mono">
+                      {w.label} ×{w.weight}
+                    </span>
+                  ))}
+                </div>
+              );
+            })()}
           </div>
         </div>
       )}

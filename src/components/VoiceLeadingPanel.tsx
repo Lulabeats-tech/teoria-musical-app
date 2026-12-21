@@ -1,13 +1,16 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { Play, Square, Sparkles, ArrowRight } from "lucide-react";
-import { playChord, playPianoNote, NOTE_NAMES } from "../lib/audio";
+import { Play, Square, Sparkles, ArrowRight, Eye, Lock, Unlock, Radio } from "lucide-react";
+import { playChord, playPianoNote, NOTE_NAMES, STOP_ALL_AUDIO_EVENT } from "../lib/audio";
 import {
+  parseChordSymbol,
   parseProgressionText,
   solveProgressionVoiceLeading,
   type GuitarSetKey,
   type VoiceLeadingMode,
   type FretNotePosition
 } from "../lib/voiceLeadingEngine";
+import { analyzeGuideToneTransition, extractGuideTones } from "../lib/guideToneLens";
+import { useWebMidi } from "../hooks/useWebMidi";
 import { Piano88 } from "./Piano88";
 
 const QUICK_PROGRESSIONS = [
@@ -136,9 +139,19 @@ export function VoiceLeadingPanel() {
   const [stringSet, setStringSet] = useState<GuitarSetKey>("1-2-3-4");
   const [activeIdx, setActiveIdx] = useState<number>(0);
   const [playing, setPlaying] = useState<boolean>(false);
+  const [showGuideTones, setShowGuideTones] = useState<boolean>(true);
+  const [frozenSlots, setFrozenSlots] = useState<Record<number, string>>({});
+  const midi = useWebMidi({ enabled: true });
   const timerRef = useRef<number | null>(null);
 
-  const parsedChords = useMemo(() => parseProgressionText(input), [input]);
+  const parsedChords = useMemo(() => {
+    const base = parseProgressionText(input);
+    return base.map((ch, idx) => {
+      const frozenSym = frozenSlots[idx];
+      if (!frozenSym) return ch;
+      return parseChordSymbol(frozenSym) ?? ch;
+    });
+  }, [input, frozenSlots]);
   const solution = useMemo(
     () => solveProgressionVoiceLeading(parsedChords, mode, stringSet, mode === "piano_shell" ? 55 : 62),
     [parsedChords, mode, stringSet]
@@ -147,8 +160,28 @@ export function VoiceLeadingPanel() {
   const safeActiveIdx = solution.steps.length > 0 ? activeIdx % solution.steps.length : 0;
   const activeStep = solution.steps[safeActiveIdx] ?? null;
 
+  const toggleFreezeSlot = (idx: number, symbol: string) => {
+    setFrozenSlots((prev) => {
+      if (prev[idx]) {
+        const next = { ...prev };
+        delete next[idx];
+        return next;
+      }
+      return { ...prev, [idx]: symbol };
+    });
+  };
+
   useEffect(() => {
+    const onStopAll = () => {
+      if (timerRef.current) {
+        window.clearTimeout(timerRef.current);
+        timerRef.current = null;
+      }
+      setPlaying(false);
+    };
+    window.addEventListener(STOP_ALL_AUDIO_EVENT, onStopAll);
     return () => {
+      window.removeEventListener(STOP_ALL_AUDIO_EVENT, onStopAll);
       if (timerRef.current) window.clearTimeout(timerRef.current);
     };
   }, []);
@@ -170,6 +203,7 @@ export function VoiceLeadingPanel() {
       const step = solution.steps[idx];
       setActiveIdx(idx);
       playChord(step.voicing.midis, 1.35, 0.015);
+      if (midi.midiOutEnabled) midi.sendChord(step.voicing.midis, 82, 1200);
       idx = (idx + 1) % solution.steps.length;
       timerRef.current = window.setTimeout(tick, 1450);
     };
@@ -269,25 +303,63 @@ export function VoiceLeadingPanel() {
             ))}
           </div>
 
-          {mode === "guitar_drop2" && (
-            <div className="flex items-center gap-1.5 text-[11px]">
-              <span className="font-semibold text-muted">Set de cuerdas:</span>
-              {STRING_SET_OPTIONS.map((s) => (
-                <button
-                  key={s}
-                  type="button"
-                  onClick={() => setStringSet(s)}
-                  className={`px-2 py-1 font-mono font-semibold rounded border cursor-pointer ${
-                    stringSet === s
-                      ? "bg-accent text-white border-accent"
-                      : "bg-canvas text-ink border-line"
-                  }`}
-                >
-                  {s}
-                </button>
-              ))}
-            </div>
-          )}
+          <div className="flex flex-wrap items-center gap-2">
+            <button
+              type="button"
+              onClick={() => setShowGuideTones((v) => !v)}
+              className={`inline-flex items-center gap-1.5 px-2.5 py-1 text-[11px] font-semibold rounded-md border cursor-pointer transition-colors ${
+                showGuideTones
+                  ? "bg-accent-soft border-accent/50 text-accent"
+                  : "bg-canvas border-line text-muted hover:text-ink"
+              }`}
+            >
+              <Eye className="w-3.5 h-3.5" />
+              <span>Lente de Tonos Guía (3ª y 7ª)</span>
+            </button>
+            {Object.keys(frozenSlots).length > 0 && (
+              <button
+                type="button"
+                onClick={() => setFrozenSlots({})}
+                className="inline-flex items-center gap-1 px-2.5 py-1 text-[11px] font-semibold rounded-md border border-amber-500/40 bg-amber-500/10 text-amber-700 dark:text-amber-300 cursor-pointer"
+              >
+                <Unlock className="w-3 h-3" />
+                <span>Soltar fijados ({Object.keys(frozenSlots).length})</span>
+              </button>
+            )}
+            {midi.outputs.length > 0 && (
+              <button
+                type="button"
+                onClick={() => midi.setMidiOutEnabled(!midi.midiOutEnabled)}
+                className={`inline-flex items-center gap-1 px-2.5 py-1 text-[11px] font-semibold rounded-md border cursor-pointer ${
+                  midi.midiOutEnabled
+                    ? "bg-emerald-500/15 border-emerald-500 text-emerald-700 dark:text-emerald-300"
+                    : "bg-canvas border-line text-muted hover:text-ink"
+                }`}
+              >
+                <Radio className="w-3 h-3" />
+                <span>{midi.midiOutEnabled ? "MIDI Out ON" : "MIDI Out"}</span>
+              </button>
+            )}
+            {mode === "guitar_drop2" && (
+              <div className="flex items-center gap-1.5 text-[11px]">
+                <span className="font-semibold text-muted">Set de cuerdas:</span>
+                {STRING_SET_OPTIONS.map((s) => (
+                  <button
+                    key={s}
+                    type="button"
+                    onClick={() => setStringSet(s)}
+                    className={`px-2 py-1 font-mono font-semibold rounded border cursor-pointer ${
+                      stringSet === s
+                        ? "bg-accent text-white border-accent"
+                        : "bg-canvas text-ink border-line"
+                    }`}
+                  >
+                    {s}
+                  </button>
+                ))}
+              </div>
+            )}
+          </div>
         </div>
       </div>
 
@@ -312,32 +384,88 @@ export function VoiceLeadingPanel() {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
         {solution.steps.map((step, idx) => {
           const active = idx === safeActiveIdx;
+          const isFrozen = Boolean(frozenSlots[idx]);
+          const guideInfo = showGuideTones ? extractGuideTones(step.chord.symbol) : null;
+          const prevStep = idx > 0 ? solution.steps[idx - 1] : null;
+          const transition =
+            showGuideTones && prevStep
+              ? analyzeGuideToneTransition(prevStep.chord.symbol, step.chord.symbol)
+              : null;
+
           return (
-            <button
+            <div
               key={`${step.chord.symbol}-${idx}`}
-              type="button"
+              role="button"
+              tabIndex={0}
               onClick={() => {
                 setActiveIdx(idx);
                 playChord(step.voicing.midis, 1.35, 0.015);
+                if (midi.midiOutEnabled) midi.sendChord(step.voicing.midis, 82, 1100);
+              }}
+              onKeyDown={(e) => {
+                if (e.key === "Enter" || e.key === " ") {
+                  e.preventDefault();
+                  setActiveIdx(idx);
+                  playChord(step.voicing.midis, 1.35, 0.015);
+                }
               }}
               className={`text-left p-3.5 rounded-xl border transition-all cursor-pointer space-y-2 ${
                 active
                   ? "bg-accent-soft border-accent shadow-xs"
+                  : isFrozen
+                  ? "bg-amber-500/5 border-amber-500/50"
                   : "bg-canvas border-line hover:border-accent/40"
               }`}
             >
-              <div className="flex items-baseline justify-between gap-2">
+              <div className="flex items-center justify-between gap-2">
                 <span className="font-mono text-base font-bold text-ink">{step.chord.symbol}</span>
-                {idx > 0 && (
-                  <span className="text-[10px] font-mono font-semibold text-muted">
-                    {step.stepCost} st
-                  </span>
-                )}
+                <div className="flex items-center gap-1.5">
+                  {idx > 0 && (
+                    <span className="text-[10px] font-mono font-semibold text-muted">
+                      {step.stepCost} st
+                    </span>
+                  )}
+                  <button
+                    type="button"
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      toggleFreezeSlot(idx, step.chord.symbol);
+                    }}
+                    title={isFrozen ? "Desbloquear acorde" : "Fijar acorde mientras probás sustituciones"}
+                    aria-label={isFrozen ? `Desbloquear ${step.chord.symbol}` : `Fijar ${step.chord.symbol}`}
+                    className={`p-1 rounded border cursor-pointer transition ${
+                      isFrozen
+                        ? "bg-amber-500 border-amber-500 text-slate-950"
+                        : "bg-surface border-line text-muted hover:text-ink"
+                    }`}
+                  >
+                    {isFrozen ? <Lock className="w-3 h-3" /> : <Unlock className="w-3 h-3" />}
+                  </button>
+                </div>
               </div>
               <p className="text-[11px] font-semibold text-accent">{step.voicing.label}</p>
               <p className="font-mono text-xs text-ink">
                 {step.noteNames.join(" · ")}
               </p>
+
+              {/* Guide tones pills (3rd and 7th) */}
+              {showGuideTones && guideInfo && (
+                <div className="flex flex-wrap items-center gap-1">
+                  <span className="text-[10px] font-mono font-semibold px-1.5 py-0.5 rounded bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border border-emerald-500/30">
+                    {guideInfo.thirdLabel}: {guideInfo.thirdName}
+                  </span>
+                  <span className="text-[10px] font-mono font-semibold px-1.5 py-0.5 rounded bg-indigo-500/15 text-indigo-700 dark:text-indigo-300 border border-indigo-500/30">
+                    {guideInfo.seventhLabel}: {guideInfo.seventhName}
+                  </span>
+                </div>
+              )}
+
+              {showGuideTones && transition && (
+                <p className="text-[10px] text-ink/85 leading-snug bg-surface border border-line/70 rounded-md px-2 py-1">
+                  {transition.summary}
+                </p>
+              )}
+
               {step.movements.length > 0 && (
                 <div className="flex flex-wrap gap-1 pt-1 border-t border-line/60">
                   {step.movements.map((mv, mIdx) => (
@@ -361,7 +489,7 @@ export function VoiceLeadingPanel() {
                   <ArrowRight className="w-3 h-3" aria-hidden="true" />
                 </div>
               )}
-            </button>
+            </div>
           );
         })}
       </div>

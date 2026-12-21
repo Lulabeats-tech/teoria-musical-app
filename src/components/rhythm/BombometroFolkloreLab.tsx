@@ -8,7 +8,8 @@ import {
   playMetronomeClick,
   playShaker,
   speakSpanish,
-  cancelSpeech
+  cancelSpeech,
+  STOP_ALL_AUDIO_EVENT
 } from "../../lib/audio";
 import rhythmArchive from "../../data/rhythmArchive.json";
 
@@ -208,7 +209,13 @@ export function BombometroFolkloreLab() {
     setActiveStep(0);
   }, []);
 
-  useEffect(() => () => stop(), [stop]);
+  useEffect(() => {
+    window.addEventListener(STOP_ALL_AUDIO_EVENT, stop);
+    return () => {
+      window.removeEventListener(STOP_ALL_AUDIO_EVENT, stop);
+      stop();
+    };
+  }, [stop]);
 
   const stateRef = useRef({ activePattern, bpm, mix });
   stateRef.current = { activePattern, bpm, mix };

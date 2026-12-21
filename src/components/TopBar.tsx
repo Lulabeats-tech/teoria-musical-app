@@ -1,5 +1,5 @@
-import { Menu, PanelLeftClose, PanelLeftOpen, Search, ShieldAlert } from "lucide-react";
-import { NOTE_NAMES } from "../lib/audio";
+import { Menu, PanelLeftClose, PanelLeftOpen, Search, ShieldAlert, VolumeX } from "lucide-react";
+import { NOTE_NAMES, stopAllAudio } from "../lib/audio";
 import {
   INSTRUMENT_PROFILE_OPTIONS,
   useInstrument,
@@ -139,6 +139,17 @@ export function TopBar({
               </option>
             ))}
           </select>
+
+          <button
+            type="button"
+            onClick={() => stopAllAudio()}
+            className="inline-flex items-center gap-1.5 px-2.5 py-1.5 text-xs font-semibold text-ink bg-subtle hover:bg-rose-50 hover:text-rose-700 hover:border-rose-200 border border-line rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+            title="Detener todo el audio, loops, metrónomos y voz"
+            aria-label="Silenciar todo el audio"
+          >
+            <VolumeX className="w-3.5 h-3.5" aria-hidden="true" />
+            <span className="hidden md:inline">Silenciar</span>
+          </button>
 
           {onOpenQA && (
             <button

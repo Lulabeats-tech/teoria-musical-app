@@ -20,8 +20,17 @@ import {
   playPercKick,
   playPercRim,
   playShaker,
-  speakSpanish
+  speakSpanish,
+  STOP_ALL_AUDIO_EVENT
 } from "../../lib/audio";
+import {
+  AUTO_UNLOCK_ACCURACY_PCT,
+  getWeakItems,
+  loadAdaptiveWeights,
+  recordAdaptiveAttempt,
+  type AdaptiveWeightsMap
+} from "../../lib/adaptiveRhythmWeights";
+import { useWebMidi } from "../../hooks/useWebMidi";
 
 type Posture = "parado" | "sentado";
 type RowId = "md" | "mi" | "pd" | "pi";
@@ -199,6 +208,22 @@ export function BodyPercussionRoutineLab() {
   );
   const [subTab, setSubTab] = useState<"grilla" | "guia" | "glosario">("grilla");
   const [glossaryQuery, setGlossaryQuery] = useState<string>("");
+  const [adaptiveWeights, setAdaptiveWeights] = useState<AdaptiveWeightsMap>(loadAdaptiveWeights);
+  const [sessionHits, setSessionHits] = useState<number>(0);
+  const [sessionAttempts, setSessionAttempts] = useState<number>(0);
+  const [unlockNotice, setUnlockNotice] = useState<string | null>(null);
+
+  // Plug & play Web MIDI input: pads trigger body percussion voices
+  const midi = useWebMidi({
+    enabled: true,
+    onNoteOn: ({ note }) => {
+      const n = note % 4;
+      if (note === 36 || n === 0) playPercKick(true, 0.34);
+      else if (note === 38 || n === 1) playPercRim(true, 0.24);
+      else if (note === 75 || n === 2) playPercClave(true, 0.26);
+      else playShaker(true, 0.16);
+    }
+  });
 
   const timerRef = useRef<number | null>(null);
   const nextTimeRef = useRef<number>(0);
@@ -274,7 +299,11 @@ export function BodyPercussionRoutineLab() {
   }, []);
 
   useEffect(() => {
-    return () => stopPlayback();
+    window.addEventListener(STOP_ALL_AUDIO_EVENT, stopPlayback);
+    return () => {
+      window.removeEventListener(STOP_ALL_AUDIO_EVENT, stopPlayback);
+      stopPlayback();
+    };
   }, [stopPlayback]);
 
   const scheduleStep = useCallback((stepIdx: number, audioTime: number) => {
@@ -379,6 +408,38 @@ export function BodyPercussionRoutineLab() {
     }));
   };
 
+  const recordMaterialPractice = (mat: RoutineMaterial, isClean: boolean) => {
+    setAdaptiveWeights((prev) =>
+      recordAdaptiveAttempt(prev, {
+        id: mat.id,
+        label: mat.title,
+        scope: "corporal",
+        isCorrect: isClean
+      })
+    );
+    const nextHits = sessionHits + (isClean ? 1 : 0);
+    const nextAtt = sessionAttempts + 1;
+    setSessionHits(nextHits);
+    setSessionAttempts(nextAtt);
+    if (nextAtt >= 4) {
+      const pct = Math.round((nextHits / nextAtt) * 100);
+      if (pct >= AUTO_UNLOCK_ACCURACY_PCT) {
+        const nextIdx = activeStageIdx + 1;
+        if (nextIdx < STAGES.length && !isStageUnlocked(nextIdx)) {
+          const nextName = STAGES[nextIdx][0];
+          unlockStage(nextName);
+          setUnlockNotice(`¡${pct}% de precisión! Etapa "${nextName}" desbloqueada automáticamente.`);
+        } else {
+          const nextBpm = Math.min(140, bpm + 5);
+          setBpm(nextBpm);
+          setUnlockNotice(`¡${pct}% de precisión! Velocidad subida a ${nextBpm} BPM.`);
+        }
+        setSessionHits(0);
+        setSessionAttempts(0);
+      }
+    }
+  };
+
   const filteredGlossary = useMemo(() => {
     const q = glossaryQuery.trim().toLowerCase();
     if (!q) return GLOSSARY;
@@ -434,14 +495,58 @@ export function BodyPercussionRoutineLab() {
             ))}
           </div>
 
+          {midi.inputs.length > 0 && (
+            <div className="px-2.5 py-1.5 rounded-lg border border-emerald-500/40 bg-emerald-500/10 text-xs font-mono text-emerald-700 dark:text-emerald-300">
+              MIDI IN ({midi.inputs.length})
+            </div>
+          )}
+
           <div className="px-3 py-1.5 rounded-lg border border-line bg-canvas text-xs font-mono text-ink">
             Hoy: <strong>{stageProgressSummary.todayCount}</strong> · Dominados:{" "}
             <strong>
               {stageProgressSummary.mastered}/{stageProgressSummary.total}
             </strong>
+            {sessionAttempts > 0 && (
+              <>
+                {" "}· Sesión: <strong>{Math.round((sessionHits / sessionAttempts) * 100)}%</strong>
+              </>
+            )}
           </div>
         </div>
       </div>
+
+      {/* Auto-unlock banner (>=85%) */}
+      {unlockNotice && (
+        <div className="flex items-center justify-between gap-2 rounded-xl border border-emerald-500/40 bg-emerald-500/10 px-3.5 py-2 text-xs text-emerald-800 dark:text-emerald-200">
+          <span className="font-semibold">{unlockNotice}</span>
+          <button type="button" onClick={() => setUnlockNotice(null)} className="text-[11px] underline cursor-pointer">
+            Ocultar
+          </button>
+        </div>
+      )}
+
+      {/* Discreet 'Celdas a reforzar' bar */}
+      {(() => {
+        const weakMats = getWeakItems(adaptiveWeights, "corporal", 4);
+        if (weakMats.length === 0) return null;
+        return (
+          <div className="flex flex-wrap items-center gap-1.5 rounded-xl border border-amber-500/35 bg-amber-500/5 px-3 py-2 text-[11px]">
+            <span className="font-semibold text-amber-700 dark:text-amber-300 mr-1">
+              Celdas a reforzar:
+            </span>
+            {weakMats.map((w) => (
+              <button
+                key={w.id}
+                type="button"
+                onClick={() => handleSelectMaterial(w.id)}
+                className="px-2 py-0.5 rounded-md bg-surface border border-amber-500/30 font-mono text-ink hover:border-accent cursor-pointer"
+              >
+                {w.label} <strong className="text-amber-600">×{w.weight}</strong>
+              </button>
+            ))}
+          </div>
+        );
+      })()}
 
       {/* Stage selector with progressive unlock */}
       <div className="grid sm:grid-cols-3 gap-2.5">
@@ -594,6 +699,20 @@ export function BodyPercussionRoutineLab() {
                 className={`w-3.5 h-3.5 ${isSelectedMastered ? "fill-current" : ""}`}
               />
               {isSelectedMastered ? "Ya lo domino" : "Marcar dominado"}
+            </button>
+            <button
+              type="button"
+              onClick={() => recordMaterialPractice(selectedMat, false)}
+              className="px-2.5 py-1.5 rounded-lg text-xs font-semibold border border-amber-500/50 bg-amber-500/10 text-amber-700 dark:text-amber-300 hover:bg-amber-500/20 cursor-pointer"
+            >
+              Reforzar (×2–3)
+            </button>
+            <button
+              type="button"
+              onClick={() => recordMaterialPractice(selectedMat, true)}
+              className="px-2.5 py-1.5 rounded-lg text-xs font-semibold border border-emerald-500/50 bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 hover:bg-emerald-500/20 cursor-pointer"
+            >
+              Salió limpia
             </button>
           </div>
         </div>

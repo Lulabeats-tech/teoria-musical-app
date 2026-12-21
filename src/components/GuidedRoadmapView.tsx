@@ -8,8 +8,14 @@ import {
   Pause,
   Play,
   RotateCcw,
+  Sparkles,
   StickyNote,
 } from "lucide-react";
+import { getCatalogBundle } from "../catalog/masterCatalog";
+import {
+  getRecommendedStudyQueue,
+  type StudyRecommendation,
+} from "../catalog/projections/nextStudyEngine";
 import {
   useInstrument,
   type InstrumentProfile,
@@ -19,11 +25,13 @@ import {
   type NavigationTarget,
 } from "../context/PracticeContext";
 import { SECTION_BY_ID } from "../lib/data";
+import { loadProgress, type StudyProgress } from "../lib/storage";
 
 export type StudyLevel = "inicial" | "intermedio" | "avanzado";
 export type MasterPlanMonth = 1 | 2 | 3 | 4 | 5 | 6;
 
 interface GuidedRoadmapViewProps {
+  progress?: StudyProgress;
   onLogMinutes?: (minutes: number) => void;
 }
 
@@ -171,7 +179,7 @@ function formatTimer(seconds: number): string {
   return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
 }
 
-export function GuidedRoadmapView({ onLogMinutes }: GuidedRoadmapViewProps) {
+export function GuidedRoadmapView({ progress, onLogMinutes }: GuidedRoadmapViewProps) {
   const {
     instrumentProfile,
     setInstrumentProfile,
@@ -184,6 +192,32 @@ export function GuidedRoadmapView({ onLogMinutes }: GuidedRoadmapViewProps) {
   const [state, setState] = useState<RoadmapStorageState>(loadInitialState);
   const [secondsLeft, setSecondsLeft] = useState<number>(45 * 60);
   const [timerRunning, setTimerRunning] = useState(false);
+
+  const effectiveProgress = useMemo(
+    () => progress ?? loadProgress(),
+    [progress]
+  );
+
+  const studyQueue = useMemo<StudyRecommendation[]>(() => {
+    try {
+      const bundle = getCatalogBundle();
+      return getRecommendedStudyQueue(bundle, effectiveProgress, 4);
+    } catch {
+      return [];
+    }
+  }, [effectiveProgress]);
+
+  const handleLaunchRecommendation = (rec: StudyRecommendation) => {
+    setActiveKeyPc(rec.suggestedKeyPc);
+    navigateToTool({
+      pillar: rec.targetPillar,
+      subTab: rec.targetSubTab,
+      toolId: rec.targetToolId,
+      rootKey: rec.suggestedKeyPc,
+      sectionId: rec.sectionId,
+      instrument: activeInstrumentChoice,
+    });
+  };
 
   useEffect(() => {
     try {
@@ -630,6 +664,86 @@ export function GuidedRoadmapView({ onLogMinutes }: GuidedRoadmapViewProps) {
             <span className="text-muted">{state.yesterdayNote}</span>
           </div>
         </div>
+      )}
+
+      {/* Intelligent Daily Queue: "Qué estudiar ahora" */}
+      {studyQueue.length > 0 && (
+        <section
+          aria-label="Qué estudiar ahora"
+          className="bg-surface border border-line rounded-xl p-5 space-y-4"
+        >
+          <div className="flex flex-wrap items-baseline justify-between gap-2">
+            <div>
+              <h2 className="font-display text-xl font-semibold text-ink inline-flex items-center gap-2">
+                <Sparkles className="w-4 h-4 text-accent" aria-hidden="true" />
+                Qué estudiar ahora
+              </h2>
+              <p className="text-xs text-muted mt-0.5">
+                Cola personalizada según tus repasos FSRS, celdas rítmicas a reforzar, prerrequisitos desbloqueados y rutina activa.
+              </p>
+            </div>
+            <span className="text-[11px] font-medium text-muted tabular-nums">
+              {studyQueue.length} sugerencias priorizadas
+            </span>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+            {studyQueue.map((rec) => {
+              const badgeTone =
+                rec.kind === "fsrs_due"
+                  ? "text-amber-800 bg-amber-50 border-amber-200"
+                  : rec.kind === "weak_rhythm"
+                  ? "text-rose-800 bg-rose-50 border-rose-200"
+                  : rec.kind === "next_unlocked"
+                  ? "text-emerald-800 bg-emerald-50 border-emerald-200"
+                  : "text-accent bg-accent-soft border-accent/25";
+
+              return (
+                <article
+                  key={rec.id}
+                  className="bg-canvas border border-line rounded-xl p-4 flex flex-col justify-between gap-3"
+                >
+                  <div className="space-y-1.5 min-w-0">
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <span
+                        className={`text-[11px] font-semibold px-2 py-0.5 rounded-md border ${badgeTone}`}
+                      >
+                        {rec.badge}
+                      </span>
+                      <span className="text-[11px] text-muted tabular-nums">
+                        {rec.durationLabel} · Tono {rec.suggestedKeyName}
+                      </span>
+                    </div>
+                    <h3 className="font-display text-base font-semibold text-ink leading-snug break-words">
+                      {rec.title}
+                    </h3>
+                    <p className="text-xs text-muted leading-relaxed break-words">
+                      {rec.reason}
+                    </p>
+                  </div>
+
+                  <div className="pt-2 border-t border-line/70 flex items-center justify-between gap-2">
+                    <span className="text-[11px] text-muted truncate">
+                      {rec.targetPillar === "aprender"
+                        ? "Abrir lectura en Aprender"
+                        : rec.targetPillar === "ruta"
+                        ? "Continuar en Rutina"
+                        : `Abrir en Cabina (${rec.suggestedKeyName})`}
+                    </span>
+                    <button
+                      type="button"
+                      onClick={() => handleLaunchRecommendation(rec)}
+                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-accent text-white hover:bg-accent-hover text-xs font-semibold cursor-pointer transition-colors shrink-0"
+                    >
+                      Iniciar
+                      <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+                    </button>
+                  </div>
+                </article>
+              );
+            })}
+          </div>
+        </section>
       )}
 
       {/* 3-Click Profile Onboarding + 4-Day Key Rotation */}

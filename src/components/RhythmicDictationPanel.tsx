@@ -6,7 +6,8 @@ import {
   playPercClave,
   playPercKick,
   playPercRim,
-  speakSpanish
+  speakSpanish,
+  STOP_ALL_AUDIO_EVENT
 } from "../lib/audio";
 import rhythmArchive from "../data/rhythmArchive.json";
 import {
@@ -17,9 +18,29 @@ import {
 } from "../data/rhythmDictationCells";
 import { todayISO, type FsrsCard } from "../lib/fsrsScheduler";
 import { STORAGE_KEYS, STORAGE_SYNC_EVENTS } from "../lib/storage";
+import {
+  AUTO_UNLOCK_ACCURACY_PCT,
+  getWeakItems,
+  loadAdaptiveWeights,
+  pickWeightedItem,
+  recordAdaptiveAttempt,
+  type AdaptiveWeightsMap
+} from "../lib/adaptiveRhythmWeights";
+import { useWebMidi } from "../hooks/useWebMidi";
 
 const STATS_KEY = STORAGE_KEYS.RHYTHM_DICTATION;
 const FSRS_STORAGE_KEY = STORAGE_KEYS.FSRS_DECK;
+
+const RCS_SIGNAL_OPTIONS = [
+  { signal: "orig", name: "Original" },
+  { signal: "∅ neg", name: "Ritmo negativo" },
+  { signal: "×3/2", name: "Aument. 3/2" },
+  { signal: "×4/3", name: "Aument. 4/3" },
+  { signal: "×3/4", name: "Dismin. 3/4" },
+  { signal: "×2/3", name: "Dismin. 2/3" },
+  { signal: "+1", name: "Desplaza +1" },
+  { signal: "−1", name: "Desplaza −1" }
+];
 
 interface DictationStats {
   correct: number;
@@ -226,6 +247,18 @@ export function RhythmicDictationPanel() {
   const [sentToFsrs, setSentToFsrs] = useState(false);
   const [activeRcsSignal, setActiveRcsSignal] = useState<string>("orig");
   const [rcsVoiceCues, setRcsVoiceCues] = useState<boolean>(true);
+  const [adaptiveWeights, setAdaptiveWeights] = useState<AdaptiveWeightsMap>(loadAdaptiveWeights);
+  const [sessionHits, setSessionHits] = useState<number>(0);
+  const [sessionAttempts, setSessionAttempts] = useState<number>(0);
+  const [unlockNotice, setUnlockNotice] = useState<string | null>(null);
+
+  // Plug & play MIDI input: pressing a key plays a crisp rim click for rhythmic pulse checks
+  const midi = useWebMidi({
+    enabled: true,
+    onNoteOn: () => {
+      playPercRim(true, 0.2);
+    }
+  });
 
   const schedulerRef = useRef<AudioPrecisionScheduler | null>(null);
   const timersRef = useRef<number[]>([]);
@@ -255,7 +288,11 @@ export function RhythmicDictationPanel() {
   }, []);
 
   useEffect(() => {
-    return () => stopPlayback();
+    window.addEventListener(STOP_ALL_AUDIO_EVENT, stopPlayback);
+    return () => {
+      window.removeEventListener(STOP_ALL_AUDIO_EVENT, stopPlayback);
+      stopPlayback();
+    };
   }, [stopPlayback]);
 
   const playCell = useCallback(
@@ -411,6 +448,24 @@ export function RhythmicDictationPanel() {
     [bpm, rcsVoiceCues, stopPlayback, withPulseBed]
   );
 
+  const checkAutoUnlock = (nextHits: number, nextAttempts: number) => {
+    if (nextAttempts < 4) return;
+    const pct = Math.round((nextHits / nextAttempts) * 100);
+    if (pct >= AUTO_UNLOCK_ACCURACY_PCT) {
+      if (level < 4) {
+        const nextLvl = (level + 1) as 1 | 2 | 3 | 4;
+        setLevel(nextLvl);
+        setUnlockNotice(`¡${pct}% de precisión! Nivel ${nextLvl} desbloqueado automáticamente.`);
+      } else {
+        const nextBpm = Math.min(136, bpm + 5);
+        setBpm(nextBpm);
+        setUnlockNotice(`¡${pct}% de precisión! Tempo subido a ${nextBpm} BPM.`);
+      }
+      setSessionHits(0);
+      setSessionAttempts(0);
+    }
+  };
+
   const handleChoose = (cell: RhythmCell) => {
     if (selectedId) return;
     setSelectedId(cell.id);
@@ -420,13 +475,64 @@ export function RhythmicDictationPanel() {
       total: prev.total + 1,
       streak: isCorrect ? prev.streak + 1 : 0
     }));
+    setAdaptiveWeights((prev) =>
+      recordAdaptiveAttempt(prev, {
+        id: round.target.id,
+        label: round.target.label,
+        scope: "dictado",
+        isCorrect
+      })
+    );
+    const nextHits = sessionHits + (isCorrect ? 1 : 0);
+    const nextAtt = sessionAttempts + 1;
+    setSessionHits(nextHits);
+    setSessionAttempts(nextAtt);
+    checkAutoUnlock(nextHits, nextAtt);
+  };
+
+  const handleRcsSelfScore = (isClean: boolean) => {
+    const label = `${round.target.label} (${activeRcsSignal === "orig" ? "Original" : activeRcsSignal})`;
+    const itemId = `${round.target.id}__${activeRcsSignal}`;
+    setAdaptiveWeights((prev) =>
+      recordAdaptiveAttempt(prev, {
+        id: itemId,
+        label,
+        scope: "rcs",
+        isCorrect: isClean
+      })
+    );
+    const nextHits = sessionHits + (isClean ? 1 : 0);
+    const nextAtt = sessionAttempts + 1;
+    setSessionHits(nextHits);
+    setSessionAttempts(nextAtt);
+    checkAutoUnlock(nextHits, nextAtt);
+
+    // Pick next RCS transformation weighted by weak items (2x-3x)
+    const nextSig = pickWeightedItem(
+      RCS_SIGNAL_OPTIONS,
+      adaptiveWeights,
+      "rcs",
+      (o) => `${round.target.id}__${o.signal}`,
+      activeRcsSignal
+    );
+    setActiveRcsSignal(nextSig.signal);
+    handleNextRound(level);
   };
 
   const handleNextRound = (nextLevel = level) => {
     stopPlayback();
     setSelectedId(null);
     setSentToFsrs(false);
-    setRound(buildDictationRound(nextLevel, round.target.id));
+    // Try up to 4 candidate rounds to surface weak cells 2x-3x more often
+    let candidate = buildDictationRound(nextLevel, round.target.id);
+    const weakPool = getWeakItems(adaptiveWeights, panelMode === "rcs" ? "rcs" : "dictado", 6);
+    if (weakPool.length > 0 && Math.random() < 0.65) {
+      for (let i = 0; i < 4; i++) {
+        if (weakPool.some((w) => w.id.startsWith(candidate.target.id))) break;
+        candidate = buildDictationRound(nextLevel, round.target.id);
+      }
+    }
+    setRound(candidate);
   };
 
   const handleSendToFsrs = () => {
@@ -487,7 +593,17 @@ export function RhythmicDictationPanel() {
           </button>
         </div>
 
-        <div className="flex items-center gap-3 text-xs font-mono">
+        <div className="flex flex-wrap items-center gap-2 text-xs font-mono">
+          {midi.inputs.length > 0 && (
+            <span className="rounded-lg border border-emerald-500/40 bg-emerald-500/10 px-2.5 py-1 text-emerald-700 dark:text-emerald-300">
+              MIDI IN ({midi.inputs.length})
+            </span>
+          )}
+          {sessionAttempts > 0 && (
+            <span className="rounded-lg border border-line bg-canvas px-2.5 py-1 text-muted">
+              Sesión: <strong className="text-ink">{Math.round((sessionHits / sessionAttempts) * 100)}%</strong> ({sessionHits}/{sessionAttempts})
+            </span>
+          )}
           {panelMode === "dictado" && (
             <>
               <span className="rounded-lg border border-line bg-canvas px-2.5 py-1 text-ink">
@@ -500,6 +616,41 @@ export function RhythmicDictationPanel() {
           )}
         </div>
       </div>
+
+      {/* Auto-unlock banner (>= 85% accuracy) */}
+      {unlockNotice && (
+        <div className="flex items-center justify-between gap-2 rounded-xl border border-emerald-500/40 bg-emerald-500/10 px-3.5 py-2 text-xs text-emerald-800 dark:text-emerald-200">
+          <span className="font-semibold">{unlockNotice}</span>
+          <button
+            type="button"
+            onClick={() => setUnlockNotice(null)}
+            className="text-[11px] underline cursor-pointer"
+          >
+            Ocultar
+          </button>
+        </div>
+      )}
+
+      {/* Discreet 'Celdas a reforzar' indicator */}
+      {(() => {
+        const weakList = getWeakItems(adaptiveWeights, panelMode === "rcs" ? "rcs" : "dictado", 4);
+        if (weakList.length === 0) return null;
+        return (
+          <div className="flex flex-wrap items-center gap-1.5 rounded-xl border border-amber-500/35 bg-amber-500/5 px-3 py-2 text-[11px]">
+            <span className="font-semibold text-amber-700 dark:text-amber-300 mr-1">
+              Celdas a reforzar:
+            </span>
+            {weakList.map((w) => (
+              <span
+                key={w.id}
+                className="px-2 py-0.5 rounded-md bg-surface border border-amber-500/30 font-mono text-ink"
+              >
+                {w.label} <strong className="text-amber-600">×{w.weight}</strong>
+              </span>
+            ))}
+          </div>
+        );
+      })()}
 
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div>
@@ -704,6 +855,20 @@ export function RhythmicDictationPanel() {
               >
                 <RefreshCw className="h-3.5 w-3.5" />
                 Siguiente ejercicio
+              </button>
+              <button
+                type="button"
+                onClick={() => handleRcsSelfScore(false)}
+                className="inline-flex items-center gap-1 rounded-lg border border-amber-500/50 bg-amber-500/10 px-3 py-2 text-xs font-semibold text-amber-700 dark:text-amber-300 hover:bg-amber-500/20 cursor-pointer"
+              >
+                Reforzar (×2–3)
+              </button>
+              <button
+                type="button"
+                onClick={() => handleRcsSelfScore(true)}
+                className="inline-flex items-center gap-1 rounded-lg border border-emerald-500/50 bg-emerald-500/10 px-3 py-2 text-xs font-semibold text-emerald-700 dark:text-emerald-300 hover:bg-emerald-500/20 cursor-pointer"
+              >
+                Salió limpia
               </button>
               <label className="inline-flex items-center gap-1.5 text-xs text-muted cursor-pointer ml-1">
                 <input

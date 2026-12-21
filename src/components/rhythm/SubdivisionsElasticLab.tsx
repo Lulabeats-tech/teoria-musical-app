@@ -7,7 +7,8 @@ import {
   playPercKick,
   playPercRim,
   speakSpanish,
-  cancelSpeech
+  cancelSpeech,
+  STOP_ALL_AUDIO_EVENT
 } from "../../lib/audio";
 
 type LabMode = "subdivisiones" | "adapt" | "amalgamas" | "elastic";
@@ -81,7 +82,13 @@ export function SubdivisionsElasticLab() {
     setElasticActiveIdx(0);
   }, []);
 
-  useEffect(() => () => stop(), [stop]);
+  useEffect(() => {
+    window.addEventListener(STOP_ALL_AUDIO_EVENT, stop);
+    return () => {
+      window.removeEventListener(STOP_ALL_AUDIO_EVENT, stop);
+      stop();
+    };
+  }, [stop]);
 
   const activeBraff = BRAFF_PRESETS.find((p) => p.id === braffId) ?? BRAFF_PRESETS[0];
 

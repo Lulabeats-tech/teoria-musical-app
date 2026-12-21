@@ -3,6 +3,9 @@
 let audioCtx: AudioContext | null = null;
 let droneNodes: { oscs: OscillatorNode[]; master: GainNode } | null = null;
 
+export const STOP_ALL_AUDIO_EVENT = "cm:stop-all-audio";
+const activeSchedulers = new Set<{ stop: () => void }>();
+
 function getContext(): AudioContext | null {
   try {
     if (!audioCtx) {
@@ -920,12 +923,14 @@ export class AudioPrecisionScheduler {
     this.currentStep = startStepIndex % this.totalSteps;
     this.completedLoops = 0;
     this.isRunning = true;
+    activeSchedulers.add(this);
     this.nextNoteTime = ctx.currentTime + 0.04;
     this.runLoop();
   }
 
   public stop(): void {
     this.isRunning = false;
+    activeSchedulers.delete(this);
     if (this.timerId !== null) {
       window.clearTimeout(this.timerId);
       this.timerId = null;
@@ -1196,4 +1201,28 @@ export function computeEuclideanRhythm(hits: number, steps: number, rotation = 0
   return raw.map((_, i) => raw[(i - rot + n) % n]);
 }
 
-
+/**
+ * Globally halts every active audio source in the application:
+ * drone oscillators, all active AudioPrecisionScheduler instances,
+ * Spanish speech synthesis, and broadcasts STOP_ALL_AUDIO_EVENT so
+ * component-level lookahead loops can stop cleanly.
+ */
+export function stopAllAudio(): void {
+  stopDrone();
+  for (const sched of Array.from(activeSchedulers)) {
+    try {
+      sched.stop();
+    } catch {
+      // ignore individual teardown errors
+    }
+  }
+  activeSchedulers.clear();
+  cancelSpeech();
+  if (typeof window !== "undefined") {
+    try {
+      window.dispatchEvent(new Event(STOP_ALL_AUDIO_EVENT));
+    } catch {
+      // ignore event dispatch errors
+    }
+  }
+}
