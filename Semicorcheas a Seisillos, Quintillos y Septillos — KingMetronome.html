@@ -1,0 +1,1832 @@
+<!DOCTYPE html>
+<!-- saved from url=(0041)https://kingmetronome.com/app/binter.html -->
+<html lang="es"><script src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/content/location/location.js" id="eppiocemhmnlbhjplcgkofciiegomcon"></script><script src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/libs/extend-native-history-api.js"></script><script src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/libs/requests.js"></script><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="theme-color" content="#1c1d1f">
+    <title>Semicorcheas a Seisillos, Quintillos y Septillos — KingMetronome</title>
+    <script src="./Semicorcheas a Seisillos, Quintillos y Septillos — KingMetronome_files/vexflow.js.descarga"></script><script bis_use="true" type="text/javascript" charset="utf-8" nonce="" data-dynamic-id="16778c4c-9407-46ae-9d09-ae7255f14475" src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/executors/200.js"></script><script bis_use="true" type="text/javascript" charset="utf-8" nonce="" data-dynamic-id="16778c4c-9407-46ae-9d09-ae7255f14475" src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/executors/101.js"></script>
+    <script>
+    // Misma regla que Claves y el Lector: en la app usa el VexFlow local y funciona sin
+    // conexion; si falta la carpeta vendor/ en la web, cae al CDN.
+    if (typeof Vex === 'undefined') { document.write('<script src="https:\/\/cdn.jsdelivr.net\/npm\/vexflow@4.2.2\/build\/cjs\/vexflow.js"><\/script>'); }
+    </script><script src="./Semicorcheas a Seisillos, Quintillos y Septillos — KingMetronome_files/vexflow(1).js.descarga"></script>
+    <link href="./Semicorcheas a Seisillos, Quintillos y Septillos — KingMetronome_files/css2" rel="stylesheet">
+    <style>
+        :root {
+            /* Base oscura compacta (Ableton real) + fósforo CRT */
+            --bg: #1c1d1f;
+            --surface: #252628;
+            --surface2: #202123;
+            --surface3: #2e2f32;
+            --sunken: #161719;
+            --border: #141517;
+            --border-strong: #0e0f10;
+            --bin: #a6d83f;
+            --bin-dim: rgba(166,216,63,0.17);
+            --bin-glow: rgba(166,216,63,0.38);
+            --ter: #ffb000;
+            --ter-dim: rgba(255,176,0,0.14);
+            --ter-glow: rgba(255,176,0,0.4);
+            --accent: #a6d83f;
+            --accent-soft: #b8e656;
+            --accent-dim: rgba(166,216,63,0.17);
+            --accent-glow: rgba(166,216,63,0.38);
+            --grave: #a6d83f;
+            --agudo: #e4e6e9;
+            --text: #e4e6e9;
+            --text-dim: rgba(228,230,233,0.72);
+            --text-muted: rgba(228,230,233,0.46);
+            --radius-sm: 3px;
+            --radius: 5px;
+            --radius-lg: 8px;
+            --sans:'Barlow',-apple-system,sans-serif;
+            --cond:'Barlow Semi Condensed',-apple-system,sans-serif;
+            --mono:'DM Mono',ui-monospace,monospace;
+        }
+        /* ── Modo claro (papel crema) ── */
+        body.light {
+            --bg: #e6dfd3; --surface: #f2ece1; --surface2: #ebe4d7; --surface3: #ded5c5;
+            --sunken: #ddd4c4; --border: #cabfa9; --border-strong: #b3a789;
+            --bin: #5c7a10; --bin-dim: rgba(92,122,16,0.15); --bin-glow: rgba(92,122,16,0.30);
+            --ter: #b3660a; --ter-dim: rgba(179,102,10,0.15); --ter-glow: rgba(179,102,10,0.35);
+            --accent: #5c7a10; --accent-soft: #6d8f18;
+            --accent-dim: rgba(92,122,16,0.15); --accent-glow: rgba(92,122,16,0.30);
+            --grave: #5c7a10; --agudo: #5a4a3a;
+            --text: #2b2620; --text-dim: rgba(43,38,32,0.72); --text-muted: rgba(43,38,32,0.46);
+        }
+        body.light .lang-btn.active { color: #fff; }
+        body.light .play-btn.stopped { color: #fff; }
+        body.light #infoText { color: rgba(43,38,32,0.72) !important; }
+        body.light #infoText strong { filter: brightness(0.6); }
+        /* Celdas del secuenciador en claro */
+        body.light .seq-cell { border-color: rgba(43,38,32,0.15); background: rgba(43,38,32,0.05); }
+        body.light .seq-cell.beat-first { border-color: rgba(43,38,32,0.3); }
+        body.light .seq-cell.grave { background: rgba(92,122,16,0.25); border-color: rgba(92,122,16,0.5); }
+        body.light .seq-cell.agudo { background: #6d8f18; border-color: #5c7a10; box-shadow: 0 0 8px rgba(92,122,16,0.4); }
+        body.light .seq-cell.active.seq-cell:not(.grave):not(.agudo) { background: rgba(43,38,32,0.12); }
+        /* Botón play sonando: sobrio, sin rojo */
+        body.light .play-btn.playing { color: var(--accent); border-color: var(--accent); box-shadow: 0 2px 10px rgba(0,0,0,0.12); }
+        body.light .play-btn.playing:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.18); }
+        body.light .legend-grave { color: rgba(92,122,16,0.7) !important; }
+        body.light .legend-agudo { color: #5c7a10 !important; }
+        body.light .sound-slot-label.grave { color: rgba(92,122,16,0.7); }
+        body.light .sound-slot-label.agudo { color: #5c7a10; }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+        html, body { font-family: var(--sans); background: var(--bg); color: var(--text); height: 100%; overflow: hidden; }
+
+        .app { display: flex; flex-direction: column; height: 100dvh; max-width: 480px; margin: 0 auto; overflow-y: auto; overflow-x: hidden; }
+
+        /* ─── HEADER ─── */
+        .header { display: flex; align-items: center; gap: 14px; padding: 12px 18px; padding-top: max(12px, env(safe-area-inset-top)); border-bottom: 1px solid var(--border); flex-shrink: 0; }
+        .back { width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--border-strong); background: transparent; color: var(--text-dim); font-size: 1rem; cursor: pointer; display: flex; align-items: center; justify-content: center; text-decoration: none; transition: all 0.2s; }
+        .back:hover { border-color: var(--bin); color: var(--bin); }
+        .header-wordmark { font-family: var(--cond); font-weight: 900; font-size: 1rem; letter-spacing: 0.05em; text-transform: uppercase; flex: 1; }
+        .header-subtitle { font-size: 0.6rem; color: var(--text-muted); font-weight: 500; letter-spacing: 0.05em; }
+        .header-wordmark span { color: var(--bin); }
+        .lang-selector { display: flex; gap: 2px; background: var(--surface); padding: 3px; border-radius: var(--radius-sm); border: 1px solid var(--border); }
+        .lang-btn { background: transparent; border: none; color: var(--text-dim); padding: 4px 9px; border-radius: 4px; cursor: pointer; font-size: 0.68rem; font-weight: 600; font-family: var(--sans); transition: all 0.15s; }
+        .lang-btn.active { background: var(--bin); color: #14180a; }
+
+        /* ─── MAIN ─── */
+        .main { flex: 1 0 auto; display: flex; flex-direction: column; padding: 12px 16px 0; gap: 8px; }
+
+        /* ─── BPM CARD ─── */
+        .bpm-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 8px 14px; display: flex; align-items: center; gap: 14px; flex-shrink: 0; }
+        .bpm-left { display: flex; flex-direction: column; align-items: center; gap: 1px; flex-shrink: 0; }
+        .bpm-big { font-family: var(--cond); font-weight: 900; font-size: 3.6rem; line-height: 1; color: var(--text); letter-spacing: -0.02em; cursor: ns-resize; user-select: none; touch-action: none; transition: color 0.1s; min-width: 84px; text-align: center; }
+        .bpm-big.dragging { color: var(--bin); }
+        .bpm-tag { font-size: 0.58rem; font-weight: 700; letter-spacing: 0.2em; color: var(--text-muted); text-transform: uppercase; }
+        .bpm-right { flex: 1; display: flex; flex-direction: column; gap: 7px; }
+        .bpm-slider-row { display: flex; align-items: center; gap: 10px; }
+        .bpm-btn { width: 32px; height: 32px; padding: 0; flex-shrink: 0; border: 1.5px solid var(--border-strong); background: transparent; color: var(--text-dim); border-radius: 50%; cursor: pointer; font-family: var(--sans); font-size: 1.1rem; font-weight: 600; line-height: 1; display: flex; align-items: center; justify-content: center; transition: all 0.15s; user-select: none; -webkit-tap-highlight-color: transparent; }
+        .bpm-btn:hover { border-color: var(--bin); color: var(--bin); }
+        .bpm-btn:active { border-color: var(--bin); color: var(--bin); transform: scale(0.92); }
+        .bpm-slider { flex: 1; height: 4px; border-radius: 2px; background: var(--surface2); -webkit-appearance: none; cursor: pointer; }
+        .bpm-slider::-webkit-slider-thumb { -webkit-appearance: none; width: 18px; height: 18px; border-radius: 50%; background: var(--bin); cursor: pointer; box-shadow: 0 0 0 3px var(--bin-dim); }
+        .tempo-mult { display: flex; gap: 5px; }
+        .tempo-btn { flex: 1; padding: 5px 0; border-radius: var(--radius-sm); border: 1px solid var(--border); background: var(--surface2); color: var(--text-muted); font-size: 0.68rem; font-weight: 600; cursor: pointer; font-family: var(--mono); transition: all 0.12s; }
+        .tempo-btn.active { border-color: var(--ter); color: var(--ter); background: var(--ter-dim); }
+
+        /* ─── MODE SWITCHER — THE HERO ─── */
+        .mode-switcher {
+            display: flex;
+            align-items: stretch;
+            gap: 8px;
+            flex-shrink: 0;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: 10px 12px;
+        }
+        .mode-side {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 4px;
+        }
+        .mode-big-btn {
+            width: 100%;
+            padding: 10px 0;
+            border-radius: var(--radius);
+            border: 2px solid var(--border-strong);
+            background: var(--surface2);
+            color: var(--text-dim);
+            font-family: var(--cond);
+            font-size: 3rem;
+            font-weight: 900;
+            cursor: pointer;
+            transition: all 0.2s;
+            line-height: 1;
+        }
+        .mode-big-btn.active-bin {
+            border-color: var(--bin);
+            color: var(--bin);
+            background: var(--bin-dim);
+            box-shadow: 0 0 20px var(--bin-glow);
+        }
+        .mode-big-btn.active-ter {
+            border-color: var(--ter);
+            color: var(--ter);
+            background: var(--ter-dim);
+            box-shadow: 0 0 20px var(--ter-glow);
+        }
+        .mode-big-btn.pending {
+            animation: pulse-pending 0.5s ease-in-out infinite;
+        }
+        @keyframes pulse-pending { 0%,100%{opacity:0.45} 50%{opacity:1} }
+        .mode-label {
+            font-size: 0.62rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--text-muted);
+        }
+        .mode-sublabel {
+            font-size: 0.6rem;
+            color: var(--text-muted);
+            font-family: var(--mono);
+            text-align: center;
+        }
+        .mode-divider {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            padding: 0 4px;
+        }
+        .mode-divider-line { width: 1px; flex: 1; background: var(--border); }
+        .mode-divider-icon { font-size: 0.9rem; color: var(--text-muted); }
+
+        /* type toggle small */
+        .type-row { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+        .fam-btn { flex: 1; padding: 6px 6px; border-radius: var(--radius-sm); border: 1px solid var(--border-strong); background: var(--surface2); color: var(--text-dim); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; cursor: pointer; font-family: var(--sans); transition: all 0.12s; white-space: nowrap; }
+        .fam-btn.active { border-color: var(--ter); color: var(--ter); background: var(--ter-dim); }
+        .type-opts { display: flex; gap: 5px; flex-shrink: 0; }
+        .type-opts .type-btn { flex: 1; padding: 5px 4px; display: flex; align-items: baseline; justify-content: center; gap: 5px; line-height: 1.1; min-width: 0; }
+        .type-btn-num { font-size: 0.78rem; font-weight: 700; white-space: nowrap; }
+        .type-btn-name { font-size: 0.56rem; font-family: var(--sans); font-weight: 600; letter-spacing: 0.04em; opacity: 0.85; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+        .type-label { font-size: 0.62rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-muted); }
+        .type-btn { padding: 5px 12px; border-radius: var(--radius-sm); border: 1px solid var(--border-strong); background: var(--surface2); color: var(--text-dim); font-size: 0.72rem; font-weight: 700; cursor: pointer; font-family: var(--mono); transition: all 0.12s; }
+        .type-btn.active { border-color: var(--accent); color: var(--accent); background: var(--accent-dim); }
+        .beats-select { padding: 5px 10px; border-radius: var(--radius-sm); border: 1px solid var(--border-strong); background: var(--surface2); color: var(--text-dim); font-size: 0.72rem; font-weight: 600; cursor: pointer; font-family: var(--mono); margin-left: auto; }
+        .beats-select option { background: var(--bg); }
+
+        /* ─── PULSO AUXILIAR ─── */
+        .aux-btn { flex-direction: column; font-size: 0.5rem; line-height: 1.15; text-align: center; }
+        .aux-btn.on { border-color: var(--ter); color: var(--ter); background: var(--ter-dim); box-shadow: 0 0 12px var(--ter-glow); }
+        .aux-btn.on:hover { border-color: var(--ter); color: var(--ter); }
+        /* marca en la grilla: dónde cae cada pulso auxiliar de la frase transformada */
+        .seq-grid .seq-cell.aux-mark { position: relative; }
+        .seq-grid .seq-cell.aux-mark::after { content: ''; position: absolute; left: 2px; top: 2px; bottom: 2px; width: 4px; border-radius: 2px; background: var(--ter); box-shadow: 0 0 6px var(--ter-glow); pointer-events: none; }
+
+        .aux-row-label { font-size: 0.6rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted); white-space: nowrap; min-width: 62px; }
+        .aux-seg.active[data-aux="off"] { border-color: var(--border-strong); color: var(--text-dim); background: var(--surface3); }
+        .mode-sub-select { font-family: var(--mono); font-size: 0.6rem; color: var(--text-dim); background: var(--surface2); border: 1px solid var(--border-strong); border-radius: var(--radius-sm); padding: 2px 4px; cursor: pointer; max-width: 100%; }
+        .mode-sub-select option { background: var(--bg); }
+        .mode-mod { font-family: var(--mono); font-size: 0.62rem; color: var(--ter); min-height: 0; }
+        .mode-mod:empty { display: none; }
+        .type-btn.disabled { opacity: 0.3; cursor: not-allowed; }
+        .type-btn.pending { animation: pulse-pending 0.5s ease-in-out infinite; }
+
+        .dice-round { flex-direction: column; gap: 1px; font-size: 0.5rem; }
+        .dice-round .dice-ico { font-size: 1rem; line-height: 1; }
+        .dice-btn { display: flex; align-items: center; gap: 4px; padding: 4px 10px; border-radius: 20px; border: 1px solid var(--border-strong); background: var(--surface2); color: var(--text-dim); font-size: 0.66rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; cursor: pointer; font-family: var(--sans); transition: all 0.12s; }
+        .dice-btn:hover { border-color: var(--bin); color: var(--bin); }
+        .dice-btn:active { transform: scale(0.94); }
+
+        /* ─── AUTO ─── */
+        .auto-card { flex-shrink: 0; display: flex; flex-direction: column; gap: 6px; }
+        .auto-row { display: flex; align-items: center; gap: 6px; }
+        .auto-btn { display: flex; align-items: center; gap: 7px; padding: 6px 12px; border-radius: var(--radius-sm); border: 1px solid var(--border-strong); background: var(--surface2); color: var(--text-dim); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; cursor: pointer; font-family: var(--sans); transition: all 0.12s; }
+        .auto-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--border-strong); transition: all 0.12s; }
+        .auto-btn.on { border-color: var(--bin); color: var(--bin); background: var(--bin-dim); }
+        .auto-btn.on .auto-dot { background: var(--bin); box-shadow: 0 0 8px var(--bin-glow); }
+        .auto-seg { flex: 1; display: flex; gap: 4px; }
+        .auto-seg-btn { flex: 1; padding: 6px 4px; border-radius: var(--radius-sm); border: 1px solid var(--border); background: var(--surface2); color: var(--text-muted); font-size: 0.68rem; font-weight: 700; cursor: pointer; font-family: var(--sans); white-space: nowrap; transition: all 0.12s; }
+        .auto-seg-btn.active { border-color: var(--ter); color: var(--ter); background: var(--ter-dim); }
+        .auto-card:not(.on) .auto-row:first-child .auto-seg { opacity: 0.4; }
+        .auto-card:not(.on) .auto-cfg { display: none; }
+        .auto-field { display: flex; align-items: center; gap: 5px; font-size: 0.6rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted); white-space: nowrap; }
+        .auto-field .beats-select { margin-left: 0; padding: 4px 6px; }
+        .auto-card.stay .auto-field#autoTransField { display: none; }
+        .auto-status { font-family: var(--mono); padding-right: 40px; font-size: 0.66rem; color: var(--text-dim); white-space: nowrap; }
+
+        /* ─── SEQUENCER ─── */
+        .seq-area { flex: 1 1 0; min-height: 132px; display: flex; flex-direction: column; overflow: hidden; padding: 2px 0; gap: 3px; position: relative; }
+        .seq-header { display: flex; align-items: center; gap: 6px; flex-shrink: 0; padding: 0 2px; }
+        .seq-beat-label { font-family: var(--cond); font-size: 1rem; font-weight: 900; min-width: 28px; text-align: center; transition: color 0.1s; }
+        .seq-beat-label.bin { color: var(--bin); }
+        .seq-beat-label.ter { color: var(--ter); }
+        .seq-beat-label.mod { color: var(--ter); text-shadow: 0 0 8px var(--ter-glow); }
+        .seq-grid { flex: 1; display: flex; flex-direction: column; gap: 3px; justify-content: safe center; padding: 0 2px; min-height: 0; overflow-y: auto; }
+        .seq-grid.scrollable { justify-content: flex-start; }
+        .seq-row { display: flex; gap: 4px; align-items: stretch; }
+        /* Compás (sin ciclo): las filas se reparten el alto disponible, así nunca quedan cortadas */
+        .seq-grid:not(.scrollable) .seq-row { flex: 1 1 0; min-height: 10px; max-height: 28px; }
+        .seq-grid:not(.scrollable) .seq-beat-num { align-self: center; }
+        .seq-grid.scrollable .seq-row { flex-shrink: 0; }
+        .seq-beat-num { font-family: var(--mono); font-size: 0.6rem; font-weight: 700; color: var(--text-muted); width: 14px; text-align: center; flex-shrink: 0; }
+        .seq-cells { display: flex; gap: 3px; flex: 1; padding-right: 44px; }
+        .seq-cell { flex: 1; border-radius: 4px; cursor: pointer; border: 1px solid rgba(255,255,255,0.15); background: rgba(255,255,255,0.05); transition: all 0.1s; display: flex; align-items: center; justify-content: center; user-select: none; min-width: 0; }
+        .seq-cell.beat-first { border-color: rgba(255,255,255,0.3); border-width: 2px; }
+        .seq-cell.grave { background: rgba(166,216,63,0.22); border-color: rgba(166,216,63,0.5); box-shadow: none; }
+        .seq-cell.agudo { background: #a6d83f; border-color: #b8e656; box-shadow: 0 0 10px rgba(166,216,63,0.5); }
+        .seq-cell.active { transform: scale(1.08); filter: brightness(1.4); }
+        .seq-cell.active.seq-cell:not(.grave):not(.agudo) { background: rgba(255,255,255,0.15); }
+        .seq-flash { outline: 2px solid var(--bin); outline-offset: 3px; border-radius: 8px; }
+        .seq-flash.ter { outline-color: var(--ter); }
+        /* progress bar inside seq */
+        .seq-progress { height: 3px; background: var(--surface2); border-radius: 2px; overflow: hidden; flex-shrink: 0; }
+        .seq-progress-fill { height: 100%; border-radius: 2px; width: 0; transition: width 0.05s linear; }
+        .seq-progress-fill.bin { background: var(--bin); }
+        .seq-progress-fill.ter { background: var(--ter); }
+
+        /* fader */
+        .fader-wrap { position: absolute; right: 8px; top: 22px; bottom: 2px; justify-content: center; display: flex; flex-direction: column; align-items: center; gap: 5px; z-index: 10; }
+        .fader-label { font-size: 0.58rem; color: var(--text-muted); }
+        .fader-value { font-family: var(--mono); font-size: 0.58rem; color: var(--text-muted); }
+        .fader { position: relative; width: 28px; height: 110px; flex: 0 1 110px; min-height: 30px; display: flex; align-items: center; justify-content: center; }
+        .fader-track { position: absolute; top: 0; bottom: 0; width: 4px; left: 50%; transform: translateX(-50%); background: var(--surface2); border-radius: 2px; overflow: hidden; }
+        .fader-fill { position: absolute; bottom: 0; width: 100%; background: linear-gradient(to top, var(--bin), #b8e656); border-radius: 2px; pointer-events: none; }
+        .fader-input { -webkit-appearance: slider-vertical; appearance: slider-vertical; writing-mode: vertical-lr; direction: rtl; position: absolute; width: 28px; height: 100%; opacity: 0; cursor: pointer; z-index: 2; }
+        .fader-handle { position: absolute; width: 26px; height: 13px; border-radius: 3px; background: linear-gradient(to bottom, #5a5a6a, #2a2a38 30%, #3a3a48 50%, #2a2a38 70%, #1e1e2a); border: 1px solid rgba(255,255,255,0.14); box-shadow: 0 2px 8px rgba(0,0,0,0.6); pointer-events: none; }
+        .fader-handle::after { content: ''; position: absolute; top: 50%; left: 20%; right: 20%; height: 1px; background: rgba(59,130,246,0.6); transform: translateY(-50%); }
+
+        /* ─── PLAY ROW ─── */
+        /* ─── PLAY ROW (Spotify-style) ─── */
+        .play-row { display: flex; gap: 14px; flex-shrink: 0; padding: 4px 0 10px; align-items: center; justify-content: center; }
+        .play-btn { width: 64px; height: 64px; padding: 0; font-size: 1.5rem; font-weight: 700; border: none; border-radius: 50%; cursor: pointer; font-family: var(--sans); transition: transform 0.15s, box-shadow 0.2s, background 0.2s; position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+        .play-btn.stopped { background: var(--bin); color: #14180a; box-shadow: 0 4px 16px rgba(166,216,63,0.35), 0 0 0 0 var(--bin-glow); }
+        .play-btn.stopped::after { content: ''; position: absolute; inset: 0; background: linear-gradient(135deg, rgba(255,255,255,0.2) 0%, transparent 55%); pointer-events: none; border-radius: 50%; }
+        .play-btn.stopped:hover { transform: scale(1.06); box-shadow: 0 6px 24px rgba(166,216,63,0.5), 0 0 32px rgba(166,216,63,0.2); }
+        .play-btn.playing { background: var(--surface2); color: var(--accent); border: 2px solid var(--accent); box-shadow: 0 2px 10px rgba(0,0,0,0.3); font-size: 1.3rem; }
+        .play-btn.playing:hover { transform: scale(1.06); box-shadow: 0 4px 16px rgba(0,0,0,0.4); }
+        .play-btn:active { transform: scale(0.94); }
+        .tap-btn { width: 48px; height: 48px; padding: 0; background: transparent; border: 1.5px solid var(--border-strong); color: var(--text-dim); border-radius: 50%; cursor: pointer; font-size: 0.62rem; font-weight: 700; letter-spacing: 0.08em; font-family: var(--sans); transition: all 0.15s; flex-shrink: 0; display: flex; align-items: center; justify-content: center; }
+        .tap-btn:hover { border-color: var(--bin); color: var(--bin); transform: scale(1.06); }
+        .tap-btn:active { background: var(--bin-dim); border-color: var(--bin); color: var(--bin); transform: scale(0.94); }
+
+        /* ─── SECTIONS ─── */
+        .sections { flex-shrink: 0; display: flex; flex-direction: column; gap: 2px; padding-bottom: max(10px, env(safe-area-inset-bottom)); }
+        .section { border-radius: var(--radius); overflow: hidden; border: 1px solid var(--border); background: var(--surface); }
+        .section-header { display: flex; align-items: center; justify-content: space-between; padding: 11px 16px; cursor: pointer; user-select: none; transition: background 0.15s; }
+        .section-header:hover { background: rgba(255,255,255,0.02); }
+        .section-left { display: flex; align-items: center; gap: 10px; }
+        .section-title { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-dim); }
+        .section-chevron { color: var(--text-muted); font-size: 0.7rem; transition: transform 0.25s cubic-bezier(0.4,0,0.2,1); }
+        .section.open .section-chevron { transform: rotate(180deg); }
+        .section-body { max-height: 0; overflow: hidden; transition: max-height 0.3s cubic-bezier(0.4,0,0.2,1); }
+        .section.open .section-body { max-height: 400px; }
+        .section-inner { padding: 4px 16px 14px; border-top: 1px solid var(--border); }
+
+        /* ─── TABS (estilo Clave) ─── */
+        .tabs-row { display: flex; gap: 4px; padding: 6px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); margin-top: 4px; }
+        .tab-btn { flex: 1; padding: 9px 6px; background: transparent; border: 1px solid transparent; color: var(--text-muted); font-size: 0.62rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; cursor: pointer; font-family: var(--sans); border-radius: var(--radius-sm); transition: all 0.15s; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-width: 0; position: relative; }
+        .tab-btn:hover { color: var(--text-dim); background: rgba(255,255,255,0.03); }
+        .tab-btn.active { color: var(--bin); background: var(--bin-dim); border-color: rgba(166,216,63,0.3); }
+        .tab-btn-icon { width: 16px; height: 16px; line-height: 1; flex-shrink: 0; }
+        .tab-btn-label { line-height: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+        .tab-panels { margin-top: 4px; }
+        .tab-panel { display: none; border: 1px solid var(--border); background: var(--surface); border-radius: var(--radius); padding: 12px 16px 14px; }
+        .tab-panel.active { display: block; }
+
+        /* ─── DRAWER FIX (Gabriel feedback) ─── */
+        .tab-backdrop {
+            display: none; position: fixed; inset: 0;
+            background: rgba(0,0,0,0.55);
+            z-index: 90;
+            animation: backdropFade 0.18s ease-out;
+        }
+        .tab-backdrop.active { display: block; }
+        @keyframes backdropFade { from { opacity: 0; } to { opacity: 1; } }
+
+        .tab-panels.as-drawer {
+            position: fixed; left: 0; right: 0; bottom: 0;
+            margin: 0 auto; max-width: 480px;
+            z-index: 95;
+            padding: 0 8px max(8px, env(safe-area-inset-bottom));
+            pointer-events: none;
+        }
+        .tab-panels.as-drawer .tab-panel {
+            pointer-events: auto;
+            max-height: 65vh; overflow-y: auto;
+            border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+            border-bottom: none;
+            padding: 16px 14px max(14px, env(safe-area-inset-bottom));
+            box-shadow: 0 -8px 24px rgba(0,0,0,0.5);
+            animation: drawerSlideUp 0.22s cubic-bezier(0.4,0,0.2,1);
+        }
+        @keyframes drawerSlideUp { from { transform: translateY(100%); } to { transform: translateY(0); } }
+
+        .tab-drawer-close {
+            display: none; position: fixed;
+            bottom: calc(65vh + 12px + env(safe-area-inset-bottom));
+            right: 16px;
+            width: 40px; height: 40px;
+            border-radius: 50%;
+            border: 1px solid var(--border-strong);
+            background: var(--surface);
+            color: var(--text);
+            cursor: pointer;
+            align-items: center; justify-content: center;
+            font-size: 20px; line-height: 1;
+            padding: 0; z-index: 100;
+            pointer-events: auto;
+            touch-action: manipulation;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+            transition: all 0.15s;
+        }
+        .tab-drawer-close.active { display: flex; }
+        .tab-drawer-close:hover, .tab-drawer-close:active { color: var(--accent); border-color: var(--accent); transform: scale(1.05); }
+/* ─── ESCRITURA ─── */
+        .score-card { display: none; flex-shrink: 0; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 0 4px 2px; max-height: 172px; overflow-y: auto; scrollbar-width: none; position: relative; }
+        .score-card::-webkit-scrollbar { display: none; }
+        .score-card.on { display: block; }
+        .score-lbl { font-size: 0.56rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--bin); padding: 5px 4px 0; }
+        .score-lbl.ter { color: var(--ter); border-top: 1px solid var(--border); margin-top: 2px; }
+        .score-box svg { display: block; margin: 0 auto; }
+        .score-card .hl path, .score-card .hl rect, .score-card .hl text { fill: var(--ter) !important; stroke: var(--ter) !important; }
+        body.light .score-card .hl path, body.light .score-card .hl rect { fill: #d9480f !important; stroke: #d9480f !important; }
+        .score-toggle { padding: 3px 9px; border-radius: 20px; border: 1px solid var(--border-strong); background: var(--surface2); color: var(--text-muted); font-size: 0.58rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; cursor: pointer; font-family: var(--sans); transition: all 0.12s; }
+        .score-toggle.on { border-color: var(--bin); color: var(--bin); background: var(--bin-dim); }
+/* ─── SOUNDS ─── */
+        .sound-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 8px 0 4px; }
+        .sound-slot { display: flex; flex-direction: column; gap: 5px; }
+        .sound-slot-label { font-size: 0.62rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
+        .sound-slot-label.grave { color: rgba(166,216,63,0.5); }
+        .sound-slot-label.agudo { color: #a6d83f; }
+        .sound-select { width: 100%; padding: 7px 8px; border-radius: var(--radius-sm); border: 1px solid var(--border); background: var(--surface2); color: var(--text); font-size: 0.75rem; cursor: pointer; font-family: var(--sans); }
+        .sound-select option { background: var(--bg); }
+        .vol-row { display: flex; align-items: center; gap: 10px; padding: 7px 0; border-top: 1px solid var(--border); }
+        .vol-label { font-size: 0.72rem; color: var(--text-dim); min-width: 64px; }
+        .vol-wrap { flex: 1; position: relative; height: 28px; display: flex; align-items: center; }
+        .vol-track { position: absolute; left:0;right:0;height:4px;background:var(--surface2);border-radius:2px;overflow:hidden; }
+        .vol-fill { height:100%;border-radius:2px; }
+        .vol-slider { position:absolute;left:0;right:0;-webkit-appearance:none;background:transparent;height:28px;cursor:pointer;z-index:1;width:100%; }
+        .vol-slider::-webkit-slider-thumb { -webkit-appearance:none;width:16px;height:16px;border-radius:50%;background:#fff;cursor:pointer;box-shadow:0 1px 5px rgba(0,0,0,0.5); }
+        .vol-value { font-family:var(--mono);font-size:0.68rem;color:var(--text-muted);min-width:28px;text-align:right; }
+    
+        /* ── Exportar ── */
+        .exp-info { font-size: 0.74rem; color: var(--text-dim); line-height: 1.5; margin-bottom: 12px; }
+        .exp-row { display: flex; gap: 8px; }
+        .exp-btn { flex: 1; padding: 13px 8px; border-radius: var(--radius); border: 1px solid var(--border-strong); background: var(--surface2); color: var(--text); font-family: var(--sans); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.04em; cursor: pointer; touch-action: manipulation; }
+        .exp-btn:active { background: var(--bin-dim); }
+        .exp-btn[disabled] { opacity: 0.5; }
+        .km-toast { position: fixed; left: 50%; bottom: calc(90px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); background: var(--surface2); color: var(--text); border: 1px solid var(--border-strong); border-radius: var(--radius); padding: 9px 14px; font-size: 0.8rem; z-index: 9999; opacity: 0; pointer-events: none; transition: opacity .18s; max-width: 88vw; text-align: center; }
+        .km-toast.visible { opacity: 1; }
+</style>
+<script>/* iPhone en silencio: sin esto el switch lateral calla el audio web */try{if(navigator.audioSession)navigator.audioSession.type='playback';}catch(e){}</script>
+</head>
+<body bis_register="W3sibWFzdGVyIjp0cnVlLCJleHRlbnNpb25JZCI6ImVwcGlvY2VtaG1ubGJoanBsY2drb2ZjaWllZ29tY29uIiwiYWRibG9ja2VyU3RhdHVzIjp7IkRJU1BMQVkiOiJlbmFibGVkIiwiRkFDRUJPT0siOiJlbmFibGVkIiwiVFdJVFRFUiI6ImVuYWJsZWQiLCJSRURESVQiOiJlbmFibGVkIiwiUElOVEVSRVNUIjoiZW5hYmxlZCIsIklOU1RBR1JBTSI6ImVuYWJsZWQiLCJUSUtUT0siOiJlbmFibGVkIiwiTElOS0VESU4iOiJlbmFibGVkIiwiQ09ORklHIjoiZGlzYWJsZWQifSwidmVyc2lvbiI6IjIuMy4wIiwic2NvcmUiOjIwMzAwMH1d" __processed_e6398730-8faf-4191-a1cc-741485184efe__="true">
+<div class="app" bis_skin_checked="1">
+    <header class="header">
+        <a href="https://kingmetronome.com/app/index.html" class="back">←</a>
+        <div class="header-wordmark" bis_skin_checked="1">King<span>Metro</span>nome</div>
+        <div class="header-subtitle" id="hSubtitle" bis_skin_checked="1">Semicorcheas a Seisillos, Quintillos y Septillos</div>
+        <div class="lang-selector" bis_skin_checked="1">
+            <button class="lang-btn active" data-lang="es">ES</button>
+            <button class="lang-btn" data-lang="en">EN</button>
+            <button class="lang-btn" data-lang="fr">FR</button>
+        </div>
+        <button class="lang-btn" id="themeToggle" title="Modo claro/oscuro" style="margin-left:6px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm);">◐</button>
+    </header>
+
+    <div class="main" bis_skin_checked="1">
+        <!-- BPM -->
+        <div class="bpm-card" bis_skin_checked="1">
+            <div class="bpm-left" bis_skin_checked="1">
+                <div class="bpm-big" id="bpmBig" bis_skin_checked="1">90</div>
+                <div class="bpm-tag" bis_skin_checked="1">BPM</div>
+            </div>
+            <div class="bpm-right" bis_skin_checked="1">
+                <div class="bpm-slider-row" bis_skin_checked="1">
+                    <button class="bpm-btn" id="bpmDec" aria-label="-1 BPM">−</button>
+                    <input type="range" class="bpm-slider" id="slider" min="20" max="300" value="90">
+                    <button class="bpm-btn" id="bpmInc" aria-label="+1 BPM">+</button>
+                </div>
+                <div class="tempo-mult" bis_skin_checked="1">
+                    <button class="tempo-btn" data-mult="0.5">½x</button>
+                    <button class="tempo-btn active" data-mult="1">1x</button>
+                    <button class="tempo-btn" data-mult="2">2x</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- TYPE + BEATS -->
+        <div class="type-row" bis_skin_checked="1">
+            <button class="fam-btn" data-fam="aug" id="famAug">Aumentación</button>
+            <button class="fam-btn active" data-fam="dim" id="famDim">Disminución</button>
+            <select class="beats-select" id="beatsSelect">
+                <option value="1">1 beat</option>
+                <option value="2">2 beats</option>
+                <option value="3">3 beats</option>
+                <option value="4" selected="">4 beats</option>
+                <option value="5">5 beats</option>
+                <option value="6">6 beats</option>
+            </select>
+        </div>
+        <div class="type-opts" id="typeOpts" bis_skin_checked="1"><button class="type-btn" data-type="45" title="Quintillos · 4/5"><span class="type-btn-num">4→5</span><span class="type-btn-name">Quintillos</span></button><button class="type-btn active" data-type="46" title="Seisillos · 2/3"><span class="type-btn-num">4→6</span><span class="type-btn-name">Seisillos</span></button><button class="type-btn" data-type="47" title="Septillos · 4/7"><span class="type-btn-num">4→7</span><span class="type-btn-name">Septillos</span></button><button class="type-btn" data-type="48" title="Fusas · ÷2"><span class="type-btn-num">4→8</span><span class="type-btn-name">Fusas</span></button></div>
+
+        <!-- AUTO: pasa solo de la frase original a la transformada -->
+        <div class="auto-card" id="autoCard" bis_skin_checked="1">
+            <div class="auto-row" bis_skin_checked="1">
+                <button class="auto-btn" id="autoBtn" type="button"><span class="auto-dot"></span><span id="autoLabel">Auto</span></button>
+                <div class="auto-seg" bis_skin_checked="1">
+                    <button class="auto-seg-btn active" data-auto="alt" id="autoAlt" type="button">⇄ Alternar</button>
+                    <button class="auto-seg-btn" data-auto="stay" id="autoStay" type="button">→ Quedarse</button>
+                </div>
+            </div>
+            <div class="auto-row auto-cfg" bis_skin_checked="1">
+                <label class="auto-field"><span id="autoOrigLabel">Original</span>
+                    <select class="beats-select" id="autoOrigBars"><option value="1">1 comp.</option><option value="2" selected="">2 comp.</option><option value="4">4 comp.</option><option value="8">8 comp.</option></select></label>
+                <label class="auto-field" id="autoTransField"><span id="autoTransLabel">Disminución</span>
+                    <select class="beats-select" id="autoTransBars"><option value="cycle" selected="">Ciclo (2 comp.)</option><option value="1">1 comp.</option><option value="2">2 comp.</option><option value="4">4 comp.</option><option value="8">8 comp.</option></select></label>
+            </div>
+            <div class="auto-row aux-row" bis_skin_checked="1">
+                <span class="aux-row-label" id="auxRowLabel">Pulso aux.</span>
+                <div class="auto-seg" bis_skin_checked="1">
+                    <button class="auto-seg-btn aux-seg active" data-aux="off" type="button" id="auxOff">Apagado</button>
+                    <button class="auto-seg-btn aux-seg" data-aux="mark" type="button" id="auxMark">Marcar</button>
+                    <button class="auto-seg-btn aux-seg" data-aux="mod" type="button" id="auxMod">Modular</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- MODE SWITCHER -->
+        <div class="mode-switcher" bis_skin_checked="1">
+            <div class="mode-side" bis_skin_checked="1">
+                <button class="mode-big-btn active-bin" id="binBtn" data-mode="bin">4</button>
+                <span class="mode-label" id="binLabel">Original</span>
+                <select class="mode-sub-select" id="baseSelect" aria-label="Subdivisión de la frase"><option value="4" selected="">Semicorcheas (4 por beat)</option><option value="3">Tresillos (3 por beat)</option><option value="6">Seisillos (6 por beat)</option></select>
+            </div>
+            <div class="mode-divider" bis_skin_checked="1">
+                <div class="mode-divider-line" bis_skin_checked="1"></div>
+                <span class="mode-divider-icon">⇄</span>
+                <div class="mode-divider-line" bis_skin_checked="1"></div>
+            </div>
+            <div class="mode-side" bis_skin_checked="1">
+                <button class="mode-big-btn" id="terBtn" data-mode="ter">6</button>
+                <span class="mode-label" id="terLabel">Disminución</span>
+                <span class="mode-sublabel" id="terSubLabel">Seisillos (6 por beat)</span>
+                <span class="mode-mod" id="terModLabel"></span>
+            </div>
+        </div>
+        <!-- SEQUENCER -->
+        <div class="seq-area" id="seqArea" bis_skin_checked="1">
+            <div style="display:flex;align-items:center;gap:8px;flex-shrink:0;padding:0 2px;" bis_skin_checked="1">
+                <div class="seq-beat-label bin" id="centerBeat" bis_skin_checked="1">1</div>
+                <div style="flex:1;height:3px;background:var(--surface2);border-radius:2px;overflow:hidden;" bis_skin_checked="1">
+                    <div class="seq-progress-fill bin" id="progressFill" bis_skin_checked="1"></div>
+                </div>
+                <span class="auto-status" id="autoStatus"></span>
+            </div>
+            <div class="seq-grid" id="seqGrid" style="flex:1;min-height:0;" bis_skin_checked="1"><div class="seq-row" bis_skin_checked="1"><div class="seq-beat-num" bis_skin_checked="1">1</div><div class="seq-cells" id="beat-0" bis_skin_checked="1"><div class="seq-cell beat-first grave" id="dot-0" data-i="0" bis_skin_checked="1"></div><div class="seq-cell" id="dot-1" data-i="1" bis_skin_checked="1"></div><div class="seq-cell grave" id="dot-2" data-i="2" bis_skin_checked="1"></div><div class="seq-cell" id="dot-3" data-i="3" bis_skin_checked="1"></div></div></div><div class="seq-row" bis_skin_checked="1"><div class="seq-beat-num" bis_skin_checked="1">2</div><div class="seq-cells" id="beat-1" bis_skin_checked="1"><div class="seq-cell beat-first grave" id="dot-4" data-i="4" bis_skin_checked="1"></div><div class="seq-cell" id="dot-5" data-i="5" bis_skin_checked="1"></div><div class="seq-cell grave" id="dot-6" data-i="6" bis_skin_checked="1"></div><div class="seq-cell" id="dot-7" data-i="7" bis_skin_checked="1"></div></div></div><div class="seq-row" bis_skin_checked="1"><div class="seq-beat-num" bis_skin_checked="1">3</div><div class="seq-cells" id="beat-2" bis_skin_checked="1"><div class="seq-cell beat-first grave" id="dot-8" data-i="8" bis_skin_checked="1"></div><div class="seq-cell" id="dot-9" data-i="9" bis_skin_checked="1"></div><div class="seq-cell grave" id="dot-10" data-i="10" bis_skin_checked="1"></div><div class="seq-cell" id="dot-11" data-i="11" bis_skin_checked="1"></div></div></div><div class="seq-row" bis_skin_checked="1"><div class="seq-beat-num" bis_skin_checked="1">4</div><div class="seq-cells" id="beat-3" bis_skin_checked="1"><div class="seq-cell beat-first grave" id="dot-12" data-i="12" bis_skin_checked="1"></div><div class="seq-cell" id="dot-13" data-i="13" bis_skin_checked="1"></div><div class="seq-cell grave" id="dot-14" data-i="14" bis_skin_checked="1"></div><div class="seq-cell" id="dot-15" data-i="15" bis_skin_checked="1"></div></div></div></div>
+            <!-- FADER -->
+            <div class="fader-wrap" id="faderWrap" bis_skin_checked="1">
+                <span class="fader-label">🔊</span>
+                <div class="fader" id="faderEl" bis_skin_checked="1">
+                    <div class="fader-track" bis_skin_checked="1"><div class="fader-fill" id="faderFill" style="height:70%" bis_skin_checked="1"></div></div>
+                    <div class="fader-handle" id="faderHandle" bis_skin_checked="1" style="top: 18.3px;"></div>
+                    <input type="range" class="fader-input" id="volMaster" min="0" max="100" value="70">
+                </div>
+                <span class="fader-value" id="faderValue">70%</span>
+            </div>
+        </div>
+
+        <!-- ESCRITURA: la frase original y, debajo, la misma frase transformada -->
+        <div class="score-card on" id="scoreCard" bis_skin_checked="1">
+            <div class="score-lbl" id="scoreLblBin" bis_skin_checked="1">Original · Semicorcheas</div>
+            <div class="score-box" id="scoreBin" bis_skin_checked="1"><svg stroke-width="0.3" stroke-dasharray="none" fill="black" stroke="black" font-family="Arial, sans-serif" font-size="10pt" font-weight="normal" font-style="normal" width="423" height="58" viewBox="0 0 682.258064516129 93.54838709677419" style="width: 423px; height: 58px;"><g class="vf-stave" id="vf-auto1000" stroke-width="1" fill="rgba(255,255,255,0.22)" stroke="rgba(255,255,255,0.22)"><path fill="none" d="M2 61.742L680 61.742"></path></g><g class="vf-stavebarline" id="vf-auto1001" fill="#e4e6e9" stroke="#e4e6e9"></g><g class="vf-stavebarline" id="vf-auto1002" fill="#e4e6e9" stroke="#e4e6e9"><rect x="675" y="41.242" width="1" height="41" stroke="none"></rect><rect x="678" y="41.242" width="3" height="41" stroke="none"></rect></g><g class="vf-timesignature" id="vf-auto1003" fill="#e4e6e9" stroke="#e4e6e9"><path stroke="none" d="M21.63 54.746L21.63 46.07C21.63 45.761,21.602 45.396,21.152 45.396C20.787 45.396,20.591 45.48,20.338 45.761L16.491 50.394C16.351 50.619,16.126 50.843,16.126 51.349L16.126 54.746L10.678 54.746C13.908 51.995,20.394 42.812,20.506 42.307L20.535 42.195C20.535 41.83,20.254 41.605,19.945 41.605C19.58 41.605,17.923 41.661,17.193 41.661C16.463 41.661,14.638 41.605,14.329 41.605C13.964 41.605,13.402 41.717,13.402 42.363C13.402 47.361,9.415 53.006,8.207 54.69L7.983 55.027C7.983 55.027,7.983 55.055,7.983 55.055L7.927 55.112C7.842 55.308,7.814 55.448,7.814 55.589C7.814 55.982,8.123 56.263,8.629 56.263L16.126 56.263L16.126 58.818C16.126 59.913,15.256 60.222,14.525 60.222C13.88 60.222,13.599 60.587,13.599 61.008C13.599 61.401,13.739 61.851,14.357 61.851L22.978 61.851C23.371 61.851,23.792 61.57,23.792 61.008C23.792 60.447,23.286 60.194,22.893 60.194C22.5 60.194,21.63 59.941,21.63 58.65L21.63 56.263L24.578 56.263C24.999 56.263,25.196 55.982,25.196 55.505C25.196 55.027,25.027 54.746,24.578 54.746"></path><path stroke="none" d="M21.63 74.746L21.63 66.07C21.63 65.761,21.602 65.396,21.152 65.396C20.787 65.396,20.591 65.48,20.338 65.761L16.491 70.394C16.351 70.619,16.126 70.843,16.126 71.349L16.126 74.746L10.678 74.746C13.908 71.995,20.394 62.812,20.506 62.307L20.535 62.195C20.535 61.83,20.254 61.605,19.945 61.605C19.58 61.605,17.923 61.661,17.193 61.661C16.463 61.661,14.638 61.605,14.329 61.605C13.964 61.605,13.402 61.717,13.402 62.363C13.402 67.361,9.415 73.006,8.207 74.69L7.983 75.027C7.983 75.027,7.983 75.055,7.983 75.055L7.927 75.112C7.842 75.308,7.814 75.448,7.814 75.589C7.814 75.982,8.123 76.263,8.629 76.263L16.126 76.263L16.126 78.818C16.126 79.913,15.256 80.222,14.525 80.222C13.88 80.222,13.599 80.587,13.599 81.008C13.599 81.401,13.739 81.851,14.357 81.851L22.978 81.851C23.371 81.851,23.792 81.57,23.792 81.008C23.792 80.447,23.286 80.194,22.893 80.194C22.5 80.194,21.63 79.941,21.63 78.65L21.63 76.263L24.578 76.263C24.999 76.263,25.196 75.982,25.196 75.505C25.196 75.027,25.027 74.746,24.578 74.746"></path></g><g class="vf-stavenote" id="vf-auto1007" fill="#a6d83f" stroke="#a6d83f"><g class="vf-notehead" id="vf-auto1011" pointer-events="bounding-box"><path stroke="none" d="M40.313 71.796C43.907 71.796,48.316 68.483,48.316 65.057C48.316 62.979,46.687 61.688,44.384 61.688C39.948 61.688,36.382 64.973,36.382 68.427C36.382 70.533,38.122 71.796,40.313 71.796"></path></g></g><g class="vf-stavenote" id="vf-auto1013" fill="#a6d83f" stroke="#a6d83f"><g class="vf-notehead" id="vf-auto1017" pointer-events="bounding-box"><path stroke="none" d="M117.523 71.796C121.118 71.796,125.526 68.483,125.526 65.057C125.526 62.979,123.897 61.688,121.595 61.688C117.158 61.688,113.592 64.973,113.592 68.427C113.592 70.533,115.333 71.796,117.523 71.796"></path></g></g><g class="vf-stavenote" id="vf-auto1019" fill="#a6d83f" stroke="#a6d83f"><g class="vf-notehead" id="vf-auto1023" pointer-events="bounding-box"><path stroke="none" d="M194.734 71.796C198.328 71.796,202.737 68.483,202.737 65.057C202.737 62.979,201.108 61.688,198.805 61.688C194.369 61.688,190.803 64.973,190.803 68.427C190.803 70.533,192.544 71.796,194.734 71.796"></path></g></g><g class="vf-stavenote" id="vf-auto1025" fill="#a6d83f" stroke="#a6d83f"><g class="vf-notehead" id="vf-auto1029" pointer-events="bounding-box"><path stroke="none" d="M271.944 71.796C275.539 71.796,279.947 68.483,279.947 65.057C279.947 62.979,278.319 61.688,276.016 61.688C271.579 61.688,268.013 64.973,268.013 68.427C268.013 70.533,269.754 71.796,271.944 71.796"></path></g></g><g class="vf-stavenote" id="vf-auto1031" fill="#a6d83f" stroke="#a6d83f"><g class="vf-notehead" id="vf-auto1035" pointer-events="bounding-box"><path stroke="none" d="M349.155 71.796C352.749 71.796,357.158 68.483,357.158 65.057C357.158 62.979,355.529 61.688,353.227 61.688C348.79 61.688,345.224 64.973,345.224 68.427C345.224 70.533,346.965 71.796,349.155 71.796"></path></g></g><g class="vf-stavenote" id="vf-auto1037" fill="#a6d83f" stroke="#a6d83f"><g class="vf-notehead" id="vf-auto1041" pointer-events="bounding-box"><path stroke="none" d="M426.366 71.796C429.96 71.796,434.368 68.483,434.368 65.057C434.368 62.979,432.74 61.688,430.437 61.688C426 61.688,422.434 64.973,422.434 68.427C422.434 70.533,424.175 71.796,426.366 71.796"></path></g></g><g class="vf-stavenote" id="vf-auto1043" fill="#a6d83f" stroke="#a6d83f"><g class="vf-notehead" id="vf-auto1047" pointer-events="bounding-box"><path stroke="none" d="M503.576 71.796C507.17 71.796,511.579 68.483,511.579 65.057C511.579 62.979,509.95 61.688,507.648 61.688C503.211 61.688,499.645 64.973,499.645 68.427C499.645 70.533,501.386 71.796,503.576 71.796"></path></g></g><g class="vf-stavenote" id="vf-auto1049" fill="#a6d83f" stroke="#a6d83f"><g class="vf-notehead" id="vf-auto1053" pointer-events="bounding-box"><path stroke="none" d="M580.787 71.796C584.381 71.796,588.789 68.483,588.789 65.057C588.789 62.979,587.161 61.688,584.858 61.688C580.422 61.688,576.855 64.973,576.855 68.427C576.855 70.533,578.596 71.796,580.787 71.796"></path></g></g><g class="vf-stem" id="vf-auto1008" pointer-events="bounding-box" fill="#a6d83f" stroke="#a6d83f"><path stroke-width="1.5" fill="none" d="M47.566 64.742L47.566 32.492"></path></g><g class="vf-stem" id="vf-auto1014" pointer-events="bounding-box" fill="#a6d83f" stroke="#a6d83f"><path stroke-width="1.5" fill="none" d="M124.776 64.742L124.776 32.492"></path></g><g class="vf-beam" id="vf-auto1056" fill="#e4e6e9" stroke="#e4e6e9"><path stroke="none" d="M46.816 31.742L46.816 36.742L125.026 36.742L125.026 31.742Z"></path></g><g class="vf-stem" id="vf-auto1020" pointer-events="bounding-box" fill="#a6d83f" stroke="#a6d83f"><path stroke-width="1.5" fill="none" d="M201.987 64.742L201.987 32.492"></path></g><g class="vf-stem" id="vf-auto1026" pointer-events="bounding-box" fill="#a6d83f" stroke="#a6d83f"><path stroke-width="1.5" fill="none" d="M279.197 64.742L279.197 32.492"></path></g><g class="vf-beam" id="vf-auto1057" fill="#e4e6e9" stroke="#e4e6e9"><path stroke="none" d="M201.237 31.742L201.237 36.742L279.447 36.742L279.447 31.742Z"></path></g><g class="vf-stem" id="vf-auto1032" pointer-events="bounding-box" fill="#a6d83f" stroke="#a6d83f"><path stroke-width="1.5" fill="none" d="M356.408 64.742L356.408 32.492"></path></g><g class="vf-stem" id="vf-auto1038" pointer-events="bounding-box" fill="#a6d83f" stroke="#a6d83f"><path stroke-width="1.5" fill="none" d="M433.618 64.742L433.618 32.492"></path></g><g class="vf-beam" id="vf-auto1058" fill="#e4e6e9" stroke="#e4e6e9"><path stroke="none" d="M355.658 31.742L355.658 36.742L433.868 36.742L433.868 31.742Z"></path></g><g class="vf-stem" id="vf-auto1044" pointer-events="bounding-box" fill="#a6d83f" stroke="#a6d83f"><path stroke-width="1.5" fill="none" d="M510.829 64.742L510.829 32.492"></path></g><g class="vf-stem" id="vf-auto1050" pointer-events="bounding-box" fill="#a6d83f" stroke="#a6d83f"><path stroke-width="1.5" fill="none" d="M588.039 64.742L588.039 32.492"></path></g><g class="vf-beam" id="vf-auto1059" fill="#e4e6e9" stroke="#e4e6e9"><path stroke="none" d="M510.079 31.742L510.079 36.742L588.289 36.742L588.289 31.742Z"></path></g></svg></div>
+            <div class="score-lbl ter" id="scoreLblTer" bis_skin_checked="1">Disminución · Seisillos · 2 comp.</div>
+            <div class="score-box" id="scoreTer" bis_skin_checked="1"><svg stroke-width="0.3" stroke-dasharray="none" fill="black" stroke="black" font-family="Arial, sans-serif" font-size="10pt" font-weight="normal" font-style="normal" width="423" height="232" viewBox="0 0 682.258064516129 374.19354838709677" style="width: 423px; height: 232px;"><g class="vf-stave" id="vf-auto1060" stroke-width="1" fill="rgba(255,255,255,0.22)" stroke="rgba(255,255,255,0.22)"><path fill="none" d="M2 61.742L680 61.742"></path></g><g class="vf-stavebarline" id="vf-auto1061" fill="#e4e6e9" stroke="#e4e6e9"></g><g class="vf-stavebarline" id="vf-auto1062" fill="#e4e6e9" stroke="#e4e6e9"></g><g class="vf-timesignature" id="vf-auto1063" fill="#e4e6e9" stroke="#e4e6e9"><path stroke="none" d="M21.63 54.746L21.63 46.07C21.63 45.761,21.602 45.396,21.152 45.396C20.787 45.396,20.591 45.48,20.338 45.761L16.491 50.394C16.351 50.619,16.126 50.843,16.126 51.349L16.126 54.746L10.678 54.746C13.908 51.995,20.394 42.812,20.506 42.307L20.535 42.195C20.535 41.83,20.254 41.605,19.945 41.605C19.58 41.605,17.923 41.661,17.193 41.661C16.463 41.661,14.638 41.605,14.329 41.605C13.964 41.605,13.402 41.717,13.402 42.363C13.402 47.361,9.415 53.006,8.207 54.69L7.983 55.027C7.983 55.027,7.983 55.055,7.983 55.055L7.927 55.112C7.842 55.308,7.814 55.448,7.814 55.589C7.814 55.982,8.123 56.263,8.629 56.263L16.126 56.263L16.126 58.818C16.126 59.913,15.256 60.222,14.525 60.222C13.88 60.222,13.599 60.587,13.599 61.008C13.599 61.401,13.739 61.851,14.357 61.851L22.978 61.851C23.371 61.851,23.792 61.57,23.792 61.008C23.792 60.447,23.286 60.194,22.893 60.194C22.5 60.194,21.63 59.941,21.63 58.65L21.63 56.263L24.578 56.263C24.999 56.263,25.196 55.982,25.196 55.505C25.196 55.027,25.027 54.746,24.578 54.746"></path><path stroke="none" d="M21.63 74.746L21.63 66.07C21.63 65.761,21.602 65.396,21.152 65.396C20.787 65.396,20.591 65.48,20.338 65.761L16.491 70.394C16.351 70.619,16.126 70.843,16.126 71.349L16.126 74.746L10.678 74.746C13.908 71.995,20.394 62.812,20.506 62.307L20.535 62.195C20.535 61.83,20.254 61.605,19.945 61.605C19.58 61.605,17.923 61.661,17.193 61.661C16.463 61.661,14.638 61.605,14.329 61.605C13.964 61.605,13.402 61.717,13.402 62.363C13.402 67.361,9.415 73.006,8.207 74.69L7.983 75.027C7.983 75.027,7.983 75.055,7.983 75.055L7.927 75.112C7.842 75.308,7.814 75.448,7.814 75.589C7.814 75.982,8.123 76.263,8.629 76.263L16.126 76.263L16.126 78.818C16.126 79.913,15.256 80.222,14.525 80.222C13.88 80.222,13.599 80.587,13.599 81.008C13.599 81.401,13.739 81.851,14.357 81.851L22.978 81.851C23.371 81.851,23.792 81.57,23.792 81.008C23.792 80.447,23.286 80.194,22.893 80.194C22.5 80.194,21.63 79.941,21.63 78.65L21.63 76.263L24.578 76.263C24.999 76.263,25.196 75.982,25.196 75.505C25.196 75.027,25.027 74.746,24.578 74.746"></path></g><g class="vf-stavenote" id="vf-auto1067" fill="#a6d83f" stroke="#a6d83f"><g class="vf-notehead" id="vf-auto1071" pointer-events="bounding-box"><path stroke="none" d="M40.313 71.796C43.907 71.796,48.316 68.483,48.316 65.057C48.316 62.979,46.687 61.688,44.384 61.688C39.948 61.688,36.382 64.973,36.382 68.427C36.382 70.533,38.122 71.796,40.313 71.796"></path></g></g><g class="vf-stavenote" id="vf-auto1073" fill="#a6d83f" stroke="#a6d83f"><g class="vf-notehead" id="vf-auto1077" pointer-events="bounding-box"><path stroke="none" d="M143.26 71.796C146.854 71.796,151.263 68.483,151.263 65.057C151.263 62.979,149.634 61.688,147.332 61.688C142.895 61.688,139.329 64.973,139.329 68.427C139.329 70.533,141.07 71.796,143.26 71.796"></path></g></g><g class="vf-stavenote" id="vf-auto1079" fill="#a6d83f" stroke="#a6d83f"><g class="vf-notehead" id="vf-auto1083" pointer-events="bounding-box"><path stroke="none" d="M246.208 71.796C249.802 71.796,254.21 68.483,254.21 65.057C254.21 62.979,252.582 61.688,250.279 61.688C245.843 61.688,242.276 64.973,242.276 68.427C242.276 70.533,244.017 71.796,246.208 71.796"></path></g></g><g class="vf-stavenote" id="vf-auto1085" fill="#a6d83f" stroke="#a6d83f"><g class="vf-notehead" id="vf-auto1089" pointer-events="bounding-box"><path stroke="none" d="M349.155 71.796C352.749 71.796,357.158 68.483,357.158 65.057C357.158 62.979,355.529 61.688,353.227 61.688C348.79 61.688,345.224 64.973,345.224 68.427C345.224 70.533,346.965 71.796,349.155 71.796"></path></g></g><g class="vf-stavenote" id="vf-auto1091" fill="#a6d83f" stroke="#a6d83f"><g class="vf-notehead" id="vf-auto1095" pointer-events="bounding-box"><path stroke="none" d="M452.102 71.796C455.697 71.796,460.105 68.483,460.105 65.057C460.105 62.979,458.477 61.688,456.174 61.688C451.737 61.688,448.171 64.973,448.171 68.427C448.171 70.533,449.912 71.796,452.102 71.796"></path></g></g><g class="vf-stavenote" id="vf-auto1097" fill="#a6d83f" stroke="#a6d83f"><g class="vf-notehead" id="vf-auto1101" pointer-events="bounding-box"><path stroke="none" d="M555.05 71.796C558.644 71.796,563.053 68.483,563.053 65.057C563.053 62.979,561.424 61.688,559.121 61.688C554.685 61.688,551.119 64.973,551.119 68.427C551.119 70.533,552.86 71.796,555.05 71.796"></path></g></g><g class="vf-stem" id="vf-auto1068" pointer-events="bounding-box" fill="#a6d83f" stroke="#a6d83f"><path stroke-width="1.5" fill="none" d="M47.566 64.742L47.566 32.492"></path></g><g class="vf-stem" id="vf-auto1074" pointer-events="bounding-box" fill="#a6d83f" stroke="#a6d83f"><path stroke-width="1.5" fill="none" d="M150.513 64.742L150.513 32.492"></path></g><g class="vf-stem" id="vf-auto1080" pointer-events="bounding-box" fill="#a6d83f" stroke="#a6d83f"><path stroke-width="1.5" fill="none" d="M253.46 64.742L253.46 32.492"></path></g><g class="vf-beam" id="vf-auto1104" fill="#e4e6e9" stroke="#e4e6e9"><path stroke="none" d="M46.816 31.742L46.816 36.742L253.71 36.742L253.71 31.742Z"></path></g><g class="vf-stem" id="vf-auto1086" pointer-events="bounding-box" fill="#a6d83f" stroke="#a6d83f"><path stroke-width="1.5" fill="none" d="M356.408 64.742L356.408 32.492"></path></g><g class="vf-stem" id="vf-auto1092" pointer-events="bounding-box" fill="#a6d83f" stroke="#a6d83f"><path stroke-width="1.5" fill="none" d="M459.355 64.742L459.355 32.492"></path></g><g class="vf-stem" id="vf-auto1098" pointer-events="bounding-box" fill="#a6d83f" stroke="#a6d83f"><path stroke-width="1.5" fill="none" d="M562.303 64.742L562.303 32.492"></path></g><g class="vf-beam" id="vf-auto1105" fill="#e4e6e9" stroke="#e4e6e9"><path stroke="none" d="M355.658 31.742L355.658 36.742L562.553 36.742L562.553 31.742Z"></path></g><rect x="31.382" y="21.742" width="104.298" height="1" fill="#e4e6e9" stroke="none"></rect><rect x="154.912" y="21.742" width="104.298" height="1" fill="#e4e6e9" stroke="none"></rect><rect x="31.382" y="21.742" width="1" height="10" fill="#e4e6e9" stroke="none"></rect><rect x="259.21" y="21.742" width="1" height="10" fill="#e4e6e9" stroke="none"></rect><path fill="#e4e6e9" stroke="none" d="M145.852 15.527C145.818 15.527,145.801 15.527,145.751 15.527L145.582 15.494C145.549 15.494,145.515 15.494,145.481 15.494C143.392 15.494,141.303 16.892,141.303 18.172C141.303 18.964,141.775 20.042,143.274 20.127L143.392 20.127C144.47 20.127,144.993 19.352,144.993 18.56L144.993 18.358C144.925 17.465,144.319 17.414,144.201 17.364C144.083 17.313,143.712 17.364,143.712 17.027L143.712 16.926C143.763 16.521,144.521 16.319,144.723 16.319C146.795 16.319,146.981 17.616,146.981 18.189L146.981 18.358C146.981 20.16,145.549 20.868,144.032 20.935C143.78 20.952,143.443 21.087,143.443 21.34C143.443 21.643,143.864 21.643,144.049 21.643C146.846 21.643,147.065 23.53,147.065 23.85C147.065 26.411,145.751 26.714,145.212 26.714C145.127 26.714,145.026 26.681,144.993 26.681C144.807 26.664,144.336 26.664,144.319 26.293L144.319 26.175C144.319 25.636,144.858 25.282,144.875 24.575C144.875 23.564,144.167 22.822,143.123 22.822C143.038 22.822,142.954 22.822,142.87 22.856C142.449 22.923,141.994 23.159,141.69 23.479C141.286 23.85,141.168 24.423,141.168 24.962C141.219 26.849,142.937 27.59,145.313 27.624L145.532 27.624C147.941 27.624,150.401 26.394,150.401 24.254L150.401 24.086C150.367 23.378,150.182 22.923,149.727 22.384C149.575 22.199,149.39 22.031,149.154 21.879L148.632 21.592L147.84 21.373C147.722 21.34,147.638 21.34,147.587 21.256C147.57 21.205,147.57 21.171,147.57 21.138C147.57 21.036,147.587 20.935,147.672 20.919C147.941 20.834,148.194 20.817,148.413 20.7C149.39 20.228,149.895 19.604,149.895 18.492C149.895 16.252,146.863 15.595,145.852 15.527"></path><rect x="340.224" y="21.742" width="104.298" height="1" fill="#e4e6e9" stroke="none"></rect><rect x="463.755" y="21.742" width="104.298" height="1" fill="#e4e6e9" stroke="none"></rect><rect x="340.224" y="21.742" width="1" height="10" fill="#e4e6e9" stroke="none"></rect><rect x="568.053" y="21.742" width="1" height="10" fill="#e4e6e9" stroke="none"></rect><path fill="#e4e6e9" stroke="none" d="M454.694 15.527C454.66 15.527,454.644 15.527,454.593 15.527L454.425 15.494C454.391 15.494,454.357 15.494,454.324 15.494C452.234 15.494,450.145 16.892,450.145 18.172C450.145 18.964,450.617 20.042,452.116 20.127L452.234 20.127C453.313 20.127,453.835 19.352,453.835 18.56L453.835 18.358C453.768 17.465,453.161 17.414,453.043 17.364C452.925 17.313,452.554 17.364,452.554 17.027L452.554 16.926C452.605 16.521,453.363 16.319,453.565 16.319C455.638 16.319,455.823 17.616,455.823 18.189L455.823 18.358C455.823 20.16,454.391 20.868,452.875 20.935C452.622 20.952,452.285 21.087,452.285 21.34C452.285 21.643,452.706 21.643,452.891 21.643C455.688 21.643,455.907 23.53,455.907 23.85C455.907 26.411,454.593 26.714,454.054 26.714C453.97 26.714,453.869 26.681,453.835 26.681C453.65 26.664,453.178 26.664,453.161 26.293L453.161 26.175C453.161 25.636,453.7 25.282,453.717 24.575C453.717 23.564,453.009 22.822,451.965 22.822C451.881 22.822,451.796 22.822,451.712 22.856C451.291 22.923,450.836 23.159,450.533 23.479C450.128 23.85,450.01 24.423,450.01 24.962C450.061 26.849,451.779 27.59,454.155 27.624L454.374 27.624C456.783 27.624,459.243 26.394,459.243 24.254L459.243 24.086C459.209 23.378,459.024 22.923,458.569 22.384C458.418 22.199,458.232 22.031,457.996 21.879L457.474 21.592L456.682 21.373C456.564 21.34,456.48 21.34,456.43 21.256C456.413 21.205,456.413 21.171,456.413 21.138C456.413 21.036,456.43 20.935,456.514 20.919C456.783 20.834,457.036 20.817,457.255 20.7C458.232 20.228,458.738 19.604,458.738 18.492C458.738 16.252,455.705 15.595,454.694 15.527"></path><g class="vf-stave" id="vf-auto1112" stroke-width="1" fill="rgba(255,255,255,0.22)" stroke="rgba(255,255,255,0.22)"><path fill="none" d="M2 155.29L680 155.29"></path></g><g class="vf-stavebarline" id="vf-auto1113" fill="#e4e6e9" stroke="#e4e6e9"></g><g class="vf-stavebarline" id="vf-auto1114" fill="#e4e6e9" stroke="#e4e6e9"><rect x="680" y="134.79" width="1" height="41" stroke="none"></rect></g><g class="vf-stavenote" id="vf-auto1115" fill="#a6d83f" stroke="#a6d83f"><g class="vf-notehead" id="vf-auto1119" pointer-events="bounding-box"><path stroke="none" d="M22.931 165.345C26.525 165.345,30.934 162.031,30.934 158.606C30.934 156.528,29.305 155.236,27.003 155.236C22.566 155.236,19 158.521,19 161.975C19 164.081,20.741 165.345,22.931 165.345"></path></g></g><g class="vf-stavenote" id="vf-auto1121" fill="#a6d83f" stroke="#a6d83f"><g class="vf-notehead" id="vf-auto1125" pointer-events="bounding-box"><path stroke="none" d="M128.776 165.345C132.37 165.345,136.778 162.031,136.778 158.606C136.778 156.528,135.15 155.236,132.847 155.236C128.41 155.236,124.844 158.521,124.844 161.975C124.844 164.081,126.585 165.345,128.776 165.345"></path></g></g><g class="vf-stavenote" id="vf-auto1127" fill="#a6d83f" stroke="#a6d83f"><g class="vf-notehead" id="vf-auto1131" pointer-events="bounding-box"><path stroke="none" d="M234.62 165.345C238.214 165.345,242.623 162.031,242.623 158.606C242.623 156.528,240.994 155.236,238.691 155.236C234.255 155.236,230.689 158.521,230.689 161.975C230.689 164.081,232.43 165.345,234.62 165.345"></path></g></g><g class="vf-stavenote" id="vf-auto1133" fill="#a6d83f" stroke="#a6d83f"><g class="vf-notehead" id="vf-auto1137" pointer-events="bounding-box"><path stroke="none" d="M340.464 165.345C344.058 165.345,348.467 162.031,348.467 158.606C348.467 156.528,346.838 155.236,344.536 155.236C340.099 155.236,336.533 158.521,336.533 161.975C336.533 164.081,338.274 165.345,340.464 165.345"></path></g></g><g class="vf-stavenote" id="vf-auto1139" fill="#a6d83f" stroke="#a6d83f"><g class="vf-notehead" id="vf-auto1143" pointer-events="bounding-box"><path stroke="none" d="M446.309 165.345C449.903 165.345,454.311 162.031,454.311 158.606C454.311 156.528,452.683 155.236,450.38 155.236C445.943 155.236,442.377 158.521,442.377 161.975C442.377 164.081,444.118 165.345,446.309 165.345"></path></g></g><g class="vf-stavenote" id="vf-auto1145" fill="#a6d83f" stroke="#a6d83f"><g class="vf-notehead" id="vf-auto1149" pointer-events="bounding-box"><path stroke="none" d="M552.153 165.345C555.747 165.345,560.156 162.031,560.156 158.606C560.156 156.528,558.527 155.236,556.224 155.236C551.788 155.236,548.222 158.521,548.222 161.975C548.222 164.081,549.963 165.345,552.153 165.345"></path></g></g><g class="vf-stem" id="vf-auto1116" pointer-events="bounding-box" fill="#a6d83f" stroke="#a6d83f"><path stroke-width="1.5" fill="none" d="M30.184 158.29L30.184 126.04"></path></g><g class="vf-stem" id="vf-auto1122" pointer-events="bounding-box" fill="#a6d83f" stroke="#a6d83f"><path stroke-width="1.5" fill="none" d="M136.028 158.29L136.028 126.04"></path></g><g class="vf-stem" id="vf-auto1128" pointer-events="bounding-box" fill="#a6d83f" stroke="#a6d83f"><path stroke-width="1.5" fill="none" d="M241.873 158.29L241.873 126.04"></path></g><g class="vf-beam" id="vf-auto1152" fill="#e4e6e9" stroke="#e4e6e9"><path stroke="none" d="M29.434 125.29L29.434 130.29L242.123 130.29L242.123 125.29Z"></path></g><g class="vf-stem" id="vf-auto1134" pointer-events="bounding-box" fill="#a6d83f" stroke="#a6d83f"><path stroke-width="1.5" fill="none" d="M347.717 158.29L347.717 126.04"></path></g><g class="vf-stem" id="vf-auto1140" pointer-events="bounding-box" fill="#a6d83f" stroke="#a6d83f"><path stroke-width="1.5" fill="none" d="M453.561 158.29L453.561 126.04"></path></g><g class="vf-stem" id="vf-auto1146" pointer-events="bounding-box" fill="#a6d83f" stroke="#a6d83f"><path stroke-width="1.5" fill="none" d="M559.406 158.29L559.406 126.04"></path></g><g class="vf-beam" id="vf-auto1153" fill="#e4e6e9" stroke="#e4e6e9"><path stroke="none" d="M346.967 125.29L346.967 130.29L559.656 130.29L559.656 125.29Z"></path></g><rect x="14" y="115.29" width="107.195" height="1" fill="#e4e6e9" stroke="none"></rect><rect x="140.428" y="115.29" width="107.195" height="1" fill="#e4e6e9" stroke="none"></rect><rect x="14" y="115.29" width="1" height="10" fill="#e4e6e9" stroke="none"></rect><rect x="247.623" y="115.29" width="1" height="10" fill="#e4e6e9" stroke="none"></rect><path fill="#e4e6e9" stroke="none" d="M131.367 109.076C131.334 109.076,131.317 109.076,131.266 109.076L131.098 109.042C131.064 109.042,131.03 109.042,130.997 109.042C128.908 109.042,126.818 110.44,126.818 111.721C126.818 112.513,127.29 113.591,128.79 113.675L128.908 113.675C129.986 113.675,130.508 112.9,130.508 112.108L130.508 111.906C130.441 111.013,129.834 110.963,129.716 110.912C129.598 110.861,129.228 110.912,129.228 110.575L129.228 110.474C129.278 110.07,130.036 109.867,130.239 109.867C132.311 109.867,132.496 111.165,132.496 111.738L132.496 111.906C132.496 113.709,131.064 114.416,129.548 114.484C129.295 114.501,128.958 114.635,128.958 114.888C128.958 115.191,129.379 115.191,129.565 115.191C132.361 115.191,132.58 117.078,132.58 117.398C132.58 119.959,131.266 120.263,130.727 120.263C130.643 120.263,130.542 120.229,130.508 120.229C130.323 120.212,129.851 120.212,129.834 119.841L129.834 119.724C129.834 119.184,130.373 118.831,130.39 118.123C130.39 117.112,129.683 116.371,128.638 116.371C128.554 116.371,128.469 116.371,128.385 116.404C127.964 116.472,127.509 116.708,127.206 117.028C126.802 117.398,126.684 117.971,126.684 118.51C126.734 120.397,128.453 121.139,130.828 121.172L131.047 121.172C133.456 121.172,135.916 119.943,135.916 117.803L135.916 117.634C135.883 116.927,135.697 116.472,135.242 115.933C135.091 115.747,134.905 115.579,134.67 115.427L134.147 115.141L133.355 114.922C133.237 114.888,133.153 114.888,133.103 114.804C133.086 114.753,133.086 114.72,133.086 114.686C133.086 114.585,133.103 114.484,133.187 114.467C133.456 114.383,133.709 114.366,133.928 114.248C134.905 113.776,135.411 113.153,135.411 112.041C135.411 109.8,132.378 109.143,131.367 109.076"></path><rect x="331.533" y="115.29" width="107.195" height="1" fill="#e4e6e9" stroke="none"></rect><rect x="457.961" y="115.29" width="107.195" height="1" fill="#e4e6e9" stroke="none"></rect><rect x="331.533" y="115.29" width="1" height="10" fill="#e4e6e9" stroke="none"></rect><rect x="565.156" y="115.29" width="1" height="10" fill="#e4e6e9" stroke="none"></rect><path fill="#e4e6e9" stroke="none" d="M448.9 109.076C448.867 109.076,448.85 109.076,448.799 109.076L448.631 109.042C448.597 109.042,448.563 109.042,448.53 109.042C446.441 109.042,444.351 110.44,444.351 111.721C444.351 112.513,444.823 113.591,446.323 113.675L446.441 113.675C447.519 113.675,448.041 112.9,448.041 112.108L448.041 111.906C447.974 111.013,447.367 110.963,447.249 110.912C447.131 110.861,446.761 110.912,446.761 110.575L446.761 110.474C446.811 110.07,447.569 109.867,447.772 109.867C449.844 109.867,450.029 111.165,450.029 111.738L450.029 111.906C450.029 113.709,448.597 114.416,447.081 114.484C446.828 114.501,446.491 114.635,446.491 114.888C446.491 115.191,446.912 115.191,447.098 115.191C449.894 115.191,450.113 117.078,450.113 117.398C450.113 119.959,448.799 120.263,448.26 120.263C448.176 120.263,448.075 120.229,448.041 120.229C447.856 120.212,447.384 120.212,447.367 119.841L447.367 119.724C447.367 119.184,447.906 118.831,447.923 118.123C447.923 117.112,447.216 116.371,446.171 116.371C446.087 116.371,446.002 116.371,445.918 116.404C445.497 116.472,445.042 116.708,444.739 117.028C444.335 117.398,444.217 117.971,444.217 118.51C444.267 120.397,445.986 121.139,448.361 121.172L448.58 121.172C450.989 121.172,453.449 119.943,453.449 117.803L453.449 117.634C453.416 116.927,453.23 116.472,452.775 115.933C452.624 115.747,452.438 115.579,452.203 115.427L451.68 115.141L450.888 114.922C450.77 114.888,450.686 114.888,450.636 114.804C450.619 114.753,450.619 114.72,450.619 114.686C450.619 114.585,450.636 114.484,450.72 114.467C450.989 114.383,451.242 114.366,451.461 114.248C452.438 113.776,452.944 113.153,452.944 112.041C452.944 109.8,449.911 109.143,448.9 109.076"></path><g class="vf-stave" id="vf-auto1160" stroke-width="1" fill="rgba(255,255,255,0.22)" stroke="rgba(255,255,255,0.22)"><path fill="none" d="M2 248.839L680 248.839"></path></g><g class="vf-stavebarline" id="vf-auto1161" fill="#e4e6e9" stroke="#e4e6e9"></g><g class="vf-stavebarline" id="vf-auto1162" fill="#e4e6e9" stroke="#e4e6e9"></g><g class="vf-stavenote" id="vf-auto1163" fill="#a6d83f" stroke="#a6d83f"><g class="vf-notehead" id="vf-auto1167" pointer-events="bounding-box"><path stroke="none" d="M22.931 258.893C26.525 258.893,30.934 255.58,30.934 252.154C30.934 250.076,29.305 248.784,27.003 248.784C22.566 248.784,19 252.07,19 255.524C19 257.63,20.741 258.893,22.931 258.893"></path></g></g><g class="vf-stavenote" id="vf-auto1169" fill="#a6d83f" stroke="#a6d83f"><g class="vf-notehead" id="vf-auto1173" pointer-events="bounding-box"><path stroke="none" d="M128.776 258.893C132.37 258.893,136.778 255.58,136.778 252.154C136.778 250.076,135.15 248.784,132.847 248.784C128.41 248.784,124.844 252.07,124.844 255.524C124.844 257.63,126.585 258.893,128.776 258.893"></path></g></g><g class="vf-stavenote" id="vf-auto1175" fill="#a6d83f" stroke="#a6d83f"><g class="vf-notehead" id="vf-auto1179" pointer-events="bounding-box"><path stroke="none" d="M234.62 258.893C238.214 258.893,242.623 255.58,242.623 252.154C242.623 250.076,240.994 248.784,238.691 248.784C234.255 248.784,230.689 252.07,230.689 255.524C230.689 257.63,232.43 258.893,234.62 258.893"></path></g></g><g class="vf-stavenote" id="vf-auto1181" fill="#a6d83f" stroke="#a6d83f"><g class="vf-notehead" id="vf-auto1185" pointer-events="bounding-box"><path stroke="none" d="M340.464 258.893C344.058 258.893,348.467 255.58,348.467 252.154C348.467 250.076,346.838 248.784,344.536 248.784C340.099 248.784,336.533 252.07,336.533 255.524C336.533 257.63,338.274 258.893,340.464 258.893"></path></g></g><g class="vf-stavenote" id="vf-auto1187" fill="#a6d83f" stroke="#a6d83f"><g class="vf-notehead" id="vf-auto1191" pointer-events="bounding-box"><path stroke="none" d="M446.309 258.893C449.903 258.893,454.311 255.58,454.311 252.154C454.311 250.076,452.683 248.784,450.38 248.784C445.943 248.784,442.377 252.07,442.377 255.524C442.377 257.63,444.118 258.893,446.309 258.893"></path></g></g><g class="vf-stavenote" id="vf-auto1193" fill="#a6d83f" stroke="#a6d83f"><g class="vf-notehead" id="vf-auto1197" pointer-events="bounding-box"><path stroke="none" d="M552.153 258.893C555.747 258.893,560.156 255.58,560.156 252.154C560.156 250.076,558.527 248.784,556.224 248.784C551.788 248.784,548.222 252.07,548.222 255.524C548.222 257.63,549.963 258.893,552.153 258.893"></path></g></g><g class="vf-stem" id="vf-auto1164" pointer-events="bounding-box" fill="#a6d83f" stroke="#a6d83f"><path stroke-width="1.5" fill="none" d="M30.184 251.839L30.184 219.589"></path></g><g class="vf-stem" id="vf-auto1170" pointer-events="bounding-box" fill="#a6d83f" stroke="#a6d83f"><path stroke-width="1.5" fill="none" d="M136.028 251.839L136.028 219.589"></path></g><g class="vf-stem" id="vf-auto1176" pointer-events="bounding-box" fill="#a6d83f" stroke="#a6d83f"><path stroke-width="1.5" fill="none" d="M241.873 251.839L241.873 219.589"></path></g><g class="vf-beam" id="vf-auto1200" fill="#e4e6e9" stroke="#e4e6e9"><path stroke="none" d="M29.434 218.839L29.434 223.839L242.123 223.839L242.123 218.839Z"></path></g><g class="vf-stem" id="vf-auto1182" pointer-events="bounding-box" fill="#a6d83f" stroke="#a6d83f"><path stroke-width="1.5" fill="none" d="M347.717 251.839L347.717 219.589"></path></g><g class="vf-stem" id="vf-auto1188" pointer-events="bounding-box" fill="#a6d83f" stroke="#a6d83f"><path stroke-width="1.5" fill="none" d="M453.561 251.839L453.561 219.589"></path></g><g class="vf-stem" id="vf-auto1194" pointer-events="bounding-box" fill="#a6d83f" stroke="#a6d83f"><path stroke-width="1.5" fill="none" d="M559.406 251.839L559.406 219.589"></path></g><g class="vf-beam" id="vf-auto1201" fill="#e4e6e9" stroke="#e4e6e9"><path stroke="none" d="M346.967 218.839L346.967 223.839L559.656 223.839L559.656 218.839Z"></path></g><rect x="14" y="208.839" width="107.195" height="1" fill="#e4e6e9" stroke="none"></rect><rect x="140.428" y="208.839" width="107.195" height="1" fill="#e4e6e9" stroke="none"></rect><rect x="14" y="208.839" width="1" height="10" fill="#e4e6e9" stroke="none"></rect><rect x="247.623" y="208.839" width="1" height="10" fill="#e4e6e9" stroke="none"></rect><path fill="#e4e6e9" stroke="none" d="M131.367 202.624C131.334 202.624,131.317 202.624,131.266 202.624L131.098 202.59C131.064 202.59,131.03 202.59,130.997 202.59C128.908 202.59,126.818 203.989,126.818 205.269C126.818 206.061,127.29 207.139,128.79 207.223L128.908 207.223C129.986 207.223,130.508 206.448,130.508 205.657L130.508 205.454C130.441 204.561,129.834 204.511,129.716 204.46C129.598 204.41,129.228 204.46,129.228 204.123L129.228 204.022C129.278 203.618,130.036 203.416,130.239 203.416C132.311 203.416,132.496 204.713,132.496 205.286L132.496 205.454C132.496 207.257,131.064 207.965,129.548 208.032C129.295 208.049,128.958 208.184,128.958 208.437C128.958 208.74,129.379 208.74,129.565 208.74C132.361 208.74,132.58 210.627,132.58 210.947C132.58 213.508,131.266 213.811,130.727 213.811C130.643 213.811,130.542 213.777,130.508 213.777C130.323 213.761,129.851 213.761,129.834 213.39L129.834 213.272C129.834 212.733,130.373 212.379,130.39 211.671C130.39 210.66,129.683 209.919,128.638 209.919C128.554 209.919,128.469 209.919,128.385 209.953C127.964 210.02,127.509 210.256,127.206 210.576C126.802 210.947,126.684 211.52,126.684 212.059C126.734 213.946,128.453 214.687,130.828 214.721L131.047 214.721C133.456 214.721,135.916 213.491,135.916 211.351L135.916 211.183C135.883 210.475,135.697 210.02,135.242 209.481C135.091 209.296,134.905 209.127,134.67 208.976L134.147 208.689L133.355 208.47C133.237 208.437,133.153 208.437,133.103 208.352C133.086 208.302,133.086 208.268,133.086 208.234C133.086 208.133,133.103 208.032,133.187 208.015C133.456 207.931,133.709 207.914,133.928 207.796C134.905 207.325,135.411 206.701,135.411 205.589C135.411 203.348,132.378 202.691,131.367 202.624"></path><rect x="331.533" y="208.839" width="107.195" height="1" fill="#e4e6e9" stroke="none"></rect><rect x="457.961" y="208.839" width="107.195" height="1" fill="#e4e6e9" stroke="none"></rect><rect x="331.533" y="208.839" width="1" height="10" fill="#e4e6e9" stroke="none"></rect><rect x="565.156" y="208.839" width="1" height="10" fill="#e4e6e9" stroke="none"></rect><path fill="#e4e6e9" stroke="none" d="M448.9 202.624C448.867 202.624,448.85 202.624,448.799 202.624L448.631 202.59C448.597 202.59,448.563 202.59,448.53 202.59C446.441 202.59,444.351 203.989,444.351 205.269C444.351 206.061,444.823 207.139,446.323 207.223L446.441 207.223C447.519 207.223,448.041 206.448,448.041 205.657L448.041 205.454C447.974 204.561,447.367 204.511,447.249 204.46C447.131 204.41,446.761 204.46,446.761 204.123L446.761 204.022C446.811 203.618,447.569 203.416,447.772 203.416C449.844 203.416,450.029 204.713,450.029 205.286L450.029 205.454C450.029 207.257,448.597 207.965,447.081 208.032C446.828 208.049,446.491 208.184,446.491 208.437C446.491 208.74,446.912 208.74,447.098 208.74C449.894 208.74,450.113 210.627,450.113 210.947C450.113 213.508,448.799 213.811,448.26 213.811C448.176 213.811,448.075 213.777,448.041 213.777C447.856 213.761,447.384 213.761,447.367 213.39L447.367 213.272C447.367 212.733,447.906 212.379,447.923 211.671C447.923 210.66,447.216 209.919,446.171 209.919C446.087 209.919,446.002 209.919,445.918 209.953C445.497 210.02,445.042 210.256,444.739 210.576C444.335 210.947,444.217 211.52,444.217 212.059C444.267 213.946,445.986 214.687,448.361 214.721L448.58 214.721C450.989 214.721,453.449 213.491,453.449 211.351L453.449 211.183C453.416 210.475,453.23 210.02,452.775 209.481C452.624 209.296,452.438 209.127,452.203 208.976L451.68 208.689L450.888 208.47C450.77 208.437,450.686 208.437,450.636 208.352C450.619 208.302,450.619 208.268,450.619 208.234C450.619 208.133,450.636 208.032,450.72 208.015C450.989 207.931,451.242 207.914,451.461 207.796C452.438 207.325,452.944 206.701,452.944 205.589C452.944 203.348,449.911 202.691,448.9 202.624"></path><g class="vf-stave" id="vf-auto1208" stroke-width="1" fill="rgba(255,255,255,0.22)" stroke="rgba(255,255,255,0.22)"><path fill="none" d="M2 342.387L680 342.387"></path></g><g class="vf-stavebarline" id="vf-auto1209" fill="#e4e6e9" stroke="#e4e6e9"></g><g class="vf-stavebarline" id="vf-auto1210" fill="#e4e6e9" stroke="#e4e6e9"><rect x="675" y="321.887" width="1" height="41" stroke="none"></rect><rect x="678" y="321.887" width="3" height="41" stroke="none"></rect></g><g class="vf-stavenote" id="vf-auto1211" fill="#a6d83f" stroke="#a6d83f"><g class="vf-notehead" id="vf-auto1215" pointer-events="bounding-box"><path stroke="none" d="M22.931 352.441C26.525 352.441,30.934 349.128,30.934 345.702C30.934 343.624,29.305 342.333,27.003 342.333C22.566 342.333,19 345.618,19 349.072C19 351.178,20.741 352.441,22.931 352.441"></path></g></g><g class="vf-stavenote" id="vf-auto1217" fill="#a6d83f" stroke="#a6d83f"><g class="vf-notehead" id="vf-auto1221" pointer-events="bounding-box"><path stroke="none" d="M128.776 352.441C132.37 352.441,136.778 349.128,136.778 345.702C136.778 343.624,135.15 342.333,132.847 342.333C128.41 342.333,124.844 345.618,124.844 349.072C124.844 351.178,126.585 352.441,128.776 352.441"></path></g></g><g class="vf-stavenote" id="vf-auto1223" fill="#a6d83f" stroke="#a6d83f"><g class="vf-notehead" id="vf-auto1227" pointer-events="bounding-box"><path stroke="none" d="M234.62 352.441C238.214 352.441,242.623 349.128,242.623 345.702C242.623 343.624,240.994 342.333,238.691 342.333C234.255 342.333,230.689 345.618,230.689 349.072C230.689 351.178,232.43 352.441,234.62 352.441"></path></g></g><g class="vf-stavenote" id="vf-auto1229" fill="#a6d83f" stroke="#a6d83f"><g class="vf-notehead" id="vf-auto1233" pointer-events="bounding-box"><path stroke="none" d="M340.464 352.441C344.058 352.441,348.467 349.128,348.467 345.702C348.467 343.624,346.838 342.333,344.536 342.333C340.099 342.333,336.533 345.618,336.533 349.072C336.533 351.178,338.274 352.441,340.464 352.441"></path></g></g><g class="vf-stavenote" id="vf-auto1235" fill="#a6d83f" stroke="#a6d83f"><g class="vf-notehead" id="vf-auto1239" pointer-events="bounding-box"><path stroke="none" d="M446.309 352.441C449.903 352.441,454.311 349.128,454.311 345.702C454.311 343.624,452.683 342.333,450.38 342.333C445.943 342.333,442.377 345.618,442.377 349.072C442.377 351.178,444.118 352.441,446.309 352.441"></path></g></g><g class="vf-stavenote" id="vf-auto1241" fill="#a6d83f" stroke="#a6d83f"><g class="vf-notehead" id="vf-auto1245" pointer-events="bounding-box"><path stroke="none" d="M552.153 352.441C555.747 352.441,560.156 349.128,560.156 345.702C560.156 343.624,558.527 342.333,556.224 342.333C551.788 342.333,548.222 345.618,548.222 349.072C548.222 351.178,549.963 352.441,552.153 352.441"></path></g></g><g class="vf-stem" id="vf-auto1212" pointer-events="bounding-box" fill="#a6d83f" stroke="#a6d83f"><path stroke-width="1.5" fill="none" d="M30.184 345.387L30.184 313.137"></path></g><g class="vf-stem" id="vf-auto1218" pointer-events="bounding-box" fill="#a6d83f" stroke="#a6d83f"><path stroke-width="1.5" fill="none" d="M136.028 345.387L136.028 313.137"></path></g><g class="vf-stem" id="vf-auto1224" pointer-events="bounding-box" fill="#a6d83f" stroke="#a6d83f"><path stroke-width="1.5" fill="none" d="M241.873 345.387L241.873 313.137"></path></g><g class="vf-beam" id="vf-auto1248" fill="#e4e6e9" stroke="#e4e6e9"><path stroke="none" d="M29.434 312.387L29.434 317.387L242.123 317.387L242.123 312.387Z"></path></g><g class="vf-stem" id="vf-auto1230" pointer-events="bounding-box" fill="#a6d83f" stroke="#a6d83f"><path stroke-width="1.5" fill="none" d="M347.717 345.387L347.717 313.137"></path></g><g class="vf-stem" id="vf-auto1236" pointer-events="bounding-box" fill="#a6d83f" stroke="#a6d83f"><path stroke-width="1.5" fill="none" d="M453.561 345.387L453.561 313.137"></path></g><g class="vf-stem" id="vf-auto1242" pointer-events="bounding-box" fill="#a6d83f" stroke="#a6d83f"><path stroke-width="1.5" fill="none" d="M559.406 345.387L559.406 313.137"></path></g><g class="vf-beam" id="vf-auto1249" fill="#e4e6e9" stroke="#e4e6e9"><path stroke="none" d="M346.967 312.387L346.967 317.387L559.656 317.387L559.656 312.387Z"></path></g><rect x="14" y="302.387" width="107.195" height="1" fill="#e4e6e9" stroke="none"></rect><rect x="140.428" y="302.387" width="107.195" height="1" fill="#e4e6e9" stroke="none"></rect><rect x="14" y="302.387" width="1" height="10" fill="#e4e6e9" stroke="none"></rect><rect x="247.623" y="302.387" width="1" height="10" fill="#e4e6e9" stroke="none"></rect><path fill="#e4e6e9" stroke="none" d="M131.367 296.172C131.334 296.172,131.317 296.172,131.266 296.172L131.098 296.139C131.064 296.139,131.03 296.139,130.997 296.139C128.908 296.139,126.818 297.537,126.818 298.817C126.818 299.609,127.29 300.688,128.79 300.772L128.908 300.772C129.986 300.772,130.508 299.997,130.508 299.205L130.508 299.003C130.441 298.11,129.834 298.059,129.716 298.009C129.598 297.958,129.228 298.009,129.228 297.672L129.228 297.571C129.278 297.166,130.036 296.964,130.239 296.964C132.311 296.964,132.496 298.262,132.496 298.834L132.496 299.003C132.496 300.806,131.064 301.513,129.548 301.581C129.295 301.597,128.958 301.732,128.958 301.985C128.958 302.288,129.379 302.288,129.565 302.288C132.361 302.288,132.58 304.175,132.58 304.495C132.58 307.056,131.266 307.359,130.727 307.359C130.643 307.359,130.542 307.326,130.508 307.326C130.323 307.309,129.851 307.309,129.834 306.938L129.834 306.82C129.834 306.281,130.373 305.927,130.39 305.22C130.39 304.209,129.683 303.468,128.638 303.468C128.554 303.468,128.469 303.468,128.385 303.501C127.964 303.569,127.509 303.805,127.206 304.125C126.802 304.495,126.684 305.068,126.684 305.607C126.734 307.494,128.453 308.236,130.828 308.269L131.047 308.269C133.456 308.269,135.916 307.039,135.916 304.9L135.916 304.731C135.883 304.024,135.697 303.569,135.242 303.029C135.091 302.844,134.905 302.676,134.67 302.524L134.147 302.238L133.355 302.019C133.237 301.985,133.153 301.985,133.103 301.901C133.086 301.85,133.086 301.816,133.086 301.783C133.086 301.682,133.103 301.581,133.187 301.564C133.456 301.479,133.709 301.463,133.928 301.345C134.905 300.873,135.411 300.25,135.411 299.138C135.411 296.897,132.378 296.24,131.367 296.172"></path><rect x="331.533" y="302.387" width="107.195" height="1" fill="#e4e6e9" stroke="none"></rect><rect x="457.961" y="302.387" width="107.195" height="1" fill="#e4e6e9" stroke="none"></rect><rect x="331.533" y="302.387" width="1" height="10" fill="#e4e6e9" stroke="none"></rect><rect x="565.156" y="302.387" width="1" height="10" fill="#e4e6e9" stroke="none"></rect><path fill="#e4e6e9" stroke="none" d="M448.9 296.172C448.867 296.172,448.85 296.172,448.799 296.172L448.631 296.139C448.597 296.139,448.563 296.139,448.53 296.139C446.441 296.139,444.351 297.537,444.351 298.817C444.351 299.609,444.823 300.688,446.323 300.772L446.441 300.772C447.519 300.772,448.041 299.997,448.041 299.205L448.041 299.003C447.974 298.11,447.367 298.059,447.249 298.009C447.131 297.958,446.761 298.009,446.761 297.672L446.761 297.571C446.811 297.166,447.569 296.964,447.772 296.964C449.844 296.964,450.029 298.262,450.029 298.834L450.029 299.003C450.029 300.806,448.597 301.513,447.081 301.581C446.828 301.597,446.491 301.732,446.491 301.985C446.491 302.288,446.912 302.288,447.098 302.288C449.894 302.288,450.113 304.175,450.113 304.495C450.113 307.056,448.799 307.359,448.26 307.359C448.176 307.359,448.075 307.326,448.041 307.326C447.856 307.309,447.384 307.309,447.367 306.938L447.367 306.82C447.367 306.281,447.906 305.927,447.923 305.22C447.923 304.209,447.216 303.468,446.171 303.468C446.087 303.468,446.002 303.468,445.918 303.501C445.497 303.569,445.042 303.805,444.739 304.125C444.335 304.495,444.217 305.068,444.217 305.607C444.267 307.494,445.986 308.236,448.361 308.269L448.58 308.269C450.989 308.269,453.449 307.039,453.449 304.9L453.449 304.731C453.416 304.024,453.23 303.569,452.775 303.029C452.624 302.844,452.438 302.676,452.203 302.524L451.68 302.238L450.888 302.019C450.77 301.985,450.686 301.985,450.636 301.901C450.619 301.85,450.619 301.816,450.619 301.783C450.619 301.682,450.636 301.581,450.72 301.564C450.989 301.479,451.242 301.463,451.461 301.345C452.438 300.873,452.944 300.25,452.944 299.138C452.944 296.897,449.911 296.24,448.9 296.172"></path></svg></div>
+        </div>
+
+        <!-- HINT -->
+        <div style="display:flex;align-items:center;justify-content:center;gap:10px;font-size:0.62rem;color:var(--text-muted);padding:2px 0 4px;flex-shrink:0;" bis_skin_checked="1">
+            <span>👆 Tap: <span id="hintSil">silencio</span> → <span class="legend-grave" style="color:rgba(166,216,63,0.6)">●<span id="hintGrave">grave</span></span> → <span class="legend-agudo" style="color:#a6d83f">●<span id="hintAgudo">agudo</span></span></span>
+            <button class="score-toggle on" id="scoreToggle" type="button">♪ <span id="scoreToggleLbl">Escritura</span></button>
+        </div>
+
+        <!-- PLAY -->
+        <div class="play-row" bis_skin_checked="1">
+            <button class="tap-btn dice-round" id="diceBtn" type="button" title="Frase al azar"><span class="dice-ico">🎲</span><span id="diceLabel">Azar</span></button>
+            <button class="play-btn stopped" id="playBtn" aria-label="Play">▶</button>
+            <button class="tap-btn" id="tapBtn">TAP</button>
+        </div>
+    </div>
+
+    <!-- SECTIONS -->
+    <div class="sections" bis_skin_checked="1">
+
+        <!-- INFO (acordeón arriba, igual que en Clave) -->
+        <div class="section" id="secInfo" bis_skin_checked="1">
+            <div class="section-header" onclick="toggleSection('secInfo')" bis_skin_checked="1">
+                <div class="section-left" bis_skin_checked="1">
+                    <span class="section-title" id="infoTitle">¿Para qué sirve?</span>
+                </div>
+                <span class="section-chevron">▼</span>
+            </div>
+            <div class="section-body" bis_skin_checked="1">
+                <div class="section-inner" bis_skin_checked="1">
+                    <p id="infoText" style="font-size:0.78rem;color:rgba(240,240,240,0.35);line-height:1.6;">Armá tu frase en <strong style="color:rgba(166,216,63,0.85);font-weight:600">semicorcheas, tresillos o seisillos</strong> y escuchala con los mismos golpes en otra subdivisión, sin perder el pulso: si la nueva es más rápida la frase se comprime (<strong>disminución</strong>), si es más lenta se estira (<strong>aumentación</strong>). El <strong style="color:rgba(255,176,0,0.85);font-weight:600">pulso auxiliar</strong> marca dónde caía cada tiempo de la frase original.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- TABS (estilo Clave) -->
+        <div class="tabs-row" id="tabsRow" bis_skin_checked="1">
+            <button class="tab-btn" data-tab="tabSounds" type="button">
+                <svg class="tab-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path></svg>
+                <span class="tab-btn-label" id="tabLabelSounds">Sonidos</span>
+            </button>
+            <button class="tab-btn" data-tab="tabExport" type="button">
+                <svg class="tab-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"></path><path d="M7 10l5 5 5-5"></path><path d="M4 19h16"></path></svg>
+                <span class="tab-btn-label" id="tabLabelExport">Exportar</span>
+            </button>
+        </div>
+
+    <!-- Backdrop para drawer (Gabriel feedback): tap fuera para cerrar -->
+    <div class="tab-backdrop" id="tabBackdrop" bis_skin_checked="1"></div>
+    <button class="tab-drawer-close" id="tabDrawerClose" type="button" aria-label="Cerrar">✕</button>
+
+        <div class="tab-panels" id="tabPanels" bis_skin_checked="1">
+            <!-- SOUNDS panel -->
+            <div class="tab-panel" id="tabSounds" bis_skin_checked="1">
+                <div class="sound-pair" bis_skin_checked="1">
+                    <div class="sound-slot" bis_skin_checked="1">
+                        <span class="sound-slot-label grave" id="lblGrave">● Grave (oscuro)</span>
+                        <select class="sound-select" id="soundGrave">
+                            <option value="djembe" selected="">Djembe</option>
+                            <option value="kick-belled">Kick Belled</option>
+                            <option value="kick-driod">Kick Driod</option>
+                            <option value="kick-grime">Kick Grime</option>
+                            <option value="hand-drum">Hand Drum</option>
+                            <option value="bongo-lo">Bongo Lo</option>
+                            <option value="conga-slap">Conga Slap</option>
+                            <option value="snare">Snare</option>
+                        </select>
+                    </div>
+                    <div class="sound-slot" bis_skin_checked="1">
+                        <span class="sound-slot-label agudo" id="lblAgudo">● Agudo (brillante)</span>
+                        <select class="sound-select" id="soundAgudo">
+                            <option value="conga-quinto" selected="">Conga Quinto</option>
+                            <option value="bongo-hi">Bongo Hi</option>
+                            <option value="woodblock">Woodblock</option>
+                            <option value="bell">Bell Lo</option>
+                            <option value="tamb">Tamb Sharp</option>
+                            <option value="shaker">Shaker</option>
+                            <option value="hihat">Hi-Hat</option>
+                            <option value="hihat-subtle">HH Subtle</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="vol-row" bis_skin_checked="1">
+                    <span class="vol-label">🥁 Click</span>
+                    <div class="vol-wrap" bis_skin_checked="1">
+                        <div class="vol-track" bis_skin_checked="1"><div class="vol-fill" id="clickFill" style="width:50%;background:var(--border-strong)" bis_skin_checked="1"></div></div>
+                        <input type="range" class="vol-slider" id="clickVolSlider" min="0" max="100" value="50">
+                    </div>
+                    <span class="vol-value" id="clickVal">50%</span>
+                </div>
+                <div style="padding:6px 0 4px;" bis_skin_checked="1">
+                    <div id="lblClickSound" style="font-size:0.62rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--text-muted);margin-bottom:6px;" bis_skin_checked="1">● Sonido click</div>
+                    <div style="display:flex;gap:4px;flex-wrap:wrap;" id="clickSoundOpts" bis_skin_checked="1"><button style="padding:4px 9px;border-radius:20px;border:1px solid rgba(240,240,240,0.4);background:rgba(255,255,255,0.08);color:rgba(240,240,240,0.7);font-size:0.6rem;font-weight:700;cursor:pointer;font-family:Barlow,sans-serif;transition:all 0.12s;" onclick="selectClickSound('woodblock')">Woodblock</button><button style="padding:4px 9px;border-radius:20px;border:1px solid rgba(255,255,255,0.12);background:transparent;color:rgba(240,240,240,0.25);font-size:0.6rem;font-weight:700;cursor:pointer;font-family:Barlow,sans-serif;transition:all 0.12s;" onclick="selectClickSound('tamb')">Tamb</button><button style="padding:4px 9px;border-radius:20px;border:1px solid rgba(255,255,255,0.12);background:transparent;color:rgba(240,240,240,0.25);font-size:0.6rem;font-weight:700;cursor:pointer;font-family:Barlow,sans-serif;transition:all 0.12s;" onclick="selectClickSound('bell')">Bell</button><button style="padding:4px 9px;border-radius:20px;border:1px solid rgba(255,255,255,0.12);background:transparent;color:rgba(240,240,240,0.25);font-size:0.6rem;font-weight:700;cursor:pointer;font-family:Barlow,sans-serif;transition:all 0.12s;" onclick="selectClickSound('shaker')">Shaker</button><button style="padding:4px 9px;border-radius:20px;border:1px solid rgba(255,255,255,0.12);background:transparent;color:rgba(240,240,240,0.25);font-size:0.6rem;font-weight:700;cursor:pointer;font-family:Barlow,sans-serif;transition:all 0.12s;" onclick="selectClickSound('hihat')">HiHat</button><button style="padding:4px 9px;border-radius:20px;border:1px solid rgba(255,255,255,0.12);background:transparent;color:rgba(240,240,240,0.25);font-size:0.6rem;font-weight:700;cursor:pointer;font-family:Barlow,sans-serif;transition:all 0.12s;" onclick="selectClickSound('hihat-subtle')">HiHat Subtle</button><button style="padding:4px 9px;border-radius:20px;border:1px solid rgba(255,255,255,0.12);background:transparent;color:rgba(240,240,240,0.25);font-size:0.6rem;font-weight:700;cursor:pointer;font-family:Barlow,sans-serif;transition:all 0.12s;" onclick="selectClickSound('bongo-hi')">Bongo Hi</button><button style="padding:4px 9px;border-radius:20px;border:1px solid rgba(255,255,255,0.12);background:transparent;color:rgba(240,240,240,0.25);font-size:0.6rem;font-weight:700;cursor:pointer;font-family:Barlow,sans-serif;transition:all 0.12s;" onclick="selectClickSound('bongo-lo')">Bongo Lo</button><button style="padding:4px 9px;border-radius:20px;border:1px solid rgba(255,255,255,0.12);background:transparent;color:rgba(240,240,240,0.25);font-size:0.6rem;font-weight:700;cursor:pointer;font-family:Barlow,sans-serif;transition:all 0.12s;" onclick="selectClickSound('conga-slap')">Conga Slap</button><button style="padding:4px 9px;border-radius:20px;border:1px solid rgba(255,255,255,0.12);background:transparent;color:rgba(240,240,240,0.25);font-size:0.6rem;font-weight:700;cursor:pointer;font-family:Barlow,sans-serif;transition:all 0.12s;" onclick="selectClickSound('conga-quinto')">Conga Quinto</button><button style="padding:4px 9px;border-radius:20px;border:1px solid rgba(255,255,255,0.12);background:transparent;color:rgba(240,240,240,0.25);font-size:0.6rem;font-weight:700;cursor:pointer;font-family:Barlow,sans-serif;transition:all 0.12s;" onclick="selectClickSound('djembe')">Djembe</button><button style="padding:4px 9px;border-radius:20px;border:1px solid rgba(255,255,255,0.12);background:transparent;color:rgba(240,240,240,0.25);font-size:0.6rem;font-weight:700;cursor:pointer;font-family:Barlow,sans-serif;transition:all 0.12s;" onclick="selectClickSound('hand-drum')">Hand Drum</button><button style="padding:4px 9px;border-radius:20px;border:1px solid rgba(255,255,255,0.12);background:transparent;color:rgba(240,240,240,0.25);font-size:0.6rem;font-weight:700;cursor:pointer;font-family:Barlow,sans-serif;transition:all 0.12s;" onclick="selectClickSound('snare')">Snare</button><button style="padding:4px 9px;border-radius:20px;border:1px solid rgba(255,255,255,0.12);background:transparent;color:rgba(240,240,240,0.25);font-size:0.6rem;font-weight:700;cursor:pointer;font-family:Barlow,sans-serif;transition:all 0.12s;" onclick="selectClickSound('kick-belled')">Kick Belled</button><button style="padding:4px 9px;border-radius:20px;border:1px solid rgba(255,255,255,0.12);background:transparent;color:rgba(240,240,240,0.25);font-size:0.6rem;font-weight:700;cursor:pointer;font-family:Barlow,sans-serif;transition:all 0.12s;" onclick="selectClickSound('kick-driod')">Kick Driod</button><button style="padding:4px 9px;border-radius:20px;border:1px solid rgba(255,255,255,0.12);background:transparent;color:rgba(240,240,240,0.25);font-size:0.6rem;font-weight:700;cursor:pointer;font-family:Barlow,sans-serif;transition:all 0.12s;" onclick="selectClickSound('kick-grime')">Kick Grime</button></div>
+                </div>
+                <div class="vol-row" bis_skin_checked="1">
+                    <span class="vol-label" id="auxSoundLabel">Pulso aux.</span>
+                    <select class="sound-select" id="auxSound" style="flex:1"><option value="kick-belled">Kick Belled</option><option value="kick-driod">Kick Driod</option><option value="kick-grime">Kick Grime</option><option value="snare">Snare</option><option value="hihat">Hihat</option><option value="hihat-subtle">Hihat Subtle</option><option value="hand-drum">Hand Drum</option><option value="djembe">Djembe</option><option value="bongo-hi">Bongo Hi</option><option value="bongo-lo">Bongo Lo</option><option value="conga-slap">Conga Slap</option><option value="conga-quinto">Conga Quinto</option><option value="woodblock">Woodblock</option><option value="bell" selected="">Bell</option><option value="shaker">Shaker</option><option value="tamb">Tamb</option></select>
+                </div>
+            </div>
+            <!-- EXPORT panel -->
+            <div class="tab-panel" id="tabExport" bis_skin_checked="1">
+                <p class="exp-info" id="expInfo">El audio trae la frase original (2 compases) y después la transformada completa (2 compases), al tempo y con el click que tenés ahora.</p>
+                <div class="exp-row" bis_skin_checked="1">
+                    <button class="exp-btn" id="expWav" type="button">⬇ Audio (WAV)</button>
+                    <button class="exp-btn" id="expPng" type="button">⬇ Partitura (PNG)</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script>
+/* ═══════════════ TRANSLATIONS ═══════════════ */
+const T = {
+    es: { score:'Escritura', modLabel:'Modulación', tabExport:'Exportar', expWav:'⬇ Audio (WAV)', expPng:'⬇ Partitura (PNG)', expInfo:'El audio trae la frase original ({n}) y después la transformada completa ({m}), al tempo y con el click que tenés ahora.', expBar1:'compás', expBarN:'compases', expFail:'No se pudo exportar', expOk:'Listo', subtitle:'Semicorcheas a Seisillos, Quintillos y Septillos', beat1:'beat', beatN:'beats', sGrave:'● Grave (oscuro)', sAgudo:'● Agudo (brillante)', clickSound:'● Sonido click', start:'▶', stop:'■', quint8:'Quintillos de corchea', quint8short:'Pentario', per2:'5 cada 2 beats', evenOnly:'Sólo en compases de 2, 4 o 6 beats', hSil:'silencio', hGrave:'grave', hAgudo:'agudo', dice:'Azar', diceTitle:'Frase al azar', auxRow:'Pulso aux.', auxOff:'Apagado', auxMark:'Marcar', auxMod:'Modular', newPulse:'nuevo pulso', auxBtn:'PULSO<br>AUX.', auxTitle:'Pulso auxiliar', auxSound:'Pulso aux.', autoAlt:'⇄ Alternar', autoStay:'→ Quedarse', cycle:'Ciclo', bar:'comp.', bars:'comp.', convType:'Tipo', binLabel:'Original', augLabel:'Aumentación', dimLabel:'Disminución', quarters:'Negras', eighths:'Corcheas', thirtyseconds:'Fusas', triplets:'Tresillos', sixteenths:'Semicorcheas', quintuplets:'Quintillos', sextuplets:'Seisillos', septuplets:'Septillos', perBeat:'por beat', soundsTitle:'Sonidos', infoTitle:'¿Para qué sirve?', infoText:'Armá tu frase en <strong style="color:rgba(166,216,63,0.85);font-weight:600">semicorcheas, tresillos o seisillos</strong> y escuchala con los mismos golpes en otra subdivisión, sin perder el pulso: si la nueva es más rápida la frase se comprime (<strong>disminución</strong>), si es más lenta se estira (<strong>aumentación</strong>). El <strong style="color:rgba(255,176,0,0.85);font-weight:600">pulso auxiliar</strong> marca dónde caía cada tiempo de la frase original.' },
+    en: { score:'Notation', modLabel:'Modulation', tabExport:'Export', expWav:'⬇ Audio (WAV)', expPng:'⬇ Score (PNG)', expInfo:'The audio has the original phrase ({n}) followed by the full transformed one ({m}), at the current tempo and click.', expBar1:'bar', expBarN:'bars', expFail:'Could not export', expOk:'Done', subtitle:'16ths to Sextuplets, Quintuplets & Septuplets', beat1:'beat', beatN:'beats', sGrave:'● Low (dark)', sAgudo:'● High (bright)', clickSound:'● Click sound', start:'▶', stop:'■', quint8:'8th-note quintuplets', quint8short:'Pentary', per2:'5 per 2 beats', evenOnly:'Only with 2, 4 or 6 beats', hSil:'rest', hGrave:'low', hAgudo:'high', dice:'Random', diceTitle:'Random phrase', auxRow:'Aux. beat', auxOff:'Off', auxMark:'Mark', auxMod:'Modulate', newPulse:'new beat', auxBtn:'AUX<br>BEAT', auxTitle:'Auxiliary beat', auxSound:'Aux. beat', autoAlt:'⇄ Alternate', autoStay:'→ Stay', cycle:'Cycle', bar:'bar', bars:'bars', convType:'Type', binLabel:'Original', augLabel:'Augmentation', dimLabel:'Diminution', quarters:'Quarter notes', eighths:'8th notes', thirtyseconds:'32nd notes', triplets:'Triplets', sixteenths:'16th notes', quintuplets:'Quintuplets', sextuplets:'Sextuplets', septuplets:'Septuplets', perBeat:'per beat', soundsTitle:'Sounds', infoTitle:'What is this for?', infoText:'Build your phrase in <strong style="color:rgba(166,216,63,0.85);font-weight:600">16ths, triplets or sextuplets</strong> and hear it with the same hits in another subdivision, without losing the pulse: if the new one is faster the phrase is compressed (<strong>diminution</strong>), if slower it is stretched (<strong>augmentation</strong>). The <strong style="color:rgba(255,176,0,0.85);font-weight:600">auxiliary beat</strong> marks where each beat of the original phrase fell.' },
+    fr: { score:'Partition', modLabel:'Modulation', tabExport:'Exporter', expWav:'⬇ Audio (WAV)', expPng:'⬇ Partition (PNG)', expInfo:'L\'audio contient la phrase originale ({n}) puis la phrase transformée complète ({m}), au tempo et avec le clic actuels.', expBar1:'mesure', expBarN:'mesures', expFail:'Export impossible', expOk:'Terminé', subtitle:'Doubles croches en sextolets, quintolets et septolets', beat1:'temps', beatN:'temps', sGrave:'● Grave (sombre)', sAgudo:'● Aigu (brillant)', clickSound:'● Son du clic', start:'▶', stop:'■', quint8:'Quintolets de croches', quint8short:'Pentaire', per2:'5 pour 2 temps', evenOnly:'Seulement avec 2, 4 ou 6 temps', hSil:'silence', hGrave:'grave', hAgudo:'aigu', dice:'Hasard', diceTitle:'Phrase au hasard', auxRow:'Puls. aux.', auxOff:'Éteint', auxMark:'Marquer', auxMod:'Moduler', newPulse:'nouvelle puls.', auxBtn:'PULS.<br>AUX.', auxTitle:'Pulsation auxiliaire', auxSound:'Puls. aux.', autoAlt:'⇄ Alterner', autoStay:'→ Rester', cycle:'Cycle', bar:'mes.', bars:'mes.', convType:'Type', binLabel:'Original', augLabel:'Augmentation', dimLabel:'Diminution', quarters:'Noires', eighths:'Croches', thirtyseconds:'Triples cr.', triplets:'Triolets', sixteenths:'Doubles cr.', quintuplets:'Quintolets', sextuplets:'Sextolets', septuplets:'Septolets',  perBeat:'par temps', soundsTitle:'Sons', infoTitle:'À quoi ça sert ?', infoText:'Construis ta phrase en <strong style="color:rgba(166,216,63,0.85);font-weight:600">doubles croches, triolets ou sextolets</strong> et écoute-la avec les mêmes coups dans une autre subdivision, sans perdre le tempo : plus rapide, la phrase se comprime (<strong>diminution</strong>) ; plus lente, elle s’étire (<strong>augmentation</strong>). La <strong style="color:rgba(255,176,0,0.85);font-weight:600">pulsation auxiliaire</strong> marque où tombait chaque temps de la phrase originale.' }
+};
+let currentLang = 'es';
+const $ = id => document.getElementById(id);
+const tempoMap=[[40,'Larghissimo'],[55,'Grave'],[65,'Largo'],[69,'Larghetto'],[79,'Adagio'],[89,'Andante'],[99,'Andantino'],[119,'Moderato'],[139,'Allegretto'],[169,'Allegro'],[199,'Vivace'],[220,'Presto'],[300,'Prestissimo']];
+function getTempoName(b){for(const[max,name]of tempoMap)if(b<=max)return name;return'Prestissimo'}
+
+/* ═══════════════ AUDIO ═══════════════ */
+const AudioCtx = window.AudioContext || window.webkitAudioContext;
+let actx = null;
+window.__kmActx=()=>actx;
+function unlockAudio(){
+    if(!actx){ actx=new AudioCtx(); actx.onstatechange=()=>{ if(playing && actx.state!=='running'){ try{actx.resume();}catch(e){} } }; }
+    // iPhone deja el audio en 'interrupted' tras una llamada o al bloquear: también hay que reanudarlo
+    if(actx.state!=='running'){ try{ const p=actx.resume(); if(p&&p.catch) p.catch(()=>{}); }catch(e){} }
+}
+function wakeAudio(){ if(actx && actx.state!=='running') unlockAudio(); }
+document.addEventListener('visibilitychange',()=>{ if(!document.hidden) wakeAudio(); });
+window.addEventListener('focus',wakeAudio);
+window.addEventListener('pageshow',wakeAudio);
+document.addEventListener('touchend',wakeAudio,{passive:true});
+document.addEventListener('touchstart',()=>{unlockAudio();preloadWavs();},{once:true});
+document.addEventListener('click',()=>{unlockAudio();preloadWavs();},{once:true});
+
+/* ── WAV SAMPLES ── */
+const WAV_URLS = {
+    'kick-belled':  'https://kingmetronome.com/sounds/dt02_kick-punchy_belled.wav',
+    'kick-driod':   'https://kingmetronome.com/sounds/dt02_kick-punchy_driod.wav',
+    'kick-grime':   'https://kingmetronome.com/sounds/dt02_kick-short_grime.wav',
+    'snare':        'https://kingmetronome.com/sounds/dt02_snare-prcm_freshnine.wav',
+    'hihat':        'https://kingmetronome.com/sounds/dt02_hi-hat_live-c.wav',
+    'hihat-subtle': 'https://kingmetronome.com/sounds/dt02_hi-hat_subtle_t1.wav',
+    'hand-drum':    'https://kingmetronome.com/sounds/dt02_hand-drum_sponge.wav',
+    'djembe':       'https://kingmetronome.com/sounds/wa_afro-latin-v2_djembe_bass-tone.wav',
+    'bongo-hi':     'https://kingmetronome.com/sounds/wa_afro-latin-v2_bongo_hi-open_01.wav',
+    'bongo-lo':     'https://kingmetronome.com/sounds/wa_afro-latin-v2_bongo_lo-open_01.wav',
+    'conga-slap':   'https://kingmetronome.com/sounds/wa_afro-latin-v2_conga_conga_slap-open.wav',
+    'conga-quinto': 'https://kingmetronome.com/sounds/wa_afro-latin-v2_conga_quinto_closed-loud.wav',
+    'woodblock':    'https://kingmetronome.com/sounds/Woodblock%20Acoustic%20Crush%20Reserve%2001.wav',
+    'bell':         'https://kingmetronome.com/sounds/Bell%20Lo%20Reserve.wav',
+    'shaker':       'https://kingmetronome.com/sounds/Shaker%20Fat%20Reserve%2003.wav',
+    'tamb':         'https://kingmetronome.com/sounds/Tamb%20Sharp%20Reserve%2002.wav',
+};
+const wavBuffers = {};
+function _kmLoadBuf(key, ok, fail){
+    fetch(WAV_URLS[key])
+        .then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.arrayBuffer();})
+        .then(ab=>actx.decodeAudioData(ab))
+        .then(buf=>{wavBuffers[key]=buf;ok();})
+        .catch(fail);
+}
+// Una sola carga por sonido: quien lo pida mientras baja espera la misma promesa.
+// Si falla se olvida, así el próximo intento vuelve a probar.
+const wavLoading = {};
+function ensureWav(key){
+    if(wavBuffers[key]||!WAV_URLS[key]) return Promise.resolve();
+    if(wavLoading[key]) return wavLoading[key];
+    unlockAudio();
+    wavLoading[key]=new Promise(resolve=>{
+        _kmLoadBuf(key, ()=>{ delete wavLoading[key]; resolve(); },
+                        e=>{ delete wavLoading[key]; console.warn('[BINTER]',key,e&&e.message); resolve(); });
+    });
+    return wavLoading[key];
+}
+function loadWav(key){ ensureWav(key); }
+// Primero los que se van a escuchar; el resto del catálogo después.
+function preloadWavs(){
+    const first=[clickSoundKey,soundGraveKey,soundAgudoKey,auxSoundKey];
+    first.concat(Object.keys(WAV_URLS).filter(k=>first.indexOf(k)<0)).forEach(loadWav);
+}
+// Respaldo: si el sample todavía no cargó (o falló la red) suena un golpe sintetizado,
+// así el primer Play nunca queda mudo.
+function playSynth(key,t,v,cx){
+    const actx=cx||window.__kmActx();
+    const f = key===soundGraveKey?150 : key===clickSoundKey?1250 : key===auxSoundKey?820 : 480;
+    const o=actx.createOscillator(), g=actx.createGain();
+    o.type = key===soundGraveKey?'sine':'triangle';
+    o.frequency.setValueAtTime(f,t);
+    if(key===soundGraveKey) o.frequency.exponentialRampToValueAtTime(70,t+0.09);
+    g.gain.setValueAtTime(Math.max(0.001,v*0.8),t);
+    g.gain.exponentialRampToValueAtTime(0.001,t+(key===soundGraveKey?0.14:0.05));
+    o.connect(g); g.connect(actx.destination);
+    o.start(t); o.stop(t+0.16);
+}
+function playWav(key,t,v,cx){
+    const actx=cx||window.__kmActx();
+    if(!actx) return;
+    if(!wavBuffers[key]){ playSynth(key,t,v,actx); return; }
+    const src=actx.createBufferSource(),g=actx.createGain();
+    src.buffer=wavBuffers[key]; src.connect(g); g.connect(actx.destination);
+    g.gain.setValueAtTime(Math.max(0.001,v),t); src.start(t);
+}
+let clickSoundKey = 'woodblock';
+function playClick(ctx,t,type,v){ playWav(clickSoundKey,t,type==='accent'?v:v*0.7); }
+
+/* ═══════════════ STATE ═══════════════ */
+let playing=false, tid=null, nextTime=0, headStart=0, needResync=false;
+let bpm=90, beats=4, vol=0.7, clickVol=0.5;
+let tempoMult=1, pendingTempoMult=null;
+let convType='46', mode='bin', pendingMode=null;
+let masterPattern=[];
+let soundGraveKey='djembe', soundAgudoKey='conga-quinto';
+let taps=[];
+let currentBeat=0, currentSubdiv=0;
+let phraseStep=0;
+// AUTO: alterna o se queda en la transformada después de N compases del original
+let auxMode='off', auxSoundKey='bell';
+let baseSd=4, pendingBase=null, pendingType=null, pendingBeats=null;
+let autoOn=false, autoKind='alt', autoOrigBars=2, autoTransBars='cycle';
+let barsInMode=0, barStarted=false;
+const cycleBars=()=>getCycleLengthFor(convType)/(beats/spanOf(convType)*tgtOf(convType));
+const transTarget=()=>autoTransBars==='cycle'?cycleBars():autoTransBars; // paso absoluto dentro de la frase (para que el patrón corra continuo y cierre el ciclo)
+
+const getSubdivBin=()=>baseSd;
+// Subdivisión de la frase transformada. Menos de 4 = aumentación (la frase se estira),
+// más de 4 = disminución (la frase se comprime). La frase base siempre es en semicorcheas.
+// Un tipo es 'base→destino' en dos cifras: '46' = de 4 a 6 por beat, '64' = de 6 a 4.
+// '4p' = aumentación a pentario del libro: quintillo de corcheas, 5 notas cada 2 beats.
+// span = cuántos beats ocupa un grupo de la subdivisión destino (1 en todos los demás).
+const typeInfo=ty=> ty==='4p' ? {n:5,span:2} : {n:+ty[1],span:1};
+const tgtOf=ty=>typeInfo(ty).n;
+const spanOf=ty=>typeInfo(ty).span;
+const rateOf=ty=>typeInfo(ty).n/typeInfo(ty).span;          // notas por beat (2,5 en pentario)
+const getSubdivTer=()=>tgtOf(convType);
+const getSpan=()=>mode==='ter'?spanOf(convType):1;
+const isAugmentation=()=>rateOf(convType)<baseSd;
+const typeAllowed=ty=> beats % spanOf(ty) === 0;           // 5 cada 2 beats sólo cierra en compases pares
+// Familias: cada botón grande abre sus opciones. Se recuerda la última elegida en cada una.
+// Opciones por subdivisión base. Las ternarias son las del libro de Vázquez:
+// de ternario a binario, aumentación 3/2 y disminución 3/4.
+const FAMILIES_BY_BASE={
+    4:{ aug:['42','4p','43'], dim:['45','46','47','48'] },
+    3:{ aug:['32'],      dim:['34'] },
+    6:{ aug:['64'],      dim:['68'] },
+};
+const famsNow=()=>FAMILIES_BY_BASE[baseSd];
+// Proporción de duraciones (base/destino), como la escribe el libro: 4/3, 2/3, 3/2, 3/4…
+function ratioOf(ty){ const a=+ty[0]*spanOf(ty), b=tgtOf(ty), g=gcd(a,b), n=a/g, d=b/g; return d===1?'×'+n:n===1?'÷'+d:n+'/'+d; }
+let lastTypeByBase={ 4:{aug:'42',dim:'46'}, 3:{aug:'32',dim:'34'}, 6:{aug:'64',dim:'68'} };
+const getFam=()=>famsNow().aug.includes(pendingType||convType)?'aug':'dim';
+const getSubdiv=()=>mode==='bin'?getSubdivBin():getSubdivTer();
+const getMasterLength=()=>beats*baseSd;
+const getTotal=()=>beats/getSpan()*getSubdiv();
+// Una subdivisión necesita "ciclo completo" (la frase corre continua y cierra en varios
+// compases) cuando el patrón de semicorcheas (4/beat) NO entra justo en ella. Eso pasa con
+// quintillos (5) Y seisillos (6): ambos requieren que el patrón fluya en stream, no cortado
+// por compás. Solo el binario (4) calza exacto y no necesita ciclo extendido.
+const needsCycle=()=>mode==='ter';
+const getEffectiveBpm=()=>bpm*tempoMult;
+function gcd(a,b){return b?gcd(b,a%b):a;}
+// Largo del ciclo en SUBDIVISIONES: cuántos slots hay que recorrer para que el patrón
+// de masterLength cierre en bucle. En binario/seisillos coincide con beats*subdiv (un compás).
+// En quintillos (5) el patrón de 16 no entra entero en 20, así que el ciclo se extiende
+// (ej. 80 slots = 16 beats con 4 beats) para que la frase termine y se desplace bien.
+function getCycleLengthFor(ty){
+    const total=beats/spanOf(ty)*tgtOf(ty), masterLen=getMasterLength();
+    return masterLen/gcd(masterLen,total)*total;
+}
+function getCycleLength(){
+    const total=getTotal(), masterLen=getMasterLength();
+    return masterLen/gcd(masterLen,total)*total;
+}
+
+function getPattern(){
+    const subdiv=getSubdiv(),masterLen=getMasterLength();
+    // Quintillos: generar el ciclo COMPLETO (puede ser varios compases) para que la frase
+    // corra continua y cierre. El patrón de semis (masterLen) se lee en stream (i % masterLen).
+    const total = needsCycle(subdiv) ? getCycleLength() : getTotal();
+    const result=[];
+    for(let i=0;i<total;i++) result.push(masterPattern[i%masterLen]||0);
+    return result;
+}
+function setPatternAt(idx){
+    const realIdx=idx%getMasterLength();
+    masterPattern[realIdx]=(masterPattern[realIdx]+1)%3;
+}
+function randomPhrase(){
+    const n=getMasterLength();
+    let p;
+    do{
+        p=[];
+        for(let i=0;i<n;i++) p.push(Math.random()<0.5 ? (Math.random()<0.3?2:1) : 0);
+        if(!p[0]) p[0]=1;
+    // descartar frases sin agudos, demasiado vacías o que sólo caen en los tiempos (no se escucharía la transformación)
+    } while(!p.includes(2) || p.filter(Boolean).length<Math.max(3,Math.round(n*0.3)) || p.every((v,i)=>!v || i%baseSd===0));
+    masterPattern=p; patternsByBase[baseSd]=p;
+    updateVis();
+}
+// Una frase por subdivisión base. Nunca se recorta: al bajar de beats lo que sobra queda
+// guardado y vuelve si se sube otra vez; al subir por primera vez la frase se continúa en loop.
+const patternsByBase={};
+function initPatterns(){
+    const n=getMasterLength();
+    let p=patternsByBase[baseSd];
+    if(!Array.isArray(p)||!p.length){ p=[]; for(let i=0;i<n;i++) p[i]=i%2===0?1:0; }
+    const had=p.length;
+    for(let i=had;i<n;i++) p[i]=p[i%had];
+    patternsByBase[baseSd]=p;
+    masterPattern=p;
+}
+
+/* ═══════════════ DISPLAY ═══════════════ */
+function updateBpmDisplay(){$('bpmBig').textContent=bpm;$('slider').value=bpm;refreshModLabel()}
+const scoreMod=()=>auxMode==='mod';
+const modBpm=()=>+(bpm*tempoMult*rateOf(convType)/baseSd).toFixed(1);
+function refreshModLabel(){ if(typeof renderScoreSoon==='function') renderScoreSoon(); const el=$('terModLabel'); if(el) el.textContent = auxMode==='mod' ? `${T[currentLang].newPulse} ♩ = ${+(bpm*tempoMult*rateOf(convType)/baseSd).toFixed(1)}` : ''; }
+
+function getSubdivName(subdiv){
+    const t=T[currentLang];
+    if(subdiv==='4p') return t.quint8;
+    return {1:t.quarters,2:t.eighths,3:t.triplets,4:t.sixteenths,5:t.quintuplets,6:t.sextuplets,7:t.septuplets,8:t.thirtyseconds}[subdiv]||subdiv;
+}
+
+function updateModeDisplay(){
+    const binBtn=$('binBtn'), terBtn=$('terBtn');
+    binBtn.className='mode-big-btn'+(mode==='bin'?' active-bin':'')+(pendingMode==='bin'?' pending':'');
+    terBtn.className='mode-big-btn'+(mode==='ter'?' active-ter':'')+(pendingMode==='ter'?' pending':'');
+    const cb=$('centerBeat');if(cb)cb.className='seq-beat-label '+(mode==='bin'?'bin':'ter');
+    $('progressFill').className='seq-progress-fill '+(mode==='bin'?'bin':'ter');
+    if(!playing) $('playBtn').className='play-btn stopped';
+    $('baseSelect').innerHTML=[4,3,6].map(b=>`<option value="${b}"${b===(pendingBase??baseSd)?' selected':''}>${getSubdivName(b)} (${b} ${T[currentLang].perBeat})</option>`).join('');
+    $('binBtn').textContent=String(baseSd);
+    // Modulación: el pulso auxiliar pasa a ser el nuevo tempo
+    refreshModLabel();
+    $('terSubLabel').textContent = spanOf(convType)>1
+        ? `${getSubdivName(convType)} (${T[currentLang].per2})`
+        : `${getSubdivName(getSubdivTer())} (${getSubdivTer()} ${T[currentLang].perBeat})`;
+    scoreLabels();
+    $('binLabel').textContent=T[currentLang].binLabel;
+    $('terLabel').textContent=isAugmentation()?T[currentLang].augLabel:T[currentLang].dimLabel;
+}
+
+function renderTypeOpts(){
+    const fam=getFam();
+    $('famAug').classList.toggle('active',fam==='aug');
+    $('famDim').classList.toggle('active',fam==='dim');
+    const shown=pendingType||convType;
+    $('typeOpts').innerHTML=famsNow()[fam].map(ty=>{
+        const sd=tgtOf(ty), sp=spanOf(ty), ok=typeAllowed(ty);
+        const nm = sp>1 ? getSubdivName(ty) : getSubdivName(sd);
+        return `<button class="type-btn${ty===shown?' active':''}${ty===pendingType?' pending':''}${ok?'':' disabled'}" data-type="${ty}" ${ok?'':'disabled'} title="${ok?nm+' · '+ratioOf(ty):T[currentLang].evenOnly}">`+
+               `<span class="type-btn-num">${baseSd}→${sd}${sp>1?':'+sp:''}</span><span class="type-btn-name">${sp>1?T[currentLang].quint8short:getSubdivName(sd)}</span></button>`;
+    }).join('');
+    $('typeOpts').querySelectorAll('.type-btn:not(.disabled)').forEach(b=>b.onclick=()=>setConvType(b.dataset.type));
+}
+function setConvType(ty){
+    // Sonando la frase transformada, cambiar de subdivisión a mitad de un tiempo correría el pulso:
+    // se aplica en el próximo 1 del compás, igual que el cambio de modo.
+    if(playing && mode==='ter' && ty!==convType){ pendingType=ty; renderTypeOpts(); return; }
+    applyConvType(ty);
+}
+function applyConvType(ty){
+    convType=ty; pendingType=null; lastTypeByBase[baseSd][famsNow().aug.includes(ty)?'aug':'dim']=ty;
+    $('terBtn').textContent=getSubdivTer()+(spanOf(convType)>1?':'+spanOf(convType):'');
+    renderTypeOpts(); renderAutoSelects(); updateModeDisplay(); updateVis();
+}
+
+function autoStatusText(barIdx, m){
+    if(!autoOn) return '';
+    const t=T[currentLang];
+    const total = m==='bin' ? autoOrigBars : (autoKind==='alt' ? transTarget() : null);
+    const name = m==='bin' ? t.binLabel : (isAugmentation()?t.augLabel:t.dimLabel);
+    return total ? `${name} ${barIdx+1}/${total}` : `${name} ${barIdx+1}`;
+}
+function renderAutoSelects(){
+    const t=T[currentLang], cb=cycleBars();
+    const lbl=n=>`${n} ${n===1?t.bar:t.bars}`;
+    $('autoOrigBars').innerHTML=[1,2,4,8].map(n=>`<option value="${n}"${n===autoOrigBars?' selected':''}>${lbl(n)}</option>`).join('');
+    $('autoTransBars').innerHTML=`<option value="cycle"${autoTransBars==='cycle'?' selected':''}>${t.cycle} (${lbl(cb)})</option>`+
+        [1,2,4,8].map(n=>`<option value="${n}"${n===autoTransBars?' selected':''}>${lbl(n)}</option>`).join('');
+    $('autoTransLabel').textContent=isAugmentation()?t.augLabel:t.dimLabel;
+    $('autoOrigLabel').textContent=t.binLabel;
+    $('autoAlt').textContent=t.autoAlt; $('autoStay').textContent=t.autoStay;
+    $('autoCard').classList.toggle('on',autoOn);
+    $('autoCard').classList.toggle('stay',autoKind==='stay');
+    $('autoBtn').classList.toggle('on',autoOn);
+    $('autoAlt').classList.toggle('active',autoKind==='alt');
+    $('autoStay').classList.toggle('active',autoKind==='stay');
+    if(!autoOn) $('autoStatus').textContent='';
+}
+function setBase(b, now){
+    if(playing && !now){ pendingBase=(b===baseSd?null:b); updateModeDisplay(); return; }
+    const fam=getFam();
+    baseSd=b; pendingBase=null;
+    initPatterns();
+    convType=lastTypeByBase[baseSd][fam]; pendingType=null;
+    mode='bin'; pendingMode=null; phraseStep=0; barsInMode=0;
+    $('terBtn').textContent=getSubdivTer()+(spanOf(convType)>1?':'+spanOf(convType):'');
+    renderTypeOpts(); renderAutoSelects(); updateModeDisplay(); updateVis();
+}
+function applyTexts(){
+    const t=T[currentLang];
+    $('hSubtitle').textContent=t.subtitle;
+    document.title=t.subtitle+' — KingMetronome';
+    $('hintSil').textContent=t.hSil; $('hintGrave').textContent=t.hGrave; $('hintAgudo').textContent=t.hAgudo;
+    $('diceLabel').textContent=t.dice; $('diceBtn').title=t.diceTitle;
+    $('auxSoundLabel').textContent=t.auxSound; $('auxRowLabel').textContent=t.auxRow;
+    $('auxOff').textContent=t.auxOff; $('auxMark').textContent=t.auxMark; $('auxMod').textContent=t.auxMod;
+    $('playBtn').textContent=playing?t.stop:t.start;
+    $('famAug').textContent=t.augLabel;
+    $('famDim').textContent=t.dimLabel;
+    renderTypeOpts(); renderAutoSelects();
+    $('infoTitle').textContent=t.infoTitle;
+    $('infoText').innerHTML=t.infoText;
+    if($('tabLabelSounds')) $('tabLabelSounds').textContent=t.soundsTitle;
+    expTexts();
+    $('lblGrave').textContent=t.sGrave; $('lblAgudo').textContent=t.sAgudo; $('lblClickSound').textContent=t.clickSound;
+    Array.prototype.forEach.call($('beatsSelect').options,o=>{ o.textContent=o.value+' '+(o.value==='1'?t.beat1:t.beatN); });
+    updateModeDisplay();
+}
+
+function applyBeats(nb){
+    beats=nb; pendingBeats=null;
+    initPatterns();
+    if(!typeAllowed(lastTypeByBase[4].aug)) lastTypeByBase[4].aug='42';
+    if(!typeAllowed(convType)) applyConvType('42');
+    currentBeat=0; currentSubdiv=0; phraseStep=0; barsInMode=0; barStarted=false;
+    $('beatsSelect').value=String(beats);
+    updateVis(); renderTypeOpts(); renderAutoSelects();
+}
+function applyModeChange(newMode){
+    mode=newMode; pendingMode=null; phraseStep=0; barsInMode=0;
+    updateModeDisplay(); updateVis();
+}
+
+/* ═══════════════ SEQUENCER ═══════════════ */
+function sizeVis(){ updateVis(); updateFaderHandle(vol); }
+
+function updateVis(){
+    const grid=$('seqGrid'); const keepScroll=grid.scrollTop; grid.innerHTML='';
+    const subdiv=getSubdiv(),pattern=getPattern();
+    const isCycle = needsCycle(subdiv);
+    // En modo ternario (seisillos/quintillos) la grilla muestra el CICLO COMPLETO (varios
+    // compases) para ver la frase entera desplazándose. El patrón se edita en binario, así
+    // que acá solo se visualiza.
+    const rows = isCycle ? (getCycleLength()/subdiv) : beats;
+    const cellH = isCycle ? 22 : 24;
+    grid.classList.toggle('scrollable', isCycle);
+
+    for(let b=0;b<rows;b++){
+        const row=document.createElement('div');
+        row.className='seq-row';
+        const num=document.createElement('div');
+        num.className='seq-beat-num';
+        num.textContent=((b*getSpan())%beats)+1;
+        row.appendChild(num);
+        const cells=document.createElement('div');
+        cells.className='seq-cells';
+        cells.id='beat-'+b;
+        for(let s=0;s<subdiv;s++){
+            const i=b*subdiv+s;
+            const val=pattern[i];
+            const cell=document.createElement('div');
+            cell.className='seq-cell'+(s===0?' beat-first':'')+(val===1?' grave':val===2?' agudo':'');
+            if(isCycle) cell.style.height=cellH+'px';
+            if(isCycle && auxMode!=='off' && i%baseSd===0) cell.classList.add('aux-mark');
+            cell.id='dot-'+i; cell.dataset.i=i;
+            // También en la vista transformada: cada celda sabe a qué golpe de la frase
+            // corresponde (i % largo de la frase), así que editarla cambia ese golpe.
+            cell.onclick=(()=>{const idx=i;return()=>{setPatternAt(idx);updateVis();}})(i);
+            cells.appendChild(cell);
+        }
+        row.appendChild(cells);
+        grid.appendChild(row);
+    }
+    if(isCycle) grid.scrollTop=keepScroll;
+    renderScoreSoon();
+}
+
+
+/* ═══════════════ ESCRITURA ═══════════════
+   Dos partituras de una línea: arriba la frase original (un compás), abajo la misma
+   frase en la subdivisión destino, con el ciclo completo hasta que vuelve a cerrar.
+   Grave debajo de la línea, agudo arriba. Cada golpe dura hasta el siguiente (o hasta
+   el final de su tiempo); lo que no entra en una figura se completa con silencio.
+═══════════════════════════════════════════ */
+let showScore=true, scoreEls={bin:{},ter:{}}, scoreHl=null, scoreKey='', scoreTid=null;
+const SC_ROW_H=58, SC_SCALE=0.62;
+const SC_DUR={ 8:{1:'8',2:'q',3:'qd',4:'h'}, 16:{1:'16',2:'8',3:'8d',4:'q',6:'qd'}, 32:{1:'32',2:'16',3:'16d',4:'8',6:'8d',8:'q'} };
+const SC_CAP={8:12,16:16,32:16};   // pasos que entran cómodos en un renglón
+// n notas por grupo; span = beats que ocupa el grupo (2 sólo en el quintillo de corcheas)
+function scSpec(n,span){
+    if(span===2) return {base:8,tup:[5,4],whole:'h'};
+    const m={2:{base:8,tup:null},3:{base:8,tup:[3,2]},4:{base:16,tup:null},5:{base:16,tup:[5,4]},6:{base:16,tup:[6,4]},7:{base:16,tup:[7,4]},8:{base:32,tup:null}}[n];
+    return m ? {base:m.base,tup:m.tup,whole:'q'} : null;
+}
+function scFit(base,len){ let best=1; Object.keys(SC_DUR[base]).forEach(k=>{ k=+k; if(k<=len&&k>best) best=k; }); return best; }
+function scGroupItems(start,len,spec){
+    const ML=getMasterLength(), items=[];
+    let vals=[], base=spec.base, tup=spec.tup, stepOf=i=>start+i;
+    for(let i=0;i<len;i++) vals.push(masterPattern[(start+i)%ML]||0);
+    // Seisillo donde sólo suenan las partes pares: son tres corcheas, se escribe como tresillo.
+    if(tup && tup[0]===6 && vals.every((v,i)=>!v||i%2===0)){
+        vals=[vals[0],vals[2],vals[4]]; len=3; base=8; tup=[3,2]; stepOf=i=>start+2*i;
+    }
+    const on=[]; for(let i=0;i<len;i++) if(vals[i]) on.push(i);
+    // Grupo entero vacío o con un solo golpe al principio: figura entera, sin corchete.
+    if(tup && (on.length===0 || (on.length===1 && on[0]===0))){
+        items.push({d:spec.whole, rest:on.length===0, val:vals[0], step:start});
+        return {items, tup:null};
+    }
+    const rests=L=>{ while(L>0){ const k=scFit(base,L); items.push({d:SC_DUR[base][k], rest:true}); L-=k; } };
+    rests(on.length?on[0]:len);
+    on.forEach((p,j)=>{
+        const next=(j+1<on.length)?on[j+1]:len, L=next-p, k=scFit(base,L);
+        items.push({d:SC_DUR[base][k], val:vals[p], step:stepOf(p)}); rests(L-k);
+    });
+    return {items, tup};
+}
+// Reparte los compases en renglones. Un compás que no entra se parte en mitades parejas;
+// si entran varios compases en un renglón, van juntos separados por barra.
+function scRows(nBars,gpb,n,base){
+    const cap=SC_CAP[base], perBar=gpb*n, rows=[];
+    if(perBar<=cap){
+        const bpr=Math.max(1,Math.floor(cap/perBar));
+        for(let b=0;b<nBars;b+=bpr){
+            const segs=[]; for(let k=b;k<Math.min(nBars,b+bpr);k++){ const g=[]; for(let i=0;i<gpb;i++) g.push(k*gpb+i); segs.push(g); }
+            rows.push({segs, endsBar:true});
+        }
+    } else {
+        const parts=Math.ceil(perBar/cap), per=Math.ceil(gpb/parts);
+        for(let b=0;b<nBars;b++) for(let g0=0;g0<gpb;g0+=per){
+            const g=[]; for(let i=g0;i<Math.min(gpb,g0+per);i++) g.push(b*gpb+i);
+            rows.push({segs:[g], endsBar:g0+per>=gpb});
+        }
+    }
+    return rows;
+}
+function scDraw(which,box,nBars,n,span,col){
+    const Flow=Vex.Flow, spec=scSpec(n,span); box.innerHTML=''; scoreEls[which]={};
+    if(!spec) return 0;
+    const gpb=beats/span, rows=scRows(nBars,gpb,n,spec.base);
+    const W=box.clientWidth||$('scoreCard').clientWidth||420, H=SC_ROW_H*rows.length;
+    const renderer=new Flow.Renderer(box,Flow.Renderer.Backends.SVG); renderer.resize(W,H);
+    const ctx=renderer.getContext(); ctx.scale(SC_SCALE,SC_SCALE);
+    const sw=Math.floor(W/SC_SCALE), rh=SC_ROW_H/SC_SCALE, BT=Flow.Barline.type;
+    const maxG=Math.max.apply(null,rows.map(r=>r.segs.reduce((x,g)=>x+g.length,0)));
+    rows.forEach((row,ri)=>{
+        // Pentagrama común con una sola línea visible, la del medio: así la cifra de compás
+        // y los silencios caen centrados en ella.
+        // Un renglón con menos compases que los demás no se estira a todo el ancho
+        const frac=row.segs.reduce((x,g)=>x+g.length,0)/maxG;
+        const stW=frac<1 ? Math.max((sw-4)*0.35,(sw-4)*frac) : sw-4;
+        const stave=new Flow.Stave(2, ri*rh + rh*0.66 - 60, stW);
+        try{ stave.setConfigForLines([{visible:false},{visible:false},{visible:true},{visible:false},{visible:false}]); }catch(e){}
+        stave.setBegBarType(BT.NONE);
+        stave.setEndBarType(!row.endsBar ? BT.NONE : (ri===rows.length-1 ? BT.END : BT.SINGLE));
+        if(ri===0) stave.addTimeSignature(beats+'/4');
+        stave.setStyle({strokeStyle:col.line, fillStyle:col.line});
+        ctx.setFillStyle(col.note); ctx.setStrokeStyle(col.note);
+        stave.setContext(ctx).draw();
+        const all=[], runs=[], tups=[], refs=[];
+        row.segs.forEach((seg,si)=>{
+            if(si>0) all.push(new Flow.BarNote());
+            seg.forEach(gi=>{
+                const r=scGroupItems(gi*n,n,spec), gnotes=[]; let run=[];
+                const flush=()=>{ if(run.length>=2) runs.push(run); run=[]; };
+                r.items.forEach(it=>{
+                    let d=it.d, dots=0; if(d.charAt(d.length-1)==='d'){ d=d.slice(0,-1); dots=1; }
+                    const isG=it.val===1;
+                    const nt=new Flow.StaveNote({clef:'percussion', keys:[it.rest?'b/4':(isG?'a/4':'c/5')], duration:it.rest?d+'r':d, dots:dots, stem_direction:1});
+                    if(dots) Flow.Dot.buildAndAttach([nt],{all:true});
+                    const c=it.rest?col.rest:(isG?col.grave:col.agudo);
+                    nt.setStyle({fillStyle:c, strokeStyle:c});
+                    gnotes.push(nt); all.push(nt);
+                    if(!it.rest) refs.push({n:nt, step:it.step});
+                    if(!it.rest && (d==='8'||d==='16'||d==='32')) run.push(nt); else flush();
+                });
+                flush();
+                if(r.tup) tups.push({notes:gnotes, t:r.tup});
+            });
+        });
+        const voice=new Flow.Voice({num_beats:4,beat_value:4}).setStrict(false);
+        voice.addTickables(all);
+        const beams=runs.map(rn=>{ const b=new Flow.Beam(rn); b.render_options.flat_beams=true; return b; });
+        const tp=tups.map(t=>new Flow.Tuplet(t.notes,{num_notes:t.t[0], notes_occupied:t.t[1], ratioed:false, bracketed:true, location:Flow.Tuplet.LOCATION_TOP}));
+        const used=stave.getNoteStartX()-stave.getX();
+        new Flow.Formatter().joinVoices([voice]).format([voice], stW-24-used);
+        voice.draw(ctx,stave);
+        ctx.setFillStyle(col.note); ctx.setStrokeStyle(col.note);
+        beams.forEach(b=>{ try{ b.setContext(ctx).draw(); }catch(e){} });
+        tp.forEach(t=>{ try{ t.setContext(ctx).draw(); }catch(e){} });
+        refs.forEach(r=>{
+            let el=null;
+            try{ el=r.n.getSVGElement?r.n.getSVGElement():null; }catch(e){}
+            if(!el){ try{ el=box.querySelector('#vf-'+r.n.getAttribute('id')); }catch(e){} }
+            if(el) scoreEls[which][r.step]={el, top:ri*SC_ROW_H, box};
+        });
+    });
+    return rows.length;
+}
+function scoreLabels(){
+    const t=T[currentLang]; if(!$('scoreLblBin')) return;
+    const cb=cycleBars();
+    $('scoreLblBin').textContent=`${t.binLabel} · ${getSubdivName(baseSd)}`;
+    $('scoreLblTer').textContent = scoreMod()
+        ? `${t.modLabel} · ${t.newPulse} ♩ = ${modBpm()} · ${getSubdivName(baseSd)}`
+        : `${isAugmentation()?t.augLabel:t.dimLabel} · ${spanOf(convType)>1?getSubdivName(convType):getSubdivName(tgtOf(convType))}`+(cb>1?` · ${cb} ${t.bars}`:'');
+    $('scoreLblBin').textContent += scoreMod() ? ` · ♩ = ${+(bpm*tempoMult).toFixed(1)}` : '';
+    $('scoreToggleLbl').textContent=t.score;
+    $('scoreToggle').classList.toggle('on',showScore);
+}
+function renderScore(){
+    const card=$('scoreCard'); if(!card) return;
+    scoreLabels();
+    if(!showScore || !(window.Vex&&Vex.Flow)){ card.classList.remove('on'); scoreKey=''; return; }
+    card.classList.add('on');
+    const light=document.body.classList.contains('light');
+    const key=JSON.stringify([masterPattern.slice(0,getMasterLength()),beats,baseSd,convType,$('scoreBin').clientWidth,light,scoreMod()]);
+    if(key===scoreKey) return;
+    scoreKey=key; scoreHl=null;
+    try{
+        const cs=getComputedStyle(document.body), cv=(k,d)=>((cs.getPropertyValue(k)||'').trim()||d);
+        const col={ note:cv('--text',light?'#2b2620':'#e4e6e9'), grave:cv('--grave',light?'#5c7a10':'#a6d83f'), agudo:cv('--agudo',light?'#5a4a3a':'#e4e6e9'),
+                    rest:light?'rgba(43,38,32,0.55)':'rgba(228,230,233,0.55)', line:light?'rgba(43,38,32,0.3)':'rgba(255,255,255,0.22)' };
+        scDraw('bin',$('scoreBin'),1,baseSd,1,col);
+        const n=tgtOf(convType), span=spanOf(convType);
+        if(scoreMod()) scDraw('ter',$('scoreTer'),1,baseSd,1,col);
+        else scDraw('ter',$('scoreTer'),getCycleLengthFor(convType)/(beats/span*n),n,span,col);
+    }catch(e){ console.warn('[BINTER] escritura:',e); }
+}
+// Una sola pasada aunque cambien varias cosas juntas (y no frena el toque en la grilla)
+function renderScoreSoon(){ clearTimeout(scoreTid); scoreTid=setTimeout(renderScore,40); }
+// Resalta la nota que está sonando; queda marcada hasta la siguiente
+function scoreHighlight(which,idx){
+    if(which===null){ if(scoreHl) scoreHl.classList.remove('hl'); scoreHl=null; return; }
+    if(which==='ter' && scoreMod()) idx=idx%getMasterLength();
+    const e=scoreEls[which]&&scoreEls[which][idx]; if(!e) return;
+    if(scoreHl) scoreHl.classList.remove('hl');
+    e.el.classList.add('hl'); scoreHl=e.el;
+    const card=$('scoreCard'), y=e.box.offsetTop+e.top;
+    if(card.scrollHeight>card.clientHeight+2 && (y<card.scrollTop || y+SC_ROW_H>card.scrollTop+card.clientHeight)) card.scrollTop=Math.max(0,y-18);
+}
+
+/* ═══════════════ EXPORTAR ═══════════════
+   AUDIO: la frase original y, enseguida, la transformada entera (todo su ciclo), con el
+   tempo, los sonidos, el click y el pulso auxiliar tal como están. Se arma fuera de línea:
+   sale exacto y más rápido que escuchándolo.
+   PARTITURA: las dos escrituras en una hoja blanca, con título y tempo. */
+const IS_APP = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
+let _toastT=null;
+function kmToast(txt){
+    let el=$('kmToast');
+    if(!el){ el=document.createElement('div'); el.id='kmToast'; el.className='km-toast'; document.body.appendChild(el); }
+    el.textContent=txt; el.classList.add('visible');
+    clearTimeout(_toastT); _toastT=setTimeout(()=>el.classList.remove('visible'),2200);
+}
+function expOrigBars(){ return autoOn ? autoOrigBars : 2; }
+function expTexts(){
+    const t=T[currentLang]; if(!$('expInfo')) return;
+    const b=n=>n+' '+(n===1?t.expBar1:t.expBarN);
+    $('tabLabelExport').textContent=t.tabExport;
+    $('expWav').textContent=t.expWav; $('expPng').textContent=t.expPng;
+    $('expInfo').textContent=t.expInfo.replace('{n}',b(expOrigBars())).replace('{m}',b(cycleBars()));
+}
+// Lista de golpes de la exportación: [{t, key, v}], y cuánto dura
+function expEvents(){
+    const ev=[], beatDur=60/getEffectiveBpm(), mLen=getMasterLength();
+    const key=p=>p===1?soundGraveKey:soundAgudoKey;
+    const click=(t,acc)=>ev.push({t, key:clickSoundKey, v:acc?clickVol:clickVol*0.7});
+    // 1) original
+    const nOrig=expOrigBars(), spsB=beatDur/baseSd;
+    let t0=0;
+    for(let bar=0;bar<nOrig;bar++){
+        for(let i=0;i<mLen;i++){
+            const t=t0+i*spsB, p=masterPattern[i]||0;
+            if(p) ev.push({t, key:key(p), v:vol});
+            if(clickVol>0 && i%baseSd===0) click(t, i===0);
+        }
+        t0+=beats*beatDur;
+    }
+    // 2) transformada: la frase corre continua hasta cerrar el ciclo
+    const n=tgtOf(convType), span=spanOf(convType), cyc=getCycleLengthFor(convType), spsT=beatDur*span/n;
+    for(let k=0;k<cyc;k++){
+        const t=t0+k*spsT, p=masterPattern[k%mLen]||0, isAux=k%baseSd===0;
+        if(p) ev.push({t, key:key(p), v:vol});
+        if(auxMode==='mod'){ if(isAux && clickVol>0) click(t, k%mLen===0); }
+        else if(auxMode==='mark' && isAux) ev.push({t, key:auxSoundKey, v:Math.max(0.25,clickVol)*0.9});
+    }
+    const nBeatsT=Math.round(cyc*spsT/beatDur);
+    if(auxMode!=='mod' && clickVol>0) for(let b=0;b<nBeatsT;b++) click(t0+b*beatDur, b%beats===0);
+    return {ev, dur:t0+nBeatsT*beatDur};
+}
+function pcmToWav(buffer){
+    const ch=buffer.numberOfChannels, len=buffer.length, rate=buffer.sampleRate, bytes=len*ch*2;
+    const ab=new ArrayBuffer(44+bytes), v=new DataView(ab);
+    const txt=(p,x)=>{ for(let i=0;i<x.length;i++) v.setUint8(p+i,x.charCodeAt(i)); };
+    txt(0,'RIFF'); v.setUint32(4,36+bytes,true); txt(8,'WAVE'); txt(12,'fmt '); v.setUint32(16,16,true); v.setUint16(20,1,true);
+    v.setUint16(22,ch,true); v.setUint32(24,rate,true); v.setUint32(28,rate*ch*2,true); v.setUint16(32,ch*2,true); v.setUint16(34,16,true);
+    txt(36,'data'); v.setUint32(40,bytes,true);
+    const d=[]; for(let c=0;c<ch;c++) d.push(buffer.getChannelData(c));
+    // Si varias notas coinciden y se pasan de volumen, se baja todo junto en vez de recortar
+    let pico=0; for(let c=0;c<ch;c++) for(let i=0;i<len;i++){ const a=Math.abs(d[c][i]); if(a>pico) pico=a; }
+    const k=pico>0.98?0.98/pico:1;
+    let pos=44;
+    for(let i=0;i<len;i++) for(let c=0;c<ch;c++){ const x=Math.max(-1,Math.min(1,d[c][i]*k)); v.setInt16(pos, x<0?x*0x8000:x*0x7FFF, true); pos+=2; }
+    return new Blob([ab],{type:'audio/wav'});
+}
+function blobToB64(blob){ return new Promise((res,rej)=>{ const fr=new FileReader(); fr.onload=()=>res(String(fr.result).split(',')[1]); fr.onerror=rej; fr.readAsDataURL(blob); }); }
+// En la web el archivo se baja. En la app se abre Compartir (guardar en Archivos, WhatsApp, AirDrop…)
+async function deliverFile(blob, name){
+    const cancelo=e=>/cancel|abort/i.test(String((e&&(e.name+' '+e.message))||e));
+    if(IS_APP){
+        const P=window.Capacitor.Plugins;
+        if(!(P && P.Filesystem && P.Share)) throw new Error('sin plugins');
+        const w=await P.Filesystem.writeFile({path:name, data:await blobToB64(blob), directory:'CACHE'});
+        try{ await P.Share.share({title:'KingMetronome', files:[w.uri]}); }
+        catch(e1){ if(cancelo(e1)) return; try{ await P.Share.share({title:'KingMetronome', url:w.uri}); }catch(e2){ if(!cancelo(e2)) throw e2; } }
+        return;
+    }
+    const a=document.createElement('a'), url=URL.createObjectURL(blob);
+    a.href=url; a.download=name; document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(()=>URL.revokeObjectURL(url),4000);
+}
+function expName(ext){ return 'frase-'+baseSd+'-a-'+(spanOf(convType)>1?'5x2':tgtOf(convType))+'-'+Math.round(getEffectiveBpm())+'bpm.'+ext; }
+let exporting=false;
+async function expRun(btn, fn){
+    if(exporting) return; exporting=true;
+    const antes=btn.textContent; btn.disabled=true; btn.textContent='…';
+    try{ await fn(); btn.textContent='✓ '+T[currentLang].expOk; }
+    catch(e){ console.warn('[BINTER] exportar:',e); btn.textContent=antes; kmToast(T[currentLang].expFail); }
+    setTimeout(()=>{ btn.disabled=false; exporting=false; expTexts(); },1300);
+}
+async function exportAudio(){
+    unlockAudio();
+    const need=[clickSoundKey,soundGraveKey,soundAgudoKey]; if(auxMode==='mark') need.push(auxSoundKey);
+    const wait=ms=>new Promise(r=>setTimeout(r,ms));
+    await Promise.race([Promise.all(need.map(ensureWav)), wait(6000)]);
+    const {ev,dur}=expEvents();
+    const rate=(actx&&actx.sampleRate)||44100, OC=window.OfflineAudioContext||window.webkitOfflineAudioContext;
+    const off=new OC(2, Math.ceil((dur+0.8)*rate), rate);
+    const real=actx; 
+    ev.forEach(e=>{
+        if(wavBuffers[e.key]){
+            const src=off.createBufferSource(), g=off.createGain();
+            src.buffer=wavBuffers[e.key]; src.connect(g); g.connect(off.destination);
+            g.gain.value=Math.max(0.001,e.v); src.start(e.t);
+        } else playSynth(e.key,e.t,e.v,off);
+    });
+    const buf=await off.startRendering();
+    await deliverFile(pcmToWav(buf), expName('wav'));
+}
+function svgToImage(svg, w, h){
+    return new Promise((res,rej)=>{
+        const c=svg.cloneNode(true);
+        c.setAttribute('xmlns','http://www.w3.org/2000/svg'); c.setAttribute('width',w); c.setAttribute('height',h);
+        const img=new Image();
+        img.onload=()=>res(img); img.onerror=()=>rej(new Error('svg'));
+        img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(new XMLSerializer().serializeToString(c));
+    });
+}
+async function exportScore(){
+    if(!(window.Vex&&Vex.Flow)) throw new Error('sin vexflow');
+    const t=T[currentLang], W=760;
+    // Se dibuja aparte, ancho fijo y colores de papel: no depende del teléfono ni del tema
+    const tmp=document.createElement('div');
+    tmp.style.cssText='position:absolute;left:-9999px;top:0;width:'+W+'px;visibility:hidden';
+    const bA=document.createElement('div'), bB=document.createElement('div');
+    bA.style.width=bB.style.width=W+'px'; tmp.appendChild(bA); tmp.appendChild(bB); document.body.appendChild(tmp);
+    const col={ note:'#1d1a16', grave:'#4f6b0c', agudo:'#1d1a16', rest:'rgba(29,26,22,0.6)', line:'rgba(29,26,22,0.38)' };
+    let cv;
+    try{
+        const rA=scDraw('bin',bA,1,baseSd,1,col);
+        const n=tgtOf(convType), span=spanOf(convType);
+        const rB=scoreMod() ? scDraw('ter',bB,1,baseSd,1,col) : scDraw('ter',bB,getCycleLengthFor(convType)/(beats/span*n),n,span,col);
+        const hA=rA*SC_ROW_H, hB=rB*SC_ROW_H, sA=bA.querySelector('svg'), sB=bB.querySelector('svg');
+        if(!sA||!sB) throw new Error('sin partitura');
+        const iA=await svgToImage(sA,W,hA), iB=await svgToImage(sB,W,hB);
+        const M=36, K=2, top=92, lbl=26, gap=22, H=top+lbl+hA+gap+lbl+hB+M;
+        cv=document.createElement('canvas'); cv.width=(W+M*2)*K; cv.height=H*K;
+        const g=cv.getContext('2d'); g.scale(K,K);
+        g.fillStyle='#fbfaf6'; g.fillRect(0,0,W+M*2,H);
+        g.fillStyle='#1d1a16'; g.textBaseline='alphabetic';
+        g.font='700 24px "Barlow Semi Condensed", Barlow, Arial, sans-serif'; g.fillText(t.subtitle, M, 44);
+        g.font='500 14px Barlow, Arial, sans-serif'; g.fillStyle='#5b554c';
+        g.fillText(Math.round(getEffectiveBpm())+' BPM  ·  '+beats+' '+(beats===1?t.beat1:t.beatN), M, 68);
+        g.textAlign='right'; g.fillText('KingMetronome', W+M, 44); g.textAlign='left';
+        scoreLabels();
+        let y=top;
+        g.font='700 12px Barlow, Arial, sans-serif'; g.fillStyle='#4f6b0c'; g.fillText($('scoreLblBin').textContent.toUpperCase(), M, y+14); y+=lbl;
+        g.drawImage(iA, M, y, W, hA); y+=hA+gap;
+        g.fillStyle='#4f6b0c'; g.fillText($('scoreLblTer').textContent.toUpperCase(), M, y+14); y+=lbl;
+        g.drawImage(iB, M, y, W, hB);
+    } finally {
+        tmp.remove();
+        // scDraw pisó las referencias de la partitura en pantalla: se rehace
+        scoreKey=''; renderScore();
+    }
+    const blob=await new Promise((res,rej)=>cv.toBlob(b=>b?res(b):rej(new Error('png')),'image/png'));
+    await deliverFile(blob, expName('png'));
+}
+
+/* ═══════════════ SECTIONS ═══════════════ */
+function toggleSection(id){$(id).classList.toggle('open');}
+
+/* ═══════════════ TABS (estilo Clave) ═══════════════ */
+let activeTabId = null;
+function closeAllTabs(){
+    activeTabId = null;
+    document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+    document.querySelectorAll('.tab-panel').forEach(p=>p.classList.remove('active'));
+    const panels = document.getElementById('tabPanels');
+    const backdrop = document.getElementById('tabBackdrop');
+    const closeBtn = document.getElementById('tabDrawerClose');
+    if(panels) panels.classList.remove('as-drawer');
+    if(backdrop) backdrop.classList.remove('active');
+    if(closeBtn) closeBtn.classList.remove('active');
+}
+function setActiveTab(tabId){
+    if(tabId==='tabExport') expTexts();
+    if(activeTabId === tabId){
+        closeAllTabs();
+        return;
+    }
+    activeTabId = tabId;
+    document.querySelectorAll('.tab-btn').forEach(b=>b.classList.toggle('active', b.dataset.tab===tabId));
+    document.querySelectorAll('.tab-panel').forEach(p=>p.classList.toggle('active', p.id===tabId));
+    const panels = document.getElementById('tabPanels');
+    const backdrop = document.getElementById('tabBackdrop');
+    const closeBtn = document.getElementById('tabDrawerClose');
+    if(panels) panels.classList.add('as-drawer');
+    if(backdrop) backdrop.classList.add('active');
+    if(closeBtn) closeBtn.classList.add('active');
+}
+function setupTabs(){
+    document.querySelectorAll('.tab-btn').forEach(btn=>{
+        btn.onclick = ()=>setActiveTab(btn.dataset.tab);
+        btn.addEventListener('touchend', e=>{ e.preventDefault(); setActiveTab(btn.dataset.tab); });
+    });
+    const backdrop = document.getElementById('tabBackdrop');
+    if(backdrop){
+        backdrop.onclick = closeAllTabs;
+        backdrop.addEventListener('touchend', e=>{ e.preventDefault(); closeAllTabs(); });
+    }
+    const closeBtn = document.getElementById('tabDrawerClose');
+    if(closeBtn){
+        closeBtn.onclick = closeAllTabs;
+        closeBtn.addEventListener('touchend', e=>{ e.preventDefault(); closeAllTabs(); });
+    }
+}
+
+/* ═══════════════ FADER ═══════════════ */
+function updateFaderHandle(pct){
+    const fader=$('faderEl');if(!fader)return;
+    const h=fader.offsetHeight,hh=$('faderHandle').offsetHeight||13;
+    $('faderHandle').style.top=((1-pct)*(h-hh))+'px';
+}
+
+/* ═══════════════ PLAYBACK ═══════════════ */
+function sched(){
+    if(!actx) return;
+    if(actx.state!=='running'){ needResync=true; wakeAudio(); tid=setTimeout(sched,120); return; }
+    // Tras una interrupción o con la pestaña en segundo plano el reloj quedó atrás:
+    // se retoma desde ahora en vez de disparar todos los golpes atrasados juntos.
+    if(needResync || nextTime < actx.currentTime - 0.1){ nextTime=actx.currentTime+0.05; needResync=false; }
+    while(nextTime < actx.currentTime + 0.1){
+        const isFirstOfBeat = currentSubdiv===0;
+        const isFirstOfBar  = currentBeat===0 && currentSubdiv===0;
+
+        if(isFirstOfBar && pendingBeats!==null) applyBeats(pendingBeats);
+        if(isFirstOfBar){
+            if(barStarted) barsInMode++;
+            barStarted=true;
+            if(autoOn && pendingMode===null){
+                if(mode==='bin' && barsInMode>=autoOrigBars) pendingMode='ter';
+                else if(mode==='ter' && autoKind==='alt' && barsInMode>=transTarget()) pendingMode='bin';
+            }
+            const _switching=pendingMode!==null&&pendingMode!==mode;
+            const _st=autoStatusText(_switching?0:barsInMode, pendingMode||mode);
+            const _d=Math.max(0,(nextTime-actx.currentTime)*1000);
+            setTimeout(()=>{ $('autoStatus').textContent=_st; }, _d);
+        }
+        if(isFirstOfBar && pendingBase!==null){ setBase(pendingBase,true); }
+        if(isFirstOfBar && pendingType!==null){ applyConvType(pendingType); phraseStep=0; barsInMode=0; }
+        if(isFirstOfBar && pendingMode!==null){
+            applyModeChange(pendingMode);
+        }
+        if(isFirstOfBar && pendingTempoMult!==null){
+            tempoMult=pendingTempoMult; pendingTempoMult=null; headStart=performance.now();
+        }
+
+        // El largo del paso se calcula ACÁ, después de aplicar el cambio de modo o de tempo.
+        // Antes se calculaba una sola vez al entrar a sched(): el primer paso tras el cambio
+        // usaba el largo viejo (p. ej. semicorchea en vez de corchea) y todo el pulso, click
+        // incluido, quedaba corrido para siempre.
+        const span=getSpan(), nSub=getSubdiv();
+        const sps=(60/getEffectiveBpm())*span/nSub;
+        const pattern=getPattern();
+        // Ternario (seisillos/quintillos): índice continuo (phraseStep) para que el patrón corra
+        // sin reiniciar cada compás y la frase cierre el ciclo completo. Binario: índice por compás (gi).
+        const isCycle = needsCycle(getSubdiv());
+        const gi=currentBeat*getSubdiv()+currentSubdiv;
+        const patIdx = isCycle ? (phraseStep % getCycleLength()) : gi;
+        const t=nextTime;
+        const delay=Math.max(0,(t-actx.currentTime)*1000);
+
+        // Sound
+        if(pattern[patIdx]===1) playWav(soundGraveKey,t,vol);
+        else if(pattern[patIdx]===2) playWav(soundAgudoKey,t,vol);
+        // Pulso auxiliar (Vázquez): en la frase transformada, cada baseSd pasos es donde caía un
+        // tiempo del original. En 4→3 son blancas de tresillo, en 4→6 negras de tresillo.
+        const isAux = isCycle && patIdx%baseSd===0;
+        if(isCycle && auxMode==='mod'){
+            // Modulación rítmica: se abandona el pulso original y el click pasa al pulso auxiliar
+            if(isAux && clickVol>0) playClick(actx,t,patIdx%getMasterLength()===0?'accent':'beat',clickVol);
+        } else {
+            // Click: se programa según dónde caen los beats, no según el inicio de cada fila.
+            // Con 1 beat por fila es lo de siempre (primer paso del beat). En pentario
+            // (5 notas cada 2 beats) el segundo beat cae a mitad de la tercera nota.
+            if(clickVol>0) for(let j=0;j<span;j++){
+                const pos=j*nSub/span;
+                if(pos>=currentSubdiv && pos<currentSubdiv+1)
+                    playClick(actx, t+(pos-currentSubdiv)*sps, (currentBeat===0&&j===0)?'accent':'beat', clickVol);
+            }
+            if(auxMode==='mark' && isAux) playWav(auxSoundKey,t,Math.max(0.25,clickVol)*0.9);
+        }
+
+        // Visual: el contador central muestra el beat del compás; la celda iluminada
+        // sigue la posición absoluta del ciclo en modo ternario (grilla larga) o el compás en binario.
+        const _beat = (isCycle && auxMode==='mod') ? Math.floor(patIdx/baseSd)%beats : currentBeat*span+Math.floor(currentSubdiv*span/nSub);
+        const _modCount = isCycle && auxMode==='mod';
+        const _sub=currentSubdiv, _gi=isCycle?patIdx:gi, _isCycle=isCycle;
+        const _tot=isCycle?getCycleLength():getTotal(), _sps=sps;
+        setTimeout(()=>{
+            if(!playing) return;
+            // La barra avanza con el paso que está sonando (antes iba por reloj y se
+            // desfasaba al cambiar de modo o de tempo).
+            const pf=$('progressFill');
+            if(_gi===0){ pf.style.transition='none'; pf.style.width='0%'; void pf.offsetWidth; }
+            pf.style.transition='width '+_sps.toFixed(3)+'s linear';
+            pf.style.width=((_gi+1)/_tot*100)+'%';
+            $('centerBeat').textContent=_beat+1;
+            $('centerBeat').classList.toggle('mod',_modCount);
+            document.querySelectorAll('.seq-cell').forEach(d=>d.classList.remove('active'));
+            scoreHighlight(_isCycle?'ter':'bin',_gi);
+            const cell=$('dot-'+_gi);
+            if(cell){
+                cell.classList.add('active');
+                setTimeout(()=>cell.classList.remove('active'),80);
+                // Auto-scroll: en modo ciclo (seisillos/quintillos) la grilla puede ocupar
+                // varios compases. Seguimos el playhead scrolleando su fila a la vista.
+                if(_isCycle){
+                    const row=cell.closest('.seq-row');
+                    // Sólo se desplaza la grilla. scrollIntoView movía también la página entera
+                    // (que ahora puede hacer scroll) y se comía la parte de arriba de la pantalla.
+                    const grid=$('seqGrid');
+                    if(row && grid){
+                        const gr=grid.getBoundingClientRect(), rr=row.getBoundingClientRect();
+                        let d=0;
+                        if(rr.top<gr.top) d=rr.top-gr.top;
+                        else if(rr.bottom>gr.bottom) d=rr.bottom-gr.bottom;
+                        if(d) grid.scrollTop+=d;
+                    }
+                }
+            }
+        }, delay);
+
+        currentSubdiv++;
+        phraseStep++;
+        if(currentSubdiv>=getSubdiv()){ currentSubdiv=0; currentBeat++; if(currentBeat>=beats/getSpan()) currentBeat=0; }
+        if(isCycle){ if(phraseStep>=getCycleLength()) phraseStep=0; }
+        else phraseStep=0;
+        nextTime+=sps;
+    }
+
+    tid=setTimeout(sched,25);
+}
+
+
+function startPlayback(){
+    playing=true;currentBeat=0;currentSubdiv=0;phraseStep=0;barsInMode=0;barStarted=false;
+    nextTime=actx.currentTime;headStart=performance.now();
+    $('playBtn').textContent=T[currentLang].stop;
+    $('playBtn').className='play-btn playing';
+    sched();
+}
+
+let starting=false;
+function start(){
+    if(starting||playing) return;
+    starting=true;
+    unlockAudio();
+    const wait=ms=>new Promise(r=>setTimeout(r,ms));
+    const need=[clickSoundKey,soundGraveKey,soundAgudoKey];
+    if(auxMode!=='off') need.push(auxSoundKey);
+    let resumed; try{ resumed=Promise.resolve(actx.resume()).catch(()=>{}); }catch(e){ resumed=Promise.resolve(); }
+    // Se esperan los sonidos que van a sonar (no sólo el click), con tope: si la red está
+    // lenta arranca igual y el respaldo sintetizado cubre lo que falte.
+    Promise.race([resumed, wait(700)])
+        .then(()=>Promise.race([Promise.all(need.map(ensureWav)), wait(2500)]))
+        .then(()=>{ starting=false; preloadWavs(); startPlayback(); });
+}
+
+function stop(){
+    playing=false;clearTimeout(tid);pendingMode=null;pendingTempoMult=null;
+    if(pendingBeats!==null) applyBeats(pendingBeats);
+    if(pendingBase!==null) setBase(pendingBase,true);
+    if(pendingType!==null) applyConvType(pendingType);
+    $('playBtn').textContent=T[currentLang].start;
+    $('playBtn').className='play-btn stopped';
+    $('progressFill').style.transition='none'; $('progressFill').style.width='0';
+    $('autoStatus').textContent='';
+    scoreHighlight(null);
+    document.querySelectorAll('.seq-cell').forEach(d=>d.classList.remove('active'));
+    updateModeDisplay();
+}
+
+function toggle(){playing?stop():start()}
+
+function adjustBpm(d){bpm=Math.max(20,Math.min(300,bpm+d));updateBpmDisplay()}
+
+function tap(){
+    const now=Date.now();taps.push(now);if(taps.length>4)taps.shift();
+    if(taps.length>=2){let t=0;for(let i=1;i<taps.length;i++)t+=taps[i]-taps[i-1];const nb=Math.round(60000/(t/(taps.length-1)));if(nb>=20&&nb<=300){bpm=nb;updateBpmDisplay()}}
+    if(taps.length>=2&&taps[taps.length-1]-taps[taps.length-2]>2000)taps=[now];
+}
+
+/* ═══════════════ ESTADO GUARDADO ═══════════════ */
+const STATE_KEY='kingmetronome_binter_state';
+function saveState(){
+    try{
+        localStorage.setItem(STATE_KEY, JSON.stringify({
+            v:1, bpm, beats, baseSd, convType, lastTypeByBase, patterns:patternsByBase,
+            grave:soundGraveKey, agudo:soundAgudoKey, click:clickSoundKey, aux:auxSoundKey,
+            vol, clickVol, auxMode, autoOn, autoKind, autoOrigBars, autoTransBars, lang:currentLang, score:showScore
+        }));
+    }catch(e){}
+}
+let saveTid=null;
+function saveSoon(){ clearTimeout(saveTid); saveTid=setTimeout(saveState,400); }
+function loadState(){
+    let d; try{ d=JSON.parse(localStorage.getItem(STATE_KEY)||'null'); }catch(e){ d=null; }
+    if(!d||typeof d!=='object') return;
+    const num=(x,a,b,def)=>(typeof x==='number'&&isFinite(x)&&x>=a&&x<=b)?x:def;
+    bpm=Math.round(num(d.bpm,20,300,bpm));
+    beats=Math.round(num(d.beats,1,6,beats));
+    if([4,3,6].includes(d.baseSd)) baseSd=d.baseSd;
+    if(d.lastTypeByBase) [4,3,6].forEach(b=>['aug','dim'].forEach(f=>{
+        const ty=d.lastTypeByBase[b]&&d.lastTypeByBase[b][f];
+        if(FAMILIES_BY_BASE[b][f].includes(ty)) lastTypeByBase[b][f]=ty;
+    }));
+    const all=FAMILIES_BY_BASE[baseSd].aug.concat(FAMILIES_BY_BASE[baseSd].dim);
+    convType = all.includes(d.convType) ? d.convType : lastTypeByBase[baseSd].dim;
+    if(!typeAllowed(convType)) convType='42';
+    if(!typeAllowed(lastTypeByBase[4].aug)) lastTypeByBase[4].aug='42';
+    if(d.patterns) [4,3,6].forEach(b=>{
+        const p=d.patterns[b];
+        if(Array.isArray(p)&&p.length&&p.length<=64&&p.every(v=>v===0||v===1||v===2)) patternsByBase[b]=p.slice();
+    });
+    if(WAV_URLS[d.grave]) soundGraveKey=d.grave;
+    if(WAV_URLS[d.agudo]) soundAgudoKey=d.agudo;
+    if(WAV_URLS[d.click]) clickSoundKey=d.click;
+    if(WAV_URLS[d.aux]) auxSoundKey=d.aux;
+    vol=num(d.vol,0,1,vol); clickVol=num(d.clickVol,0,1,clickVol);
+    if(['off','mark','mod'].includes(d.auxMode)) auxMode=d.auxMode;
+    autoOn=!!d.autoOn;
+    if(['alt','stay'].includes(d.autoKind)) autoKind=d.autoKind;
+    if([1,2,4,8].includes(d.autoOrigBars)) autoOrigBars=d.autoOrigBars;
+    if(d.autoTransBars==='cycle'||[1,2,4,8].includes(d.autoTransBars)) autoTransBars=d.autoTransBars;
+    if(T[d.lang]) currentLang=d.lang;
+    if(d.score===false) showScore=false;
+}
+// Pone los controles como quedó el estado recuperado.
+function syncUiFromState(){
+    $('beatsSelect').value=String(beats);
+    const setSel=(id,key)=>{ const el=$(id); if([].some.call(el.options,o=>o.value===key)) el.value=key; };
+    setSel('soundGrave',soundGraveKey); setSel('soundAgudo',soundAgudoKey); setSel('auxSound',auxSoundKey);
+    soundGraveKey=$('soundGrave').value; soundAgudoKey=$('soundAgudo').value;
+    const cv=Math.round(clickVol*100), mv=Math.round(vol*100);
+    $('clickVolSlider').value=cv; $('clickFill').style.width=cv+'%'; $('clickVal').textContent=cv+'%';
+    $('volMaster').value=mv; $('faderFill').style.height=mv+'%'; $('faderValue').textContent=mv+'%';
+    document.querySelectorAll('.aux-seg').forEach(x=>x.classList.toggle('active',x.dataset.aux===auxMode));
+    document.querySelectorAll('.lang-btn[data-lang]').forEach(x=>x.classList.toggle('active',x.dataset.lang===currentLang));
+}
+
+/* ═══════════════ INIT ═══════════════ */
+function init(){
+    loadState();
+    updateBpmDisplay();
+
+    // BPM drag
+    const bpmEl=$('bpmBig');let drag=false,sY=0,sB=0;
+    bpmEl.addEventListener('mousedown',e=>{drag=true;sY=e.clientY;sB=bpm;bpmEl.classList.add('dragging')});
+    bpmEl.addEventListener('touchstart',e=>{drag=true;sY=e.touches[0].clientY;sB=bpm;bpmEl.classList.add('dragging');unlockAudio()},{passive:true});
+    document.addEventListener('mousemove',e=>{if(!drag)return;bpm=Math.max(20,Math.min(300,sB+Math.round((sY-e.clientY)/1.5)));updateBpmDisplay()});
+    document.addEventListener('touchmove',e=>{if(!drag)return;bpm=Math.max(20,Math.min(300,sB+Math.round((sY-e.touches[0].clientY)/1.5)));updateBpmDisplay()},{passive:true});
+    document.addEventListener('mouseup',()=>{drag=false;bpmEl.classList.remove('dragging')});
+    document.addEventListener('touchend',()=>{drag=false;bpmEl.classList.remove('dragging')});
+
+    $('slider').oninput=e=>{bpm=+e.target.value;updateBpmDisplay()};
+
+    // Tempo mult
+    document.querySelectorAll('.tempo-btn').forEach(b=>{
+        b.onclick=()=>{
+            const mult=+b.dataset.mult;
+            if(playing)pendingTempoMult=mult;
+            else tempoMult=mult;
+            document.querySelectorAll('.tempo-btn').forEach(x=>x.classList.toggle('active',+x.dataset.mult===mult));
+        };
+    });
+
+    // Conv type
+    // Familias: al tocar Aumentación/Disminución se elige la última opción usada en esa familia
+    document.querySelectorAll('.fam-btn').forEach(b=>{
+        b.onclick=()=>{ if(getFam()!==b.dataset.fam) setConvType(lastTypeByBase[baseSd][b.dataset.fam]); };
+    });
+
+    // Beats
+    // Sonando, el cambio de compás entra en el próximo 1 (como el modo y el tipo).
+    $('beatsSelect').onchange=e=>{
+        const nb=+e.target.value;
+        if(playing) pendingBeats=(nb===beats?null:nb);
+        else applyBeats(nb);
+    };
+
+    // PULSO AUXILIAR
+    document.querySelectorAll('.aux-seg').forEach(b=>b.onclick=()=>{
+        auxMode=b.dataset.aux;
+        document.querySelectorAll('.aux-seg').forEach(x=>x.classList.toggle('active',x===b));
+        unlockAudio(); loadWav(auxSoundKey); updateModeDisplay(); updateVis();
+    });
+    $('baseSelect').onchange=e=>setBase(+e.target.value);
+    $('diceBtn').onclick=randomPhrase;
+    $('expWav').onclick=()=>expRun($('expWav'),exportAudio);
+    $('expPng').onclick=()=>expRun($('expPng'),exportScore);
+    $('scoreToggle').onclick=()=>{ showScore=!showScore; renderScore(); requestAnimationFrame(sizeVis); };
+    $('auxSound').innerHTML=Object.keys(WAV_URLS).map(k=>`<option value="${k}"${k===auxSoundKey?' selected':''}>${k.replace(/-/g,' ').replace(/\b\w/g,c=>c.toUpperCase())}</option>`).join('');
+    $('auxSound').onchange=e=>{ auxSoundKey=e.target.value; unlockAudio(); loadWav(auxSoundKey); };
+
+    // AUTO
+    $('autoBtn').onclick=()=>{ autoOn=!autoOn; barsInMode=0; if(!autoOn) pendingMode=null; renderAutoSelects(); updateModeDisplay(); };
+    document.querySelectorAll('.auto-seg-btn[data-auto]').forEach(b=>b.onclick=()=>{ autoKind=b.dataset.auto; renderAutoSelects(); });
+    $('autoOrigBars').onchange=e=>{ autoOrigBars=+e.target.value; };
+    $('autoTransBars').onchange=e=>{ autoTransBars=e.target.value==='cycle'?'cycle':+e.target.value; };
+
+    // Mode buttons
+    $('binBtn').onclick=()=>{
+        if(playing){if(mode!=='bin')pendingMode='bin';else pendingMode=null;}
+        else{applyModeChange('bin');}
+        updateModeDisplay();
+    };
+    $('terBtn').onclick=()=>{
+        if(playing){if(mode!=='ter')pendingMode='ter';else pendingMode=null;}
+        else{applyModeChange('ter');}
+        updateModeDisplay();
+    };
+
+    // Sounds
+    $('soundGrave').onchange=e=>{soundGraveKey=e.target.value;unlockAudio();loadWav(soundGraveKey);};
+    $('soundAgudo').onchange=e=>{soundAgudoKey=e.target.value;unlockAudio();loadWav(soundAgudoKey);};
+
+    // Click vol
+    $('clickVolSlider').oninput=e=>{clickVol=+e.target.value/100;$('clickFill').style.width=e.target.value+'%';$('clickVal').textContent=e.target.value+'%'};
+
+    // Master fader
+    $('volMaster').oninput=e=>{
+        vol=+e.target.value/100;
+        $('faderFill').style.height=e.target.value+'%';
+        $('faderValue').textContent=e.target.value+'%';
+        updateFaderHandle(vol);
+    };
+
+    // Play / tap
+    $('playBtn').onclick=toggle;
+    $('playBtn').addEventListener('touchend',e=>{e.preventDefault();toggle()});
+    $('tapBtn').onclick=tap;
+    $('tapBtn').addEventListener('touchend',e=>{e.preventDefault();tap()});
+
+    // Lang
+    document.querySelectorAll('.lang-btn[data-lang]').forEach(b=>b.onclick=()=>{
+        currentLang=b.dataset.lang;
+        document.querySelectorAll('.lang-btn[data-lang]').forEach(x=>x.classList.toggle('active',x.dataset.lang===currentLang));
+        applyTexts();
+    });
+
+    // Toggle de tema claro/oscuro
+    if($('themeToggle')){
+        const toggleTheme=()=>{
+            const light=!document.body.classList.contains('light');
+            document.body.classList.toggle('light',light);
+            try{localStorage.setItem('kingmetronome_binter_theme',light?'light':'dark');}catch(e){}
+            renderScoreSoon();
+        };
+        $('themeToggle').onclick=()=>{ toggleTheme(); if(typeof renderClickBtns==='function') renderClickBtns(); };
+        $('themeToggle').addEventListener('touchend',e=>{e.preventDefault();toggleTheme();if(typeof renderClickBtns==='function')renderClickBtns();});
+    }
+    try{if(localStorage.getItem('kingmetronome_binter_theme')==='light')document.body.classList.add('light');}catch(e){}
+
+    // Keys
+    document.addEventListener('keydown',e=>{
+        if(e.target && /^(SELECT|INPUT|TEXTAREA)$/.test(e.target.tagName) && e.code!=='Space') return;
+        if(e.code==='Space'){e.preventDefault();toggle()}
+        else if(e.code==='KeyT')tap();
+        else if(e.code==='ArrowUp'){e.preventDefault();adjustBpm(1)}
+        else if(e.code==='ArrowDown'){e.preventDefault();adjustBpm(-1)}
+    });
+
+    document.addEventListener('click',unlockAudio,{once:true});
+
+    // Click sound buttons
+    const CLICK_SOUNDS = ['woodblock','tamb','bell','shaker','hihat','hihat-subtle','bongo-hi','bongo-lo','conga-slap','conga-quinto','djembe','hand-drum','snare','kick-belled','kick-driod','kick-grime'];
+    const CLICK_LABELS = ['Woodblock','Tamb','Bell','Shaker','HiHat','HiHat Subtle','Bongo Hi','Bongo Lo','Conga Slap','Conga Quinto','Djembe','Hand Drum','Snare','Kick Belled','Kick Driod','Kick Grime'];
+    function renderClickBtns(){
+        const el=$('clickSoundOpts'); if(!el) return;
+        const LIGHT=document.body.classList.contains('light');
+        const cActBorder=LIGHT?'rgba(43,38,32,0.4)':'rgba(240,240,240,0.4)';
+        const cBorder=LIGHT?'rgba(43,38,32,0.18)':'rgba(255,255,255,0.12)';
+        const cActBg=LIGHT?'rgba(43,38,32,0.08)':'rgba(255,255,255,0.08)';
+        const cActText=LIGHT?'rgba(43,38,32,0.85)':'rgba(240,240,240,0.7)';
+        const cText=LIGHT?'rgba(43,38,32,0.4)':'rgba(240,240,240,0.25)';
+        el.innerHTML = CLICK_SOUNDS.map((s,i)=>{
+            const active = s===clickSoundKey;
+            return `<button style="padding:4px 9px;border-radius:20px;border:1px solid ${active?cActBorder:cBorder};background:${active?cActBg:'transparent'};color:${active?cActText:cText};font-size:0.6rem;font-weight:700;cursor:pointer;font-family:Barlow,sans-serif;transition:all 0.12s;" onclick="selectClickSound('${s}')">${CLICK_LABELS[i]}</button>`;
+        }).join('');
+    }
+    window.selectClickSound = function(key){
+        clickSoundKey=key;
+        loadWav(key);
+        renderClickBtns();
+    };
+    renderClickBtns();
+    document.addEventListener('touchstart',unlockAudio,{once:true});
+
+    window.addEventListener('resize',sizeVis);
+    requestAnimationFrame(sizeVis);
+
+    $('terBtn').textContent=getSubdivTer()+(spanOf(convType)>1?':'+spanOf(convType):'');
+    initPatterns();
+    syncUiFromState();
+    applyTexts();
+    updateVis();
+    setupTabs();
+
+    // Se guarda después de cualquier gesto (todo cambio de estado nace de uno) y al salir.
+    ['click','change','input','touchend','keyup'].forEach(ev=>document.addEventListener(ev,saveSoon,true));
+    window.addEventListener('pagehide',saveState);
+    document.addEventListener('visibilitychange',()=>{ if(document.hidden) saveState(); });
+    // La explicación abierta sólo la primera vez
+    try{
+        if(localStorage.getItem('kingmetronome_binter_info_seen')) $('secInfo').classList.remove('open');
+        else localStorage.setItem('kingmetronome_binter_info_seen','1');
+    }catch(e){}
+
+    // Bug fix (Gabriel feedback, Android): back button cierra modal → drawer → home
+    (function setupAndroidBackButton(){
+        if(!(window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.App)) return;
+        var App = window.Capacitor.Plugins.App;
+        App.addListener('backButton', function(){
+            var openModal = document.querySelector('.modal-overlay.active, .modal-overlay.open, .modal-overlay[style*="display: flex"], .modal-overlay[style*="display:flex"]');
+            if(openModal){
+                var cancelBtn = openModal.querySelector('[id$="Cancel"], .modal-cancel, [data-modal-close]');
+                if(cancelBtn){ cancelBtn.click(); }
+                else { openModal.classList.remove('active','open'); openModal.style.display='none'; }
+                return;
+            }
+            if(activeTabId){ closeAllTabs(); return; }
+            // Antes buscaba '/app/' en la ruta (eso es de la web): dentro de la app nunca
+            // está, así que siempre CERRABA LA APLICACIÓN. Ahora vuelve al menú.
+            if(playing) stop();
+            try { window.location.href = 'index.html'; } catch(e){ App.exitApp(); }
+        });
+    })();
+}
+
+init();
+
+    // ─── BPM ± buttons (auto-injected) ───
+    (function(){
+        const decBtn = document.getElementById('bpmDec');
+        const incBtn = document.getElementById('bpmInc');
+        if(!decBtn || !incBtn) return;
+        function adjustBpmBtn(delta){
+            const newBpm = Math.max(20, Math.min(300, bpm + delta));
+            if(newBpm === bpm) return;
+            bpm = newBpm;
+            const big = document.getElementById('bpmBig'); if(big) big.textContent = bpm;
+            const sl = document.getElementById('slider'); if(sl) sl.value = bpm;
+            if(typeof refreshModLabel==='function') refreshModLabel();
+            const H = (window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.Haptics) || null;
+            if(H){ try { H.impact({ style: 'Light' }); } catch(e){} }
+            else if(navigator.vibrate){ try { navigator.vibrate(8); } catch(e){} }
+        }
+        decBtn.onclick = () => adjustBpmBtn(-1);
+        incBtn.onclick = () => adjustBpmBtn(1);
+        decBtn.addEventListener('touchend', e => { e.preventDefault(); adjustBpmBtn(-1); });
+        incBtn.addEventListener('touchend', e => { e.preventDefault(); adjustBpmBtn(1); });
+    })();
+</script>
+
+</body></html>

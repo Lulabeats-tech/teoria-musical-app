@@ -1,0 +1,2362 @@
+/* Las señas animadas. DATOS, no código: cada seña es una lista de poses clave.
+ *
+ * Coordenadas del cuerpo (unidades de dibujo): x hacia la derecha del que mira,
+ * y hacia abajo, z hacia el que mira. El pecho está cerca de (0,-80,60), los
+ * hombros en (±106,-160,0), el ruedo de la remera en y=150.
+ * D es la mano derecha del director (a la izquierda del que mira), I la izquierda.
+ *
+ * Cada clave: {t, curva, pose?, D:{...}, I:{...}, G:{...}}; lo que no dice se
+ * hereda de la clave anterior. Ver ../../Entrenador-v20/senas-anim/LEEME.md.
+ *
+ * Fuente: cada seña cita su página del Manual de ritmo y percusión con señas
+ * (Santiago Vázquez) y el dibujo aprobado de senas-ia/. Nada de lo que se
+ * mueve acá sale de otro lado: si el manual no lo dice, se anota en `dudas`.
+ */
+(function () {
+  // atajos para las direcciones de la mano
+  var ARRIBA = [0, -1, 0], ABAJO = [0, 1, 0], ATRAS = [0, 0, -1], ADELANTE = [0, 0, 1];
+  // la muñeca de la mano que marca la cantidad y del dedo vertical del +: delante de la panza
+  var CANT_D = [-26, -70, 80];
+  // aleteo: la muñeca sube (b > 0) o baja la mano, con la palma hacia abajo.
+  // rumbo: hacia dónde apuntan los dedos en el plano horizontal (0 = al frente, + = a la izquierda del director).
+  function aleteo(b, rumbo) {
+    var r = b * Math.PI / 180, h = (rumbo === undefined ? 37 : rumbo) * Math.PI / 180;
+    return { dedos: [Math.sin(h) * Math.cos(r), -Math.sin(r), Math.cos(h) * Math.cos(r)], palma: [Math.sin(h) * Math.sin(r), Math.cos(r), Math.cos(h) * Math.sin(r)] };
+  }
+  function con(o, extra) { var r = {}; var k; for (k in o) r[k] = o[k]; for (k in extra) r[k] = extra[k]; return r; }
+
+  var SENAS = {
+
+    /* ---------------------------------------------------------- #82 */
+    negativo: {
+      n: 82, nom: 'Ritmo en negativo', corto: 'Negativo', pag: 150, ref: 'senas-ia/negativo-l4.webp',
+      manual: 'Una mano hace una C; la otra, en pico de pájaro, entra en el hueco de la C.',
+      dudas: 'El manual pide antes una seña de Actividad que indique la subdivisión; Santi decidió que en el Entrenador el Negativo no la lleva (P-030). El manual no dice qué mano hace la C: acá la izquierda del director (a la derecha del que mira), con el pico en la derecha, como en el dibujo aprobado. Que el pico junte primero los dedos y después cierre el pulgar es la descripción de Santi (ronda 5).',
+      camara: { cuadro: [20, -60, 400] },
+      /* Fase 10: las dos manos son las del esqueleto de principio a fin. Sus
+         formas (C_abierta, pico_abierto y pinza) y su orientación se buscaron con
+         tools/ajustar-mano.js contra la silueta del dibujo aprobado. La C se arma
+         mientras sube; el pico sube con los dedos ya juntos, entra en el hueco de
+         la C y cierra el pulgar al llegar. Los brazos son los de la fase 9: las
+         muñecas quedan a la distancia que tienen en el dibujo. */
+      claves: [
+        { t: 0, pose: 'reposo' },
+        { t: 0.55, curva: 'natural',
+          D: { mano: [-120, -40, 80], via: [-160, 40, 60], codo: [-0.6, 1, -0.4], dedos: [0.6, -0.75, 0], palma: [0.5, 0.5, 0.6], forma: 'relajada' },
+          I: { mano: [100, -50, 90], via: [150, 40, 60], codo: [0.3, 1, -0.5], dedos: [-0.4, -0.9, 0.2], palma: [-0.6, 0.4, 0.7], forma: 'relajada' } },
+        { t: 1.05, curva: 'natural',
+          D: { mano: [-100, -56, 90], codo: [-0.6, 1, -0.4], dedos: [0.44, -0.87, 0.22], palma: [0.8, 0.49, 0.35], forma: 'pico_abierto' },
+          I: { mano: [89, -60, 100], codo: [0.3, 1, -0.5], dedos: [-0.54, -0.67, 0.51], palma: [-0.52, 0.74, 0.42], forma: 'C_abierta' } },
+        { t: 1.7, curva: 'natural', D: { mano: [-52, -60, 112], forma: 'pinza' } },
+        { t: 2.9, curva: 'lineal' },
+        { t: 3.5, curva: 'natural', pose: 'reposo' }
+      ],
+      nucleo: [1.05, 2.9], final: 2.3
+    },
+
+    /* ---------------------------------------------------------- #98 */
+    'dism-bt': {
+      n: 98, nom: 'Disminución de binario a ternario', corto: 'Disminución B→T', pag: 186, ref: 'senas-ia/dism-bt-l1.webp',
+      manual: 'Como Doblar velocidad (antebrazos verticales y paralelos, palmas enfrentadas), pero una mano muestra tres dedos.',
+      camara: { cuadro: [0, -95, 470] },
+      claves: [
+        { t: 0, pose: 'reposo' },
+        { t: 0.6, curva: 'natural',
+          D: { mano: [-104, -70, 78], via: [-140, 40, 70], codo: [-0.2, 1, 0.35], dedos: [0.05, -0.95, 0.3], palma: [0.4, 0, -0.9], forma: 'relajada' },
+          I: { mano: [104, -70, 78], via: [140, 40, 70], codo: [0.2, 1, 0.35], dedos: [-0.05, -0.95, 0.3], palma: [-1, 0, 0.2], forma: 'relajada' } },
+        { t: 1.0, curva: 'asienta',
+          D: { mano: [-112, -150, 72], codo: [-0.05, 1, 0.3], dedos: ARRIBA, palma: ATRAS, forma: 'tres' },
+          I: { mano: [112, -150, 72], codo: [0.05, 1, 0.3], dedos: ARRIBA, palma: [-1, 0, 0], forma: 'plana_canto' } },
+        { t: 2.5, curva: 'lineal' },
+        { t: 3.1, curva: 'natural', pose: 'reposo' }
+      ],
+      nucleo: [1.0, 2.5], final: 2.0
+    },
+
+    /* ---------------------------------------------------------- #102, las piezas */
+    suma: {
+      n: 102, nom: 'El signo + (adición)', corto: '+', pag: 194, ref: 'senas-ia/suma-l6.webp',
+      manual: 'Para la adición, el signo + con los dedos índices de ambas manos.',
+      camara: { cuadro: [0, -40, 400] },
+      claves: [
+        { t: 0, pose: 'reposo' },
+        { t: 0.6, curva: 'natural',
+          D: { mano: [-80, -40, 70], via: [-170, 20, 50], codo: [-1, -0.1, 0.1], dedos: [0.3, 0.7, 0.4], palma: [0.4, 0, -0.9], forma: 'relajada' },
+          I: { mano: [120, 40, 80], via: [150, 80, 50], codo: [0.7, 1, -0.2], dedos: [-1, -0.1, 0.2], palma: [0, -0.2, -1], forma: 'relajada' } },
+        { t: 1.0, curva: 'asienta',
+          D: { mano: CANT_D, codo: [-1, -0.15, 0.1], dedos: ABAJO, palma: [-0.3, 0, -0.95], forma: 'indice' },
+          I: { mano: [88, 30, 96], codo: [0.3, 1, 0.2], dedos: [-1, 0, 0], palma: [0, -0.3, -0.95], forma: 'indice' } },
+        { t: 2.3, curva: 'lineal' },
+        { t: 2.9, curva: 'natural', pose: 'reposo' }
+      ],
+      // fase 9: en los combos el + se muestra menos tiempo antes de la cantidad (Santi, ronda 4); fase 10: un poco
+      // más que en la fase 9, 1,1 s en vez de 0,9 (Santi, ronda 5: "un punto intermedio"). Fase 11: esas esperas nunca
+      // se vieron, porque el núcleo no terminaba en una clave y el combo la perdía (ver combo() en motor.js): el + se
+      // desarmaba apenas llegaba. Ahora queda armado de verdad los 1,1 s de la fase 10, y en el combo sube en 0,77 s en
+      // vez de 0,55 (Santi, ronda 6: "demasiado rápido"). Fase 12: 0,9 s en vez de 1,1 (Santi, ronda 7: "un poquitito
+      // menos, pero mínimo"); la subida lenta de 0,77 s no cambia
+      nucleo: [1.0, 1.9], final: 1.7
+    },
+    resta: {
+      n: 102, nom: 'El signo − (sustracción)', corto: '−', pag: 194, ref: 'senas-ia/resta-l6.webp',
+      manual: 'Para la sustracción, el signo −. Según Santi, con el meñique horizontal.',
+      dudas: 'El texto del manual dice que el − se hace con el índice. La versión del meñique es la de Santi (P-028).',
+      camara: { cuadro: [0, -40, 400] },
+      claves: [
+        { t: 0, pose: 'reposo' },
+        { t: 0.65, curva: 'natural',
+          D: { mano: [-40, 14, 80], via: [-140, 60, 60], codo: [-0.3, 1, -0.5], dedos: [1, 0, 0.1], palma: [0, -0.2, -1], forma: 'relajada' } },
+        { t: 1.0, curva: 'asienta', D: { mano: [-30, 6, 86], dedos: [1, 0, 0], palma: ATRAS, forma: 'menique' } },
+        { t: 2.3, curva: 'lineal' },
+        { t: 2.9, curva: 'natural', pose: 'reposo' }
+      ],
+      // fase 11: como el +, queda armado de verdad 1,1 s y en el combo sube en 0,77 s. Fase 12: 0,9 s, como el +
+      nucleo: [1.0, 1.9], final: 1.7
+    },
+    cant1: {
+      n: 102, nom: 'Cantidad: una subdivisión', corto: '1', pag: 194, ref: 'senas-ia/uno-l7.webp',
+      manual: 'Luego se marca con los dedos hacia abajo la cantidad de subdivisiones.',
+      camara: { cuadro: [0, -40, 400] },
+      claves: [
+        { t: 0, pose: 'reposo' },
+        { t: 0.6, curva: 'natural',
+          D: { mano: [-80, -40, 70], via: [-170, 20, 50], codo: [-1, -0.1, 0.1], dedos: [0.3, 0.7, 0.4], palma: [0.4, 0, -0.9], forma: 'relajada' } },
+        { t: 1.0, curva: 'asienta', D: { mano: CANT_D, codo: [-1, -0.15, 0.1], dedos: ABAJO, palma: [-0.3, 0, -0.95], forma: 'indice' } },
+        { t: 2.2, curva: 'lineal' },
+        { t: 2.8, curva: 'natural', pose: 'reposo' }
+      ],
+      nucleo: [1.0, 2.2], final: 1.8
+    },
+    cant2: {
+      n: 102, nom: 'Cantidad: dos subdivisiones', corto: '2', pag: 194, ref: 'senas-ia/dos-l7.webp',
+      manual: 'Luego se marca con los dedos hacia abajo la cantidad de subdivisiones.',
+      dudas: 'El manual no dice qué dedos forman el 2: acá índice y mayor, como en el dibujo aprobado (P-028).',
+      camara: { cuadro: [0, -40, 400] },
+      claves: [
+        { t: 0, pose: 'reposo' },
+        { t: 0.6, curva: 'natural',
+          D: { mano: [-80, -40, 70], via: [-170, 20, 50], codo: [-1, -0.1, 0.1], dedos: [0.3, 0.7, 0.4], palma: [0.4, 0, -0.9], forma: 'relajada' } },
+        { t: 1.0, curva: 'asienta', D: { mano: CANT_D, codo: [-1, -0.15, 0.1], dedos: ABAJO, palma: [-0.3, 0, -0.95], forma: 'dos' } },
+        { t: 2.2, curva: 'lineal' },
+        { t: 2.8, curva: 'natural', pose: 'reposo' }
+      ],
+      nucleo: [1.0, 2.2], final: 1.8
+    },
+
+    /* ---------------------------------------------------------- #36 */
+    actividad: {
+      n: 36, nom: 'Actividad / cuantización', corto: 'Actividad', pag: 91, ref: 'senas-ia/actividad-l3.webp',
+      manual: 'Un aleteo de las manos con las palmas hacia abajo. La velocidad del aleteo indica el nivel de actividad.',
+      dudas: 'Que las manos aleteen alternadas sale del dibujo (una arriba y otra abajo), no del texto.',
+      camara: { giro: 35, cuadro: [75, -65, 520] },
+      claves: [
+        { t: 0, pose: 'reposo' },
+        { t: 0.7, curva: 'natural',
+          D: con({ mano: [-30, -30, 130], via: [-120, 60, 90], codo: [-0.4, 1, -0.4], forma: 'ala' }, aleteo(0)),
+          I: con({ mano: [128, -100, 110], via: [150, 40, 90], codo: [0.4, 1, -0.5], forma: 'ala' }, aleteo(0)) },
+        { t: 1.0, curva: 'suave', D: aleteo(30), I: aleteo(-24) },
+        { t: 1.25, curva: 'suave', D: aleteo(-24), I: aleteo(30) },
+        { t: 1.5, curva: 'suave', D: aleteo(30), I: aleteo(-24) },
+        { t: 1.85, curva: 'natural', D: aleteo(0), I: aleteo(0) },
+        { t: 2.5, curva: 'natural', pose: 'reposo' }
+      ],
+      bucle: { desde: 1.0, hasta: 1.5, veces: 4 },
+      nucleo: [0.7, 1.85], final: 1.25
+    },
+
+    /* ---------------------------------------------------------- #1 */
+    entrada: {
+      n: 1, nom: 'Entrada', corto: 'Entrada', pag: 46, ref: 'senas-ia/entrada-l3.webp',
+      manual: 'Tomar envión como para lanzar un dardo en el tiempo anterior a la entrada, y lanzarlo hacia los músicos.',
+      dudas: 'El manual admite una o las dos manos; acá se anima con una, como en el dibujo. El dibujo muestra sólo el brazo: acá se ve el torso girado de costado para que se lea como una persona.',
+      camara: { giro: 60, cuadro: [30, -135, 440] },
+      claves: [
+        { t: 0, pose: 'reposo' },
+        { t: 0.65, curva: 'natural',
+          D: { mano: [-100, -150, 150], via: [-110, 20, 120], codo: [0, 1, 0.9], dedos: [0, -1, 0.2], palma: [0, 0.2, 1], forma: 'dardo' } },
+        { t: 1.35, curva: 'envion', D: { mano: [-100, -178, 70], codo: [0, 1, 0.8], dedos: [0, -1, -0.35], palma: [0, -0.35, 1] } },
+        { t: 1.62, curva: 'lanza', D: { mano: [-100, -168, 160], codo: [0, 1, 0.7], dedos: [0, -0.92, 0.4], palma: [0, 0.4, 0.92] } },
+        { t: 2.6, curva: 'lineal' },
+        { t: 3.2, curva: 'natural', pose: 'reposo' }
+      ],
+      nucleo: [0.65, 2.6], final: 2.0
+    },
+
+    /* ---------------------------------------------------------- #69 (para los combos) */
+    atencion: {
+      n: 69, nom: 'Total atención al director', corto: 'Atención', pag: 131, ref: 'senas-ia/atencion-l2.webp',
+      manual: 'El dedo índice señala el ojo del director desde abajo.',
+      cabeza: true,
+      camara: { cuadro: [0, -120, 480] },
+      claves: [
+        { t: 0, pose: 'reposo' },
+        { t: 0.6, curva: 'natural',
+          D: { mano: [-40, -110, 80], via: [-150, 20, 60], codo: [-0.4, 1, 0.3], dedos: [0.1, -1, 0], palma: [0.2, 0, -1], forma: 'relajada' } },
+        { t: 1.0, curva: 'asienta', D: { mano: [-3, -146, 64], codo: [-1, 0.75, 0.05], dedos: [0, -1, -0.04], palma: [0.45, 0, -0.9], forma: 'indice' } },
+        { t: 2.2, curva: 'lineal' },
+        { t: 2.8, curva: 'natural', pose: 'reposo' }
+      ],
+      nucleo: [1.0, 2.2], final: 1.8
+    }
+  };
+
+  /* ---------------------------------------------------------- Corte (p. 94) y Continuar (#26, p. 73)
+     Son las piezas de Corte y respuesta (#40, p. 96), la seña de pregunta y
+     respuesta que muestra el movimiento: el corte ES un movimiento. */
+  function corte(l) {
+    var sx = l === 'D' ? -1 : 1, o = {};
+    function m(v) { return [v[0] * sx, v[1], v[2]]; }
+    o[l] = { mano: m([228, -268, 50]), via: m([220, 20, 60]), codo: m([1, 0.3, -0.4]), dedos: m([0.55, -0.83, 0.1]), palma: m([-0.3, 0, 1]), forma: 'plana' };
+    var arriba = {}; arriba[l] = { mano: m([238, -280, 48]) };   // arriba y afuera, sin salirse del cuadro
+    var abajo = {}; abajo[l] = { mano: m([72, 70, 58]), codo: m([0.6, 0.2, -1]), dedos: m([-0.15, 1, 0.1]), palma: m([-0.9, 0, -0.4]) };
+    var asen = {}; asen[l] = { mano: m([70, 75, 58]) };
+    return [
+      { t: 0, pose: 'reposo' },
+      Object.assign({ t: 0.6, curva: 'natural' }, o),
+      Object.assign({ t: 0.8, curva: 'natural' }, arriba),      // se carga un instante arriba
+      Object.assign({ t: 1.08, curva: 'sale' }, abajo),         // el corte: una diagonal rapida
+      Object.assign({ t: 1.28, curva: 'asienta' }, asen),
+      { t: 2.2, curva: 'lineal' },
+      { t: 2.8, curva: 'natural', pose: 'reposo' }
+    ];
+  }
+  var CORTE_TXT = 'Con el brazo extendido, un movimiento en diagonal desde arriba y afuera del cuerpo hacia abajo y adentro.';
+  var CORTE_DUDA = 'El manual no dice la forma de la mano durante el corte: va plana, siguiendo el brazo, y termina como en la figura.';
+  SENAS.corteI = { n: 39, nom: 'Corte, mano izquierda', corto: 'Corte (izq.)', pag: 94, ref: 'senas-anim/manual/man-p094.jpg', sinDibujo: true,
+    manual: CORTE_TXT, dudas: CORTE_DUDA, camara: { cuadro: [50, -120, 600] }, claves: corte('I'), nucleo: [0.6, 2.2], final: 1.9 };
+  SENAS.corteD = { n: 39, nom: 'Corte, mano derecha', corto: 'Corte (der.)', pag: 96, ref: 'senas-anim/manual/man-p096.jpg', sinDibujo: true,
+    manual: CORTE_TXT, dudas: CORTE_DUDA, camara: { cuadro: [-50, -120, 600] }, claves: corte('D'), nucleo: [0.6, 2.2], final: 1.9 };
+  /* Corte y respuesta (#40, p. 96): el corte de una mano y después el de la
+     otra, y la primera se queda en la cadera mientras corta la segunda, así
+     se ven juntos como en el dibujo. Primero la mano que queda a la izquierda
+     de la pantalla (la derecha del director), como en el dibujo. */
+  function corteDoble() {
+    // fase 7: la segunda mano corta antes y las dos esperan menos abajo, para que sea más dinámica
+    var cD = corte('D'), cI = corte('I'), dt = 0.7, k = [{ t: 0, pose: 'reposo' }];
+    [1, 2, 3, 4].forEach(function (i) { var c = Object.assign({}, cD[i]); delete c.pose; k.push(c); });
+    // la segunda mano sube mientras la primera se asienta en la cadera, y llega arriba cuando empieza su corte
+    k[k.length - 1].I = cI[1].I;
+    [1, 2, 3, 4].forEach(function (i) { var c = Object.assign({}, cI[i], { t: cI[i].t + dt }); delete c.pose; k.push(c); });
+    k.push({ t: 2.35, curva: 'lineal' }, { t: 2.95, curva: 'natural', pose: 'reposo' });
+    return k;
+  }
+  SENAS.corteDoble = { n: 40, nom: 'Corte y respuesta, los dos cortes', corto: 'Corte y respuesta', pag: 96, ref: 'senas-anim/manual/man-p096.jpg', sinDibujo: true,
+    manual: 'Se hace el Corte con una mano y después con la opuesta, para los que dan la respuesta.',
+    dudas: CORTE_DUDA + ' Que la primera mano se quede en la cadera mientras corta la segunda es la versión de Santi: los dos cortes se ven juntos, como en el dibujo.',
+    camara: { cuadro: [0, -120, 640] }, claves: corteDoble(), nucleo: [0.6, 2.35], final: 2.2 };
+  SENAS.continuar = {
+    n: 26, nom: 'Continuar', corto: 'Continuar', pag: 73, ref: 'senas-anim/manual/man-p073.jpg', sinDibujo: true,
+    manual: 'La mano abierta, con los dedos juntos, apunta hacia abajo y la muñeca gira hasta que los dedos apuntan hacia adelante, como indicando todo recto.',
+    dudas: 'El dibujo del manual además levanta el brazo entero hacia adelante; se anima así. Se ve de costado para que se lea el hacia adelante. La muñeca que baja y sube un poco al final es un pedido de Santi (fase 7); el manual no la pide.',
+    camara: { giro: 60, cuadro: [70, -70, 520] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.45, curva: 'natural', D: { mano: [-140, 84, 46], dedos: [0, 1, 0.1], palma: [1, 0, 0.1], forma: 'plana' } },
+      { t: 1.15, curva: 'natural', D: { mano: [-122, -128, 246], via: [-132, 60, 190], codo: [-0.3, 1, 0], dedos: [0, 0.05, 1], palma: [1, 0, 0] } },
+      { t: 1.35, curva: 'asienta', D: { mano: [-122, -124, 244] } },
+      // al final la muñeca baja y sube un poco, como diciendo "seguí así" (pedido de Santi)
+      { t: 1.62, curva: 'suave', D: { dedos: [0, 0.4, 0.92] } },
+      { t: 1.88, curva: 'suave', D: { dedos: [0, -0.18, 0.98] } },
+      { t: 2.1, curva: 'suave', D: { dedos: [0, 0.05, 1] } },
+      { t: 2.5, curva: 'lineal' },
+      { t: 3.1, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [0.45, 2.5], final: 2.3
+  };
+
+
+  /* ---------------------------------------------------------- las transformaciones de tempo y subdivisión
+     Doblar velocidad (#51, p. 110) es la base de las disminuciones (#98, #100):
+     antebrazos verticales y paralelos. Mitad de velocidad (#52, p. 112) es la
+     base de las aumentaciones (#97, #99): un antebrazo cruza al otro por las
+     muñecas. En las cuatro transformaciones una mano muestra los dedos. */
+  var SUBIDA_DOS = {
+    D: { mano: [-104, -70, 78], via: [-140, 40, 70], codo: [-0.2, 1, 0.35], dedos: [0.05, -0.95, 0.3], palma: [0.4, 0, -0.9], forma: 'relajada' },
+    I: { mano: [104, -70, 78], via: [140, 40, 70], codo: [0.2, 1, 0.35], dedos: [-0.05, -0.95, 0.3], palma: [-1, 0, 0.2], forma: 'relajada' }
+  };
+  // Doblar: las dos manos de canto. formaD: la forma de la mano derecha (de canto, o mostrando los dedos de dorso).
+  // alto: Doblar se dibuja con las manos a los lados de la cara; las disminuciones, a la altura de los hombros.
+  function paralelos(formaD, alto) {
+    var dorso = formaD !== 'plana_canto', y = alto ? -196 : -160, z = alto ? 80 : 60, c = alto ? [0, 1, 0.6] : null;
+    var fD = { mano: [-96, y, z], dedos: ARRIBA, palma: dorso ? ATRAS : [1, 0, 0], forma: formaD };
+    var fI = { mano: [96, y, z], dedos: ARRIBA, palma: [-1, 0, 0], forma: 'plana_canto' };
+    if (c) { fD.codo = [-c[0], c[1], c[2]]; fI.codo = c; }
+    return [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', D: SUBIDA_DOS.D, I: SUBIDA_DOS.I },
+      { t: 1.0, curva: 'asienta', D: fD, I: fI },
+      { t: 2.5, curva: 'lineal' },
+      { t: 3.1, curva: 'natural', pose: 'reposo' }
+    ];
+  }
+  /* Mitad: el antebrazo derecho vertical y el izquierdo horizontal por delante, cruzando por las muñecas.
+     El brazo vertical tiene el codo justo debajo de la mano, así brazo y antebrazo
+     forman una sola línea; el horizontal va casi recto desde el hombro.
+     x: dónde queda la mano vertical. Mitad la lleva más al medio del pecho.
+     cy: altura del cruce (default -138, el de Mitad). Las aumentaciones van con (-64, -128):
+     la horizontal más abajo y atravesando más, como Mitad, para no confundirse con la
+     seña ocasional #33, que cruza cerca de la base de los dedos (pedido de Luchins 2026-10-02). */
+  function cruzados(formaD, x, cy) {
+    var dorso = formaD !== 'plana_canto';
+    x = x === undefined ? -96 : x;
+    cy = cy === undefined ? -138 : cy;
+    var cruce = [x, cy, 104];                 // donde el antebrazo horizontal pasa por la muñeca vertical
+    var dir = [cruce[0] - 122, cruce[1] + 158, cruce[2]], l = Math.sqrt(dir[0] * dir[0] + dir[1] * dir[1] + dir[2] * dir[2]);
+    var manoI = [122 + dir[0] * 252 / l, -158 + dir[1] * 252 / l, dir[2] * 252 / l];
+    return [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural',
+        D: { mano: [x - 20, -80, 80], via: [-140, 40, 70], codo: [-0.1, 1, 0.3], dedos: [0.05, -0.95, 0.3], palma: [0.4, 0, -0.9], forma: 'relajada' },
+        I: { mano: [60, -100, 110], via: [150, 40, 80], codo: [0.3, 1, -0.2], dedos: [-0.9, -0.1, 0.3], palma: [0, 1, 0.1], forma: 'relajada' } },
+      { t: 1.0, curva: 'asienta',
+        D: { mano: [x, -150, 80], codo: [-0.05, 1, 0.3], dedos: ARRIBA, palma: dorso ? ATRAS : [1, 0, 0.15], forma: formaD },
+        I: { mano: manoI, codo: [0.1, 1, -0.4], dedos: [-1, 0.04, 0.08], palma: ABAJO, forma: 'plana' } },
+      { t: 2.5, curva: 'lineal' },
+      { t: 3.1, curva: 'natural', pose: 'reposo' }
+    ];
+  }
+  SENAS.doble = {
+    n: 51, nom: 'Doblar velocidad', corto: 'Doble', pag: 110, ref: 'senas-ia/doble-l1.webp',
+    manual: 'Los dos antebrazos en posición vertical y paralelos, con las manos extendidas y las palmas enfrentadas.',
+    camara: { cuadro: [0, -130, 500] }, claves: paralelos('plana_canto', true), nucleo: [1.0, 2.5], final: 2.0
+  };
+  SENAS.mitad = {
+    n: 52, nom: 'Mitad de velocidad', corto: 'Mitad', pag: 112, ref: 'senas-ia/mitad-l1.webp',
+    manual: 'Un antebrazo cruza al otro por las muñecas, los dos con las manos extendidas.',
+    dudas: 'El manual no dice qué brazo va vertical: acá el derecho, como en el dibujo.',
+    camara: { cuadro: [-20, -120, 500] }, claves: cruzados('plana_canto', -64), nucleo: [1.0, 2.5], final: 2.0
+  };
+  SENAS['aum-bt'] = {
+    n: 97, nom: 'Aumentación de binario a ternario', corto: 'Aumentación B→T', pag: 184, ref: 'senas-ia/aum-bt-l1.webp',
+    manual: 'Como Mitad de velocidad, pero la mano de arriba muestra tres dedos.',
+    dudas: 'El manual no dice cuáles son los tres dedos: acá índice, mayor y anular, como en el dibujo.',
+    camara: { cuadro: [-20, -120, 500] }, claves: cruzados('tres', -64, -128), nucleo: [1.0, 2.5], final: 2.0
+  };
+  SENAS['aum-tb'] = {
+    n: 99, nom: 'Aumentación de ternario a binario', corto: 'Aumentación T→B', pag: 188, ref: 'senas-ia/aum-tb-l1.webp',
+    manual: 'Igual que Mitad de velocidad, pero la mano de arriba muestra cuatro dedos.',
+    camara: { cuadro: [-20, -120, 500] }, claves: cruzados('cuatro', -64, -128), nucleo: [1.0, 2.5], final: 2.0
+  };
+  SENAS['dism-tb'] = {
+    n: 100, nom: 'Disminución de ternario a binario', corto: 'Disminución T→B', pag: 190, ref: 'senas-ia/dism-tb-l1.webp',
+    manual: 'Como Doblar velocidad, pero una mano muestra cuatro dedos.',
+    camara: { cuadro: [0, -95, 470] }, claves: paralelos('cuatro'), nucleo: [1.0, 2.5], final: 2.0
+  };
+
+  /* ---------------------------------------------------------- #83 */
+  /* Fase 8: de tres cuartos, como en el dibujo aprobado y como la versión de
+     costado de la fase 6, que Santi prefería. Los codos van abajo, cerca del
+     cuerpo, y los antebrazos suben: la derecha queda alta, con el índice en
+     diagonal hacia arriba y adelante, y la izquierda más baja y hacia afuera,
+     con el índice horizontal hacia adelante. En la fase 7 se vio de frente y
+     los brazos quedaban extendidos hacia los costados.
+     golpe(b, l): el índice apunta hacia adelante del cuerpo, subido b grados;
+     la palma mira hacia el centro. El golpe es la muñeca que sube y baja el
+     dedo, alternado entre las dos manos. */
+  function golpe(b, l) {
+    var r = b * Math.PI / 180, sx = l === 'D' ? 1 : -1;
+    return { dedos: [l === 'D' ? 0.12 : 0.14, -Math.sin(r), Math.cos(r)], palma: [sx * 0.95, 0, -0.12 * sx] };
+  }
+  var REP_D = 42, REP_I = 4, REP_AMP = 13;
+  var REP_MD = [-34, -150, 128], REP_MI = [62, -98, 140];
+  function repMano(m, dy) { return [m[0], m[1] + dy, m[2]]; }
+  SENAS.repique = {
+    n: 83, nom: 'Unísono con repique', corto: 'Repique', pag: 152, ref: 'senas-ia/repique-l2.webp',
+    manual: 'Los dedos índices de las dos manos golpean el aire alternadamente, como haciendo un repique o redoble.',
+    dudas: 'El manual no dice cuántos golpes ni a qué velocidad: acá cuatro idas y vueltas. Que un índice apunte en diagonal hacia arriba y el otro hacia adelante, y que el cuerpo se vea de tres cuartos, sale del dibujo.',
+    // fase 10: sin el puño liso de la fase 9, que Santi rechazó (ronda 5): vuelven las manos de la fase 8
+    // la muñeca de los puños se ensancha de a poco (G.muneca): debajo del puño de abajo quedaba una esquina
+    camara: { giro: 40, cuadro: [40, -110, 460], muneca: 'suave' },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.7, curva: 'natural',
+        D: con({ mano: REP_MD, via: [-130, 20, 100], codo: [-0.9, 1, -0.3], forma: 'indice' }, golpe(REP_D, 'D')),
+        I: con({ mano: REP_MI, via: [150, 30, 90], codo: [0.35, 1, -0.25], forma: 'indice' }, golpe(REP_I, 'I')) },
+      { t: 1.0, curva: 'suave', D: con({ mano: repMano(REP_MD, -3) }, golpe(REP_D + REP_AMP, 'D')), I: con({ mano: repMano(REP_MI, 3) }, golpe(REP_I - REP_AMP, 'I')) },
+      { t: 1.2, curva: 'suave', D: con({ mano: repMano(REP_MD, 3) }, golpe(REP_D - REP_AMP, 'D')), I: con({ mano: repMano(REP_MI, -3) }, golpe(REP_I + REP_AMP, 'I')) },
+      { t: 1.4, curva: 'suave', D: con({ mano: repMano(REP_MD, -3) }, golpe(REP_D + REP_AMP, 'D')), I: con({ mano: repMano(REP_MI, 3) }, golpe(REP_I - REP_AMP, 'I')) },
+      { t: 1.7, curva: 'natural', D: con({ mano: REP_MD }, golpe(REP_D, 'D')), I: con({ mano: REP_MI }, golpe(REP_I, 'I')) },
+      { t: 2.3, curva: 'natural', pose: 'reposo' }
+    ],
+    bucle: { desde: 1.0, hasta: 1.4, veces: 4 },
+    nucleo: [0.7, 1.7], final: 1.2
+  };
+
+  /* ---------------------------------------------------------- #25 */
+  SENAS.esperar = {
+    n: 25, nom: 'Esperar', corto: 'Esperar', pag: 72, ref: 'senas-ia/esperar-l5.webp',
+    manual: 'Se coloca una mano como si pidiera esperar o como si detuviera el tráfico.',
+    dudas: 'El manual no dice qué mano: acá la izquierda, como en el dibujo.',
+    camara: { cuadro: [20, -120, 500] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', I: { mano: [130, -96, 80], via: [170, 40, 40], codo: [0.4, 1, -0.2], dedos: [-0.1, -1, 0.3], palma: [-0.3, 0, 1], forma: 'relajada' } },
+      { t: 1.0, curva: 'asienta', I: { mano: [104, -156, 84], codo: [0.3, 1, -0.3], dedos: ARRIBA, palma: ADELANTE, forma: 'alto' } },
+      { t: 2.4, curva: 'lineal' },
+      { t: 3.0, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [1.0, 2.4], final: 1.9
+  };
+
+  /* ---------------------------------------------------------- #3, para señalar al músico */
+  SENAS.seleccionar = {
+    n: 3, nom: 'Seleccionar (señalar al músico)', corto: 'Señalar', pag: 50, ref: 'senas/man-p050.jpg', sinDibujo: true,
+    manual: 'Con el dedo índice se señala a cada músico que responderá a la siguiente seña.',
+    dudas: 'Corte y respuesta, Ping-pong y Pregón y coro piden señalar al músico antes del corte; se usa esta seña. El manual no dice con qué mano: acá la derecha, como en el dibujo de la p. 50. El dibujo tiene cabeza mirando al músico; acá va sin cabeza, como los cortes que la siguen.',
+    camara: { giro: 50, cuadro: [80, -130, 540] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.55, curva: 'natural', D: { mano: [-120, -110, 170], via: [-150, 30, 110], codo: [-0.6, 1, -0.1], dedos: [0.1, -0.3, 1], palma: [1, 0.1, 0], forma: 'relajada' } },
+      { t: 0.9, curva: 'asienta', D: { mano: [-104, -150, 250], codo: [-0.6, 1, 0], dedos: [0.08, -0.06, 1], palma: [1, 0.15, 0], forma: 'indice' } },
+      { t: 1.9, curva: 'lineal' },
+      { t: 2.5, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [0.9, 1.9], final: 1.5
+  };
+
+  /* ---------------------------------------------------------- Corte con la forma de Loop (#17, p. 64), para Pregón y coro (#42, p. 100) */
+  SENAS.corteLoop = {
+    n: 42, nom: 'Corte con la forma de Loop', corto: 'Corte (Loop)', pag: 100, ref: 'senas-anim/manual/man-p100.jpg', sinDibujo: true,
+    manual: 'Una de las manos, en lugar de ir extendida, hace el corte con la forma de Loop: una U aplanada entre el pulgar y los otros dedos (p. 64).',
+    dudas: 'El manual dibuja la mano arriba, al lado del hombro, y una flecha hasta el pecho: el final del movimiento sale de la flecha. No dice qué mano: acá la izquierda, como en el dibujo. Desde la fase 7 la mano va acostada, con la U abierta hacia arriba, como en el Loop.',
+    camara: { cuadro: [40, -130, 600] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', I: { mano: [178, -286, 40], via: [210, 20, 40], codo: [1, 0.6, -0.3], dedos: [-1, -0.35, 0.1], palma: [0, -1, 0.1], forma: 'loop' } },
+      { t: 0.8, curva: 'natural', I: { mano: [184, -296, 38] } },
+      { t: 1.08, curva: 'sale', I: { mano: [40, -60, 96], codo: [1, 0.4, -0.3] } },
+      { t: 1.28, curva: 'asienta', I: { mano: [38, -56, 96] } },
+      { t: 2.2, curva: 'lineal' },
+      { t: 2.8, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [0.6, 2.2], final: 0.8
+  };
+
+  /* ========================================================== fase 3: más señas del libro
+     Las señas básicas de dirección (pp. 48-74). Ninguna tiene dibujo aprobado:
+     la referencia es la página del manual. Ver INVENTARIO.md. */
+  var M3 = 'senas-anim/manual/', S3 = 'senas/';
+
+  /* ---------------------------------------------------------- #2 */
+  /* La mano gira sobre su eje a lo largo de todo el recorrido: arranca con la
+     palma hacia arriba, pasa de canto con el pulgar arriba mientras dibuja el
+     círculo y termina con la palma hacia abajo, cerrada. Es la pronación, el
+     giro que hace un antebrazo de verdad. th: grados desde la palma arriba. */
+  /* Fase 8: los dedos ya no apuntan justo al que mira, donde el giro no se
+     ve: van hacia adelante, un poco hacia el centro y hacia arriba, como en el
+     dibujo, y la palma gira alrededor de ese eje, que es el del antebrazo. */
+  var SAL_U = (function () { var u = [0.42, -0.28, 0.86], l = Math.hypot(u[0], u[1], u[2]); return [u[0] / l, u[1] / l, u[2] / l]; })();
+  function salidaMano(x, y, z, th, extra) {
+    var r = th * Math.PI / 180, u = SAL_U;
+    // la palma arriba (−y) sin la parte que va por el eje, y la otra flecha del plano: n × u hacia el centro
+    var d0 = -u[1], p0 = [-u[0] * d0, -1 - u[1] * d0, -u[2] * d0], l0 = Math.hypot(p0[0], p0[1], p0[2]);
+    p0 = [p0[0] / l0, p0[1] / l0, p0[2] / l0];
+    var q = [u[1] * p0[2] - u[2] * p0[1], u[2] * p0[0] - u[0] * p0[2], u[0] * p0[1] - u[1] * p0[0]];
+    if (q[0] < 0) q = [-q[0], -q[1], -q[2]];
+    var pal = [0, 1, 2].map(function (j) { return p0[j] * Math.cos(r) + q[j] * Math.sin(r); });
+    var o = { mano: [x, y, z], dedos: u.slice(), palma: pal };
+    for (var k in extra) o[k] = extra[k];
+    return o;
+  }
+  SENAS.salida = {
+    n: 2, nom: 'Dejar de tocar / Salida', corto: 'Salida', pag: 49, ref: S3 + 'man-p049.jpg', sinDibujo: true,
+    manual: 'La mano delante del cuerpo, con la palma hacia arriba, dibuja un pequeño círculo en el aire y lo "descabeza" como si cortara un tallo. Se puede cerrar el puño al final. No necesita Entrada.',
+    dudas: 'El manual no dice qué mano: acá la derecha. El dibujo muestra el tallo que sube, el círculo arriba a la derecha y el corte hacia la izquierda: el recorrido sale de ahí. Que la mano vaya girando todo el recorrido hasta quedar con la palma hacia abajo es la versión de Santi; el dibujo muestra la palma arriba al principio y el puño al final. El puño es optativo en el manual; acá se cierra.',
+    camara: { cuadro: [-100, -80, 400] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      /* fase 9: un solo movimiento, sin paradas: la mano sube con la palma arriba y sin frenar dibuja el tallo, el
+         círculo y el corte. El último cuarto del círculo ya sale hacia la izquierda, así el corte lo continúa */
+      { t: 0.55, curva: 'natural', D: salidaMano(-96, 5, 170, 0, { via: [-140, 70, 120], codo: [-0.25, 1, -0.3], forma: 'relajada' }) },
+      { t: 1.0, curva: 'suave', D: salidaMano(-92, -101, 170, 20) },
+      { t: 1.17, curva: 'natural', D: salidaMano(-60, -155, 170, 45, { via: [-94, -151, 170] }) },
+      { t: 1.34, curva: 'natural', D: salidaMano(-24, -120, 170, 70, { via: [-24, -155, 170] }) },
+      { t: 1.51, curva: 'natural', D: salidaMano(-60, -85, 170, 95, { via: [-24, -85, 170] }) },
+      { t: 1.68, curva: 'natural', D: salidaMano(-98, -104, 168, 118, { via: [-82, -90, 170] }) },
+      // lo descabeza: sigue hacia la izquierda de la pantalla, termina de girar y se cierra
+      { t: 2.0, curva: 'natural', D: salidaMano(-222, -106, 158, 178, { forma: 'puno' }) },
+      { t: 2.15, curva: 'asienta', D: { mano: [-226, -106, 158] } },
+      { t: 2.9, curva: 'lineal' },
+      { t: 3.5, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [0.55, 2.9], final: 2.6
+  };
+
+  /* ---------------------------------------------------------- #14 */
+  SENAS.aporte = {
+    n: 14, nom: 'Aporte libre', corto: 'Aporte libre', pag: 48, ref: S3 + 'man-p048.jpg', sinDibujo: true,
+    manual: 'La palma de la mano hacia arriba, recogiendo los dedos, como si el director pidiera al músico que se acercara.',
+    dudas: 'El manual no dice cuántas veces se recogen los dedos: acá dos. El dibujo muestra el brazo extendido hacia adelante, de costado; desde la fase 7 el cuerpo se ve de frente, como las demás, con el brazo estirado hacia adelante y afuera: así la mano queda de perfil, como en el dibujo, y se ve cómo se recogen los dedos. No dice qué mano: acá la derecha.',
+    camara: { cuadro: [-110, -70, 440] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.65, curva: 'natural', D: { mano: [-236, -46, 130], via: [-220, 60, 90], codo: [-0.3, 1, -0.3], dedos: [-0.9, 0.08, 0.42], palma: [0.25, -0.95, 0.2], forma: 'plana' } },
+      { t: 1.0, curva: 'asienta', D: { mano: [-238, -48, 132] } },
+      { t: 1.35, curva: 'suave', D: { forma: 'recoge' } },
+      { t: 1.7, curva: 'suave', D: { forma: 'plana' } },
+      { t: 2.05, curva: 'suave', D: { forma: 'recoge' } },
+      { t: 2.6, curva: 'lineal' },
+      { t: 3.2, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [0.65, 2.6], final: 2.35
+  };
+
+  /* ---------------------------------------------------------- #5 */
+  SENAS.todo = {
+    n: 5, nom: 'Todo el grupo', corto: 'Todo el grupo', pag: 52, ref: S3 + 'man-p052.jpg', sinDibujo: true,
+    manual: 'Con el índice, el director traza un amplio semicírculo sobre su cabeza con el brazo extendido.',
+    dudas: 'El manual no dice qué mano: acá la derecha, como en el dibujo. El sentido del semicírculo, de la izquierda del director a su derecha, sale de la flecha del dibujo.',
+    cabeza: true, camara: { cuadro: [-60, -200, 660] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.7, curva: 'natural', D: { mano: [-12, -392, 20], via: [-200, -100, 120], codo: [-1, 0.1, 0], dedos: [0.7, -0.7, 0.1], palma: [-0.6, -0.5, 0.6], forma: 'indice' } },
+      { t: 0.82, curva: 'natural', D: { mano: [-10, -394, 20] } },
+      { t: 1.3, curva: 'lineal', D: { mano: [-190, -390, 40], via: [-90, -430, 30], dedos: [-0.3, -1, 0.1], palma: [-0.1, 0, 1] } },
+      { t: 1.85, curva: 'natural', D: { mano: [-370, -170, 40], via: [-340, -330, 40], dedos: [-1, 0.25, 0.05], palma: [0, -0.2, 1] } },
+      { t: 2.5, curva: 'lineal' },
+      { t: 3.1, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [0.7, 2.5], final: 1.5
+  };
+
+  /* ---------------------------------------------------------- #4 */
+  SENAS.dividir = {
+    n: 4, nom: 'Dividir en secciones', corto: 'Dividir', pag: 51, ref: S3 + 'man-p051.jpg', sinDibujo: true,
+    manual: 'Los límites de la sección se indican con contacto visual con la última persona de cada extremo, y con los brazos y las manos extendidas hacia adelante se reúne a los que comprenden la sección.',
+    dudas: 'El contacto visual con cada extremo no se anima: sin músicos, la cabeza que gira no se entiende. El manual no dice si los brazos se cierran después de marcar los extremos: acá quedan abiertos hacia los dos extremos, como en el dibujo visto desde arriba.',
+    camara: { giro: 45, cuadro: [40, -150, 640] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.7, curva: 'natural',
+        D: { mano: [-240, -130, 170], via: [-200, 40, 100], codo: [-0.5, 1, -0.3], dedos: [-0.2, -1, 0.3], palma: [-0.7, 0, 0.7], forma: 'plana' },
+        I: { mano: [240, -130, 170], via: [200, 40, 100], codo: [0.5, 1, -0.3], dedos: [0.7, -0.1, 0.7], palma: [-0.7, -0.1, 0.7], forma: 'plana' } },
+      { t: 1.0, curva: 'asienta', D: { mano: [-250, -134, 176] }, I: { mano: [250, -134, 176] } },
+      { t: 2.4, curva: 'lineal' },
+      { t: 3.0, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [0.7, 2.4], final: 1.9
+  };
+
+  /* ---------------------------------------------------------- #6 */
+  SENAS.dinamica = {
+    n: 6, nom: 'Dinámica', corto: 'Dinámica', pag: 53, ref: S3 + 'man-p053.jpg', sinDibujo: true,
+    manual: 'Con la o las palmas hacia arriba y subiendo la mano, se incrementa el volumen. Girando las palmas hacia abajo y bajando la mano, se disminuye.',
+    dudas: 'El manual admite una o las dos manos; acá las dos, como en el dibujo. Se anima primero la subida y después la bajada, en una sola tarjeta; la pose final es la de arriba. Arriba, las palmas giran hacia abajo pasando por adelante, que es el giro que puede hacer un antebrazo.',
+    camara: { cuadro: [0, -90, 640] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural',
+        D: { mano: [-200, 50, 80], codo: [-0.6, 0.6, -0.5], dedos: [-0.5, 0, 0.85], palma: ARRIBA, forma: 'abierta' },
+        I: { mano: [200, 50, 80], codo: [0.6, 0.6, -0.5], dedos: [0.5, 0, 0.85], palma: ARRIBA, forma: 'abierta' } },
+      // arriba la muñeca se dobla hacia atrás y la palma queda mirando al techo, como en el dibujo
+      { t: 1.7, curva: 'natural', D: { mano: [-230, -270, 50], codo: [-1, 0.3, -0.3], dedos: [-0.55, -0.55, 0.62], palma: ARRIBA }, I: { mano: [230, -270, 50], codo: [1, 0.3, -0.3], dedos: [0.55, -0.55, 0.62], palma: ARRIBA } },
+      { t: 2.2, curva: 'lineal' },
+      /* las palmas giran hacia abajo por el camino que hace un brazo de verdad:
+         la palma pasa mirando hacia adelante, con los dedos arriba, y la muñeca
+         se dobla hacia adelante mientras la mano empieza a bajar */
+      { t: 2.45, curva: 'natural', D: { mano: [-229, -262, 54], dedos: [-0.3, -1, 0.15], palma: ADELANTE }, I: { mano: [229, -262, 54], dedos: [0.3, -1, 0.15], palma: ADELANTE } },
+      { t: 2.75, curva: 'natural', D: { mano: [-226, -226, 58], dedos: [-0.5, 0.25, 0.83], palma: ABAJO }, I: { mano: [226, -226, 58], dedos: [0.5, 0.25, 0.83], palma: ABAJO } },
+      { t: 3.6, curva: 'natural', D: { mano: [-200, 50, 80], codo: [-0.6, 0.6, -0.5] }, I: { mano: [200, 50, 80], codo: [0.6, 0.6, -0.5] } },
+      { t: 4.0, curva: 'lineal' },
+      { t: 4.6, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [0.6, 4.0], final: 2.0
+  };
+
+  /* ---------------------------------------------------------- #7 */
+  // el puño contra el pecho: la palma mira al pecho y los nudillos hacia el centro
+  var PUNO_PECHO_I = { mano: [66, -86, 80], codo: [0.5, 1, -0.3], dedos: [-1, 0.05, 0.15], palma: ATRAS, forma: 'puno' };
+  var PUNO_PECHO_D = { mano: [-66, -86, 80], codo: [-0.5, 1, -0.3], dedos: [1, 0.05, 0.15], palma: ATRAS, forma: 'puno' };
+  SENAS.forte = {
+    n: 7, nom: 'Forte', corto: 'Forte', pag: 54, ref: S3 + 'man-p054.jpg', sinDibujo: true,
+    manual: 'Un puño cerrado en el pecho indica forte. Lo que sigue se toca forte cuando el director da la Entrada.',
+    dudas: 'El manual no dice qué mano: acá la izquierda, como en el dibujo.',
+    camara: { cuadro: [20, -70, 440] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', I: { mano: [120, -40, 90], via: [170, 40, 60], codo: [0.5, 1, -0.3], dedos: [-0.8, -0.4, 0.3], palma: [-0.3, 0, -1], forma: 'relajada' } },
+      { t: 0.95, curva: 'asienta', I: PUNO_PECHO_I },
+      { t: 2.2, curva: 'lineal' },
+      { t: 2.8, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [0.95, 2.2], final: 1.8
+  };
+  SENAS.fortissimo = {
+    n: 7, nom: 'Fortissimo', corto: 'Fortissimo', pag: 54, ref: S3 + 'man-p054.jpg', sinDibujo: true,
+    manual: 'Dos puños cerrados en el pecho indican fortissimo.',
+    camara: { cuadro: [0, -70, 440] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural',
+        D: { mano: [-120, -40, 90], via: [-170, 40, 60], codo: [-0.5, 1, -0.3], dedos: [0.8, -0.4, 0.3], palma: [0.3, 0, -1], forma: 'relajada' },
+        I: { mano: [120, -40, 90], via: [170, 40, 60], codo: [0.5, 1, -0.3], dedos: [-0.8, -0.4, 0.3], palma: [-0.3, 0, -1], forma: 'relajada' } },
+      { t: 0.95, curva: 'asienta', D: con(PUNO_PECHO_D, { mano: [-104, -112, 80] }), I: con(PUNO_PECHO_I, { mano: [104, -112, 80] }) },
+      { t: 2.2, curva: 'lineal' },
+      { t: 2.8, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [0.95, 2.2], final: 1.8
+  };
+
+  /* ---------------------------------------------------------- #8 */
+  SENAS.piano = {
+    n: 8, nom: 'Piano / Poco', corto: 'Piano', pag: 55, ref: S3 + 'man-p055.jpg', sinDibujo: true,
+    manual: 'Los dedos pulgar e índice, como si se estuviera tomando algo pequeño. Los demás dedos, cerrados.',
+    dudas: 'El manual no dice qué mano ni a qué altura: acá la izquierda, a la altura de la cara, como en el dibujo. La mano se ve desde el costado del meñique, con la palma hacia abajo, como en el dibujo: el índice arriba y el pulgar abajo, con un hueco chico entre las puntas.',
+    camara: { cuadro: [100, -190, 320] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', I: { mano: [170, -140, 60], via: [190, 40, 40], codo: [0.5, 1, -0.3], dedos: [-0.3, -1, 0.2], palma: [-0.6, 0, 0.8], forma: 'relajada' } },
+      // fase 8: el índice y el pulgar apuntan en una línea horizontal, paralela al piso, hacia el centro
+      { t: 1.0, curva: 'asienta', I: { mano: [166, -244, 84], codo: [0.25, 1, 0.1], dedos: [-0.55, -0.83, 0.1], palma: [-0.75, 0.55, 0.3], forma: 'pizca' } },
+      { t: 2.3, curva: 'lineal' },
+      { t: 2.9, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [1.0, 2.3], final: 1.8
+  };
+
+  /* ---------------------------------------------------------- #17 */
+  SENAS.loop = {
+    n: 17, nom: 'Loop / Repetición', corto: 'Loop', pag: 64, ref: M3 + 'man-p064.jpg', sinDibujo: true,
+    manual: 'Con una mano se forma una letra "U" aplanada entre el pulgar y los otros dedos. Se repetirá lo que se está tocando.',
+    dudas: 'El manual no dice qué mano ni a qué altura: acá la izquierda, con el antebrazo levantado y la mano a la altura de la cara, acostada, con la U abierta hacia arriba, como en el dibujo. La duración de la célula se puede marcar con la misma mano: eso no se anima.',
+    camara: { cuadro: [110, -170, 400] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', I: { mano: [160, -120, 60], via: [190, 40, 40], codo: [0.4, 1, -0.2], dedos: [-0.1, -1, 0.2], palma: [-1, 0, 0.3], forma: 'relajada' } },
+      // la mano acostada con la palma hacia arriba: los dedos y el pulgar suben y la U queda abierta hacia arriba, como en el dibujo
+      // fase 8: los dedos hacia afuera y no hacia el centro: la muñeca se dobla hacia atrás, que es lo que puede hacer,
+      // y no de costado. Hacia el centro, con el antebrazo vertical, la muñeca quedaba rota
+      // fase 9: el antebrazo se inclina hacia afuera y la mano sigue su línea, apenas doblada hacia atrás: con el
+      // antebrazo vertical la muñeca quedaba doblada 64° y torcida, y la mano se veía rara (Santi, ronda 4)
+      // fase 10: la U abierta hacia el techo y de costado, como en el dibujo de la p. 64 (Santi, ronda 5): la palma mira
+      // hacia arriba y los dedos y el pulgar suben. Los dedos apuntan hacia afuera: hacia el centro, como en el dibujo,
+      // el antebrazo tendría que girar 140°, y un antebrazo gira hasta 110. El antebrazo se inclina hacia afuera, así
+      // la muñeca se dobla hacia atrás unos 60° y no 90. Fase 11: el pulgar nace de la eminencia (`loop_u`, Santi, ronda 6)
+      { t: 1.0, curva: 'asienta', I: { mano: [175, -222, 90], codo: [-0.3, 1, -0.1], dedos: [1, 0, 0.1], palma: [0, -1, 0.1], forma: 'loop_u' } },
+      { t: 2.3, curva: 'lineal' },
+      { t: 2.9, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [1.0, 2.3], final: 1.8
+  };
+
+  /* ---------------------------------------------------------- #19 y #20 */
+  // la mano de abajo: la palma hacia arriba y los dedos hacia el centro, a la altura de la cintura
+  var PALMA_ABAJO_I = { mano: [96, 62, 96], codo: [0.5, 1, -0.4], dedos: [-1, 0, 0.15], palma: [0, -0.8, 0.6], forma: 'plana' };
+  // el puño de canto: el pulgar arriba y los nudillos hacia el frente
+  var PUNO_CANTO_D = { codo: [-0.6, 1, -0.3], dedos: [0.35, 0, 1], palma: [1, 0, -0.35], forma: 'puno' };
+  SENAS.tierra = {
+    n: 19, nom: 'A tierra', corto: 'A tierra', pag: 66, ref: M3 + 'man-p066.jpg', sinDibujo: true,
+    manual: 'Se apoya el puño de una mano sobre la palma de la otra mano extendida.',
+    dudas: 'El manual no dice qué mano va arriba: acá el puño es la derecha, como en el dibujo. No dice si el puño golpea o se apoya: acá se apoya una vez.',
+    camara: { cuadro: [10, -20, 420] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', D: con(PUNO_CANTO_D, { mano: [-60, -10, 110], forma: 'relajada' }), I: con(PALMA_ABAJO_I, { forma: 'relajada' }) },
+      { t: 0.95, curva: 'natural', D: con(PUNO_CANTO_D, { mano: [-4, 4, 70] }), I: PALMA_ABAJO_I },
+      { t: 1.15, curva: 'asienta', D: { mano: [-4, 16, 70] } },
+      { t: 2.4, curva: 'lineal' },
+      { t: 3.0, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [0.6, 2.4], final: 1.9
+  };
+  SENAS.aire = {
+    n: 20, nom: 'Al aire', corto: 'Al aire', pag: 67, ref: M3 + 'man-p067.jpg', sinDibujo: true,
+    manual: 'Se mantiene el puño de una mano en el aire, sobre la palma de la otra mano extendida.',
+    dudas: 'El manual no dice a qué altura queda el puño: acá a la altura del pecho, como en el dibujo.',
+    camara: { cuadro: [10, -50, 440] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', D: con(PUNO_CANTO_D, { mano: [-60, -30, 110], forma: 'relajada' }), I: con(PALMA_ABAJO_I, { forma: 'relajada' }) },
+      { t: 1.0, curva: 'asienta', D: con(PUNO_CANTO_D, { mano: [-10, -110, 70] }), I: PALMA_ABAJO_I },
+      { t: 2.4, curva: 'lineal' },
+      { t: 3.0, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [1.0, 2.4], final: 1.9
+  };
+
+  /* ---------------------------------------------------------- #21 y #22 */
+  // los antebrazos paralelos al piso, las manos de canto con las palmas enfrentadas
+  // abiertas: las palmas giran un poco hacia arriba, como en el dibujo
+  function manosCanto(x, abre) {
+    var a = abre || 0;
+    return {
+      D: { mano: [-x, 10, 110], codo: [-0.4, 1, -0.3], dedos: [-0.6 * a + 0.05, -0.25, 0.95 - 0.2 * a], palma: [1 - 0.3 * a, -0.7 * a, 0], forma: 'plana_canto' },
+      I: { mano: [x, 10, 110], codo: [0.4, 1, -0.3], dedos: [0.6 * a - 0.05, -0.25, 0.95 - 0.2 * a], palma: [-1 + 0.3 * a, -0.7 * a, 0], forma: 'plana_canto' }
+    };
+  }
+  var CANTO_JUNTAS = manosCanto(30), CANTO_ABIERTAS = manosCanto(172, 1);
+  SENAS.desarrollar = {
+    n: 21, nom: 'Desarrollar', corto: 'Desarrollar', pag: 68, ref: M3 + 'man-p068.jpg', sinDibujo: true,
+    manual: 'Los antebrazos paralelos al piso, enfrentando las palmas a unos 5 cm una de otra, y separándolas lateralmente.',
+    dudas: 'El manual no dice hasta dónde se separan ni a qué velocidad: acá hasta los costados del cuerpo, en un segundo, como en el dibujo.',
+    camara: { cuadro: [0, -30, 520] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.7, curva: 'natural', D: con(CANTO_JUNTAS.D, { via: [-140, 60, 80] }), I: con(CANTO_JUNTAS.I, { via: [140, 60, 80] }) },
+      { t: 1.1, curva: 'lineal' },
+      { t: 2.2, curva: 'natural', D: CANTO_ABIERTAS.D, I: CANTO_ABIERTAS.I },
+      { t: 2.8, curva: 'lineal' },
+      { t: 3.4, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [0.7, 2.8], final: 1.1
+  };
+  SENAS.volver = {
+    n: 22, nom: 'Volver a idea inicial', corto: 'Volver', pag: 69, ref: M3 + 'man-p069.jpg', sinDibujo: true,
+    manual: 'Las manos se colocan en la misma posición que en Desarrollar pero, en lugar de separarse, se juntan hasta una distancia de 5 cm.',
+    dudas: 'El manual no dice desde dónde arrancan las manos: acá desde donde termina Desarrollar.',
+    camara: { cuadro: [0, -30, 520] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.7, curva: 'natural', D: con(CANTO_ABIERTAS.D, { via: [-200, 60, 60] }), I: con(CANTO_ABIERTAS.I, { via: [200, 60, 60] }) },
+      { t: 1.1, curva: 'lineal' },
+      { t: 2.0, curva: 'natural', D: CANTO_JUNTAS.D, I: CANTO_JUNTAS.I },
+      { t: 2.8, curva: 'lineal' },
+      { t: 3.4, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [0.7, 2.8], final: 2.4
+  };
+
+  /* ---------------------------------------------------------- #23 */
+  SENAS.mutear = {
+    n: 23, nom: 'Mutear', corto: 'Mutear', pag: 70, ref: M3 + 'man-p070.jpg', sinDibujo: true,
+    manual: 'Se abre y se cierra la mano en forma de Pac-Man. Cuando el Pac-Man se cierra, se eliminan las notas de la frase; abierta significa desmutear.',
+    dudas: 'El manual no dice cuántas veces se abre y se cierra: acá tres. La pose final es la boca cerrada (Mutear). Que el brazo vaya extendido en diagonal y el cuerpo se vea de costado sale del dibujo. No dice qué mano: acá la derecha.',
+    camara: { giro: 65, cuadro: [70, -130, 560] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.7, curva: 'natural', D: { mano: [-122, -250, 200], via: [-150, 40, 150], codo: [-0.3, 1, -0.3], dedos: [0, -0.45, 0.9], palma: [0, 0.9, 0.45], forma: 'boca' } },
+      { t: 1.0, curva: 'asienta', D: { mano: [-122, -256, 202] } },
+      { t: 1.3, curva: 'suave', D: { forma: 'pico' } },
+      { t: 1.6, curva: 'suave', D: { forma: 'boca' } },
+      { t: 2.2, curva: 'lineal', D: { forma: 'pico' } },
+      { t: 2.8, curva: 'natural', pose: 'reposo' }
+    ],
+    bucle: { desde: 1.0, hasta: 1.6, veces: 3 },
+    nucleo: [0.7, 2.2], final: 3.2
+  };
+
+  /* ---------------------------------------------------------- #27 */
+  SENAS.memoria = {
+    n: 27, nom: 'Memoria', corto: 'Memoria', pag: 74, ref: M3 + 'man-p074.jpg', sinDibujo: true,
+    manual: 'El índice de una mano señala la frente, no la sien, mientras la otra mano indica el número de memoria. Al llamarla, primero se la indica y después se marca la Entrada.',
+    dudas: 'El manual no dice cómo se muestra el número ni con qué orientación: acá la mano derecha muestra el 1 con el índice hacia arriba, y el número podría ser cualquiera. El índice en la frente es la izquierda, como en el dibujo. El dibujo es de tres cuartos perfil; la cabeza del motor sólo se dibuja de frente.',
+    cabeza: true, camara: { cuadro: [0, -200, 500] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural',
+        I: { mano: [110, -170, 110], via: [180, 40, 60], codo: [0.5, 1, -0.2], dedos: [-0.5, -0.5, -0.4], palma: [-0.3, 0.6, -0.6], forma: 'relajada' },
+        D: { mano: [-150, -120, 90], via: [-190, 40, 60], codo: [-0.4, 1, -0.2], dedos: [0, -1, 0.2], palma: [0, 0.2, 1], forma: 'relajada' } },
+      { t: 1.0, curva: 'asienta',
+        I: { mano: [104, -311, 92], codo: [0.6, 1, -0.1], dedos: [-0.91, 0.1, -0.4], palma: [0, 0.3, -1], forma: 'indice' },
+        D: { mano: [-160, -170, 90], codo: [-0.4, 1, -0.2], dedos: [0.05, -1, 0.05], palma: [0, 0, 1], forma: 'indice' } },
+      { t: 2.4, curva: 'lineal' },
+      { t: 3.0, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [1.0, 2.4], final: 1.9
+  };
+
+  /* ========================================================== fase 4: las señas de M1 y las formas nuevas
+     Tampoco tienen dibujo aprobado. Las páginas que no estaban en senas/ se
+     sacaron del PDF a senas-anim/manual/. */
+
+  // un círculo como cuartos de arco: cada clave llega a un punto del círculo por la esquina del cuadrado que lo encierra.
+  // c centro, a y b los dos radios (vectores): arranca en c + a y sale hacia b. `vueltas` vueltas, `paso` segundos por cuarto.
+  // deriva: cuánto se corre el centro en todo el recorrido. extra(k, i) agrega a cada clave lo que haga falta.
+  function circulo(l, t0, c, a, b, vueltas, paso, curva, extra, deriva) {
+    var ks = [], n = Math.round(vueltas * 4), dv = deriva || [0, 0, 0];
+    function en(x, f, r) { return [0, 1, 2].map(function (j) { return c[j] + dv[j] * f + (a[j] * Math.cos(x) + b[j] * Math.sin(x)) * r; }); }
+    for (var i = 1; i <= n; i++) {
+      var th = i * Math.PI / 2, k = { t: t0 + i * paso, curva: curva || 'lineal' };
+      k[l] = { mano: en(th, i / n, 1), via: en(th - Math.PI / 4, (i - 0.5) / n, Math.SQRT2) };
+      if (extra) extra(k[l], i);
+      ks.push(k);
+    }
+    return ks;
+  }
+  function claves() { var o = []; for (var i = 0; i < arguments.length; i++) o = o.concat(arguments[i]); return o; }
+
+  /* ---------------------------------------------------------- #9 */
+  SENAS.staccato = {
+    n: 9, nom: 'Nota corta / Staccato', corto: 'Staccato', pag: 56, ref: M3 + 'man-p056.jpg', sinDibujo: true,
+    manual: 'El pulgar y el índice de una o las dos manos forman una "O"; los demás dedos, abiertos, para que no se confunda con Piano. Primero se muestra la seña y después se marca una Entrada sin cambiar los dedos. El movimiento termina siempre en el mismo plano horizontal del que partió.',
+    dudas: 'El manual admite una o las dos manos; acá una, la derecha, como en el dibujo. El dibujo marca con flechas la subida (1) y la bajada (2): la mano parte de la altura de la cintura, sube con la O a la altura de la cara y baja hasta la cintura. La mano se ve de canto para que se lea la O.',
+    camara: { cuadro: [-100, -150, 540] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.55, curva: 'natural', D: { mano: [-170, 40, 120], via: [-190, 80, 80], codo: [-0.7, 0.8, -0.3], dedos: [-0.7, 0.1, 0.7], palma: [0.1, 1, 0.1], forma: 'relajada' } },
+      { t: 0.85, curva: 'asienta', D: { forma: 'O' } },
+      { t: 1.45, curva: 'natural', D: { mano: [-176, -176, 90], codo: [-0.6, 1, -0.1], dedos: [0.05, -1, 0.05], palma: [0.9, 0, 0.45] } },
+      { t: 1.8, curva: 'lineal' },
+      { t: 2.05, curva: 'sale', D: { mano: [-170, 40, 120], dedos: [-0.7, 0.1, 0.7], palma: [0.1, 1, 0.1] } },
+      { t: 2.2, curva: 'asienta', D: { mano: [-170, 36, 120] } },
+      { t: 2.9, curva: 'lineal' },
+      { t: 3.5, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [0.55, 2.9], final: 1.7
+  };
+
+  /* ---------------------------------------------------------- #10 */
+  /* la mano abierta con la palma hacia arriba, a la altura de la cintura. Desde la
+     fase 7 el codo va al costado del cuerpo y el antebrazo sale hacia afuera y
+     adelante, como en el dibujo, y la mano sigue la línea del antebrazo: antes
+     la mano apuntaba afuera y el antebrazo hacia adelante, y la muñeca quedaba
+     torcida más de lo que se puede. y queda para no cambiar la firma. */
+  function palmaArriba(l, y) {
+    var sx = l === 'D' ? -1 : 1;
+    return { mano: [sx * 215, y - 10, 100], codo: [-sx * 0.2, 1, -0.2], dedos: [sx * 0.7, 0.1, 0.7], palma: [0, -0.9, 0.4], forma: 'plana' };
+  }
+  // arriba: el codo se dobla y la mano sube con el antebrazo, la palma hacia arriba, como en el dibujo (1)
+  function palmaAlta(l) {
+    var sx = l === 'D' ? -1 : 1;
+    return { mano: [sx * 208, -80, 96], codo: [-sx * 0.2, 1, -0.2], dedos: [sx * 0.55, -0.6, 0.58], palma: [0, -0.9, 0.4] };
+  }
+  SENAS.sostenida = {
+    n: 10, nom: 'Nota sostenida / Redoble', corto: 'Sostenida', pag: 57, ref: M3 + 'man-p057.jpg', sinDibujo: true,
+    manual: 'La mano plana, con la palma hacia arriba, golpea contra un plano horizontal. La nota empieza cuando el dorso golpea el plano del que partió, y dura hasta que la mano se da vuelta hacia abajo con un gesto de Salida.',
+    dudas: 'El texto habla de una mano y el dibujo muestra las dos, una de cada lado: se animan las dos. La subida (1) y la bajada (2) salen de las flechas del dibujo. La animación termina con la nota sonando: la vuelta hacia abajo que la termina es la Salida (#2) y no se anima acá.',
+    camara: { cuadro: [0, -40, 640] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', D: con(palmaArriba('D', 40), { via: [-190, 80, 70] }), I: con(palmaArriba('I', 40), { via: [190, 80, 70] }) },
+      { t: 0.9, curva: 'lineal' },
+      { t: 1.4, curva: 'natural', D: palmaAlta('D'), I: palmaAlta('I') },
+      { t: 1.55, curva: 'lineal' },
+      { t: 1.78, curva: 'sale', D: palmaArriba('D', 40), I: palmaArriba('I', 40) },
+      { t: 1.95, curva: 'asienta', D: { mano: [-215, 34, 100] }, I: { mano: [215, 34, 100] } },
+      { t: 3.0, curva: 'lineal' },
+      { t: 3.6, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [0.6, 3.0], final: 2.5
+  };
+
+  /* ---------------------------------------------------------- #12 */
+  SENAS.fondo = {
+    n: 12, nom: 'Fondo / Base', corto: 'Fondo', pag: 59, ref: M3 + 'man-p059.jpg', sinDibujo: true,
+    manual: 'Una mano alisa en círculos un suelo imaginario.',
+    dudas: 'El manual dice una mano y el dibujo muestra la derecha; desde la fase 8 se anima con las dos, en espejo, como pidió Santi. Tres vueltas, que el manual no dice. El sentido de giro sale de la flecha del dibujo. Que las manos vayan a la altura de la cadera sale del dibujo; van abiertas, con la palma hacia abajo, como quien alisa una superficie.',
+    camara: { cuadro: [0, -20, 520] },
+    claves: claves(
+      [{ t: 0, pose: 'reposo' },
+       // las manos abiertas, con la palma hacia abajo, alisan el suelo; se inclinan un poco hacia el cuerpo para que se vea el dorso
+       { t: 0.6, curva: 'natural',
+         D: { mano: [-166, 30, 150], codo: [-0.4, 1, -0.4], dedos: [0.25, 0.3, 0.92], palma: [0, 0.85, -0.5], forma: 'plana' },
+         I: { mano: [166, 30, 150], codo: [0.4, 1, -0.4], dedos: [-0.25, 0.3, 0.92], palma: [0, 0.85, -0.5], forma: 'plana' } }],
+      // la derecha y la izquierda en espejo: las dos claves de cada cuarto van juntas
+      circulo('D', 0.6, [-120, 30, 150], [-46, 0, 0], [0, 0, 36], 3, 0.3).map(function (k, i) {
+        k.I = circulo('I', 0.6, [120, 30, 150], [46, 0, 0], [0, 0, 36], 3, 0.3)[i].I; return k; }),
+      [{ t: 4.3, curva: 'natural', D: { mano: [-166, 30, 150] }, I: { mano: [166, 30, 150] } },
+       { t: 4.9, curva: 'natural', pose: 'reposo' }]
+    ),
+    nucleo: [0.6, 4.3], final: 1.5
+  };
+
+  /* ---------------------------------------------------------- #15 */
+  SENAS.unisono = {
+    n: 15, nom: 'Unísono', corto: 'Unísono', pag: 61, ref: M3 + 'man-p061.jpg', sinDibujo: true,
+    manual: 'Con el índice se señala al músico que deberá plegarse en Unísono a otro. Luego se unen las manos en posición de rezo, con las palmas pegadas, y se apunta con ellas hacia el músico a quien se deberá copiar.',
+    dudas: 'El manual no dice con qué mano se señala: acá la derecha. El dibujo muestra sólo las manos en rezo, a la altura del pecho y con los dedos hacia arriba: ésa es la pose final. Que las manos apunten bajando los dedos sale del texto. Las direcciones son de ejemplo: el índice señala hacia un lado y las manos en rezo hacia el otro, porque el músico que copia y el copiado son dos músicos distintos.',
+    camara: { cuadro: [-20, -110, 540] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.55, curva: 'natural', D: { mano: [-190, -110, 150], via: [-180, 30, 110], codo: [-0.6, 1, -0.1], dedos: [-0.5, -0.3, 0.8], palma: [0.8, 0.1, 0.5], forma: 'relajada' } },
+      { t: 0.9, curva: 'asienta', D: { mano: [-236, -150, 170], codo: [-0.6, 1, 0], dedos: [-0.6, -0.1, 0.8], palma: [0.8, 0.15, 0.6], forma: 'indice' } },
+      { t: 1.6, curva: 'lineal' },
+      { t: 2.15, curva: 'natural',
+        D: { mano: [-10, -40, 110], codo: [-0.9, 0.8, -0.2], dedos: [0.03, -1, 0.12], palma: [1, 0, 0], forma: 'plana' },
+        I: { mano: [10, -40, 110], via: [150, 40, 90], codo: [0.9, 0.8, -0.2], dedos: [-0.03, -1, 0.12], palma: [-1, 0, 0], forma: 'plana' } },
+      { t: 2.3, curva: 'asienta', D: { mano: [-10, -42, 110] }, I: { mano: [10, -42, 110] } },
+      { t: 3.0, curva: 'lineal' },
+      { t: 3.5, curva: 'natural', D: { mano: [30, -70, 140], dedos: [0.55, -0.35, 0.75], palma: [0.75, 0, -0.55] }, I: { mano: [50, -70, 126], dedos: [0.55, -0.35, 0.75], palma: [-0.75, 0, 0.55] } },
+      { t: 4.3, curva: 'lineal' },
+      { t: 4.9, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [0.55, 4.3], final: 2.7
+  };
+
+  /* ---------------------------------------------------------- #24 */
+  /* la rueda: la mano abierta delante del pecho, con los dedos hacia el centro y
+     el dorso hacia el que mira, dibuja un círculo en el plano en que avanza el
+     cuerpo. La muñeca no se mueve: la mano conserva la orientación en toda la
+     vuelta y lo que gira es el brazo. adelante = la parte de arriba de la rueda
+     va hacia adelante (Acelerar); si no, hacia atrás (Ralentar). */
+  function rueda(adelante) {
+    /* fase 9: como en el dibujo de la p. 71, las dos manos van a contramano: cuando una está arriba la otra está
+       abajo, como pedaleando. Los dedos van en una línea horizontal, hacia el centro y adelante, con el dorso
+       hacia el que mira; antes apuntaban hacia arriba. La muñeca sigue quieta: gira el brazo. */
+    var s = adelante ? 1 : -1, cD = [-112, -70, 120], cI = [112, -70, 120], R = 48;
+    var mD = { dedos: [0.95, 0, -0.1], palma: ATRAS, forma: 'plana' }, mI = { dedos: [-0.95, 0, -0.1], palma: ATRAS, forma: 'plana' };
+    var rI = circulo('I', 0.6, cI, [0, R, 0], [0, 0, -s * R], 3, 0.24, 'lineal');
+    return claves(
+      [{ t: 0, pose: 'reposo' },
+       { t: 0.6, curva: 'natural',
+         D: con(mD, { mano: [cD[0], cD[1] - R, cD[2]], via: [-160, 20, 100], codo: [-0.7, 1, -0.2] }),
+         I: con(mI, { mano: [cI[0], cI[1] + R, cI[2]], via: [160, 40, 100], codo: [0.7, 1, -0.2] }) }],
+      circulo('D', 0.6, cD, [0, -R, 0], [0, 0, s * R], 3, 0.24, 'lineal').map(function (k, i) { k.I = rI[i].I; return k; }),
+      [{ t: 3.8, curva: 'natural', pose: 'reposo' }]
+    );
+  }
+  var RUEDA_DUDA = 'El manual admite una o las dos manos; desde la fase 8 van las dos, en espejo, como pidió Santi, y tres vueltas. Las manos van abiertas, con el dorso hacia el que mira, y la muñeca no se mueve: gira el brazo entero. El cuerpo se ve apenas girado para que la rueda se lea como un círculo y no como una línea.';
+  SENAS.acelerar = {
+    n: 24, nom: 'Acelerar', corto: 'Acelerar', pag: 71, ref: M3 + 'man-p071.jpg', sinDibujo: true,
+    manual: 'Se dibuja una rueda en el aire con las dos manos o con una, hacia adelante para acelerar. El director puede darle un tempo exacto a la aceleración con el ritmo de la seña.',
+    dudas: RUEDA_DUDA, camara: { giro: -25, cuadro: [-45, -90, 480] }, claves: rueda(true), nucleo: [0.6, 3.48], final: 1.32
+  };
+  SENAS.ralentar = {
+    n: 24, nom: 'Ralentar', corto: 'Ralentar', pag: 71, ref: M3 + 'man-p071.jpg', sinDibujo: true,
+    manual: 'La misma rueda, hacia atrás, para ralentar.',
+    dudas: RUEDA_DUDA, camara: { giro: -25, cuadro: [-45, -90, 480] }, claves: rueda(false), nucleo: [0.6, 3.48], final: 1.32
+  };
+
+  /* ---------------------------------------------------------- #32 */
+  // el puño al frente de la cara con el índice hacia abajo, delante del ojo derecho
+  var PANEO = { mano: [-36, -332, 150], codo: [-0.7, 1, -0.3], dedos: ADELANTE, palma: ABAJO, forma: 'indice_abajo' };
+  SENAS.paneo = {
+    n: 32, nom: 'Paneo', corto: 'Paneo', pag: 84, ref: M3 + 'man-p084.jpg', sinDibujo: true,
+    manual: 'Se extiende el brazo con el índice hacia abajo, y se mira en la misma línea al dedo y al músico indicado. Luego se va girando para realizar el paneo.',
+    dudas: 'El manual no dice cuánto se gira ni en qué orden: la flecha del dibujo va hacia los dos lados, y acá el cuerpo gira hacia un lado, hacia el otro y vuelve. La mano derecha, delante del ojo derecho, sale del dibujo. Sin músicos no se ve a quién se señala.',
+    // fase 11: la manga fundida con la remera en todo el giro, así el hombro no cambia de capa (Santi, ronda 6)
+    cabeza: true, camara: { cuadro: [-10, -230, 380], manga: 'fundida' },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', D: { mano: [-80, -200, 150], via: [-170, 20, 120], codo: [-0.7, 1, -0.3], dedos: [0, -0.5, 1], palma: [0, 1, 0.5], forma: 'relajada' } },
+      { t: 1.0, curva: 'asienta', D: PANEO },
+      { t: 1.6, curva: 'lineal' },
+      { t: 2.6, curva: 'suave', G: { giro: 40 } },
+      { t: 2.9, curva: 'lineal' },
+      { t: 4.4, curva: 'suave', G: { giro: -40 } },
+      { t: 4.7, curva: 'lineal' },
+      { t: 5.5, curva: 'suave', G: { giro: 0 } },
+      { t: 6.0, curva: 'lineal' },
+      { t: 6.6, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [1.0, 6.0], final: 1.4
+  };
+
+  /* ---------------------------------------------------------- #38 */
+  SENAS.fin = {
+    n: 38, nom: 'Fin de la pieza', corto: 'Fin', pag: 93, ref: M3 + 'man-p093.jpg', sinDibujo: true,
+    manual: 'Con una mano, se realiza el gesto de cortarse la cabeza. Indica que la próxima seña será el fin de la pieza.',
+    dudas: 'El manual no dice qué mano ni con qué dedos: acá la izquierda con el índice, como en el dibujo. El sentido del corte, del lado derecho del cuello hacia el izquierdo, sale de la flecha del dibujo.',
+    cabeza: true, camara: { cuadro: [40, -200, 400] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', I: { mano: [110, -170, 90], via: [180, 40, 60], codo: [0.6, 1, -0.2], dedos: [-1, -0.3, 0], palma: [0, 1, -0.3], forma: 'relajada' } },
+      { t: 0.95, curva: 'asienta', I: { mano: [72, -212, 50], codo: [0.7, 1, -0.2], dedos: [-1, 0, -0.05], palma: [0, 1, -0.1], forma: 'indice' } },
+      { t: 1.35, curva: 'lineal' },
+      { t: 1.62, curva: 'sale', I: { mano: [178, -210, 50], dedos: [-1, 0, -0.1] } },
+      { t: 1.78, curva: 'asienta', I: { mano: [182, -210, 50] } },
+      { t: 2.5, curva: 'lineal' },
+      { t: 3.1, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [0.6, 2.5], final: 2.1
+  };
+
+  /* ---------------------------------------------------------- #44 */
+  /* Futuro: el brazo queda quieto y lo que se mueve es la muñeca y el índice. La
+     punta del índice dibuja un rulo hacia adelante: se inclina hacia adelante,
+     baja doblando el dedo, vuelve hacia atrás y sube derecha. */
+  /* Fase 8: la punta del índice dibuja un rulo de verdad, un círculo de unos
+     30 de radio visto de costado, y no sólo un sube y baja. La muñeca da una
+     vuelta chica, de 12, y la mano se inclina y el índice se dobla lo que falta
+     para que la punta caiga en el círculo. Cada punto se buscó con un script:
+     [muñeca y, muñeca z, inclinación hacia adelante en grados, doblez del
+     índice]. El brazo casi no se mueve. El rulo va hacia adelante, como una
+     rueda que avanza: arriba va hacia adelante y abajo vuelve. */
+  var FUT_W = [-110, -190, 150];
+  var RULO = [[-12, 0, 0, 0], [-8.5, 8.5, 1.5, 14], [0, 12, 0, 26], [8.5, 8.5, -7.5, 34], [12, 0, -18, 34], [8.5, -8.5, -22.5, 26], [0, -12, -19.5, 16], [-8.5, -8.5, -10.5, 6]];
+  function rulosFuturo(t0, vueltas, paso) {
+    var ks = [];
+    for (var v = 0; v < vueltas; v++) RULO.forEach(function (q, i) {
+      var r = RULO[(i + 1) % RULO.length], f = r[2] * Math.PI / 180, b = r[3];
+      ks.push({ t: t0 + (v * RULO.length + i + 1) * paso, curva: 'lineal',
+        D: { mano: [FUT_W[0], FUT_W[1] + r[0], FUT_W[2] + r[1]], dedos: [0, -Math.cos(f), Math.sin(f)], palma: [1, 0, 0.1], forma: { base: 'indice', i: [b, b, b / 2, 0] } } });
+    });
+    return ks;
+  }
+  SENAS.futuro = {
+    n: 44, nom: 'Futuro / Después', corto: 'Futuro', pag: 103, ref: M3 + 'man-p103.jpg', sinDibujo: true,
+    manual: 'Se hacen círculos hacia adelante con el índice de una mano. Es la forma de referirse a lo que ocurrirá a continuación.',
+    dudas: 'El manual no dice qué mano ni cuántos círculos: acá la derecha y tres, como los rulos de la flecha del dibujo. Que el antebrazo vaya levantado, con el índice hacia arriba a la altura del hombro, sale del dibujo, y que se vea de costado también. Desde la fase 7 el brazo queda casi quieto: los rulos los hacen la muñeca y el índice, como pidió Santi. Desde la fase 8 la punta dibuja un círculo entero, hacia adelante.',
+    camara: { giro: 65, cuadro: [60, -175, 500] },
+    claves: claves(
+      [{ t: 0, pose: 'reposo' },
+       { t: 0.6, curva: 'natural', D: { mano: [-110, -190, 150], via: [-150, 30, 110], codo: [-0.6, 1, -0.2], dedos: [0, -1, 0.3], palma: [1, 0, 0.1], forma: 'relajada' } },
+       { t: 0.9, curva: 'asienta', D: { mano: [-110, -202, 150], dedos: [0, -1, 0], forma: 'indice' } }],
+      rulosFuturo(0.9, 3, 0.1),
+      [{ t: 4.0, curva: 'lineal' },
+       { t: 4.6, curva: 'natural', pose: 'reposo' }]
+    ),
+    nucleo: [0.9, 4.0], final: 3.65
+  };
+
+  /* ---------------------------------------------------------- #63 */
+  SENAS.voz = {
+    n: 63, nom: 'Voz', corto: 'Voz', pag: 125, ref: M3 + 'man-p125.jpg', sinDibujo: true,
+    manual: 'El dedo índice señala la boca. Hay que usar la voz en lugar del instrumento.',
+    dudas: 'El manual no dice qué mano: acá la izquierda, como en el dibujo, con el índice apoyado en los labios.',
+    cabeza: true, camara: { cuadro: [30, -190, 380] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', I: { mano: [100, -130, 90], via: [180, 40, 60], codo: [0.6, 1, -0.2], dedos: [-0.4, -1, 0], palma: [-0.4, 0, -1], forma: 'relajada' } },
+      { t: 1.0, curva: 'asienta', I: { mano: [54, -137, 60], codo: [0.7, 1, -0.3], dedos: [-0.55, -0.83, 0.05], palma: [-0.5, 0.15, -0.85], forma: 'indice' } },
+      { t: 2.3, curva: 'lineal' },
+      { t: 2.9, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [1.0, 2.3], final: 1.8
+  };
+
+  /* ---------------------------------------------------------- #64 */
+  // las palmas una contra la otra, horizontales: la derecha arriba con la palma hacia abajo, la izquierda abajo con la palma hacia arriba
+  var PALMAS_D = { mano: [-66, 16, 104], codo: [-0.8, 0.6, -0.3], dedos: [1, 0, 0.2], palma: [0, 0.75, -0.66], forma: 'plana' };
+  var PALMAS_I = { mano: [66, 34, 100], codo: [0.8, 0.6, -0.3], dedos: [-1, 0, 0.2], palma: [0, -0.75, 0.66], forma: 'plana' };
+  SENAS.palmas = {
+    n: 64, nom: 'Palmas', corto: 'Palmas', pag: 126, ref: M3 + 'man-p126.jpg', sinDibujo: true,
+    manual: 'Se muestran las palmas una contra otra como si se aplaudiera. Hay que usar las palmas en lugar del instrumento.',
+    dudas: 'El manual no dice si las manos se mueven: acá se juntan dos veces, como un aplauso lento, y quedan juntas. Qué mano va arriba y que las manos queden horizontales, a la altura de la cintura, sale del dibujo.',
+    camara: { cuadro: [0, -10, 400] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', D: con(PALMAS_D, { mano: [-80, -40, 110], via: [-170, 60, 80] }), I: con(PALMAS_I, { via: [170, 80, 80] }) },
+      { t: 0.95, curva: 'asienta', D: PALMAS_D },
+      { t: 1.3, curva: 'suave', D: { mano: [-80, -40, 110] } },
+      { t: 1.6, curva: 'asienta', D: { mano: [-66, 16, 104] } },
+      { t: 2.6, curva: 'lineal' },
+      { t: 3.2, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [0.6, 2.6], final: 2.2
+  };
+
+  /* ---------------------------------------------------------- #43 */
+  SENAS.pasado = {
+    n: 43, nom: 'Pasado / Antes', corto: 'Pasado', pag: 102, ref: M3 + 'man-p102.jpg', sinDibujo: true,
+    manual: 'Se señala con el pulgar hacia atrás, por encima del hombro. Es la forma de referirse al ritmo o la música inmediatamente anterior.',
+    dudas: 'El manual no dice qué mano: acá la izquierda, como en el dibujo, con el puño al lado de la cabeza y el codo afuera. El cuerpo se ve apenas girado para que se lea hacia atrás.',
+    camara: { giro: 25, cuadro: [80, -190, 420] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', I: { mano: [190, -160, 60], via: [200, 40, 40], codo: [1, 0.4, -0.2], dedos: [-0.2, -1, 0.2], palma: [-0.8, 0, 0.6], forma: 'relajada' } },
+      { t: 1.0, curva: 'asienta', I: { mano: [156, -262, 34], codo: [1, 0.25, -0.2], dedos: [-0.05, -1, 0.05], palma: [-0.8, 0, 0.6], forma: 'pulgar' } },
+      { t: 2.3, curva: 'lineal' },
+      { t: 2.9, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [1.0, 2.3], final: 1.8
+  };
+
+  /* ---------------------------------------------------------- #104 */
+  // el antebrazo horizontal hacia adelante, el puño con el pulgar arriba o abajo; y la altura de la mano
+  function transponer(arriba) {
+    var y = arriba ? -110 : 0, palma = arriba ? [1, 0, 0] : [-1, 0, 0];
+    var M = { mano: [-110, y, 190], codo: [-0.5, 1, -0.3], dedos: ADELANTE, palma: palma, forma: 'pulgar' };
+    return [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', D: con(M, { via: [-150, 60, 120], forma: 'relajada' }) },
+      { t: 0.95, curva: 'asienta', D: M },
+      { t: 1.6, curva: 'lineal' },
+      // la Entrada, sin desarmar la posición: sube (1) y baja (2)
+      { t: 1.95, curva: 'envion', D: { mano: [-110, y - 34, 180] } },
+      { t: 2.15, curva: 'lanza', D: { mano: [-110, y, 196] } },
+      { t: 2.8, curva: 'lineal' },
+      { t: 3.4, curva: 'natural', pose: 'reposo' }
+    ];
+  }
+  var TRANS_DUDA = 'El manual no dice qué mano: acá la derecha. El antebrazo horizontal hacia adelante y la vista de costado salen del dibujo. La Entrada se marca con una subida y una bajada chicas, como las flechas 1 y 2 del dibujo; cuánto sube la mano para indicar la altura no lo dice el manual.';
+  SENAS['trans-arriba'] = {
+    n: 104, nom: 'Transposición libre hacia arriba', corto: 'Transp. arriba', pag: 197, ref: M3 + 'man-p197.jpg', sinDibujo: true,
+    manual: 'Se coloca el pulgar hacia arriba. También se puede indicar la altura aproximada de lo que se tocará elevando más los brazos. La Entrada se da sin desarmar la posición.',
+    dudas: TRANS_DUDA, camara: { giro: 60, cuadro: [50, -80, 460] }, claves: transponer(true), nucleo: [0.95, 2.8], final: 1.3
+  };
+  SENAS['trans-abajo'] = {
+    n: 104, nom: 'Transposición libre hacia abajo', corto: 'Transp. abajo', pag: 197, ref: M3 + 'man-p197.jpg', sinDibujo: true,
+    manual: 'Se coloca el pulgar hacia abajo, bajando más los brazos si lo que sigue es más grave. La Entrada se da sin desarmar la posición.',
+    dudas: TRANS_DUDA, camara: { giro: 60, cuadro: [50, -40, 460] }, claves: transponer(false), nucleo: [0.95, 2.8], final: 1.3
+  };
+
+  /* ---------------------------------------------------------- #75 a #79, la orquestación
+     La seña de base (#75): el puño de la derecha delante del pecho, con el dorso
+     hacia adelante, el pulgar hacia arriba (los agudos) y el meñique hacia abajo (los graves). */
+  var ORQ = { mano: [-64, -80, 96], codo: [-1, 0.6, -0.2], dedos: [1, 0, 0.12], palma: ATRAS, forma: 'pulgar_menique' };
+  var ORQ_SUBE = con(ORQ, { mano: [-120, -20, 100], via: [-170, 50, 80], dedos: [0.6, -0.4, 0.4], palma: [0.3, 0, -1], forma: 'relajada' });
+  SENAS.orquestar = {
+    n: 75, nom: 'Dividir orquestación', corto: 'Orquestación', pag: 140, ref: M3 + 'man-p140.jpg', sinDibujo: true,
+    manual: 'Se coloca el puño cerrado con el dorso hacia adelante, y los dedos pulgar y meñique extendidos: el pulgar hacia arriba representa los agudos y el meñique hacia abajo, los graves.',
+    dudas: 'El manual no dice qué mano: acá la derecha, como en el dibujo, con el antebrazo horizontal delante del pecho.',
+    camara: { cuadro: [-30, -80, 380] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', D: ORQ_SUBE },
+      { t: 1.0, curva: 'asienta', D: ORQ },
+      { t: 2.3, curva: 'lineal' },
+      { t: 2.9, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [1.0, 2.3], final: 1.8
+  };
+  SENAS.aplanar = {
+    n: 76, nom: 'Aplanar orquestación', corto: 'Aplanar', pag: 142, ref: M3 + 'man-p142.jpg', sinDibujo: true,
+    manual: 'Se realiza como la seña de Orquestación, pero la palma del puño se vuelca hacia abajo, de manera que la seña quede en horizontal.',
+    dudas: 'El dibujo muestra la mano izquierda, con el puño hacia adelante y el pulgar y el meñique horizontales: se anima así, aunque la #75 se dibuja con la derecha.',
+    camara: { cuadro: [40, -40, 380] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', I: { mano: [110, -10, 100], via: [170, 50, 80], codo: [1, 0.6, -0.2], dedos: [-0.4, -0.2, 0.9], palma: [0, 0.6, 0.3], forma: 'relajada' } },
+      // fase 8: el puño apunta hacia adelante y un poco hacia abajo, con la palma abajo: el pulgar queda horizontal
+      // hacia el centro y el meñique asoma hacia abajo y adelante. Antes, de frente, el meñique quedaba tapado
+      { t: 1.0, curva: 'asienta', I: { mano: [60, -30, 110], codo: [1, 0.7, -0.3], dedos: [-0.38, 0.42, 0.82], palma: [0, 0.75, -0.65], forma: 'pulgar_menique' } },
+      { t: 2.3, curva: 'lineal' },
+      { t: 2.9, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [1.0, 2.3], final: 1.8
+  };
+  SENAS.invertir = {
+    n: 77, nom: 'Invertir orquestación', corto: 'Invertir', pag: 143, ref: M3 + 'man-p143.jpg', sinDibujo: true,
+    manual: 'Se invierte claramente la mano en posición de Orquestación, de modo que el pulgar quede hacia abajo y el meñique hacia arriba. Primero se muestra la seña y luego se da la Entrada al mismo tiempo que se invierte la mano.',
+    dudas: 'El manual no dice hacia qué lado gira la mano: acá pasa con la palma hacia abajo, como la flecha del dibujo, que da la vuelta por delante. La Entrada se marca con una bajada chica mientras gira. La mano es la derecha, como en el dibujo.',
+    camara: { cuadro: [-30, -80, 380] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', D: ORQ_SUBE },
+      { t: 1.0, curva: 'asienta', D: ORQ },
+      { t: 1.7, curva: 'lineal' },
+      { t: 1.92, curva: 'natural', D: { mano: [-64, -96, 104], palma: ABAJO } },
+      { t: 2.14, curva: 'lanza', D: { mano: [-64, -76, 100], palma: ADELANTE } },
+      { t: 3.0, curva: 'lineal' },
+      { t: 3.6, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [1.0, 3.0], final: 2.6
+  };
+  // la otra mano, plana, tapa en parte el meñique (graves) o el pulgar (agudos)
+  function omitir(graves) {
+    var y = graves ? -18 : -150;
+    var T = { mano: [80, y, 118], codo: [1, 0.6, -0.2], dedos: [-1, 0, 0.05], palma: ATRAS, forma: 'plana' };
+    return [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', D: ORQ_SUBE },
+      { t: 1.0, curva: 'asienta', D: ORQ },
+      { t: 1.4, curva: 'natural', I: con(T, { mano: [150, y + 20, 100], via: [190, 40, 60], forma: 'relajada' }) },
+      { t: 1.75, curva: 'asienta', I: T },
+      { t: 3.0, curva: 'lineal' },
+      { t: 3.6, curva: 'natural', pose: 'reposo' }
+    ];
+  }
+  var OMITIR_DUDA = 'El manual no dice cuánto se tapa ni con qué parte de la mano: acá los dedos de la izquierda, planos, cubren la punta del dedo desde adelante. Qué mano hace cada cosa sale del dibujo.';
+  SENAS['omitir-graves'] = {
+    n: 78, nom: 'Omitir graves', corto: 'Omitir graves', pag: 144, ref: M3 + 'man-p144.jpg', sinDibujo: true,
+    manual: 'Con la seña de Orquestación en una mano, la otra mano cubre parcialmente el dedo correspondiente a la tesitura que se desea omitir: el meñique para los graves.',
+    dudas: OMITIR_DUDA, camara: { cuadro: [0, -80, 400] }, claves: omitir(true), nucleo: [1.0, 3.0], final: 2.4
+  };
+  SENAS['omitir-agudos'] = {
+    n: 78, nom: 'Omitir agudos', corto: 'Omitir agudos', pag: 144, ref: M3 + 'man-p144.jpg', sinDibujo: true,
+    manual: 'La otra mano cubre parcialmente el pulgar, para omitir los agudos.',
+    dudas: OMITIR_DUDA, camara: { cuadro: [0, -100, 400] }, claves: omitir(false), nucleo: [1.0, 3.0], final: 2.4
+  };
+  SENAS.serie = {
+    n: 79, nom: 'Serie de orquestación', corto: 'Serie', pag: 146, ref: M3 + 'man-p146.jpg', sinDibujo: true,
+    manual: 'Una mano hace la seña de Orquestación, y con los dedos de la otra se marca qué cantidad de notas debe tocar cada tesitura, señalando horizontalmente el dedo de esa tesitura. Por ejemplo, el meñique con un dedo y luego el pulgar con tres dedos: una nota grave, tres agudas, una grave, tres agudas.',
+    dudas: 'Se anima el ejemplo del manual, uno en el meñique y tres en el pulgar. El manual no dice con qué dedos se marcan las cantidades: acá índice, mayor y anular, como en el resto de los números.',
+    camara: { cuadro: [10, -80, 420] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', D: ORQ_SUBE },
+      { t: 1.0, curva: 'asienta', D: ORQ },
+      { t: 1.4, curva: 'natural', I: { mano: [150, 0, 100], via: [190, 40, 60], codo: [1, 0.6, -0.2], dedos: [-1, 0, 0.1], palma: [0, 1, 0.1], forma: 'relajada' } },
+      { t: 1.75, curva: 'asienta', I: { mano: [118, -20, 110], dedos: [-1, 0, 0.05], palma: [0, 1, 0.1], forma: 'indice' } },
+      { t: 2.6, curva: 'lineal' },
+      { t: 3.0, curva: 'natural', I: { mano: [124, -146, 110], dedos: [-1, 0, 0.05], palma: [0, 1, 0.1], forma: 'tres' } },
+      { t: 3.15, curva: 'asienta', I: { mano: [120, -150, 110] } },
+      { t: 4.0, curva: 'lineal' },
+      { t: 4.6, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [1.0, 4.0], final: 3.6
+  };
+
+  /* ---------------------------------------------------------- más señas del libro: #45, #28 y #62 */
+  SENAS.presente = {
+    n: 45, nom: 'Presente / Esto', corto: 'Presente', pag: 104, ref: M3 + 'man-p104.jpg', sinDibujo: true,
+    manual: 'Se señala con el dedo índice hacia abajo. Es la manera de referirse a lo que está sucediendo en ese momento.',
+    dudas: 'El manual no dice qué mano: acá la derecha, como en el dibujo, al costado de la cadera.',
+    camara: { cuadro: [-80, 0, 400] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.5, curva: 'natural', D: { mano: [-150, 40, 90], codo: [-0.4, 0.3, -1], dedos: [0.2, 0.9, 0.3], palma: [0.6, 0, -0.8], forma: 'relajada' } },
+      { t: 0.85, curva: 'asienta', D: { mano: [-128, 64, 96], dedos: [0.12, 1, 0.1], palma: [0.45, 0, -0.9], forma: 'indice' } },
+      { t: 2.2, curva: 'lineal' },
+      { t: 2.8, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [0.85, 2.2], final: 1.7
+  };
+  SENAS.compas = {
+    n: 28, nom: 'Compás', corto: 'Compás', pag: 76, ref: M3 + 'man-p076.jpg', sinDibujo: true,
+    manual: 'La mano derecha del director hace una letra "C" con todos los dedos juntos, mientras la otra mano indica la cantidad de tiempos que contendrá cada compás. Para más de 5 tiempos se usan las dos manos.',
+    dudas: 'El número es de ejemplo: acá dos tiempos, índice y mayor, como parece en el dibujo. El manual no dice a qué altura: acá el pecho, como en el dibujo.',
+    camara: { cuadro: [0, -90, 460] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural',
+        D: { mano: [-160, -40, 100], via: [-190, 40, 60], codo: [-1, 0.6, -0.2], dedos: [1, -0.1, 0.2], palma: [0, 1, 0.2], forma: 'relajada' },
+        I: { mano: [120, -60, 90], via: [180, 40, 60], codo: [0.5, 1, -0.2], dedos: [-0.1, -1, 0.2], palma: [-0.75, 0, -0.65], forma: 'relajada' } },
+      { t: 1.0, curva: 'asienta',
+        // fase 8: los dedos horizontales, paralelos al piso, y la C abierta hacia el centro, como en el dibujo
+        // fase 11: las dos manos más juntas, 26 y 30 unidades más al centro (Santi, ronda 6)
+        D: { mano: [-92, -110, 100], codo: [-1, 0.8, -0.2], dedos: [0.63, -0.75, -0.17], palma: [0.62, 0.36, 0.7], forma: 'C_compas' },
+        // fase 10: la mano de la cantidad muestra el dorso, como en el dibujo de la p. 76: de palma se leía un 7 (Santi, ronda 5)
+        // fase 11: el codo un poco más adentro, así la muñeca no se desvía hacia el pulgar más de 25° (muneca.js: 20)
+        // fase 12: 45 unidades más abajo, así los dedos del número quedan a la altura de los de la C (Santi, ronda 7), y el
+        // codo un poco más adentro, así la muñeca se desvía 22° hacia el pulgar y no 27 (muneca.js: límite 25)
+        I: { mano: [82, -65, 90], codo: [0.1, 1, -0.2], dedos: [-0.05, -1, 0.05], palma: ATRAS, forma: 'dos' } },
+      { t: 2.4, curva: 'lineal' },
+      { t: 3.0, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [1.0, 2.4], final: 1.9
+  };
+  SENAS.efectos = {
+    n: 62, nom: 'Efectos', corto: 'Efectos', pag: 124, ref: M3 + 'man-p124.jpg', sinDibujo: true,
+    manual: 'Los dedos índices de las dos manos forman una X. Se evitan los timbres de altura definida y se usan las técnicas extendidas del instrumento; el ritmo no cambia.',
+    dudas: 'El manual no dice a qué altura ni cuál índice va adelante: acá a la altura del pecho, con los índices cruzados cerca de las puntas, como en el dibujo.',
+    camara: { cuadro: [0, -90, 400] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural',
+        D: { mano: [-130, -40, 90], via: [-180, 40, 60], codo: [-1, 0.6, -0.2], dedos: [0.5, -0.8, 0.3], palma: [0.3, 0.3, -0.9], forma: 'relajada' },
+        I: { mano: [130, -40, 90], via: [180, 40, 60], codo: [1, 0.6, -0.2], dedos: [-0.5, -0.8, 0.3], palma: [-0.3, 0.3, -0.9], forma: 'relajada' } },
+      { t: 1.0, curva: 'asienta',
+        D: { mano: [-40, -30, 108], dedos: [0.55, -0.83, 0.05], palma: [0.2, 0.2, -1], forma: 'indice' },
+        I: { mano: [40, -30, 92], dedos: [-0.55, -0.83, 0.05], palma: [-0.2, 0.2, -1], forma: 'indice' } },
+      { t: 2.3, curva: 'lineal' },
+      { t: 2.9, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [1.0, 2.3], final: 1.8
+  };
+
+  /* ========================================================== fase 5: las señas de clase b del inventario
+     Tampoco tienen dibujo aprobado: la referencia es la página del manual. */
+  // los brazos de reposo, para bajar una mano mientras la otra sigue
+  var REPOSO_D = { mano: [-156, 94, 10], codo: [-0.2, 0.1, -1], dedos: [-0.08, 1, 0.08], palma: [1, 0.05, 0.15], forma: 'relajada' };
+  var REPOSO_I = { mano: [156, 94, 10], codo: [0.2, 0.1, -1], dedos: [0.08, 1, 0.08], palma: [-1, 0.05, 0.15], forma: 'relajada' };
+  // la muñeca derecha de Apoyar, calculada con tools/punta.js para que la punta del índice toque la yema del otro
+  var APO_D = [40, -80, 160];
+
+  /* ---------------------------------------------------------- #13 */
+  SENAS.apoyar = {
+    n: 13, nom: 'Apoyar una idea', corto: 'Apoyar', pag: 60, ref: M3 + 'man-p060.jpg', sinDibujo: true,
+    manual: 'El índice de una mano apunta al músico a quien se deberá apoyar, y después el índice de la otra apunta al músico al que va dirigida la seña. Este último dedo se mueve hasta apoyarse en la yema del primero, formando un ángulo agudo.',
+    dudas: 'El manual no dice qué mano señala a cada músico: acá la izquierda al que se apoya, que es la de arriba en el dibujo, y la derecha al que apoya, que cruza por delante del cuerpo. Las direcciones en que señalan son de ejemplo.',
+    camara: { giro: 35, cuadro: [80, -110, 560] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', I: { mano: [196, -140, 150], via: [200, 40, 60], codo: [1, 0.5, -0.3], dedos: [0.4, -0.1, 0.9], palma: [-0.9, 0, 0.4], forma: 'relajada' } },
+      { t: 0.95, curva: 'asienta', I: { mano: [200, -146, 156], forma: 'indice' } },
+      { t: 1.3, curva: 'lineal' },
+      { t: 1.8, curva: 'natural', D: { mano: [-170, -70, 190], via: [-170, 40, 110], codo: [-0.7, 1, -0.2], dedos: [-0.35, -0.05, 0.95], palma: [0.95, 0, 0.3], forma: 'indice' } },
+      { t: 2.05, curva: 'asienta', D: { mano: [-172, -72, 194] } },
+      { t: 2.5, curva: 'lineal' },
+      // el índice de la derecha va hasta la yema del de la izquierda
+      { t: 3.2, curva: 'natural',
+        // fase 8: la izquierda, arriba, dobla la muñeca y apunta con el índice hacia abajo, como en el dibujo: se ve el dedo
+        // entero y los otros tres doblados de costado. Antes el índice apuntaba al que mira y se perdía detrás del puño
+        I: { mano: [129, -250, 167], codo: [1, 0.1, -0.5], dedos: [-0.13, 0.95, 0.27], palma: [-1, 0.05, 0.03] },
+        D: { mano: [APO_D[0], APO_D[1], APO_D[2]], codo: [-0.4, 1, -0.3], dedos: [0.55, -0.6, 0.6], palma: [0.3, 0.7, 0.6] } },
+      { t: 3.4, curva: 'asienta' },
+      { t: 4.4, curva: 'lineal' },
+      { t: 5.0, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [0.6, 4.4], final: 3.9
+  };
+
+  /* ---------------------------------------------------------- #86 */
+  SENAS.convencion = {
+    n: 86, nom: 'Amalgama de convención', corto: 'Amalgama conv.', pag: 160, ref: M3 + 'man-p160.jpg', sinDibujo: true,
+    manual: 'Una mano hace la seña de Amalgama, con los dedos hacia abajo, marcando la cantidad de subdivisiones del pulso o célula de amalgama. Mientras tanto, la otra mano hace la seña de Loop.',
+    dudas: 'El número es de ejemplo: acá tres dedos, índice, mayor y anular, como en el dibujo grande; los tres dibujos chicos muestran otras cantidades. Qué mano hace cada cosa y la altura salen del dibujo.',
+    camara: { cuadro: [30, -120, 560] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural',
+        D: { mano: [-110, -40, 100], via: [-170, 40, 70], codo: [-1, 0.4, -0.3], dedos: [0.6, 0.5, 0.4], palma: [0.2, 0, -1], forma: 'relajada' },
+        I: { mano: [180, -200, 60], via: [200, 40, 40], codo: [1, 0.7, -0.2], dedos: [0.2, -1, 0.1], palma: [-1, -0.2, 0.2], forma: 'relajada' } },
+      { t: 1.0, curva: 'asienta',
+        D: { mano: [-40, -60, 110], dedos: [0.1, 1, -0.1], palma: [-0.2, 0, -1], forma: 'tres' },
+        I: { mano: [190, -262, 60], dedos: [0.45, -0.9, 0.05], palma: [-0.9, -0.45, 0.1], forma: 'loop' } },
+      { t: 2.4, curva: 'lineal' },
+      { t: 3.0, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [1.0, 2.4], final: 1.9
+  };
+
+  /* ---------------------------------------------------------- #16 */
+  // las manos en rezo, a la altura y, separadas sep (0 = juntas)
+  function rezo(y, sep) {
+    return {
+      D: { mano: [-10 - sep * 0.7, y, 110], codo: [-1, 0.5, -0.3], dedos: [0.03, -1, 0.12], palma: [1, 0, 0], forma: 'plana' },
+      I: { mano: [10 + sep * 0.7, y, 110], codo: [1, 0.5, -0.3], dedos: [-0.03, -1, 0.12], palma: [-1, 0, 0], forma: 'plana' }
+    };
+  }
+  SENAS.huecos = {
+    n: 16, nom: 'Tocar en los huecos / Heterofonía', corto: 'Huecos', pag: 62, ref: M3 + 'man-p062.jpg', sinDibujo: true,
+    manual: 'Las manos se mueven como si aplaudieran en cámara lenta, saliendo de la seña de Unísono y entrando a ella, mientras ascienden.',
+    dudas: 'El manual no dice cuántas veces se separan las manos ni cuánto: acá tres veces, un palmo, desde la cintura hasta el cuello, como las líneas del dibujo. La pose final es la de rezo a la altura del pecho, como en el dibujo.',
+    camara: { cuadro: [0, -70, 520] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.7, curva: 'natural', D: con(rezo(50, 0).D, { via: [-150, 70, 80] }), I: con(rezo(50, 0).I, { via: [150, 70, 80] }) },
+      { t: 1.0, curva: 'lineal' },
+      { t: 1.5, curva: 'suave', D: rezo(10, 50).D, I: rezo(10, 50).I },
+      { t: 2.0, curva: 'suave', D: rezo(-40, 0).D, I: rezo(-40, 0).I },
+      { t: 2.5, curva: 'suave', D: rezo(-90, 50).D, I: rezo(-90, 50).I },
+      { t: 3.0, curva: 'suave', D: rezo(-140, 0).D, I: rezo(-140, 0).I },
+      { t: 3.5, curva: 'suave', D: rezo(-180, 50).D, I: rezo(-180, 50).I },
+      { t: 4.0, curva: 'suave', D: rezo(-210, 0).D, I: rezo(-210, 0).I },
+      { t: 4.6, curva: 'lineal' },
+      { t: 5.3, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [0.7, 4.6], final: 2.0
+  };
+
+  /* ---------------------------------------------------------- #29 */
+  // la mano de los dedos: vertical, de dorso, delante del pecho
+  function dedosArriba(forma, x, y) { return { mano: [x === undefined ? 70 : x, y === undefined ? -110 : y, 90], codo: [0.6, 1, -0.3], dedos: ARRIBA, palma: ATRAS, forma: forma }; }
+  SENAS.subdivision = {
+    n: 29, nom: 'Subdivisión', corto: 'Subdivisión', pag: 78, ref: M3 + 'man-p078.jpg', sinDibujo: true,
+    manual: 'Los dedos de una mano apuntan hacia arriba, indicando el tipo de subdivisión; la otra mano forma un arco por encima de ellos. Dos dedos: subdivisión binaria.',
+    dudas: 'El ejemplo es el del dibujo, dos dedos, índice y mayor. Qué mano hace cada cosa sale del dibujo; el manual no lo dice.',
+    camara: { cuadro: [20, -140, 460] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      /* fase 11: la mano del arco sube de un solo movimiento, sin pasar por la pose de costado: las claves de 0,6 y
+         0,95 son puntos de paso, con la palma ya casi hacia abajo, y llega al arco en 1,25 (Santi, ronda 6: "lo hace
+         en dos etapas"). Por eso la llegada del 2, en 0,95, es `natural` y no `asienta`: una clave `asienta` hace
+         frenar a las dos manos. */
+      { t: 0.6, curva: 'natural',
+        // la mano del 2 también pasa de largo por acá, en camino al centro del pecho
+        I: con(dedosArriba('relajada', 60, -40), { via: [170, 40, 60], dedos: [-0.1, -1, 0.2] }),
+        D: { mano: [-122, -104, 104], via: [-185, 40, 70], codo: [-1, 0.45, -0.25], dedos: [0.93, -0.2, 0.3], palma: [0.1, 0.9, -0.4], forma: 'relajada' } },
+      // fase 9: la mano del 2 más cerca del pecho, más abajo y más pegada al cuerpo (Santi, ronda 4)
+      // fase 10: y al medio del pecho (Santi, ronda 5): el arco la sigue
+      // fase 11: justo en el medio del pecho, con el centro de los dos dedos debajo del centro del arco (Santi, ronda 6)
+      { t: 0.95, curva: 'natural', I: con(dedosArriba('dos', -12, -10), { mano: [-12, -14, 72] }),
+        D: { mano: [-78, -160, 95], codo: [-1, 0.38, -0.15], dedos: [1, 0.05, 0.08], palma: [0.02, 1, -0.12] } },
+      // fase 8: el arco va justo encima de los dos dedos, como un paréntesis y no como la C del Loop;
+      // fase 9: un poco más curvo
+      { t: 1.25, curva: 'asienta', D: { mano: [-50, -170, 90], codo: [-1, 0.35, -0.1], dedos: [1, 0.12, 0], palma: ABAJO, forma: 'arco' } },
+      { t: 2.7, curva: 'lineal' },
+      { t: 3.3, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [1.25, 2.7], final: 2.2
+  };
+
+  /* ---------------------------------------------------------- #60 */
+  function tambor(l, x) { var sx = l === 'D' ? -1 : 1; return { mano: [x, 24, 150], codo: [sx * 0.8, 1, -0.4], dedos: [0.55, 0.1, 0.85], palma: ABAJO, forma: 'plana' }; }
+  SENAS.timbre = {
+    n: 60, nom: 'Cambiar de timbre', corto: 'Timbre', pag: 122, ref: M3 + 'man-p122.jpg', sinDibujo: true,
+    manual: 'Se disponen los dos brazos como si se trasladaran de un tambor a otro.',
+    dudas: 'El manual no dice hacia qué lado ni cuántas veces: acá una vez, de la derecha del director hacia su izquierda, como las flechas del dibujo. Que las manos vayan planas con la palma hacia abajo, como tocando, sale del dibujo.',
+    camara: { cuadro: [0, -40, 560] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', D: con(tambor('D', -170), { via: [-190, 70, 80] }), I: con(tambor('I', -20), { via: [150, 70, 90] }) },
+      { t: 0.9, curva: 'asienta' },
+      { t: 1.3, curva: 'lineal' },
+      { t: 2.1, curva: 'natural', D: con(tambor('D', 10), { via: [-80, -60, 150] }), I: con(tambor('I', 160), { via: [70, -60, 150] }) },
+      { t: 2.3, curva: 'asienta', D: { mano: [12, 28, 150] }, I: { mano: [162, 28, 150] } },
+      { t: 3.3, curva: 'lineal' },
+      { t: 3.9, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [0.6, 3.3], final: 2.9
+  };
+
+  /* ---------------------------------------------------------- #71 */
+  var METRO_I = { mano: [70, 30, 110], codo: [0.7, 1, -0.4], dedos: [-1, 0.05, 0.25], palma: [0, 1, -0.1], forma: 'indice' };
+  var METRO_ARRIBA = { mano: [-120, -100, 110], codo: [-0.8, 1, -0.3], dedos: [0.15, -1, 0.1], palma: [0.95, 0, 0.3], forma: 'indice' };
+  var METRO_GOLPE = { mano: [-60, 10, 120], codo: [-0.8, 1, -0.3], dedos: [0.85, 0.35, 0.1], palma: [0.3, -0.9, 0.2] };
+  SENAS.metronomo = {
+    n: 71, nom: 'Metrónomo', corto: 'Metrónomo', pag: 133, ref: M3 + 'man-p133.jpg', sinDibujo: true,
+    manual: 'Con los índices de las dos manos, uno contra otro, se golpea como si se estuviera haciendo una cuenta de baterista.',
+    dudas: 'El manual no dice cuántos golpes: acá cuatro. Que la derecha golpee desde arriba sobre el índice quieto de la izquierda sale de la flecha del dibujo.',
+    camara: { cuadro: [-10, -40, 460] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', I: con(METRO_I, { via: [170, 70, 70] }), D: con(METRO_ARRIBA, { via: [-180, 40, 70] }) },
+      { t: 0.95, curva: 'asienta' },
+      { t: 1.2, curva: 'sale', D: METRO_GOLPE },
+      { t: 1.55, curva: 'natural', D: METRO_ARRIBA },
+      { t: 2.2, curva: 'lineal' },
+      { t: 2.8, curva: 'natural', pose: 'reposo' }
+    ],
+    bucle: { desde: 0.95, hasta: 1.55, veces: 4 },
+    nucleo: [0.6, 2.2], final: 1.2
+  };
+
+  /* ---------------------------------------------------------- #81 */
+  function auto(x, y) { return { mano: [x, y, 120], dedos: [1, 0, 0.12], palma: ABAJO, forma: 'plana' }; }
+  SENAS.canon = {
+    n: 81, nom: 'Canon', corto: 'Canon', pag: 149, ref: M3 + 'man-p149.jpg', sinDibujo: true,
+    manual: 'Una mano persigue a la otra de cerca, como si fueran dos coches. Con un pequeño movimiento de cada una de las manos se marca el intervalo de tiempo entre la primera voz y su imitación.',
+    dudas: 'El manual no dice cómo es el pequeño movimiento: acá la mano de adelante avanza un poco y vuelve, y la de atrás hace lo mismo un instante después, tres veces. Qué mano va adelante y hacia qué lado apuntan sale del dibujo.',
+    camara: { cuadro: [60, -60, 480] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.65, curva: 'natural',
+        I: con(auto(110, -70), { via: [180, 40, 90], codo: [0.8, 1, -0.3] }),
+        D: con(auto(-10, -64), { via: [-160, 40, 90], codo: [-0.8, 1, -0.3] }) },
+      { t: 1.0, curva: 'asienta' },
+      { t: 1.25, curva: 'suave', I: { mano: [146, -72, 120] } },
+      { t: 1.5, curva: 'suave', I: { mano: [110, -70, 120] }, D: { mano: [26, -66, 120] } },
+      { t: 1.75, curva: 'suave', D: { mano: [-10, -64, 120] } },
+      { t: 2.2, curva: 'lineal' },
+      { t: 2.8, curva: 'natural', pose: 'reposo' }
+    ],
+    bucle: { desde: 1.0, hasta: 1.75, veces: 3 },
+    nucleo: [0.65, 2.2], final: 1.5
+  };
+
+  /* ---------------------------------------------------------- #103 */
+  SENAS.multiplicar = {
+    n: 103, nom: 'Multiplicar', corto: 'Multiplicar', pag: 196, ref: M3 + 'man-p196.jpg', sinDibujo: true,
+    manual: 'Se hace una letra "x" con los índices cruzados. Luego se indica con los dedos, hacia arriba, la cantidad de veces que se desea repetir.',
+    dudas: 'La cantidad es de ejemplo: acá tres, como en el dibujo y en el ejemplo del texto (Forma ×3). Que la izquierda muestre el número mientras la derecha baja sale del dibujo; el manual no dice qué mano.',
+    camara: { cuadro: [20, -80, 440] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural',
+        D: { mano: [-130, -40, 90], via: [-180, 40, 60], codo: [-1, 0.6, -0.2], dedos: [0.5, -0.8, 0.3], palma: [0.3, 0.3, -0.9], forma: 'relajada' },
+        I: { mano: [130, -40, 90], via: [180, 40, 60], codo: [1, 0.6, -0.2], dedos: [-0.5, -0.8, 0.3], palma: [-0.3, 0.3, -0.9], forma: 'relajada' } },
+      { t: 1.0, curva: 'asienta',
+        D: { mano: [-40, -50, 108], dedos: [0.55, -0.83, 0.05], palma: [0.2, 0.2, -1], forma: 'indice' },
+        I: { mano: [40, -50, 92], dedos: [-0.55, -0.83, 0.05], palma: [-0.2, 0.2, -1], forma: 'indice' } },
+      { t: 1.9, curva: 'lineal' },
+      { t: 2.5, curva: 'natural', D: REPOSO_D, I: { mano: [100, -110, 80], codo: [0.6, 1, -0.3], dedos: ARRIBA, palma: ATRAS, forma: 'tres' } },
+      { t: 2.7, curva: 'asienta', I: { mano: [100, -114, 80] } },
+      { t: 3.7, curva: 'lineal' },
+      { t: 4.3, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [1.0, 3.7], final: 3.2
+  };
+
+  /* ---------------------------------------------------------- #11 */
+  // la silueta: arriba, hombros, cintura y cadera; sx = -1 la derecha del director
+  function silueta(l) {
+    var sx = l === 'D' ? -1 : 1;
+    function m(x, y, z) { return [sx * x, y, z]; }
+    return [
+      // fase 8: la S más marcada, como pidió Santi: bien afuera a la altura del pecho, bien adentro en la cintura y otra vez
+      // afuera en la cadera. La mano sigue la curva
+      { mano: m(150, -262, 60), codo: m(1, 0.3, -0.3), dedos: [sx * 0.1, -1, 0.1], palma: m(-1, 0, 0.2), forma: 'plana' },
+      { mano: m(240, -150, 80), via: m(228, -240, 70), dedos: [sx * 0.3, -0.85, 0.4], palma: m(-1, 0, 0.3) },
+      { mano: m(92, -30, 104), via: m(160, -60, 100), dedos: [sx * -0.2, 0.3, 0.93], palma: m(-1, 0, 0.3) },
+      { mano: m(226, 84, 90), via: m(140, 60, 100), dedos: [sx * 0.2, 1, 0.2], palma: m(-1, 0, 0.2) }
+    ];
+  }
+  var SIL_D = silueta('D'), SIL_I = silueta('I');
+  SENAS.figura = {
+    n: 11, nom: 'Figura / Solo', corto: 'Figura', pag: 58, ref: M3 + 'man-p058.jpg', sinDibujo: true,
+    manual: 'Se dibuja una silueta o línea ondulada con una o ambas manos, como si se contorneara un cuerpo humano.',
+    dudas: 'El manual admite una o las dos manos; acá las dos, como en el dibujo. Que el recorrido vaya de arriba de los hombros hasta la cadera, abriéndose y cerrándose, sale de las flechas del dibujo. La pose final es la de arriba.',
+    camara: { cuadro: [0, -100, 660] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.7, curva: 'natural', D: con(SIL_D[0], { via: [-200, 40, 60] }), I: con(SIL_I[0], { via: [200, 40, 60] }) },
+      { t: 1.0, curva: 'asienta' },
+      { t: 1.4, curva: 'lineal' },
+      { t: 2.0, curva: 'natural', D: SIL_D[1], I: SIL_I[1] },
+      { t: 2.6, curva: 'natural', D: SIL_D[2], I: SIL_I[2] },
+      { t: 3.2, curva: 'natural', D: SIL_D[3], I: SIL_I[3] },
+      { t: 3.8, curva: 'lineal' },
+      { t: 4.3, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [0.7, 3.8], final: 1.2
+  };
+
+  /* ---------------------------------------------------------- #33 */
+  SENAS['subdiv-ocasional'] = {
+    n: 33, nom: 'Cambio de subdivisión ocasional', corto: 'Subdiv. ocasional', pag: 86, ref: M3 + 'man-p086.jpg', sinDibujo: true,
+    manual: 'Los dedos hacia arriba, como en todas las señas de Subdivisión. Pero la mano auxiliar, en lugar de hacer el arco, se cruza por debajo de la base de los dedos, indicando que es ocasional. Tres dedos: tresillos.',
+    dudas: 'El ejemplo es el del dibujo, tres dedos. Qué mano hace cada cosa sale del dibujo; el manual no lo dice.',
+    camara: { cuadro: [-40, -120, 480] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural',
+        D: { mano: [-150, -70, 90], via: [-190, 40, 60], codo: [-0.6, 1, -0.3], dedos: [0.1, -1, 0.2], palma: [0.2, 0, -1], forma: 'relajada' },
+        I: { mano: [120, -100, 110], via: [180, 40, 70], codo: [1, 0.5, -0.3], dedos: [-1, 0, 0.1], palma: [0, 0.6, -0.8], forma: 'relajada' } },
+      { t: 0.95, curva: 'asienta', D: { mano: [-150, -96, 90], dedos: ARRIBA, palma: ATRAS, forma: 'tres' } },
+      // fase 8: la mano auxiliar va con la palma hacia abajo, paralela al piso, como pidió Santi
+      { t: 1.35, curva: 'natural', I: { mano: [-60, -150, 118], codo: [1, 0.3, -0.3], dedos: [-1, 0, 0.02], palma: ABAJO, forma: 'plana' } },
+      { t: 1.55, curva: 'asienta', I: { mano: [-62, -152, 118] } },
+      { t: 2.7, curva: 'lineal' },
+      { t: 3.3, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [0.95, 2.7], final: 2.2
+  };
+
+  /* ---------------------------------------------------------- #34 */
+  var OCAS_C = { mano: [-70, -86, 110], codo: [-1, 0.6, -0.3], dedos: [1, -0.05, 0.1], palma: [0, 1, 0.05], forma: 'C' };
+  var OCAS_BASE = { mano: [70, -10, 112], codo: [1, 0.6, -0.3], dedos: [-1, 0, 0.1], palma: ARRIBA, forma: 'plana' };
+  SENAS['compas-ocasional'] = {
+    n: 34, nom: 'Cambio de compás ocasional', corto: 'Compás ocasional', pag: 88, ref: M3 + 'man-p088.jpg', sinDibujo: true,
+    manual: 'La seña de Compás se hace sobre la mano que indica ocasional. El compás se inserta con una Entrada.',
+    dudas: 'El número es de ejemplo: acá tres, como en el dibujo. El manual no dice con qué mano se muestra el número: acá la de abajo, que deja de indicar ocasional para mostrarlo. La Entrada se marca con la mano del número, con una subida y una bajada chicas.',
+    camara: { cuadro: [0, -80, 480] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', D: con(OCAS_C, { via: [-190, 40, 60], forma: 'relajada' }), I: con(OCAS_BASE, { via: [190, 60, 70], forma: 'relajada' }) },
+      { t: 0.95, curva: 'asienta', D: OCAS_C, I: OCAS_BASE },
+      { t: 2.0, curva: 'lineal' },
+      { t: 2.5, curva: 'natural', I: { mano: [110, -110, 90], codo: [0.6, 1, -0.3], dedos: ARRIBA, palma: ATRAS, forma: 'tres' } },
+      { t: 2.7, curva: 'asienta', I: { mano: [110, -114, 90] } },
+      { t: 3.3, curva: 'lineal' },
+      { t: 3.6, curva: 'envion', I: { mano: [110, -144, 84] } },
+      { t: 3.8, curva: 'lanza', I: { mano: [110, -110, 96] } },
+      { t: 4.4, curva: 'lineal' },
+      { t: 5.0, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [0.6, 4.4], final: 1.6
+  };
+
+  /* ---------------------------------------------------------- #35 */
+  var T_ABAJO = { mano: [-20, -40, 110], codo: [-0.8, 1, -0.3], dedos: ARRIBA, palma: [1, 0, 0], forma: 'plana_canto' };
+  var T_ARRIBA = { mano: [52, -164, 112], codo: [1, 0.6, -0.3], dedos: [-1, 0, 0.05], palma: ABAJO, forma: 'plana' };
+  SENAS['nueva-tierra'] = {
+    n: 35, nom: 'Nueva tierra', corto: 'Nueva tierra', pag: 90, ref: M3 + 'man-p090.jpg', sinDibujo: true,
+    manual: 'Es una letra "T" escrita con las dos manos, marcando claramente una Entrada.',
+    dudas: 'Qué mano va arriba sale del dibujo. La Entrada se marca con la T entera, subiendo y bajando, como las flechas 1 y 2 del dibujo.',
+    camara: { cuadro: [0, -100, 460] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', D: con(T_ABAJO, { via: [-180, 40, 70], forma: 'relajada' }), I: con(T_ARRIBA, { via: [190, 40, 70], mano: [110, -150, 110], forma: 'relajada' }) },
+      { t: 0.95, curva: 'asienta', D: T_ABAJO, I: T_ARRIBA },
+      { t: 1.8, curva: 'lineal' },
+      { t: 2.15, curva: 'envion', D: { mano: [-20, -76, 104] }, I: { mano: [52, -200, 106] } },
+      { t: 2.35, curva: 'lanza', D: { mano: [-20, -40, 114] }, I: { mano: [52, -164, 116] } },
+      { t: 3.1, curva: 'lineal' },
+      { t: 3.7, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [0.6, 3.1], final: 1.4
+  };
+
+  /* ---------------------------------------------------------- #46 */
+  SENAS.forma = {
+    n: 46, nom: 'Forma', corto: 'Forma', pag: 105, ref: M3 + 'man-p105.jpg', sinDibujo: true,
+    manual: 'Se traza un arco con el dedo índice y todo el antebrazo, con una mano partiendo de la otra, como dibujando una cúpula sobre una ciudad en miniatura.',
+    dudas: 'El manual no dice qué mano traza el arco: acá la izquierda, que en el primer dibujo cruza hasta la derecha. El sentido del arco sale de la flecha del segundo dibujo. La pose final es la del segundo dibujo, con las manos separadas.',
+    camara: { cuadro: [0, -150, 600] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural',
+        D: { mano: [-160, -130, 90], via: [-190, 40, 60], codo: [-0.6, 1, -0.3], dedos: ARRIBA, palma: [0.9, 0, 0.4], forma: 'relajada' },
+        I: { mano: [-60, -140, 130], via: [180, 40, 80], codo: [1, 0.3, -0.3], dedos: [-0.1, -1, 0.1], palma: [-0.9, 0, 0.4], forma: 'relajada' } },
+      { t: 0.95, curva: 'asienta', D: { forma: 'indice' }, I: { mano: [-100, -150, 130], forma: 'indice' } },
+      { t: 1.4, curva: 'lineal' },
+      { t: 2.5, curva: 'natural', I: { mano: [170, -140, 90], via: [40, -330, 130], dedos: [-0.1, -1, 0.1], palma: [-0.9, 0, 0.4] } },
+      { t: 2.7, curva: 'asienta', I: { mano: [172, -144, 90] } },
+      { t: 3.6, curva: 'lineal' },
+      { t: 4.2, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [0.6, 3.6], final: 3.2
+  };
+
+  /* ---------------------------------------------------------- #47 */
+  // la muñeca derecha de los galones, calculada con tools/punta.js para que las puntas toquen el hombro izquierdo
+  var GALON_D = [58, -100, 60];
+  SENAS.comando = {
+    n: 47, nom: 'Co-mando', corto: 'Co-mando', pag: 106, ref: M3 + 'man-p106.jpg', sinDibujo: true,
+    manual: 'El director señala con el índice al codirector y luego se toca el hombro con los dedos índice y medio, como mostrando quién tiene galones.',
+    dudas: 'El manual no dice con qué mano: acá la derecha, que toca el hombro izquierdo, como en el dibujo. La dirección en que se señala al codirector es de ejemplo.',
+    camara: { cuadro: [20, -110, 520] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', D: { mano: [-150, -110, 180], via: [-170, 30, 110], codo: [-0.6, 1, -0.1], dedos: [-0.2, -0.3, 1], palma: [1, 0.1, 0], forma: 'relajada' } },
+      { t: 0.9, curva: 'asienta', D: { mano: [-140, -130, 230], dedos: [-0.15, -0.1, 1], palma: [1, 0.15, 0], forma: 'indice' } },
+      { t: 1.7, curva: 'lineal' },
+      { t: 2.35, curva: 'natural', D: { mano: GALON_D, via: [-40, -60, 150], codo: [-0.4, 1, 0.2], dedos: [0.35, -0.85, -0.4], palma: [0.3, -0.35, 0.9], forma: 'dos' } },
+      { t: 2.55, curva: 'asienta' },
+      { t: 3.5, curva: 'lineal' },
+      { t: 4.1, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [0.6, 3.5], final: 3.0
+  };
+
+  /* ---------------------------------------------------------- #48 y #50 */
+  SENAS.adelante = {
+    n: 48, nom: 'Adelante del pulso', corto: 'Adelante', pag: 107, ref: M3 + 'man-p107.jpg', sinDibujo: true,
+    manual: 'Una mano se apoya en la frente.',
+    dudas: 'El manual no dice qué mano ni cómo: acá la derecha, con la palma contra la frente, los dedos cruzados hacia el otro lado y el codo afuera, como en el dibujo.',
+    cabeza: true, camara: { cuadro: [-20, -220, 420] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', D: { mano: [-130, -200, 110], via: [-180, 40, 60], codo: [-1, 0.4, -0.2], dedos: [0.4, -0.9, 0.2], palma: [0.3, 0, -1], forma: 'relajada' } },
+      { t: 1.0, curva: 'asienta', D: { mano: [-60, -300, 58], codo: [-1, 0.1, -0.3], dedos: [1, 0, 0.05], palma: ATRAS, forma: 'plana' } },
+      { t: 2.3, curva: 'lineal' },
+      { t: 2.9, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [1.0, 2.3], final: 1.8
+  };
+  SENAS.sobre = {
+    n: 50, nom: 'Sobre el pulso', corto: 'Sobre', pag: 109, ref: M3 + 'man-p109.jpg', sinDibujo: true,
+    manual: 'Una mano se apoya en la coronilla con la palma hacia abajo.',
+    dudas: 'El manual no dice qué mano: acá la derecha, con el brazo por encima de la cabeza y los dedos hacia el otro lado, como en el dibujo.',
+    cabeza: true, camara: { cuadro: [-40, -240, 460] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', D: { mano: [-190, -250, 60], via: [-200, 40, 40], codo: [-1, 0.3, -0.2], dedos: [0.3, -1, 0], palma: [1, 0, 0.2], forma: 'relajada' } },
+      { t: 1.0, curva: 'asienta', D: { mano: [-46, -346, 0], codo: [-1, -0.4, 0], dedos: [1, 0.05, 0], palma: ABAJO, forma: 'plana' } },
+      { t: 2.3, curva: 'lineal' },
+      { t: 2.9, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [1.0, 2.3], final: 1.8
+  };
+
+  /* ---------------------------------------------------------- #53 */
+  SENAS['cambiar-idea'] = {
+    n: 53, nom: 'Cambiar idea', corto: 'Cambiar idea', pag: 114, ref: M3 + 'man-p114.jpg', sinDibujo: true,
+    manual: 'La mano pasa la hoja de un libro.',
+    dudas: 'El manual no dice qué mano ni hacia qué lado: acá la derecha, de su costado hacia la izquierda por encima, como la flecha del dibujo. Que la mano se dé vuelta en el camino, como la hoja, lo agrega la animación.',
+    camara: { cuadro: [-20, -40, 560] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', D: { mano: [-200, 10, 110], via: [-200, 70, 60], codo: [-0.8, 1, -0.3], dedos: [0.5, 0.2, 0.85], palma: [0.2, -0.95, 0.2], forma: 'plana' } },
+      { t: 0.9, curva: 'asienta' },
+      { t: 1.25, curva: 'lineal' },
+      { t: 2.0, curva: 'natural', D: { mano: [70, 30, 130], via: [-70, -70, 160], dedos: [1, 0.1, 0.2], palma: ABAJO } },
+      { t: 2.2, curva: 'asienta', D: { mano: [72, 34, 130] } },
+      { t: 3.1, curva: 'lineal' },
+      { t: 3.7, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [0.6, 3.1], final: 2.7
+  };
+
+  /* ---------------------------------------------------------- #54 */
+  // cada tirón: la mano avanza hacia el otro lado y la muñeca levanta o baja la punta de los dedos
+  function tiron(x, arriba) { return { mano: [x, arriba ? 10 : 30, 124], dedos: arriba ? [0.9, -0.35, 0.25] : [0.8, 0.5, 0.3], palma: arriba ? [0.3, 0.9, 0] : [-0.5, 0.85, 0] }; }
+  SENAS.irse = {
+    n: 54, nom: 'Irse pronto', corto: 'Irse pronto', pag: 115, ref: M3 + 'man-p115.jpg', sinDibujo: true,
+    manual: 'La mano se coloca como si condujera el tránsito hacia un costado. La muñeca debe girar de forma que las puntas de los dedos apunten hacia el lado opuesto. Proviene del gesto que se usa en la Argentina para pedirle a alguien que se vaya.',
+    dudas: 'El manual no dice qué mano ni cuántos tirones: acá la derecha y cuatro, del costado derecho hacia la izquierda por delante de la panza, como el zigzag del dibujo.',
+    camara: { cuadro: [-20, -40, 520] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', D: { mano: [-190, 20, 110], via: [-190, 70, 60], codo: [-0.8, 1, -0.3], dedos: [0.3, 0.9, 0.3], palma: [-0.3, 0.2, -0.95], forma: 'plana' } },
+      { t: 0.9, curva: 'asienta' },
+      { t: 1.15, curva: 'sale', D: tiron(-140, true) },
+      { t: 1.4, curva: 'sale', D: tiron(-90, false) },
+      { t: 1.65, curva: 'sale', D: tiron(-40, true) },
+      { t: 1.9, curva: 'sale', D: tiron(10, false) },
+      { t: 2.15, curva: 'sale', D: tiron(60, true) },
+      { t: 2.9, curva: 'lineal' },
+      { t: 3.5, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [0.6, 2.9], final: 2.5
+  };
+
+  /* ---------------------------------------------------------- #55 */
+  SENAS['cambiar-algo'] = {
+    n: 55, nom: 'Cambiar algo', corto: 'Cambiar algo', pag: 116, ref: M3 + 'man-p116.jpg', sinDibujo: true,
+    manual: 'Se colocan los dos brazos en cruz con los puños cerrados. La Entrada se hace cuando el director deja caer los brazos.',
+    dudas: 'El manual no dice qué brazo va adelante: acá el derecho, como en el dibujo.',
+    camara: { cuadro: [0, -60, 520] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural',
+        D: { mano: [-60, -60, 110], via: [-170, 40, 70], codo: [-0.8, 1, -0.3], dedos: [0.6, -0.7, 0.3], palma: [0.3, 0, -1], forma: 'relajada' },
+        I: { mano: [60, -60, 90], via: [170, 40, 70], codo: [0.8, 1, -0.3], dedos: [-0.6, -0.7, 0.3], palma: [-0.3, 0, -1], forma: 'relajada' } },
+      { t: 0.95, curva: 'asienta',
+        D: { mano: [70, -170, 110], codo: [-0.6, 1, -0.2], dedos: [0.3, -1, 0.1], palma: [-0.6, 0, -0.8], forma: 'puno' },
+        I: { mano: [-70, -170, 88], codo: [0.6, 1, -0.2], dedos: [-0.3, -1, 0.1], palma: [0.6, 0, -0.8], forma: 'puno' } },
+      { t: 2.0, curva: 'lineal' },
+      // la Entrada: los brazos caen y se descruzan
+      { t: 2.35, curva: 'sale', D: con(REPOSO_D, { mano: [-150, 90, 50], forma: 'puno' }), I: con(REPOSO_I, { mano: [150, 90, 50], forma: 'puno' }) },
+      { t: 2.5, curva: 'asienta', D: { mano: [-152, 94, 48] }, I: { mano: [152, 94, 48] } },
+      { t: 3.2, curva: 'lineal' },
+      { t: 3.7, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [0.6, 3.2], final: 1.6
+  };
+
+  /* ---------------------------------------------------------- #56 */
+  SENAS.tema = {
+    n: 56, nom: 'Tema', corto: 'Tema', pag: 117, ref: M3 + 'man-p117.jpg', sinDibujo: true,
+    manual: 'Se apoya el puño cerrado encima de la cabeza, en la coronilla, y con los dedos de la otra mano, o de la misma mano, se marca el número de tema.',
+    dudas: 'El número es de ejemplo: acá tres, como en el dibujo. El manual admite marcarlo con cualquiera de las dos manos; acá con la misma, que sube, como en el dibujo. Qué mano sale del dibujo.',
+    cabeza: true, camara: { cuadro: [40, -280, 520] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', I: { mano: [190, -250, 60], via: [200, 40, 40], codo: [1, 0.3, -0.2], dedos: [-0.3, -1, 0], palma: [-1, 0, 0.2], forma: 'relajada' } },
+      { t: 1.0, curva: 'asienta', I: { mano: [60, -358, 4], codo: [1, -0.4, 0], dedos: [-1, 0.2, 0], palma: ABAJO, forma: 'puno' } },
+      { t: 2.0, curva: 'lineal' },
+      { t: 2.5, curva: 'natural', I: { mano: [100, -410, 30], codo: [1, 0.2, -0.1], dedos: [-0.2, -1, 0.05], palma: ADELANTE, forma: 'tres' } },
+      { t: 2.7, curva: 'asienta', I: { mano: [100, -414, 30] } },
+      { t: 3.6, curva: 'lineal' },
+      { t: 4.2, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [0.6, 3.6], final: 1.6
+  };
+
+  /* ---------------------------------------------------------- #58 y #59 */
+  var CUATRO_ARRIBA = { mano: [-40, -90, 100], codo: [-0.7, 1, -0.3], dedos: ARRIBA, palma: ATRAS, forma: 'cuatro' };
+  SENAS.mostrar = {
+    n: 58, nom: 'Mostrar subdivisión', corto: 'Mostrar', pag: 121, ref: M3 + 'man-p121.jpg', sinDibujo: true,
+    manual: 'Los dedos de una mano se extienden hacia arriba en señal de subdivisión y se agitan.',
+    dudas: 'Cuántos dedos es de ejemplo: acá cuatro, como en el dibujo. El manual no dice cómo se agitan: acá la mano tiembla de lado a lado.',
+    camara: { cuadro: [-20, -110, 440] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', D: con(CUATRO_ARRIBA, { mano: [-110, -40, 100], via: [-180, 40, 60], dedos: [0.2, -1, 0.2], forma: 'relajada' }) },
+      { t: 0.95, curva: 'asienta', D: CUATRO_ARRIBA },
+      { t: 1.1, curva: 'suave', D: { mano: [-30, -92, 100], dedos: [0.12, -1, 0] } },
+      { t: 1.25, curva: 'suave', D: { mano: [-50, -90, 100], dedos: [-0.12, -1, 0] } },
+      { t: 1.4, curva: 'suave', D: { mano: [-40, -90, 100], dedos: ARRIBA } },
+      { t: 2.2, curva: 'lineal' },
+      { t: 2.8, curva: 'natural', pose: 'reposo' }
+    ],
+    bucle: { desde: 0.95, hasta: 1.4, veces: 4 },
+    nucleo: [0.6, 2.2], final: 0.95
+  };
+  SENAS.ocultar = {
+    n: 59, nom: 'Ocultar subdivisión', corto: 'Ocultar', pag: 120, ref: M3 + 'man-p120.jpg', sinDibujo: true,
+    manual: 'Los dedos de una mano quedan extendidos hacia arriba en señal de subdivisión mientras la otra mano los oculta. Conviene que se vea la base de los dedos, en lugar de ocultar completamente la mano de atrás.',
+    dudas: 'Cuántos dedos es de ejemplo: acá cuatro, como en el dibujo. Qué mano hace cada cosa sale del dibujo.',
+    camara: { cuadro: [0, -120, 440] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', D: con(CUATRO_ARRIBA, { mano: [-110, -40, 100], via: [-180, 40, 60], dedos: [0.2, -1, 0.2], forma: 'relajada' }) },
+      { t: 0.95, curva: 'asienta', D: CUATRO_ARRIBA },
+      { t: 1.35, curva: 'natural', I: { mano: [90, -190, 124], via: [180, 40, 80], codo: [1, 0.4, -0.3], dedos: [-1, 0, 0.05], palma: ATRAS, forma: 'plana' } },
+      { t: 1.55, curva: 'asienta', I: { mano: [88, -192, 124] } },
+      { t: 2.7, curva: 'lineal' },
+      { t: 3.3, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [0.95, 2.7], final: 2.2
+  };
+
+  /* ---------------------------------------------------------- #61 */
+  function madera(l, afuera) {
+    var sx = l === 'D' ? -1 : 1, a = afuera ? 0.45 : -0.2;
+    return { mano: [sx * 112, 64, 104], dedos: [sx * a, 1, 0.15], palma: [-sx, sx * a, 0], forma: 'indice' };
+  }
+  SENAS.maderas = {
+    n: 61, nom: 'Maderas', corto: 'Maderas', pag: 123, ref: M3 + 'man-p123.jpg', sinDibujo: true,
+    manual: 'El director hace como si tocara los laterales de un tambor con ambos índices.',
+    dudas: 'El manual no dice cuántos golpes ni si las manos van juntas: acá juntas, tres idas y vueltas, con los índices hacia abajo que se abren y se cierran como las flechas del dibujo.',
+    camara: { cuadro: [0, 10, 520] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', D: con(madera('D', false), { codo: [-0.4, 0.3, -1] }), I: con(madera('I', false), { codo: [0.4, 0.3, -1] }) },
+      { t: 0.9, curva: 'asienta' },
+      { t: 1.15, curva: 'suave', D: madera('D', true), I: madera('I', true) },
+      { t: 1.4, curva: 'suave', D: madera('D', false), I: madera('I', false) },
+      { t: 2.1, curva: 'lineal' },
+      { t: 2.7, curva: 'natural', pose: 'reposo' }
+    ],
+    bucle: { desde: 0.9, hasta: 1.4, veces: 3 },
+    nucleo: [0.6, 2.1], final: 1.15
+  };
+
+  /* ---------------------------------------------------------- #68 */
+  // la muñeca derecha, calculada con tools/punta.js para que la punta del índice toque la muñeca izquierda
+  var RELOJ_D = [30, -55, 145];
+  SENAS.comentarios = {
+    n: 68, nom: 'Comentarios aislados', corto: 'Comentarios', pag: 130, ref: M3 + 'man-p130.jpg', sinDibujo: true,
+    manual: 'El director se señala un reloj de pulsera imaginario.',
+    dudas: 'El manual no dice en qué muñeca: acá la izquierda, señalada con el índice derecho, como en el dibujo.',
+    camara: { cuadro: [30, -40, 480] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', I: { mano: [150, -40, 120], via: [190, 60, 70], codo: [1, 0.6, -0.2], dedos: [0.15, 1, 0.15], palma: [-1, 0.1, 0], forma: 'relajada' } },
+      { t: 0.95, curva: 'asienta', I: { mano: [150, -44, 122] } },
+      { t: 1.25, curva: 'natural', D: { mano: [-60, -30, 120], via: [-170, 40, 80], codo: [-1, 0.4, -0.3], dedos: [1, 0, 0.1], palma: [0, 1, 0], forma: 'relajada' } },
+      { t: 1.55, curva: 'asienta', D: { mano: RELOJ_D, dedos: [1, 0, 0.05], palma: [0, 1, -0.05], forma: 'indice' } },
+      { t: 2.7, curva: 'lineal' },
+      { t: 3.3, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [0.6, 2.7], final: 2.2
+  };
+
+  /* ---------------------------------------------------------- #70 */
+  SENAS.acentos = {
+    n: 70, nom: 'Acentos', corto: 'Acentos', pag: 132, ref: M3 + 'man-p132.jpg', sinDibujo: true,
+    manual: 'Se forma un símbolo ">" con los dedos índice y medio. Proviene del símbolo de acentuación de la escritura musical.',
+    dudas: 'El manual no dice qué mano: acá la izquierda, de dorso, a la altura del pecho, como en el dibujo.',
+    camara: { cuadro: [50, -110, 420] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', I: { mano: [170, -70, 80], via: [190, 40, 50], codo: [1, 0.6, -0.2], dedos: [-0.6, -0.7, 0.2], palma: [-0.3, 0, -1], forma: 'relajada' } },
+      { t: 1.0, curva: 'asienta', I: { mano: [130, -116, 90], codo: [1, 0.7, -0.2], dedos: [-1, 0, 0.08], palma: ATRAS, forma: 'acento' } },
+      { t: 2.3, curva: 'lineal' },
+      { t: 2.9, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [1.0, 2.3], final: 1.8
+  };
+
+  /* ---------------------------------------------------------- #72 */
+  // los puños con las palmas enfrentadas; sep: la distancia de cada puño al centro
+  function yin(sep, y) {
+    return {
+      D: { mano: [-sep, y, 96], codo: [-0.6, 1, -0.3], dedos: ARRIBA, palma: [1, 0, 0.1], forma: 'puno' },
+      I: { mano: [sep, y, 96], codo: [0.6, 1, -0.3], dedos: ARRIBA, palma: [-1, 0, 0.1], forma: 'puno' }
+    };
+  }
+  var YIN = yin(150, -150), YANG = yin(34, -120);
+  SENAS.yinyang = {
+    n: 72, nom: 'Yin-Yang', corto: 'Yin-Yang', pag: 134, ref: M3 + 'man-p134.jpg', sinDibujo: true,
+    manual: 'Los puños cerrados con las palmas enfrentadas. Yin es con los puños separados; Yang, con los puños juntos. Se puede graduar entre las dos posiciones acercando o alejando lentamente los puños.',
+    dudas: 'Se anima Yin, que se cierra despacio hasta Yang y vuelve a abrirse hasta la mitad, para mostrar que se gradúa. Las alturas de los puños salen de los dibujos. La pose final es Yang.',
+    camara: { cuadro: [0, -110, 500] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', D: con(YIN.D, { via: [-190, 40, 60], forma: 'relajada' }), I: con(YIN.I, { via: [190, 40, 60], forma: 'relajada' }) },
+      { t: 0.95, curva: 'asienta', D: YIN.D, I: YIN.I },
+      { t: 1.6, curva: 'lineal' },
+      { t: 3.0, curva: 'suave', D: YANG.D, I: YANG.I },
+      { t: 3.8, curva: 'lineal' },
+      { t: 4.8, curva: 'suave', D: yin(92, -136).D, I: yin(92, -136).I },
+      { t: 5.3, curva: 'lineal' },
+      { t: 5.9, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [0.6, 5.3], final: 3.4
+  };
+
+  /* ---------------------------------------------------------- #84, #85 y #87: las amalgamas */
+  // la mano de la amalgama: la derecha, con los dedos hacia abajo, de dorso
+  function amal(forma, x, y) { return { mano: [x === undefined ? -64 : x, y === undefined ? -98 : y, 80], codo: [-1, -0.15, 0.1], dedos: ABAJO, palma: [-0.3, 0, -0.95], forma: forma }; }
+  SENAS.amalgama = {
+    n: 84, nom: 'Compases de amalgama', corto: 'Amalgama', pag: 154, ref: M3 + 'man-p154.jpg', sinDibujo: true,
+    manual: 'Primero se indica la seña de Compás y la cantidad de pulsos que contiene. Luego se muestra la cantidad de subdivisiones de cada pulso con los dedos apuntando hacia abajo.',
+    dudas: 'Se anima el ejemplo del dibujo: Compás de 2 pulsos, después 4 y 3, que dan 7/16. El manual no dice con qué mano se muestran las subdivisiones: acá la derecha, que deja la C.',
+    camara: { cuadro: [-30, -90, 540] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural',
+        D: { mano: [-160, -40, 100], via: [-190, 40, 60], codo: [-1, 0.6, -0.2], dedos: [1, -0.1, 0.2], palma: [0, 1, 0.2], forma: 'relajada' },
+        I: { mano: [120, -60, 90], via: [180, 40, 60], codo: [0.5, 1, -0.2], dedos: [-0.1, -1, 0.2], palma: [-0.75, 0, -0.65], forma: 'relajada' } },
+      { t: 1.0, curva: 'asienta',
+        // fase 8: los dedos horizontales, paralelos al piso, y la C abierta hacia el centro, como en el dibujo
+        D: { mano: [-118, -110, 100], codo: [-1, 0.8, -0.2], dedos: [0.63, -0.75, -0.17], palma: [0.62, 0.36, 0.7], forma: 'C_compas' },
+        // fase 10: la mano de la cantidad muestra el dorso, como en el dibujo de la p. 76: de palma se leía un 7 (Santi, ronda 5)
+        I: { mano: [112, -110, 90], dedos: [-0.05, -1, 0.05], palma: ATRAS, forma: 'dos' } },
+      { t: 2.0, curva: 'lineal' },
+      { t: 2.6, curva: 'natural', I: REPOSO_I, D: amal('cuatro') },
+      { t: 2.8, curva: 'asienta', D: { mano: [-64, -94, 80] } },
+      { t: 3.5, curva: 'lineal' },
+      { t: 3.75, curva: 'natural', D: { mano: [-64, -110, 80] } },
+      { t: 4.0, curva: 'asienta', D: amal('tres') },
+      { t: 4.8, curva: 'lineal' },
+      { t: 5.4, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [0.6, 4.8], final: 3.2
+  };
+  var AMAL_BASE = { mano: [70, 0, 112], codo: [1, 0.6, -0.3], dedos: [-1, 0, 0.08], palma: ABAJO, forma: 'plana' };
+  SENAS['amalgama-ocasional'] = {
+    n: 85, nom: 'Amalgama ocasional', corto: 'Amalgama ocasional', pag: 156, ref: M3 + 'man-p156.jpg', sinDibujo: true,
+    manual: 'Se muestra la célula de Amalgama que se desea insertar en una mano, encima de la otra mano extendida palma abajo, indicando que es ocasional. Luego se marca el punto donde se insertará la célula con un movimiento de Entrada hecho con la mano de la Amalgama.',
+    dudas: 'El número es de ejemplo: acá tres, como en el dibujo. Qué mano hace cada cosa sale del dibujo. La Entrada es una subida y una bajada chicas, como las flechas 1 y 2.',
+    camara: { cuadro: [0, -60, 460] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', D: con(amal('relajada', -60, -80), { via: [-180, 40, 60], mano: [-110, -50, 90] }), I: con(AMAL_BASE, { via: [190, 60, 70], forma: 'relajada' }) },
+      { t: 0.95, curva: 'asienta', D: con(amal('tres', -40, -86), { codo: [-1, 0.3, -0.2], palma: [-0.2, 0, -1] }), I: AMAL_BASE },
+      { t: 2.0, curva: 'lineal' },
+      { t: 2.3, curva: 'envion', D: { mano: [-40, -120, 76] } },
+      { t: 2.5, curva: 'lanza', D: { mano: [-40, -84, 84] } },
+      { t: 3.2, curva: 'lineal' },
+      { t: 3.8, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [0.6, 3.2], final: 1.6
+  };
+  // el Corte con la derecha y después las células 3 + 3 + 3 + 3 + 4 con la misma mano
+  SENAS['corte-amalgamas'] = {
+    n: 87, nom: 'Corte de amalgamas', corto: 'Corte de amalgamas', pag: 164, ref: M3 + 'man-p164.jpg', sinDibujo: true,
+    manual: 'Se hace la seña de Corte seguida de la combinación deseada de células de Amalgama. Si la combinación es muy compleja, se puede contar con los dedos de la otra mano cuántas veces se repetirá cada célula.',
+    dudas: 'Se anima la combinación del dibujo, que parece 3 + 3 + 3 + 3 + 4: el dibujo es chico y conviene confirmarla. El manual no dice con qué mano se hace el Corte: acá la derecha, como en el dibujo, y la misma mano muestra las células.',
+    camara: { cuadro: [-40, -100, 600] },
+    claves: claves(
+      corte('D').slice(0, 5),
+      [{ t: 1.7, curva: 'lineal' },
+       { t: 2.2, curva: 'natural', D: amal('tres') },
+       { t: 2.4, curva: 'asienta', D: { mano: [-64, -94, 80] } }],
+      // cada célula nueva: la mano sube un poco y vuelve a mostrar los dedos
+      [2.9, 3.4, 3.9].reduce(function (o, t) {
+        return o.concat([{ t: t - 0.2, curva: 'natural', D: { mano: [-64, -114, 80] } }, { t: t, curva: 'asienta', D: { mano: [-64, -94, 80] } }]);
+      }, []),
+      [{ t: 4.25, curva: 'natural', D: { mano: [-64, -114, 80] } },
+       { t: 4.5, curva: 'asienta', D: amal('cuatro') },
+       { t: 5.2, curva: 'lineal' },
+       { t: 5.8, curva: 'natural', pose: 'reposo' }]
+    ),
+    nucleo: [0.6, 5.2], final: 4.9
+  };
+
+  /* ---------------------------------------------------------- #89 y #90 */
+  function loopMano(l, y) {
+    var sx = l === 'D' ? -1 : 1;
+    return { mano: [sx * 90, y, 90], codo: [sx * 0.7, 1, -0.2], dedos: [sx * 0.45, -0.9, 0.05], palma: [-sx * 0.9, -0.45, 0.1], forma: 'loop' };
+  }
+  var LOOP_Y = -150;
+  function subeLoop(l) { return con(loopMano(l, -100), { via: [l === 'D' ? -190 : 190, 40, 60], forma: 'relajada' }); }
+  // un golpe de la mano que marca el ritmo: sube (1) y baja (2)
+  function golpeLoop(l, t, alto) {
+    var a = {}, b = {};
+    a[l] = { mano: loopMano(l, LOOP_Y - (alto || 34)).mano };
+    b[l] = { mano: loopMano(l, LOOP_Y).mano };
+    return [con({ t: t, curva: 'envion' }, a), con({ t: t + 0.16, curva: 'lanza' }, b)];
+  }
+  SENAS['loop-irregular'] = {
+    n: 89, nom: 'Loop irregular', corto: 'Loop irregular', pag: 168, ref: M3 + 'man-p168.jpg', sinDibujo: true,
+    manual: 'Con la mano izquierda se hace la seña de Loop. Con la mano derecha se hace la seña de Loop marcando el ritmo de las repeticiones.',
+    dudas: 'El ritmo de las repeticiones es de ejemplo: acá dos golpes seguidos, una espera y otro golpe. Que cada golpe suba y baje sale de las flechas 1 y 2 del dibujo.',
+    camara: { cuadro: [0, -140, 440] },
+    claves: claves(
+      [{ t: 0, pose: 'reposo' },
+       { t: 0.6, curva: 'natural', D: subeLoop('D'), I: subeLoop('I') },
+       { t: 0.95, curva: 'asienta', D: loopMano('D', LOOP_Y), I: loopMano('I', LOOP_Y) },
+       { t: 1.3, curva: 'lineal' }],
+      golpeLoop('D', 1.5), golpeLoop('D', 1.9), golpeLoop('D', 2.8),
+      [{ t: 3.6, curva: 'lineal' },
+       { t: 4.2, curva: 'natural', pose: 'reposo' }]
+    ),
+    nucleo: [0.6, 3.6], final: 1.3
+  };
+  SENAS['loop-ab'] = {
+    n: 90, nom: 'Loop irregular A+B', corto: 'Loop A+B', pag: 170, ref: M3 + 'man-p170.jpg', sinDibujo: true,
+    manual: 'Como el Loop irregular, pero se marca el ritmo de las repeticiones con la mano derecha para la A y con la izquierda para la B, como dos botones de un sampler.',
+    dudas: 'La combinación es de ejemplo: acá A, A, B, A, B.',
+    camara: { cuadro: [0, -140, 440] },
+    claves: claves(
+      [{ t: 0, pose: 'reposo' },
+       { t: 0.6, curva: 'natural', D: subeLoop('D'), I: subeLoop('I') },
+       { t: 0.95, curva: 'asienta', D: loopMano('D', LOOP_Y), I: loopMano('I', LOOP_Y) },
+       { t: 1.3, curva: 'lineal' }],
+      golpeLoop('D', 1.5), golpeLoop('D', 1.9), golpeLoop('I', 2.3), golpeLoop('D', 2.7), golpeLoop('I', 3.1),
+      [{ t: 3.9, curva: 'lineal' },
+       { t: 4.5, curva: 'natural', pose: 'reposo' }]
+    ),
+    nucleo: [0.6, 3.9], final: 1.3
+  };
+
+  /* ---------------------------------------------------------- #91 a #94 */
+  // el antebrazo izquierdo vertical con los dedos, y la palma derecha apoyada en él a la altura y
+  var DESIG_I = { mano: [96, -200, 104], codo: [0.2, 0.7, 0.7], dedos: ARRIBA, palma: ATRAS };
+  function apoyo(y) { return { mano: [-4, y, 128], codo: [-1, 0.4, -0.1], dedos: [1, 0, 0.02], palma: ATRAS, forma: 'plana' }; }
+  function desigual(forma) {
+    return [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', I: con(DESIG_I, { mano: [140, -120, 90], via: [190, 40, 60], dedos: [-0.1, -1, 0.2], forma: 'relajada' }) },
+      { t: 0.95, curva: 'asienta', I: con(DESIG_I, { forma: forma }) },
+      { t: 1.35, curva: 'natural', D: con(apoyo(-160), { via: [-180, 40, 80] }) },
+      { t: 1.55, curva: 'asienta', D: apoyo(-158) },
+      { t: 2.2, curva: 'lineal' },
+      // la mano se desliza del lado del codo y vuelve: el "feel" se gradúa en tiempo real
+      { t: 3.1, curva: 'suave', D: apoyo(-104) },
+      { t: 4.0, curva: 'suave', D: apoyo(-158) },
+      { t: 4.5, curva: 'lineal' },
+      { t: 5.1, curva: 'natural', pose: 'reposo' }
+    ];
+  }
+  var DESIG_DUDA = 'Qué mano hace cada cosa sale del dibujo. El manual no dice cuánto se desliza la mano ni a qué velocidad: acá del medio del antebrazo hasta cerca del codo, y vuelve.';
+  var DESIG_TXT = function (n, nom) { return 'El antebrazo y la mano se extienden verticalmente, mostrando ' + n + ' dedos en señal de subdivisión ' + nom + ', y la otra mano, cruzada, apoya la palma extendida en cualquier punto entre el codo y la muñeca de la primera. La mano quieta define el tipo de "feel"; deslizándose, lo va graduando en tiempo real.'; };
+  [['desigual-2', 91, 'binaria', 'dos', 172], ['desigual-3', 92, 'ternaria', 'tres', 174], ['desigual-4', 93, 'cuaternaria', 'cuatro', 176], ['desigual-5', 94, 'pentaria', 'cinco', 178]].forEach(function (x) {
+    SENAS[x[0]] = {
+      n: x[1], nom: 'Subdivisión desigual ' + x[2], corto: 'Desigual ' + x[2], pag: x[4], ref: M3 + 'man-p' + x[4] + '.jpg', sinDibujo: true,
+      manual: DESIG_TXT(x[3], x[2]), dudas: DESIG_DUDA,
+      camara: { cuadro: [30, -170, 500] }, claves: desigual(x[3]), nucleo: [0.95, 4.5], final: 2.0
+    };
+  });
+
+  /* ---------------------------------------------------------- #30 y #95: la marca de compás */
+  // la mano derecha marca el compás al costado del cuerpo. Los puntos salen de los dibujos de las pp. 80 y 81:
+  // el 1 siempre baja desde arriba; hacia afuera del cuerpo es hacia la izquierda del que mira.
+  var MARCAS = {
+    2: [[0, 0], [-46, 0]],
+    3: [[0, 0], [-46, 0], [-92, 0]],
+    4: [[0, 0], [110, 0], [-46, 0], [-94, -4]]
+  };
+  function marca(n, t0, c, paso, vueltas) {
+    var P = MARCAS[n], ks = [], t = t0;
+    function en(p, dy) { return [c[0] + p[0], c[1] + p[1] + (dy || 0), c[2]]; }
+    var arriba = en([0, -170]);
+    for (var v = 0; v < vueltas; v++) {
+      P.forEach(function (p, i) {
+        t += paso;
+        var ant = i === 0 ? [0, -170] : P[i - 1];
+        var k = { t: t, curva: i === 0 ? 'sale' : 'natural' };
+        k.D = { mano: en(p), via: i === 0 ? undefined : en([(ant[0] + p[0]) / 2, -36]) };
+        if (!k.D.via) delete k.D.via;
+        ks.push(k);
+      });
+      t += paso * 0.8;
+      ks.push({ t: t, curva: 'natural', D: { mano: arriba, via: en([P[P.length - 1][0] * 0.4, -120]) } });
+    }
+    return ks;
+  }
+  var MARCA_C = [-150, 20, 110];
+  var MARCA_MANO = { codo: [-0.8, 1, -0.4], dedos: [0.5, 0.35, 0.8], palma: [0, 1, -0.3], forma: 'relajada' };
+  function marcaSena(n, pag) {
+    return {
+      n: 30, nom: 'Marca de compás de ' + n + ' tiempos', corto: 'Marca ' + n, pag: pag, ref: M3 + 'man-p0' + pag + '.jpg', sinDibujo: true,
+      manual: 'El compás se indica con una marca tradicional de dirección clásica, de forma que el primer tiempo siempre provenga desde afuera del cuerpo del director.',
+      dudas: 'El trazo sale de los dibujos de las pp. 80 y 81: dónde cae cada tiempo. El manual dibuja once marcas, de 2 a 7 tiempos; acá sólo las de 2, 3 y 4. La mano y la altura salen del dibujo de la p. 80; el tempo es de ejemplo.',
+      camara: { cuadro: [-100, -40, 460] },
+      claves: claves(
+        [{ t: 0, pose: 'reposo' },
+         { t: 0.7, curva: 'natural', D: con(MARCA_MANO, { mano: [MARCA_C[0], MARCA_C[1] - 170, MARCA_C[2]], via: [-190, 30, 80] }) },
+         { t: 0.9, curva: 'lineal' }],
+        marca(n, 0.9, MARCA_C, 0.42, 2),
+        [{ t: 0.9 + 2 * (n + 0.8) * 0.42 + 0.4, curva: 'lineal' },
+         { t: 0.9 + 2 * (n + 0.8) * 0.42 + 1.0, curva: 'natural', pose: 'reposo' }]
+      ),
+      nucleo: [0.7, 0.9 + 2 * (n + 0.8) * 0.42 + 0.4], final: 0.9 + 0.42
+    };
+  }
+  SENAS['marca-2'] = marcaSena(2, 81);
+  SENAS['marca-3'] = marcaSena(3, 81);
+  SENAS['marca-4'] = marcaSena(4, 80);
+  SENAS.modulacion = {
+    n: 95, nom: 'Modulación rítmica', corto: 'Modulación', pag: 180, ref: M3 + 'man-p180.jpg', sinDibujo: true,
+    manual: 'Una mano hace la Marca de compás con el tempo de destino y el índice de la otra mano la señala.',
+    dudas: 'El compás y el tempo de destino son de ejemplo: acá 4 tiempos, como en el dibujo. Qué mano hace cada cosa sale del dibujo.',
+    camara: { cuadro: [-60, -60, 520] },
+    claves: claves(
+      [{ t: 0, pose: 'reposo' },
+       { t: 0.7, curva: 'natural',
+         D: con(MARCA_MANO, { mano: [MARCA_C[0], MARCA_C[1] - 170, MARCA_C[2]], via: [-190, 30, 80] }),
+         I: { mano: [40, -60, 124], via: [180, 40, 70], codo: [1, 0.6, -0.3], dedos: [-1, 0.4, 0.1], palma: [0, 1, 0], forma: 'indice' } },
+       { t: 0.9, curva: 'lineal' }],
+      marca(4, 0.9, MARCA_C, 0.36, 2),
+      [{ t: 0.9 + 2 * 4.8 * 0.36 + 0.4, curva: 'lineal' },
+       { t: 0.9 + 2 * 4.8 * 0.36 + 1.0, curva: 'natural', pose: 'reposo' }]
+    ),
+    nucleo: [0.7, 0.9 + 2 * 4.8 * 0.36 + 0.4], final: 0.9 + 0.36
+  };
+
+  /* ---------------------------------------------------------- #96 */
+  var MT_D = { mano: [-70, -86, 110], codo: [-1, 0.6, -0.3], dedos: [1, 0, 0.1], palma: ATRAS, forma: 'puno' };
+  var MT_I = { mano: [70, -86, 110], codo: [1, 0.6, -0.3], dedos: [-1, 0, 0.1], palma: ATRAS, forma: 'puno' };
+  SENAS.multitempo = {
+    n: 96, nom: 'Multitempo', corto: 'Multitempo', pag: 182, ref: M3 + 'man-p182.jpg', sinDibujo: true,
+    manual: 'Los dos puños quedan enfrentados. Para una polirritmia de 3 contra 2, se señala a la sección que debe tocar 3 y se muestran tres dedos; después se ponen los puños enfrentados; por último se señala a la otra sección y se muestran dos dedos.',
+    dudas: 'Se anima el ejemplo del texto, 3 contra 2, sin el señalar a cada sección, que es la seña Seleccionar. El manual no dice con qué mano se muestra cada número: acá el 3 con la izquierda y el 2 con la derecha, como parecen los dibujos de los costados.',
+    camara: { cuadro: [0, -90, 520] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', I: { mano: [150, -90, 80], via: [190, 40, 50], codo: [1, 0.6, -0.2], dedos: [-0.1, -1, 0.2], palma: [-0.3, 0, -1], forma: 'relajada' } },
+      { t: 0.95, curva: 'asienta', I: { mano: [150, -120, 80], codo: [0.6, 1, -0.2], dedos: ARRIBA, palma: ATRAS, forma: 'tres' } },
+      { t: 1.7, curva: 'lineal' },
+      { t: 2.2, curva: 'natural', I: MT_I, D: con(MT_D, { mano: [-110, -60, 100], via: [-180, 40, 60], forma: 'relajada' }) },
+      { t: 2.45, curva: 'asienta', D: MT_D },
+      { t: 3.3, curva: 'lineal' },
+      { t: 3.8, curva: 'natural', I: REPOSO_I, D: { mano: [-150, -120, 80], codo: [-0.6, 1, -0.2], dedos: ARRIBA, palma: ATRAS, forma: 'dos' } },
+      { t: 4.0, curva: 'asienta', D: { mano: [-150, -124, 80] } },
+      { t: 4.8, curva: 'lineal' },
+      { t: 5.4, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [0.6, 4.8], final: 2.9
+  };
+
+  /* ---------------------------------------------------------- #101 */
+  SENAS['aum-pent'] = {
+    n: 101, nom: 'Aumentación a pentario', corto: 'Aumentación a 5', pag: 192, ref: M3 + 'man-p192.jpg', sinDibujo: true,
+    manual: 'Las señas son similares a las de otras aumentaciones, pero en este caso la mano muestra cinco dedos.',
+    dudas: 'La p. 192 no tiene dibujo. Se anima como las otras aumentaciones (#97 y #99): Mitad de velocidad con la mano de arriba mostrando los cinco dedos.',
+    camara: { cuadro: [-20, -120, 500] }, claves: cruzados('cinco', -64, -128), nucleo: [1.0, 2.5], final: 2.0
+  };
+  SENAS['dism-pent'] = {
+    n: 101, nom: 'Disminución a pentario', corto: 'Disminución a 5', pag: 192, ref: M3 + 'man-p192.jpg', sinDibujo: true,
+    manual: 'Las señas son similares a las de otras disminuciones, pero en este caso la mano muestra cinco dedos.',
+    dudas: 'La p. 192 no tiene dibujo. Se anima como las otras disminuciones (#98 y #100): Doblar velocidad con una mano mostrando los cinco dedos.',
+    camara: { cuadro: [0, -95, 470] }, claves: paralelos('cinco'), nucleo: [1.0, 2.5], final: 2.0
+  };
+
+  /* ========================================================== fase 5, clase c: las que pedían formas nuevas o algo más del motor */
+
+  /* ---------------------------------------------------------- #18 */
+  var LLAVE = { mano: [-70, 40, 150], codo: [-0.8, 1, -0.4], dedos: [0.35, 0, 1], palma: [1, 0, -0.35], forma: 'llave' };
+  SENAS.clave = {
+    n: 18, nom: 'Clave', corto: 'Clave', pag: 65, ref: M3 + 'man-p065.jpg', sinDibujo: true,
+    manual: 'Se mueve la mano como si se girara una llave.',
+    dudas: 'El manual no dice qué mano ni cuántas vueltas: acá la derecha, a la altura de la cintura, como en el dibujo, y dos giros de ida y vuelta, como la flecha. La forma de tomar la llave, con el pulgar contra el costado del índice, la agrega la animación: el dibujo muestra un puño. Se ve un poco de costado para que se lea el giro.',
+    camara: { giro: 30, cuadro: [-20, -20, 440] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', D: con(LLAVE, { mano: [-120, 60, 110], via: [-170, 80, 60], forma: 'relajada' }) },
+      { t: 0.95, curva: 'asienta', D: LLAVE },
+      { t: 1.3, curva: 'lineal' },
+      { t: 1.65, curva: 'suave', D: { palma: [0.3, 1, -0.1] } },
+      { t: 2.0, curva: 'suave', D: { palma: [1, 0, -0.35] } },
+      { t: 2.7, curva: 'lineal' },
+      { t: 3.3, curva: 'natural', pose: 'reposo' }
+    ],
+    bucle: { desde: 1.3, hasta: 2.0, veces: 2 },
+    nucleo: [0.6, 2.7], final: 1.65
+  };
+
+  /* ---------------------------------------------------------- #66 */
+  var CUADERNO = { mano: [90, -10, 116], codo: [1, 0.6, -0.3], dedos: [-1, 0, 0.15], palma: ARRIBA, forma: 'plana' };
+  // la muñeca derecha que escribe, calculada con tools/punta.js para que las puntas del lápiz toquen la palma izquierda
+  var LAPIZ_D = [-12, -68, 113];
+  function escribe(dx, dy) { return { mano: [LAPIZ_D[0] + dx, LAPIZ_D[1] + dy, LAPIZ_D[2]] }; }
+  SENAS.textos = {
+    n: 66, nom: 'Textos', corto: 'Textos', pag: 128, ref: M3 + 'man-p128.jpg', sinDibujo: true,
+    manual: 'El gesto de escribir con un lápiz sobre la otra mano, extendida como un cuaderno.',
+    dudas: 'El manual no dice qué mano escribe: acá la derecha sobre la izquierda, como en el dibujo. El lápiz es imaginario: la mano lo toma con el pulgar, el índice y el mayor. Cuánto se escribe es de ejemplo.',
+    camara: { cuadro: [0, -50, 440] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', I: con(CUADERNO, { via: [190, 60, 70], forma: 'relajada' }),
+        D: { mano: [-80, -90, 110], via: [-180, 40, 70], codo: [-1, 0.6, -0.3], dedos: [0.5, 0.6, 0.3], palma: [0.3, 0.3, -0.9], forma: 'relajada' } },
+      { t: 0.95, curva: 'asienta', I: CUADERNO, D: { mano: [LAPIZ_D[0], LAPIZ_D[1] - 20, LAPIZ_D[2]], dedos: [0.35, 0.85, 0.35], palma: [0.8, -0.2, -0.5], forma: 'lapiz' } },
+      { t: 1.2, curva: 'natural', D: escribe(0, 0) },
+      { t: 1.4, curva: 'suave', D: escribe(10, -4) },
+      { t: 1.6, curva: 'suave', D: escribe(20, 0) },
+      { t: 1.8, curva: 'suave', D: escribe(30, -4) },
+      { t: 2.0, curva: 'suave', D: escribe(40, 0) },
+      { t: 2.3, curva: 'natural', D: escribe(10, -10) },
+      { t: 2.5, curva: 'natural', D: escribe(0, 0) },
+      { t: 3.0, curva: 'lineal' },
+      { t: 3.6, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [0.6, 3.0], final: 1.6
+  };
+
+  /* ---------------------------------------------------------- #49 */
+  SENAS.atras = {
+    n: 49, nom: 'Atrás del pulso', corto: 'Atrás', pag: 108, ref: M3 + 'man-p108.jpg', sinDibujo: true,
+    manual: 'Se coloca una mano en la nuca.',
+    dudas: 'El manual no dice qué mano: acá la derecha, con el codo afuera a la altura del hombro, como en el dibujo. De frente la mano queda casi toda escondida detrás de la cabeza, como en el dibujo.',
+    cabeza: true, camara: { cuadro: [-50, -220, 460] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', D: { mano: [-200, -240, -36], via: [-250, -60, 30], codo: [-0.8, -0.1, -0.6], dedos: [0.5, -0.8, 0], palma: [0.8, 0, 0.5], forma: 'relajada' } },
+      { t: 1.0, curva: 'asienta', D: { mano: [-54, -246, -80], codo: [-0.6, -0.2, -1], dedos: [1, 0.1, 0.1], palma: ADELANTE, forma: 'plana' } },
+      { t: 2.3, curva: 'lineal' },
+      { t: 2.9, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [1.0, 2.3], final: 1.8
+  };
+
+  /* ---------------------------------------------------------- #31 y #80: la Lectura de dedos */
+  // una figura con los dedos: 'x' estirado (nota), '.' doblado (silencio), en el orden índice, mayor, anular, meñique
+  function lectura(figura) {
+    var o = { p: [70, 30, 70, 0, 40, -5, 70] }, abre = { i: 3, m: 0, a: -3, q: -6 };
+    // fase 8: el dedo replegado se dobla menos en el nudillo, así asoma la primera falange sobre la línea de
+    // los nudillos: con el dedo doblado del todo, de dorso, parecía amputado
+    ['i', 'm', 'a', 'q'].forEach(function (k, j) { o[k] = figura[j] === 'x' ? [0, 0, 0, abre[k]] : [58, 100, 55, 0]; });
+    return o;
+  }
+  // de dorso: la derecha muestra el primer tiempo y la izquierda el segundo, así el que mira lee de izquierda a derecha
+  var LECT_D = { mano: [-70, -100, 96], codo: [-0.6, 1, -0.3], dedos: ARRIBA, palma: ATRAS, forma: lectura('x.xx') };
+  var LECT_I = { mano: [70, -100, 96], codo: [0.6, 1, -0.3], dedos: ARRIBA, palma: ATRAS, forma: lectura('.x.x') };
+  SENAS.lectura = {
+    n: 31, nom: 'Lectura de dedos', corto: 'Lectura', pag: 82, ref: M3 + 'man-p082.jpg', sinDibujo: true,
+    manual: 'El dedo extendido es una nota; el replegado, un silencio. Primero se muestra y luego se marca la Entrada sin desarmar la seña. Los dedos se escriben de derecha a izquierda del director, para que los músicos los lean de izquierda a derecha. En subdivisiones binarias se usan sólo los cuatro dedos, sin el pulgar.',
+    dudas: 'Se anima el ejemplo de arriba de la p. 82, con las dos manos: nota, silencio, nota, nota y nota, silencio, nota, silencio. El batido que según el manual precede siempre a la Lectura no se anima: es la Marca de compás. La Entrada es una subida y una bajada chicas de las dos manos.',
+    camara: { cuadro: [0, -120, 420] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', D: con(LECT_D, { mano: [-120, -50, 90], via: [-180, 40, 60], dedos: [0.1, -1, 0.2], forma: 'relajada' }), I: con(LECT_I, { mano: [120, -50, 90], via: [180, 40, 60], dedos: [-0.1, -1, 0.2], forma: 'relajada' }) },
+      { t: 1.0, curva: 'asienta', D: LECT_D, I: LECT_I },
+      { t: 2.0, curva: 'lineal' },
+      { t: 2.3, curva: 'envion', D: { mano: [-70, -130, 92] }, I: { mano: [70, -130, 92] } },
+      { t: 2.5, curva: 'lanza', D: { mano: [-70, -98, 100] }, I: { mano: [70, -98, 100] } },
+      { t: 3.2, curva: 'lineal' },
+      { t: 3.8, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [0.6, 3.2], final: 1.6
+  };
+  // la figura escrita de la p. 148, en la izquierda de dorso: meñique, anular doblado, mayor e índice, vistos de izquierda a derecha
+  var SENAL_I = { mano: [70, -110, 96], codo: [0.6, 1, -0.3], dedos: ARRIBA, palma: ATRAS, forma: lectura('xx.x') };
+  // las muñecas derechas, calculadas con tools/punta.js para que la punta del índice llegue al dedo
+  // fase 8, Agudas: como en el dibujo de abajo de la p. 148, la derecha llega de costado, con el puño de dorso y el
+  // índice vertical hacia abajo (la mano de la Adición), y la figura baja a la altura del pecho. Antes el brazo pasaba
+  // por encima de la cabeza y la muñeca se doblaba hacia abajo.
+  var SENAL_GRAVE_D = [22, -54, 108], SENAL_AGUDA_D = [31, -262, 104];
+  var SENAL_I_AGUDA = con(SENAL_I, { mano: [70, -50, 96] });
+  function senalar(graves) {
+    var D = graves
+      // fase 9: la mano que señala muestra el dorso al que mira (Santi, ronda 4)
+      ? { mano: SENAL_GRAVE_D, codo: [-0.3, 1, -0.2], dedos: [0.5, -0.87, 0.05], palma: [0.2, 0.1, -0.97], forma: 'indice' }
+      : { mano: SENAL_AGUDA_D, codo: [-1, -0.15, 0.1], dedos: ABAJO, palma: [-0.3, 0, -0.95], forma: 'indice' };
+    var FIG = graves ? SENAL_I : SENAL_I_AGUDA;
+    return [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', I: con(FIG, { mano: [120, -10, 90], via: [180, 40, 60], dedos: [-0.1, -1, 0.2], forma: 'relajada' }) },
+      { t: 0.95, curva: 'asienta', I: FIG },
+      { t: 1.35, curva: 'natural', D: con(D, { mano: [D.mano[0] - 90, D.mano[1] + (graves ? 60 : -40), D.mano[2] - 10], via: [-170, 40, 70], forma: 'relajada' }) },
+      { t: 1.7, curva: 'asienta', D: D },
+      { t: 2.8, curva: 'lineal' },
+      { t: 3.4, curva: 'natural', pose: 'reposo' }
+    ];
+  }
+  SENAS['senalar-graves'] = {
+    n: 80, nom: 'Señalar notas graves', corto: 'Graves', pag: 148, ref: M3 + 'man-p148.jpg', sinDibujo: true,
+    manual: 'Con el índice de una mano se señalan desde abajo las notas graves de una figura escrita con Lectura de dedos en la otra mano. Las demás serán agudas.',
+    dudas: 'La figura y el dedo señalado salen del dibujo de arriba de la p. 148: el índice llega desde abajo al tercer dedo. Qué mano hace cada cosa sale del dibujo.',
+    camara: { cuadro: [20, -120, 420] }, claves: senalar(true), nucleo: [0.95, 2.8], final: 2.3
+  };
+  SENAS['senalar-agudas'] = {
+    n: 80, nom: 'Señalar notas agudas', corto: 'Agudas', pag: 148, ref: M3 + 'man-p148.jpg', sinDibujo: true,
+    manual: 'Con el índice de una mano se señalan desde arriba las notas agudas de una figura escrita con Lectura de dedos en la otra mano. Las demás serán graves.',
+    dudas: 'La figura y el dedo señalado salen del dibujo de abajo de la p. 148: el índice baja hasta el primer dedo desde arriba. Qué mano hace cada cosa sale del dibujo.',
+    camara: { cuadro: [20, -150, 440] }, claves: senalar(false), nucleo: [0.95, 2.8], final: 2.3
+  };
+
+  /* ---------------------------------------------------------- #88 */
+  /* fase 9, rehecha mirando la p. 166: la mano de canto, vertical, es el palo de la d; la otra, a su izquierda en
+     la pantalla, sube desde abajo y se curva con los dedos hasta tocar la palma del palo, y deja el hueco de la
+     panza. Antes la panza era una mano horizontal que atravesaba el palo */
+  var D_PALO = { mano: [22, -64, 100], codo: [0.7, 1, -0.3], dedos: ARRIBA, palma: [-1, 0, 0.12], forma: 'plana_canto' };
+  var D_PANZA = { mano: [-60, -70, 100], codo: [-1, 0.6, -0.3], dedos: [0.4, -1, 0], palma: [1, 0.3, 0], forma: 'C' };
+  SENAS.delay = {
+    n: 88, nom: 'Delay', corto: 'Delay', pag: 166, ref: M3 + 'man-p166.jpg', sinDibujo: true,
+    manual: 'Se representa una letra "d" con las dos manos, y luego se indica la duración rítmica de las repeticiones con una seña de Amalgama. Por ejemplo, para repeticiones a una corchea con puntillo, la amalgama de tres semicorcheas.',
+    dudas: 'La amalgama es el ejemplo del texto, tres. En el dibujo la mano de canto es el palo de la d y la otra, curva, la panza: qué mano hace cada cosa sale de ahí, y que la derecha haga después la amalgama lo agrega la animación.',
+    camara: { cuadro: [0, -100, 440] },
+    claves: [
+      { t: 0, pose: 'reposo' },
+      { t: 0.6, curva: 'natural', D: con(D_PANZA, { via: [-190, 40, 60], mano: [-120, -80, 100], forma: 'relajada' }), I: con(D_PALO, { via: [190, 40, 60], mano: [110, -60, 90], forma: 'relajada' }) },
+      { t: 0.95, curva: 'asienta', D: D_PANZA, I: D_PALO },
+      { t: 2.0, curva: 'lineal' },
+      { t: 2.6, curva: 'natural', I: REPOSO_I, D: amal('tres') },
+      { t: 2.8, curva: 'asienta', D: { mano: [-64, -94, 80] } },
+      { t: 3.7, curva: 'lineal' },
+      { t: 4.3, curva: 'natural', pose: 'reposo' }
+    ],
+    nucleo: [0.6, 3.7], final: 1.6
+  };
+
+  /* ========================================================== fase 12: variantes (Santi, ronda 7) */
+
+  /* ---------------------------------------------------------- #28 con 2, 3, 4 y 5 tiempos */
+  // la misma seña Compás, con la mano del número de dorso: sólo cambian los dedos de esa mano
+  var NUM_FORMA = { 2: 'dos', 3: 'tres', 4: 'cuatro', 5: 'cinco_dorso' };
+  var NUM_DEDOS = { 2: 'índice y mayor', 3: 'índice, mayor y anular', 4: 'los cuatro dedos sin el pulgar', 5: 'los cinco dedos' };
+  function variante(base, cambios) {
+    var s = JSON.parse(JSON.stringify(SENAS[base])); delete s._K; delete s.id;
+    for (var k in cambios) s[k] = cambios[k];
+    return s;
+  }
+  var CINCO_SANTI = 'El 5 son los cinco dedos extendidos, de dorso: lo confirmó Santi el 2026-10-01.';
+  [2, 3, 4, 5].forEach(function (n) {
+    var s = variante('compas', {
+      nom: 'Compás de ' + n + ' tiempos', corto: 'Compás ' + n,
+      dudas: (n === 2 ? 'Es la tarjeta Compás, con el número del dibujo. '
+        : n === 5 ? ''
+        : 'El dibujo de la p. 76 muestra sólo el 2 y el manual no dice qué dedos forman cada número: acá ' + NUM_DEDOS[n] + (n === 3 ? ', los de la Lectura de dedos en ternario (p. 83). ' : ', los de la Lectura de dedos en binario (p. 82). '))
+        + 'El manual no dice a qué altura: acá el pecho, como en el dibujo.'
+    });
+    if (n === 5) s.confirmado = CINCO_SANTI;
+    s.claves[2].I.forma = NUM_FORMA[n];
+    SENAS['compas-' + n] = s;
+  });
+
+  /* ---------------------------------------------------------- #29 con 2, 3, 4 y 5 dedos */
+  // la mano del número va al medio del pecho, con el centro de las puntas debajo del centro del arco, como la
+  // Subdivisión de la fase 11. Con más dedos el centro de las puntas se corre hacia el meñique: SUB_DX corre la muñeca
+  // para compensarlo: medido con tools/pos.js, el centro de las puntas de los cuatro dedos queda entre x = 0 y x = 1, con
+  // el centro del arco en x = 0,9
+  var SUB_NOM = { 2: 'binaria', 3: 'ternaria', 4: 'cuaternaria', 5: 'pentaria' };
+  var SUB_DX = { 2: 0, 3: 8, 4: 13, 5: 13 };
+  [2, 3, 4, 5].forEach(function (n) {
+    var s = variante('subdivision', {
+      nom: 'Subdivisión ' + SUB_NOM[n] + ' (' + n + ' dedos)', corto: 'Subdivisión ' + n,
+      dudas: (n === 2 ? 'Es la tarjeta Subdivisión, con el ejemplo del dibujo. '
+        : 'El dibujo de la p. 78 muestra sólo dos dedos, subdivisión binaria. Que ' + n + ' dedos sean la subdivisión ' + SUB_NOM[n] + ' sale de la Subdivisión desigual (pp. 172 a 178). '
+          + (n === 5 ? '' : 'El manual no dice qué dedos: acá ' + NUM_DEDOS[n] + '. '))
+        + 'Qué mano hace cada cosa sale del dibujo.'
+    });
+    if (n === 5) s.confirmado = CINCO_SANTI;
+    var k = s.claves[2].I; k.forma = NUM_FORMA[n]; k.mano[0] += SUB_DX[n];
+    SENAS['subdivision-' + n] = s;
+  });
+
+  /* ---------------------------------------------------------- #31 en ternario (p. 83) */
+  // en ternario se leen tres dedos, índice, mayor y anular. El meñique no se usa y se repliega todo lo posible (p. 83):
+  // más cerrado que un silencio, que asoma la primera falange, para que no se lea como un silencio
+  var MENIQUE_FUERA = [90, 104, 62, -2];
+  // figura: 'x' nota, '.' silencio, en el orden índice, mayor, anular
+  function lecturaTer(figura) { var o = lectura(figura + 'x'); o.q = MENIQUE_FUERA.slice(); return o; }
+  // de dorso, el que mira lee la derecha del director como índice, mayor y anular, y la izquierda como anular, mayor
+  // e índice. `vista` es la figura tal como la lee el que mira, de izquierda a derecha
+  function ter(vista, mano) { return lecturaTer(mano === 'I' ? vista.split('').reverse().join('') : vista); }
+  function lecturaClaves(D, I) {
+    var sube = { t: 0.6, curva: 'natural' }, llega = { t: 1.0, curva: 'asienta' },
+      env = { t: 2.3, curva: 'envion' }, lanza = { t: 2.5, curva: 'lanza' };
+    if (D) {
+      sube.D = con(D, { mano: [D.mano[0] - 50, -50, 90], via: [-180, 40, 60], dedos: [0.1, -1, 0.2], forma: 'relajada' }); llega.D = D;
+      env.D = { mano: [D.mano[0], -130, 92] }; lanza.D = { mano: [D.mano[0], -98, 100] };
+    }
+    if (I) {
+      sube.I = con(I, { mano: [I.mano[0] + 50, -50, 90], via: [180, 40, 60], dedos: [-0.1, -1, 0.2], forma: 'relajada' }); llega.I = I;
+      env.I = { mano: [I.mano[0], -130, 92] }; lanza.I = { mano: [I.mano[0], -98, 100] };
+    }
+    return [{ t: 0, pose: 'reposo' }, sube, llega, { t: 2.0, curva: 'lineal' }, env, lanza, { t: 3.2, curva: 'lineal' }, { t: 3.8, curva: 'natural', pose: 'reposo' }];
+  }
+  var LECT_TER_TXT = 'El dedo extendido es una nota; el replegado, un silencio. En subdivisiones ternarias se usan sólo el índice, el medio y el anular, sin pulgar ni meñique. Los dedos que no se usan se repliegan todo lo posible, para que no se lean como silencios.';
+  var LECT_TER_DUDA = ' El batido que precede a la Lectura no se anima, y la Entrada es la de la Lectura binaria: una subida y una bajada chicas.';
+  var LECT_TER_D = { mano: [-44, -100, 96], codo: [-0.6, 1, -0.3], dedos: ARRIBA, palma: ATRAS };
+  SENAS['lectura-ter-1'] = {
+    n: 31, nom: 'Lectura de dedos en ternario: nota, silencio, nota', corto: 'Lectura ternaria 1', pag: 83, ref: M3 + 'man-p083.jpg', sinDibujo: true,
+    manual: LECT_TER_TXT,
+    dudas: 'La primera figura del ejemplo de una mano de la p. 83. El manual no dice con qué mano: acá la derecha, que en la Lectura de dos manos muestra el primer tiempo. En el manual las dos figuras de una mano van seguidas, con un +; acá cada una tiene su tarjeta.' + LECT_TER_DUDA,
+    camara: { cuadro: [-40, -120, 380] },
+    claves: lecturaClaves(con(LECT_TER_D, { forma: ter('x.x', 'D') }), null),
+    nucleo: [0.6, 3.2], final: 1.6
+  };
+  SENAS['lectura-ter-2'] = {
+    n: 31, nom: 'Lectura de dedos en ternario: silencio, nota, nota', corto: 'Lectura ternaria 2', pag: 83, ref: M3 + 'man-p083.jpg', sinDibujo: true,
+    manual: LECT_TER_TXT,
+    dudas: 'La segunda figura del ejemplo de una mano de la p. 83. El manual no dice con qué mano: acá la derecha, como en la otra figura.' + LECT_TER_DUDA,
+    camara: { cuadro: [-40, -120, 380] },
+    claves: lecturaClaves(con(LECT_TER_D, { forma: ter('.xx', 'D') }), null),
+    nucleo: [0.6, 3.2], final: 1.6
+  };
+  SENAS['lectura-ter-dos'] = {
+    n: 31, nom: 'Lectura de dedos en ternario, dos manos', corto: 'Lectura ternaria', pag: 83, ref: M3 + 'man-p083.jpg', sinDibujo: true,
+    manual: LECT_TER_TXT + ' Con las dos manos se indican dos tiempos.',
+    dudas: 'El ejemplo de dos manos de la p. 83: nota, nota, nota y silencio, nota, nota. La derecha muestra el primer tiempo, como en la Lectura binaria.' + LECT_TER_DUDA,
+    camara: { cuadro: [0, -120, 420] },
+    claves: lecturaClaves(con(LECT_D, { forma: ter('xxx', 'D') }), con(LECT_I, { forma: ter('.xx', 'I') })),
+    nucleo: [0.6, 3.2], final: 1.6
+  };
+
+  // en los cortes alternados la cámara queda quieta: si sigue a cada mano, el cuerpo salta de lado a lado
+  var CUADRO_CORTES = [0, -140, 680];
+  var CUADRO_ESTRES = [0, -130, 660];
+  var COMBOS = {
+    mas2: { nom: 'Adición +2', pag: 194, pasos: [{ sena: 'suma', subida: 0.77 }, { sena: 'cant2', desarma: true, trans: 0.36 }],
+      nota: 'Primero el signo +, después la cantidad con los dedos hacia abajo (manual p. 194). Entre los dos el + se desarma, para que se lean como dos señas.' },
+    mas1: { nom: 'Adición +1', pag: 194, pasos: [{ sena: 'suma', subida: 0.77 }, { sena: 'cant1', desarma: true, trans: 0.36 }],
+      nota: 'El signo + con los dos índices y la cantidad 1 con el índice hacia abajo (manual p. 194). Entre los dos el + se desarma.' },
+    menos1: { nom: 'Sustracción −1', pag: 194, pasos: [{ sena: 'resta', subida: 0.77 }, { sena: 'cant1' }],
+      nota: 'El − con el meñique (versión de Santi) y la cantidad 1 con el índice.' },
+    menos2: { nom: 'Sustracción −2', pag: 194, pasos: [{ sena: 'resta', subida: 0.77 }, { sena: 'cant2' }],
+      nota: 'El − con el meñique (versión de Santi, P-028) y la cantidad 2 con índice y mayor hacia abajo.' },
+    atencion_dism: { nom: 'Atención → Disminución B→T → Entrada', pag: 131, pasos: [{ sena: 'atencion' }, { sena: 'dism-bt' }, { sena: 'entrada', G: { giro: 55, cuadro: [30, -110, 480] } }],
+      nota: 'Atención antes de una secuencia de señas (p. 131), la seña, y Entrada marca cuándo se ejecuta (p. 46). Entrada se ve girada para que se lea el lanzamiento.' },
+    corte_respuesta: { nom: 'Corte y respuesta', pag: 96, pasos: [{ sena: 'seleccionar', G: { giro: 35, cuadro: CUADRO_CORTES } }, { sena: 'corteDoble', G: { cuadro: CUADRO_CORTES } }, { sena: 'continuar', G: { giro: 50, cuadro: [30, -90, 540] } }],
+      nota: 'Pregunta y respuesta con movimiento (p. 96): se señala al músico, se hace el Corte con una mano y enseguida con la otra, y las dos quedan juntas en la cadera, como en el dibujo; al final, Continuar. Señalar es la seña Seleccionar (p. 50). El manual señala también a los que responden antes del segundo corte: acá se omite para que los dos cortes se vean juntos, como pidió Santi.' },
+    pingpong: { nom: 'Corte y respuesta ping-pong', pag: 98, pasos: [{ sena: 'seleccionar', G: { giro: 35, cuadro: CUADRO_CORTES } }, { sena: 'corteD', G: { cuadro: CUADRO_CORTES } }, { sena: 'corteI', G: { cuadro: CUADRO_CORTES } }, { sena: 'corteD', G: { cuadro: CUADRO_CORTES } }, { sena: 'corteI', G: { cuadro: CUADRO_CORTES } }],
+      nota: 'Primero se señala al músico que hará el corte; después las dos manos hacen el Corte alternadas, varias veces (p. 98). Señalar es la seña Seleccionar (p. 50).' },
+    pregon: { nom: 'Pregón y coro', pag: 100, pasos: [{ sena: 'seleccionar', G: { giro: 35, cuadro: CUADRO_CORTES } }, { sena: 'corteD', G: { cuadro: CUADRO_CORTES } }, { sena: 'corteLoop', G: { cuadro: CUADRO_CORTES } }, { sena: 'corteD', G: { cuadro: CUADRO_CORTES } }, { sena: 'corteLoop', G: { cuadro: CUADRO_CORTES } }],
+      nota: 'Cortes alternados con las dos manos; una, en lugar de ir extendida, va con la forma de Loop (p. 100). Que antes se señale al músico sale de la p. 101, que habla del músico señalado.' },
+    // Actividad → Negativo no va: Santi decidió que el Negativo no lleva Actividad antes (P-030)
+    todo_forte: { nom: 'Todo el grupo → Forte → Entrada', pag: 54, pasos: [{ sena: 'todo' }, { sena: 'forte', G: { cuadro: [0, -130, 560] } }, { sena: 'entrada', G: { giro: 55, cuadro: [30, -130, 520] } }],
+      nota: 'Todo el grupo selecciona a todos para las señas que siguen (p. 52). Lo que sigue al Forte se toca forte cuando el director da la Entrada (p. 54).' },
+    corte_seguir: { nom: 'Corte y seguir', pag: 94, pasos: [{ sena: 'seleccionar', G: { giro: 35, cuadro: CUADRO_CORTES } }, { sena: 'corteI', G: { cuadro: CUADRO_CORTES } }, { sena: 'continuar', G: { giro: 50, cuadro: [30, -90, 540] } }],
+      nota: 'Primero, a la vista de todos, se señala al músico que hará el corte; después el Corte con el brazo extendido, en diagonal, y al final Continuar para que el grupo siga (p. 94). El dibujo hace el corte con la izquierda.' },
+    memoria_entrada: { nom: 'Memoria → Entrada', pag: 74, pasos: [{ sena: 'memoria' }, { sena: 'entrada', G: { giro: 55, cuadro: [30, -130, 520] } }],
+      nota: 'Para llamar una memoria, primero se la indica y después se marca la Entrada (p. 74).' },
+    /* Fase 8: la prueba de estrés que pidió Santi, dos combos largos para ver
+       cómo resuelve el motor las transiciones. La cámara queda fija en un
+       cuadro ancho, para que no salte de una seña a otra; el cuerpo gira sólo
+       donde la seña lo pide. */
+    estres_direccion: { nom: 'Prueba de estrés: una dirección larga', pag: 96, pasos: [
+      { sena: 'seleccionar', G: { giro: 35, cuadro: CUADRO_ESTRES } }, { sena: 'corteDoble', G: { giro: 0, cuadro: CUADRO_ESTRES } },
+      { sena: 'mitad', G: { giro: 0, cuadro: CUADRO_ESTRES } }, { sena: 'fondo', G: { giro: 0, cuadro: CUADRO_ESTRES } },
+      { sena: 'seleccionar', G: { giro: 35, cuadro: CUADRO_ESTRES } }, { sena: 'negativo', G: { giro: 0, cuadro: CUADRO_ESTRES } },
+      { sena: 'entrada', G: { giro: 55, cuadro: CUADRO_ESTRES } }],
+      nota: 'Es una interpretación del pedido de Santi, que llegó por voz y confuso: señalar a un músico, Corte y respuesta, Mitad de velocidad, Fondo, señalar a otro músico, Ritmo en negativo y Entrada. No es una frase del manual: sirve para ver cómo se encadenan siete señas seguidas.' },
+    estres_azar: { nom: 'Prueba de estrés: ocho señas al azar', pag: 59, pasos: [
+      { sena: 'fondo', G: { cuadro: CUADRO_ESTRES } }, { sena: 'piano', G: { cuadro: CUADRO_ESTRES } }, { sena: 'salida', G: { cuadro: CUADRO_ESTRES } },
+      { sena: 'loop', G: { cuadro: CUADRO_ESTRES } }, { sena: 'sostenida', G: { cuadro: CUADRO_ESTRES } }, { sena: 'aporte', G: { cuadro: CUADRO_ESTRES } },
+      { sena: 'repique', G: { cuadro: CUADRO_ESTRES } }, { sena: 'negativo', G: { cuadro: CUADRO_ESTRES } }],
+      nota: 'Ocho señas de App y básicas sorteadas una vez (con una semilla fija, para que el orden no cambie): Fondo, Piano, Salida, Loop, Nota sostenida, Aporte libre, Repique y Ritmo en negativo. No tiene sentido musical: sirve para ver transiciones entre señas que nunca van juntas. Cada seña conserva el giro del cuerpo que tiene sola.' }
+  };
+
+  window.SenasAnim.registrar(SENAS);
+  window.SenasAnim.COMBOS = COMBOS;
+})();

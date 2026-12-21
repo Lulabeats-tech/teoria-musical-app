@@ -1,0 +1,115 @@
+/* Formas de mano y poses de base. DATOS, no código.
+ *
+ * Una forma dice cuánto se dobla cada dedo, en grados:
+ *   i índice, m mayor, a anular, q meñique: [nudillo, medio, punta, abre]
+ *     nudillo/medio/punta: 0 = estirado, 90 = doblado en ángulo recto hacia la palma.
+ *     abre: separa el dedo hacia el lado del pulgar (+) o del meñique (−).
+ *   p pulgar: [giro, alza, giro2, alza2, giro3, alza3, uña]
+ *     giro: 0 = sale hacia afuera de la mano, 90 = va paralelo a los dedos.
+ *     alza: cuánto se levanta hacia el lado de la palma (+).
+ *     giro2/alza2 y giro3/alza3 se suman en cada falange siguiente.
+ *     uña: hacia dónde mira la uña del pulgar (0 afuera, 90 como las otras uñas).
+ * Una forma puede heredar de otra con base:'nombre'.
+ */
+(function () {
+  var CERRADO = [86, 96, 52, 0];           // dedo cerrado contra la palma
+  var PULGAR_PUNO = [70, 30, 70, 0, 40, -5, 70];   // pulgar cruzado por delante de los dedos cerrados
+  var FORMAS = {
+    relajada: { i: [10, 16, 8, 4], m: [13, 20, 10, 0], a: [16, 24, 12, -3], q: [19, 28, 14, -7], p: [50, 28, 14, 6, 12, 4, 40] },
+    // el pulgar va pegado al costado del índice: separado, a tamaño de celular parece otro dedo
+    plana: { i: [0, 0, 0, 1], m: [0, 0, 0, 0], a: [0, 0, 0, -1], q: [0, 0, 0, -2], p: [80, 6, 4, 0, 2, 0, 30] },
+    // plana de canto, con el pulgar pegado a lo largo del índice
+    plana_canto: { i: [2, 2, 0, 1], m: [2, 2, 0, 0], a: [2, 2, 0, -1], q: [3, 2, 0, -2], p: [84, 10, 4, 0, 2, 0, 40] },
+    puno: { i: CERRADO, m: CERRADO, a: CERRADO, q: CERRADO, p: PULGAR_PUNO },
+    // números con los dedos: el resto cerrado y el pulgar encima de los cerrados
+    indice: { i: [0, 0, 0, 0], m: CERRADO, a: CERRADO, q: CERRADO, p: PULGAR_PUNO },
+    dos: { i: [0, 0, 0, 3], m: [0, 0, 0, -2], a: CERRADO, q: CERRADO, p: [75, 35, 80, -10, 20, -5, 70] },
+    tres: { i: [0, 0, 0, 3], m: [0, 0, 0, 0], a: [0, 0, 0, -3], q: CERRADO, p: [90, 25, 80, 0, 10, -5, 70] },
+    cuatro: { i: [0, 0, 0, 4], m: [0, 0, 0, 1], a: [0, 0, 0, -2], q: [0, 0, 0, -5], p: PULGAR_PUNO },
+    // el signo menos de Santi: puño con el meñique estirado
+    menique: { i: CERRADO, m: CERRADO, a: CERRADO, q: [0, 0, 0, -2], p: PULGAR_PUNO },
+    // la C: dedos juntos y curvos, el pulgar enfrente
+    C: { i: [8, 48, 38, 2], m: [10, 48, 38, 0], a: [12, 48, 38, -2], q: [14, 48, 38, -4], p: [50, 70, 25, -20, 20, -15, 20] },
+    // Loop (#17, p. 64): una U aplanada entre el pulgar y los otros dedos, que van juntos al índice
+    loop: { i: [65, 20, 10, 1], m: [66, 20, 10, 0], a: [68, 20, 10, -1], q: [70, 22, 10, -2], p: [45, 80, 10, -10, 5, -5, 20] },
+    // fase 11: la U del Loop (#17) con el pulgar que nace de la eminencia: el metacarpiano sale en diagonal desde el talón
+    // de la mano y recién las falanges suben, así el pulgar arma la parte baja y el costado de la U y no sube pegado a la
+    // muñeca como un sexto dedo (Santi, ronda 6). La usa sólo la seña Loop; el Pregón y las demás siguen con `loop`
+    // fase 12: Santi (ronda 7) vio peor el pulgar de la fase 11, que hacía un quiebre en la base. Vuelve el de `loop`
+    // (fase 10, el que él prefería) y sólo cambia la última falange, que se curva hacia los dedos (giro3 5→25): el
+    // pulgar cierra la U como un pulgar que se opone, sin quiebre en la base. Comparación: LEEME.md, fase 12
+    loop_u: { base: 'loop', p: [45, 80, 10, -10, 25, -5, 20] },
+    // pico de pájaro: dedos casi rectos y juntos, el pulgar debajo tocando las puntas
+    pico: { i: [75, 24, 12, -2], m: [75, 24, 12, -2], a: [77, 24, 12, -3], q: [79, 26, 12, -4], p: [80, 55, 20, -10, 10, -5, 20] },
+    // dardo: las puntas de los dedos juntas con la del pulgar, como sosteniendo un dardo
+    dardo: { i: [24, 26, 12, -5], m: [26, 26, 12, -2], a: [28, 26, 12, 1], q: [30, 28, 12, 4], p: [72, 40, 16, 0, 10, 0, 20] },
+    // aleteo de Actividad: mano extendida y floja
+    ala: { i: [4, 6, 2, 3], m: [4, 6, 2, 0], a: [5, 7, 3, -2], q: [6, 8, 4, -4], p: [62, 14, 8, 0, 6, 0, 30] },
+    // Piano/Poco (#8, p. 55): el índice curvo hacia abajo y el pulgar debajo, las puntas cerca, como tomando algo
+    // pequeño entre los dos; los demás cerrados. Desde la fase 7 se ve con la palma hacia abajo, como en el dibujo
+    // fase 9: el índice un poco más curvo y el pulgar un poco más arriba: el hueco entre las puntas es más chico (Santi, ronda 4)
+    pizca: { i: [21, 44, 24, 0], m: CERRADO, a: CERRADO, q: CERRADO, p: [88, 47, 0, -5, 0, 0, 60] },
+    // Aporte libre (#14, p. 48): los dedos se recogen hacia el cuerpo, como llamando
+    recoge: { i: [50, 72, 40, 2], m: [52, 76, 42, 0], a: [54, 78, 44, -2], q: [56, 80, 44, -4], p: [50, 28, 14, 6, 12, 4, 40] },
+    // Mutear (#23, p. 70): Pac-Man con la boca abierta. Cerrada es `pico`
+    boca: { i: [0, 0, 0, 1], m: [0, 0, 0, 0], a: [0, 0, 0, -1], q: [0, 0, 0, -2], p: [86, 52, 0, 0, 0, 0, 60] },
+    // fase 4
+    // Nota corta / Staccato (#9, p. 56): pulgar e índice forman una O; los demás dedos abiertos, para que no se confunda con Piano
+    O: { i: [20, 75, 50, 4], m: [4, 6, 2, -6], a: [5, 7, 3, -14], q: [6, 8, 4, -22], p: [60, 40, 30, -20, 15, -10, 40] },
+    // puño con el pulgar estirado: Pasado (#43, p. 102) y Transposición libre (#104, p. 197)
+    pulgar: { i: CERRADO, m: CERRADO, a: CERRADO, q: CERRADO, p: [12, 4, 4, 0, 2, 0, 90] },
+    // puño con el pulgar y el meñique estirados: Dividir orquestación (#75, p. 140) y las #76 a #79
+    pulgar_menique: { i: CERRADO, m: CERRADO, a: CERRADO, q: [0, 0, 0, -22], p: [12, 4, 4, 0, 2, 0, 90] },
+    // el índice doblado en ángulo recto en el nudillo, los demás cerrados: con el puño al frente, el índice apunta hacia abajo (Paneo, #32, p. 84)
+    indice_abajo: { i: [88, 0, 0, 0], m: CERRADO, a: CERRADO, q: CERRADO, p: PULGAR_PUNO },
+    // fase 5
+    // cinco dedos abiertos, con el pulgar estirado: Aumentación y disminución a pentario (#101) y Subdivisión desigual pentaria (#94)
+    // el símbolo > de Acentos (#70, p. 132): índice y mayor estirados y bien separados
+    acento: { i: [0, 0, 0, 16], m: [0, 0, 0, -16], a: CERRADO, q: CERRADO, p: [75, 35, 80, -10, 20, -5, 70] },
+    // Clave (#18, p. 65): como tomando una llave, la yema del pulgar contra el costado del índice curvo. Ángulos buscados con un script como tools/pinza.js
+    llave: { i: [70, 60, 30, 0], m: CERRADO, a: CERRADO, q: CERRADO, p: [55, 15, 40, 30, 20, 15, 40] },
+    // Textos (#66, p. 128): como tomando un lápiz, el pulgar contra las puntas del índice y el mayor, los otros dos cerrados
+    lapiz: { i: [38, 60, 30, -3], m: [42, 60, 30, -5], a: [72, 84, 44, -3], q: [76, 88, 44, -5], p: [70, 44, 30, -10, 15, -5, 20] },
+    // fase 7: Esperar (#25, p. 72), la mano de "pare": los dedos rectos y apenas abiertos, y el pulgar
+    // separado del índice unos 25°, con la punta a la altura del nudillo del índice, como en el dibujo
+    alto: { i: [0, 2, 0, 4], m: [0, 2, 0, 1], a: [0, 2, 0, -2], q: [0, 3, 0, -6], p: [60, 10, 8, 0, 4, 0, 35] },
+    // fase 10: las dos manos de Ritmo en negativo (#82, p. 150), MODELADAS con el esqueleto contra la silueta del dibujo
+    // aprobado con tools/ajustar-mano.js (el calco de la fase 9 se descartó). La C: los dedos curvos y abiertos en
+    // abanico, y el pulgar abierto, lejos del índice. IoU contra el dibujo: ver LEEME.md, fase 10
+    C_abierta: { i: [-21, 16, 11, 11], m: [-5, 16, 11, 4], a: [-2, 17, 11, -4], q: [1, 18, 11, -11], p: [-6, 20, 19, 9, -10, -11, 52] },
+    // la pinza: los cuatro dedos juntos, doblados en el nudillo, y la punta del pulgar cerrada contra la del índice y la
+    // del mayor. Deja el hueco entre el índice y el pulgar, como en el dibujo. Fase 11: el pulgar un poco más abajo
+    // (giro 63→69, alza 49→54), así su punta toca las de los dedos desde abajo y no se mete debajo de ellas (Santi, ronda 6)
+    pinza: { i: [63, 16, 22, -6], m: [66, 16, 22, -2], a: [56, 17, 22, 2], q: [46, 18, 22, 6], p: [69, 54, 28, -13, 21, -1, 30] },
+    // la misma mano antes de cerrarse: los dedos ya juntos y el pulgar todavía abierto
+    // fase 12: el pulgar abierto hacia el lado de la palma (alza 25→68), debajo de los dedos, y no hacia atrás. Con alza
+    // 25 la punta subía por detrás de los dedos, pasaba 11 unidades por encima de la del índice y bajaba otra vez a la
+    // pinza: desaparecía detrás de la mano y volvía (Santi, ronda 7: "un movimiento medio extraño"). Ahora la punta
+    // sube de 58 a 12 unidades debajo de la del índice sin volver atrás, y no se esconde. La pinza no cambió
+    pico_abierto: { i: [63, 16, 22, -6], m: [66, 16, 22, -2], a: [56, 17, 22, 2], q: [46, 18, 22, 6], p: [62, 68, 22, -10, 14, -1, 30] },
+    // fase 8: la mano abierta y recta de la Dinámica (#6, p. 53): los dedos estirados y apenas separados, y el pulgar
+    // un poco afuera. Como `alto`, con los dedos un poco más abiertos
+    abierta: { i: [2, 4, 2, 6], m: [2, 4, 2, 1], a: [2, 5, 2, -4], q: [3, 6, 3, -9], p: [55, 12, 8, 0, 4, 0, 35] },
+    // fase 8: la C de Compás (#28, p. 76): los dedos juntos y rectos, doblados sólo en el nudillo, y el pulgar recto debajo,
+    // paralelo a los dedos. Con la mano de canto, la C se abre hacia un costado. Ángulos buscados con un script
+    C_compas: { i: [50, 12, 6, 2], m: [52, 12, 6, 0], a: [54, 12, 6, -2], q: [56, 14, 6, -4], p: [50, 50, 5, -10, 0, -5, 40] },
+    // fase 8: el arco de Subdivisión (#29, p. 78): la mano apenas curva, como un paréntesis, con los dedos juntos y el
+    // pulgar pegado. Es menos cerrada que la C de Loop o de Compás
+    // fase 9: un poco más curvo (Santi, ronda 4)
+    arco: { i: [18, 24, 14, 1], m: [18, 24, 14, 0], a: [19, 25, 14, -1], q: [20, 26, 14, -2], p: [82, 10, 4, 0, 2, 0, 30] },
+    cinco: { i: [0, 0, 0, 7], m: [0, 0, 0, 2], a: [0, 0, 0, -4], q: [0, 0, 0, -10], p: [14, 6, 4, 0, 2, 0, 90] },
+    // fase 12: el 5 de Compás y Subdivisión, de dorso: los cinco dedos, con el pulgar en diagonal hacia arriba y afuera.
+    // Con el pulgar de `cinco`, horizontal, salía de la remera como un palito atravesado sobre el antebrazo
+    cinco_dorso: { base: 'cinco', p: [45, 15, 8, 0, 4, 0, 80] }
+  };
+
+  var POSES = {
+    // de pie, brazos colgando al costado, palmas hacia los muslos
+    reposo: {
+      D: { mano: [-156, 94, 10], codo: [-0.2, 0.1, -1], dedos: [-0.08, 1, 0.08], palma: [1, 0.05, 0.15], forma: 'relajada' },
+      I: { mano: [156, 94, 10], codo: [0.2, 0.1, -1], dedos: [0.08, 1, 0.08], palma: [-1, 0.05, 0.15], forma: 'relajada' }
+    }
+  };
+
+  window.SenasAnim.registrar(null, FORMAS, POSES);
+})();

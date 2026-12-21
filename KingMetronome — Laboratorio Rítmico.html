@@ -1,0 +1,2750 @@
+<!DOCTYPE html>
+<!-- saved from url=(0030)https://kingmetronome.com/app/ -->
+<html lang="es"><script src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/content/location/location.js" id="eppiocemhmnlbhjplcgkofciiegomcon"></script><script src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/libs/extend-native-history-api.js"></script><script src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/libs/requests.js"></script><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><script type="text/javascript" nonce="" src="./KingMetronome — Laboratorio Rítmico_files/7hlLN5M0CN5dfwpC-FGV0okrvLXX3SWeP-2td2ICTqXq9YM5bVCPw5XO9rCVMdfguwpXdPfkr_An70BOwbhvYQX9r2ANWBwXl6xaREkdhpxlPCleOs9UA1hMe2LE1qboVhUZrKmqg0iX9AdtMejgxCgdgI8C4de-dxR3h6s"></script><script bis_use="true" type="text/javascript" charset="utf-8" nonce="" data-dynamic-id="52712c2c-d2b1-4a29-a524-266900c8a8dc" src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/executors/200.js"></script><script bis_use="true" type="text/javascript" charset="utf-8" nonce="" data-dynamic-id="52712c2c-d2b1-4a29-a524-266900c8a8dc" src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/executors/101.js"></script>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#080808">
+    <!-- Cordova (solo funciona cuando la app corre en iOS) -->
+    <script src="./KingMetronome — Laboratorio Rítmico_files/cordova.js.descarga"></script>
+    <script async="" src="./KingMetronome — Laboratorio Rítmico_files/js"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-C7RV3QHDVV');
+    </script>
+    <title>KingMetronome — Laboratorio Rítmico</title>
+    <link href="./KingMetronome — Laboratorio Rítmico_files/css2" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #131416; --surface: #1c1d1f; --surface2: #232427;
+            --border: rgba(255,255,255,0.06); --border-strong: rgba(255,255,255,0.12);
+            --accent: #a6d83f; --accent-dim: rgba(166,216,63,0.10); --accent-glow: rgba(166,216,63,0.28);
+            --text: #ededed; --text-dim: rgba(237,237,237,0.62); --text-muted: rgba(237,237,237,0.34);
+            --radius-sm: 6px; --radius: 8px; --radius-lg: 14px;
+        }
+        /* ── Modo claro (papel crema) ── */
+        body.light {
+            --bg: #e6dfd3; --surface: #f2ece1; --surface2: #ebe4d7;
+            --border: rgba(43,38,32,0.12); --border-strong: rgba(43,38,32,0.22);
+            --accent: #5c7a10; --accent-dim: rgba(92,122,16,0.12); --accent-glow: rgba(92,122,16,0.28);
+            --text: #2b2620; --text-dim: rgba(43,38,32,0.62); --text-muted: rgba(43,38,32,0.4);
+        }
+        body.light .lang-btn.active { color: #fff; }
+        /* ── Cards de módulos en claro: blancas, con acento de color visible ── */
+        body.light .card {
+            background: #fbf8f1;
+            border-color: var(--border);
+            box-shadow: 0 1px 3px rgba(43,38,32,0.06), 0 4px 12px rgba(43,38,32,0.04);
+        }
+        body.light .card::before { opacity: 0.9; width: 4px; }
+        body.light .card-icon { background: color-mix(in srgb, var(--c) 20%, #fbf8f1); }
+        body.light .card-name, body.light .card-title { color: #1a1712; }
+        body.light .card-desc { color: rgba(26,23,18,0.7); }
+        body.light .card.locked { background: #f0ebe0; }
+        body.light .card.locked .card-icon { background: rgba(43,38,32,0.06); }
+        body.light .modal-btn, body.light .unlock-btn { color: #fff; }
+        body.light .lang-btn.active { background: var(--accent); color: #fff; }
+        * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+        html, body { font-family: 'Barlow', sans-serif; background: var(--bg); color: var(--text); min-height: 100dvh; }
+        .page { max-width: 520px; margin: 0 auto; padding: 0 0 40px; }
+
+        .header { padding: max(20px, env(safe-area-inset-top)) 20px 16px; display: flex; flex-direction: column; align-items: center; gap: 10px; position: relative; }
+        .lang-row { width: 100%; display: flex; justify-content: flex-end; padding-top: 4px; }
+        .lang-selector { display: flex; gap: 2px; background: var(--surface); padding: 3px; border-radius: var(--radius-sm); border: 1px solid var(--border); }
+        .lang-btn { background: transparent; border: none; color: var(--text-dim); padding: 5px 10px; border-radius: 6px; cursor: pointer; font-size: 0.68rem; font-weight: 700; font-family: 'Barlow', sans-serif; transition: all 0.15s; letter-spacing: 0.05em; }
+        .lang-btn.active { background: var(--accent); color: #131416; }
+        .logo-area { display: flex; flex-direction: column; align-items: center; gap: 8px; margin-top: 8px; }
+        .logo-ring-wrap { position: relative; width: 56px; height: 56px; }
+        .logo-ring { position: absolute; inset: 0; border-radius: 13px; border: 1px solid var(--border-strong); }
+        .logo-ring::before { display: none; }
+        @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+        .logo-inner { position: absolute; inset: 0; border-radius: 13px; background: var(--surface); display: flex; align-items: center; justify-content: center; }
+        .logo-inner svg { width: 26px; height: 26px; fill: var(--accent); }
+        .wordmark { font-family: 'Barlow Condensed', sans-serif; font-weight: 900; font-size: 1.5rem; letter-spacing: 0.04em; text-transform: uppercase; }
+        .wordmark span { color: var(--accent); }
+        .tagline { font-size: 0.62rem; color: var(--text-muted); letter-spacing: 0.22em; text-transform: uppercase; font-weight: 600; }
+
+        /* Llamador de la prueba gratis, arriba de los módulos. */
+        .trial-cta {
+            display: block; margin: 0 16px 14px; padding: 13px 16px;
+            text-align: center; text-decoration: none;
+            border-radius: var(--radius-lg);
+            background: var(--accent); color: #10140a;
+            box-shadow: 0 4px 18px var(--accent-glow);
+        }
+        .trial-cta[hidden] { display: none; }
+        .trial-cta-main { display: block; font-weight: 700; font-size: 1.02rem; }
+        .trial-cta-sub {
+            display: block; margin-top: 2px;
+            font-family: var(--mono, monospace); font-size: 0.6rem;
+            letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.72;
+        }
+        /* Insignia discreta: confirma el estado sin robarle lugar a los módulos. */
+        .premium-chip {
+            display: inline-block; margin-top: 8px;
+            padding: 3px 10px; border-radius: 999px;
+            font-family: var(--mono, ui-monospace, monospace);
+            font-size: 0.62rem; letter-spacing: 0.12em; text-transform: uppercase;
+            color: #10b981;
+            background: rgba(16,185,129,0.12);
+            border: 1px solid rgba(16,185,129,0.35);
+        }
+        .premium-chip[hidden] { display: none; }
+        .premium-banner { margin: 0 16px 4px; border-radius: var(--radius); padding: 14px 16px; display: none; position: relative; }
+        .premium-banner.visible { display: block; }
+        .premium-banner.locked { background: rgba(166,216,63,0.07); border: 1px solid rgba(166,216,63,0.25); }
+        .premium-banner.unlocked { background: linear-gradient(135deg, rgba(16,185,129,0.15), rgba(52,211,153,0.1)); border: 1px solid rgba(16,185,129,0.3); display: block; }
+        .banner-title { font-size: 0.9rem; font-weight: 700; margin-bottom: 4px; }
+        .banner-desc { font-size: 0.72rem; color: var(--text-dim); margin-bottom: 10px; line-height: 1.4; }
+        .banner-price { font-family: 'Barlow Condensed', sans-serif; font-size: 2rem; font-weight: 900; color: var(--accent); line-height: 1; }
+        .banner-price-sub { font-size: 0.65rem; color: var(--text-muted); margin-bottom: 12px; }
+        .banner-close { position: absolute; top: 10px; right: 10px; background: rgba(255,255,255,0.08); border: none; color: var(--text-dim); width: 26px; height: 26px; border-radius: 50%; cursor: pointer; font-size: 1rem; display: flex; align-items: center; justify-content: center; }
+        /* 🚨 PayPal temporalmente deshabilitado (sandbox = bug de premium gratis).
+           Para reactivar: borrar esta regla. */
+        #paypal-button-container { display: none !important; }
+        .paypal-loading { display: none !important; }
+        .payment-divider { display: none !important; }
+
+        #paypal-button-container { max-width: 280px; margin: 0 auto; min-height: 44px; }
+
+        /* ── Rueda de módulos ────────────────────────────────────────
+           Da la forma del producto (el anillo del metrónomo) sin sacarle
+           lugar a las tarjetas, que siguen abajo y siguen legibles. */
+        .ring-nav {
+            position: relative; width: 100%; max-width: 300px;
+            margin: 4px auto 10px; aspect-ratio: 1;
+            /* La caja de la rueda NO recibe toques: solo los puntos. Si no, al
+               estar por encima del panel se comia el toque del centro y el
+               boton de entrar no respondia. */
+            pointer-events: none;
+        }
+        .ring-dot { pointer-events: auto; }
+        .ring-nav svg { width: 100%; height: 100%; display: block; overflow: visible; }
+        .ring-center {
+            position: absolute; inset: 0; display: flex; flex-direction: column;
+            align-items: center; justify-content: center; pointer-events: none;
+        }
+        .ring-count { font-size: 1.7rem; font-weight: 700; color: var(--text); line-height: 1; }
+        .ring-label {
+            font-family: var(--mono, ui-monospace, monospace); font-size: 0.52rem;
+            letter-spacing: 0.22em; color: var(--text-muted); margin-top: 3px;
+        }
+        .ring-dot { cursor: pointer; transition: r 0.15s ease, opacity 0.15s ease; }
+        .ring-dot:hover { opacity: 1 !important; }
+        .ring-dot.locked { opacity: 0.42; }
+        .ring-tip {
+            position: absolute; left: 50%; bottom: -2px; transform: translateX(-50%);
+            font-size: 0.68rem; color: var(--text-dim); white-space: nowrap;
+            opacity: 0; transition: opacity 0.15s ease; pointer-events: none;
+        }
+        .ring-tip.visible { opacity: 1; }
+        /* En pantallas muy chicas la rueda se achica para no comerse el scroll */
+        @media (max-width: 360px) {
+            .ring-nav { max-width: 240px; }
+            /* La rueda se achica y el interior tambien: el texto la sigue */
+            .panel-nombre { max-width: 148px; font-size: clamp(0.95rem, 4.4vw, 1.15rem); }
+            .panel-desc { max-width: 148px; font-size: 0.7rem; }
+            .panel-icono { width: 24px; height: 24px; margin-bottom: 6px; }
+        }
+        /* ── Modo rueda ──────────────────────────────────────────────
+           Arranca mostrando solo el circulo; al tocar un punto aparece esa
+           sola tarjeta. El nombre sale en el centro para que el punto no sea
+           un enigma, y queda "Ver todos" para el que prefiere la lista. */
+        body.modo-rueda .section-label,
+        body.modo-rueda .card { display: none; }
+        /* En modo rueda la tarjeta chica no se muestra: la reemplaza el panel
+           a pantalla completa. La clase .elegida se conserva porque es la que
+           lleva la cuenta de cual esta abierto. */
+        body.modo-rueda .card.elegida { display: none; }
+        @keyframes tarjetaZoom {
+            from { opacity: 0; transform: scale(0.88) translateY(-6px); }
+            to   { opacity: 1; transform: scale(1) translateY(0); }
+        }
+        /* Quien prefiera menos movimiento no lo sufre */
+        @media (prefers-reduced-motion: reduce) {
+            body.modo-rueda .card.elegida { animation: none; }
+            .ring-dot { transition: none; }
+        }
+        body.modo-rueda .section-label.visible { display: block; }
+
+        .ring-nav { transition: max-width 0.3s ease; }
+        body.modo-rueda .ring-nav { max-width: 340px; }
+
+        .ring-name {
+            font-size: 0.82rem; font-weight: 600; color: var(--text);
+            text-align: center; line-height: 1.2; max-width: 130px;
+            min-height: 2.2em; display: flex; align-items: center; justify-content: center;
+        }
+        .ring-name.vacio { color: var(--text-muted); font-weight: 400; font-size: 0.72rem; }
+
+        .ring-dot { transition: r 0.18s ease, fill 0.18s ease, opacity 0.18s ease; }
+        .ring-dot.elegido { filter: drop-shadow(0 0 10px currentColor); }
+        /* Con uno elegido, los demas bajan para que resalte */
+        body.modo-rueda svg:has(.ring-dot.elegido) .ring-dot:not(.elegido) { opacity: 0.3; }
+
+        .ring-toggle {
+            display: block; margin: 2px auto 14px; padding: 7px 16px;
+            background: transparent; border: 1px solid rgba(255,255,255,0.14);
+            border-radius: 999px; color: var(--text-dim);
+            font-family: var(--mono, ui-monospace, monospace);
+            font-size: 0.6rem; letter-spacing: 0.12em; text-transform: uppercase;
+            cursor: pointer;
+        }
+        .ring-toggle:hover { color: var(--text); border-color: rgba(255,255,255,0.28); }
+        /* ── Panel del módulo, a pantalla completa ───────────────────
+           Aparece detrás de la rueda al pasar por un punto. Va con
+           pointer-events:none para que el mouse siga llegando a los puntos:
+           si tapara el paso, no se podría recorrer el círculo. */
+        .modulo-panel {
+            position: fixed; inset: 0; z-index: 5;
+            display: flex; flex-direction: column;
+            align-items: center; justify-content: center;
+            /* Zonas seguras del iPhone: sin esto, con un nombre largo en
+               pantalla chica el texto puede quedar bajo el notch o la barra. */
+            padding: calc(24px + env(safe-area-inset-top)) 24px
+                     calc(24px + env(safe-area-inset-bottom));
+            text-align: center;
+            pointer-events: none; opacity: 0;
+            background: radial-gradient(circle at 50% 45%, var(--panel-tinte, transparent) 0%, transparent 62%);
+        }
+        .modulo-panel.visible { opacity: 1; animation: panelZoom 0.28s cubic-bezier(0.16, 1, 0.3, 1); }
+        @keyframes panelZoom {
+            from { opacity: 0; transform: scale(0.94); }
+            to   { opacity: 1; transform: scale(1); }
+        }
+        /* El contenido se mantiene DENTRO del círculo, que pasa a enmarcarlo.
+           Si se desborda, el texto cruza los puntos y se vuelve ilegible. */
+        .panel-nucleo {
+            pointer-events: auto; cursor: pointer;
+            display: flex; flex-direction: column; align-items: center;
+            /* Area de toque generosa, del tamaño del interior del circulo */
+            width: 210px; height: 210px; justify-content: center;
+            border-radius: 50%;
+        }
+        .panel-nucleo:active { transform: scale(0.97); }
+        .panel-icono { width: 30px; height: 30px; margin-bottom: 8px; opacity: 0.9; }
+        .panel-icono svg { width: 100%; height: 100%; fill: none; stroke: currentColor; stroke-width: 1.6; }
+        .panel-nombre {
+            font-size: clamp(1.05rem, 4.6vw, 1.45rem); font-weight: 700;
+            line-height: 1.15; color: var(--text);
+            max-width: 190px; text-wrap: balance;
+        }
+        .panel-desc {
+            margin-top: 7px; font-size: 0.76rem; line-height: 1.4;
+            color: var(--text-dim); max-width: 190px;
+        }
+        .panel-pie {
+            margin-top: 12px; font-family: var(--mono, ui-monospace, monospace);
+            font-size: 0.55rem; letter-spacing: 0.14em; text-transform: uppercase;
+            color: var(--text-muted);
+        }
+        /* Con el panel abierto, el centro de la rueda se apaga: si no, el
+           "15 MÓDULOS" y el nombre chico se superponen con el del panel. */
+        body.panel-abierto .ring-center { opacity: 0; }
+        .ring-center { transition: opacity 0.18s ease; }
+        /* La rueda va por encima del panel para poder seguir recorriéndola */
+        .ring-nav { position: relative; z-index: 10; }
+        body.modo-rueda .ring-toggle { position: relative; z-index: 10; }
+
+        @media (prefers-reduced-motion: reduce) {
+            .modulo-panel.visible { animation: none; }
+        }
+        .section-label { font-size: 0.58rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--text-muted); padding: 18px 14px 8px; }
+
+        .modules { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; padding: 0 12px; }
+
+        /* ─── Add-ons & Masterclass: cards horizontales full-width ─── */
+        .modules-addons { display: grid; grid-template-columns: 1fr; gap: 10px; padding: 0 12px; }
+        .modules-addons .card-featured { aspect-ratio: unset; flex-direction: row; gap: 14px; padding: 14px 16px; text-align: left; justify-content: flex-start; align-items: center; min-height: unset; height: auto; }
+        .modules-addons .card-featured .card-icon { width: 48px; height: 48px; border-radius: 12px; flex-shrink: 0; }
+        .modules-addons .card-featured .card-icon svg { width: 24px; height: 24px; }
+        .modules-addons .card-featured .card-body { text-align: left; flex: 1; min-width: 0; }
+        .modules-addons .card-featured .card-name { font-size: 0.95rem; font-weight: 800; display: block; line-height: 1.1; margin-top: 2px; white-space: normal; }
+        .modules-addons .card-featured .card-desc { display: block; font-size: 0.7rem; color: var(--text-muted); margin-top: 4px; line-height: 1.3; font-weight: 500; }
+        .modules-addons .card-featured .addon-badge { font-size: 0.55rem; font-weight: 800; letter-spacing: 0.12em; padding: 2px 7px; border-radius: 4px; background: var(--c); color: #000; display: inline-block; font-family: 'Barlow', sans-serif; }
+        .modules-addons .card-featured .card-price { font-family: 'Barlow Condensed', sans-serif; font-size: 1.5rem; font-weight: 900; color: var(--c); line-height: 1; flex-shrink: 0; margin-left: auto; align-self: center; }
+        .modules-addons .card-featured .card-price small { font-size: 0.6rem; color: var(--text-muted); font-weight: 400; margin-left: 2px; }
+        .modules-addons .card-featured .card-arrow { display: none; }
+
+        /* ─── MICRORITMO: card masterclass premium ─── */
+        .modules-addons .card-masterclass { aspect-ratio: unset; flex-direction: row; gap: 14px; padding: 16px 18px; text-align: left; justify-content: flex-start; align-items: center; }
+        .modules-addons .card-masterclass .card-icon { width: 52px; height: 52px; border-radius: 13px; flex-shrink: 0; }
+        .modules-addons .card-masterclass .card-icon svg { width: 26px; height: 26px; }
+        .modules-addons .card-masterclass .card-body { text-align: left; flex: 1; min-width: 0; }
+        .modules-addons .card-masterclass .card-name { font-size: 1.1rem; font-weight: 900; font-family: 'Barlow Condensed', sans-serif; letter-spacing: 0.02em; text-transform: uppercase; line-height: 1; display: block; margin-top: 4px; }
+        .modules-addons .card-masterclass .card-subtitle { font-size: 0.62rem; color: var(--text-muted); margin-top: 2px; font-style: italic; letter-spacing: 0.05em; }
+        .modules-addons .card-masterclass .card-desc { display: block; font-size: 0.72rem; color: var(--text-dim); margin-top: 6px; line-height: 1.35; font-weight: 500; }
+        .modules-addons .card-masterclass .addon-badge { background: linear-gradient(135deg, #a855f7, #d946ef); color: #fff; }
+        .modules-addons .card-masterclass .card-price { display: inline-block; margin-left: auto; flex-shrink: 0; font-size: 1.6rem; color: #a855f7; font-family: 'Barlow Condensed', sans-serif; font-weight: 900; line-height: 1; align-self: center; }
+        .modules-addons .card-masterclass .card-price small { font-size: 0.65rem; color: var(--text-muted); font-weight: 400; margin-left: 2px; }
+        .modules-addons .card-masterclass .card-arrow { display: none; }
+        .card { display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-start; gap: 0; background: linear-gradient(160deg, #202124, #191a1c); border-radius: var(--radius); padding: 13px 12px 14px; text-decoration: none; color: var(--text); border: 1px solid var(--border); position: relative; overflow: hidden; transition: border-color 0.16s, transform 0.16s cubic-bezier(0.4,0,0.2,1), box-shadow 0.16s; min-height: 0; text-align: left; }
+        .card::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--c); opacity: 0.55; transition: opacity 0.15s, width 0.15s; }
+        .card:active { transform: scale(0.985); border-color: var(--c); }
+        .card:active::before { opacity: 1; width: 4px; }
+        .card-icon { width: 32px; height: 32px; border-radius: 8px; background: color-mix(in srgb, var(--c) 14%, transparent); border: none; display: flex; align-items: center; justify-content: center; flex-shrink: 0; transition: background 0.15s; margin: 0 0 10px; }
+        .card-icon svg { width: 18px; height: 18px; stroke: var(--c); stroke-width: 2; fill: none; transition: none; }
+        .card-body { flex: 0 0 auto; width: 100%; min-width: 0; text-align: left; display: flex; flex-direction: column; justify-content: flex-start; }
+        .card-name { font-size: 0.84rem; font-weight: 600; line-height: 1.25; margin-bottom: 3px; color: var(--text); }
+        .card-desc { display: block; font-size: 0.66rem; font-weight: 400; line-height: 1.35; color: var(--text-dim); }
+        .card-arrow { display: none; }
+        .card-tag { display: inline-block; font-size: 0.56rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--c); background: color-mix(in srgb, var(--c) 14%, transparent); padding: 2px 7px; border-radius: 5px; margin-left: 6px; vertical-align: middle; }
+        .card-tag.card-nuevo { margin: 0 0 4px; width: fit-content; align-self: flex-start; }
+        .card.locked { opacity: 0.42; }
+        .card.locked .card-icon svg { stroke: var(--text-dim); }
+        .card.locked .card-icon { background: rgba(255,255,255,0.04); }
+        .card-wide { flex-direction: row; align-items: center; gap: 14px; grid-column: 1 / -1; }
+        .card-wide .card-icon { margin: 0; width: 40px; height: 40px; }
+        .card-wide .card-icon svg { width: 22px; height: 22px; }
+        .card-wide .card-body { flex: 1 1 auto; }
+
+        @media (hover: hover) and (pointer: fine) {
+            .card { cursor: pointer; }
+            .card:hover { transform: translateY(-3px); border-color: var(--c); box-shadow: 0 8px 22px rgba(0,0,0,0.4); }
+            .card:hover::before { opacity: 1; width: 4px; }
+            .card:hover .card-icon { background: color-mix(in srgb, var(--c) 22%, transparent); }
+            .card:hover .card-name { color: var(--c); }
+            .card.locked:hover { transform: translateY(-3px); border-color: var(--border-strong); box-shadow: 0 8px 22px rgba(0,0,0,0.35); }
+            .card.locked:hover .card-name { color: var(--text); }
+        }
+
+        .sec-base .card { --c: #a6d83f; }
+        .sec-feel .card { --c: #e0985a; }
+        .sec-adv  .card { --c: #d4715a; }
+        .sec-add  .card { --c: #e0c25a; }
+        .sec-add .c-microritmo { --c: #c9a0e8; }
+        #lblCore { color: #a6d83f; opacity: 0.85; }
+        #lblFeel { color: #e0985a; opacity: 0.85; }
+        #lblAdvanced { color: #d4715a; opacity: 0.85; }
+        #lblAddon { color: #e0c25a; opacity: 0.85; }
+
+        .footer { margin: 24px 16px 0; padding: 16px; background: var(--surface); border-radius: var(--radius); border: 1px solid var(--border); text-align: center; }
+        .footer-links { display: flex; gap: 20px; justify-content: center; margin-bottom: 8px; }
+        .footer-links a { font-size: 0.68rem; color: var(--text-muted); text-decoration: none; transition: color 0.15s; }
+        .footer-links a:hover { color: var(--accent); }
+        .footer-copy { font-size: 0.62rem; color: var(--text-muted); }
+
+        .modal-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.85); display: flex; align-items: flex-end; justify-content: center; z-index: 200; padding: 16px; opacity: 0; pointer-events: none; transition: opacity 0.25s; }
+        .modal-overlay.active { opacity: 1; pointer-events: all; }
+        .modal { background: var(--surface); border-radius: var(--radius-lg); padding: 24px 20px; width: 100%; max-width: 420px; border: 1px solid var(--border-strong); }
+        .modal h2 { font-size: 1.1rem; font-weight: 700; margin-bottom: 8px; }
+        .modal p { font-size: 0.78rem; color: var(--text-dim); margin-bottom: 14px; line-height: 1.5; }
+        .modal-input { width: 100%; padding: 12px 14px; background: var(--surface2); border: 1px solid var(--border-strong); border-radius: var(--radius-sm); color: var(--text); font-size: 0.9rem; font-family: 'Barlow', sans-serif; margin-bottom: 10px; }
+        .modal-input:focus { outline: none; border-color: var(--accent); }
+        .modal-btn { width: 100%; padding: 13px; background: var(--accent); border: none; border-radius: var(--radius-sm); color: #131416; font-size: 0.85rem; font-weight: 700; cursor: pointer; font-family: 'Barlow', sans-serif; letter-spacing: 0.05em; margin-bottom: 8px; }
+        .modal-btn:active { opacity: 0.85; }
+        .close-btn { width: 100%; padding: 10px; background: transparent; border: 1px solid var(--border); border-radius: var(--radius-sm); color: var(--text-dim); font-size: 0.78rem; cursor: pointer; font-family: 'Barlow', sans-serif; }
+        .modal-status { font-size: 0.75rem; margin-bottom: 8px; min-height: 18px; }
+        .modal-status.error { color: #ef4444; } .modal-status.success { color: #10b981; }
+        .payment-divider { text-align: center; font-size: 0.7rem; color: var(--text-muted); margin: 12px 0; }
+        #mp-button { width: 100%; padding: 12px; background: #009EE3; border: none; border-radius: var(--radius-sm); color: #fff; font-size: 0.85rem; font-weight: 600; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px; margin-bottom: 10px; }
+        #mp-button img { height: 18px; filter: brightness(10); }
+        #paypal-button-container { min-height: 44px; margin-bottom: 10px; }
+        .paypal-loading, .paypal-error { color: var(--text-muted); font-size: 0.75rem; text-align: center; padding: 10px; }
+        .unlock-btn { display: block; width: 100%; padding: 12px; background: var(--accent); border: none; border-radius: var(--radius-sm); color: #131416; font-size: 0.85rem; font-weight: 700; cursor: pointer; font-family: 'Barlow', sans-serif; margin-top: 10px; }
+        .restore-btn { display: block; width: 100%; padding: 8px; background: transparent; border: none; color: var(--text-muted); font-size: 0.72rem; cursor: pointer; font-family: 'Barlow', sans-serif; margin-top: 4px; }
+    </style>
+</head>
+<body __processed_1ab2806e-fbb6-4ed8-86fa-1f3e6a230df3__="true" data-modo-aplicado="1" bis_register="W3sibWFzdGVyIjp0cnVlLCJleHRlbnNpb25JZCI6ImVwcGlvY2VtaG1ubGJoanBsY2drb2ZjaWllZ29tY29uIiwiYWRibG9ja2VyU3RhdHVzIjp7IkRJU1BMQVkiOiJlbmFibGVkIiwiRkFDRUJPT0siOiJlbmFibGVkIiwiVFdJVFRFUiI6ImVuYWJsZWQiLCJSRURESVQiOiJlbmFibGVkIiwiUElOVEVSRVNUIjoiZW5hYmxlZCIsIklOU1RBR1JBTSI6ImVuYWJsZWQiLCJUSUtUT0siOiJlbmFibGVkIiwiTElOS0VESU4iOiJlbmFibGVkIiwiQ09ORklHIjoiZGlzYWJsZWQifSwidmVyc2lvbiI6IjIuMy4wIiwic2NvcmUiOjIwMzAwMH1d">
+<div class="page" bis_skin_checked="1">
+
+    <div class="header" bis_skin_checked="1">
+        <div class="lang-row" bis_skin_checked="1">
+            <div class="lang-selector" bis_skin_checked="1">
+                <button class="lang-btn active" data-lang="es">ES</button>
+                <button class="lang-btn" data-lang="en">EN</button>
+                <button class="lang-btn" data-lang="fr">FR</button>
+            </div>
+            <button class="lang-btn" id="themeToggle" title="Modo claro/oscuro" style="margin-left:6px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm);">◐</button>
+        </div>
+        <div class="logo-area" bis_skin_checked="1">
+            <div class="logo-ring-wrap" bis_skin_checked="1">
+                <div class="logo-ring" bis_skin_checked="1"></div>
+                <div class="logo-inner" bis_skin_checked="1">
+                    <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+                </div>
+            </div>
+            <div class="wordmark" bis_skin_checked="1">King<span>Metro</span>nome</div>
+            <div class="tagline" id="tagline" bis_skin_checked="1">Laboratorio Rítmico</div>
+            <div class="premium-chip" id="premiumChip" title="Tenés acceso a todos los módulos Premium." bis_skin_checked="1">Premium</div>
+        </div>
+    </div>
+
+    <!-- Prueba gratis: sólo en la web y sólo para quien no compró.
+         NO se muestra dentro de la app nativa: Apple no permite dirigir a
+         registrarse o comprar fuera de su sistema, y es motivo de rechazo. -->
+    <a class="trial-cta" id="trialCta" href="https://kingmetronome.com/prueba.html?lang=es" hidden="">
+        <span class="trial-cta-main">Probá gratis 7 días</span>
+        <span class="trial-cta-sub">Todos los módulos en la web · Sin tarjeta</span>
+    </a>
+
+    <div class="premium-banner unlocked" id="premiumBanner" style="display:none" bis_skin_checked="1"><div class="banner-title" style="color:#10b981" bis_skin_checked="1">✅ Premium Activo</div><div class="banner-desc" bis_skin_checked="1">Tenés acceso a todos los módulos Premium.</div></div>
+
+    <!-- Modal estilo App Store: aparece al tocar un módulo bloqueado (Premium) -->
+    <div class="modal-overlay" id="premiumLockedModal" bis_skin_checked="1">
+        <div class="modal" bis_skin_checked="1">
+            <h2>🔓 <span id="mlLockedTitle">Desbloqueá Premium</span></h2>
+            <p id="mlLockedDesc" style="margin-bottom:12px">Accedé a todos los módulos con un único pago.</p>
+            <div style="font-family:'Barlow Condensed',sans-serif;font-size:2.8rem;font-weight:900;color:var(--accent);line-height:1;margin-bottom:4px" bis_skin_checked="1">$9,99 <span style="font-size:1rem;font-weight:400;color:var(--text-muted)">USD</span></div>
+            <p style="font-size:0.65rem;color:var(--text-muted);margin-bottom:16px" id="mlLockedPriceSub">Pago único · Sin suscripción</p>
+            <button class="modal-btn" onclick="hidePremiumLockedModal(); showEmailModal()" id="mlLockedBuy">🔓 Desbloquear Premium</button>
+            <button class="restore-btn" onclick="hidePremiumLockedModal(); showRestoreModal()" id="mlLockedRestore" style="margin-top:6px">Ya compré</button>
+            <button class="restore-btn" onclick="hidePremiumLockedModal(); showRedeemModal()" id="mlLockedRedeem" style="color:var(--accent, #ff6b00);margin-top:2px">🎁 Canjear código</button>
+            <button class="close-btn" style="margin-top:6px" onclick="hidePremiumLockedModal()" id="mlLockedCancel">Cancelar</button>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="emailModal" bis_skin_checked="1">
+        <div class="modal" bis_skin_checked="1">
+            <h2>📧 <span id="mlEmailTitle">Tu email</span></h2>
+            <p id="mlEmailDesc">Ingresá tu email para activar Premium.</p>
+            <input type="email" class="modal-input" id="paymentEmail" placeholder="tu@email.com">
+            <button class="modal-btn" id="continueToPayment">Continuar al pago</button>
+            <p class="modal-status" id="emailStatus"></p>
+            <button class="close-btn" onclick="hideEmailModal()" id="mlCancel1">Cancelar</button>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="paymentModal" bis_skin_checked="1">
+        <div class="modal" bis_skin_checked="1">
+            <h2 id="mlModalTitle">🔓 Desbloquear Premium</h2>
+            <p id="mlModalDesc">Pago único de $9,99 USD - Acceso permanente</p>
+            <p style="color:var(--accent);font-size:0.85rem;margin-bottom:12px;">Email: <span id="displayEmail"></span></p>
+            <div id="paymentAmount" style="font-family:'Barlow Condensed',sans-serif;font-size:2.5rem;font-weight:900;color:var(--accent);margin-bottom:16px;" bis_skin_checked="1">$9,99 <span style="font-size:1rem;font-weight:400;color:var(--text-muted)">USD</span></div>
+            <button id="stripe-button" onclick="pagarConStripe()" style="width:100%;padding:14px;border-radius:12px;border:none;background:linear-gradient(135deg,#635bff,#8b5cf6);color:#fff;font-weight:700;font-size:1rem;cursor:pointer;margin-bottom:10px;display:flex;align-items:center;justify-content:center;gap:8px;">
+                💳 <span id="mlPayStripe">Pagar con tarjeta (internacional)</span>
+            </button>
+            <div class="payment-divider" bis_skin_checked="1">🇦🇷 Argentina</div>
+            <button id="mp-button" onclick="pagarConMercadoPago()">
+                <img src="./KingMetronome — Laboratorio Rítmico_files/logo__large.png" alt="MP">
+                <span id="mlPayMP">Pagar con MercadoPago</span>
+            </button>
+            <button class="close-btn" onclick="hidePaymentModal()" id="mlCancel2">Cancelar</button>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="restoreModal" bis_skin_checked="1">
+        <div class="modal" bis_skin_checked="1">
+            <h2>🔄 <span id="mlRestoreTitle">Restaurar compra</span></h2>
+            <p id="mlRestoreDesc">Ingresá el email con el que compraste Premium</p>
+            <input type="email" class="modal-input" id="restoreEmail" placeholder="tu@email.com">
+            <button class="modal-btn" id="restoreBtn">Verificar</button>
+            <p class="modal-status" id="restoreStatus"></p>
+            <button class="close-btn" onclick="hideRestoreModal()" id="mlCancel3">Cancelar</button>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="redeemModal" bis_skin_checked="1">
+        <div class="modal" bis_skin_checked="1">
+            <h2>🎁 <span id="mlRedeemTitle">Canjear código</span></h2>
+            <p id="mlRedeemDesc">Ingresá tu email y el código que recibiste para activar el acceso.</p>
+            <input type="email" class="modal-input" id="redeemEmail" placeholder="tu@email.com" style="margin-bottom:10px">
+            <input type="text" class="modal-input" id="redeemCode" placeholder="Tu código" style="text-transform:uppercase;letter-spacing:0.05em;font-family:'DM Mono',monospace">
+            <button class="modal-btn" id="redeemBtn" onclick="doRedeem()">Canjear</button>
+            <p class="modal-status" id="redeemStatus"></p>
+            <button class="restore-btn" onclick="recoverAccessByEmail()" style="margin-top:8px;color:var(--accent, #ff6b00)">¿Ya canjeaste antes? Recuperá tu acceso con el email</button>
+            <button class="close-btn" onclick="hideRedeemModal()" id="mlCancel4">Cancelar</button>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="deviceLimitModal" bis_skin_checked="1">
+        <div class="modal" bis_skin_checked="1">
+            <h2>📱 <span id="mlDlTitle">Límite de dispositivos</span></h2>
+            <p id="mlDlDesc" style="margin-bottom:12px;line-height:1.5">Tu cuenta ya tiene 2 dispositivos registrados. Si cambiaste de celular o PC, podés resetear tus dispositivos para entrar desde este nuevo.</p>
+            <p style="font-size:0.75rem;color:var(--text-muted);margin-bottom:16px;line-height:1.4" id="mlDlWarning">⚠ Solo podés resetear <strong>una vez cada 30 días</strong>. Al hacerlo, deberás volver a iniciar sesión en todos tus otros dispositivos.</p>
+            <p style="color:var(--accent);font-size:0.85rem;margin-bottom:12px">Email: <span id="dlEmail"></span></p>
+            <button class="modal-btn" id="dlResetBtn" onclick="doResetDevices()" style="background:#ef4444">Resetear mis dispositivos</button>
+            <p class="modal-status" id="dlStatus"></p>
+            <button class="close-btn" onclick="hideDeviceLimitModal()" id="mlDlCancel">Cancelar</button>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="elasticModal" bis_skin_checked="1">
+        <div class="modal" bis_skin_checked="1">
+            <h2>⚡ Elastic Phrase</h2>
+            <p id="mlElasticDesc">Módulo add-on · Pago único</p>
+            <div style="font-family:'Barlow Condensed',sans-serif;font-size:2.8rem;font-weight:900;color:#ff6b00;line-height:1;margin-bottom:4px" bis_skin_checked="1">$3,99 <span style="font-size:1rem;font-weight:400;color:var(--text-muted)">USD</span></div>
+            <p style="font-size:0.65rem;color:var(--text-muted);margin-bottom:16px" id="mlElasticSub">Frases elásticas con subdivisiones y pesos</p>
+            <button class="modal-btn" style="background:#ff6b00;margin-bottom:6px" onclick="buyElastic()" id="mlElasticBtn">Comprar Elastic Phrase $3,99</button>
+            <button class="restore-btn" onclick="restoreElastic()" id="mlElasticRestore">Ya compré</button>
+            <button class="close-btn" style="margin-top:6px" onclick="hideElasticModal()" id="mlElasticCancel">Cancelar</button>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="polymeterModal" bis_skin_checked="1">
+        <div class="modal" bis_skin_checked="1">
+            <h2>◎ <span id="mlPolyTitle">Polimetría</span></h2>
+            <p id="mlPolyDesc">Módulo add-on · Pago único</p>
+            <div style="font-family:'Barlow Condensed',sans-serif;font-size:2.8rem;font-weight:900;color:#8b5cf6;line-height:1;margin-bottom:4px" bis_skin_checked="1">$1,99 <span style="font-size:1rem;font-weight:400;color:var(--text-muted)">USD</span></div>
+            <p style="font-size:0.65rem;color:var(--text-muted);margin-bottom:16px" id="mlPolySub">Dos compases simultáneos al mismo pulso</p>
+            <button class="modal-btn" style="background:#8b5cf6;margin-bottom:6px" onclick="buyPolymeter()" id="mlPolyBtn">Comprar Polimetría $1,99</button>
+            <button class="restore-btn" onclick="restorePolymeter()" id="mlPolyRestore">Ya compré</button>
+            <button class="close-btn" style="margin-top:6px" onclick="hidePolymeterModal()" id="mlPolyCancel">Cancelar</button>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="microritmoModal" bis_skin_checked="1">
+        <div class="modal" bis_skin_checked="1">
+            <h2>🎯 <span id="mlMicroTitle">Microritmo</span></h2>
+            <p style="font-size:0.7rem;color:var(--text-muted);margin-top:-4px;margin-bottom:8px;font-style:italic" id="mlMicroSubtitle">Masterclass</p>
+            <p id="mlMicroDesc">Módulo masterclass · Pago único</p>
+            <div style="font-family:'Barlow Condensed',sans-serif;font-size:2.8rem;font-weight:900;color:#a855f7;line-height:1;margin-bottom:4px" bis_skin_checked="1"><span id="microritmoPriceDisplay">$9,99</span> <span style="font-size:1rem;font-weight:400;color:var(--text-muted)">USD</span></div>
+            <p style="font-size:0.7rem;color:var(--text-dim);margin-bottom:8px;line-height:1.35" id="mlMicroSub">El ritmo entre los ritmos: slider de phrasing infinito entre el pulso recto y el groove cargado.</p>
+            <p style="font-size:0.6rem;color:var(--text-muted);margin-bottom:16px;font-style:italic" id="mlMicroCredit">Basado en la General Theory of Rhythm de Malcolm Braff.</p>
+            <button class="modal-btn" style="background:linear-gradient(135deg,#a855f7,#d946ef);margin-bottom:6px" onclick="buyMicroritmo()" id="mlMicroBtn">Comprar Microritmo $9,99</button>
+            <button class="restore-btn" onclick="restoreMicroritmo()" id="mlMicroRestore">Ya compré</button>
+            <button class="close-btn" style="margin-top:6px" onclick="hideMicroritmoModal()" id="mlMicroCancel">Cancelar</button>
+        </div>
+    </div>
+
+    <!-- Rueda de módulos: se arma sola leyendo las tarjetas que ya están más
+         abajo, así un módulo nuevo aparece sin tocar nada acá. -->
+    <!-- Panel a pantalla completa: lo llena la rueda al pasar por un punto -->
+    <div class="modulo-panel" id="moduloPanel" aria-live="polite" bis_skin_checked="1">
+        <!-- El nucleo SI recibe toques: es el boton de "entrar". El resto del
+             panel los deja pasar para no bloquear el camino a los puntos. -->
+        <div class="panel-nucleo" id="panelNucleo" role="button" tabindex="0" bis_skin_checked="1">
+            <div class="panel-icono" id="panelIcono" bis_skin_checked="1"></div>
+            <div class="panel-nombre" id="panelNombre" bis_skin_checked="1"></div>
+            <div class="panel-desc" id="panelDesc" bis_skin_checked="1"></div>
+            <div class="panel-pie" id="panelPie" bis_skin_checked="1"></div>
+        </div>
+    </div>
+
+    <div class="ring-nav" id="ringNav" bis_skin_checked="1">
+        <svg viewBox="0 0 300 300" id="ringSvg" aria-hidden="true"><circle cx="150" cy="150" r="118" fill="none" stroke="currentColor" stroke-opacity="0.12" stroke-width="1"></circle><circle cx="150" cy="32" r="6.5" fill="#a6d83f" stroke="#a6d83f" stroke-width="1.5" class="ring-dot" data-r-base="6.5" data-fill-base="#a6d83f" data-color="#a6d83f" tabindex="0" role="link"><title>Metrónomo</title></circle><circle cx="195.1566450190806" cy="40.98221516366816" r="6.5" fill="#a6d83f" stroke="#a6d83f" stroke-width="1.5" class="ring-dot" data-r-base="6.5" data-fill-base="#a6d83f" data-color="#a6d83f" tabindex="0" role="link"><title>Lectura Rítmica</title></circle><circle cx="233.4386001800126" cy="66.5613998199874" r="6.5" fill="#a6d83f" stroke="#a6d83f" stroke-width="1.5" class="ring-dot" data-r-base="6.5" data-fill-base="#a6d83f" data-color="#a6d83f" tabindex="0" role="link"><title>Creator</title></circle><circle cx="259.0177848363318" cy="104.8433549809194" r="6.5" fill="#a6d83f" stroke="#a6d83f" stroke-width="1.5" class="ring-dot" data-r-base="6.5" data-fill-base="#a6d83f" data-color="#a6d83f" tabindex="0" role="link"><title>Armá tu Groove</title></circle><circle cx="268" cy="150" r="6.5" fill="#a6d83f" stroke="#a6d83f" stroke-width="1.5" class="ring-dot" data-r-base="6.5" data-fill-base="#a6d83f" data-color="#a6d83f" tabindex="0" role="link"><title>Armá tus Claves</title></circle><circle cx="259.0177848363318" cy="195.1566450190806" r="6.5" fill="#a6d83f" stroke="#a6d83f" stroke-width="1.5" class="ring-dot" data-r-base="6.5" data-fill-base="#a6d83f" data-color="#a6d83f" tabindex="0" role="link"><title>Ritmo Negativo</title></circle><circle cx="233.4386001800126" cy="233.4386001800126" r="6.5" fill="#a6d83f" stroke="#a6d83f" stroke-width="1.5" class="ring-dot" data-r-base="6.5" data-fill-base="#a6d83f" data-color="#a6d83f" tabindex="0" role="link"><title>Tap Trainer</title></circle><circle cx="195.1566450190806" cy="259.0177848363318" r="6.5" fill="#e0985a" stroke="#e0985a" stroke-width="1.5" class="ring-dot" data-r-base="6.5" data-fill-base="#e0985a" data-color="#e0985a" tabindex="0" role="link"><title>Aumentación y Disminución</title></circle><circle cx="150" cy="268" r="6.5" fill="#e0985a" stroke="#e0985a" stroke-width="1.5" class="ring-dot" data-r-base="6.5" data-fill-base="#e0985a" data-color="#e0985a" tabindex="0" role="link"><title>Adaptación Binaria a Ternaria</title></circle><circle cx="104.84335498091941" cy="259.0177848363318" r="6.5" fill="#d4715a" stroke="#d4715a" stroke-width="1.5" class="ring-dot" data-r-base="6.5" data-fill-base="#d4715a" data-color="#d4715a" tabindex="0" role="link"><title>Amalgamas</title></circle><circle cx="66.5613998199874" cy="233.4386001800126" r="6.5" fill="#d4715a" stroke="#d4715a" stroke-width="1.5" class="ring-dot" data-r-base="6.5" data-fill-base="#d4715a" data-color="#d4715a" tabindex="0" role="link"><title>Desplazamientos</title></circle><circle cx="40.98221516366819" cy="195.15664501908066" r="6.5" fill="#d4715a" stroke="#d4715a" stroke-width="1.5" class="ring-dot" data-r-base="6.5" data-fill-base="#d4715a" data-color="#d4715a" tabindex="0" role="link"><title>Poliritmias</title></circle><circle cx="32" cy="150.00000000000003" r="6.5" fill="#d4715a" stroke="#d4715a" stroke-width="1.5" class="ring-dot" data-r-base="6.5" data-fill-base="#d4715a" data-color="#d4715a" tabindex="0" role="link"><title>Modulación Métrica</title></circle><circle cx="40.98221516366817" cy="104.84335498091937" r="6.5" fill="#e0c25a" stroke="#e0c25a" stroke-width="1.5" class="ring-dot" data-r-base="6.5" data-fill-base="#e0c25a" data-color="#e0c25a" tabindex="0" role="link"><title>Elastic Phrase</title></circle><circle cx="66.56139981998737" cy="66.5613998199874" r="6.5" fill="#e0c25a" stroke="#e0c25a" stroke-width="1.5" class="ring-dot" data-r-base="6.5" data-fill-base="#e0c25a" data-color="#e0c25a" tabindex="0" role="link"><title>Polimetría</title></circle><circle cx="104.84335498091934" cy="40.98221516366819" r="6.5" fill="#c9a0e8" stroke="#c9a0e8" stroke-width="1.5" class="ring-dot" data-r-base="6.5" data-fill-base="#c9a0e8" data-color="#c9a0e8" tabindex="0" role="link"><title>Microritmo</title></circle></svg>
+        <div class="ring-center" bis_skin_checked="1">
+            <div class="ring-count" id="ringCount" bis_skin_checked="1">16</div>
+            <div class="ring-label" id="ringLabel" bis_skin_checked="1">MÓDULOS</div>
+            <div class="ring-name vacio" id="ringName" bis_skin_checked="1"></div>
+        </div>
+        <div class="ring-tip" id="ringTip" bis_skin_checked="1">Ritmo Negativo</div>
+    </div>
+
+    <button class="ring-toggle" id="ringToggle">Ver la rueda</button>
+
+    <div class="section-label" id="lblCore" bis_skin_checked="1">Base</div>
+    <div class="modules sec-base" bis_skin_checked="1">
+        <a href="https://kingmetronome.com/app/metro.html" class="card c-metro" data-m="metro">
+            <div class="card-icon" bis_skin_checked="1"><svg viewBox="0 0 24 24"><path d="M12 3l5 15H7L12 3z"></path><path d="M5 21h14"></path><path d="M12 17V9"></path></svg></div>
+            <div class="card-body" bis_skin_checked="1"><div class="card-name" id="n-metro" bis_skin_checked="1">Metrónomo</div><div class="card-desc" id="d-metro" bis_skin_checked="1">Compases, subdivisiones y agrupaciones</div></div>
+            <span class="card-arrow">›</span>
+        </a>
+        <a href="https://kingmetronome.com/app/rhythm-reader.html" class="card c-lectura" data-m="rhythmreader">
+            <div class="card-icon" bis_skin_checked="1"><svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle></svg></div>
+            <div class="card-body" bis_skin_checked="1"><div class="card-name" id="n-lectura" bis_skin_checked="1">Lectura Rítmica</div><div class="card-desc" id="d-lectura" bis_skin_checked="1">Tresillos, quintillos, seisillos, fusas y más</div></div>
+            <span class="card-arrow">›</span>
+        </a>
+        <a href="https://kingmetronome.com/app/creator.html" class="card c-creator" data-m="creator">
+            <div class="card-icon" bis_skin_checked="1"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h10"></path><path d="M18 15v6M15 18h6"></path></svg></div>
+            <div class="card-body" bis_skin_checked="1"><div class="card-name" id="n-creator" bis_skin_checked="1">Creator</div><div class="card-desc" id="d-creator" bis_skin_checked="1">Creá ritmos con notación profesional y exportá imagen y audio</div></div>
+            <span class="card-arrow">›</span>
+        </a>
+        <!-- Armá tu Groove: SIN candado a proposito. Es la puerta de entrada
+             gratis; los limites (1 compas, 4/4, 3 voces) los pone el modulo.
+             No esta en PREMIUM_MODULES y va solo en la web, no en la app. -->
+        <a href="https://kingmetronome.com/app/drums.html" class="card c-drums" data-m="drums">
+            <div class="card-icon" bis_skin_checked="1"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="10" rx="8" ry="3"></ellipse><path d="M4 10v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"></path><path d="M8 3.5l3 5M16 3.5l-3 5"></path></svg></div>
+            <div class="card-body" bis_skin_checked="1"><div class="card-name" id="n-drums" bis_skin_checked="1">Armá tu Groove</div><span class="card-tag card-nuevo" id="t-drums">Nuevo</span><div class="card-desc" id="d-drums" bis_skin_checked="1">Armá grooves de batería y velos escritos en partitura</div></div>
+            <span class="card-arrow">›</span>
+        </a>
+        <a href="https://kingmetronome.com/app/clave.html" class="card c-claves" data-m="clave">
+            <div class="card-icon" bis_skin_checked="1"><svg viewBox="0 0 24 24"><path d="M4 12h2M10 12h2M16 12h2M20 12h1"></path><circle cx="7" cy="12" r="1.6"></circle><circle cx="13" cy="12" r="1.6"></circle><circle cx="19" cy="12" r="1.6"></circle></svg></div>
+            <div class="card-body" bis_skin_checked="1"><div class="card-name" id="n-claves" bis_skin_checked="1">Armá tus Claves</div><div class="card-desc" id="d-claves" bis_skin_checked="1">Presets para escuchar y creá los tuyos</div></div>
+            <span class="card-arrow">›</span>
+        </a>
+        <a href="https://kingmetronome.com/app/negativo.html" class="card c-negativo" data-m="negativo">
+            <div class="card-icon" bis_skin_checked="1"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="M8 12h8"></path></svg></div>
+            <div class="card-body" bis_skin_checked="1"><div class="card-name" id="n-negativo" bis_skin_checked="1">Ritmo Negativo</div><div class="card-desc" id="d-negativo" bis_skin_checked="1">Tocá los espacios que deja la frase</div></div>
+            <span class="card-arrow">›</span>
+        </a>
+        <a href="https://kingmetronome.com/app/tap-trainer.html" class="card c-taptrainer" data-m="taptrainer">
+            <div class="card-icon" bis_skin_checked="1"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg></div>
+            <div class="card-body" bis_skin_checked="1"><div class="card-name" id="n-taptrainer" bis_skin_checked="1">Tap Trainer</div><div class="card-desc" id="d-taptrainer" bis_skin_checked="1">Memoria de pulso y medición de pocket</div></div>
+            <span class="card-arrow">›</span>
+        </a>
+    </div>
+
+    <div class="section-label" id="lblFeel" bis_skin_checked="1">Swing &amp; Feel</div>
+    <div class="modules sec-feel" bis_skin_checked="1">
+        <a href="https://kingmetronome.com/app/binter.html" class="card c-binter" data-m="binter">
+            <div class="card-icon" bis_skin_checked="1"><svg viewBox="0 0 24 24"><path d="M8 3v18"></path><path d="M16 3v18"></path><path d="M3 8h18"></path><path d="M3 16h18"></path></svg></div>
+            <div class="card-body" bis_skin_checked="1"><div class="card-name" id="n-binter" bis_skin_checked="1">Aumentación y Disminución</div><div class="card-desc" id="d-binter" bis_skin_checked="1">La misma frase más rápida o más lenta, sin perder el pulso</div></div>
+            <span class="card-arrow">›</span>
+        </a>
+        <a href="https://kingmetronome.com/app/adapt.html" class="card c-adapta" data-m="adapt">
+            <div class="card-icon" bis_skin_checked="1"><svg viewBox="0 0 24 24"><path d="M17 1l4 4-4 4"></path><path d="M3 11V9a4 4 0 0 1 4-4h14"></path><path d="M7 23l-4-4 4-4"></path><path d="M21 13v2a4 4 0 0 1-4 4H3"></path></svg></div>
+            <div class="card-body" bis_skin_checked="1"><div class="card-name" id="n-adapta" bis_skin_checked="1">Adaptación Binaria a Ternaria</div><div class="card-desc" id="d-adapta" bis_skin_checked="1">El mismo ritmo en otra subdivisión</div></div>
+            <span class="card-arrow">›</span>
+        </a>
+    </div>
+
+    <div class="section-label" id="lblAdvanced" bis_skin_checked="1">Avanzado</div>
+    <div class="modules sec-adv" bis_skin_checked="1">
+        <a href="https://kingmetronome.com/app/amalgamas.html" class="card c-amalgamas" data-m="amalgamas">
+            <div class="card-icon" bis_skin_checked="1"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect><rect x="14" y="14" width="7" height="7" rx="1"></rect></svg></div>
+            <div class="card-body" bis_skin_checked="1"><div class="card-name" id="n-amalgamas" bis_skin_checked="1">Amalgamas</div><div class="card-desc" id="d-amalgamas" bis_skin_checked="1">Amalgamas de 3, 5, 7 semicorcheas y más</div></div>
+            <span class="card-arrow">›</span>
+        </a>
+        <a href="https://kingmetronome.com/app/displace.html" class="card c-desplaza" data-m="displace">
+            <div class="card-icon" bis_skin_checked="1"><svg viewBox="0 0 24 24"><path d="M5 12h14"></path><path d="M12 5l7 7-7 7"></path></svg></div>
+            <div class="card-body" bis_skin_checked="1"><div class="card-name" id="n-desplaza" bis_skin_checked="1">Desplazamientos</div><div class="card-desc" id="d-desplaza" bis_skin_checked="1">Mover frases ± subdivisión</div></div>
+            <span class="card-arrow">›</span>
+        </a>
+        <a href="https://kingmetronome.com/app/poly.html" class="card c-poly" data-m="poly">
+            <div class="card-icon" bis_skin_checked="1"><svg viewBox="0 0 24 24"><circle cx="5.5" cy="17.5" r="2.5"></circle><circle cx="18.5" cy="5.5" r="2.5"></circle><path d="M8 17.5c0-6 4-10.5 8-12"></path></svg></div>
+            <div class="card-body" bis_skin_checked="1"><div class="card-name" id="n-poly" bis_skin_checked="1">Poliritmias</div><div class="card-desc" id="d-poly" bis_skin_checked="1">4:3, 5:4, 7:5 y más</div></div>
+            <span class="card-arrow">›</span>
+        </a>
+        <a href="https://kingmetronome.com/app/metric-modulation.html" class="card c-modula" data-m="metricmod">
+            <div class="card-icon" bis_skin_checked="1"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v4"></path><path d="M12 18v4"></path><path d="M4.93 4.93l2.83 2.83"></path><path d="M16.24 16.24l2.83 2.83"></path></svg></div>
+            <div class="card-body" bis_skin_checked="1"><div class="card-name" id="n-modula" bis_skin_checked="1">Modulación Métrica</div><div class="card-desc" id="d-modula" bis_skin_checked="1">Creá tus propias modulaciones</div></div>
+            <span class="card-arrow">›</span>
+        </a>
+
+    </div>
+
+    <div class="section-label" id="lblAddon" bis_skin_checked="1">Add-ons &amp; Masterclass</div>
+    <div class="modules sec-add" bis_skin_checked="1">
+        <div class="card c-elastic" data-m="elastic" style="cursor:pointer" bis_skin_checked="1">
+            <div class="card-icon" bis_skin_checked="1"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-9 4 18 3-9h4"></path></svg></div>
+            <div class="card-body" bis_skin_checked="1"><div class="card-name" id="n-elastic" bis_skin_checked="1">Elastic Phrase</div><div class="card-desc" id="d-elastic" bis_skin_checked="1">Frases elásticas con subdivisiones y pesos personalizables.</div></div>
+            <span class="card-arrow">›</span>
+        </div>
+        <div class="card c-polymeter" data-m="polymeter" style="cursor:pointer" bis_skin_checked="1">
+            <div class="card-icon" bis_skin_checked="1"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="5"></circle></svg></div>
+            <div class="card-body" bis_skin_checked="1"><div class="card-name" id="n-polymeter" bis_skin_checked="1">Polimetría</div><div class="card-desc" id="d-polymeter" bis_skin_checked="1">Dos compases simultáneos en ciclos distintos (4/4 vs 7/4).</div></div>
+            <span class="card-arrow">›</span>
+        </div>
+        <a href="https://kingmetronome.com/app/braff.html" class="card c-microritmo card-wide" data-m="microritmo" style="cursor:pointer">
+            <div class="card-icon" bis_skin_checked="1"><svg viewBox="0 0 24 24"><path d="M2.5 9 Q12 16 21.5 9" stroke-linecap="round" stroke-width="1.5" opacity="0.5" fill="none"></path><circle cx="2.5" cy="9" r="2.4" fill="#a855f7" stroke="none"></circle><circle cx="12" cy="15.5" r="2.4" fill="#a855f7" stroke="none"></circle><circle cx="21.5" cy="9" r="2.4" fill="#a855f7" stroke="none"></circle></svg></div>
+            <div class="card-body" bis_skin_checked="1"><div class="card-name" id="n-microritmo" bis_skin_checked="1">Microritmo</div><div class="card-desc" id="d-microritmo" bis_skin_checked="1">Phrasing infinito entre el pulso recto y el groove</div></div>
+            <span class="card-arrow">›</span>
+        </a>
+    </div>
+
+    <div class="footer" bis_skin_checked="1">
+        <div class="footer-links" bis_skin_checked="1">
+            <a href="https://kingmetronome.com/app/#" id="lnkReview">⭐ Dejá tu reseña</a>
+            <a href="https://kingmetronome.com/support.html" id="lnkSupport">Soporte</a>
+            <a href="https://kingmetronome.com/privacy.html" id="lnkPrivacy">Privacidad</a>
+            <a href="mailto:info@kingmetronome.com" id="lnkContact">Contacto</a>
+        </div>
+        <div class="footer-copy" bis_skin_checked="1">Made with 🧡 for drummers · © 2026 KingMetronome</div>
+    </div>
+
+</div>
+
+<script src="./KingMetronome — Laboratorio Rítmico_files/js(1)" data-uid-auto="uid_kucwshvusqqthxxiscicadnssisvro"></script>
+<script>
+const i18n = {
+    es: {
+        tagline:'Laboratorio Rítmico', lblCore:'Base', lblFeel:'Swing & Feel', lblAdvanced:'Avanzado',
+        'n-metro':'Metrónomo', 'd-metro':'Compases, subdivisiones y agrupaciones',
+        'n-lectura':'Lectura Rítmica', 'd-lectura':'Tresillos, quintillos, seisillos, fusas y más',
+        'n-drums':'Armá tu Groove', 'd-drums':'Armá grooves de batería y velos escritos en partitura', 't-drums':'Nuevo',
+        'n-creator':'Creator', 'd-creator':'Creá ritmos con notación profesional y exportá imagen y audio',
+        'n-claves':'Armá tus Claves', 'd-claves':'Presets para escuchar y creá los tuyos',
+        'n-negativo':'Ritmo Negativo', 'd-negativo':'Tocá los espacios que deja la frase',
+        'n-taptrainer':'Tap Trainer', 'd-taptrainer':'Memoria de pulso y medición de pocket',
+        'n-binter':'Aumentación y Disminución', 'd-binter':'La misma frase más rápida o más lenta, sin perder el pulso',
+        'n-adapta':'Adaptación Binaria a Ternaria', 'd-adapta':'El mismo ritmo en otra subdivisión',
+        'n-amalgamas':'Amalgamas', 'd-amalgamas':'Amalgamas de 3, 5, 7 semicorcheas y más',
+        'n-desplaza':'Desplazamientos', 'd-desplaza':'Mover frases ± subdivisión',
+        'n-poly':'Poliritmias', 'd-poly':'4:3, 5:4, 7:5 y más',
+        'n-modula':'Modulación Métrica', 'd-modula':'Creá tus propias modulaciones',
+        'n-elastic':'Elastic Phrase', 'd-elastic':'Frases elásticas con subdivisiones y pesos personalizables.',
+        'n-polymeter':'Polimetría', 'd-polymeter':'Dos compases simultáneos en ciclos distintos (4/4 vs 7/4).',
+        'n-microritmo':'Microritmo', 'd-microritmo':'Phrasing infinito entre el pulso recto y el groove',
+        'mlMicroTitle':'Microritmo', 'mlMicroDesc':'Módulo masterclass · Pago único',
+        'mlMicroSubtitle':'Masterclass',
+        'mlMicroSub':'El ritmo entre los ritmos: slider de phrasing infinito entre el pulso recto y el groove cargado.',
+        'mlMicroCredit':'Basado en la General Theory of Rhythm de Malcolm Braff.',
+        'mlMicroBtn':'Comprar Microritmo $9,99', 'mlMicroRestore':'Ya compré', 'mlMicroCancel':'Cancelar',
+        lblAddon:'Add-ons & Masterclass', addonBadge:'ADD-ON',
+        bannerTitle:'Desbloqueá Premium', bannerDesc:'Accedé a todos los módulos con un único pago.',
+        bannerPriceSub:'Pago único · Sin suscripción',
+        btnUnlock:'🔓 Desbloquear Premium', btnRestore:'Ya compré',
+        mlEmailTitle:'Tu email', mlEmailDesc:'Ingresá tu email para activar Premium.',
+        mlCancel1:'Cancelar', mlCancel2:'Cancelar', mlCancel3:'Cancelar',
+        mlModalTitle:'🔓 Desbloquear Premium', mlModalDesc:'Pago único de $9,99 USD - Acceso permanente',
+        mlPayStripe:'Pagar con tarjeta (internacional)', mlPayMP:'Pagar con MercadoPago',
+        mlRestoreTitle:'Restaurar compra', mlRestoreDesc:'Ingresá el email con el que compraste Premium', mlRedeemTitle:'Canjear código', mlRedeemDesc:'Ingresá tu email y el código que recibiste para activar el acceso.', btnRedeemTxt:'🎁 Canjear código',
+        lnkReview:'⭐ Dejá tu reseña', lnkSupport:'Soporte', lnkPrivacy:'Privacidad', lnkContact:'Contacto',
+        invalidEmail:'Email inválido', verifying:'Verificando...', notFound:'No encontrado',
+        restored:'¡Restaurado!', serverError:'Error de conexión', paypalError:'PayPal no disponible',
+        mpError:'Error MercadoPago', redirecting:'Redirigiendo...',
+        thanks:'¡Gracias', premiumActivated:'! Premium activado 🎉'
+    },
+    en: {
+        tagline:'Rhythm Lab', lblCore:'Core', lblFeel:'Swing & Feel', lblAdvanced:'Advanced',
+        'n-metro':'Metronome', 'd-metro':'Time signatures, subdivisions and groupings',
+        'n-lectura':'Rhythm Reading', 'd-lectura':'Triplets, quintuplets, sextuplets, 32nds and more',
+        'n-drums':'Build your Groove', 'd-drums':'Build drum grooves and see them written as notation', 't-drums':'New',
+        'n-creator':'Creator', 'd-creator':'Build rhythms with pro notation and export image and audio',
+        'n-claves':'Build your Claves', 'd-claves':'Presets to listen and build your own',
+        'n-negativo':'Negative Rhythm', 'd-negativo':'Play the spaces the phrase leaves',
+        'n-taptrainer':'Tap Trainer', 'd-taptrainer':'Pulse memory and pocket measurement',
+        'n-binter':'Augmentation & Diminution', 'd-binter':'The same phrase faster or slower, without losing the pulse',
+        'n-adapta':'Binary to Ternary Adaptation', 'd-adapta':'The same rhythm in another subdivision',
+        'n-amalgamas':'Amalgams', 'd-amalgamas':'Amalgams of 3, 5, 7 sixteenths and more',
+        'n-desplaza':'Displacements', 'd-desplaza':'Shift phrases ± subdivision',
+        'n-poly':'Polyrhythms', 'd-poly':'4:3, 5:4, 7:5 and more',
+        'n-modula':'Metric Modulation', 'd-modula':'Build your own modulations',
+        'n-elastic':'Elastic Phrase', 'd-elastic':'Elastic phrases with customizable subdivisions and weights.',
+        'n-polymeter':'Polymeter', 'd-polymeter':'Two simultaneous bars in different cycles (4/4 vs 7/4).',
+        'n-microritmo':'Microrhythm', 'd-microritmo':'Infinite phrasing between straight pulse and groove',
+        'mlMicroTitle':'Microrhythm', 'mlMicroDesc':'Masterclass module · One-time payment',
+        'mlMicroSubtitle':'Masterclass',
+        'mlMicroSub':'The rhythm between rhythms: infinite phrasing slider between straight pulse and grooved feel.',
+        'mlMicroCredit':'Based on Malcolm Braff\u2019s General Theory of Rhythm.',
+        'mlMicroBtn':'Buy Microrhythm $9.99', 'mlMicroRestore':'Already purchased', 'mlMicroCancel':'Cancel',
+        lblAddon:'Add-ons & Masterclass', addonBadge:'ADD-ON',
+        bannerTitle:'Unlock Premium', bannerDesc:'Access all modules with a single payment.',
+        bannerPriceSub:'One-time payment · No subscription',
+        btnUnlock:'🔓 Unlock Premium', btnRestore:'Already purchased',
+        mlEmailTitle:'Your email', mlEmailDesc:'Enter your email to activate Premium.',
+        mlCancel1:'Cancel', mlCancel2:'Cancel', mlCancel3:'Cancel',
+        mlModalTitle:'🔓 Unlock Premium', mlModalDesc:'One-time payment of $9.99 USD - Permanent access',
+        mlPayStripe:'Pay with card (international)', mlPayMP:'Pay with MercadoPago',
+        mlRestoreTitle:'Restore purchase', mlRestoreDesc:'Enter the email you used to purchase Premium', mlRedeemTitle:'Redeem code', mlRedeemDesc:'Enter your email and the code you received to activate access.', btnRedeemTxt:'🎁 Redeem code',
+        lnkReview:'⭐ Leave a review', lnkSupport:'Support', lnkPrivacy:'Privacy', lnkContact:'Contact',
+        invalidEmail:'Invalid email', verifying:'Verifying...', notFound:'Not found',
+        restored:'Restored!', serverError:'Connection error', paypalError:'PayPal unavailable',
+        mpError:'MercadoPago error', redirecting:'Redirecting...',
+        thanks:'Thanks', premiumActivated:'! Premium activated 🎉'
+    },
+    fr: {
+        tagline:'Laboratoire Rythmique', lblCore:'Base', lblFeel:'Swing & Feel', lblAdvanced:'Avancé',
+        'n-metro':'Métronome', 'd-metro':'Mesures, subdivisions et groupements',
+        'n-lectura':'Lecture Rythmique', 'd-lectura':'Triolets, quintolets, sextolets, triples croches et plus',
+        'n-drums':'Créez votre Groove', 'd-drums':'Créez des grooves de batterie et voyez-les en partition', 't-drums':'Nouveau',
+        'n-creator':'Creator', 'd-creator':'Créez des rythmes en notation pro et exportez image et audio',
+        'n-claves':'Construis tes Claves', 'd-claves':'Presets à écouter et crée les tiens',
+        'n-negativo':'Rythme Négatif', 'd-negativo':'Joue les espaces que laisse la phrase',
+        'n-taptrainer':'Tap Trainer', 'd-taptrainer':'Mémoire de pulsation et mesure de pocket',
+        'n-binter':'Augmentation et Diminution', 'd-binter':'La même phrase plus rapide ou plus lente, sans perdre la pulsation',
+        'n-adapta':'Adaptation Binaire en Ternaire', 'd-adapta':'Le même rythme dans une autre subdivision',
+        'n-amalgamas':'Amalgames', 'd-amalgamas':'Amalgames de 3, 5, 7 doubles croches et plus',
+        'n-desplaza':'Déplacements', 'd-desplaza':'Décaler les phrases ± subdivision',
+        'n-poly':'Polyrythmies', 'd-poly':'4:3, 5:4, 7:5 et plus',
+        'n-modula':'Modulation Métrique', 'd-modula':'Créez vos propres modulations',
+        'n-elastic':'Elastic Phrase', 'd-elastic':'Phrases élastiques avec subdivisions et poids personnalisables.',
+        'n-polymeter':'Polymétrie', 'd-polymeter':'Deux mesures simultanées en cycles distincts (4/4 vs 7/4).',
+        'n-microritmo':'Microrythme', 'd-microritmo':'Phrasé infini entre pulsation droite et groove',
+        'mlMicroTitle':'Microrythme', 'mlMicroDesc':'Module masterclass · Paiement unique',
+        'mlMicroSubtitle':'Masterclass',
+        'mlMicroSub':'Le rythme entre les rythmes : slider de phrasé infini entre la pulsation droite et le groove chargé.',
+        'mlMicroCredit':'Basé sur la General Theory of Rhythm de Malcolm Braff.',
+        'mlMicroBtn':'Acheter Microrythme 9,99 $', 'mlMicroRestore':'Déjà acheté', 'mlMicroCancel':'Annuler',
+        lblAddon:'Add-ons & Masterclass', addonBadge:'ADD-ON',
+        bannerTitle:'Débloquer Premium', bannerDesc:'Accédez à tous les modules avec un paiement unique.',
+        bannerPriceSub:'Paiement unique · Sans abonnement',
+        btnUnlock:'🔓 Débloquer Premium', btnRestore:'Déjà acheté',
+        mlEmailTitle:'Votre email', mlEmailDesc:"Entrez votre email pour activer Premium.",
+        mlCancel1:'Annuler', mlCancel2:'Annuler', mlCancel3:'Annuler',
+        mlModalTitle:'🔓 Débloquer Premium', mlModalDesc:'Paiement unique de $9,99 USD - Accès permanent',
+        mlPayStripe:'Payer par carte (international)', mlPayMP:'Payer avec MercadoPago',
+        mlRestoreTitle:'Restaurer achat', mlRestoreDesc:"Entrez l'email utilisé pour l'achat", mlRedeemTitle:'Utiliser un code', mlRedeemDesc:"Entrez votre email et le code reçu pour activer l'accès.", btnRedeemTxt:'🎁 Utiliser un code',
+        lnkReview:'⭐ Laissez un avis', lnkSupport:'Support', lnkPrivacy:'Confidentialité', lnkContact:'Contact',
+        invalidEmail:'Email invalide', verifying:'Vérification...', notFound:'Non trouvé',
+        restored:'Restauré!', serverError:'Erreur connexion', paypalError:'PayPal indisponible',
+        mpError:'Erreur MercadoPago', redirecting:'Redirection...',
+        thanks:'Merci', premiumActivated:'! Premium activé 🎉'
+    }
+};
+
+let currentLang = localStorage.getItem('km_lang') || 'es';
+let currentEmail = '', paypalRendered = false;
+function t(k){ return i18n[currentLang][k] || i18n.es[k] || k; }
+
+function applyLang(lang) {
+    currentLang = lang;
+    localStorage.setItem('km_lang', lang);
+    document.documentElement.lang = lang;
+    document.querySelectorAll('.lang-btn').forEach(b => b.classList.toggle('active', b.dataset.lang === lang));
+    const tr = i18n[lang];
+    Object.keys(tr).forEach(k => { const el = document.getElementById(k); if (el) el.textContent = tr[k]; });
+    // Refrescar banner (tiene innerHTML custom, no se traduce con el loop de arriba)
+    if (typeof updateUI === 'function') updateUI();
+}
+document.querySelectorAll('.lang-btn').forEach(b => { if(b.dataset.lang) b.onclick = () => applyLang(b.dataset.lang); });
+
+// ── Toggle de tema claro/oscuro ──
+(function(){
+    var t = document.getElementById('themeToggle');
+    if(t){
+        t.onclick = function(){
+            var light = !document.body.classList.contains('light');
+            document.body.classList.toggle('light', light);
+            try{ localStorage.setItem('kingmetronome_index_theme', light?'light':'dark'); }catch(e){}
+        };
+    }
+    try{ if(localStorage.getItem('kingmetronome_index_theme')==='light') document.body.classList.add('light'); }catch(e){}
+})();
+
+// ── Link "Dejá tu reseña": abre la ficha de la tienda según plataforma ──
+(function(){
+    var lnk = document.getElementById('lnkReview');
+    if(!lnk) return;
+    // IDs de las tiendas
+    var IOS_ID = '6758022537';
+    var ANDROID_PKG = 'com.kingmetronome.app';
+    lnk.onclick = function(e){
+        e.preventDefault();
+        var plat = null;
+        try{ if(typeof cordova!=='undefined'){ plat = cordova.platformId; } }catch(err){}
+        var url;
+        if(plat === 'ios'){
+            // abre directamente la sección de reseñas en la App Store
+            url = 'itms-apps://itunes.apple.com/app/id'+IOS_ID+'?action=write-review';
+        } else if(plat === 'android'){
+            url = 'market://details?id='+ANDROID_PKG;
+        } else {
+            // web: ficha de la App Store por defecto
+            url = 'https://apps.apple.com/app/id'+IOS_ID+'?action=write-review';
+        }
+        window.open(url, '_system') || (window.location.href = url);
+    };
+})();
+
+const PREMIUM_KEY = 'kingmetronome_premium';
+const ELASTIC_KEY = 'kingmetronome_elastic';
+const POLYMETER_KEY = 'kingmetronome_polymeter';
+const MICRO_KEY = 'kingmetronome_microritmo';
+const PREMIUM_MODULES = ['rhythmreader','clave','binter','adapt','amalgamas','displace','poly','metricmod','creator','elastic','polymeter','taptrainer','negativo'];
+// UNIFICACIÓN PREMIUM (jun 2026): una sola compra desbloquea todo.
+// Creator, Elastic, Polymeter y Microritmo pasan a ser parte de Premium.
+// La compra individual queda oculta (código preservado más abajo, inerte).
+// Nota: 'taptrainer' es libre. La card se accede sin paywall.
+// Adentro del módulo, el feature "Stick mode" (detección por mic) está bloqueado por kingmetronome_premium.
+
+function isPremium()  { return localStorage.getItem(PREMIUM_KEY) === 'true'; }
+// Unificado: Premium desbloquea todos los add-ons. Se mantiene el flag individual
+// como fallback por compatibilidad (p.ej. la única compra vieja de Elastic).
+function hasElastic() { return isPremium() || localStorage.getItem(ELASTIC_KEY) === 'true'; }
+function hasPolymeter() { return isPremium() || localStorage.getItem(POLYMETER_KEY) === 'true'; }
+function hasMicro() { return isPremium() || localStorage.getItem(MICRO_KEY) === 'true'; }
+function hasCreator() { return isPremium(); }
+function setPremium(status, email='') {
+    localStorage.setItem(PREMIUM_KEY, status ? 'true' : 'false');
+    if (email) localStorage.setItem('kingmetronome_email', email);
+    updateUI();
+}
+function getDeviceId() {
+    let id = localStorage.getItem('kingmetronome_device_id');
+    if (!id) { id = 'dev_' + Math.random().toString(36).substr(2,9) + '_' + Date.now(); localStorage.setItem('kingmetronome_device_id', id); }
+    return id;
+}
+
+
+/* ── Modo rueda ───────────────────────────────────────────────────────
+   Arranca mostrando solo el circulo. Al tocar un punto se revela esa sola
+   tarjeta; tocarlo de nuevo la esconde. "Ver todos" pasa a la lista completa,
+   y la eleccion queda guardada para la proxima visita. */
+
+/* Llena y muestra el panel a pantalla completa con los datos de la tarjeta.
+   El icono, el nombre y la descripcion se copian de la tarjeta, asi que un
+   modulo nuevo funciona sin tocar nada. */
+function mostrarPanel(tarjeta, nombre, color) {
+    var panel = document.getElementById('moduloPanel');
+    if (!panel) return;
+    var icono = tarjeta.querySelector('.card-icon');
+    var desc  = tarjeta.querySelector('.card-desc');
+    var bloqueada = tarjeta.classList.contains('locked');
+
+    document.getElementById('panelIcono').innerHTML = icono ? icono.innerHTML : '';
+    document.getElementById('panelIcono').style.color = color;
+    document.getElementById('panelNombre').textContent = nombre;
+    document.getElementById('panelDesc').textContent = desc ? desc.textContent : '';
+
+    var pie = { es: bloqueada ? 'Requiere Premium' : 'Tocá acá para entrar',
+                en: bloqueada ? 'Premium required' : 'Tap here to open',
+                fr: bloqueada ? 'Premium requis'   : 'Touchez ici pour ouvrir' };
+    document.getElementById('panelPie').textContent = pie[currentLang] || pie.en;
+
+    // Un tinte suave del color de la seccion, para que cada modulo se sienta
+    // distinto sin tapar el fondo.
+    panel.style.setProperty('--panel-tinte', color + '1f');
+    panel.classList.add('visible');
+    document.body.classList.add('panel-abierto');
+    cablearNucleo();
+}
+
+/* El centro del panel es el boton de entrar: se toca un punto para ver y el
+   centro para abrir. Una sola regla, en vez de "tocar dos veces el mismo
+   punto", que habia que adivinar. */
+function cablearNucleo() {
+    var nucleo = document.getElementById('panelNucleo');
+    if (!nucleo || nucleo._cableado) return;
+    nucleo._cableado = true;
+    function entrar() {
+        if (_moduloElegido) _moduloElegido.click();
+    }
+    nucleo.addEventListener('click', entrar);
+    nucleo.addEventListener('keydown', function(e) {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); entrar(); }
+    });
+}
+
+function ocultarPanel() {
+    var panel = document.getElementById('moduloPanel');
+    if (panel) panel.classList.remove('visible');
+    document.body.classList.remove('panel-abierto');
+}
+
+var _moduloElegido = null;
+var _nombreElegido = '';
+
+function elegirModulo(tarjeta, nombre, color, punto, alternar) {
+    var svg = document.getElementById('ringSvg');
+    var nombreCentro = document.getElementById('ringName');
+    // Al pasar el mouse no tiene sentido cerrar por "segunda vez": solo el
+    // toque alterna. Si no, mover el mouse encima y volver lo apagaria.
+    var yaEstaba = (alternar !== false) && (_moduloElegido === tarjeta);
+    if (_moduloElegido === tarjeta && alternar === false) return;
+
+    document.querySelectorAll('.card.elegida').forEach(function(c){ c.classList.remove('elegida'); });
+    // Devolver todos los puntos a su estado de reposo
+    if (svg) svg.querySelectorAll('.ring-dot').forEach(function(d){
+        d.classList.remove('elegido');
+        d.setAttribute('r', d.dataset.rBase || 6.5);
+        d.setAttribute('fill', d.dataset.fillBase || 'transparent');
+    });
+
+    if (yaEstaba) {
+        // Segundo toque sobre el mismo punto: se cierra
+        _moduloElegido = null; _nombreElegido = '';
+        if (nombreCentro) { nombreCentro.textContent = ''; nombreCentro.classList.add('vacio'); }
+        ocultarPanel();
+        return;
+    }
+
+    _moduloElegido = tarjeta; _nombreElegido = nombre;
+    tarjeta.classList.add('elegida');
+    mostrarPanel(tarjeta, nombre, color);
+    if (punto) {
+        // El elegido crece y se rellena con el color de su seccion: se ve de
+        // un vistazo cual esta abierto, incluso en un telefono.
+        punto.classList.add('elegido');
+        punto.style.color = color;
+        punto.setAttribute('r', 11);
+        punto.setAttribute('fill', color);
+    }
+    if (nombreCentro) { nombreCentro.textContent = nombre; nombreCentro.classList.remove('vacio'); }
+}
+
+/* El texto del boton depende de DOS cosas: el modo y el idioma. Antes se
+   escribia solo al alternar, asi que al cambiar de idioma quedaba en el
+   anterior. Ahora hay una sola funcion y la llaman los dos caminos: el
+   toggle y la reconstruccion de la rueda (que corre en cada applyLang). */
+function textoBotonRueda() {
+    var b = document.getElementById('ringToggle');
+    if (!b) return;
+    var txt = document.body.classList.contains('modo-rueda')
+        ? { es:'Ver todos', en:'Show all', fr:'Voir tout' }
+        : { es:'Ver la rueda', en:'Show the wheel', fr:'Voir la roue' };
+    b.textContent = txt[currentLang] || txt.en;
+}
+
+function alternarModoRueda(soloRueda) {
+    document.body.classList.toggle('modo-rueda', soloRueda);
+    textoBotonRueda();
+    try { localStorage.setItem('km_modo_rueda', soloRueda ? '1' : '0'); } catch(e) {}
+    // Al volver a la lista se limpia la eleccion, para no dejar una tarjeta
+    // marcada entre todas las demas.
+    if (!soloRueda) {
+        document.querySelectorAll('.card.elegida').forEach(function(c){ c.classList.remove('elegida'); });
+        _moduloElegido = null; _nombreElegido = '';
+        var n = document.getElementById('ringName');
+        if (n) { n.textContent = ''; n.classList.add('vacio'); }
+        ocultarPanel();
+        // Devolver los puntos a su tamaño: si no, al volver a la rueda queda
+        // uno agrandado sin que haya nada abierto.
+        var svgR = document.getElementById('ringSvg');
+        if (svgR) svgR.querySelectorAll('.ring-dot').forEach(function(d){
+            d.classList.remove('elegido');
+            d.setAttribute('r', d.dataset.rBase || 6.5);
+            d.setAttribute('fill', d.dataset.fillBase || 'transparent');
+        });
+    }
+}
+
+/* ── Rueda de módulos ─────────────────────────────────────────────────
+   Se construye a partir de las tarjetas del DOM: el nombre, el color de la
+   sección y el estado de bloqueo salen de ahí, así nunca queda desfasada.
+   Tocar un punto lleva a su tarjeta. */
+function construirRueda() {
+    var svg = document.getElementById('ringSvg');
+    if (!svg) return;
+    var tarjetas = Array.prototype.slice.call(document.querySelectorAll('.card[data-m]'));
+    if (!tarjetas.length) return;
+
+    svg.innerHTML = '';
+    var NS = 'http://www.w3.org/2000/svg';
+    var cx = 150, cy = 150, r = 118;
+
+    var aro = document.createElementNS(NS, 'circle');
+    aro.setAttribute('cx', cx); aro.setAttribute('cy', cy); aro.setAttribute('r', r);
+    aro.setAttribute('fill', 'none');
+    aro.setAttribute('stroke', 'currentColor');
+    aro.setAttribute('stroke-opacity', '0.12');
+    aro.setAttribute('stroke-width', '1');
+    svg.appendChild(aro);
+
+    var tip = document.getElementById('ringTip');
+    var n = tarjetas.length;
+
+    tarjetas.forEach(function(tarjeta, i) {
+        // Arranca arriba y gira como un reloj
+        var ang = (i / n) * Math.PI * 2 - Math.PI / 2;
+        var x = cx + Math.cos(ang) * r;
+        var y = cy + Math.sin(ang) * r;
+
+        // El color lo toma de la propia tarjeta, que ya lo tiene por sección
+        // El color de cada seccion vive en la variable --c de la tarjeta
+        // (.sec-base, .sec-feel, etc), no en un borde.
+        var color = getComputedStyle(tarjeta).getPropertyValue('--c').trim()
+                 || getComputedStyle(tarjeta).borderLeftColor
+                 || '#a6d83f';
+        var bloqueada = tarjeta.classList.contains('locked');
+        var nombre = (tarjeta.querySelector('.card-name') || {}).textContent || '';
+
+        var p = document.createElementNS(NS, 'circle');
+        p.setAttribute('cx', x); p.setAttribute('cy', y);
+        p.setAttribute('r', bloqueada ? 5 : 6.5);
+        p.setAttribute('fill', bloqueada ? 'transparent' : color);
+        p.setAttribute('stroke', color);
+        p.setAttribute('stroke-width', '1.5');
+        p.setAttribute('class', 'ring-dot' + (bloqueada ? ' locked' : ''));
+        // El estado de reposo se guarda para poder volver a el al deseleccionar
+        p.dataset.rBase = bloqueada ? 5 : 6.5;
+        p.dataset.fillBase = bloqueada ? 'transparent' : color;
+        p.dataset.color = color;
+        p.setAttribute('tabindex', '0');
+        p.setAttribute('role', 'link');
+
+        var titulo = document.createElementNS(NS, 'title');
+        titulo.textContent = nombre;
+        p.appendChild(titulo);
+
+        // Al pasar por encima o enfocar, el nombre sale en el centro: sin esto
+        // los puntos serian quince enigmas para quien no conoce la app.
+        function mostrar() {
+            var n = document.getElementById('ringName');
+            if (n && document.body.classList.contains('modo-rueda')) {
+                n.textContent = nombre; n.classList.remove('vacio');
+            }
+            if (tip && !document.body.classList.contains('modo-rueda')) {
+                tip.textContent = nombre; tip.classList.add('visible');
+            }
+        }
+        function ocultar() {
+            if (tip) tip.classList.remove('visible');
+            // El nombre del elegido queda; solo se borra si no hay ninguno.
+            var n = document.getElementById('ringName');
+            if (n && document.body.classList.contains('modo-rueda') && !_moduloElegido) {
+                n.textContent = ''; n.classList.add('vacio');
+            } else if (n && _moduloElegido) {
+                n.textContent = _nombreElegido; n.classList.remove('vacio');
+            }
+        }
+        function ir() {
+            if (document.body.classList.contains('modo-rueda')) {
+                // Tocar un punto SIEMPRE muestra; para entrar se toca el centro.
+                elegirModulo(tarjeta, nombre, color, p, false);
+                return;
+            }
+            tarjeta.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            // Un destello para que se vea a cuál se llegó
+            tarjeta.style.transition = 'box-shadow 0.4s ease';
+            tarjeta.style.boxShadow = '0 0 0 2px ' + color;
+            setTimeout(function() { tarjeta.style.boxShadow = ''; }, 900);
+        }
+
+        // Con mouse alcanza con pasar por encima: la tarjeta aparece sola.
+        // En pantalla tactil no hay hover, asi que el toque sigue haciendo falta
+        // y por eso el click se mantiene en los dos casos.
+        var hayMouse = false;
+        try { hayMouse = window.matchMedia('(hover: hover) and (pointer: fine)').matches; } catch(e) {}
+
+        p.addEventListener('mouseenter', function(){
+            mostrar();
+            if (hayMouse && document.body.classList.contains('modo-rueda')) {
+                elegirModulo(tarjeta, nombre, color, p, false);
+            }
+        });
+        p.addEventListener('mouseleave', ocultar);
+        p.addEventListener('focus', function(){
+            mostrar();
+            if (document.body.classList.contains('modo-rueda')) {
+                elegirModulo(tarjeta, nombre, color, p, false);
+            }
+        });
+        p.addEventListener('blur', ocultar);
+        p.addEventListener('click', ir);
+        p.addEventListener('keydown', function(e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); ir(); } });
+
+        svg.appendChild(p);
+    });
+
+    var boton = document.getElementById('ringToggle');
+    if (boton && !boton._cableado) {
+        boton._cableado = true;
+        boton.addEventListener('click', function() {
+            alternarModoRueda(!document.body.classList.contains('modo-rueda'));
+        });
+    }
+    // Por defecto arranca en modo rueda; se respeta lo que eligio la persona.
+    if (!document.body.dataset.modoAplicado) {
+        document.body.dataset.modoAplicado = '1';
+        var guardado = null;
+        try { guardado = localStorage.getItem('km_modo_rueda'); } catch(e) {}
+        alternarModoRueda(guardado !== '0');
+    }
+
+    var cuenta = document.getElementById('ringCount');
+    if (cuenta) cuenta.textContent = n;
+    var etiqueta = document.getElementById('ringLabel');
+    if (etiqueta) {
+        var txt = { es: 'MÓDULOS', en: 'MODULES', fr: 'MODULES' };
+        etiqueta.textContent = txt[currentLang] || txt.en;
+    }
+    textoBotonRueda();
+
+    // Si quedo un modulo abierto, se vuelve a dibujar con los textos del
+    // idioma nuevo: las tarjetas ya estan traducidas cuando esto corre, asi
+    // que alcanza con releer el nombre y la descripcion de la tarjeta.
+    // Tambien hay que repintar su punto: el svg se acaba de reconstruir y el
+    // punto agrandado de antes ya no existe.
+    if (_moduloElegido && document.body.classList.contains('panel-abierto')) {
+        var iSel = tarjetas.indexOf(_moduloElegido);
+        var nomSel = (_moduloElegido.querySelector('.card-name') || {}).textContent || _nombreElegido;
+        var colSel = getComputedStyle(_moduloElegido).getPropertyValue('--c').trim() || '#a6d83f';
+        _nombreElegido = nomSel;
+        mostrarPanel(_moduloElegido, nomSel, colSel);
+        var puntoSel = iSel >= 0 ? svg.querySelectorAll('.ring-dot')[iSel] : null;
+        if (puntoSel) {
+            puntoSel.classList.add('elegido');
+            puntoSel.style.color = colSel;
+            puntoSel.setAttribute('r', 11);
+            puntoSel.setAttribute('fill', colSel);
+        }
+        var centroSel = document.getElementById('ringName');
+        if (centroSel && document.body.classList.contains('modo-rueda')) {
+            centroSel.textContent = nomSel;
+            centroSel.classList.remove('vacio');
+        }
+    }
+}
+
+function updateUI() {
+    const premium = isPremium();
+    const banner = document.getElementById('premiumBanner');
+        // Prueba gratis: se ofrece sólo en la web y sólo a quien todavía no compró.
+        const trialCta = document.getElementById('trialCta');
+        if (trialCta) {
+            let esAppNativa = false;
+            try {
+                esAppNativa = !!(window.Capacitor && Capacitor.isNativePlatform && Capacitor.isNativePlatform())
+                    || (typeof cordova !== 'undefined' && (cordova.platformId === 'ios' || cordova.platformId === 'android'));
+            } catch (e) {}
+            trialCta.hidden = esAppNativa || premium;
+            const trialTxt = {
+                es: ['Probá gratis 7 días', 'Todos los módulos en la web · Sin tarjeta'],
+                en: ['Try free for 7 days',  'Every module on the web · No card'],
+                fr: ['Essayez 7 jours',      'Tous les modules sur le web · Sans carte']
+            };
+            const tt = trialTxt[currentLang] || trialTxt.en;
+            trialCta.querySelector('.trial-cta-main').textContent = tt[0];
+            trialCta.querySelector('.trial-cta-sub').textContent  = tt[1];
+            // El idioma viaja en el enlace, para no depender del almacenamiento.
+            trialCta.setAttribute('href', '../prueba.html?lang=' + currentLang);
+        }
+
+    if (premium) {
+        // Banner "Premium Activo" traducido según idioma
+        const activeTitles = {
+            es: '✅ Premium Activo',
+            en: '✅ Premium Active',
+            fr: '✅ Premium Actif'
+        };
+        const activeDescs = {
+            es: 'Tenés acceso a todos los módulos Premium.',
+            en: 'You have access to all Premium modules.',
+            fr: 'Vous avez accès à tous les modules Premium.'
+        };
+        const title = activeTitles[currentLang] || activeTitles.en;
+        const desc  = activeDescs[currentLang]  || activeDescs.en;
+        banner.innerHTML = '<div class="banner-title" style="color:#10b981">'+title+'</div><div class="banner-desc">'+desc+'</div>';
+        // El bloque grande queda oculto: con premium alcanza la insignia del
+        // header. El bloque sigue disponible para showPremiumBanner().
+        banner.style.display = 'none';
+        banner.classList.add('unlocked');
+        banner.classList.remove('locked','visible');
+        const chip = document.getElementById('premiumChip');
+        if (chip) {
+            const chipTxt = { es:'Premium', en:'Premium', fr:'Premium' };
+            chip.textContent = chipTxt[currentLang] || 'Premium';
+            chip.hidden = false;
+            chip.title = desc;
+        }
+    } else {
+        // Sin premium: ocultar banner. Solo aparece el modal al tocar un candado (estilo App Store).
+        banner.style.display = 'none';
+        banner.classList.remove('visible','unlocked','locked');
+        const chipOff = document.getElementById('premiumChip');
+        if (chipOff) chipOff.hidden = true;
+    }
+    // Unificado: Premium desbloquea TODOS los módulos.
+    // Los add-ons (creator, elastic, polymeter, microritmo) ahora están en PREMIUM_MODULES.
+    // Se respeta el flag individual como fallback (hasElastic/hasPolymeter/hasMicro lo contemplan).
+    document.querySelectorAll('.card').forEach(c => {
+        c.classList.remove('locked');
+        const m = c.dataset.m;
+        if (m === 'elastic') {
+            if (!hasElastic()) c.classList.add('locked');
+        } else if (m === 'polymeter') {
+            if (!hasPolymeter()) c.classList.add('locked');
+        } else if (PREMIUM_MODULES.includes(m)) {
+            if (!premium) c.classList.add('locked');
+        }
+    });
+    // La rueda se rehace al final, cuando los candados ya estan puestos.
+    try { construirRueda(); } catch(e) {}
+}
+
+function showPremiumBanner() {
+    // Estilo App Store: abrir modal de compra al tocar módulo bloqueado
+    // Si ya tiene premium, solo mostrar el banner verde (no abrir modal)
+    if (isPremium()) {
+        const b = document.getElementById('premiumBanner');
+        b.style.display = '';
+        b.classList.add('visible');
+        b.scrollIntoView({behavior:'smooth',block:'center'});
+    } else {
+        showPremiumLockedModal();
+    }
+}
+
+function showPremiumLockedModal() {
+    // Traducir textos según idioma actual
+    const titles = {
+        es: '🔓 Desbloqueá Premium',
+        en: '🔓 Unlock Premium',
+        fr: '🔓 Débloquer Premium'
+    };
+    const descs = {
+        es: 'Accedé a todos los módulos con un único pago.',
+        en: 'Get access to all modules with a single payment.',
+        fr: 'Accédez à tous les modules avec un paiement unique.'
+    };
+    const priceSubs = {
+        es: 'Pago único · Sin suscripción',
+        en: 'One-time payment · No subscription',
+        fr: 'Paiement unique · Sans abonnement'
+    };
+    const buyLabels = {
+        es: '🔓 Desbloquear Premium',
+        en: '🔓 Unlock Premium',
+        fr: '🔓 Débloquer Premium'
+    };
+    const restoreLabels = {
+        es: 'Ya compré',
+        en: 'Already purchased',
+        fr: 'Déjà acheté'
+    };
+    const redeemLabels = {
+        es: '🎁 Canjear código',
+        en: '🎁 Redeem code',
+        fr: '🎁 Utiliser un code'
+    };
+    const cancelLabels = { es: 'Cancelar', en: 'Cancel', fr: 'Annuler' };
+
+    document.getElementById('mlLockedTitle').textContent   = titles[currentLang]       || titles.en;
+    document.getElementById('mlLockedDesc').textContent    = descs[currentLang]        || descs.en;
+    document.getElementById('mlLockedPriceSub').textContent= priceSubs[currentLang]    || priceSubs.en;
+    document.getElementById('mlLockedBuy').textContent     = buyLabels[currentLang]    || buyLabels.en;
+    document.getElementById('mlLockedRestore').textContent = restoreLabels[currentLang]|| restoreLabels.en;
+    document.getElementById('mlLockedRedeem').textContent  = redeemLabels[currentLang] || redeemLabels.en;
+    document.getElementById('mlLockedCancel').textContent  = cancelLabels[currentLang] || cancelLabels.en;
+
+    document.getElementById('premiumLockedModal').classList.add('active');
+}
+
+function hidePremiumLockedModal() {
+    document.getElementById('premiumLockedModal').classList.remove('active');
+}
+
+// Cerrar al tocar fuera
+document.getElementById('premiumLockedModal').addEventListener('click', e => {
+    if (e.target === document.getElementById('premiumLockedModal')) hidePremiumLockedModal();
+});
+
+function showEmailModal()   { document.getElementById('emailModal').classList.add('active'); setTimeout(()=>document.getElementById('paymentEmail').focus(),100); }
+function hideEmailModal()   { document.getElementById('emailModal').classList.remove('active'); }
+function showPaymentModal() {
+    hideEmailModal();
+    document.getElementById('displayEmail').textContent = currentEmail;
+    resetPaypalContainer();
+    window._elasticPayment = false;
+    window._polymeterPayment = false;
+    // Restaurar textos de Premium (por si venía del flujo Elastic)
+    document.getElementById('mlModalTitle').textContent = t('mlModalTitle');
+    document.getElementById('mlModalDesc').textContent = t('mlModalDesc');
+    document.getElementById('paymentAmount').innerHTML = '$9,99 <span style="font-size:1rem;font-weight:400;color:var(--text-muted)">USD</span>';
+    document.getElementById('paymentModal').classList.add('active');
+}
+function resetPaypalContainer() {
+    paypalRendered = false;
+    elasticPaypalRendered = false;
+    if (typeof polymeterPaypalRendered !== 'undefined') polymeterPaypalRendered = false;
+    const container = document.getElementById('paypal-button-container');
+    if (container) container.innerHTML = '<p class="paypal-loading">' + t('mlLoading') + '</p>';
+}
+function hidePaymentModal() { document.getElementById('paymentModal').classList.remove('active'); }
+function showRestoreModal() { document.getElementById('restoreModal').classList.add('active'); setTimeout(()=>document.getElementById('restoreEmail').focus(),100); }
+function hideRestoreModal() { document.getElementById('restoreModal').classList.remove('active'); }
+
+function showRedeemModal() {
+    document.getElementById('redeemModal').classList.add('active');
+    document.getElementById('redeemStatus').textContent = '';
+    // Prellenar email si ya lo tenemos guardado
+    const savedEmail = localStorage.getItem('kingmetronome_email') || '';
+    const emailInput = document.getElementById('redeemEmail');
+    if (savedEmail && savedEmail !== 'ios-user@kingmetronome.app' && !emailInput.value) {
+        emailInput.value = savedEmail;
+    }
+    setTimeout(()=>{
+        if (emailInput.value) document.getElementById('redeemCode').focus();
+        else emailInput.focus();
+    }, 100);
+}
+
+function hideRedeemModal() { document.getElementById('redeemModal').classList.remove('active'); }
+
+// ═══════════════════════════════════════════════════════════════════════
+// Device Limit: modal cuando el user pasa el límite de 2 dispositivos
+// ═══════════════════════════════════════════════════════════════════════
+let _deviceLimitContext = null; // guardamos info de qué se estaba intentando hacer
+
+function showDeviceLimitModal(email, context = null) {
+    _deviceLimitContext = context; // { action: 'premium' | 'elastic' | 'polymeter', onSuccess: fn }
+    document.getElementById('dlEmail').textContent = email;
+    document.getElementById('dlStatus').textContent = '';
+    document.getElementById('dlResetBtn').disabled = false;
+    document.getElementById('dlResetBtn').textContent = 'Resetear mis dispositivos';
+    document.getElementById('deviceLimitModal').classList.add('active');
+}
+
+function hideDeviceLimitModal() {
+    document.getElementById('deviceLimitModal').classList.remove('active');
+    _deviceLimitContext = null;
+}
+
+async function doResetDevices() {
+    const email = document.getElementById('dlEmail').textContent;
+    const btn = document.getElementById('dlResetBtn');
+    const status = document.getElementById('dlStatus');
+    if (!email || !email.includes('@')) return;
+
+    btn.disabled = true;
+    btn.textContent = 'Reseteando...';
+    status.textContent = '';
+
+    try {
+        const form = new FormData();
+        form.append('action', 'reset_devices');
+        form.append('email', email);
+        const r = await fetch('../api.php', { method: 'POST', body: form });
+        const d = await r.json();
+
+        if (d.success) {
+            status.style.color = '#10b981';
+            status.textContent = '✓ Dispositivos reseteados. Activando acceso...';
+
+            // Ahora que los devices se borraron, reintentar la acción original
+            setTimeout(async () => {
+                hideDeviceLimitModal();
+                if (_deviceLimitContext && _deviceLimitContext.onSuccess) {
+                    await _deviceLimitContext.onSuccess();
+                } else {
+                    // Sin contexto: recargar la página para que serverValidate haga su trabajo
+                    location.reload();
+                }
+            }, 1200);
+        } else if (d.code === 'COOLDOWN') {
+            status.style.color = '#ef4444';
+            status.textContent = `✗ ${d.error}`;
+            btn.disabled = true;
+            btn.textContent = `Disponible en ${d.days_left} días`;
+        } else {
+            status.style.color = '#ef4444';
+            status.textContent = '✗ ' + (d.error || 'No se pudo resetear');
+            btn.disabled = false;
+            btn.textContent = 'Reintentar';
+        }
+    } catch (e) {
+        status.style.color = '#ef4444';
+        status.textContent = '✗ Error de conexión';
+        btn.disabled = false;
+        btn.textContent = 'Reintentar';
+    }
+}
+
+document.getElementById('deviceLimitModal').addEventListener('click', e => {
+    if (e.target === document.getElementById('deviceLimitModal')) hideDeviceLimitModal();
+});
+
+// Banner discreto al cargar la página si el device no está registrado pero el user pagó
+function showDeviceLimitBanner(email) {
+    // Evitar duplicados
+    if (document.getElementById('deviceLimitBanner')) return;
+
+    const banner = document.createElement('div');
+    banner.id = 'deviceLimitBanner';
+    banner.style.cssText = `
+        position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%);
+        background: linear-gradient(135deg, #ef4444, #dc2626);
+        color: white; padding: 14px 20px; border-radius: 12px;
+        box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+        z-index: 10000; font-family: 'Barlow', sans-serif;
+        font-size: 0.9rem; max-width: 90%; display: flex; align-items: center; gap: 12px;
+        cursor: pointer;
+    `;
+    banner.innerHTML = `
+        <span>⚠️ Tu cuenta (${email}) ya tiene 2 dispositivos. Tocá para desbloquear este.</span>
+        <button style="background:white;color:#ef4444;border:none;padding:6px 12px;border-radius:6px;font-weight:700;cursor:pointer;white-space:nowrap;">Resetear</button>
+    `;
+    banner.onclick = () => {
+        document.body.removeChild(banner);
+        showDeviceLimitModal(email);
+    };
+    document.body.appendChild(banner);
+
+    // Auto-ocultar a los 15 segundos
+    setTimeout(() => { if (banner.parentNode) banner.parentNode.removeChild(banner); }, 15000);
+}
+
+// Recuperar acceso con solo el email (para usuarios que ya canjearon antes)
+async function recoverAccessByEmail() {
+    const email = document.getElementById('redeemEmail').value.trim().toLowerCase();
+    const status = document.getElementById('redeemStatus');
+
+    if (!email || !email.includes('@')) {
+        status.style.color = '#ef4444';
+        status.textContent = '⚠ Ingresá tu email para recuperar el acceso';
+        return;
+    }
+
+    status.style.color = '';
+    status.textContent = 'Verificando...';
+
+    // Usar el mismo device_id que el resto de la app (no crear uno aparte)
+    const deviceId = getDeviceId();
+
+    async function callAPI(action) {
+        try {
+            const form = new FormData();
+            form.append('action', action);
+            form.append('email', email);
+            form.append('device_id', deviceId);
+            const res = await fetch('https://kingmetronome.com/api.php', { method: 'POST', body: form });
+            return await res.json();
+        } catch (e) { return { success: false, error: 'network' }; }
+    }
+
+    try {
+        // Consultar los 3 endpoints en paralelo
+        const [premiumRes, elasticRes, polymeterRes] = await Promise.all([
+            callAPI('check_premium'),
+            callAPI('check_elastic'),
+            callAPI('check_polymeter')
+        ]);
+
+        // Política estricta: acceso solo si el device está registrado.
+        const hasAcc = (res, field) => res && res.success && res[field];
+        const hasPremium   = hasAcc(premiumRes, 'premium');
+        const hasElastic   = hasAcc(premiumRes, 'elastic') || hasAcc(elasticRes, 'elastic');
+        const hasPolymeter = hasAcc(polymeterRes, 'polymeter');
+
+        // Detectar si hay DEVICE_LIMIT para ofrecer reset
+        const hadDeviceLimit = [premiumRes, elasticRes, polymeterRes].some(r =>
+            r && r.code === 'DEVICE_LIMIT' && (r.premium || r.elastic || r.polymeter)
+        );
+
+        if (hasPremium || hasElastic || hasPolymeter) {
+            if (hasPremium)   localStorage.setItem(PREMIUM_KEY, 'true');
+            if (hasElastic)   localStorage.setItem(ELASTIC_KEY, 'true');
+            if (hasPolymeter) localStorage.setItem(POLYMETER_KEY, 'true');
+            localStorage.setItem('kingmetronome_email', email);
+
+            const products = [];
+            if (hasPremium)   products.push('Premium');
+            if (hasElastic)   products.push('Elastic');
+            if (hasPolymeter) products.push('Polimetría');
+
+            status.style.color = '#10b981';
+            status.innerHTML = `✓ Acceso recuperado: ${products.join(' + ')}`;
+
+            setTimeout(() => {
+                hideRedeemModal();
+                updateUI();
+            }, 1500);
+        } else if (hadDeviceLimit) {
+            // User pagó pero llegó al límite → ofrecer reset
+            status.style.color = '#f59e0b';
+            status.textContent = '⚠ Llegaste al límite de 2 dispositivos. Abriendo opciones...';
+            setTimeout(() => {
+                hideRedeemModal();
+                showDeviceLimitModal(email, {
+                    action: 'recover',
+                    onSuccess: async () => {
+                        // Reintentar recoverAccessByEmail tras el reset
+                        alert('✅ Dispositivos reseteados. Ingresá tu email de nuevo para activar el acceso.');
+                        showRedeemModal();
+                    }
+                });
+            }, 1500);
+        } else {
+            const err = premiumRes.error || elasticRes.error || polymeterRes.error || 'Sin acceso activo';
+            status.style.color = '#ef4444';
+            if (err === 'Email no registrado' || premiumRes.code === 'NOT_FOUND') {
+                status.textContent = '✗ Este email no tiene ningún acceso. Usá el canje normal con tu código.';
+            } else {
+                status.textContent = '✗ ' + err;
+            }
+        }
+    } catch (e) {
+        status.style.color = '#ef4444';
+        status.textContent = '✗ Error de conexión. Probá de nuevo.';
+    }
+}
+
+async function doRedeem() {
+    const email = document.getElementById('redeemEmail').value.trim().toLowerCase();
+    const code = document.getElementById('redeemCode').value.trim().toUpperCase();
+    const status = document.getElementById('redeemStatus');
+    const btn = document.getElementById('redeemBtn');
+
+    if (!email || !email.includes('@')) {
+        status.textContent = '⚠ Ingresá un email válido';
+        status.style.color = '#ef4444';
+        return;
+    }
+    if (!code || code.length < 5) {
+        status.textContent = '⚠ Ingresá el código completo';
+        status.style.color = '#ef4444';
+        return;
+    }
+
+    btn.disabled = true;
+    btn.textContent = 'Verificando...';
+    status.textContent = '';
+
+    try {
+        const form = new FormData();
+        form.append('action', 'redeem_code');
+        form.append('email', email);
+        form.append('code', code);
+        const res = await fetch('../api.php', { method: 'POST', body: form });
+        const data = await res.json();
+
+        if (data.success) {
+            // Activar en localStorage lo que el código otorga
+            if (data.grants.premium) localStorage.setItem(PREMIUM_KEY, 'true');
+            if (data.grants.elastic) localStorage.setItem(ELASTIC_KEY, 'true');
+            if (data.grants.polymeter) localStorage.setItem(POLYMETER_KEY, 'true');
+            localStorage.setItem('kingmetronome_email', email);
+
+            status.style.color = '#10b981';
+            status.innerHTML = `✓ ¡Código canjeado! Tenés ${data.months} meses de acceso a todo.<br><small style="color:var(--text-dim)">Vence: ${new Date(data.expires_at).toLocaleDateString()}</small>`;
+            btn.textContent = 'Canjeado ✓';
+
+            setTimeout(() => {
+                hideRedeemModal();
+                updateUI();
+                btn.disabled = false;
+                btn.textContent = 'Canjear';
+            }, 2500);
+        } else {
+            status.style.color = '#ef4444';
+            status.textContent = '✗ ' + (data.error || 'No se pudo canjear');
+            btn.disabled = false;
+            btn.textContent = 'Canjear';
+        }
+    } catch (e) {
+        status.style.color = '#ef4444';
+        status.textContent = '✗ Error de conexión. Probá de nuevo.';
+        btn.disabled = false;
+        btn.textContent = 'Canjear';
+    }
+}
+
+document.getElementById('emailModal').onclick   = e => { if(e.target===document.getElementById('emailModal'))   hideEmailModal(); };
+document.getElementById('paymentModal').onclick  = e => { if(e.target===document.getElementById('paymentModal'))  hidePaymentModal(); };
+document.getElementById('restoreModal').onclick  = e => { if(e.target===document.getElementById('restoreModal'))  hideRestoreModal(); };
+
+document.getElementById('continueToPayment').onclick = async function() {
+    const email = document.getElementById('paymentEmail').value.trim().toLowerCase();
+    const status = document.getElementById('emailStatus');
+    if (!email || !email.includes('@')) { status.textContent=t('invalidEmail'); status.className='modal-status error'; return; }
+    currentEmail=email; localStorage.setItem('kingmetronome_email',email);
+
+    this.disabled = true;
+    status.textContent = t('verifying');
+    status.className = 'modal-status';
+
+    try {
+        if (window._buyingPolymeter) {
+            // Flujo Polymeter: verificar SOLO si ya tiene Polymeter (Premium NO lo incluye)
+            const r = await fetch('../api.php?action=check_polymeter', {
+                method:'POST',
+                headers:{'Content-Type':'application/x-www-form-urlencoded'},
+                body:`email=${encodeURIComponent(email)}&device_id=${encodeURIComponent(getDeviceId())}`
+            });
+            const d = await r.json();
+            if (d.success && d.polymeter) {
+                // Ya tiene Polymeter → restaurar
+                localStorage.setItem('kingmetronome_polymeter', 'true');
+                localStorage.setItem('kingmetronome_email', email);
+                updateUI();
+                status.textContent = '✅ Polimetría restaurada';
+                status.className = 'modal-status success';
+                window._buyingPolymeter = false;
+                setTimeout(hideEmailModal, 1500);
+                this.disabled = false;
+                return;
+            } else if (d.code === 'DEVICE_LIMIT' && d.polymeter) {
+                // Tiene Polymeter pero llegó al límite → ofrecer reset
+                window._buyingPolymeter = false;
+                this.disabled = false;
+                hideEmailModal();
+                showDeviceLimitModal(email, {
+                    action: 'polymeter',
+                    onSuccess: async () => {
+                        const r2 = await fetch('../api.php?action=check_polymeter', {
+                            method:'POST',
+                            headers:{'Content-Type':'application/x-www-form-urlencoded'},
+                            body:`email=${encodeURIComponent(email)}&device_id=${encodeURIComponent(getDeviceId())}`
+                        });
+                        const d2 = await r2.json();
+                        if (d2.success && d2.polymeter) {
+                            localStorage.setItem('kingmetronome_polymeter', 'true');
+                            localStorage.setItem('kingmetronome_email', email);
+                            updateUI();
+                            alert('✅ Polimetría activada en este dispositivo');
+                        }
+                    }
+                });
+                return;
+            }
+            // No compró → ir al pago de Polymeter
+            window._buyingPolymeter = false;
+            this.disabled = false;
+            status.textContent = '';
+            showPolymeterPaymentModal();
+        } else if (window._buyingElastic) {
+            // Flujo Elastic: verificar SOLO si ya tiene Elastic (independiente de Premium)
+            const r = await fetch('../api.php?action=check_elastic', {
+                method:'POST',
+                headers:{'Content-Type':'application/x-www-form-urlencoded'},
+                body:`email=${encodeURIComponent(email)}&device_id=${encodeURIComponent(getDeviceId())}`
+            });
+            const d = await r.json();
+            if (d.success && d.elastic) {
+                // Ya tiene Elastic → restaurar
+                localStorage.setItem('kingmetronome_elastic', 'true');
+                localStorage.setItem('kingmetronome_email', email);
+                updateUI();
+                status.textContent = '✅ Elastic restaurado';
+                status.className = 'modal-status success';
+                window._buyingElastic = false;
+                setTimeout(hideEmailModal, 1500);
+                this.disabled = false;
+                return;
+            } else if (d.code === 'DEVICE_LIMIT' && d.elastic) {
+                // Tiene Elastic pero llegó al límite → ofrecer reset
+                window._buyingElastic = false;
+                this.disabled = false;
+                hideEmailModal();
+                showDeviceLimitModal(email, {
+                    action: 'elastic',
+                    onSuccess: async () => {
+                        const r2 = await fetch('../api.php?action=check_elastic', {
+                            method:'POST',
+                            headers:{'Content-Type':'application/x-www-form-urlencoded'},
+                            body:`email=${encodeURIComponent(email)}&device_id=${encodeURIComponent(getDeviceId())}`
+                        });
+                        const d2 = await r2.json();
+                        if (d2.success && d2.elastic) {
+                            localStorage.setItem('kingmetronome_elastic', 'true');
+                            localStorage.setItem('kingmetronome_email', email);
+                            updateUI();
+                            alert('✅ Elastic Phrase activado en este dispositivo');
+                        }
+                    }
+                });
+                return;
+            }
+            // No compró → ir al pago de Elastic
+            window._buyingElastic = false;
+            this.disabled = false;
+            status.textContent = '';
+            showElasticPaymentModal();
+        } else {
+            // Flujo Premium: verificar si ya tiene Premium
+            const r = await fetch('../api.php?action=check_premium', {
+                method:'POST',
+                headers:{'Content-Type':'application/x-www-form-urlencoded'},
+                body:`email=${encodeURIComponent(email)}&device_id=${encodeURIComponent(getDeviceId())}`
+            });
+            const d = await r.json();
+            if (d.success && d.premium) {
+                setPremium(true, email);
+                status.textContent = '✅ Premium restaurado';
+                status.className = 'modal-status success';
+                setTimeout(hideEmailModal, 1500);
+                this.disabled = false;
+                return;
+            } else if (d.code === 'DEVICE_LIMIT' && d.premium) {
+                // Tiene Premium pero llegó al límite → ofrecer reset
+                this.disabled = false;
+                hideEmailModal();
+                showDeviceLimitModal(email, {
+                    action: 'premium',
+                    onSuccess: async () => {
+                        const r2 = await fetch('../api.php?action=check_premium', {
+                            method:'POST',
+                            headers:{'Content-Type':'application/x-www-form-urlencoded'},
+                            body:`email=${encodeURIComponent(email)}&device_id=${encodeURIComponent(getDeviceId())}`
+                        });
+                        const d2 = await r2.json();
+                        if (d2.success && d2.premium) {
+                            setPremium(true, email);
+                            alert('✅ Premium activado en este dispositivo');
+                        }
+                    }
+                });
+                return;
+            }
+            // No compró → ir al pago de Premium
+            this.disabled = false;
+            status.textContent = '';
+            showPaymentModal();
+        }
+    } catch(e) {
+        // Si falla la verificación, igual seguimos al pago (no bloqueamos al usuario)
+        this.disabled = false;
+        status.textContent = '';
+        if (window._buyingPolymeter) {
+            window._buyingPolymeter = false;
+            showPolymeterPaymentModal();
+        } else if (window._buyingElastic) {
+            window._buyingElastic = false;
+            showElasticPaymentModal();
+        } else {
+            showPaymentModal();
+        }
+    }
+};
+
+document.getElementById('restoreBtn').onclick = async function() {
+    const email=document.getElementById('restoreEmail').value.trim().toLowerCase();
+    const status=document.getElementById('restoreStatus');
+    if (!email||!email.includes('@')) { status.textContent=t('invalidEmail'); status.className='modal-status error'; return; }
+    this.disabled=true; status.textContent=t('verifying'); status.className='modal-status';
+    try {
+        const r=await fetch('../api.php?action=check_premium',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:`email=${encodeURIComponent(email)}&device_id=${encodeURIComponent(getDeviceId())}`});
+        const d=await r.json();
+
+        if (d.success && d.premium) {
+            setPremium(true, email);
+            status.textContent=t('restored');
+            status.className='modal-status success';
+            setTimeout(hideRestoreModal,1500);
+        } else if (d.code === 'DEVICE_LIMIT' && d.premium) {
+            // Usuario tiene Premium pero llegó al límite → ofrecer reset
+            hideRestoreModal();
+            showDeviceLimitModal(email, {
+                action: 'premium',
+                onSuccess: async () => {
+                    // Volver a intentar el restore después del reset
+                    const r2 = await fetch('../api.php?action=check_premium',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:`email=${encodeURIComponent(email)}&device_id=${encodeURIComponent(getDeviceId())}`});
+                    const d2 = await r2.json();
+                    if (d2.success && d2.premium) {
+                        setPremium(true, email);
+                        alert('✅ Premium activado en este dispositivo');
+                    } else {
+                        alert('⚠ Algo falló. Refrescá la página.');
+                    }
+                }
+            });
+        } else {
+            status.textContent=t('notFound');
+            status.className='modal-status error';
+        }
+    } catch(e) { status.textContent=t('serverError'); status.className='modal-status error'; }
+    this.disabled=false;
+};
+
+function initPayPal() {
+    if (paypalRendered) return;
+    const container=document.getElementById('paypal-button-container');
+    if (typeof paypal==='undefined') { container.innerHTML='<p class="paypal-error">'+t('paypalError')+'</p>'; return; }
+    container.innerHTML=''; paypalRendered=true;
+    paypal.Buttons({
+        style:{layout:'vertical',color:'gold',shape:'rect'},
+        createOrder:(data,actions)=>actions.order.create({purchase_units:[{description:'KingMetronome Premium',amount:{value:'9.99',currency_code:'USD'}}]}),
+        onApprove:(data,actions)=>actions.order.capture().then(details=>{
+            registerPayment('paypal'); setPremium(true,currentEmail); hidePaymentModal();
+            alert(t('thanks')+' '+details.payer.name.given_name+t('premiumActivated'));
+        })
+    }).render('#paypal-button-container');
+}
+
+// ═══════════════════════════════════════════════════════════
+// STRIPE - Pago con tarjeta internacional
+// ═══════════════════════════════════════════════════════════
+const STRIPE_LINKS = {
+    premium:   'https://buy.stripe.com/7sY00d8AP7WN0Lhg6veAg04',
+    elastic:   'https://buy.stripe.com/3cIaER9ETa4V79F4nNeAg01',
+    polymeter: 'https://buy.stripe.com/00w00d2cr1yp79F9I7eAg02'
+};
+
+function pagarConStripe() {
+    // Validar que tengamos email
+    if (!currentEmail || !currentEmail.includes('@')) {
+        alert('Ingresá tu email primero');
+        return;
+    }
+    
+    // Guardar email en localStorage para cuando vuelva de Stripe
+    localStorage.setItem('kingmetronome_email', currentEmail);
+    
+    // Determinar qué producto se compra
+    let product = 'premium';
+    if (window._elasticPayment) product = 'elastic';
+    else if (window._polymeterPayment) product = 'polymeter';
+    
+    // Guardar qué producto para cuando vuelva de Stripe
+    localStorage.setItem('kingmetronome_mp_product', product);
+    
+    const stripeUrl = STRIPE_LINKS[product];
+    if (!stripeUrl) {
+        alert('Error: producto no encontrado');
+        return;
+    }
+    
+    // Pasar email preladeado como query param para que Stripe lo autocomplete
+    const urlWithEmail = `${stripeUrl}?prefilled_email=${encodeURIComponent(currentEmail)}`;
+    
+    // Redirigir al checkout de Stripe
+    window.location.href = urlWithEmail;
+}
+
+async function pagarConMercadoPago() {
+    const btn=document.getElementById('mp-button');
+    btn.disabled=true; btn.innerHTML=t('redirecting');
+    localStorage.setItem('kingmetronome_email',currentEmail);
+    
+    // Determinar qué producto se está pagando
+    let product = 'premium'; // default
+    if (window._elasticPayment) product = 'elastic';
+    else if (window._polymeterPayment) product = 'polymeter';
+    
+    // Guardar qué producto estoy comprando, para cuando vuelva de MercadoPago
+    localStorage.setItem('kingmetronome_mp_product', product);
+    
+    try {
+        const r=await fetch('../mp_crear_pago.php',{
+            method:'POST',
+            headers:{'Content-Type':'application/json'},
+            body: JSON.stringify({ product: product, email: currentEmail })
+        });
+        const d=await r.json();
+        if (d.success&&d.init_point) { window.location.href=d.init_point; } else { throw new Error(); }
+    } catch(e) {
+        alert(t('mpError')); btn.disabled=false;
+        btn.innerHTML='<img src="https://http2.mlstatic.com/frontend-assets/mp-web-navigation/ui-navigation/6.6.92/mercadopago/logo__large.png" alt="MP"> '+t('mlPayMP');
+    }
+}
+
+async function registerPayment(src) {
+    try { await fetch('../api.php?action=register_payment',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:`email=${encodeURIComponent(currentEmail)}&device_id=${encodeURIComponent(getDeviceId())}&payment_source=${encodeURIComponent(src)}`}); }
+    catch(e) { console.error('Error registering payment:',e); }
+}
+
+
+function showElasticPaymentModal() {
+    hideEmailModal();
+    document.getElementById('displayEmail').textContent = currentEmail;
+    resetPaypalContainer();
+    window._elasticPayment = true;
+    window._polymeterPayment = false;
+    document.getElementById('mlModalTitle').textContent = '⚡ Elastic Phrase';
+    document.getElementById('mlModalDesc').textContent = 'Pago único de $3,99 USD - Acceso permanente';
+    document.getElementById('paymentAmount').innerHTML = '$3,99 <span style="font-size:1rem;font-weight:400;color:var(--text-muted)">USD</span>';
+    document.getElementById('paymentModal').classList.add('active');
+}
+
+let elasticPaypalRendered = false;
+function initElasticPayPal() {
+    if (elasticPaypalRendered) return;
+    const container = document.getElementById('paypal-button-container');
+    if (typeof paypal === 'undefined') { container.innerHTML = '<p class="paypal-error">PayPal no disponible</p>'; return; }
+    container.innerHTML = ''; elasticPaypalRendered = true;
+    paypal.Buttons({
+        style: { layout:'vertical', color:'gold', shape:'rect' },
+        createOrder: (data, actions) => actions.order.create({ purchase_units:[{ description:'KingMetronome Elastic Phrase', amount:{value:'3.99', currency_code:'USD'} }] }),
+        onApprove: (data, actions) => actions.order.capture().then(async details => {
+            await registerElasticPayment('paypal');
+            localStorage.setItem('kingmetronome_elastic', 'true');
+            updateUI();
+            hidePaymentModal();
+            alert('✅ Elastic Phrase activado. ¡Gracias ' + details.payer.name.given_name + '!');
+        })
+    }).render('#paypal-button-container');
+}
+
+async function registerElasticPayment(src) {
+    try {
+        await fetch('../api.php?action=register_elastic_payment', {
+            method: 'POST',
+            headers: {'Content-Type': 'application/x-www-form-urlencoded'},
+            body: `email=${encodeURIComponent(currentEmail)}&device_id=${encodeURIComponent(getDeviceId())}&payment_source=${encodeURIComponent(src)}`
+        });
+    } catch(e) { console.error('Error registering elastic payment:', e); }
+}
+
+function showElasticModal() {
+    const tx = {
+        es:{desc:'Módulo add-on · Pago único',sub:'Frases elásticas con subdivisiones y pesos',btn:'Comprar Elastic Phrase $3,99',restore:'Ya compré',cancel:'Cancelar'},
+        en:{desc:'Add-on module · One-time payment',sub:'Elastic phrases with subdivisions and weights',btn:'Buy Elastic Phrase $3.99',restore:'Already purchased',cancel:'Cancel'},
+        fr:{desc:'Module add-on · Paiement unique',sub:'Phrases élastiques avec subdivisions et poids',btn:'Acheter Elastic Phrase $3,99',restore:'Déjà acheté',cancel:'Annuler'}
+    }[currentLang] || {desc:'Add-on module',sub:'Elastic phrases',btn:'Buy $3.99',restore:'Already purchased',cancel:'Cancel'};
+    document.getElementById('mlElasticDesc').textContent    = tx.desc;
+    document.getElementById('mlElasticSub').textContent     = tx.sub;
+    document.getElementById('mlElasticBtn').textContent     = tx.btn;
+    document.getElementById('mlElasticRestore').textContent = tx.restore;
+    document.getElementById('mlElasticCancel').textContent  = tx.cancel;
+    document.getElementById('elasticModal').classList.add('active');
+}
+function hideElasticModal() { document.getElementById('elasticModal').classList.remove('active'); }
+document.getElementById('elasticModal').addEventListener('click', e => { if(e.target===document.getElementById('elasticModal')) hideElasticModal(); });
+function buyElastic() {
+    hideElasticModal();
+    currentEmail = localStorage.getItem('kingmetronome_email') || '';
+    document.getElementById('paymentEmail').value = currentEmail;
+    window._buyingElastic = true;
+    showEmailModal();
+}
+
+async function restoreElastic() {
+    hideElasticModal();
+    // Ask for email
+    const email = prompt('Ingresá el email con el que compraste Elastic Phrase:');
+    if (!email || !email.includes('@')) return;
+    const emailLower = email.trim().toLowerCase();
+    try {
+        const r = await fetch('../api.php?action=check_elastic', {
+            method: 'POST',
+            headers: {'Content-Type': 'application/x-www-form-urlencoded'},
+            body: `email=${encodeURIComponent(emailLower)}&device_id=${encodeURIComponent(getDeviceId())}`
+        });
+        const d = await r.json();
+        if (d.success && d.elastic) {
+            localStorage.setItem('kingmetronome_elastic', 'true');
+            localStorage.setItem('kingmetronome_email', emailLower);
+            updateUI();
+            alert('✅ Elastic Phrase restaurado correctamente.');
+        } else if (d.code === 'DEVICE_LIMIT' && d.elastic) {
+            showDeviceLimitModal(emailLower, {
+                action: 'elastic',
+                onSuccess: async () => {
+                    const r2 = await fetch('../api.php?action=check_elastic', {
+                        method: 'POST',
+                        headers: {'Content-Type': 'application/x-www-form-urlencoded'},
+                        body: `email=${encodeURIComponent(emailLower)}&device_id=${encodeURIComponent(getDeviceId())}`
+                    });
+                    const d2 = await r2.json();
+                    if (d2.success && d2.elastic) {
+                        localStorage.setItem('kingmetronome_elastic', 'true');
+                        localStorage.setItem('kingmetronome_email', emailLower);
+                        updateUI();
+                        alert('✅ Elastic Phrase activado en este dispositivo');
+                    }
+                }
+            });
+        } else {
+            alert('No encontramos una compra de Elastic Phrase para ese email.');
+        }
+    } catch(e) {
+        alert('Error de conexión. Intentá de nuevo.');
+    }
+}
+
+/* ═════ POLYMETER ADD-ON ═════ */
+function showPolymeterModal() {
+    const tx = {
+        es:{title:'Polimetría',desc:'Módulo add-on · Pago único',sub:'Dos compases simultáneos al mismo pulso',btn:'Comprar Polimetría $1,99',restore:'Ya compré',cancel:'Cancelar'},
+        en:{title:'Polymeter',desc:'Add-on module · One-time payment',sub:'Two simultaneous meters at the same pulse',btn:'Buy Polymeter $1.99',restore:'Already purchased',cancel:'Cancel'},
+        fr:{title:'Polymétrie',desc:'Module add-on · Paiement unique',sub:'Deux mesures simultanées au même pouls',btn:'Acheter Polymétrie $1,99',restore:'Déjà acheté',cancel:'Annuler'}
+    }[currentLang] || {title:'Polymeter',desc:'Add-on',sub:'Two meters at once',btn:'Buy $1.99',restore:'Already purchased',cancel:'Cancel'};
+    document.getElementById('mlPolyTitle').textContent   = tx.title;
+    document.getElementById('mlPolyDesc').textContent    = tx.desc;
+    document.getElementById('mlPolySub').textContent     = tx.sub;
+    document.getElementById('mlPolyBtn').textContent     = tx.btn;
+    document.getElementById('mlPolyRestore').textContent = tx.restore;
+    document.getElementById('mlPolyCancel').textContent  = tx.cancel;
+    document.getElementById('polymeterModal').classList.add('active');
+}
+function hidePolymeterModal() { document.getElementById('polymeterModal').classList.remove('active'); }
+document.getElementById('polymeterModal').addEventListener('click', e => { if(e.target===document.getElementById('polymeterModal')) hidePolymeterModal(); });
+
+function buyPolymeter() {
+    hidePolymeterModal();
+    currentEmail = localStorage.getItem('kingmetronome_email') || '';
+    document.getElementById('paymentEmail').value = currentEmail;
+    window._buyingPolymeter = true;
+    showEmailModal();
+}
+
+async function restorePolymeter() {
+    hidePolymeterModal();
+    const email = prompt('Ingresá el email con el que compraste Polimetría:');
+    if (!email || !email.includes('@')) return;
+    const emailLower = email.trim().toLowerCase();
+    try {
+        const r = await fetch('../api.php?action=check_polymeter', {
+            method: 'POST',
+            headers: {'Content-Type': 'application/x-www-form-urlencoded'},
+            body: `email=${encodeURIComponent(emailLower)}&device_id=${encodeURIComponent(getDeviceId())}`
+        });
+        const d = await r.json();
+        if (d.success && d.polymeter) {
+            localStorage.setItem('kingmetronome_polymeter', 'true');
+            localStorage.setItem('kingmetronome_email', emailLower);
+            updateUI();
+            alert('✅ Polimetría restaurada correctamente.');
+        } else if (d.code === 'DEVICE_LIMIT' && d.polymeter) {
+            showDeviceLimitModal(emailLower, {
+                action: 'polymeter',
+                onSuccess: async () => {
+                    const r2 = await fetch('../api.php?action=check_polymeter', {
+                        method: 'POST',
+                        headers: {'Content-Type': 'application/x-www-form-urlencoded'},
+                        body: `email=${encodeURIComponent(emailLower)}&device_id=${encodeURIComponent(getDeviceId())}`
+                    });
+                    const d2 = await r2.json();
+                    if (d2.success && d2.polymeter) {
+                        localStorage.setItem('kingmetronome_polymeter', 'true');
+                        localStorage.setItem('kingmetronome_email', emailLower);
+                        updateUI();
+                        alert('✅ Polimetría activada en este dispositivo');
+                    }
+                }
+            });
+        } else {
+            alert('No encontramos una compra de Polimetría para ese email.');
+        }
+    } catch(e) {
+        alert('Error de conexión. Intentá de nuevo.');
+    }
+}
+
+function showPolymeterPaymentModal() {
+    hideEmailModal();
+    document.getElementById('displayEmail').textContent = currentEmail;
+    resetPaypalContainer();
+    window._polymeterPayment = true;
+    window._elasticPayment = false;
+    document.getElementById('mlModalTitle').textContent = '◎ Polimetría';
+    document.getElementById('mlModalDesc').textContent = 'Pago único de $1,99 USD - Acceso permanente';
+    document.getElementById('paymentAmount').innerHTML = '$1,99 <span style="font-size:1rem;font-weight:400;color:var(--text-muted)">USD</span>';
+    document.getElementById('paymentModal').classList.add('active');
+}
+
+let polymeterPaypalRendered = false;
+function initPolymeterPayPal() {
+    if (polymeterPaypalRendered) return;
+    const container = document.getElementById('paypal-button-container');
+    if (typeof paypal === 'undefined') { container.innerHTML = '<p class="paypal-error">PayPal no disponible</p>'; return; }
+    container.innerHTML = ''; polymeterPaypalRendered = true;
+    paypal.Buttons({
+        style:{ layout:'vertical', color:'silver', shape:'rect' },
+        createOrder: (data, actions) => actions.order.create({ purchase_units:[{ description:'KingMetronome Polymeter', amount:{value:'1.99', currency_code:'USD'} }] }),
+        onApprove: (data, actions) => actions.order.capture().then(async details => {
+            await registerPolymeterPayment('paypal');
+            localStorage.setItem('kingmetronome_polymeter', 'true');
+            updateUI();
+            hidePaymentModal();
+            alert('✅ Polimetría activada. ¡Gracias ' + details.payer.name.given_name + '!');
+        })
+    }).render('#paypal-button-container');
+}
+
+async function registerPolymeterPayment(src) {
+    try {
+        await fetch('../api.php?action=register_polymeter_payment', {
+            method: 'POST',
+            headers: {'Content-Type': 'application/x-www-form-urlencoded'},
+            body: `email=${encodeURIComponent(currentEmail)}&device_id=${encodeURIComponent(getDeviceId())}&payment_source=${encodeURIComponent(src)}`
+        });
+    } catch(e) { console.error('Error registering polymeter payment:', e); }
+}
+/* ═════ FIN POLYMETER ═════ */
+
+/* ═════ MICRORITMO (by Malcolm Braff) ═════ */
+function showMicroritmoModal() { document.getElementById('microritmoModal').classList.add('active'); }
+function hideMicroritmoModal() { document.getElementById('microritmoModal').classList.remove('active'); }
+document.getElementById('microritmoModal').addEventListener('click', e => {
+    if(e.target===document.getElementById('microritmoModal')) hideMicroritmoModal();
+});
+
+function buyMicroritmo() {
+    // En iOS: el botón se rewirea a purchaseProduct(IAP_MICRORHYTHM) en injectAppleButtons/rewire.
+    // En web: arranca flujo de email para Stripe/MP/PayPal.
+    hideMicroritmoModal();
+    currentEmail = localStorage.getItem('kingmetronome_email') || '';
+    const emailInput = document.getElementById('paymentEmail');
+    if (emailInput) emailInput.value = currentEmail;
+    window._buyingMicroritmo = true;
+    window._buyingPolymeter = false;
+    window._buyingElastic = false;
+    if (typeof showEmailModal === 'function') showEmailModal();
+}
+
+async function restoreMicroritmo() {
+    hideMicroritmoModal();
+    // En iOS, "Ya compré" llama a restorePurchases() de StoreKit (rewireado en injectAppleButtons)
+    // En web, pide email y consulta al servidor.
+    const email = prompt('Ingresá el email con el que compraste Microritmo:');
+    if (!email || !email.includes('@')) return;
+    const emailLower = email.trim().toLowerCase();
+    try {
+        const r = await fetch('https://kingmetronome.com/api.php?action=check_microritmo', {
+            method: 'POST',
+            headers: {'Content-Type': 'application/x-www-form-urlencoded'},
+            body: `email=${encodeURIComponent(emailLower)}&device_id=${encodeURIComponent(getDeviceId())}`
+        });
+        const d = await r.json();
+        if (d.success && d.microritmo) {
+            localStorage.setItem(MICRO_KEY, 'true');
+            localStorage.setItem('kingmetronome_iap_microritmo', 'true');
+            localStorage.setItem('kingmetronome_email', emailLower);
+            updateUI();
+            alert('✅ Microritmo restaurado correctamente.');
+        } else {
+            alert('No encontramos una compra de Microritmo para ese email.');
+        }
+    } catch(e) {
+        alert('Error de conexión. Intentá de nuevo.');
+    }
+}
+/* ═════ FIN MICRORITMO ═════ */
+
+document.addEventListener('click', e => {
+    const card = e.target.closest('.card');
+    if (!card) return;
+    // Unificado: los add-ons navegan si hay acceso (Premium o flag viejo),
+    // si no, caen al modal de Premium como cualquier módulo bloqueado.
+    if (card.dataset.m === 'elastic') {
+        e.preventDefault();
+        if (hasElastic()) window.location.href = 'subdiv_sequencer.html';
+        else showPremiumBanner();
+    } else if (card.dataset.m === 'polymeter') {
+        e.preventDefault();
+        if (hasPolymeter()) window.location.href = 'polymeter.html';
+        else showPremiumBanner();
+    } else if (card.classList.contains('locked')) {
+        e.preventDefault();
+        e.stopPropagation();
+        showPremiumBanner();
+    }
+});
+
+applyLang(currentLang);
+
+// =======================================================================
+// VALIDACIÓN ANTI-HACK: Al cargar la página, validar contra el servidor
+// que el premium/elastic/polymeter del localStorage sea real.
+// Esto evita que alguien abra la consola y ponga localStorage = true.
+// =======================================================================
+(async function serverValidateAccess() {
+    // CRÍTICO: en la app iOS, la fuente de verdad es StoreKit (Apple), NO el MySQL.
+    // Los usuarios que canjean código en App Store no están en nuestra base, así que
+    // no debemos sobrescribir el localStorage con lo que diga el server.
+    // verifyIAPOnStartup() se encargará de validar contra Apple.
+    var _isNativeApp = false;
+    try { _isNativeApp = (typeof cordova !== 'undefined' && (cordova.platformId === 'ios' || cordova.platformId === 'android')); } catch(e){}
+    if (_isNativeApp) {
+        console.log('[serverValidate] Saltado en iOS app — la fuente de verdad es StoreKit');
+        return;
+    }
+    
+    const email = localStorage.getItem('kingmetronome_email');
+    
+    // Si no hay email, no hay forma legítima de tener premium.
+    // Forzar todos los flags a false si están en true.
+    if (!email || !email.includes('@')) {
+        if (localStorage.getItem(PREMIUM_KEY) === 'true') localStorage.setItem(PREMIUM_KEY, 'false');
+        if (localStorage.getItem(ELASTIC_KEY) === 'true') localStorage.setItem(ELASTIC_KEY, 'false');
+        if (localStorage.getItem(POLYMETER_KEY) === 'true') localStorage.setItem(POLYMETER_KEY, 'false');
+        updateUI();
+        return;
+    }
+    
+    // Usar el mismo device_id que el resto de la app (clave unificada)
+    const deviceId = getDeviceId();
+    
+    async function callAPI(action) {
+        try {
+            const form = new FormData();
+            form.append('action', action);
+            form.append('email', email);
+            form.append('device_id', deviceId);
+            const res = await fetch('https://kingmetronome.com/api.php', { method: 'POST', body: form });
+            return await res.json();
+        } catch (e) { return { success: false, error: 'network' }; }
+    }
+    
+    try {
+        // Consultar los 3 endpoints en paralelo
+        const [premiumRes, elasticRes, polymeterRes] = await Promise.all([
+            callAPI('check_premium'),
+            callAPI('check_elastic'),
+            callAPI('check_polymeter')
+        ]);
+        
+        // Si la red falla, NO cambiar nada (dejar offline usando localStorage)
+        // Solo validar cuando tengamos respuesta real del servidor
+        const allNetwork = [premiumRes, elasticRes, polymeterRes].every(r => r.error === 'network');
+        if (allNetwork) {
+            console.log('[serverValidate] Sin conexión, manteniendo estado local');
+            return;
+        }
+        
+        // Política estricta: solo hay acceso si el device está registrado en la base.
+        // DEVICE_LIMIT significa "pagaste, pero este device no está registrado y no entra".
+        const hasAccess = (res, field) => {
+            if (!res) return false;
+            return res.success && res[field];
+        };
+
+        const serverPremium   = hasAccess(premiumRes, 'premium');
+        const serverElastic   = hasAccess(premiumRes, 'elastic') || hasAccess(elasticRes, 'elastic');
+        const serverPolymeter = hasAccess(polymeterRes, 'polymeter');
+
+        // Sincronizar localStorage con lo que diga el servidor
+        let changed = false;
+        if (localStorage.getItem(PREMIUM_KEY) !== (serverPremium ? 'true' : 'false')) {
+            localStorage.setItem(PREMIUM_KEY, serverPremium ? 'true' : 'false');
+            changed = true;
+        }
+        if (localStorage.getItem(ELASTIC_KEY) !== (serverElastic ? 'true' : 'false')) {
+            localStorage.setItem(ELASTIC_KEY, serverElastic ? 'true' : 'false');
+            changed = true;
+        }
+        if (localStorage.getItem(POLYMETER_KEY) !== (serverPolymeter ? 'true' : 'false')) {
+            localStorage.setItem(POLYMETER_KEY, serverPolymeter ? 'true' : 'false');
+            changed = true;
+        }
+
+        if (changed) {
+            console.log('[serverValidate] Estado sincronizado desde servidor');
+            updateUI();
+        }
+
+        // Si alguno dio DEVICE_LIMIT con producto true → el user pagó pero este device no está registrado
+        const hadDeviceLimit = [premiumRes, elasticRes, polymeterRes].some(r =>
+            r && r.code === 'DEVICE_LIMIT' && (r.premium || r.elastic || r.polymeter)
+        );
+        if (hadDeviceLimit && !serverPremium && !serverElastic && !serverPolymeter) {
+            // Mostrar banner discreto (no modal — no interrumpir la navegación al cargar)
+            showDeviceLimitBanner(email);
+        }
+    } catch(e) {
+        console.log('[serverValidate] error:', e);
+    }
+})();
+
+updateUI();
+
+// =======================================================================
+// iOS / StoreKit integration — solo activo si la app corre en Cordova iOS
+// =======================================================================
+// Detecta plataforma nativa: 'ios', 'android' o null (web)
+const NATIVE_PLATFORM = (() => {
+    try {
+        if (typeof cordova !== 'undefined') {
+            if (cordova.platformId === 'ios') return 'ios';
+            if (cordova.platformId === 'android') return 'android';
+        }
+    } catch(e) {}
+    return null;
+})();
+
+// IS_IOS_APP ahora significa "app nativa" (iOS o Android). Mantengo el nombre
+// para no romper las referencias existentes. cordova-plugin-purchase maneja
+// StoreKit (iOS) y Google Play Billing (Android) con la misma API.
+const IS_IOS_APP = (NATIVE_PLATFORM !== null);
+
+// Product IDs (deben coincidir EXACTAMENTE con App Store Connect y Play Console)
+const IAP_PREMIUM    = 'com.kingmetronome.app.premium';
+const IAP_ELASTIC    = 'com.kingmetronome.app.elastic';
+const IAP_POLYMETER  = 'com.kingmetronome.app.polymeter';
+const IAP_MICRORHYTHM = 'com.kingmetronome.app.microrhythm';
+
+let iapStore = null;
+let iapReady = false;
+
+if (IS_IOS_APP) {
+    // Paso 1: adaptar UI para iOS (ocultar métodos que Apple no permite)
+    document.addEventListener('DOMContentLoaded', adaptUIForIOS);
+    // Por si DOMContentLoaded ya pasó
+    if (document.readyState !== 'loading') adaptUIForIOS();
+    
+    // Paso 2: esperar a Cordova listo e inicializar StoreKit
+    document.addEventListener('deviceready', initIAP, false);
+}
+
+function adaptUIForIOS() {
+    // Ocultar botón "Canjear código" en banner principal (Apple no acepta códigos externos para contenido pago)
+    const btnRedeem = document.getElementById('btnRedeem');
+    if (btnRedeem) btnRedeem.style.display = 'none';
+    
+    // Ocultar botón "Canjear código" del nuevo modal estilo App Store
+    const mlLockedRedeem = document.getElementById('mlLockedRedeem');
+    if (mlLockedRedeem) mlLockedRedeem.style.display = 'none';
+    
+    // Ocultar Stripe (nuevo en versión web), PayPal, MercadoPago en todos los modales
+    const hideSelectors = [
+        '#stripe-button',
+        '#paypal-button-container',
+        '#paypal-elastic-container', 
+        '#paypal-polymeter-container',
+        '.mp-btn',
+        '.paypal-btn',
+        '.payment-divider',
+        '.paypal-loading',
+        '[data-payment="stripe"]',
+        '[data-payment="paypal"]',
+        '[data-payment="mercadopago"]'
+    ];
+    hideSelectors.forEach(sel => {
+        document.querySelectorAll(sel).forEach(el => {
+            el.style.display = 'none';
+        });
+    });
+    
+    // Recablear botones existentes para que vayan DIRECTO a Apple StoreKit
+    rewireIOSButtons();
+    // Reintentar después por si algún elemento se renderiza más tarde (modales lazy-loaded)
+    setTimeout(rewireIOSButtons, 500);
+    setTimeout(rewireIOSButtons, 1500);
+    
+    // Inyectar botones "Comprar con Apple" en los modales que no tengan
+    injectAppleButtons();
+}
+
+function rewireIOSButtons() {
+    // Helper para recablear sin duplicar (usa dataset.iosRewired como flag)
+    function rewire(id, handler) {
+        const el = document.getElementById(id);
+        if (el && !el.dataset.iosRewired) {
+            el.removeAttribute('onclick');
+            el.onclick = handler;
+            el.dataset.iosRewired = '1';
+            console.log('[iOS] ' + id + ' recableado a Apple');
+        }
+    }
+    
+    // ─── Banner principal ───
+    rewire('btnUnlock',  () => purchaseProduct(IAP_PREMIUM));
+    rewire('btnRestore', () => restorePurchases());
+    
+    // ─── Nuevo modal estilo App Store (premiumLockedModal) ───
+    rewire('mlLockedBuy',     () => { hidePremiumLockedModal(); purchaseProduct(IAP_PREMIUM); });
+    rewire('mlLockedRestore', () => { hidePremiumLockedModal(); restorePurchases(); });
+    
+    // ─── Modal Elastic ───
+    rewire('mlElasticBtn',     () => purchaseProduct(IAP_ELASTIC));
+    rewire('mlElasticRestore', () => restorePurchases());
+    
+    // ─── Modal Polymeter ───
+    rewire('mlPolyBtn',     () => purchaseProduct(IAP_POLYMETER));
+    rewire('mlPolyRestore', () => restorePurchases());
+    
+    // ─── Modal Microritmo ───
+    rewire('mlMicroBtn',     () => purchaseProduct(IAP_MICRORHYTHM));
+    rewire('mlMicroRestore', () => restorePurchases());
+}
+
+function injectAppleButtons() {
+    // Modal de Premium (legacy fallback — el modal nuevo premiumLockedModal ya recablea botones nativos)
+    const premModal = document.getElementById('paymentModal');
+    if (premModal && !document.getElementById('btnAppleBuyPremium')) {
+        addAppleButton(premModal, IAP_PREMIUM, 'btnAppleBuyPremium', 'Premium');
+    }
+    // Modal de Elastic (ID actualizado: elasticModal, antes elasticPaymentModal)
+    const elasticModal = document.getElementById('elasticModal') || document.getElementById('elasticPaymentModal');
+    if (elasticModal && !document.getElementById('btnAppleBuyElastic') && !document.getElementById('mlElasticBtn')) {
+        addAppleButton(elasticModal, IAP_ELASTIC, 'btnAppleBuyElastic', 'Elastic Phrase');
+    }
+    // Modal de Polymeter (ID actualizado: polymeterModal, antes polymeterPaymentModal)
+    const polyModal = document.getElementById('polymeterModal') || document.getElementById('polymeterPaymentModal');
+    if (polyModal && !document.getElementById('btnAppleBuyPolymeter') && !document.getElementById('mlPolyBtn')) {
+        addAppleButton(polyModal, IAP_POLYMETER, 'btnAppleBuyPolymeter', 'Polymeter');
+    }
+    // Modal de Microritmo (masterclass by Malcolm Braff)
+    const microModal = document.getElementById('microritmoModal');
+    if (microModal && !document.getElementById('btnAppleBuyMicroritmo') && !document.getElementById('mlMicroBtn')) {
+        addAppleButton(microModal, IAP_MICRORHYTHM, 'btnAppleBuyMicroritmo', 'Microrhythm');
+    }
+}
+
+function addAppleButton(modalEl, productId, btnId, productName) {
+    const content = modalEl.querySelector('.modal-content, .modal-body, form, .modal') || modalEl;
+    const btn = document.createElement('button');
+    btn.id = btnId;
+    btn.type = 'button';
+    btn.style.cssText = 'display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:14px;margin-top:12px;background:#000;color:#fff;border:1px solid #fff;border-radius:10px;font-family:Barlow,sans-serif;font-weight:700;font-size:1rem;cursor:pointer;';
+    btn.innerHTML = `<svg width="18" height="22" viewBox="0 0 384 512" fill="#fff"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg> Comprar con Apple — ${productName}`;
+    btn.onclick = () => purchaseProduct(productId);
+    content.appendChild(btn);
+    
+    // Agregar también un botón de Restore Purchase
+    if (btnId === 'btnAppleBuyPremium') {
+        const restoreBtn = document.createElement('button');
+        restoreBtn.type = 'button';
+        restoreBtn.style.cssText = 'display:block;width:100%;padding:10px;margin-top:8px;background:transparent;color:#888;border:none;font-family:Barlow,sans-serif;font-size:0.85rem;cursor:pointer;text-decoration:underline;';
+        restoreBtn.textContent = 'Restaurar compras';
+        restoreBtn.onclick = restorePurchases;
+        content.appendChild(restoreBtn);
+    }
+}
+
+function initIAP() {
+    if (!window.CdvPurchase) {
+        console.log('CdvPurchase no disponible, reintentando...');
+        setTimeout(initIAP, 500);
+        return;
+    }
+    
+    iapStore = window.CdvPurchase.store;
+    const P = (NATIVE_PLATFORM === 'android')
+        ? window.CdvPurchase.Platform.GOOGLE_PLAY
+        : window.CdvPurchase.Platform.APPLE_APPSTORE;
+    const T = window.CdvPurchase.ProductType.NON_CONSUMABLE;
+    
+    // Registrar los 4 productos
+    iapStore.register([
+        { id: IAP_PREMIUM,     type: T, platform: P },
+        { id: IAP_ELASTIC,     type: T, platform: P },
+        { id: IAP_POLYMETER,   type: T, platform: P },
+        { id: IAP_MICRORHYTHM, type: T, platform: P }
+    ]);
+    
+    iapStore.when()
+        .productUpdated(product => {
+            console.log('Producto actualizado:', product.id, product.pricing);
+            updateProductPrice(product);
+        })
+        .approved(transaction => {
+            console.log('Compra aprobada:', transaction);
+            transaction.verify();
+        })
+        .verified(receipt => {
+            console.log('Compra verificada:', receipt);
+            receipt.finish();
+            // Activar el producto localmente
+            // Defensa: con códigos promo de Apple, el receipt a veces viene con
+            // tx.products vacío. Por eso intentamos varias rutas para identificar el producto:
+            //   1. tx.products[].id (camino normal con compras pagas)
+            //   2. tx.productId / tx.product (camino fallback con códigos promo)
+            //   3. iapStore.products que tengan owned=true ahora (último recurso)
+            const unlockedIds = new Set();
+            try {
+                receipt.transactions.forEach(tx => {
+                    if (Array.isArray(tx.products) && tx.products.length > 0) {
+                        tx.products.forEach(p => { if (p && p.id) unlockedIds.add(p.id); });
+                    }
+                    // Fallback: algunos plugins exponen el productId directo en la transacción
+                    if (tx.productId) unlockedIds.add(tx.productId);
+                    if (tx.product && tx.product.id) unlockedIds.add(tx.product.id);
+                });
+            } catch(e) { console.log('[verified] error parseando receipt:', e); }
+            
+            // Si no logramos identificar ningún producto, último recurso: chequear cuáles productos están owned
+            if (unlockedIds.size === 0) {
+                console.log('[verified] receipt sin productos identificables, chequeando store.products');
+                try {
+                    const P = (NATIVE_PLATFORM === 'android')
+                        ? window.CdvPurchase.Platform.GOOGLE_PLAY
+                        : window.CdvPurchase.Platform.APPLE_APPSTORE;
+                    [IAP_PREMIUM, IAP_ELASTIC, IAP_POLYMETER, IAP_MICRORHYTHM].forEach(id => {
+                        const prod = iapStore.get(id, P);
+                        if (prod && prod.owned === true) unlockedIds.add(id);
+                    });
+                } catch(e) { console.log('[verified] error chequeando productos:', e); }
+            }
+            
+            unlockedIds.forEach(id => unlockProduct(id));
+            
+            if (unlockedIds.size === 0) {
+                console.warn('[verified] ⚠ No se pudo identificar el producto canjeado. ' +
+                             'Probable código promo con receipt incompleto. ' +
+                             'El usuario debería usar "Restaurar compras" si el desbloqueo no funcionó.');
+            }
+        })
+        .finished(transaction => {
+            console.log('Transacción finalizada:', transaction);
+        });
+    
+    iapStore.initialize([P]);
+    iapReady = true;
+    
+    // Después de inicializar, sincronizar el estado con Apple (mata bug de 2.0)
+    verifyIAPOnStartup();
+}
+
+// =======================================================================
+// Sincronización de compras al arrancar
+// Mata el bug heredado de la versión 2.0 donde premium estaba activo
+// solo por tener localStorage.kingmetronome_premium = 'true'
+// =======================================================================
+async function verifyIAPOnStartup() {
+    if (!IS_IOS_APP) return;
+    
+    const P = (NATIVE_PLATFORM === 'android')
+        ? window.CdvPurchase.Platform.GOOGLE_PLAY
+        : window.CdvPurchase.Platform.APPLE_APPSTORE;
+    const STORE_NAME = (NATIVE_PLATFORM === 'android') ? 'Google Play' : 'Apple';
+    
+    // Esperar hasta 8 segundos a que la tienda responda con los datos reales de los productos
+    let appleResponded = false;
+    for (let i = 0; i < 16; i++) {
+        if (iapReady && iapStore) {
+            const p = iapStore.get(IAP_PREMIUM, P);
+            if (p && (p.pricing || p.owned === true || p.owned === false)) {
+                appleResponded = true;
+                break;
+            }
+        }
+        await new Promise(r => setTimeout(r, 500));
+    }
+    
+    if (!appleResponded) {
+        console.log('[verifyIAP] ' + STORE_NAME + ' no respondió en 8s, saltando verificación');
+        return;
+    }
+    
+    console.log('[verifyIAP] ' + STORE_NAME + ' respondió, verificando productos...');
+    
+    const checks = [
+        { id: IAP_PREMIUM,     key: 'kingmetronome_premium',     iapFlag: 'kingmetronome_iap_premium'     },
+        { id: IAP_ELASTIC,     key: 'kingmetronome_elastic',     iapFlag: 'kingmetronome_iap_elastic'     },
+        { id: IAP_POLYMETER,   key: 'kingmetronome_polymeter',   iapFlag: 'kingmetronome_iap_polymeter'   },
+        { id: IAP_MICRORHYTHM, key: 'kingmetronome_microritmo',  iapFlag: 'kingmetronome_iap_microritmo'  }
+    ];
+    
+    let premiumConfirmedByApple = false;
+    
+    // Helper: detecta si un producto fue comprado/canjeado (compra real, código promo,
+    // sandbox, etc.). product.owned NO siempre se setea con códigos promo de Apple,
+    // así que también revisamos las transacciones del producto.
+    function isProductOwned(product) {
+        if (!product) return false;
+        if (product.owned === true) return true;
+        // Algunas versiones del plugin exponen transactions[] en el product
+        if (Array.isArray(product.transactions) && product.transactions.length > 0) {
+            // Si hay alguna transacción aprobada/finalizada, está comprado
+            const hasValid = product.transactions.some(tx => {
+                const state = tx && (tx.state || tx.transactionState);
+                return state === 'approved' || state === 'finished' || state === 'owned';
+            });
+            if (hasValid) return true;
+        }
+        return false;
+    }
+    
+    // Paso 1: actualizar cada producto según lo que dice Apple (owned + transacciones)
+    // + respetando el flag IAP persistente (si fue desbloqueado por unlockProduct,
+    // confiamos en eso aunque Apple ahora no devuelva owned=true).
+    for (const c of checks) {
+        try {
+            const product = iapStore.get(c.id, P);
+            const ownedByApple = isProductOwned(product);
+            const hasIapFlag = localStorage.getItem(c.iapFlag) === 'true';
+            
+            if (ownedByApple) {
+                localStorage.setItem(c.key, 'true');
+                localStorage.setItem(c.iapFlag, 'true'); // refresh flag
+                if (c.id === IAP_PREMIUM) premiumConfirmedByApple = true;
+                console.log('[verifyIAP] ' + c.id + ' → confirmado por Apple, mantenido');
+            } else if (hasIapFlag) {
+                // Apple no confirma ahora (probablemente código promo o sandbox raro),
+                // pero antes unlockProduct lo desbloqueó vía StoreKit → confiamos.
+                localStorage.setItem(c.key, 'true');
+                if (c.id === IAP_PREMIUM) premiumConfirmedByApple = true;
+                console.log('[verifyIAP] ' + c.id + ' → flag IAP persistente, mantenido (probable código promo)');
+            } else {
+                // Apple dice que NO y no hay flag IAP → limpiar (excepto Premium, que se revisa con el servidor)
+                if (c.id !== IAP_PREMIUM) {
+                    localStorage.setItem(c.key, 'false');
+                    console.log('[verifyIAP] ' + c.id + ' → no owned, limpiado');
+                }
+            }
+        } catch(e) { console.log('[verifyIAP] error con ' + c.id, e); }
+    }
+    
+    // Paso 2: Para Premium, si Apple no confirmó, consultar al servidor (por pagos web)
+    if (!premiumConfirmedByApple) {
+        const email = localStorage.getItem('kingmetronome_email');
+        const realEmail = (email && email !== 'ios-user@kingmetronome.app') ? email : null;
+        
+        let serverConfirmed = false;
+        if (realEmail) {
+            try {
+                const response = await fetch('https://kingmetronome.com/api.php?action=check_premium', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                    body: 'email=' + encodeURIComponent(realEmail)
+                });
+                const data = await response.json();
+                if (data.success && data.premium) {
+                    serverConfirmed = true;
+                    console.log('[verifyIAP] Premium confirmado por servidor (pago web)');
+                }
+            } catch(e) { console.log('[verifyIAP] error consultando servidor:', e); }
+        }
+        
+        if (serverConfirmed) {
+            localStorage.setItem('kingmetronome_premium', 'true');
+        } else {
+            localStorage.setItem('kingmetronome_premium', 'false');
+            console.log('[verifyIAP] Premium limpiado (ni Apple ni servidor confirman)');
+        }
+    }
+    
+    updateUI();
+}
+
+function updateProductPrice(product) {
+    // Actualiza los precios visibles en la UI con lo que Apple reporta
+    if (!product.pricing) return;
+    const price = product.pricing.price;
+    
+    const priceMap = {
+        [IAP_PREMIUM]:     ['#priceDisplay', '.price-premium'],
+        [IAP_ELASTIC]:     ['#elasticPriceDisplay', '.price-elastic'],
+        [IAP_POLYMETER]:   ['#polymeterPriceDisplay', '.price-polymeter'],
+        [IAP_MICRORHYTHM]: ['#microritmoPriceDisplay', '.price-microritmo']
+    };
+    
+    const selectors = priceMap[product.id] || [];
+    selectors.forEach(sel => {
+        document.querySelectorAll(sel).forEach(el => { el.textContent = price; });
+    });
+}
+
+function purchaseProduct(productId) {
+    if (!iapReady || !iapStore) {
+        alert('La tienda aún no está lista. Intentá de nuevo en unos segundos.');
+        return;
+    }
+    
+    const P = (NATIVE_PLATFORM === 'android')
+        ? window.CdvPurchase.Platform.GOOGLE_PLAY
+        : window.CdvPurchase.Platform.APPLE_APPSTORE;
+    const product = iapStore.get(productId, P);
+    
+    if (!product) {
+        alert('Producto no disponible. Verificá tu conexión.');
+        return;
+    }
+    
+    const offer = product.getOffer();
+    if (!offer) {
+        alert('Oferta no disponible para este producto.');
+        return;
+    }
+    
+    offer.order().then(err => {
+        if (err) console.error('Error al ordenar:', err);
+    });
+}
+
+function restorePurchases() {
+    if (!iapReady || !iapStore) {
+        alert('La tienda aún no está lista. Intentá de nuevo en unos segundos.');
+        return;
+    }
+    iapStore.restorePurchases()
+        .then(() => {
+            alert('Proceso de restauración iniciado. Tus compras previas se activarán si existen.');
+        })
+        .catch(err => {
+            console.error('Error al restaurar:', err);
+            alert('Hubo un problema al restaurar. Intentá de nuevo.');
+        });
+}
+
+function unlockProduct(productId) {
+    // Activa el producto en localStorage (misma lógica que web pero sin email)
+    // CRÍTICO: además seteamos un flag IAP persistente para que verifyIAPOnStartup
+    // respete este desbloqueo aunque Apple no devuelva owned=true en el próximo arranque.
+    // Esto pasa con códigos promo de Apple, donde product.owned a veces no se setea.
+
+    // Detectar si este producto YA estaba desbloqueado (re-verificación al arrancar)
+    // para no mostrar el alert de "compra exitosa" cada vez que se vuelve al index.
+    let yaEstabaDesbloqueado = false;
+    if (productId === IAP_PREMIUM) {
+        yaEstabaDesbloqueado = localStorage.getItem('kingmetronome_premium') === 'true';
+    } else if (productId === IAP_ELASTIC) {
+        yaEstabaDesbloqueado = localStorage.getItem('kingmetronome_elastic') === 'true';
+    } else if (productId === IAP_POLYMETER) {
+        yaEstabaDesbloqueado = localStorage.getItem('kingmetronome_polymeter') === 'true';
+    } else if (productId === IAP_MICRORHYTHM) {
+        yaEstabaDesbloqueado = localStorage.getItem('kingmetronome_microritmo') === 'true';
+    }
+
+    if (productId === IAP_PREMIUM) {
+        localStorage.setItem('kingmetronome_premium', 'true');
+        localStorage.setItem('kingmetronome_iap_premium', 'true');
+        localStorage.setItem('kingmetronome_email', 'ios-user@kingmetronome.app');
+    } else if (productId === IAP_ELASTIC) {
+        localStorage.setItem('kingmetronome_elastic', 'true');
+        localStorage.setItem('kingmetronome_iap_elastic', 'true');
+    } else if (productId === IAP_POLYMETER) {
+        localStorage.setItem('kingmetronome_polymeter', 'true');
+        localStorage.setItem('kingmetronome_iap_polymeter', 'true');
+    } else if (productId === IAP_MICRORHYTHM) {
+        localStorage.setItem('kingmetronome_microritmo', 'true');
+        localStorage.setItem('kingmetronome_iap_microritmo', 'true');
+    }
+    
+    // Cerrar todos los modales (por clase .active del nuevo HTML, y .modal-overlay)
+    document.querySelectorAll('.modal-overlay.active, .modal.active').forEach(m => {
+        m.classList.remove('active');
+    });
+    document.querySelectorAll('.modal, .payment-modal, .modal-overlay').forEach(m => {
+        if (m.style.display && m.style.display !== 'none') m.style.display = 'none';
+    });
+    
+    // Refrescar UI
+    if (typeof updateUI === 'function') updateUI();
+    
+    // Solo avisar si es una compra NUEVA, no en cada re-verificación al arrancar.
+    if (!yaEstabaDesbloqueado) {
+        alert('¡Compra exitosa! Ya podés usar el módulo.');
+    }
+}
+</script>
+
+
+</body></html>
