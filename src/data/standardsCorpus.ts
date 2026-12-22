@@ -1,4 +1,4 @@
-import { NOTE_NAMES_ES_SHARP } from "./htmlArchive";
+import { NOTE_NAMES_ES_SHARP } from "./noteNames";
 import type { ProgressionPreset, ProgressionChord } from "../lib/audio";
 
 export type ReharmonizationLayerId =

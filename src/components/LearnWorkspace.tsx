@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { Suspense, lazy, useEffect, useMemo, useRef, useState } from "react";
 import {
   ArrowRight,
   BookOpen,
@@ -56,12 +56,24 @@ import {
 import type { SkillNodeDef } from "../data/skillTreeData";
 import type { ConnectionsTarget } from "./ConnectionsDrawer";
 import { PedagogicalHeader } from "./PedagogicalHeader";
-import { ConceptsView } from "./ConceptsView";
-import { SourcesView } from "./SourcesView";
-import { BookCombinerPanel } from "./BookCombinerPanel";
+import { ViewLoadingFallback } from "./ViewLoadingFallback";
 import { getCatalogBundle } from "../catalog/masterCatalog";
-import { SkillTreeMapPanel } from "./SkillTreeMapPanel";
-import { HarmonyAtlasView } from "./HarmonyAtlasView";
+
+const ConceptsView = lazy(() =>
+  import("./ConceptsView").then((m) => ({ default: m.ConceptsView }))
+);
+const SourcesView = lazy(() =>
+  import("./SourcesView").then((m) => ({ default: m.SourcesView }))
+);
+const BookCombinerPanel = lazy(() =>
+  import("./BookCombinerPanel").then((m) => ({ default: m.BookCombinerPanel }))
+);
+const SkillTreeMapPanel = lazy(() =>
+  import("./SkillTreeMapPanel").then((m) => ({ default: m.SkillTreeMapPanel }))
+);
+const HarmonyAtlasView = lazy(() =>
+  import("./HarmonyAtlasView").then((m) => ({ default: m.HarmonyAtlasView }))
+);
 
 export type LearnSubTab = "conceptos" | "bibliografia" | "atlas";
 export type BibliaSubMode = "libros" | "autores" | "combinador" | "rutas";
@@ -639,44 +651,50 @@ export function LearnWorkspace({
           {/* MODE 2: A–Z */}
           {explorerMode === "az" && (
             <div className="bg-surface border border-line rounded-xl p-6">
-              <ConceptsView
-                initialConceptId={activeConceptId}
-                conceptMastery={progress.conceptMastery}
-                onChangeConceptMastery={onChangeConceptMastery}
-                onOpenSection={(id, list) => onOpenSection(id, list, null)}
-                onPracticeConfig={(cfg) => onStartPractice(cfg)}
-                onOpenConnections={onOpenConnections}
-              />
+              <Suspense fallback={<ViewLoadingFallback label="Cargando glosario de conceptos..." compact />}>
+                <ConceptsView
+                  initialConceptId={activeConceptId}
+                  conceptMastery={progress.conceptMastery}
+                  onChangeConceptMastery={onChangeConceptMastery}
+                  onOpenSection={(id, list) => onOpenSection(id, list, null)}
+                  onPracticeConfig={(cfg) => onStartPractice(cfg)}
+                  onOpenConnections={onOpenConnections}
+                />
+              </Suspense>
             </div>
           )}
 
           {/* MODE 3: AUTORES */}
           {explorerMode === "autores" && (
             <div className="bg-surface border border-line rounded-xl p-6">
-              <SourcesView
-                initialTab="autores"
-                completedIds={completedIds}
-                cardStatusMap={progress.cardStatus as Record<string, CardStudyStatus>}
-                onOpenSection={(id) => onOpenSection(id)}
-                onOpenBook={onOpenBook}
-                onOpenAuthor={onOpenAuthor}
-                onOpenConnections={(b, a) => onOpenConnections({ type: "book", id: b, title: b, subtitle: a })}
-              />
+              <Suspense fallback={<ViewLoadingFallback label="Cargando catálogo de autores..." compact />}>
+                <SourcesView
+                  initialTab="autores"
+                  completedIds={completedIds}
+                  cardStatusMap={progress.cardStatus as Record<string, CardStudyStatus>}
+                  onOpenSection={(id) => onOpenSection(id)}
+                  onOpenBook={onOpenBook}
+                  onOpenAuthor={onOpenAuthor}
+                  onOpenConnections={(b, a) => onOpenConnections({ type: "book", id: b, title: b, subtitle: a })}
+                />
+              </Suspense>
             </div>
           )}
 
           {/* MODE 4: BIBLIOTECA */}
           {explorerMode === "biblioteca" && (
             <div className="bg-surface border border-line rounded-xl p-6">
-              <SourcesView
-                initialTab="estanteria"
-                completedIds={completedIds}
-                cardStatusMap={progress.cardStatus as Record<string, CardStudyStatus>}
-                onOpenSection={(id) => onOpenSection(id)}
-                onOpenBook={onOpenBook}
-                onOpenAuthor={onOpenAuthor}
-                onOpenConnections={(b, a) => onOpenConnections({ type: "book", id: b, title: b, subtitle: a })}
-              />
+              <Suspense fallback={<ViewLoadingFallback label="Cargando biblioteca y fuentes..." compact />}>
+                <SourcesView
+                  initialTab="estanteria"
+                  completedIds={completedIds}
+                  cardStatusMap={progress.cardStatus as Record<string, CardStudyStatus>}
+                  onOpenSection={(id) => onOpenSection(id)}
+                  onOpenBook={onOpenBook}
+                  onOpenAuthor={onOpenAuthor}
+                  onOpenConnections={(b, a) => onOpenConnections({ type: "book", id: b, title: b, subtitle: a })}
+                />
+              </Suspense>
             </div>
           )}
 
@@ -749,40 +767,44 @@ export function LearnWorkspace({
           </div>
 
           {(bibliaMode === "libros" || bibliaMode === "autores") && (
-            <SourcesView
-              initialTab={bibliaMode === "autores" ? "autores" : "estanteria"}
-              completedIds={completedIds}
-              cardStatusMap={progress.cardStatus as Record<string, CardStudyStatus>}
-              onOpenSection={(id) => onOpenSection(id)}
-              onOpenBook={onOpenBook}
-              onOpenAuthor={onOpenAuthor}
-              onOpenConnections={(book, author) =>
-                onOpenConnections({
-                  type: "book",
-                  id: book,
-                  title: book,
-                  subtitle: author,
-                  books: [{ book, author, loc: "Portada y citas ordenadas por PDF" }],
-                })
-              }
-            />
+            <Suspense fallback={<ViewLoadingFallback label="Cargando biblioteca y fuentes..." compact />}>
+              <SourcesView
+                initialTab={bibliaMode === "autores" ? "autores" : "estanteria"}
+                completedIds={completedIds}
+                cardStatusMap={progress.cardStatus as Record<string, CardStudyStatus>}
+                onOpenSection={(id) => onOpenSection(id)}
+                onOpenBook={onOpenBook}
+                onOpenAuthor={onOpenAuthor}
+                onOpenConnections={(book, author) =>
+                  onOpenConnections({
+                    type: "book",
+                    id: book,
+                    title: book,
+                    subtitle: author,
+                    books: [{ book, author, loc: "Portada y citas ordenadas por PDF" }],
+                  })
+                }
+              />
+            </Suspense>
           )}
 
           {bibliaMode === "combinador" && selectedCombinerBook && (
-            <BookCombinerPanel
-              primaryBook={selectedCombinerBook}
-              primarySectionId={selectedCombinerBook.chapters[0]?.secId}
-              crossBookNotes={progress.crossBookNotes as Record<string, CrossBookNote>}
-              onSaveCrossBookNote={onSaveCrossBookNote}
-              onOpenBook={onOpenBook}
-              onStartPractice={(cfg, retBookId, retSecId) =>
-                onStartPractice(cfg, retBookId ? { bookId: retBookId, secId: retSecId } : undefined)
-              }
-              onOpenConcept={(cid) => {
-                setActiveConceptId(cid);
-                setSubTab("conceptos");
-              }}
-            />
+            <Suspense fallback={<ViewLoadingFallback label="Cargando combinador de libros..." compact />}>
+              <BookCombinerPanel
+                primaryBook={selectedCombinerBook}
+                primarySectionId={selectedCombinerBook.chapters[0]?.secId}
+                crossBookNotes={progress.crossBookNotes as Record<string, CrossBookNote>}
+                onSaveCrossBookNote={onSaveCrossBookNote}
+                onOpenBook={onOpenBook}
+                onStartPractice={(cfg, retBookId, retSecId) =>
+                  onStartPractice(cfg, retBookId ? { bookId: retBookId, secId: retSecId } : undefined)
+                }
+                onOpenConcept={(cid) => {
+                  setActiveConceptId(cid);
+                  setSubTab("conceptos");
+                }}
+              />
+            </Suspense>
           )}
 
           {bibliaMode === "rutas" && (
@@ -860,14 +882,16 @@ export function LearnWorkspace({
             </button>
           </div>
 
-          {atlasMode === "mapa" ? (
-            <SkillTreeMapPanel onNavigateTab={onNavigateFromSkillMap} />
-          ) : (
-            <HarmonyAtlasView
-              onOpenSection={(id) => onOpenSection(id)}
-              onStartPractice={(cfg) => onStartPractice(cfg)}
-            />
-          )}
+          <Suspense fallback={<ViewLoadingFallback label="Cargando Atlas Armónico y Mapa..." compact />}>
+            {atlasMode === "mapa" ? (
+              <SkillTreeMapPanel onNavigateTab={onNavigateFromSkillMap} />
+            ) : (
+              <HarmonyAtlasView
+                onOpenSection={(id) => onOpenSection(id)}
+                onStartPractice={(cfg) => onStartPractice(cfg)}
+              />
+            )}
+          </Suspense>
         </div>
       )}
     </div>

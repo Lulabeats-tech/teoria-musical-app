@@ -11,7 +11,7 @@ import {
   cancelSpeech,
   STOP_ALL_AUDIO_EVENT
 } from "../../lib/audio";
-import rhythmArchive from "../../data/rhythmArchive.json";
+import { useRhythmArchive } from "../../lib/lazyDataLoader";
 
 interface FolklorePattern {
   id: string;
@@ -171,11 +171,9 @@ const FOLKLORE_PATTERNS: FolklorePattern[] = [
   }
 ];
 
-const SENAS_LIST: Array<[string, string, string]> = (
-  rhythmArchive as unknown as { laboratorioRitmico: { senas: Array<[string, string, string]> } }
-).laboratorioRitmico.senas;
-
 export function BombometroFolkloreLab() {
+  const { data: rhythmArchive } = useRhythmArchive();
+  const senasList = rhythmArchive?.laboratorioRitmico.senas ?? [];
   const [patternId, setPatternId] = useState<string>("chacarera");
   const [bpm, setBpm] = useState<number>(108);
   const [playing, setPlaying] = useState(false);
@@ -278,7 +276,7 @@ export function BombometroFolkloreLab() {
     if (voiceCue && playing) speakSpanish(pat.name);
   };
 
-  const activeSena = SENAS_LIST[activeSenaIdx] ?? ["FORTE", "Un puño cerrado en el pecho", "f"];
+  const activeSena = senasList[activeSenaIdx] ?? ["FORTE", "Un puño cerrado en el pecho", "f"];
 
   return (
     <div className="bg-surface border border-line rounded-xl p-5 md:p-6 space-y-5">
@@ -425,7 +423,7 @@ export function BombometroFolkloreLab() {
           </div>
         </div>
         <div className="flex flex-wrap gap-1">
-          {SENAS_LIST.map((sena, idx) => (
+          {senasList.map((sena, idx) => (
             <button
               key={sena[0]}
               type="button"

@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Play, Square, RotateCw, CircleDot, LayoutGrid, Radio } from "lucide-react";
-import rhythmArchive from "../../data/rhythmArchive.json";
+import { useRhythmArchive } from "../../lib/lazyDataLoader";
+import { ViewLoadingFallback } from "../ViewLoadingFallback";
 import {
   computeEuclideanRhythm,
   getAudioCurrentTime,
@@ -26,19 +27,25 @@ interface Lane {
   steps: boolean[];
 }
 
-const ARCHIVE_CLAVES = Object.entries(
-  (rhythmArchive as unknown as { laboratorioRitmico: { claves: Record<string, [string, string, number]> } })
-    .laboratorioRitmico.claves
-).map(([id, [label, patternStr, pulses]]) => ({
-  id,
-  label,
-  pulses,
-  steps: patternStr.split("").map((ch) => ch === "x" || ch === "X" || ch === "1")
-}));
-
 const GROOVE_SUBDIV_OPTIONS = [2, 3, 4, 5, 6, 7, 8, 12];
 
 export function ClavesGroovesPolyLab() {
+  const { data: rhythmArchive, loading: archiveLoading } = useRhythmArchive();
+  const archiveClaves = useMemo(
+    () =>
+      rhythmArchive
+        ? Object.entries(rhythmArchive.laboratorioRitmico.claves).map(
+            ([id, [label, patternStr, pulses]]) => ({
+              id,
+              label,
+              pulses,
+              steps: patternStr.split("").map((ch) => ch === "x" || ch === "X" || ch === "1")
+            })
+          )
+        : [],
+    [rhythmArchive]
+  );
+
   const [mode, setMode] = useState<LabMode>("claves");
   const [viewMode, setViewMode] = useState<ViewMode>("anillos");
   const [bpm, setBpm] = useState<number>(96);
@@ -46,11 +53,17 @@ export function ClavesGroovesPolyLab() {
 
   // Claves + Euclidean
   const [claveIdx, setClaveIdx] = useState(0);
-  const [claveSteps, setClaveSteps] = useState<boolean[]>(() => ARCHIVE_CLAVES[0]?.steps ?? []);
+  const [claveSteps, setClaveSteps] = useState<boolean[]>(() => archiveClaves[0]?.steps ?? []);
   const [euclidK, setEuclidK] = useState(5);
   const [euclidN, setEuclidN] = useState(16);
   const [euclidRot, setEuclidRot] = useState(0);
   const [activeClaveStep, setActiveClaveStep] = useState(0);
+
+  useEffect(() => {
+    if (claveSteps.length === 0 && archiveClaves.length > 0) {
+      setClaveSteps([...archiveClaves[0].steps]);
+    }
+  }, [archiveClaves, claveSteps.length]);
 
   // Multi-track groove creator (independent subdivisions per lane including ÷12 twelvelets)
   const [lanes, setLanes] = useState<Lane[]>([
@@ -501,24 +514,28 @@ export function ClavesGroovesPolyLab() {
 
       {mode === "claves" && (
         <div className="space-y-4">
-          <div className="flex flex-wrap gap-1.5">
-            {ARCHIVE_CLAVES.map((cl, i) => (
-              <button
-                key={cl.id}
-                type="button"
-                onClick={() => {
-                  setClaveIdx(i);
-                  setClaveSteps([...cl.steps]);
-                  scheduledUpToRef.current = {};
-                }}
-                className={`px-2.5 py-1.5 text-xs font-semibold rounded-md border cursor-pointer ${
-                  claveIdx === i ? "bg-accent text-white border-accent" : "bg-surface border-line text-ink"
-                }`}
-              >
-                {cl.label}
-              </button>
-            ))}
-          </div>
+          {archiveLoading && archiveClaves.length === 0 ? (
+            <ViewLoadingFallback label="Cargando archivo de claves rítmicas..." compact />
+          ) : (
+            <div className="flex flex-wrap gap-1.5">
+              {archiveClaves.map((cl, i) => (
+                <button
+                  key={cl.id}
+                  type="button"
+                  onClick={() => {
+                    setClaveIdx(i);
+                    setClaveSteps([...cl.steps]);
+                    scheduledUpToRef.current = {};
+                  }}
+                  className={`px-2.5 py-1.5 text-xs font-semibold rounded-md border cursor-pointer ${
+                    claveIdx === i ? "bg-accent text-white border-accent" : "bg-surface border-line text-ink"
+                  }`}
+                >
+                  {cl.label}
+                </button>
+              ))}
+            </div>
+          )}
 
           <div className="flex flex-wrap items-center gap-3 p-3.5 bg-canvas border border-line rounded-lg text-xs">
             <span className="font-semibold text-ink">Generador Euclídeo E({euclidK},{euclidN})</span>

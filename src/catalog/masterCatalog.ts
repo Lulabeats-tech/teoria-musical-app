@@ -3,6 +3,7 @@ import { loadAuthorsAndSources } from "./adapters/fromAuthorsAndSources";
 import { loadSectionsAndBergonzi } from "./adapters/fromSectionsAndBergonzi";
 import { loadConceptsAndRoutines } from "./adapters/fromConceptsAndRoutines";
 import { loadStandardsAndExtras } from "./adapters/fromStandardsAndExtras";
+import { registerLegacyIdResolver } from "../lib/storage";
 
 let cachedBundle: CatalogBundle | null = null;
 
@@ -262,3 +263,5 @@ export function getBreadcrumbsForNode(id: string): string[] {
 export function getCatalogQualityReport(): CatalogQualityReport {
   return getCatalogBundle().qualityReport;
 }
+
+registerLegacyIdResolver(resolveLegacyId);

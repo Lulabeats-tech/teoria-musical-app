@@ -11,7 +11,8 @@ import {
   Unlock,
   Volume2
 } from "lucide-react";
-import rhythmArchive from "../../data/rhythmArchive.json";
+import { useRhythmArchive, type RhythmArchivePayload } from "../../lib/lazyDataLoader";
+import { ViewLoadingFallback } from "../ViewLoadingFallback";
 import { STORAGE_KEYS, STORAGE_SYNC_EVENTS } from "../../lib/storage";
 import {
   cancelSpeech,
@@ -78,23 +79,6 @@ interface BodyProgressState {
 
 const ROW_IDS: RowId[] = ["md", "mi", "pd", "pi"];
 
-const STAGES: Array<[string, string, string[]]> =
-  (rhythmArchive as any).rutinaRitmica.stages;
-const MATERIALS: RoutineMaterial[] =
-  (rhythmArchive as any).rutinaRitmica.materials;
-const BODY_PERCUSSION: Record<Posture, Record<string, [string, string]>> =
-  (rhythmArchive as any).rutinaRitmica.bodyPercussion;
-const GLOSSARY: GlossaryEntry[] =
-  (rhythmArchive as any).rutinaRitmica.glossary;
-const STUDY_GUIDE: StudyStage[] =
-  (rhythmArchive as any).rutinaRitmica.studyGuide;
-const BODY_PRESETS: Array<[string, Record<string, string>]> =
-  (rhythmArchive as any).laboratorioRitmico.bodyPresets;
-
-const MATERIAL_MAP = new Map<string, RoutineMaterial>(
-  MATERIALS.map((m) => [m.id, m])
-);
-
 function todayIso(): string {
   return new Date().toISOString().slice(0, 10);
 }
@@ -103,7 +87,7 @@ function stripHtml(raw: string): string {
   return raw.replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
 }
 
-function loadProgress(): BodyProgressState {
+function loadProgress(materialMap: Map<string, RoutineMaterial>): BodyProgressState {
   const fallback: BodyProgressState = {
     doneByDate: {},
     masteredIds: [],
@@ -127,7 +111,7 @@ function loadProgress(): BodyProgressState {
       posture: parsed.posture === "sentado" ? "sentado" : "parado",
       selectedMaterialId:
         typeof parsed.selectedMaterialId === "string" &&
-        MATERIAL_MAP.has(parsed.selectedMaterialId)
+        materialMap.has(parsed.selectedMaterialId)
           ? parsed.selectedMaterialId
           : "pul"
     };
@@ -196,7 +180,26 @@ function presetToGrid(preset: Record<string, string>, steps: number): Record<Row
 }
 
 export function BodyPercussionRoutineLab() {
-  const [progress, setProgress] = useState<BodyProgressState>(loadProgress);
+  const { data: rhythmArchive } = useRhythmArchive();
+  if (!rhythmArchive) {
+    return <ViewLoadingFallback label="Cargando rutina corporal y archivo rítmico..." compact />;
+  }
+  return <BodyPercussionRoutineLabInner rhythmArchive={rhythmArchive} />;
+}
+
+function BodyPercussionRoutineLabInner({ rhythmArchive }: { rhythmArchive: RhythmArchivePayload }) {
+  const STAGES = rhythmArchive.rutinaRitmica.stages;
+  const MATERIALS: RoutineMaterial[] = rhythmArchive.rutinaRitmica.materials;
+  const BODY_PERCUSSION = rhythmArchive.rutinaRitmica.bodyPercussion;
+  const GLOSSARY: GlossaryEntry[] = rhythmArchive.rutinaRitmica.glossary;
+  const STUDY_GUIDE: StudyStage[] = rhythmArchive.rutinaRitmica.studyGuide;
+  const BODY_PRESETS = rhythmArchive.laboratorioRitmico.bodyPresets;
+  const MATERIAL_MAP = useMemo(
+    () => new Map<string, RoutineMaterial>(MATERIALS.map((m) => [m.id, m])),
+    [MATERIALS]
+  );
+
+  const [progress, setProgress] = useState<BodyProgressState>(() => loadProgress(MATERIAL_MAP));
   const [activeStageIdx, setActiveStageIdx] = useState<number>(0);
   const [steps, setSteps] = useState<8 | 16>(16);
   const [bpm, setBpm] = useState<number>(84);
@@ -204,7 +207,7 @@ export function BodyPercussionRoutineLab() {
   const [isPlaying, setIsPlaying] = useState<boolean>(false);
   const [currentStep, setCurrentStep] = useState<number>(-1);
   const [grid, setGrid] = useState<Record<RowId, boolean[]>>(() =>
-    defaultGridForMaterial(loadProgress().selectedMaterialId, 16)
+    defaultGridForMaterial(loadProgress(MATERIAL_MAP).selectedMaterialId, 16)
   );
   const [subTab, setSubTab] = useState<"grilla" | "guia" | "glosario">("grilla");
   const [glossaryQuery, setGlossaryQuery] = useState<string>("");
@@ -253,11 +256,11 @@ export function BodyPercussionRoutineLab() {
   }, [progress]);
 
   useEffect(() => {
-    const onRestore = () => setProgress(loadProgress());
+    const onRestore = () => setProgress(loadProgress(MATERIAL_MAP));
     window.addEventListener(STORAGE_SYNC_EVENTS.BACKUP_RESTORED, onRestore);
     return () =>
       window.removeEventListener(STORAGE_SYNC_EVENTS.BACKUP_RESTORED, onRestore);
-  }, []);
+  }, [MATERIAL_MAP]);
 
   const isStageUnlocked = useCallback(
     (idx: number): boolean => {

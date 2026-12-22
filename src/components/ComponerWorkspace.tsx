@@ -1,21 +1,50 @@
-import { useEffect, useState } from "react";
-import { ReharmonizationLabPanel } from "./ReharmonizationLabPanel";
-import { ModernTheoryLab } from "./ModernTheoryLab";
-import { UpperStructureGraphPanel } from "./UpperStructureGraphPanel";
-import { StandardsLensPanel } from "./StandardsLensPanel";
-import { CounterpointLabPanel } from "./CounterpointLabPanel";
-import { ComparativeCounterpointPanel } from "./ComparativeCounterpointPanel";
-import { OrchestrationVoicer } from "./OrchestrationVoicer";
-import { OrchestralRangePanel } from "./OrchestralRangePanel";
-import { ScoreMiniEditor } from "./ScoreMiniEditor";
-import { BrazilianHarmonyLab } from "./BrazilianHarmonyLab";
-import { BrazilianMastersLab } from "./BrazilianMastersLab";
-import { AcousticsLabPanel } from "./AcousticsLabPanel";
-import { GenreTraditionsLab } from "./GenreTraditionsLab";
+import { Suspense, lazy, useEffect, useState } from "react";
 import { PedagogicalHeader } from "./PedagogicalHeader";
+import { ViewLoadingFallback } from "./ViewLoadingFallback";
 import { useInstrument } from "../context/InstrumentContext";
+import { stopAllAudio } from "../lib/audio";
 import type { PracticeConfig } from "../lib/data";
 import type { ConnectionsTarget } from "./ConnectionsDrawer";
+
+const ReharmonizationLabPanel = lazy(() =>
+  import("./ReharmonizationLabPanel").then((m) => ({ default: m.ReharmonizationLabPanel }))
+);
+const ModernTheoryLab = lazy(() =>
+  import("./ModernTheoryLab").then((m) => ({ default: m.ModernTheoryLab }))
+);
+const UpperStructureGraphPanel = lazy(() =>
+  import("./UpperStructureGraphPanel").then((m) => ({ default: m.UpperStructureGraphPanel }))
+);
+const StandardsLensPanel = lazy(() =>
+  import("./StandardsLensPanel").then((m) => ({ default: m.StandardsLensPanel }))
+);
+const CounterpointLabPanel = lazy(() =>
+  import("./CounterpointLabPanel").then((m) => ({ default: m.CounterpointLabPanel }))
+);
+const ComparativeCounterpointPanel = lazy(() =>
+  import("./ComparativeCounterpointPanel").then((m) => ({ default: m.ComparativeCounterpointPanel }))
+);
+const OrchestrationVoicer = lazy(() =>
+  import("./OrchestrationVoicer").then((m) => ({ default: m.OrchestrationVoicer }))
+);
+const OrchestralRangePanel = lazy(() =>
+  import("./OrchestralRangePanel").then((m) => ({ default: m.OrchestralRangePanel }))
+);
+const ScoreMiniEditor = lazy(() =>
+  import("./ScoreMiniEditor").then((m) => ({ default: m.ScoreMiniEditor }))
+);
+const BrazilianHarmonyLab = lazy(() =>
+  import("./BrazilianHarmonyLab").then((m) => ({ default: m.BrazilianHarmonyLab }))
+);
+const BrazilianMastersLab = lazy(() =>
+  import("./BrazilianMastersLab").then((m) => ({ default: m.BrazilianMastersLab }))
+);
+const AcousticsLabPanel = lazy(() =>
+  import("./AcousticsLabPanel").then((m) => ({ default: m.AcousticsLabPanel }))
+);
+const GenreTraditionsLab = lazy(() =>
+  import("./GenreTraditionsLab").then((m) => ({ default: m.GenreTraditionsLab }))
+);
 
 export type ComponerGroup = "rearm" | "contrapunto" | "generos";
 
@@ -75,7 +104,10 @@ export function ComponerWorkspace({
             <button
               key={item.id}
               type="button"
-              onClick={() => setGroup(item.id)}
+              onClick={() => {
+                if (item.id !== group) stopAllAudio();
+                setGroup(item.id);
+              }}
               className={`px-3.5 py-2 text-xs font-semibold rounded-lg cursor-pointer transition-colors ${
                 group === item.id
                   ? "bg-surface text-accent shadow-xs"
@@ -88,6 +120,7 @@ export function ComponerWorkspace({
         </div>
       </header>
 
+      <Suspense fallback={<ViewLoadingFallback label="Cargando laboratorio creativo..." compact />}>
       {group === "rearm" && (
         <div className="space-y-5">
           <div className="flex flex-wrap gap-1.5">
@@ -374,6 +407,7 @@ export function ComponerWorkspace({
           )}
         </div>
       )}
+      </Suspense>
     </div>
   );
 }

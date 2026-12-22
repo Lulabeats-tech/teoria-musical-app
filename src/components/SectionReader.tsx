@@ -28,6 +28,7 @@ import {
 } from "../data/navMap";
 import { NOTE_NAMES } from "../lib/audio";
 import {
+  ALL_SECTIONS,
   GLOSSARY_RICH_MAP,
   SECTION_BY_ID,
   inferPracticePreset,
@@ -260,7 +261,12 @@ export function SectionReader({
   const isDone = completedIds.has(sec.id);
   const isSaved = bookmarkedIds.has(sec.id);
 
-  const navIds = activeRoute ? activeRoute.pasos : contextList;
+  const fallbackIds = useMemo(() => ALL_SECTIONS.map((s) => s.id), []);
+  const navIds = activeRoute
+    ? activeRoute.pasos
+    : contextList.length > 0
+    ? contextList
+    : fallbackIds;
   const idx = navIds.indexOf(sec.id);
   const prevId = idx > 0 ? navIds[idx - 1] : null;
   const nextId = idx >= 0 && idx < navIds.length - 1 ? navIds[idx + 1] : null;

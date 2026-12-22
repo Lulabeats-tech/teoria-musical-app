@@ -39,6 +39,23 @@ export default defineConfig(() => {
         '@': path.resolve(__dirname, '.'),
       },
     },
+    build: {
+      rollupOptions: {
+        output: {
+          manualChunks(id: string) {
+            if (id.includes('node_modules/vexflow')) return 'vendor-vexflow';
+            if (id.includes('node_modules/react') || id.includes('node_modules/scheduler')) return 'vendor-react';
+            if (id.includes('node_modules/lucide-react')) return 'vendor-icons';
+            if (id.includes('src/data/content.json')) return 'data-content';
+            if (id.includes('src/data/bergonzi.json')) return 'data-bergonzi';
+            if (id.includes('src/data/htmlArchive.json')) return 'data-html-archive';
+            if (id.includes('src/data/sources.json')) return 'data-sources';
+            if (id.includes('src/data/rhythmArchive.json')) return 'data-rhythm-archive';
+            return undefined;
+          },
+        },
+      },
+    },
     server: {
       host: '0.0.0.0',
       port: 3000,

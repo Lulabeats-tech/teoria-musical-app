@@ -89,10 +89,18 @@ export function CatalogQualityPanel({ onClose }: CatalogQualityPanelProps) {
 
         <div className="p-4 bg-canvas border border-line rounded-xl space-y-1">
           <p className="text-xs font-medium text-muted">Locators Desconocidos</p>
-          <p className="font-display text-2xl font-semibold text-amber-700 tabular-nums">
+          <p
+            className={`font-display text-2xl font-semibold tabular-nums ${
+              report.unknownLocators.length === 0 ? "text-emerald-700" : "text-amber-700"
+            }`}
+          >
             {report.unknownLocators.length}
           </p>
-          <p className="text-[11px] text-muted">Pendientes de verificación pág.</p>
+          <p className="text-[11px] text-muted">
+            {report.unknownLocators.length === 0
+              ? "100% verificados o no paginados"
+              : "Pendientes de verificación pág."}
+          </p>
         </div>
 
         <div className="p-4 bg-canvas border border-line rounded-xl space-y-1">
@@ -145,11 +153,17 @@ export function CatalogQualityPanel({ onClose }: CatalogQualityPanelProps) {
 
         <div className="bg-canvas border border-line rounded-xl p-5 space-y-3">
           <h3 className="text-sm font-semibold text-ink flex items-center gap-2">
-            <AlertTriangle className="w-4 h-4 text-amber-600" />
+            {report.unknownLocators.length === 0 ? (
+              <CheckCircle2 className="w-4 h-4 text-emerald-600" />
+            ) : (
+              <AlertTriangle className="w-4 h-4 text-amber-600" />
+            )}
             <span>Reporte de Ubicaciones (Locators)</span>
           </h3>
           <p className="text-xs text-muted leading-relaxed">
-            Se detectaron {report.unknownLocators.length} secciones con `locatorStatus === 'unknown'`. La interfaz muestra correctamente la advertencia amigable *"Ubicación exacta pendiente de verificación"* en lugar de mostrar valores ficticios como pág. 0.
+            {report.unknownLocators.length === 0
+              ? "0 secciones con localizador desconocido. Todas las referencias cuentan con página verificada o están clasificadas como no paginadas (apuntes, clínicas, síntesis propias, herramientas nativas o referencia general a obra completa)."
+              : `Se detectaron ${report.unknownLocators.length} secciones con locatorStatus === 'unknown'. La interfaz muestra correctamente la advertencia amigable "Ubicación exacta pendiente de verificación" en lugar de mostrar valores ficticios como pág. 0.`}
           </p>
         </div>
       </div>

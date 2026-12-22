@@ -1,5 +1,10 @@
 // Local storage helpers for study progress, personal notes, routines, spaced repetition, key mastery, custom cells, and JSON backup
-import { resolveLegacyId } from "../catalog/masterCatalog";
+
+let catalogLegacyIdResolver: ((legacyId: string) => string) | null = null;
+
+export function registerLegacyIdResolver(resolver: (legacyId: string) => string): void {
+  catalogLegacyIdResolver = resolver;
+}
 
 export interface EarItemStat {
   ok: number;
@@ -835,30 +840,33 @@ export function triggerDownloadJSON(filename: string, content: string): void {
   URL.revokeObjectURL(url);
 }
 
-export function migrateProgressIdsWithCatalog(progress: StudyProgress): StudyProgress {
+export function migrateProgressIdsWithCatalog(
+  progress: StudyProgress,
+  resolver: (legacyId: string) => string = catalogLegacyIdResolver ?? ((id) => id)
+): StudyProgress {
   try {
-    const migratedCompleted = Array.from(new Set(progress.completed.map((id) => resolveLegacyId(id))));
-    const migratedBookmarked = Array.from(new Set(progress.bookmarked.map((id) => resolveLegacyId(id))));
-    const migratedLast = progress.lastSectionId ? resolveLegacyId(progress.lastSectionId) : null;
+    const migratedCompleted = Array.from(new Set(progress.completed.map((id) => resolver(id))));
+    const migratedBookmarked = Array.from(new Set(progress.bookmarked.map((id) => resolver(id))));
+    const migratedLast = progress.lastSectionId ? resolver(progress.lastSectionId) : null;
 
     const migratedConceptMastery: Record<string, any> = {};
     for (const [k, v] of Object.entries(progress.conceptMastery || {})) {
-      migratedConceptMastery[resolveLegacyId(k)] = v;
+      migratedConceptMastery[resolver(k)] = v;
     }
 
     const migratedCardStatus: Record<string, any> = {};
     for (const [k, v] of Object.entries(progress.cardStatus || {})) {
-      migratedCardStatus[resolveLegacyId(k)] = v;
+      migratedCardStatus[resolver(k)] = v;
     }
 
     const migratedKeyMastery: Record<string, number[]> = {};
     for (const [k, v] of Object.entries(progress.keyMastery || {})) {
-      migratedKeyMastery[resolveLegacyId(k)] = v;
+      migratedKeyMastery[resolver(k)] = v;
     }
 
     const routineState = { ...progress.routineState };
     if (routineState.completedTodayIds) {
-      routineState.completedTodayIds = Array.from(new Set(routineState.completedTodayIds.map((id) => resolveLegacyId(id))));
+      routineState.completedTodayIds = Array.from(new Set(routineState.completedTodayIds.map((id) => resolver(id))));
     }
 
     return {
@@ -874,4 +882,11 @@ export function migrateProgressIdsWithCatalog(progress: StudyProgress): StudyPro
   } catch {
     return progress;
   }
+}
+
+export async function migrateProgressIdsWithCatalogAsync(
+  progress: StudyProgress
+): Promise<StudyProgress> {
+  const { resolveLegacyId } = await import("../catalog/masterCatalog");
+  return migrateProgressIdsWithCatalog(progress, resolveLegacyId);
 }

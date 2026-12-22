@@ -9,7 +9,8 @@ import {
   speakSpanish,
   STOP_ALL_AUDIO_EVENT
 } from "../lib/audio";
-import rhythmArchive from "../data/rhythmArchive.json";
+import { useRhythmArchive } from "../lib/lazyDataLoader";
+import { ViewLoadingFallback } from "./ViewLoadingFallback";
 import {
   type DictationRound,
   type RhythmBeatToken,
@@ -226,15 +227,9 @@ function RhythmCellSvg({ cell }: { cell: RhythmCell }) {
   );
 }
 
-interface RcsTransformDef {
-  signal: string;
-  name: string;
-  desc: string;
-}
-
-const RCS_TRANSFORMS: RcsTransformDef[] = (rhythmArchive as any).entrenadorRcs.transforms;
-
 export function RhythmicDictationPanel() {
+  const { data: rhythmArchive, loading: archiveLoading } = useRhythmArchive();
+  const rcsTransforms = rhythmArchive?.entrenadorRcs.transforms ?? [];
   const [panelMode, setPanelMode] = useState<"dictado" | "rcs">("dictado");
   const [level, setLevel] = useState<1 | 2 | 3 | 4>(1);
   const [bpm, setBpm] = useState<number>(84);
@@ -898,14 +893,18 @@ export function RhythmicDictationPanel() {
             </div>
           </div>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">
-            {RCS_TRANSFORMS.map((tr) => (
-              <div key={tr.signal} className="rounded-lg border border-line bg-subtle/40 p-2.5 text-xs">
-                <div className="font-mono font-bold text-accent">{tr.signal} — <span className="font-sans text-ink">{tr.name}</span></div>
-                <p className="text-[11px] text-muted mt-0.5 leading-snug">{tr.desc}</p>
-              </div>
-            ))}
-          </div>
+          {archiveLoading && rcsTransforms.length === 0 ? (
+            <ViewLoadingFallback label="Cargando catálogo RCS..." compact />
+          ) : (
+            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">
+              {rcsTransforms.map((tr) => (
+                <div key={tr.signal} className="rounded-lg border border-line bg-subtle/40 p-2.5 text-xs">
+                  <div className="font-mono font-bold text-accent">{tr.signal} — <span className="font-sans text-ink">{tr.name}</span></div>
+                  <p className="text-[11px] text-muted mt-0.5 leading-snug">{tr.desc}</p>
+                </div>
+              ))}
+            </div>
+          )}
         </div>
       )}
 

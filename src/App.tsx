@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { Suspense, lazy, useCallback, useEffect, useMemo, useState } from "react";
 import { TopBar, type AppTab, type PrimaryPillar } from "./components/TopBar";
 import { FocusModeBar } from "./components/FocusModeBar";
 import { InstrumentProvider, useInstrument } from "./context/InstrumentContext";
@@ -7,42 +7,20 @@ import {
   PracticeProvider,
   usePractice,
 } from "./context/PracticeContext";
-import { GuidedRoadmapView } from "./components/GuidedRoadmapView";
-import { RoutineView } from "./components/RoutineView";
-import { LearnWorkspace } from "./components/LearnWorkspace";
-import { SectionReader } from "./components/SectionReader";
-import { BookReaderView } from "./components/BookReaderView";
-import { AuthorStudyView } from "./components/AuthorStudyView";
-import { PracticeStudio } from "./components/PracticeStudio";
-import {
-  ComponerWorkspace,
-  type ComponerGroup,
-} from "./components/ComponerWorkspace";
 import { PedagogicalHeader } from "./components/PedagogicalHeader";
-import { QuickSearchModal } from "./components/QuickSearchModal";
-import {
-  SidebarIndex,
-  type PillarNavTarget,
-  type PracticeGroupId,
-} from "./components/SidebarIndex";
-import {
-  ConnectionsDrawer,
-  type ConnectionsTarget,
-} from "./components/ConnectionsDrawer";
-import { CreateExerciseModal } from "./components/CreateExerciseModal";
-import { CatalogQualityPanel } from "./components/CatalogQualityPanel";
-import { BackupManagerModal } from "./components/BackupManagerModal";
+import { ViewLoadingFallback } from "./components/ViewLoadingFallback";
+import type { ComponerGroup } from "./components/ComponerWorkspace";
+import type { PillarNavTarget, PracticeGroupId } from "./components/SidebarIndex";
+import type { ConnectionsTarget } from "./components/ConnectionsDrawer";
 import type { RutaEstudio } from "./data/navMap";
 import type { SkillNodeDef } from "./data/skillTreeData";
 import { stopAllAudio } from "./lib/audio";
+import type { PracticeConfig } from "./lib/data";
 import {
-  ALL_SECTIONS,
-  BIBLIOGRAPHY,
-  GLOSSARY_LIST,
-  SECTION_BY_ID,
-  inferPracticePreset,
-  type PracticeConfig,
-} from "./lib/data";
+  getCachedLazyData,
+  loadCoreDataModule,
+  type CoreDataModule,
+} from "./lib/lazyDataLoader";
 import {
   getCrossBookNoteKey,
   loadProgress,
@@ -57,6 +35,49 @@ import {
   type RoutineState,
   type StudyProgress,
 } from "./lib/storage";
+
+const GuidedRoadmapView = lazy(() =>
+  import("./components/GuidedRoadmapView").then((m) => ({ default: m.GuidedRoadmapView }))
+);
+const RoutineView = lazy(() =>
+  import("./components/RoutineView").then((m) => ({ default: m.RoutineView }))
+);
+const LearnWorkspace = lazy(() =>
+  import("./components/LearnWorkspace").then((m) => ({ default: m.LearnWorkspace }))
+);
+const SectionReader = lazy(() =>
+  import("./components/SectionReader").then((m) => ({ default: m.SectionReader }))
+);
+const BookReaderView = lazy(() =>
+  import("./components/BookReaderView").then((m) => ({ default: m.BookReaderView }))
+);
+const AuthorStudyView = lazy(() =>
+  import("./components/AuthorStudyView").then((m) => ({ default: m.AuthorStudyView }))
+);
+const PracticeStudio = lazy(() =>
+  import("./components/PracticeStudio").then((m) => ({ default: m.PracticeStudio }))
+);
+const ComponerWorkspace = lazy(() =>
+  import("./components/ComponerWorkspace").then((m) => ({ default: m.ComponerWorkspace }))
+);
+const SidebarIndex = lazy(() =>
+  import("./components/SidebarIndex").then((m) => ({ default: m.SidebarIndex }))
+);
+const QuickSearchModal = lazy(() =>
+  import("./components/QuickSearchModal").then((m) => ({ default: m.QuickSearchModal }))
+);
+const ConnectionsDrawer = lazy(() =>
+  import("./components/ConnectionsDrawer").then((m) => ({ default: m.ConnectionsDrawer }))
+);
+const CreateExerciseModal = lazy(() =>
+  import("./components/CreateExerciseModal").then((m) => ({ default: m.CreateExerciseModal }))
+);
+const CatalogQualityPanel = lazy(() =>
+  import("./components/CatalogQualityPanel").then((m) => ({ default: m.CatalogQualityPanel }))
+);
+const BackupManagerModal = lazy(() =>
+  import("./components/BackupManagerModal").then((m) => ({ default: m.BackupManagerModal }))
+);
 
 function AppContent() {
   const { focus, setActiveKeyPc, setInstrumentProfile } = useInstrument();
@@ -86,10 +107,11 @@ function AppContent() {
 
   // Reader state
   const [readingId, setReadingId] = useState<string | null>(null);
+  const [readingTitle, setReadingTitle] = useState<string | undefined>(undefined);
   const [readingBook, setReadingBook] = useState<{ bookId: string; secId?: string } | null>(null);
   const [readingAuthor, setReadingAuthor] = useState<string | null>(null);
   const [returnBookContext, setReturnBookContext] = useState<{ bookId: string; secId?: string } | null>(null);
-  const [contextList, setContextList] = useState<string[]>(() => ALL_SECTIONS.map((s) => s.id));
+  const [contextList, setContextList] = useState<string[]>([]);
   const [activeRoute, setActiveRoute] = useState<RutaEstudio | null>(null);
   const [selectedConceptId, setSelectedConceptId] = useState<string | null>(null);
   const [practiceConfig, setPracticeConfig] = useState<PracticeConfig | null>(null);
@@ -100,6 +122,27 @@ function AppContent() {
   useEffect(() => {
     saveProgress(progress);
   }, [progress]);
+
+  useEffect(() => {
+    if (!readingId) {
+      setReadingTitle(undefined);
+      return;
+    }
+    const cached = getCachedLazyData<CoreDataModule>("coreData");
+    if (cached) {
+      setReadingTitle(cached.SECTION_BY_ID[readingId]?.titulo);
+      return;
+    }
+    let cancelled = false;
+    void loadCoreDataModule().then((mod) => {
+      if (!cancelled) {
+        setReadingTitle(mod.SECTION_BY_ID[readingId]?.titulo);
+      }
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [readingId]);
 
   const handleNavigateToPractice = useCallback(() => {
     stopAllAudio();
@@ -378,7 +421,7 @@ function AppContent() {
     setReturnBookContext(null);
     setReadingId(id);
     setSidebarOpen(false);
-    if (list) setContextList(list);
+    setContextList(list ?? []);
     setActiveRoute(route ?? null);
     setProgress((prev) => ({ ...prev, lastSectionId: id }));
     window.scrollTo({ top: 0, behavior: "smooth" });
@@ -446,6 +489,32 @@ function AppContent() {
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
+  const openPracticeFromSectionId = (
+    secId?: string | null,
+    bookCtx?: { bookId: string; secId?: string }
+  ) => {
+    if (!secId) {
+      openPracticeWithConfig(undefined, bookCtx);
+      return;
+    }
+    const cached = getCachedLazyData<CoreDataModule>("coreData");
+    if (cached) {
+      const sec = cached.SECTION_BY_ID[secId];
+      openPracticeWithConfig(
+        sec ? { ...cached.inferPracticePreset(sec), focusInstrument: focus } : undefined,
+        bookCtx
+      );
+      return;
+    }
+    void loadCoreDataModule().then((mod) => {
+      const sec = mod.SECTION_BY_ID[secId];
+      openPracticeWithConfig(
+        sec ? { ...mod.inferPracticePreset(sec), focusInstrument: focus } : undefined,
+        bookCtx
+      );
+    });
+  };
+
   useEffect(() => {
     if (!navigationTarget) return;
     if (typeof navigationTarget.rootKey === "number") {
@@ -456,7 +525,7 @@ function AppContent() {
     }
     if (navigationTarget.pillar === "aprender") {
       if (navigationTarget.sectionId) {
-        openSection(navigationTarget.sectionId, ALL_SECTIONS.map((s) => s.id), null);
+        openSection(navigationTarget.sectionId, undefined, null);
       } else {
         navigateTab("conceptos", "Aprender · Bibliografía y Conceptos");
       }
@@ -495,7 +564,6 @@ function AppContent() {
         });
       }
       navigateTab("practicar", "Practicar · Misión Activa");
-      // Note: PracticeStudio consumes navigationTarget before clearing or App passes target through
       return;
     }
     if (navigationTarget.pillar === "ruta") {
@@ -521,6 +589,7 @@ function AppContent() {
   };
 
   const handlePracticeSkillNode = (node: SkillNodeDef, keyPc: number) => {
+    stopAllAudio();
     setActiveKeyPc(keyPc);
     const group: PracticeGroupId = node.targetSubTab ?? "voicings";
     const tool = node.targetToolId ?? "universal";
@@ -582,8 +651,14 @@ function AppContent() {
 
   const learnAtlasMode = activeTab === "atlas" ? "atlas" : "mapa";
 
-  const activeReadingSection = readingId ? SECTION_BY_ID[readingId] : null;
   const activeReadingDone = readingId ? completedSet.has(readingId) : false;
+
+  const cachedCoreData = getCachedLazyData<CoreDataModule>("coreData");
+  const footerCounts = {
+    sections: cachedCoreData?.ALL_SECTIONS.length ?? 362,
+    concepts: cachedCoreData?.GLOSSARY_LIST.length ?? 176,
+    sources: cachedCoreData?.BIBLIOGRAPHY.length ?? 411,
+  };
 
   return (
     <div className="min-h-screen flex flex-col bg-canvas text-ink">
@@ -600,17 +675,21 @@ function AppContent() {
       />
 
       <div className="flex-1 flex min-w-0">
-        <SidebarIndex
-          open={sidebarOpen}
-          onClose={() => setSidebarOpen(false)}
-          activeTab={activeTab}
-          activePracticeGroup={practiceFocus?.group}
-          activeComponerGroup={componerFocus.group}
-          onSelectTarget={handleSelectSidebarTarget}
-          completedIds={completedSet}
-          notesMap={progress.notes}
-          onOpenSection={openSection}
-        />
+        {sidebarOpen && (
+          <Suspense fallback={null}>
+            <SidebarIndex
+              open={sidebarOpen}
+              onClose={() => setSidebarOpen(false)}
+              activeTab={activeTab}
+              activePracticeGroup={practiceFocus?.group}
+              activeComponerGroup={componerFocus.group}
+              onSelectTarget={handleSelectSidebarTarget}
+              completedIds={completedSet}
+              notesMap={progress.notes}
+              onOpenSection={openSection}
+            />
+          </Suspense>
+        )}
 
         <main className="flex-1 min-w-0">
           {readingBook ? (
@@ -620,41 +699,40 @@ function AppContent() {
                 contextTitle="Lectura de obra"
                 onBackToMap={() => navigateTab("ruta")}
                 onGoStep1Theory={() => {}}
-                onGoStep2Practice={() => {
-                  const sec = readingBook.secId ? SECTION_BY_ID[readingBook.secId] : null;
-                  openPracticeWithConfig(
-                    sec ? { ...inferPracticePreset(sec), focusInstrument: focus } : undefined,
-                    readingBook
-                  );
-                }}
+                onGoStep2Practice={() => openPracticeFromSectionId(readingBook.secId, readingBook)}
                 onGoStep3Record={
                   readingBook.secId ? () => toggleComplete(readingBook.secId!) : undefined
                 }
                 step3Label="Marcar leída"
                 step3Done={Boolean(readingBook.secId && completedSet.has(readingBook.secId))}
               />
-              <BookReaderView
-                bookId={readingBook.bookId}
-                initialSectionId={readingBook.secId}
-                completedIds={completedSet}
-                pinnedTodayIds={new Set(progress.todayPinnedIds)}
-                cardStatusMap={progress.cardStatus}
-                notesMap={progress.notes}
-                crossBookNotes={progress.crossBookNotes}
-                onChangeNote={updateNote}
-                onSaveCrossBookNote={saveCrossBookNote}
-                onChangeCardStatus={updateCardStatus}
-                onToggleComplete={toggleComplete}
-                onTogglePinToday={togglePinToday}
-                onSelectBook={(nextBookId, nextSecId) => openBook(nextBookId, nextSecId)}
-                onSwitchToCardView={(secId, bookChapterIds) => openSection(secId, bookChapterIds, null)}
-                onStartPractice={(cfg, retBookId, retSecId) =>
-                  openPracticeWithConfig(cfg, retBookId ? { bookId: retBookId, secId: retSecId } : undefined)
-                }
-                onOpenConcept={openConcept}
-                onOpenAuthor={openAuthor}
-                onBack={() => setReadingBook(null)}
-              />
+              <Suspense fallback={<ViewLoadingFallback label="Cargando Lector de Libros..." />}>
+                <BookReaderView
+                  bookId={readingBook.bookId}
+                  initialSectionId={readingBook.secId}
+                  completedIds={completedSet}
+                  pinnedTodayIds={new Set(progress.todayPinnedIds)}
+                  cardStatusMap={progress.cardStatus}
+                  notesMap={progress.notes}
+                  crossBookNotes={progress.crossBookNotes}
+                  onChangeNote={updateNote}
+                  onSaveCrossBookNote={saveCrossBookNote}
+                  onChangeCardStatus={updateCardStatus}
+                  onToggleComplete={toggleComplete}
+                  onTogglePinToday={togglePinToday}
+                  onSelectBook={(nextBookId, nextSecId) => openBook(nextBookId, nextSecId)}
+                  onSwitchToCardView={(secId, bookChapterIds) => openSection(secId, bookChapterIds, null)}
+                  onStartPractice={(cfg, retBookId, retSecId) =>
+                    openPracticeWithConfig(cfg, retBookId ? { bookId: retBookId, secId: retSecId } : undefined)
+                  }
+                  onOpenConcept={openConcept}
+                  onOpenAuthor={openAuthor}
+                  onBack={() => {
+                    stopAllAudio();
+                    setReadingBook(null);
+                  }}
+                />
+              </Suspense>
             </>
           ) : readingAuthor ? (
             <>
@@ -665,78 +743,81 @@ function AppContent() {
                 onGoStep1Theory={() => {}}
                 onGoStep2Practice={() => navigateTab("practicar")}
               />
-              <AuthorStudyView
-                authorIdOrName={readingAuthor}
-                completedIds={completedSet}
-                cardStatusMap={progress.cardStatus}
-                keyMasteryMap={progress.keyMastery}
-                crossBookNotes={progress.crossBookNotes}
-                onSaveCrossBookNote={saveCrossBookNote}
-                onOpenBook={openBook}
-                onOpenSection={(secId, list) => openSection(secId, list, null)}
-                onStartPractice={(cfg, retBookId, retSecId) =>
-                  openPracticeWithConfig(cfg, retBookId ? { bookId: retBookId, secId: retSecId } : undefined)
-                }
-                onOpenConcept={openConcept}
-                onBack={() => setReadingAuthor(null)}
-              />
+              <Suspense fallback={<ViewLoadingFallback label="Cargando Dossier de Autor..." />}>
+                <AuthorStudyView
+                  authorIdOrName={readingAuthor}
+                  completedIds={completedSet}
+                  cardStatusMap={progress.cardStatus}
+                  keyMasteryMap={progress.keyMastery}
+                  crossBookNotes={progress.crossBookNotes}
+                  onSaveCrossBookNote={saveCrossBookNote}
+                  onOpenBook={openBook}
+                  onOpenSection={(secId, list) => openSection(secId, list, null)}
+                  onStartPractice={(cfg, retBookId, retSecId) =>
+                    openPracticeWithConfig(cfg, retBookId ? { bookId: retBookId, secId: retSecId } : undefined)
+                  }
+                  onOpenConcept={openConcept}
+                  onBack={() => {
+                    stopAllAudio();
+                    setReadingAuthor(null);
+                  }}
+                />
+              </Suspense>
             </>
           ) : readingId ? (
             <>
               <FocusModeBar
                 activeStep={1}
-                contextTitle={activeReadingSection?.titulo}
+                contextTitle={readingTitle}
                 onBackToMap={() => navigateTab("ruta")}
                 onGoStep1Theory={() => {}}
-                onGoStep2Practice={() => {
-                  if (activeReadingSection) {
-                    openPracticeWithConfig({
-                      ...inferPracticePreset(activeReadingSection),
-                      focusInstrument: focus,
-                    });
-                  } else {
-                    navigateTab("practicar");
-                  }
-                }}
+                onGoStep2Practice={() => openPracticeFromSectionId(readingId)}
                 onGoStep3Record={() => toggleComplete(readingId)}
                 step3Label="Marcar lección"
                 step3Done={activeReadingDone}
               />
-              <SectionReader
-                sectionId={readingId}
-                contextList={contextList}
-                activeRoute={activeRoute}
-                completedIds={completedSet}
-                bookmarkedIds={bookmarkedSet}
-                masteredKeys={progress.keyMastery[readingId] ?? []}
-                cardStatus={
-                  progress.cardStatus[readingId] ??
-                  (completedSet.has(readingId) ? "dominado" : "en_practica")
-                }
-                noteValue={progress.notes[readingId] ?? ""}
-                onChangeNote={updateNote}
-                onToggleKeyMastery={toggleKeyMastery}
-                onChangeCardStatus={updateCardStatus}
-                onBack={() => setReadingId(null)}
-                onToggleComplete={toggleComplete}
-                onToggleBookmark={toggleBookmark}
-                onOpenSection={openSection}
-                onOpenConcept={openConcept}
-                onStartPractice={(cfg) => openPracticeWithConfig(cfg)}
-                onOpenBook={openBook}
-                onOpenAuthor={openAuthor}
-                onOpenConnections={(target) => setConnectionsTarget(target)}
-              />
+              <Suspense fallback={<ViewLoadingFallback label="Cargando texto de estudio..." />}>
+                <SectionReader
+                  sectionId={readingId}
+                  contextList={contextList}
+                  activeRoute={activeRoute}
+                  completedIds={completedSet}
+                  bookmarkedIds={bookmarkedSet}
+                  masteredKeys={progress.keyMastery[readingId] ?? []}
+                  cardStatus={
+                    progress.cardStatus[readingId] ??
+                    (completedSet.has(readingId) ? "dominado" : "en_practica")
+                  }
+                  noteValue={progress.notes[readingId] ?? ""}
+                  onChangeNote={updateNote}
+                  onToggleKeyMastery={toggleKeyMastery}
+                  onChangeCardStatus={updateCardStatus}
+                  onBack={() => {
+                    stopAllAudio();
+                    setReadingId(null);
+                  }}
+                  onToggleComplete={toggleComplete}
+                  onToggleBookmark={toggleBookmark}
+                  onOpenSection={openSection}
+                  onOpenConcept={openConcept}
+                  onStartPractice={(cfg) => openPracticeWithConfig(cfg)}
+                  onOpenBook={openBook}
+                  onOpenAuthor={openAuthor}
+                  onOpenConnections={(target) => setConnectionsTarget(target)}
+                />
+              </Suspense>
             </>
           ) : activeTab === "ruta" ? (
-            <GuidedRoadmapView
-              progress={progress}
-              onLogMinutes={logMinutes}
-              onReadTheory={(secId) => openSection(secId, ALL_SECTIONS.map((s) => s.id), null)}
-              onPracticeSkillNode={handlePracticeSkillNode}
-              onNavigateFromSkillMap={handleNavigateFromSkillMap}
-              onOpenRoutines={() => navigateTab("rutinas")}
-            />
+            <Suspense fallback={<ViewLoadingFallback label="Cargando Mi Mapa y Plan Diario..." />}>
+              <GuidedRoadmapView
+                progress={progress}
+                onLogMinutes={logMinutes}
+                onReadTheory={(secId) => openSection(secId, undefined, null)}
+                onPracticeSkillNode={handlePracticeSkillNode}
+                onNavigateFromSkillMap={handleNavigateFromSkillMap}
+                onOpenRoutines={() => navigateTab("rutinas")}
+              />
+            </Suspense>
           ) : activeTab === "rutinas" ? (
             <div className="max-w-[1240px] mx-auto px-5 md:px-8 py-8 space-y-6">
               <PedagogicalHeader
@@ -748,37 +829,41 @@ function AppContent() {
                   "Lanza la práctica directa en Cabina o Modo Atril.",
                 ]}
               />
-              <RoutineView
-                progress={progress}
-                onUpdateRoutine={updateRoutine}
-                onImportProgress={handleImportProgress}
-                onOpenPractice={(cfg) => openPracticeWithConfig(cfg)}
-                onOpenConcept={openConcept}
-                onOpenSection={(id) => openSection(id, ALL_SECTIONS.map((s) => s.id), null)}
-                onToggleKeyMastery={toggleKeyMastery}
-                onLogMinutes={logMinutes}
-              />
+              <Suspense fallback={<ViewLoadingFallback label="Cargando Rutinas y Radar de 12 Tonalidades..." compact />}>
+                <RoutineView
+                  progress={progress}
+                  onUpdateRoutine={updateRoutine}
+                  onImportProgress={handleImportProgress}
+                  onOpenPractice={(cfg) => openPracticeWithConfig(cfg)}
+                  onOpenConcept={openConcept}
+                  onOpenSection={(id) => openSection(id, undefined, null)}
+                  onToggleKeyMastery={toggleKeyMastery}
+                  onLogMinutes={logMinutes}
+                />
+              </Suspense>
             </div>
           ) : isLearnTab ? (
-            <LearnWorkspace
-              initialSubTab={learnSubTab}
-              initialBibliaMode={learnBibliaMode}
-              initialAtlasMode={learnAtlasMode}
-              initialConceptId={selectedConceptId}
-              progress={progress}
-              completedIds={completedSet}
-              onImportProgress={handleImportProgress}
-              onChangeConceptMastery={updateConceptMastery}
-              onSaveCrossBookNote={saveCrossBookNote}
-              onToggleComplete={toggleComplete}
-              onOpenSection={openSection}
-              onOpenBook={openBook}
-              onOpenAuthor={openAuthor}
-              onStartPractice={openPracticeWithConfig}
-              onOpenConnections={(target) => setConnectionsTarget(target)}
-              onNavigateFromSkillMap={handleNavigateFromSkillMap}
-              onOpenBackup={() => setBackupModalOpen(true)}
-            />
+            <Suspense fallback={<ViewLoadingFallback label="Cargando Biblioteca, Autores y Atlas..." />}>
+              <LearnWorkspace
+                initialSubTab={learnSubTab}
+                initialBibliaMode={learnBibliaMode}
+                initialAtlasMode={learnAtlasMode}
+                initialConceptId={selectedConceptId}
+                progress={progress}
+                completedIds={completedSet}
+                onImportProgress={handleImportProgress}
+                onChangeConceptMastery={updateConceptMastery}
+                onSaveCrossBookNote={saveCrossBookNote}
+                onToggleComplete={toggleComplete}
+                onOpenSection={openSection}
+                onOpenBook={openBook}
+                onOpenAuthor={openAuthor}
+                onStartPractice={openPracticeWithConfig}
+                onOpenConnections={(target) => setConnectionsTarget(target)}
+                onNavigateFromSkillMap={handleNavigateFromSkillMap}
+                onOpenBackup={() => setBackupModalOpen(true)}
+              />
+            </Suspense>
           ) : activeTab === "practicar" ? (
             <>
               <FocusModeBar
@@ -786,8 +871,8 @@ function AppContent() {
                 contextTitle="Cabina Libre"
                 onBackToMap={() => navigateTab("ruta")}
                 onGoStep1Theory={() => {
-                  if (progress.lastSectionId && SECTION_BY_ID[progress.lastSectionId]) {
-                    openSection(progress.lastSectionId, ALL_SECTIONS.map((s) => s.id), null);
+                  if (progress.lastSectionId) {
+                    openSection(progress.lastSectionId, undefined, null);
                   } else {
                     navigateTab("conceptos");
                   }
@@ -796,28 +881,30 @@ function AppContent() {
                 onGoStep3Record={() => navigateTab("rutinas")}
                 step3Label="Registrar tono/nivel"
               />
-              <PracticeStudio
-                earStats={progress.earStats}
-                onUpdateEarStats={updateEarStats}
-                initialConfig={practiceConfig}
-                onConsumeConfig={() => setPracticeConfig(null)}
-                onReturnToSection={(secId) => {
-                  if (returnBookContext) {
-                    openBook(returnBookContext.bookId, returnBookContext.secId ?? secId);
-                    setReturnBookContext(null);
-                  } else {
-                    openSection(secId, ALL_SECTIONS.map((s) => s.id), null);
-                  }
-                }}
-                customCells={progress.customCells}
-                onAddCustomCell={addCustomCell}
-                onDeleteCustomCell={deleteCustomCell}
-                customProgressions={progress.customProgressions}
-                onAddCustomProgression={addCustomProgression}
-                onDeleteCustomProgression={deleteCustomProgression}
-                onLogMinutes={logMinutes}
-                externalFocus={practiceFocus}
-              />
+              <Suspense fallback={<ViewLoadingFallback label="Cargando Cabina de Práctica e Instrumentos..." />}>
+                <PracticeStudio
+                  earStats={progress.earStats}
+                  onUpdateEarStats={updateEarStats}
+                  initialConfig={practiceConfig}
+                  onConsumeConfig={() => setPracticeConfig(null)}
+                  onReturnToSection={(secId) => {
+                    if (returnBookContext) {
+                      openBook(returnBookContext.bookId, returnBookContext.secId ?? secId);
+                      setReturnBookContext(null);
+                    } else {
+                      openSection(secId, undefined, null);
+                    }
+                  }}
+                  customCells={progress.customCells}
+                  onAddCustomCell={addCustomCell}
+                  onDeleteCustomCell={deleteCustomCell}
+                  customProgressions={progress.customProgressions}
+                  onAddCustomProgression={addCustomProgression}
+                  onDeleteCustomProgression={deleteCustomProgression}
+                  onLogMinutes={logMinutes}
+                  externalFocus={practiceFocus}
+                />
+              </Suspense>
             </>
           ) : (
             <>
@@ -830,12 +917,14 @@ function AppContent() {
                 onGoStep3Record={() => navigateTab("rutinas")}
                 step3Label="Registrar tono/nivel"
               />
-              <ComponerWorkspace
-                initialGroup={componerFocus.group}
-                initialTool={componerFocus.tool}
-                onStartPractice={(cfg) => openPracticeWithConfig(cfg)}
-                onOpenConnections={(target) => setConnectionsTarget(target)}
-              />
+              <Suspense fallback={<ViewLoadingFallback label="Cargando Taller de Composición y Géneros..." />}>
+                <ComponerWorkspace
+                  initialGroup={componerFocus.group}
+                  initialTool={componerFocus.tool}
+                  onStartPractice={(cfg) => openPracticeWithConfig(cfg)}
+                  onOpenConnections={(target) => setConnectionsTarget(target)}
+                />
+              </Suspense>
             </>
           )}
         </main>
@@ -844,8 +933,8 @@ function AppContent() {
       <footer className="border-t border-line bg-surface print:hidden">
         <div className="max-w-[1440px] mx-auto px-4 md:px-6 lg:px-8 py-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-muted">
           <p className="tabular-nums">
-            Cuaderno Musical · {ALL_SECTIONS.length} textos · {GLOSSARY_LIST.length} conceptos ·{" "}
-            {BIBLIOGRAPHY.length} fuentes
+            Cuaderno Musical · {footerCounts.sections} textos · {footerCounts.concepts} conceptos ·{" "}
+            {footerCounts.sources} fuentes
           </p>
           <div className="flex flex-wrap items-center gap-5">
             <button type="button" onClick={() => navigateTab("ruta")} className="hover:text-ink cursor-pointer">
@@ -861,58 +950,76 @@ function AppContent() {
         </div>
       </footer>
 
-      <QuickSearchModal
-        open={searchOpen}
-        onClose={() => {
-          stopAllAudio();
-          setSearchOpen(false);
-        }}
-        onOpenSection={(id) => openSection(id, ALL_SECTIONS.map((s) => s.id), null)}
-        onOpenConcept={openConcept}
-      />
+      {searchOpen && (
+        <Suspense fallback={null}>
+          <QuickSearchModal
+            open={searchOpen}
+            onClose={() => {
+              stopAllAudio();
+              setSearchOpen(false);
+            }}
+            onOpenSection={(id) => openSection(id, undefined, null)}
+            onOpenConcept={openConcept}
+          />
+        </Suspense>
+      )}
 
-      <ConnectionsDrawer
-        target={connectionsTarget}
-        onClose={() => {
-          stopAllAudio();
-          setConnectionsTarget(null);
-        }}
-        onOpenSection={(id) => openSection(id, ALL_SECTIONS.map((s) => s.id), null)}
-        onOpenConcept={openConcept}
-        onOpenCreateExercise={openCreateExercise}
-        onApproveDeduced={approveDeducedExercise}
-        approvedDeducedIds={progress.approvedDeducedIds}
-        onOpenPractice={openPracticeWithConfig}
-      />
+      {connectionsTarget && (
+        <Suspense fallback={null}>
+          <ConnectionsDrawer
+            target={connectionsTarget}
+            onClose={() => {
+              stopAllAudio();
+              setConnectionsTarget(null);
+            }}
+            onOpenSection={(id) => openSection(id, undefined, null)}
+            onOpenConcept={openConcept}
+            onOpenCreateExercise={openCreateExercise}
+            onApproveDeduced={approveDeducedExercise}
+            approvedDeducedIds={progress.approvedDeducedIds}
+            onOpenPractice={openPracticeWithConfig}
+          />
+        </Suspense>
+      )}
 
-      <CreateExerciseModal
-        open={createModalOpen}
-        prefill={createPrefill}
-        existingExercises={progress.customExercises}
-        onClose={() => {
-          stopAllAudio();
-          setCreateModalOpen(false);
-        }}
-        onSave={saveCustomExercise}
-        onImportExercises={importCustomExercises}
-      />
+      {createModalOpen && (
+        <Suspense fallback={null}>
+          <CreateExerciseModal
+            open={createModalOpen}
+            prefill={createPrefill}
+            existingExercises={progress.customExercises}
+            onClose={() => {
+              stopAllAudio();
+              setCreateModalOpen(false);
+            }}
+            onSave={saveCustomExercise}
+            onImportExercises={importCustomExercises}
+          />
+        </Suspense>
+      )}
 
-      <BackupManagerModal
-        open={backupModalOpen}
-        onClose={() => setBackupModalOpen(false)}
-        progress={progress}
-        onRestoreProgress={handleImportProgress}
-      />
+      {backupModalOpen && (
+        <Suspense fallback={null}>
+          <BackupManagerModal
+            open={backupModalOpen}
+            onClose={() => setBackupModalOpen(false)}
+            progress={progress}
+            onRestoreProgress={handleImportProgress}
+          />
+        </Suspense>
+      )}
 
       {qaModalOpen && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/50 backdrop-blur-xs animate-in fade-in duration-200">
           <div className="w-full max-w-4xl max-h-[90vh] overflow-y-auto bg-surface rounded-xl shadow-2xl border border-line">
-            <CatalogQualityPanel
-              onClose={() => {
-                stopAllAudio();
-                setQaModalOpen(false);
-              }}
-            />
+            <Suspense fallback={<ViewLoadingFallback label="Auditando Catálogo Canónico..." compact />}>
+              <CatalogQualityPanel
+                onClose={() => {
+                  stopAllAudio();
+                  setQaModalOpen(false);
+                }}
+              />
+            </Suspense>
           </div>
         </div>
       )}

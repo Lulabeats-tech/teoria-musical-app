@@ -29,6 +29,31 @@ const INTERACTIVE_TOOL_SECTION_IDS = new Set([
   "mez"
 ]);
 
+const UNPAGINATED_NOTES_AND_SYNTHESIS_DEFAULTS: Record<string, string> = {
+  rec: "Síntesis pedagógica de la app (Otros recursos)",
+  tetra: "apunte de cátedra (Armonía / Recursos Compositivos, UNLP)",
+  bajcrom: "«Bajos Cromáticos» (consigna de cátedra, FBA-UNLP)",
+  gx: "práctica habitual del piano solo",
+  cme: "práctica habitual del piano solo y del chord melody",
+  bh: "clínica de Barry Harris en Buenos Aires (2017)",
+  motrit: "El motivo rítmico en la música latinoamericana (2º Congreso Internacional de Música Popular, FBA-UNLP, 2018)",
+  esa: "apunte de cátedra (Recursos Compositivos, UNLP)",
+  frascic: "apuntes de la cátedra de Recursos Compositivos (UNLP)",
+  ims: "Serie de improvisación (hojas de estudio · Levine / Terry / Crook)",
+  rel: "apunte teórico «Relativos en sentido ampliado»",
+  rsr: "Serie de rearmonización y voicings (hojas de estudio)",
+  spi: "investigación propia (A. Colli, UNLP)"
+};
+
+const WHOLE_WORK_REFERENCE_IDS = new Set([
+  "sxi",
+  "bgw",
+  "fas",
+  "gen",
+  "neo",
+  "moo"
+]);
+
 const RHYTHM_LAUNCH_SPECS: Record<string, Omit<PracticeLaunchSpec, "sourceNodeId" | "sourceLocator">> = {
   percot: {
     toolId: "radar",
@@ -124,6 +149,54 @@ function extractBergonziLocator(
   };
 }
 
+function extractLocatorFromSourceCitas(citas?: string[]): Locator | null {
+  if (!Array.isArray(citas) || citas.length === 0) return null;
+
+  const matchedParts: string[] = [];
+  let firstPdfPage: number | undefined;
+  let firstChapter: string | undefined;
+
+  for (const cita of citas) {
+    if (typeof cita !== "string") continue;
+    const pageMatch = cita.match(/\b(pp?\.\s*\d+(?:[–\-]\d+)?(?:\s*PDF)?(?:\s*\(impresas?\s*pp?\.\s*\d+(?:[–\-]\d+)?\))?)/i);
+    if (!pageMatch) continue;
+
+    const bookMatch = cita.match(/—\s*([^,*]+),\s*\*([^*]+)\*/);
+    const authorAndBook = bookMatch ? `${bookMatch[1].trim()}, ${bookMatch[2].trim()}` : "";
+    const capMatch = cita.match(/\b(cap\.\s*[IVX\d]+(?:\s*«[^»]+»)?)/i);
+    if (!firstChapter && capMatch) {
+      firstChapter = capMatch[1].trim();
+    }
+
+    const pdfExplicit = cita.match(/\bpp?\.\s*(\d+)(?:[–\-]\d+)?\s*PDF/i);
+    const anyPage = cita.match(/\bpp?\.\s*(\d+)/i);
+    if (firstPdfPage === undefined) {
+      const parsed = parseInt((pdfExplicit?.[1] || anyPage?.[1] || ""), 10);
+      if (Number.isFinite(parsed)) firstPdfPage = parsed;
+    }
+
+    const allPagesInCita = Array.from(
+      cita.matchAll(/\bpp?\.\s*\d+(?:[–\-]\d+)?(?:\s*PDF(?:\/impresas)?)?(?:\s*\(impresas?\s*pp?\.\s*\d+(?:[–\-]\d+)?\))?/gi)
+    ).map((m) => m[0].trim());
+
+    const uniquePages = Array.from(new Set(allPagesInCita)).join(", ");
+    const capPrefix = capMatch ? `${capMatch[1].trim()}, ` : "";
+    matchedParts.push(
+      authorAndBook ? `${authorAndBook} (${capPrefix}${uniquePages})` : `${capPrefix}${uniquePages}`
+    );
+  }
+
+  if (matchedParts.length === 0) return null;
+
+  return {
+    locatorStatus: "known",
+    sectionCode: firstChapter,
+    printPage: matchedParts.join(" · "),
+    pdfPage: firstPdfPage,
+    notes: "Verificado automáticamente desde sources.json (citationsBySection)"
+  };
+}
+
 export function loadSectionsAndBergonzi(): {
   series: SeriesNode[];
   works: WorkNode[];
@@ -201,22 +274,41 @@ export function loadSectionsAndBergonzi(): {
         pdfPage
       };
     } else {
-      const cardBook = cards.find((c) => typeof c.book === "string" && c.book.trim())?.book?.trim();
-      const archiveBook = sectionBooksMap.get(sectionId)?.[0];
-      const sourceBook = sourcesBySection[sectionId]?.books?.find((b) => typeof b === "string" && b.trim())?.trim();
-      const bookTitle = archiveBook || cardBook || sourceBook;
-
-      if (bookTitle) {
-        locator = {
-          locatorStatus: "unknown",
-          printPage: bookTitle,
-          notes: `Fuente registrada sin número de página exacto: ${bookTitle}`
-        };
+      const sourceCitaLocator = extractLocatorFromSourceCitas(sourcesBySection[sectionId]?.citas);
+      if (sourceCitaLocator) {
+        locator = sourceCitaLocator;
       } else {
-        locator = {
-          locatorStatus: "unknown",
-          notes: "Ubicación exacta pendiente de verificación"
-        };
+        const cardBook = cards.find((c) => typeof c.book === "string" && c.book.trim())?.book?.trim();
+        const archiveBook = sectionBooksMap.get(sectionId)?.[0];
+        const sourceBook = sourcesBySection[sectionId]?.books?.find((b) => typeof b === "string" && b.trim())?.trim();
+        const bookTitle = archiveBook || cardBook || sourceBook;
+
+        if (sectionId in UNPAGINATED_NOTES_AND_SYNTHESIS_DEFAULTS) {
+          const sourceLabel = bookTitle || UNPAGINATED_NOTES_AND_SYNTHESIS_DEFAULTS[sectionId];
+          locator = {
+            locatorStatus: "not_applicable",
+            printPage: sourceLabel,
+            notes: `Apunte, clínica o síntesis sin paginación puntual: ${sourceLabel}`
+          };
+        } else if (WHOLE_WORK_REFERENCE_IDS.has(sectionId)) {
+          const workLabel = bookTitle || s.titulo;
+          locator = {
+            locatorStatus: "not_applicable",
+            printPage: `${workLabel} — Referencia general a la obra completa`,
+            notes: `Referencia general a la obra completa sin paginación puntual: ${workLabel}`
+          };
+        } else if (bookTitle) {
+          locator = {
+            locatorStatus: "unknown",
+            printPage: bookTitle,
+            notes: `Fuente registrada sin número de página exacto: ${bookTitle}`
+          };
+        } else {
+          locator = {
+            locatorStatus: "unknown",
+            notes: "Ubicación exacta pendiente de verificación"
+          };
+        }
       }
     }
 

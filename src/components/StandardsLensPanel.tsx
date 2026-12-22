@@ -21,7 +21,7 @@ import {
   type StandardChord,
   type StandardSong,
 } from "../data/standardsCorpus";
-import { NOTE_NAMES_ES_SHARP } from "../data/htmlArchive";
+import { NOTE_NAMES_ES_SHARP } from "../data/noteNames";
 import {
   AudioPrecisionScheduler,
   playBassNote,
