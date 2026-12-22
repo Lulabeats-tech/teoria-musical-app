@@ -5,7 +5,6 @@ import {
   ChevronDown,
   ChevronRight,
   Compass,
-  Layers,
   Music2,
   Search,
   StickyNote,
@@ -55,8 +54,9 @@ function norm(s: string): string {
 }
 
 interface PillarSectionDef {
-  id: "mi_ruta" | "aprender" | "practicar" | "componer";
+  id: "mapa_hoy" | "biblioteca" | "cabina";
   title: string;
+  subtitle: string;
   icon: typeof Compass;
   items: Array<{
     key: string;
@@ -66,123 +66,147 @@ interface PillarSectionDef {
   }>;
 }
 
-const PILLAR_NAV: PillarSectionDef[] = [
+const THREE_PILLARS: PillarSectionDef[] = [
   {
-    id: "mi_ruta",
-    title: "1. Mi Ruta",
+    id: "mapa_hoy",
+    title: "Mi Mapa y Hoy",
+    subtitle: "Inicio rápido, ramas y avance",
     icon: Compass,
     items: [
       {
-        key: "ruta_diaria",
-        label: "Plan Diario (45 min)",
-        target: { tab: "ruta", label: "Mi Ruta · Plan Diario" },
-        isActive: (t) => t === "ruta",
+        key: "inicio_mapa",
+        label: "Inicio y Mapa de Rutas",
+        target: { tab: "ruta", label: "Mi Mapa y Hoy" },
+        isActive: (t) => t === "ruta" || t === "mapa",
       },
       {
         key: "rutinas_clasicas",
         label: "Rutinas y Radar 12 Tonos",
-        target: { tab: "rutinas", label: "Mi Ruta · Rutinas Clásicas" },
+        target: { tab: "rutinas", label: "Rutinas y 12 Tonos" },
         isActive: (t) => t === "rutinas",
       },
     ],
   },
   {
-    id: "aprender",
-    title: "2. Aprender",
+    id: "biblioteca",
+    title: "Biblioteca y Autores",
+    subtitle: "Temas, libros y comparador",
     icon: BookOpen,
     items: [
       {
         key: "conceptos",
-        label: "Conceptos por Tema y Subtema",
-        target: { tab: "conceptos", label: "Aprender · Conceptos por Tema y Subtema" },
+        label: "Explorador de Temas",
+        target: { tab: "conceptos", label: "Biblioteca · Temas" },
         isActive: (t) => t === "conceptos",
       },
       {
         key: "libros",
-        label: "Bibliografía y Libros (sources.json)",
-        target: { tab: "libros", label: "Aprender · Bibliografía y Libros" },
+        label: "Libros y Fuentes",
+        target: { tab: "libros", label: "Biblioteca · Libros" },
         isActive: (t) => t === "libros",
       },
       {
         key: "autores",
-        label: "Autores y Tratados",
-        target: { tab: "autores", label: "Aprender · Autores y Tratados" },
+        label: "Autores y Colecciones",
+        target: { tab: "autores", label: "Biblioteca · Autores" },
         isActive: (t) => t === "autores",
       },
       {
         key: "combinador",
-        label: "Combinador de Libros",
-        target: { tab: "combinador", label: "Aprender · Combinador de Libros" },
+        label: "Comparador de Libros",
+        target: { tab: "combinador", label: "Biblioteca · Comparador" },
         isActive: (t) => t === "combinador",
-      },
-      {
-        key: "rutas",
-        label: "6 Rutas Curriculares y Respaldo",
-        target: { tab: "rutas", label: "Aprender · 6 Rutas Curriculares" },
-        isActive: (t) => t === "rutas",
-      },
-      {
-        key: "mapa",
-        label: "Mapa Visual de Habilidades",
-        target: { tab: "mapa", label: "Aprender · Mapa de Habilidades" },
-        isActive: (t) => t === "mapa",
       },
       {
         key: "atlas",
         label: "Atlas Armónico",
-        target: { tab: "atlas", label: "Aprender · Atlas Armónico" },
+        target: { tab: "atlas", label: "Biblioteca · Atlas" },
         isActive: (t) => t === "atlas",
       },
     ],
   },
   {
-    id: "practicar",
-    title: "3. Practicar",
+    id: "cabina",
+    title: "Cabina Libre",
+    subtitle: "Ritmo, oído, armonía y composición",
     icon: Music2,
     items: [
       {
+        key: "ritmo",
+        label: "Ritmo, Claves y Polirritmos",
+        target: {
+          tab: "practicar",
+          practiceGroup: "ritmo",
+          practiceTool: "claves",
+          label: "Cabina · Ritmo",
+        },
+        isActive: (t, pg) => t === "practicar" && pg === "ritmo",
+      },
+      {
+        key: "bombometro",
+        label: "Bombómetro (Folklore)",
+        target: {
+          tab: "practicar",
+          practiceGroup: "ritmo",
+          practiceTool: "bombometro",
+          label: "Cabina · Bombómetro",
+        },
+        isActive: () => false,
+      },
+      {
+        key: "dictado_rcs",
+        label: "Dictado y Lectura RCS",
+        target: {
+          tab: "practicar",
+          practiceGroup: "ritmo",
+          practiceTool: "dictado",
+          label: "Cabina · Lectura RCS",
+        },
+        isActive: () => false,
+      },
+      {
+        key: "oido",
+        label: "Oído, Transcripción y FSRS",
+        target: {
+          tab: "practicar",
+          practiceGroup: "oido",
+          practiceTool: "funcional",
+          label: "Cabina · Oído",
+        },
+        isActive: (t, pg) => t === "practicar" && pg === "oido",
+      },
+      {
         key: "voicings",
-        label: "Voicings & Instrumento",
+        label: "Armonía y Voicings",
         target: {
           tab: "practicar",
           practiceGroup: "voicings",
           practiceTool: "universal",
-          label: "Practicar · Voicings & Instrumento",
+          label: "Cabina · Voicings",
         },
         isActive: (t, pg) => t === "practicar" && pg === "voicings",
       },
       {
         key: "impro",
-        label: "Improvisación & Repertorio",
+        label: "Improvisación y Repertorio",
         target: {
           tab: "practicar",
           practiceGroup: "impro",
           practiceTool: "celulas",
-          label: "Practicar · Improvisación & Repertorio",
+          label: "Cabina · Improvisación",
         },
         isActive: (t, pg) => t === "practicar" && pg === "impro",
       },
       {
-        key: "ritmo",
-        label: "Ritmo & Groove",
+        key: "componer",
+        label: "Composición y Arreglo",
         target: {
-          tab: "practicar",
-          practiceGroup: "ritmo",
-          practiceTool: "radar",
-          label: "Practicar · Ritmo & Groove",
+          tab: "componer",
+          componerGroup: "rearm",
+          componerTool: "rearm",
+          label: "Cabina · Composición",
         },
-        isActive: (t, pg) => t === "practicar" && pg === "ritmo",
-      },
-      {
-        key: "oido",
-        label: "Oído & Transcripción",
-        target: {
-          tab: "practicar",
-          practiceGroup: "oido",
-          practiceTool: "funcional",
-          label: "Practicar · Oído & Transcripción",
-        },
-        isActive: (t, pg) => t === "practicar" && pg === "oido",
+        isActive: (t, _pg, cg) => t === "componer" && Boolean(cg),
       },
       {
         key: "cuaderno",
@@ -190,49 +214,9 @@ const PILLAR_NAV: PillarSectionDef[] = [
         target: {
           tab: "practicar",
           practiceGroup: "cuaderno",
-          label: "Practicar · Cuaderno PDF",
+          label: "Cabina · Cuaderno PDF",
         },
         isActive: (t, pg) => t === "practicar" && pg === "cuaderno",
-      },
-    ],
-  },
-  {
-    id: "componer",
-    title: "4. Componer & Arreglar",
-    icon: Layers,
-    items: [
-      {
-        key: "rearm",
-        label: "Rearmonización & Teoría Moderna",
-        target: {
-          tab: "componer",
-          componerGroup: "rearm",
-          componerTool: "rearm",
-          label: "Componer · Rearmonización & Teoría Moderna",
-        },
-        isActive: (t, _pg, cg) => t === "componer" && cg === "rearm",
-      },
-      {
-        key: "contrapunto",
-        label: "Contrapunto & Orquestación",
-        target: {
-          tab: "componer",
-          componerGroup: "contrapunto",
-          componerTool: "fux",
-          label: "Componer · Contrapunto & Orquestación",
-        },
-        isActive: (t, _pg, cg) => t === "componer" && cg === "contrapunto",
-      },
-      {
-        key: "generos",
-        label: "Géneros & Maestros",
-        target: {
-          tab: "componer",
-          componerGroup: "generos",
-          componerTool: "brasil",
-          label: "Componer · Géneros & Maestros",
-        },
-        isActive: (t, _pg, cg) => t === "componer" && cg === "generos",
       },
     ],
   },
@@ -252,14 +236,7 @@ export function SidebarIndex({
   const [sidebarView, setSidebarView] = useState<SidebarView>("pilares");
   const [tab, setTab] = useState<IndexTab>("mapa");
   const [query, setQuery] = useState("");
-  const [openPillars, setOpenPillars] = useState<Record<string, boolean>>({
-    mi_ruta: true,
-    aprender: true,
-    practicar: true,
-    componer: true,
-  });
   const [expandedGroups, setExpandedGroups] = useState<Record<string, boolean>>({
-    biblioteca: true,
     vol_1: true,
   });
 
@@ -275,10 +252,6 @@ export function SidebarIndex({
 
   const toggleGroup = (key: string) => {
     setExpandedGroups((prev) => ({ ...prev, [key]: !prev[key] }));
-  };
-
-  const togglePillar = (id: string) => {
-    setOpenPillars((prev) => ({ ...prev, [id]: !prev[id] }));
   };
 
   const hasNote = (id: string): boolean => Boolean(notesMap[id] && notesMap[id].trim().length > 0);
@@ -330,7 +303,7 @@ export function SidebarIndex({
                 : "text-muted hover:text-ink"
             }`}
           >
-            4 Pilares
+            3 Pilares
           </button>
           <button
             type="button"
@@ -341,7 +314,7 @@ export function SidebarIndex({
                 : "text-muted hover:text-ink"
             }`}
           >
-            Índice ({ALL_SECTIONS.length})
+            Índice
           </button>
         </div>
 
@@ -356,52 +329,39 @@ export function SidebarIndex({
       </div>
 
       {sidebarView === "pilares" ? (
-        <nav aria-label="Pilares de estudio" className="flex-1 overflow-y-auto px-3 py-4 space-y-3">
-          {PILLAR_NAV.map((pillar) => {
+        <nav aria-label="Navegación de 3 pilares" className="flex-1 overflow-y-auto px-3 py-4 space-y-5">
+          {THREE_PILLARS.map((pillar) => {
             const Icon = pillar.icon;
-            const isExpanded = Boolean(openPillars[pillar.id]);
             return (
-              <div key={pillar.id} className="space-y-1">
-                <button
-                  type="button"
-                  onClick={() => togglePillar(pillar.id)}
-                  className="w-full px-2.5 py-2 flex items-center justify-between gap-2 text-left rounded-lg hover:bg-subtle cursor-pointer transition-colors"
-                >
-                  <span className="inline-flex items-center gap-2 min-w-0">
-                    <Icon className="w-4 h-4 text-accent shrink-0" aria-hidden="true" />
-                    <span className="text-xs font-bold tracking-wide text-ink uppercase">
-                      {pillar.title}
-                    </span>
-                  </span>
-                  {isExpanded ? (
-                    <ChevronDown className="w-3.5 h-3.5 text-muted shrink-0" />
-                  ) : (
-                    <ChevronRight className="w-3.5 h-3.5 text-muted shrink-0" />
-                  )}
-                </button>
+              <div key={pillar.id} className="space-y-1.5">
+                <div className="px-2.5 space-y-0.5">
+                  <div className="inline-flex items-center gap-2 text-xs font-semibold text-ink">
+                    <Icon className="w-3.5 h-3.5 text-accent shrink-0" aria-hidden="true" />
+                    <span>{pillar.title}</span>
+                  </div>
+                  <p className="text-[11px] text-muted pl-5">{pillar.subtitle}</p>
+                </div>
 
-                {isExpanded && (
-                  <ul className="pl-2 space-y-0.5">
-                    {pillar.items.map((item) => {
-                      const active = item.isActive(activeTab, activePracticeGroup, activeComponerGroup);
-                      return (
-                        <li key={item.key}>
-                          <button
-                            type="button"
-                            onClick={() => handleSelectNav(item.target)}
-                            className={`w-full px-3 py-2 text-left text-xs rounded-lg transition-colors cursor-pointer ${
-                              active
-                                ? "bg-accent-soft text-accent font-semibold"
-                                : "text-ink/85 hover:bg-subtle hover:text-ink font-medium"
-                            }`}
-                          >
-                            {item.label}
-                          </button>
-                        </li>
-                      );
-                    })}
-                  </ul>
-                )}
+                <ul className="pl-2 space-y-0.5">
+                  {pillar.items.map((item) => {
+                    const active = item.isActive(activeTab, activePracticeGroup, activeComponerGroup);
+                    return (
+                      <li key={item.key}>
+                        <button
+                          type="button"
+                          onClick={() => handleSelectNav(item.target)}
+                          className={`w-full px-3 py-2 text-left text-xs rounded-lg transition-colors cursor-pointer ${
+                            active
+                              ? "bg-accent-soft text-accent font-semibold"
+                              : "text-ink/85 hover:bg-subtle hover:text-ink font-medium"
+                          }`}
+                        >
+                          {item.label}
+                        </button>
+                      </li>
+                    );
+                  })}
+                </ul>
               </div>
             );
           })}
@@ -430,9 +390,9 @@ export function SidebarIndex({
             <div className="grid grid-cols-3 gap-1 p-0.5 bg-subtle rounded-lg">
               {(
                 [
-                  { id: "mapa", label: `Mapa (${ALL_SECTIONS.length})` },
+                  { id: "mapa", label: `Temas` },
                   { id: "rutas", label: "6 Rutas" },
-                  { id: "bergonzi", label: "Bergonzi 1–7" },
+                  { id: "bergonzi", label: "Bergonzi" },
                 ] as Array<{ id: IndexTab; label: string }>
               ).map((t) => (
                 <button
@@ -664,7 +624,7 @@ export function SidebarIndex({
     <>
       <aside
         aria-label="Panel lateral de navegación"
-        className="hidden lg:block w-68 shrink-0 sticky top-16 h-[calc(100vh-4rem)] print:hidden"
+        className="hidden lg:block w-64 shrink-0 sticky top-16 h-[calc(100vh-4rem)] print:hidden"
       >
         {content}
       </aside>

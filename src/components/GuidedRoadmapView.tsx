@@ -4,11 +4,12 @@ import {
   BookOpen,
   CalendarCheck2,
   Check,
+  ChevronDown,
+  ChevronUp,
   Clock,
   Pause,
   Play,
   RotateCcw,
-  Sparkles,
   StickyNote,
 } from "lucide-react";
 import { getCatalogBundle } from "../catalog/masterCatalog";
@@ -24,8 +25,10 @@ import {
   usePractice,
   type NavigationTarget,
 } from "../context/PracticeContext";
+import type { SkillNodeDef } from "../data/skillTreeData";
 import { SECTION_BY_ID } from "../lib/data";
 import { loadProgress, type StudyProgress } from "../lib/storage";
+import { SkillTreeMapPanel } from "./SkillTreeMapPanel";
 
 export type StudyLevel = "inicial" | "intermedio" | "avanzado";
 export type MasterPlanMonth = 1 | 2 | 3 | 4 | 5 | 6;
@@ -33,6 +36,10 @@ export type MasterPlanMonth = 1 | 2 | 3 | 4 | 5 | 6;
 interface GuidedRoadmapViewProps {
   progress?: StudyProgress;
   onLogMinutes?: (minutes: number) => void;
+  onReadTheory?: (sectionId: string) => void;
+  onPracticeSkillNode?: (node: SkillNodeDef, keyPc: number) => void;
+  onNavigateFromSkillMap?: (tab: SkillNodeDef["targetTab"]) => void;
+  onOpenRoutines?: () => void;
 }
 
 interface RoadmapStorageState {
@@ -179,7 +186,14 @@ function formatTimer(seconds: number): string {
   return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
 }
 
-export function GuidedRoadmapView({ progress, onLogMinutes }: GuidedRoadmapViewProps) {
+export function GuidedRoadmapView({
+  progress,
+  onLogMinutes,
+  onReadTheory,
+  onPracticeSkillNode,
+  onNavigateFromSkillMap,
+  onOpenRoutines,
+}: GuidedRoadmapViewProps) {
   const {
     instrumentProfile,
     setInstrumentProfile,
@@ -192,6 +206,7 @@ export function GuidedRoadmapView({ progress, onLogMinutes }: GuidedRoadmapViewP
   const [state, setState] = useState<RoadmapStorageState>(loadInitialState);
   const [secondsLeft, setSecondsLeft] = useState<number>(45 * 60);
   const [timerRunning, setTimerRunning] = useState(false);
+  const [showFullDailyPlan, setShowFullDailyPlan] = useState(false);
 
   const effectiveProgress = useMemo(
     () => progress ?? loadProgress(),
@@ -603,164 +618,52 @@ export function GuidedRoadmapView({ progress, onLogMinutes }: GuidedRoadmapViewP
     onLogMinutes?.(45);
   };
 
+  const topRec = studyQueue[0] ?? null;
+  const secondaryRecs = studyQueue.slice(1, 4);
+  const instDisplay =
+    activeInstrumentChoice === "percussion"
+      ? "Percusión"
+      : instLabelFromProfile(activeInstrumentChoice);
+
   return (
-    <div className="w-full max-w-[1160px] mx-auto px-4 sm:px-6 md:px-8 py-6 md:py-8 space-y-8 overflow-x-hidden">
-      {/* Calm Study Header */}
-      <header className="flex flex-col lg:flex-row lg:items-end justify-between gap-4 border-b border-line pb-6">
-        <div className="min-w-0">
-          <p className="text-xs font-medium text-accent uppercase tracking-wider">
-            Mi Ruta de Estudio · Cuaderno Diario
-          </p>
-          <h1 className="font-display text-2xl sm:text-3xl md:text-4xl font-semibold text-ink tracking-tight leading-tight mt-1">
-            Plan diario guiado en 45 minutos
-          </h1>
-          <p className="text-sm text-muted mt-1.5 max-w-2xl">
-            Un paso a la vez: elige tu instrumento, etapa y practica las 3 tonalidades del día sin perderte entre herramientas.
-          </p>
-        </div>
-
-        {/* Integrated 45-min Session Timer */}
-        <div className="bg-surface border border-line rounded-xl px-4 py-3 flex items-center gap-4 shrink-0 self-start lg:self-auto">
-          <div>
-            <div className="text-[11px] text-muted flex items-center gap-1">
-              <Clock className="w-3.5 h-3.5 text-accent" />
-              Sesión 45 min ({completedCount}/4 bloques)
-            </div>
-            <div className="font-mono text-2xl font-bold text-ink tabular-nums">
-              {formatTimer(secondsLeft)}
-            </div>
-          </div>
-          <div className="flex items-center gap-1.5">
-            <button
-              type="button"
-              onClick={() => setTimerRunning((v) => !v)}
-              aria-label={timerRunning ? "Pausar temporizador" : "Iniciar temporizador"}
-              className="px-3 py-2 rounded-lg bg-accent text-white text-xs font-semibold hover:bg-accent-hover cursor-pointer inline-flex items-center gap-1.5"
-            >
-              {timerRunning ? <Pause className="w-3.5 h-3.5" /> : <Play className="w-3.5 h-3.5" />}
-              {timerRunning ? "Pausar" : "Iniciar"}
-            </button>
-            <button
-              type="button"
-              onClick={() => {
-                setTimerRunning(false);
-                setSecondsLeft(45 * 60);
-              }}
-              aria-label="Reiniciar temporizador"
-              className="p-2 rounded-lg border border-line text-muted hover:text-ink cursor-pointer"
-            >
-              <RotateCcw className="w-3.5 h-3.5" />
-            </button>
-          </div>
-        </div>
-      </header>
-
-      {/* Yesterday's Reflection Banner if present */}
-      {state.yesterdayNote.trim() && (
-        <div className="bg-subtle/75 border border-line rounded-xl px-4 py-3 flex items-start gap-3">
-          <StickyNote className="w-4 h-4 text-accent shrink-0 mt-0.5" />
-          <div className="text-xs text-ink leading-relaxed">
-            <span className="font-semibold">Nota de tu última sesión:</span>{" "}
-            <span className="text-muted">{state.yesterdayNote}</span>
-          </div>
-        </div>
-      )}
-
-      {/* Intelligent Daily Queue: "Qué estudiar ahora" */}
-      {studyQueue.length > 0 && (
-        <section
-          aria-label="Qué estudiar ahora"
-          className="bg-surface border border-line rounded-xl p-5 space-y-4"
-        >
-          <div className="flex flex-wrap items-baseline justify-between gap-2">
-            <div>
-              <h2 className="font-display text-xl font-semibold text-ink inline-flex items-center gap-2">
-                <Sparkles className="w-4 h-4 text-accent" aria-hidden="true" />
-                Qué estudiar ahora
-              </h2>
-              <p className="text-xs text-muted mt-0.5">
-                Cola personalizada según tus repasos FSRS, celdas rítmicas a reforzar, prerrequisitos desbloqueados y rutina activa.
-              </p>
-            </div>
-            <span className="text-[11px] font-medium text-muted tabular-nums">
-              {studyQueue.length} sugerencias priorizadas
-            </span>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-            {studyQueue.map((rec) => {
-              const badgeTone =
-                rec.kind === "fsrs_due"
-                  ? "text-amber-800 bg-amber-50 border-amber-200"
-                  : rec.kind === "weak_rhythm"
-                  ? "text-rose-800 bg-rose-50 border-rose-200"
-                  : rec.kind === "next_unlocked"
-                  ? "text-emerald-800 bg-emerald-50 border-emerald-200"
-                  : "text-accent bg-accent-soft border-accent/25";
-
-              return (
-                <article
-                  key={rec.id}
-                  className="bg-canvas border border-line rounded-xl p-4 flex flex-col justify-between gap-3"
-                >
-                  <div className="space-y-1.5 min-w-0">
-                    <div className="flex flex-wrap items-center justify-between gap-2">
-                      <span
-                        className={`text-[11px] font-semibold px-2 py-0.5 rounded-md border ${badgeTone}`}
-                      >
-                        {rec.badge}
-                      </span>
-                      <span className="text-[11px] text-muted tabular-nums">
-                        {rec.durationLabel} · Tono {rec.suggestedKeyName}
-                      </span>
-                    </div>
-                    <h3 className="font-display text-base font-semibold text-ink leading-snug break-words">
-                      {rec.title}
-                    </h3>
-                    <p className="text-xs text-muted leading-relaxed break-words">
-                      {rec.reason}
-                    </p>
-                  </div>
-
-                  <div className="pt-2 border-t border-line/70 flex items-center justify-between gap-2">
-                    <span className="text-[11px] text-muted truncate">
-                      {rec.targetPillar === "aprender"
-                        ? "Abrir lectura en Aprender"
-                        : rec.targetPillar === "ruta"
-                        ? "Continuar en Rutina"
-                        : `Abrir en Cabina (${rec.suggestedKeyName})`}
-                    </span>
-                    <button
-                      type="button"
-                      onClick={() => handleLaunchRecommendation(rec)}
-                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-accent text-white hover:bg-accent-hover text-xs font-semibold cursor-pointer transition-colors shrink-0"
-                    >
-                      Iniciar
-                      <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
-                    </button>
-                  </div>
-                </article>
-              );
-            })}
-          </div>
-        </section>
-      )}
-
-      {/* 3-Click Profile Onboarding + 4-Day Key Rotation */}
-      <section className="grid grid-cols-1 lg:grid-cols-12 gap-6">
-        <div className="lg:col-span-7 min-w-0 bg-surface border border-line rounded-xl p-5 space-y-5">
-          <div>
-            <h2 className="font-display text-lg font-semibold text-ink">
-              1. Tu perfil de estudio (3 clics)
-            </h2>
-            <p className="text-xs text-muted mt-0.5">
-              Todas las misiones de hoy y las herramientas de práctica se adaptan automáticamente.
+    <div className="w-full max-w-[1200px] mx-auto px-4 sm:px-6 md:px-8 py-6 md:py-10 space-y-8 overflow-x-hidden">
+      {/* 1. Hero de Acción Inmediata ("Arrancar de una") */}
+      <section
+        aria-label="Inicio rápido de estudio"
+        className="bg-surface border border-line rounded-xl p-6 sm:p-8 md:p-10"
+      >
+        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          <div className="space-y-3 max-w-2xl min-w-0">
+            <p className="text-xs font-medium text-muted">
+              <span>{instDisplay}</span>
+              <span className="mx-2" aria-hidden="true">·</span>
+              <span>
+                Tono sugerido:{" "}
+                <strong className="text-ink font-semibold">
+                  {topRec?.suggestedKeyName ?? activeKeyName}
+                </strong>{" "}
+                (ciclo de cuartas)
+              </span>
+              {topRec && (
+                <>
+                  <span className="mx-2" aria-hidden="true">·</span>
+                  <span>{topRec.durationLabel}</span>
+                </>
+              )}
             </p>
-          </div>
 
-          <div className="space-y-2">
-            <div className="text-xs font-semibold text-ink">Instrumento principal</div>
-            <div className="flex flex-wrap gap-1.5">
+            <h1 className="font-display text-3xl sm:text-4xl font-semibold text-ink tracking-tight leading-tight text-balance">
+              {topRec ? topRec.title : `Práctica guiada en ${activeKeyName}`}
+            </h1>
+
+            <p className="text-sm sm:text-base text-muted leading-relaxed">
+              {topRec
+                ? topRec.reason
+                : "Retoma tu ruta diaria con tu instrumento y tonalidad activos en un solo clic."}
+            </p>
+
+            {/* Quick instrument switch line */}
+            <div className="flex flex-wrap items-center gap-1.5 pt-2">
               {ROADMAP_INSTRUMENT_BUTTONS.map((opt) => {
                 const active = activeInstrumentChoice === opt.id;
                 return (
@@ -768,10 +671,10 @@ export function GuidedRoadmapView({ progress, onLogMinutes }: GuidedRoadmapViewP
                     key={opt.id}
                     type="button"
                     onClick={() => setInstrumentProfile(opt.id)}
-                    className={`px-3 py-2 rounded-lg text-xs font-semibold border cursor-pointer transition-colors ${
+                    className={`px-3 py-1.5 rounded-md text-xs font-medium transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
                       active
-                        ? "bg-accent text-white border-accent"
-                        : "bg-subtle/60 border-line text-ink hover:border-accent/60"
+                        ? "bg-accent-soft text-accent font-semibold"
+                        : "text-muted hover:text-ink hover:bg-subtle"
                     }`}
                   >
                     {opt.label}
@@ -781,121 +684,261 @@ export function GuidedRoadmapView({ progress, onLogMinutes }: GuidedRoadmapViewP
             </div>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <div className="space-y-2 min-w-0">
-              <div className="text-xs font-semibold text-ink">Nivel actual</div>
-              <div className="flex p-1 bg-subtle rounded-lg">
-                {(["inicial", "intermedio", "avanzado"] as StudyLevel[]).map((lvl) => (
-                  <button
-                    key={lvl}
-                    type="button"
-                    onClick={() => setState((prev) => ({ ...prev, level: lvl }))}
-                    className={`flex-1 py-1.5 text-xs font-semibold rounded-md capitalize cursor-pointer ${
-                      state.level === lvl
-                        ? "bg-surface text-accent shadow-xs"
-                        : "text-muted hover:text-ink"
-                    }`}
-                  >
-                    {lvl}
-                  </button>
-                ))}
-              </div>
-            </div>
-
-            <div className="space-y-2 min-w-0">
-              <div className="text-xs font-semibold text-ink">
-                Etapa del Plan Maestro (6 Meses)
-              </div>
-              <select
-                value={state.month}
-                onChange={(e) =>
-                  setState((prev) => ({
-                    ...prev,
-                    month: Number(e.target.value) as MasterPlanMonth,
-                  }))
+          <div className="flex flex-col sm:flex-row lg:flex-col items-stretch sm:items-center lg:items-end gap-3 shrink-0">
+            <button
+              type="button"
+              onClick={() => {
+                if (topRec) {
+                  handleLaunchRecommendation(topRec);
+                } else {
+                  navigateToTool(missions[0].target);
                 }
-                aria-label="Etapa del Plan Maestro"
-                className="w-full px-3 py-2 rounded-lg bg-subtle/70 border border-line text-xs font-semibold text-ink"
+              }}
+              className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-accent hover:bg-accent-hover text-white text-sm font-semibold transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+            >
+              <span>Empezar a estudiar ahora</span>
+              <ArrowRight className="w-4 h-4" aria-hidden="true" />
+            </button>
+
+            <div className="flex items-center justify-center lg:justify-end gap-4 text-xs text-muted">
+              <button
+                type="button"
+                onClick={() => setShowFullDailyPlan((v) => !v)}
+                className="hover:text-ink underline-offset-4 hover:underline cursor-pointer whitespace-nowrap"
               >
-                {MASTER_MONTHS.map((m) => (
-                  <option key={m.month} value={m.month}>
-                    {m.title}
-                  </option>
-                ))}
-              </select>
+                {showFullDailyPlan ? "Ocultar plan 45 min" : "Plan diario 45 min"}
+              </button>
+              {onOpenRoutines && (
+                <button
+                  type="button"
+                  onClick={onOpenRoutines}
+                  className="hover:text-ink underline-offset-4 hover:underline cursor-pointer whitespace-nowrap"
+                >
+                  Rutinas y 12 tonos
+                </button>
+              )}
             </div>
           </div>
-
-          <p className="text-xs text-muted border-t border-line pt-3">
-            <span className="font-semibold text-ink">Enfoque de este mes:</span>{" "}
-            {MASTER_MONTHS.find((m) => m.month === state.month)?.subtitle}
-          </p>
         </div>
 
-        {/* 4-Day Circle of Fourths Key Rotation */}
-        <div className="lg:col-span-5 min-w-0 bg-surface border border-line rounded-xl p-5 flex flex-col justify-between space-y-4">
-          <div className="space-y-3">
-            <div className="flex flex-wrap items-center justify-between gap-2">
-              <h2 className="font-display text-lg font-semibold text-ink">
-                2. Tonalidades del día
-              </h2>
-              <span className="text-xs text-muted tabular-nums">
-                {currentDayGroup.dayLabel} · {state.completedDays} días completados
-              </span>
-            </div>
-            <p className="text-xs text-muted">
-              Ciclo de 4 días en círculo de cuartas. Haz clic en una de las 3 tonalidades para fijarla en toda la aplicación:
+        {state.yesterdayNote.trim() && (
+          <div className="mt-6 pt-4 border-t border-line flex items-start gap-2.5 text-xs text-muted">
+            <StickyNote className="w-3.5 h-3.5 text-accent shrink-0 mt-0.5" aria-hidden="true" />
+            <p className="leading-relaxed">
+              <span className="font-semibold text-ink">Nota de tu última sesión:</span>{" "}
+              {state.yesterdayNote}
             </p>
-
-            <div className="grid grid-cols-3 gap-2 pt-1">
-              {currentDayGroup.keys.map((k) => {
-                const isActive = activeKeyPc === k.pc;
-                return (
-                  <button
-                    key={k.pc}
-                    type="button"
-                    onClick={() => setActiveKeyPc(k.pc)}
-                    className={`py-3 rounded-xl border text-center cursor-pointer transition-all ${
-                      isActive
-                        ? "bg-accent text-white border-accent shadow-xs"
-                        : "bg-subtle/60 border-line text-ink hover:border-accent"
-                    }`}
-                  >
-                    <div className="font-display text-xl font-bold">{k.name}</div>
-                    <div
-                      className={`text-[10px] mt-0.5 ${
-                        isActive ? "text-white/85" : "text-muted"
-                      }`}
-                    >
-                      {isActive ? "Tonalidad activa" : "Seleccionar"}
-                    </div>
-                  </button>
-                );
-              })}
-            </div>
-
-            <div className="text-[11px] text-muted pt-1">
-              Rotación completa: Día 1 (C-F-B♭) · Día 2 (E♭-A♭-D♭) · Día 3 (G♭-B-E) · Día 4 (A-D-G)
-            </div>
           </div>
-
-          <button
-            type="button"
-            onClick={handleCompleteDayAndAdvance}
-            className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl border border-accent text-accent hover:bg-accent hover:text-white text-xs font-semibold transition-colors cursor-pointer"
-          >
-            <CalendarCheck2 className="w-4 h-4 shrink-0" />
-            Marcar día completado y pasar al siguiente grupo
-          </button>
-        </div>
+        )}
       </section>
+
+      {/* 2. Mapa Visual Interactivo de Rutas (4 ramas) */}
+      <SkillTreeMapPanel
+        onNavigateTab={(tab) => {
+          if (onNavigateFromSkillMap) onNavigateFromSkillMap(tab);
+        }}
+        onReadTheory={onReadTheory ? (secId) => onReadTheory(secId) : undefined}
+        onPracticeNode={onPracticeSkillNode}
+        compact
+      />
+
+      {/* 3. Otras sugerencias priorizadas hoy (compacto, sin saturar) */}
+      {secondaryRecs.length > 0 && (
+        <section aria-label="Otras sugerencias para hoy" className="space-y-3">
+          <h2 className="font-display text-lg font-semibold text-ink">
+            También sugerido para hoy
+          </h2>
+          <div className="divide-y divide-line border border-line rounded-xl bg-surface overflow-hidden">
+            {secondaryRecs.map((rec) => (
+              <div
+                key={rec.id}
+                className="px-5 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3"
+              >
+                <div className="min-w-0 space-y-0.5">
+                  <p className="text-xs text-muted">
+                    <span className="font-semibold text-accent">{rec.badge}</span>
+                    <span className="mx-1.5" aria-hidden="true">·</span>
+                    <span>Tono {rec.suggestedKeyName}</span>
+                    <span className="mx-1.5" aria-hidden="true">·</span>
+                    <span>{rec.durationLabel}</span>
+                  </p>
+                  <p className="text-sm font-semibold text-ink leading-snug break-words">
+                    {rec.title}
+                  </p>
+                  <p className="text-xs text-muted leading-relaxed break-words">
+                    {rec.reason}
+                  </p>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => handleLaunchRecommendation(rec)}
+                  className="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-lg border border-line bg-canvas text-ink hover:border-accent/60 hover:text-accent text-xs font-semibold transition-colors whitespace-nowrap shrink-0 cursor-pointer self-start sm:self-center"
+                >
+                  <span>Iniciar</span>
+                  <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+                </button>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {/* 4. Plan diario de 45 minutos (desplegable para mantener la pantalla inicial limpia) */}
+      <section className="space-y-4">
+        <button
+          type="button"
+          onClick={() => setShowFullDailyPlan((v) => !v)}
+          aria-expanded={showFullDailyPlan}
+          className="w-full bg-surface border border-line rounded-xl px-5 py-4 flex items-center justify-between gap-4 text-left hover:border-accent/50 transition-colors cursor-pointer"
+        >
+          <div className="min-w-0">
+            <h2 className="font-display text-lg font-semibold text-ink">
+              Plan diario guiado en 45 minutos
+            </h2>
+            <p className="text-xs text-muted mt-0.5 tabular-nums">
+              {currentDayGroup.dayLabel} ({currentDayGroup.keys.map((k) => k.name).join(" – ")}) · {completedCount}/4 bloques · Etapa {state.month}/6
+            </p>
+          </div>
+          <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-accent shrink-0">
+            <span>{showFullDailyPlan ? "Ocultar" : "Abrir"}</span>
+            {showFullDailyPlan ? (
+              <ChevronUp className="w-4 h-4" aria-hidden="true" />
+            ) : (
+              <ChevronDown className="w-4 h-4" aria-hidden="true" />
+            )}
+          </span>
+        </button>
+
+        {showFullDailyPlan && (
+          <div className="space-y-6 pt-1">
+            {/* Session Timer + Level & Month */}
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
+              <div className="lg:col-span-7 min-w-0 bg-surface border border-line rounded-xl p-5 space-y-4">
+                <div className="flex flex-wrap items-center justify-between gap-3">
+                  <div>
+                    <h3 className="font-display text-base font-semibold text-ink">
+                      Temporizador y nivel
+                    </h3>
+                    <p className="text-xs text-muted">
+                      {MASTER_MONTHS.find((m) => m.month === state.month)?.subtitle}
+                    </p>
+                  </div>
+                  <div className="flex items-center gap-3 shrink-0">
+                    <span className="font-mono text-xl font-bold text-ink tabular-nums flex items-center gap-1.5">
+                      <Clock className="w-4 h-4 text-accent" aria-hidden="true" />
+                      {formatTimer(secondsLeft)}
+                    </span>
+                    <button
+                      type="button"
+                      onClick={() => setTimerRunning((v) => !v)}
+                      className="px-3 py-1.5 rounded-lg bg-accent text-white text-xs font-semibold hover:bg-accent-hover cursor-pointer inline-flex items-center gap-1"
+                    >
+                      {timerRunning ? <Pause className="w-3.5 h-3.5" /> : <Play className="w-3.5 h-3.5" />}
+                      {timerRunning ? "Pausar" : "Iniciar"}
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setTimerRunning(false);
+                        setSecondsLeft(45 * 60);
+                      }}
+                      aria-label="Reiniciar temporizador"
+                      className="p-1.5 rounded-lg border border-line text-muted hover:text-ink cursor-pointer"
+                    >
+                      <RotateCcw className="w-3.5 h-3.5" />
+                    </button>
+                  </div>
+                </div>
+
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div className="space-y-1.5 min-w-0">
+                    <div className="text-xs font-medium text-ink">Nivel actual</div>
+                    <div className="flex p-1 bg-subtle rounded-lg">
+                      {(["inicial", "intermedio", "avanzado"] as StudyLevel[]).map((lvl) => (
+                        <button
+                          key={lvl}
+                          type="button"
+                          onClick={() => setState((prev) => ({ ...prev, level: lvl }))}
+                          className={`flex-1 py-1.5 text-xs font-semibold rounded-md capitalize cursor-pointer ${
+                            state.level === lvl
+                              ? "bg-surface text-accent shadow-xs"
+                              : "text-muted hover:text-ink"
+                          }`}
+                        >
+                          {lvl}
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+
+                  <div className="space-y-1.5 min-w-0">
+                    <div className="text-xs font-medium text-ink">Etapa del Plan Maestro</div>
+                    <select
+                      value={state.month}
+                      onChange={(e) =>
+                        setState((prev) => ({
+                          ...prev,
+                          month: Number(e.target.value) as MasterPlanMonth,
+                        }))
+                      }
+                      aria-label="Etapa del Plan Maestro"
+                      className="w-full px-3 py-2 rounded-lg bg-canvas border border-line text-xs font-semibold text-ink"
+                    >
+                      {MASTER_MONTHS.map((m) => (
+                        <option key={m.month} value={m.month}>
+                          {m.title}
+                        </option>
+                      ))}
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <div className="lg:col-span-5 min-w-0 bg-surface border border-line rounded-xl p-5 flex flex-col justify-between gap-4">
+                <div className="space-y-2.5">
+                  <div className="flex items-center justify-between gap-2 text-xs">
+                    <span className="font-semibold text-ink">Tonalidades del día</span>
+                    <span className="text-muted tabular-nums">
+                      {currentDayGroup.dayLabel} · {state.completedDays} días hechos
+                    </span>
+                  </div>
+                  <div className="grid grid-cols-3 gap-2">
+                    {currentDayGroup.keys.map((k) => {
+                      const isActive = activeKeyPc === k.pc;
+                      return (
+                        <button
+                          key={k.pc}
+                          type="button"
+                          onClick={() => setActiveKeyPc(k.pc)}
+                          className={`py-2.5 rounded-lg border text-center cursor-pointer transition-colors ${
+                            isActive
+                              ? "bg-accent text-white border-accent"
+                              : "bg-canvas border-line text-ink hover:border-accent"
+                          }`}
+                        >
+                          <div className="font-display text-lg font-semibold">{k.name}</div>
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+                <button
+                  type="button"
+                  onClick={handleCompleteDayAndAdvance}
+                  className="w-full inline-flex items-center justify-center gap-2 px-4 py-2 rounded-lg border border-accent text-accent hover:bg-accent hover:text-white text-xs font-semibold transition-colors cursor-pointer"
+                >
+                  <CalendarCheck2 className="w-4 h-4 shrink-0" />
+                  Completar día y rotar tonalidades
+                </button>
+              </div>
+            </div>
 
       {/* 4-Block Guided Session */}
       <section className="space-y-4">
         <div className="flex flex-wrap items-baseline justify-between gap-2">
-          <h2 className="font-display text-2xl font-semibold text-ink">
-            3. Sesión diaria guiada (4 bloques · 45 min)
-          </h2>
+          <h3 className="font-display text-lg font-semibold text-ink">
+            Sesión en 4 bloques · 45 min
+          </h3>
           <span className="text-xs text-muted">
             Tonalidad activa: <strong className="text-ink">{activeKeyName}</strong>
           </span>
@@ -964,13 +1007,13 @@ export function GuidedRoadmapView({ progress, onLogMinutes }: GuidedRoadmapViewP
       </section>
 
       {/* Mini Closing Logbook */}
-      <section className="bg-surface border border-line rounded-xl p-5 space-y-3">
+      <div className="bg-surface border border-line rounded-xl p-5 space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <h2 className="font-display text-lg font-semibold text-ink">
-            4. Mini bitácora de cierre
-          </h2>
+          <h3 className="font-display text-base font-semibold text-ink">
+            Mini bitácora de cierre
+          </h3>
           <span className="text-xs text-muted">
-            Guardado automático · Se mostrará mañana al abrir tu ruta
+            Guardado automático · Se mostrará mañana arriba en tu inicio
           </span>
         </div>
         <textarea
@@ -980,8 +1023,11 @@ export function GuidedRoadmapView({ progress, onLogMinutes }: GuidedRoadmapViewP
           }
           rows={3}
           placeholder="¿Qué te costó hoy? Ej: 'En B♭ me trabé en el enlace Drop 2 del ciclo 4; mañana repasar a 80 BPM'."
-          className="w-full rounded-xl bg-subtle/60 border border-line p-3 text-sm text-ink placeholder:text-muted focus:border-accent focus:outline-none"
+          className="w-full rounded-xl bg-canvas border border-line p-3 text-sm text-ink placeholder:text-muted focus:border-accent focus:outline-none"
         />
+      </div>
+          </div>
+        )}
       </section>
     </div>
   );
