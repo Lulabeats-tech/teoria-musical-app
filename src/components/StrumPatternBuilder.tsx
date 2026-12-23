@@ -25,12 +25,28 @@ const CHORD_SHAPES: Array<{ id: string; label: string; offsets: number[] }> = [
   { id: "dom7", label: "7", offsets: [0, 2, 0, 1, 0, 0] }
 ];
 
-export function StrumPatternBuilder() {
+export function StrumPatternBuilder({
+  initialBpm,
+  onBpmChange,
+}: {
+  initialBpm?: number;
+  onBpmChange?: (bpm: number) => void;
+} = {}) {
   const [tuningId, setTuningId] = useState<string>(STRING_TUNING_PRESETS[0].id);
   const [presetId, setPresetId] = useState<string>(STRUM_PATTERN_PRESETS[1].id);
   const [resolution, setResolution] = useState<8 | 16>(16);
   const [steps, setSteps] = useState<StrumAction[]>([...STRUM_PATTERN_PRESETS[1].steps]);
-  const [bpm, setBpm] = useState<number>(STRUM_PATTERN_PRESETS[1].bpm);
+  const [bpm, setBpm] = useState<number>(() =>
+    typeof initialBpm === "number" && Number.isFinite(initialBpm)
+      ? Math.max(40, Math.min(128, Math.round(initialBpm)))
+      : STRUM_PATTERN_PRESETS[1].bpm
+  );
+
+  useEffect(() => {
+    if (typeof initialBpm === "number" && Number.isFinite(initialBpm)) {
+      setBpm(Math.max(40, Math.min(128, Math.round(initialBpm))));
+    }
+  }, [initialBpm]);
   const [swing, setSwing] = useState<number>(STRUM_PATTERN_PRESETS[1].swingFactor);
   const [rootPc, setRootPc] = useState<number>(4); // E
   const [chordShapeId, setChordShapeId] = useState<string>("maj");
@@ -194,6 +210,7 @@ export function StrumPatternBuilder() {
     setResolution(p.resolution);
     setSteps([...p.steps]);
     setBpm(p.bpm);
+    onBpmChange?.(p.bpm);
     setSwing(p.swingFactor);
   };
 
@@ -341,7 +358,11 @@ export function StrumPatternBuilder() {
             min={55}
             max={128}
             value={bpm}
-            onChange={(e) => setBpm(Number(e.target.value))}
+            onChange={(e) => {
+              const next = Number(e.target.value);
+              setBpm(next);
+              onBpmChange?.(next);
+            }}
             className="w-24 accent-indigo-500 cursor-pointer"
           />
         </label>

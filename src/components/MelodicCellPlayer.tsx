@@ -4,6 +4,7 @@ import {
   NOTE_NAMES,
   NOTE_NAMES_ES,
   PROGRESSION_PRESETS,
+  STOP_ALL_AUDIO_EVENT,
   playChord,
   playPianoNote
 } from "../lib/audio";
@@ -362,7 +363,18 @@ export function MelodicCellPlayer({
   }, [progModeId]);
 
   useEffect(() => {
+    const onStopAll = () => {
+      if (timerRef.current) {
+        window.clearTimeout(timerRef.current);
+        timerRef.current = null;
+      }
+      setPlaying(false);
+      setActiveIdx(-1);
+      onActiveMidiChange(null);
+    };
+    window.addEventListener(STOP_ALL_AUDIO_EVENT, onStopAll);
     return () => {
+      window.removeEventListener(STOP_ALL_AUDIO_EVENT, onStopAll);
       if (timerRef.current) window.clearTimeout(timerRef.current);
       onActiveMidiChange(null);
     };

@@ -169,8 +169,12 @@ export function PracticeStudio({
   const [pianoScaleApproach, setPianoScaleApproach] =
     useState<PianoScaleApproach>("two_hands_parallel");
 
-  const [fretInstrument, setFretInstrument] = useState<InstrumentPreset>("guitar_6");
-  const [fretSystem, setFretSystem] = useState<FingeringSystem>("all_neck");
+  const [fretInstrument, setFretInstrument] = useState<InstrumentPreset>(() =>
+    instrumentProfile === "bass" ? "bass_4" : "guitar_6"
+  );
+  const [fretSystem, setFretSystem] = useState<FingeringSystem>(() =>
+    instrumentProfile === "bass" ? "bass_low_pos" : "pos_1"
+  );
   const [fretBpm, setFretBpm] = useState<number>(90);
   const [guitarVoicingFamily, setGuitarVoicingFamily] = useState<GuitarVoicingFamily>("drop2");
   const [guitarStringSet, setGuitarStringSet] = useState<GuitarStringSet>("1-2-3-4");
@@ -233,7 +237,7 @@ export function PracticeStudio({
         instrument,
         octaves: pianoOctaves,
         movementPattern,
-        fingeringSystem: fretSystem,
+        fingeringSystem: fretSystem === "set_4567" ? "set_3456" : fretSystem,
         bpm: fretBpm,
         atrilMode: true,
       });
@@ -358,17 +362,20 @@ export function PracticeStudio({
   useEffect(() => {
     if (prevProfileRef.current === instrumentProfile) return;
     prevProfileRef.current = instrumentProfile;
+    stopAllAudio();
 
     if (instrumentProfile === "guitar") {
       setFretInstrument((p) => (p.startsWith("bass") ? "guitar_6" : p));
+      setFretSystem((s) => (s.startsWith("bass_") || s === "all_neck" ? "pos_1" : s));
       setRitmoViewMode("rasgueo");
     } else if (instrumentProfile === "bass") {
       setFretInstrument((p) => (p.startsWith("bass") ? p : "bass_4"));
+      setFretSystem((s) => (s.startsWith("bass_") ? s : "bass_low_pos"));
       setRitmoViewMode("radar");
     } else if (instrumentProfile === "percussion") {
       setRitmoViewMode("radar");
     }
-    if (navigationTarget) return;
+    if (navigationTarget && lastNavNonceRef.current !== (navigationTarget.nonce ?? 0)) return;
 
     if (instrumentProfile === "guitar" || instrumentProfile === "bass") {
       setPracticarGroup("voicings");
@@ -422,8 +429,13 @@ export function PracticeStudio({
     }
     if (navigationTarget.explorerMode) setExplorerMode(navigationTarget.explorerMode);
     if (navigationTarget.presetId) setPresetId(navigationTarget.presetId);
-    if (navigationTarget.instrument === "bass") setFretInstrument("bass_4");
-    else if (navigationTarget.instrument === "guitar") setFretInstrument("guitar_6");
+    if (navigationTarget.instrument === "bass") {
+      setFretInstrument("bass_4");
+      setFretSystem((s) => (s.startsWith("bass_") ? s : "bass_low_pos"));
+    } else if (navigationTarget.instrument === "guitar") {
+      setFretInstrument("guitar_6");
+      setFretSystem((s) => (s.startsWith("bass_") || s === "all_neck" ? "pos_1" : s));
+    }
 
     const sub = (navigationTarget.subTab as PracticarGroup | undefined) ?? "voicings";
     applyGroupToolFocus(sub, navigationTarget.toolId);
@@ -652,6 +664,8 @@ export function PracticeStudio({
             instrumentProfile={instrumentProfile}
             ritmoViewMode={ritmoViewMode}
             onChangeRitmoViewMode={setRitmoViewMode}
+            bpm={fretBpm}
+            onChangeBpm={setFretBpm}
           />
         )}
 

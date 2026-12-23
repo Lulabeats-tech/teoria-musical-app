@@ -11,16 +11,66 @@ export interface DetectedPitch {
   clarity: number;
 }
 
+export const DEFAULT_MIN_CLARITY = 0.90;
+
+/**
+ * 3-sample median filter to reject isolated octave jumps and transient harmonic spikes.
+ */
+export class PitchMedianFilter {
+  private window: number[] = [];
+
+  constructor(private readonly windowSize = 3) {}
+
+  public push(freq: number): number {
+    if (!Number.isFinite(freq) || freq <= 0) return freq;
+    this.window.push(freq);
+    if (this.window.length > this.windowSize) {
+      this.window.shift();
+    }
+    const sorted = [...this.window].sort((a, b) => a - b);
+    const mid = Math.floor(sorted.length / 2);
+    if (sorted.length % 2 === 0) {
+      return (sorted[mid - 1] + sorted[mid]) / 2;
+    }
+    return sorted[mid];
+  }
+
+  public pushPitch(pitch: DetectedPitch | null): DetectedPitch | null {
+    if (!pitch) return null;
+    const filteredFreq = this.push(pitch.freq);
+    const midiFloat = 69 + 12 * Math.log2(filteredFreq / 440);
+    const midi = Math.round(midiFloat);
+    const pc = ((midi % 12) + 12) % 12;
+    const octave = Math.floor(midi / 12) - 1;
+    const cents = Math.round((midiFloat - midi) * 100);
+    return {
+      ...pitch,
+      freq: Math.round(filteredFreq * 10) / 10,
+      midi,
+      pc,
+      octave,
+      noteName: `${NOTE_NAMES[pc]}${octave}`,
+      cents,
+    };
+  }
+
+  public reset(): void {
+    this.window = [];
+  }
+}
+
 /**
  * Lightweight YIN-inspired difference function pitch detector for monophonic
  * instruments (voice, bass, guitar, winds). Zero external dependencies.
+ * Enforces clarity > minClarity (default 0.90) to reject noisy/ambiguous frames.
  */
 export function detectPitchYIN(
   buffer: Float32Array,
   sampleRate: number,
   minFreq = 41,   // Bass low E1
   maxFreq = 1200, // Winds / upper melody
-  threshold = 0.16
+  threshold = 0.16,
+  minClarity = DEFAULT_MIN_CLARITY
 ): DetectedPitch | null {
   if (!buffer || buffer.length < 4 || !Number.isFinite(sampleRate) || sampleRate <= 0) {
     return null;
@@ -86,12 +136,14 @@ export function detectPitchYIN(
   const freq = sampleRate / betterTau;
   if (!Number.isFinite(freq) || freq < minFreq || freq > maxFreq) return null;
 
+  const clarity = Math.max(0, Math.min(1, 1 - cmndf[tauEstimate]));
+  if (clarity < minClarity) return null;
+
   const midiFloat = 69 + 12 * Math.log2(freq / 440);
   const midi = Math.round(midiFloat);
   const pc = ((midi % 12) + 12) % 12;
   const octave = Math.floor(midi / 12) - 1;
   const cents = Math.round((midiFloat - midi) * 100);
-  const clarity = Math.max(0, Math.min(1, 1 - cmndf[tauEstimate]));
 
   return {
     freq: Math.round(freq * 10) / 10,
@@ -103,6 +155,21 @@ export function detectPitchYIN(
     rms,
     clarity
   };
+}
+
+/**
+ * Convenience helper combining YIN clarity > 0.90 gate with a 3-sample median filter.
+ */
+export function detectPitchStable(
+  buffer: Float32Array,
+  sampleRate: number,
+  medianFilter: PitchMedianFilter,
+  minFreq = 41,
+  maxFreq = 1200,
+  minClarity = DEFAULT_MIN_CLARITY
+): DetectedPitch | null {
+  const raw = detectPitchYIN(buffer, sampleRate, minFreq, maxFreq, 0.16, minClarity);
+  return medianFilter.pushPitch(raw);
 }
 
 export class MonophonicCellEvaluator {

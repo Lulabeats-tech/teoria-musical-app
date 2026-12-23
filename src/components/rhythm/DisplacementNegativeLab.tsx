@@ -36,9 +36,25 @@ const MOD_RATIOS = [
   { id: "3_2", label: "Negra con puntillo = Negra (×3/2)", factor: 1.5 }
 ];
 
-export function DisplacementNegativeLab() {
+export function DisplacementNegativeLab({
+  initialBpm,
+  onBpmChange,
+}: {
+  initialBpm?: number;
+  onBpmChange?: (bpm: number) => void;
+} = {}) {
   const [mode, setMode] = useState<LabMode>("desplaza");
-  const [bpm, setBpm] = useState<number>(92);
+  const [bpm, setBpm] = useState<number>(() =>
+    typeof initialBpm === "number" && Number.isFinite(initialBpm)
+      ? Math.max(40, Math.min(180, Math.round(initialBpm)))
+      : 92
+  );
+
+  useEffect(() => {
+    if (typeof initialBpm === "number" && Number.isFinite(initialBpm)) {
+      setBpm(Math.max(40, Math.min(180, Math.round(initialBpm))));
+    }
+  }, [initialBpm]);
   const [playing, setPlaying] = useState(false);
   const [voiceCue, setVoiceCue] = useState(true);
   const [activeStep, setActiveStep] = useState<number>(0);
@@ -265,6 +281,7 @@ export function DisplacementNegativeLab() {
         if (nextA >= 8 && Math.round((nextH / nextA) * 100) >= AUTO_UNLOCK_ACCURACY_PCT) {
           const nextBpm = Math.min(180, bpm + 5);
           setBpm(nextBpm);
+          onBpmChange?.(nextBpm);
           setTapUnlockNote(`¡${Math.round((nextH / nextA) * 100)}% de precisión! Subimos a ${nextBpm} BPM.`);
           setTapHits(0);
           return 0;
@@ -368,7 +385,11 @@ export function DisplacementNegativeLab() {
           min={40}
           max={180}
           value={bpm}
-          onChange={(e) => setBpm(Number(e.target.value))}
+          onChange={(e) => {
+            const next = Number(e.target.value);
+            setBpm(next);
+            onBpmChange?.(next);
+          }}
           className="flex-1 min-w-[160px] accent-accent"
         />
       </div>

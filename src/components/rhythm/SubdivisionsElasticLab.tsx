@@ -41,9 +41,25 @@ const AMALGAMA_PRESETS: Array<{ label: string; groups: number[] }> = [
   { label: "5 + 4 (9/8)", groups: [5, 4] }
 ];
 
-export function SubdivisionsElasticLab() {
+export function SubdivisionsElasticLab({
+  initialBpm,
+  onBpmChange,
+}: {
+  initialBpm?: number;
+  onBpmChange?: (bpm: number) => void;
+} = {}) {
   const [mode, setMode] = useState<LabMode>("subdivisiones");
-  const [bpm, setBpm] = useState<number>(88);
+  const [bpm, setBpm] = useState<number>(() =>
+    typeof initialBpm === "number" && Number.isFinite(initialBpm)
+      ? Math.max(40, Math.min(180, Math.round(initialBpm)))
+      : 88
+  );
+
+  useEffect(() => {
+    if (typeof initialBpm === "number" && Number.isFinite(initialBpm)) {
+      setBpm(Math.max(40, Math.min(180, Math.round(initialBpm))));
+    }
+  }, [initialBpm]);
   const [playing, setPlaying] = useState(false);
   const [voiceCue, setVoiceCue] = useState(true);
 
@@ -299,7 +315,11 @@ export function SubdivisionsElasticLab() {
           min={40}
           max={180}
           value={bpm}
-          onChange={(e) => setBpm(Number(e.target.value))}
+          onChange={(e) => {
+            const next = Number(e.target.value);
+            setBpm(next);
+            onBpmChange?.(next);
+          }}
           className="flex-1 min-w-[160px] accent-accent"
         />
       </div>

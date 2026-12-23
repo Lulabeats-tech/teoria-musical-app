@@ -94,7 +94,16 @@ function buildPattern(pattern: PatternType, scaleLength: number, octaves: number
       break;
     }
   }
-  return result;
+  const deduped: number[] = [];
+  for (const d of result) {
+    if (deduped.length === 0 || deduped[deduped.length - 1] !== d) {
+      deduped.push(d);
+    }
+  }
+  if (deduped.length > 0 && deduped[deduped.length - 1] !== 0) {
+    deduped.push(0);
+  }
+  return deduped;
 }
 
 function computeFingering(

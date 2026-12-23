@@ -626,8 +626,78 @@ export function SectionReader({
             )}
 
             {parsedCards.length === 0 ? (
-              <div className="bg-surface border border-line rounded-xl p-6 text-sm text-muted italic">
-                Esta ficha funciona como módulo interactivo de síntesis y práctica. Usá el botón inferior para abrir el Estudio de Práctica ya configurado.
+              <div className="bg-surface border border-line rounded-xl p-6 space-y-4">
+                <div className="flex flex-wrap items-start justify-between gap-3 border-b border-line pb-3">
+                  <div className="space-y-1 min-w-0">
+                    <span className="inline-block px-2 py-0.5 rounded-md font-mono text-[10px] font-semibold bg-accent-soft text-accent">
+                      Ficha bibliográfica · Módulo de referencia
+                    </span>
+                    <h3 className="font-display text-xl font-semibold text-ink leading-snug">
+                      {sec.titulo}
+                    </h3>
+                    <p className="text-sm text-muted">
+                      {sec.autor}
+                      {sourceMeta.primaryBookTitle ? ` · ${sourceMeta.primaryBookTitle}` : ""}
+                      {sourceMeta.exactPdfPage ? ` · ${sourceMeta.exactPdfPage}` : ""}
+                    </p>
+                  </div>
+                  <div className="flex flex-wrap gap-1.5 text-[11px] font-mono text-muted">
+                    <span className="px-2 py-0.5 rounded-md bg-subtle border border-line">
+                      {PILAR_LABELS[sec.pilar]?.label ?? sec.pilar}
+                    </span>
+                    <span className="px-2 py-0.5 rounded-md bg-subtle border border-line">
+                      {NIVEL_LABELS[sec.nivel] ?? sec.nivel}
+                    </span>
+                  </div>
+                </div>
+
+                {sec.resumen && (
+                  <p className="text-sm text-ink/90 leading-relaxed">{sec.resumen}</p>
+                )}
+
+                {!sec.resumen && (
+                  <p className="text-sm text-muted leading-relaxed">
+                    Esta entrada cataloga la obra/referencia en tu biblioteca personal y no incluye texto plano embebido. Usá la acción inferior para practicar sus conceptos directamente en la Cabina.
+                  </p>
+                )}
+
+                {allConceptIds.length > 0 && (
+                  <div className="flex flex-wrap gap-1.5">
+                    {allConceptIds.slice(0, 10).map((cid) => (
+                      <button
+                        key={cid}
+                        type="button"
+                        onClick={() => onOpenConcept(cid)}
+                        className="px-2.5 py-1 rounded-full bg-subtle border border-line text-[11px] text-ink hover:border-accent/50 hover:text-accent cursor-pointer transition-colors"
+                      >
+                        #{GLOSSARY_RICH_MAP[cid]?.label ?? cid}
+                      </button>
+                    ))}
+                  </div>
+                )}
+
+                <div className="pt-3 border-t border-line flex flex-wrap items-center gap-2.5">
+                  {practicePreset && (
+                    <button
+                      type="button"
+                      onClick={() => onStartPractice(practicePreset)}
+                      className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-accent hover:bg-accent-hover text-white text-xs font-semibold cursor-pointer transition-colors"
+                    >
+                      <Play className="w-3.5 h-3.5" aria-hidden="true" />
+                      <span>Practicar este tema en la Cabina →</span>
+                    </button>
+                  )}
+                  {onOpenBook && sourceMeta.primaryBookId && (
+                    <button
+                      type="button"
+                      onClick={() => onOpenBook(sourceMeta.primaryBookId!, sec.id)}
+                      className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg border border-line bg-canvas text-xs font-semibold text-ink hover:border-accent/50 cursor-pointer transition-colors"
+                    >
+                      <BookOpen className="w-3.5 h-3.5 text-accent" aria-hidden="true" />
+                      <span>Ver ficha del libro</span>
+                    </button>
+                  )}
+                </div>
               </div>
             ) : (
               <div className="space-y-4">

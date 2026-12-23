@@ -112,6 +112,7 @@ function AppContent() {
   const [sidebarOpen, setSidebarOpen] = useState<boolean>(false);
   const [activeStudyTopicId, setActiveStudyTopicId] = useState<string | null>(null);
   const [requestedStudyTopic, setRequestedStudyTopic] = useState<RequestedStudyTopic | null>(null);
+  const [openedFromQuickNav, setOpenedFromQuickNav] = useState<boolean>(false);
 
   // Global right-side Connections Drawer & Create Exercise Modal
   const [connectionsTarget, setConnectionsTarget] = useState<ConnectionsTarget | null>(null);
@@ -401,6 +402,7 @@ function AppContent() {
     }
     if (tab === "ruta") {
       clearReturnToStudyTopic();
+      setOpenedFromQuickNav(false);
     }
     setActiveTab(tab);
     window.scrollTo({ top: 0, behavior: "smooth" });
@@ -417,6 +419,7 @@ function AppContent() {
   };
 
   const handleSelectSidebarTarget = (target: PillarNavTarget) => {
+    setOpenedFromQuickNav(target.tab !== "ruta");
     if (target.practiceGroup) {
       setPracticeFocus({
         group: target.practiceGroup,
@@ -690,8 +693,13 @@ function AppContent() {
       setActiveStudyTopicId(activeReturnToStudyTopic.topicId);
       clearReturnToStudyTopic();
     }
+    setOpenedFromQuickNav(false);
     navigateTab("ruta");
   };
+
+  const quickNavBackLabel = activeReturnToStudyTopic
+    ? `Volver a «${activeReturnToStudyTopic.title}»`
+    : "Volver a mi hoja de estudio";
 
   const cachedCoreData = getCachedLazyData<CoreDataModule>("coreData");
   const footerCounts = {
@@ -739,6 +747,7 @@ function AppContent() {
               <FocusModeBar
                 activeStep={1}
                 contextTitle="Lectura de obra"
+                backLabel={quickNavBackLabel}
                 onBackToMap={handleBackFromFocusBar}
                 onGoStep2Practice={() => openPracticeFromSectionId(readingBook.secId, readingBook)}
                 onGoStep3Record={
@@ -782,6 +791,7 @@ function AppContent() {
               <FocusModeBar
                 activeStep={1}
                 contextTitle="Dossier de autor"
+                backLabel={quickNavBackLabel}
                 onBackToMap={handleBackFromFocusBar}
                 onGoStep2Practice={() => navigateTab("practicar")}
               />
@@ -813,6 +823,7 @@ function AppContent() {
               <FocusModeBar
                 activeStep={1}
                 contextTitle={readingTitle}
+                backLabel={quickNavBackLabel}
                 onBackToMap={handleBackFromFocusBar}
                 onGoStep2Practice={() => openPracticeFromSectionId(readingId)}
                 onGoStep3Record={() => toggleComplete(readingId)}
@@ -869,55 +880,80 @@ function AppContent() {
             </Suspense>
             </ErrorBoundary>
           ) : activeTab === "rutinas" ? (
-            <div className="max-w-[1240px] mx-auto px-5 md:px-8 py-8 space-y-6">
-              <PedagogicalHeader
-                title="Rutinas Clásicas y Radar de 12 Tonalidades"
-                goal="Controla qué materiales técnicos y armónicos ya dominas en cada una de las 12 tonalidades y alterna rutinas de 20 o 60 minutos."
-                steps={[
-                  "Elige una pista de rutina (Escalas, Voicings, Improvisación o Ritmo).",
-                  "Marca cada tonalidad que ya dominas en el radar de 12 centros.",
-                  "Lanza la práctica directa en Cabina o Modo Atril.",
-                ]}
-              />
-              <ErrorBoundary panelTitle="Rutinas y Radar de 12 Tonalidades">
-              <Suspense fallback={<ViewLoadingFallback label="Cargando Rutinas y Radar de 12 Tonalidades..." compact />}>
-                <RoutineView
+            <>
+              {openedFromQuickNav && (
+                <FocusModeBar
+                  activeStep={3}
+                  contextTitle="Rutinas y Radar de 12 Tonalidades"
+                  backLabel={quickNavBackLabel}
+                  onBackToMap={handleBackFromFocusBar}
+                  onGoStep1Theory={() => navigateTab("conceptos")}
+                  onGoStep2Practice={() => navigateTab("practicar")}
+                />
+              )}
+              <div className="max-w-[1240px] mx-auto px-5 md:px-8 py-8 space-y-6">
+                <PedagogicalHeader
+                  title="Rutinas Clásicas y Radar de 12 Tonalidades"
+                  goal="Controla qué materiales técnicos y armónicos ya dominas en cada una de las 12 tonalidades y alterna rutinas de 20 o 60 minutos."
+                  steps={[
+                    "Elige una pista de rutina (Escalas, Voicings, Improvisación o Ritmo).",
+                    "Marca cada tonalidad que ya dominas en el radar de 12 centros.",
+                    "Lanza la práctica directa en Cabina o Modo Atril.",
+                  ]}
+                />
+                <ErrorBoundary panelTitle="Rutinas y Radar de 12 Tonalidades">
+                <Suspense fallback={<ViewLoadingFallback label="Cargando Rutinas y Radar de 12 Tonalidades..." compact />}>
+                  <RoutineView
+                    progress={progress}
+                    onUpdateRoutine={updateRoutine}
+                    onImportProgress={handleImportProgress}
+                    onOpenPractice={(cfg) => openPracticeWithConfig(cfg)}
+                    onOpenConcept={openConcept}
+                    onOpenSection={(id) => openSection(id, undefined, null)}
+                    onToggleKeyMastery={toggleKeyMastery}
+                    onLogMinutes={logMinutes}
+                  />
+                </Suspense>
+                </ErrorBoundary>
+              </div>
+            </>
+          ) : isLearnTab ? (
+            <>
+              {openedFromQuickNav && (
+                <FocusModeBar
+                  activeStep={1}
+                  contextTitle="Biblioteca y Conceptos"
+                  backLabel={quickNavBackLabel}
+                  onBackToMap={handleBackFromFocusBar}
+                  onGoStep2Practice={() => navigateTab("practicar")}
+                  onGoStep3Record={() => navigateTab("rutinas")}
+                  step3Label="Registrar tono/nivel"
+                />
+              )}
+              <ErrorBoundary panelTitle="Biblioteca, Autores y Atlas">
+              <Suspense fallback={<ViewLoadingFallback label="Cargando Biblioteca, Autores y Atlas..." />}>
+                <LearnWorkspace
+                  initialSubTab={learnSubTab}
+                  initialBibliaMode={learnBibliaMode}
+                  initialAtlasMode={learnAtlasMode}
+                  initialConceptId={selectedConceptId}
                   progress={progress}
-                  onUpdateRoutine={updateRoutine}
+                  completedIds={completedSet}
                   onImportProgress={handleImportProgress}
-                  onOpenPractice={(cfg) => openPracticeWithConfig(cfg)}
-                  onOpenConcept={openConcept}
-                  onOpenSection={(id) => openSection(id, undefined, null)}
-                  onToggleKeyMastery={toggleKeyMastery}
-                  onLogMinutes={logMinutes}
+                  onChangeConceptMastery={updateConceptMastery}
+                  onSaveCrossBookNote={saveCrossBookNote}
+                  onToggleComplete={toggleComplete}
+                  onOpenSection={openSection}
+                  onOpenBook={openBook}
+                  onOpenAuthor={openAuthor}
+                  onStartPractice={openPracticeWithConfig}
+                  onOpenConnections={(target) => setConnectionsTarget(target)}
+                  onNavigateFromSkillMap={handleNavigateFromSkillMap}
+                  onOpenBackup={() => setBackupModalOpen(true)}
                 />
               </Suspense>
               </ErrorBoundary>
-            </div>
-          ) : isLearnTab ? (
-            <ErrorBoundary panelTitle="Biblioteca, Autores y Atlas">
-            <Suspense fallback={<ViewLoadingFallback label="Cargando Biblioteca, Autores y Atlas..." />}>
-              <LearnWorkspace
-                initialSubTab={learnSubTab}
-                initialBibliaMode={learnBibliaMode}
-                initialAtlasMode={learnAtlasMode}
-                initialConceptId={selectedConceptId}
-                progress={progress}
-                completedIds={completedSet}
-                onImportProgress={handleImportProgress}
-                onChangeConceptMastery={updateConceptMastery}
-                onSaveCrossBookNote={saveCrossBookNote}
-                onToggleComplete={toggleComplete}
-                onOpenSection={openSection}
-                onOpenBook={openBook}
-                onOpenAuthor={openAuthor}
-                onStartPractice={openPracticeWithConfig}
-                onOpenConnections={(target) => setConnectionsTarget(target)}
-                onNavigateFromSkillMap={handleNavigateFromSkillMap}
-                onOpenBackup={() => setBackupModalOpen(true)}
-              />
-            </Suspense>
-            </ErrorBoundary>
+            </>
           ) : activeTab === "practicar" ? (
             <>
               <FocusModeBar
@@ -1026,8 +1062,22 @@ function AppContent() {
               stopAllAudio();
               setSearchOpen(false);
             }}
-            onOpenSection={(id) => openSection(id, undefined, null)}
-            onOpenConcept={openConcept}
+            onOpenSection={(id) => {
+              setOpenedFromQuickNav(true);
+              openSection(id, undefined, null);
+            }}
+            onOpenConcept={(conceptId) => {
+              setOpenedFromQuickNav(true);
+              openConcept(conceptId);
+            }}
+            onOpenAuthor={(author) => {
+              setOpenedFromQuickNav(true);
+              openAuthor(author);
+            }}
+            onOpenBook={(bookId, secId) => {
+              setOpenedFromQuickNav(true);
+              openBook(bookId, secId);
+            }}
           />
         </Suspense>
       )}

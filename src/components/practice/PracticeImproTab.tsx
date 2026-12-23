@@ -132,6 +132,10 @@ export function PracticeImproTab({
     setProgChordIdx(0);
   }, [progressionId, rootPc, improTool, stopProgressionLoop]);
 
+  useEffect(() => {
+    progSchedulerRef.current?.setBpm(bpm);
+  }, [bpm]);
+
   const handleToggleProgression = () => {
     if (progPlaying) {
       stopProgressionLoop();
@@ -506,7 +510,7 @@ export function PracticeImproTab({
               })}
             </div>
 
-            {(() => {
+            {instrumentProfile !== "melodic" && (() => {
               const cur = activeProgression.chords[progChordIdx % activeProgression.chords.length];
               const chordMidis = cur.voicing.map((s) => 60 + rootPc + s);
               const lh = chordMidis.filter((m) => m < 58);
@@ -519,8 +523,10 @@ export function PracticeImproTab({
                     lhMidis={lh}
                     rhMidis={rh}
                     onKeyClick={(midi) => playPianoNote(midi, 0.8)}
+                    defaultFocused
+                    showFocusToggle
                     autoScroll
-                    showMinimap
+                    showMinimap={false}
                   />
                 </div>
               );
@@ -631,16 +637,20 @@ export function PracticeImproTab({
             )}
           </div>
 
-          <div className="bg-surface rounded-xl p-4 border border-line max-w-full overflow-hidden">
-            <Piano88
-              hand="RH"
-              labelMode="note"
-              rhMidis={cellActiveMidi !== null ? [cellActiveMidi] : []}
-              onKeyClick={(midi) => playPianoNote(midi, 0.7)}
-              autoScroll
-              showMinimap
-            />
-          </div>
+          {instrumentProfile !== "melodic" && (
+            <div className="bg-surface rounded-xl p-4 border border-line max-w-full overflow-hidden">
+              <Piano88
+                hand="RH"
+                labelMode="note"
+                rhMidis={cellActiveMidi !== null ? [cellActiveMidi] : []}
+                onKeyClick={(midi) => playPianoNote(midi, 0.7)}
+                defaultFocused
+                showFocusToggle
+                autoScroll
+                showMinimap={false}
+              />
+            </div>
+          )}
         </section>
       )}
     </div>

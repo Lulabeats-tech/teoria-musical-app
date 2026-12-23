@@ -11,7 +11,13 @@ import {
   BRAZILIAN_GROOVES,
   playBrazilianGrooveTick,
 } from "../lib/brazilianGrooveEngine";
-import { NOTE_NAMES, playChord } from "../lib/audio";
+import {
+  AudioPrecisionScheduler,
+  NOTE_NAMES,
+  playChord,
+  playGuitarNote,
+  STOP_ALL_AUDIO_EVENT,
+} from "../lib/audio";
 import { useInstrument } from "../context/InstrumentContext";
 import { AdaptiveInstrumentScore } from "./AdaptiveInstrumentScore";
 
@@ -58,7 +64,7 @@ export function GoodrickCyclesPanel() {
   const [isPlaying, setIsPlaying] = useState(false);
   const [activeStepIdx, setActiveStepIdx] = useState<number | null>(null);
 
-  const timerRef = useRef<number | null>(null);
+  const schedulerRef = useRef<AudioPrecisionScheduler | null>(null);
 
   useEffect(() => {
     setRootPcState(activeKeyPc);
@@ -100,15 +106,30 @@ export function GoodrickCyclesPanel() {
   );
 
   const stopPlayback = () => {
-    if (timerRef.current !== null) {
-      window.clearInterval(timerRef.current);
-      timerRef.current = null;
+    if (schedulerRef.current) {
+      schedulerRef.current.stop();
+      schedulerRef.current = null;
     }
     setIsPlaying(false);
     setActiveStepIdx(null);
   };
 
-  useEffect(() => () => stopPlayback(), []);
+  useEffect(() => {
+    const onStop = () => stopPlayback();
+    window.addEventListener(STOP_ALL_AUDIO_EVENT, onStop);
+    return () => {
+      window.removeEventListener(STOP_ALL_AUDIO_EVENT, onStop);
+      stopPlayback();
+    };
+  }, []);
+
+  const playVoicing = (midis: number[], dur = 1.0, audioTime?: number) => {
+    if (guitarSet !== "piano") {
+      midis.forEach((m, i) => playGuitarNote(m, dur, i * 0.018, 0.16, audioTime));
+    } else {
+      playChord(midis, dur, 0.014);
+    }
+  };
 
   const togglePlay = () => {
     if (isPlaying) {
@@ -118,40 +139,44 @@ export function GoodrickCyclesPanel() {
     setIsPlaying(true);
 
     if (grooveOverlay === "none") {
-      let stepIdx = 0;
-      const playStep = (idx: number) => {
-        setActiveStepIdx(idx);
-        playChord(result.steps[idx].midis, 1.0, 0.014);
-      };
-      playStep(0);
-      timerRef.current = window.setInterval(() => {
-        stepIdx = (stepIdx + 1) % result.steps.length;
-        playStep(stepIdx);
-      }, (60 / bpm) * 2 * 1000);
+      const sched = new AudioPrecisionScheduler({
+        bpm: Math.max(30, Math.round(bpm / 2)), // half-note pulse (2 beats per chord)
+        swingFactor: 0.5,
+        metroSound: "silent",
+        bpmLadder: false,
+        subdivisionsPerBeat: 1,
+        onStep: ({ stepIndex, audioTime }) => {
+          const idx = stepIndex % result.steps.length;
+          setActiveStepIdx(idx);
+          playVoicing(result.steps[idx].midis, Math.max(0.7, (60 / bpm) * 1.9), audioTime);
+        },
+      });
+      schedulerRef.current = sched;
+      sched.start(result.steps.length, 0);
       return;
     }
 
     const groove =
       BRAZILIAN_GROOVES.find((g) => g.id === grooveOverlay) ??
       BRAZILIAN_GROOVES[0];
-    const subMs = (60 / bpm / 4) * 1000;
-    let tick = 0;
-
-    const runTick = (t: number) => {
-      const chordIdx = Math.floor(t / groove.totalSteps) % result.steps.length;
-      const stepInBar = t % groove.totalSteps;
-      setActiveStepIdx(chordIdx);
-      playBrazilianGrooveTick(groove, stepInBar);
-      if (stepInBar === 0) {
-        playChord(result.steps[chordIdx].midis, 0.85, 0.012);
-      }
-    };
-
-    runTick(0);
-    timerRef.current = window.setInterval(() => {
-      tick = (tick + 1) % (result.steps.length * groove.totalSteps);
-      runTick(tick);
-    }, subMs);
+    const sched = new AudioPrecisionScheduler({
+      bpm: Math.min(260, bpm * 2), // 16th-note grid approximation
+      swingFactor: 0.5,
+      metroSound: "silent",
+      bpmLadder: false,
+      subdivisionsPerBeat: 2,
+      onStep: ({ stepIndex, audioTime }) => {
+        const chordIdx = Math.floor(stepIndex / groove.totalSteps) % result.steps.length;
+        const stepInBar = stepIndex % groove.totalSteps;
+        setActiveStepIdx(chordIdx);
+        playBrazilianGrooveTick(groove, stepInBar);
+        if (stepInBar === 0) {
+          playVoicing(result.steps[chordIdx].midis, 0.85, audioTime);
+        }
+      },
+    });
+    schedulerRef.current = sched;
+    sched.start(result.steps.length * groove.totalSteps, 0);
   };
 
   return (

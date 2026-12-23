@@ -29,7 +29,13 @@ interface Lane {
 
 const GROOVE_SUBDIV_OPTIONS = [2, 3, 4, 5, 6, 7, 8, 12];
 
-export function ClavesGroovesPolyLab() {
+export function ClavesGroovesPolyLab({
+  initialBpm,
+  onBpmChange,
+}: {
+  initialBpm?: number;
+  onBpmChange?: (bpm: number) => void;
+} = {}) {
   const { data: rhythmArchive, loading: archiveLoading } = useRhythmArchive();
   const archiveClaves = useMemo(
     () =>
@@ -48,7 +54,17 @@ export function ClavesGroovesPolyLab() {
 
   const [mode, setMode] = useState<LabMode>("claves");
   const [viewMode, setViewMode] = useState<ViewMode>("anillos");
-  const [bpm, setBpm] = useState<number>(96);
+  const [bpm, setBpm] = useState<number>(() =>
+    typeof initialBpm === "number" && Number.isFinite(initialBpm)
+      ? Math.max(40, Math.min(200, Math.round(initialBpm)))
+      : 96
+  );
+
+  useEffect(() => {
+    if (typeof initialBpm === "number" && Number.isFinite(initialBpm)) {
+      setBpm(Math.max(40, Math.min(200, Math.round(initialBpm))));
+    }
+  }, [initialBpm]);
   const [playing, setPlaying] = useState(false);
 
   // Claves + Euclidean
@@ -292,6 +308,7 @@ export function ClavesGroovesPolyLab() {
   // Re-anchor smoothly when BPM changes while playing
   const handleBpmChange = (nextBpm: number) => {
     setBpm(nextBpm);
+    onBpmChange?.(nextBpm);
     if (playing) {
       const now = getAudioCurrentTime() ?? performance.now() / 1000;
       anchorAudioRef.current = now + 0.04;

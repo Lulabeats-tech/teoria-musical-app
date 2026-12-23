@@ -79,7 +79,7 @@ export function OrchestralRangePanel({ externalMidis }: OrchestralRangePanelProp
             type="button"
             onClick={() => {
               setTranspositionPreset(spec.transpositionPresetId);
-              setClef(spec.clef);
+              setClef(spec.clef === "bass" ? "bass" : "treble");
             }}
             className="rounded-lg border border-accent/40 bg-accent-soft px-3 py-1.5 text-xs font-semibold text-accent hover:opacity-90 cursor-pointer"
           >

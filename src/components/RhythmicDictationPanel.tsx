@@ -227,12 +227,28 @@ function RhythmCellSvg({ cell }: { cell: RhythmCell }) {
   );
 }
 
-export function RhythmicDictationPanel() {
+export function RhythmicDictationPanel({
+  initialBpm,
+  onBpmChange,
+}: {
+  initialBpm?: number;
+  onBpmChange?: (bpm: number) => void;
+} = {}) {
   const { data: rhythmArchive, loading: archiveLoading } = useRhythmArchive();
   const rcsTransforms = rhythmArchive?.entrenadorRcs.transforms ?? [];
   const [panelMode, setPanelMode] = useState<"dictado" | "rcs">("dictado");
   const [level, setLevel] = useState<1 | 2 | 3 | 4>(1);
-  const [bpm, setBpm] = useState<number>(84);
+  const [bpm, setBpm] = useState<number>(() =>
+    typeof initialBpm === "number" && Number.isFinite(initialBpm)
+      ? Math.max(40, Math.min(136, Math.round(initialBpm)))
+      : 84
+  );
+
+  useEffect(() => {
+    if (typeof initialBpm === "number" && Number.isFinite(initialBpm)) {
+      setBpm(Math.max(40, Math.min(136, Math.round(initialBpm))));
+    }
+  }, [initialBpm]);
   const [withPulseBed, setWithPulseBed] = useState<boolean>(true);
   const [round, setRound] = useState<DictationRound>(() => buildDictationRound(1));
   const [selectedId, setSelectedId] = useState<string | null>(null);
@@ -454,6 +470,7 @@ export function RhythmicDictationPanel() {
       } else {
         const nextBpm = Math.min(136, bpm + 5);
         setBpm(nextBpm);
+        onBpmChange?.(nextBpm);
         setUnlockNotice(`¡${pct}% de precisión! Tempo subido a ${nextBpm} BPM.`);
       }
       setSessionHits(0);
@@ -690,7 +707,11 @@ export function RhythmicDictationPanel() {
               min={56}
               max={136}
               value={bpm}
-              onChange={(e) => setBpm(Number(e.target.value))}
+              onChange={(e) => {
+                const next = Number(e.target.value);
+                setBpm(next);
+                onBpmChange?.(next);
+              }}
               className="w-24 accent-indigo-500 cursor-pointer"
             />
           </label>

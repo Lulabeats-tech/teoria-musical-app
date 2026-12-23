@@ -28,12 +28,16 @@ export interface PracticeRhythmTabProps {
   instrumentProfile: InstrumentProfile;
   ritmoViewMode: RitmoViewMode;
   onChangeRitmoViewMode: (mode: RitmoViewMode) => void;
+  bpm?: number;
+  onChangeBpm?: (bpm: number) => void;
 }
 
 export function PracticeRhythmTab({
   instrumentProfile,
   ritmoViewMode,
   onChangeRitmoViewMode,
+  bpm,
+  onChangeBpm,
 }: PracticeRhythmTabProps) {
   const orderedRitmoTools = useMemo(() => {
     const all = [
@@ -98,21 +102,21 @@ export function PracticeRhythmTab({
       </div>
       <ErrorBoundary panelTitle="Laboratorio de Ritmo">
         {ritmoViewMode === "radar" ? (
-          <RhythmRadarPanel />
+          <RhythmRadarPanel initialBpm={bpm} onBpmChange={onChangeBpm} />
         ) : ritmoViewMode === "subdivisiones" ? (
-          <SubdivisionsElasticLab />
+          <SubdivisionsElasticLab initialBpm={bpm} onBpmChange={onChangeBpm} />
         ) : ritmoViewMode === "desplaza" ? (
-          <DisplacementNegativeLab />
+          <DisplacementNegativeLab initialBpm={bpm} onBpmChange={onChangeBpm} />
         ) : ritmoViewMode === "claves" ? (
-          <ClavesGroovesPolyLab />
+          <ClavesGroovesPolyLab initialBpm={bpm} onBpmChange={onChangeBpm} />
         ) : ritmoViewMode === "corporal" ? (
-          <BodyPercussionRoutineLab />
+          <BodyPercussionRoutineLab initialBpm={bpm} onBpmChange={onChangeBpm} />
         ) : ritmoViewMode === "bombometro" ? (
-          <BombometroFolkloreLab />
+          <BombometroFolkloreLab initialBpm={bpm} onBpmChange={onChangeBpm} />
         ) : ritmoViewMode === "rasgueo" ? (
-          <StrumPatternBuilder />
+          <StrumPatternBuilder initialBpm={bpm} onBpmChange={onChangeBpm} />
         ) : (
-          <RhythmicDictationPanel />
+          <RhythmicDictationPanel initialBpm={bpm} onBpmChange={onChangeBpm} />
         )}
       </ErrorBoundary>
     </section>

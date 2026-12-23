@@ -256,30 +256,9 @@ export function PracticeVoicingsTab({
       return { lhMidis: [], rhMidis: highlightedMidis, guideMidis: [] };
     }
 
-    if (pianoScaleApproach === "two_hands_parallel") {
-      return {
-        lhMidis: [base - 12, base - 12 + (ivs[2] ?? 4), base - 12 + (ivs[4] ?? 7)],
-        rhMidis: [base, base + (ivs[2] ?? 4), base + (ivs[4] ?? 7)],
-        guideMidis: [],
-      };
-    }
-    if (pianoScaleApproach === "two_hands_contrary") {
-      return {
-        lhMidis: [base, base - 2, base - 4, base - 5],
-        rhMidis: [base, base + 2, base + 4, base + 5],
-        guideMidis: [],
-      };
-    }
-    if (pianoScaleApproach === "thirds_sixths_tenths") {
-      const third = ivs.find((s) => s === 3 || s === 4) ?? 4;
-      return {
-        lhMidis: [base - 12, base - 12 + 2, base - 12 + third],
-        rhMidis: [base + third, base + 5, base + 7],
-        guideMidis: [],
-      };
-    }
-    return { lhMidis: [], rhMidis: highlightedMidis, guideMidis: [] };
-  }, [rootPc, activePreset.intervals, explorerMode, pianoVoicingMode, pianoScaleApproach, highlightedMidis]);
+    // Never show a static ghost chord (e.g. LH C-E-G) during scale, interval, or arpeggio runs.
+    return { lhMidis: [], rhMidis: [], guideMidis: [] };
+  }, [rootPc, activePreset.intervals, explorerMode, pianoVoicingMode, highlightedMidis]);
 
   const pianoSequence = useMemo<PianoStep[]>(() => {
     return generatePianoSequence({
@@ -362,7 +341,7 @@ export function PracticeVoicingsTab({
   const fretboardPreviewEvents = useMemo(
     () =>
       generateFretboardPattern(rootPc, activePreset.intervals, fretInstrument, fretSystem)
-        .slice(0, 14)
+        .slice(0, 32)
         .map((n) => ({
           midis: [n.midi],
           duration: "8" as const,
@@ -579,6 +558,7 @@ export function PracticeVoicingsTab({
               events={fretboardPreviewEvents}
               concertRootPc={rootPc}
               instrumentOverride={fretInstrument.startsWith("bass") ? "bass" : "guitar"}
+              allowPercussion={false}
               allowVisualToggle={false}
               scaleIntervals={activePreset.intervals}
               scaleName={activePreset.label}
@@ -898,7 +878,7 @@ export function PracticeVoicingsTab({
                         label: `${NOTE_NAMES[rootPc]} ${activePreset.label}`,
                       },
                     ]
-                  : pianoSequence.slice(0, 16).map((s) => ({
+                  : pianoSequence.map((s) => ({
                       midis: [s.midi],
                       duration: "8" as const,
                       label: s.noteName,
@@ -906,11 +886,17 @@ export function PracticeVoicingsTab({
               }
               concertRootPc={rootPc}
               activeIndex={pianoActiveIdx ?? -1}
+              allowPercussion={false}
               allowVisualToggle={false}
               scaleIntervals={activePreset.intervals}
               scaleName={activePreset.label}
               title={`Partitura en vivo · ${NOTE_NAMES[rootPc]} ${activePreset.label}`}
-              subtitle="Adaptada al instrumento activo (Grand Staff / TAB / Transporte / Percusión)"
+              subtitle={
+                instrumentProfile === "melodic"
+                  ? "Partitura transportada en tamaño ampliado (sin teclado ni diapasón superpuestos)"
+                  : "Adaptada al instrumento activo (Grand Staff / TAB / Transporte real)"
+              }
+              className={instrumentProfile === "melodic" ? "p-5" : ""}
               onNoteClick={(idx, midis) => {
                 setPianoActiveIdx(idx);
                 if (midis.length > 1) playChord(midis, 1.1, 0.02);
@@ -918,24 +904,60 @@ export function PracticeVoicingsTab({
               }}
             />
 
-            <div className="bg-surface rounded-xl p-4 border border-line max-w-full overflow-hidden">
-              <Piano88
-                steps={pianoSequence}
-                hand={pianoHand}
-                labelMode={pianoLabelMode}
-                activeIndex={pianoActiveIdx}
-                lhMidis={pianoSplitVoicing.lhMidis}
-                rhMidis={pianoSplitVoicing.rhMidis}
-                guideMidis={pianoSplitVoicing.guideMidis}
-                onKeyClick={(midi) => playPianoNote(midi, 0.8)}
-                autoScroll
-                showMinimap
-              />
-            </div>
-
-            <p className="text-xs text-muted">
-              Usá el minimapa superior (A0–C8) para saltar directo a cualquier octava y hacé clic en cualquier tecla para escucharla.
-            </p>
+            {instrumentProfile === "guitar" || instrumentProfile === "bass" ? (
+              <div className="bg-surface rounded-xl p-4 border border-line w-full max-w-full overflow-x-auto">
+                <FretboardVisualizer
+                  key={`auto-fret-${instrumentProfile}-${fretSystem}-${explorerMode}-${rootPc}-${activePreset.intervals.join(",")}`}
+                  rootPitchClass={rootPc}
+                  scaleIntervals={activePreset.intervals}
+                  scaleName={activePreset.label}
+                  instrument={instrumentProfile === "bass" ? "bass_4" : "guitar_6"}
+                  system={
+                    instrumentProfile === "bass"
+                      ? fretSystem.startsWith("bass_")
+                        ? fretSystem
+                        : "bass_low_pos"
+                      : fretSystem === "all_neck"
+                      ? "pos_1"
+                      : fretSystem
+                  }
+                  chordMode={explorerMode === "acorde"}
+                  chordIntervals={activePreset.intervals}
+                  bpm={fretBpm}
+                  onPlayNote={(midi, dur) =>
+                    instrumentProfile === "bass"
+                      ? playBassNote(midi, dur ?? 0.6)
+                      : playPianoNote(midi, dur ?? 0.45)
+                  }
+                />
+              </div>
+            ) : instrumentProfile === "melodic" ? (
+              <p className="text-xs text-muted bg-subtle/60 border border-line rounded-xl px-4 py-3">
+                Modo instrumento melódico / viento activo: la partitura superior muestra la transposición escrita real sin teclados ni diapasones superpuestos.
+              </p>
+            ) : (
+              <>
+                <div className="bg-surface rounded-xl p-4 border border-line w-full max-w-full overflow-hidden">
+                  <Piano88
+                    steps={pianoSequence}
+                    hand={pianoHand}
+                    labelMode={pianoLabelMode}
+                    activeIndex={pianoActiveIdx}
+                    lhMidis={explorerMode === "acorde" ? pianoSplitVoicing.lhMidis : []}
+                    rhMidis={explorerMode === "acorde" ? pianoSplitVoicing.rhMidis : []}
+                    guideMidis={explorerMode === "acorde" ? pianoSplitVoicing.guideMidis : []}
+                    onKeyClick={(midi) => playPianoNote(midi, 0.8)}
+                    autoScroll
+                    showMinimap
+                    defaultFocused
+                    showFocusToggle
+                  />
+                </div>
+                <p className="text-xs text-muted">
+                  Vista focalizada de 3 octavas por defecto para lectura clara. Usá <strong>Ver 88 teclas</strong> para desplegar el teclado completo o <strong>Dedo</strong> para ver digitaciones 1–5.
+                </p>
+              </>
+            )}
 
             <PitchConstellationSVG
               rootPc={rootPc}

@@ -2,21 +2,32 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
+  ARTICULATION_MODES,
   generateBassHarmonyPattern,
+  generateCampanellaPattern,
+  generateDoubleStops,
   generateFretboardPattern,
   generateGuitarDropShape,
+  generatePedalMelodyPattern,
+  getArticulationMarks,
+  POSITION_ZONES,
   TUNINGS,
+  type ArticulationMode,
   type BassFingeringStyle,
   type BassHarmonyPreset,
+  type DoubleStopInterval,
   type FingeringSystem,
   type FretNote,
   type GuitarStringSet,
   type GuitarVoicingFamily,
   type InstrumentPreset,
+  type PolyphonicMode,
+  type PositionZone,
 } from '../lib/fretboardEngine';
+import { pcToCanonicalKey } from '../lib/noteNames';
 import * as audioEngine from '../lib/audio';
 
-type LabelMode = 'fingers' | 'notes' | 'degrees' | 'intervals' | 'empty';
+type LabelMode = 'fingers' | 'notes' | 'degrees' | 'intervals' | 'articulation' | 'empty';
 type MovementPattern = 'up_down' | 'thirds' | 'groups_3' | 'groups_4' | 'triads';
 type GuitarScaleApproach = 'vertical' | 'horizontal' | 'string_sets' | 'diagonal';
 
@@ -49,8 +60,6 @@ export interface FretboardVisualizerProps {
   maxFrets?: number;
 }
 
-const NOTE_NAMES = ['C', 'C#', 'D', 'D#', 'E', 'F', 'F#', 'G', 'G#', 'A', 'A#', 'B'];
-
 const DEFAULT_CATALOG: ScaleEntry[] = [
   { id: 'major',          name: 'Mayor (Jónica)',     intervals: [0, 2, 4, 5, 7, 9, 11] },
   { id: 'minor_nat',      name: 'Menor Natural',      intervals: [0, 2, 3, 5, 7, 8, 10] },
@@ -72,20 +81,29 @@ const LABEL_WIDTH = 44;
 const TOP_PADDING = 22;
 const BOTTOM_PADDING = 28;
 const NOTE_RADIUS = 11;
+const LS_KEY = 'cm_fretboard_prefs_v2';
 
-function resolvePlayFn(
-  onPlayNote?: (midi: number, durationSec?: number) => void
-): ((midi: number, durationSec?: number) => void) | null {
-  if (onPlayNote) return onPlayNote;
-  const engine = audioEngine as unknown as Record<string, unknown>;
-  const names = ['playPianoNote', 'playNote', 'playMidiNote', 'playMidi', 'playTone', 'triggerNote', 'playFrequency'];
-  for (const name of names) {
-    const fn = engine?.[name];
-    if (typeof fn === 'function') {
-      return (midi: number, dur?: number) => (fn as (m: number, d?: number) => void)(midi, dur);
-    }
+interface StoredFretboardPrefs {
+  instrument?: InstrumentPreset;
+  system?: FingeringSystem;
+  labelMode?: LabelMode;
+  positionZone?: PositionZone;
+  articulation?: ArticulationMode;
+  diagonalPattern?: '3nps' | '2_1_2';
+  polyphonicMode?: PolyphonicMode;
+  doubleStopInterval?: DoubleStopInterval;
+}
+
+function readStoredPrefs(): StoredFretboardPrefs {
+  if (typeof window === 'undefined') return {};
+  try {
+    const raw = window.localStorage.getItem(LS_KEY);
+    if (!raw) return {};
+    const parsed = JSON.parse(raw) as StoredFretboardPrefs;
+    return parsed && typeof parsed === 'object' ? parsed : {};
+  } catch {
+    return {};
   }
-  return null;
 }
 
 function reorderForPattern(notes: FretNote[], pattern: MovementPattern): FretNote[] {
@@ -140,10 +158,10 @@ export default function FretboardVisualizer({
   scaleIntervals = [0, 2, 4, 5, 7, 9, 11],
   scaleName,
   scaleCatalog = DEFAULT_CATALOG,
-  instrument: instrumentProp = 'guitar_6',
-  system: systemProp = 'pos_1',
-  labelMode: labelModeProp = 'fingers',
-  bpm: bpmProp = 80,
+  instrument: instrumentProp,
+  system: systemProp,
+  labelMode: labelModeProp,
+  bpm: bpmProp = 84,
   chordMode = false,
   chordIntervals = [0, 4, 7, 11],
   voicingFamily: voicingFamilyProp = 'drop2',
@@ -157,9 +175,20 @@ export default function FretboardVisualizer({
   className = '',
   maxFrets = 24,
 }: FretboardVisualizerProps) {
-  const [instrument, setInstrument] = useState<InstrumentPreset>(instrumentProp);
-  const [system, setSystem] = useState<FingeringSystem>(systemProp);
-  const [labelMode, setLabelMode] = useState<LabelMode>(labelModeProp);
+  const stored = useMemo(() => readStoredPrefs(), []);
+
+  const [instrument, setInstrument] = useState<InstrumentPreset>(
+    instrumentProp ?? (stored.instrument && stored.instrument in TUNINGS ? stored.instrument : 'guitar_6')
+  );
+  const [system, setSystem] = useState<FingeringSystem>(systemProp ?? stored.system ?? 'pos_1');
+  const [labelMode, setLabelMode] = useState<LabelMode>(labelModeProp ?? stored.labelMode ?? 'fingers');
+  const [positionZone, setPositionZone] = useState<PositionZone>(stored.positionZone ?? 'open');
+  const [singleStringNum, setSingleStringNum] = useState<number>(2);
+  const [stringPairKey, setStringPairKey] = useState<string>('3-2');
+  const [diagonalPattern, setDiagonalPattern] = useState<'3nps' | '2_1_2'>(stored.diagonalPattern ?? '3nps');
+  const [articulation, setArticulation] = useState<ArticulationMode>(stored.articulation ?? 'alt_pick');
+  const [polyphonicMode, setPolyphonicMode] = useState<PolyphonicMode>(stored.polyphonicMode ?? 'single');
+  const [doubleStopInterval, setDoubleStopInterval] = useState<DoubleStopInterval>(stored.doubleStopInterval ?? '3rds');
   const [bpm, setBpm] = useState(bpmProp);
   const [movement, setMovement] = useState<MovementPattern>('up_down');
   const [isPlaying, setIsPlaying] = useState(false);
@@ -195,9 +224,9 @@ export default function FretboardVisualizer({
   const [bassHarmonyMode, setBassHarmonyMode] = useState<boolean>(chordMode);
   const [bassHarmonyPreset, setBassHarmonyPreset] = useState<BassHarmonyPreset>(bassHarmonyProp);
 
-  // Sync external props cleanly when Cabina preloads a topic
-  useEffect(() => { setInstrument(instrumentProp); }, [instrumentProp]);
-  useEffect(() => { setSystem(systemProp); }, [systemProp]);
+  // Sync explicit external props when Cabina preloads a topic
+  useEffect(() => { if (instrumentProp) setInstrument(instrumentProp); }, [instrumentProp]);
+  useEffect(() => { if (systemProp) setSystem(systemProp); }, [systemProp]);
   useEffect(() => { setBpm(bpmProp); }, [bpmProp]);
   useEffect(() => { setGuitarChordOverlay(chordMode); setBassHarmonyMode(chordMode); }, [chordMode]);
   useEffect(() => { setVoicingFamily(voicingFamilyProp); }, [voicingFamilyProp]);
@@ -205,14 +234,52 @@ export default function FretboardVisualizer({
   useEffect(() => { setBassStyle(bassStyleProp); }, [bassStyleProp]);
   useEffect(() => { setBassHarmonyPreset(bassHarmonyProp); }, [bassHarmonyProp]);
 
-  const playbackRef = useRef<{ stop: () => void } | null>(null);
-  const droneRef = useRef<{ stop: () => void } | null>(null);
-  const playFn = useMemo(() => resolvePlayFn(onPlayNote), [onPlayNote]);
+  // Persist user preferences defensively
+  useEffect(() => {
+    try {
+      window.localStorage.setItem(
+        LS_KEY,
+        JSON.stringify({
+          instrument,
+          system,
+          labelMode,
+          positionZone,
+          articulation,
+          diagonalPattern,
+          polyphonicMode,
+          doubleStopInterval,
+        })
+      );
+    } catch {
+      // ignore quota/private-mode errors
+    }
+  }, [instrument, system, labelMode, positionZone, articulation, diagonalPattern, polyphonicMode, doubleStopInterval]);
+
+  const schedulerRef = useRef<audioEngine.AudioPrecisionScheduler | null>(null);
 
   const tuning = TUNINGS[instrument];
   const openMidis = tuning.openMidis;
   const numStrings = openMidis.length;
   const isBass = tuning.isBass;
+
+  const stringPair = useMemo<[number, number]>(() => {
+    const parts = stringPairKey.split('-').map((n) => parseInt(n, 10));
+    if (parts.length === 2 && Number.isFinite(parts[0]) && Number.isFinite(parts[1])) {
+      return [
+        Math.max(1, Math.min(numStrings, parts[0])),
+        Math.max(1, Math.min(numStrings, parts[1])),
+      ];
+    }
+    return isBass ? [2, 1] : [3, 2];
+  }, [stringPairKey, numStrings, isBass]);
+
+  const availablePairs = useMemo(() => {
+    const pairs: string[] = [];
+    for (let s = numStrings; s >= 2; s--) {
+      pairs.push(`${s}-${s - 1}`);
+    }
+    return pairs;
+  }, [numStrings]);
 
   const scaleApproach = inferApproachFromSystem(system);
 
@@ -221,36 +288,44 @@ export default function FretboardVisualizer({
     return generateGuitarDropShape(rootPitchClass, effectiveChordIntervals, instrument, voicingFamily, stringSet, inversion);
   }, [isBass, guitarChordOverlay, effectiveChordIntervals, rootPitchClass, instrument, voicingFamily, stringSet, inversion]);
 
-  const handlePlayIiVI = useCallback(() => {
-    const iiMidis = generateGuitarDropShape((rootPitchClass + 2) % 12, [0, 3, 7, 10], instrument, voicingFamily, stringSet, inversion);
-    const vMidis = generateGuitarDropShape((rootPitchClass + 7) % 12, [0, 4, 7, 10], instrument, voicingFamily, stringSet, inversion);
-    const iMidis = generateGuitarDropShape(rootPitchClass, effectiveChordIntervals, instrument, voicingFamily, stringSet, inversion);
-
-    const playSet = (notesList: FretNote[], delayMs: number) => {
-      window.setTimeout(() => {
-        if (notesList.length > 0) {
-          audioEngine.playChord(notesList.map((n) => n.midi), 0.9, 0.03);
-          setActiveMidi(notesList[0].midi);
-          window.setTimeout(() => setActiveMidi(null), 700);
-        }
-      }, delayMs);
-    };
-
-    playSet(iiMidis, 0);
-    playSet(vMidis, 900);
-    playSet(iMidis, 1800);
-  }, [rootPitchClass, instrument, voicingFamily, stringSet, inversion, effectiveChordIntervals]);
-
   const bassHarmonyNotes = useMemo(() => {
     if (!isBass || !bassHarmonyMode) return [];
     const intervals = chordIntervals.length >= 3 ? chordIntervals : scaleIntervals;
     return generateBassHarmonyPattern(rootPitchClass, intervals, instrument, bassHarmonyPreset, bassStyle);
   }, [isBass, bassHarmonyMode, chordIntervals, scaleIntervals, rootPitchClass, instrument, bassHarmonyPreset, bassStyle]);
 
-  const scaleNotes = useMemo(
-    () => generateFretboardPattern(rootPitchClass, scaleIntervals, instrument, system, maxFrets, bassStyle),
-    [rootPitchClass, scaleIntervals, instrument, system, maxFrets, bassStyle]
-  );
+  const scaleNotes = useMemo(() => {
+    if (polyphonicMode === 'double_stops') {
+      return generateDoubleStops(rootPitchClass, scaleIntervals, instrument, doubleStopInterval, positionZone, articulation);
+    }
+    if (polyphonicMode === 'campanella') {
+      return generateCampanellaPattern(rootPitchClass, scaleIntervals, instrument, positionZone);
+    }
+    if (polyphonicMode === 'pedal_melody') {
+      return generatePedalMelodyPattern(rootPitchClass, scaleIntervals, instrument);
+    }
+    return generateFretboardPattern(rootPitchClass, scaleIntervals, instrument, system, maxFrets, bassStyle, {
+      positionZone,
+      singleStringNum,
+      stringPair,
+      diagonalPattern,
+      articulation,
+    });
+  }, [
+    polyphonicMode,
+    doubleStopInterval,
+    rootPitchClass,
+    scaleIntervals,
+    instrument,
+    system,
+    maxFrets,
+    bassStyle,
+    positionZone,
+    singleStringNum,
+    stringPair,
+    diagonalPattern,
+    articulation,
+  ]);
 
   const notes = useMemo(() => {
     if (!isBass && guitarChordOverlay && guitarDropNotes.length > 0) return guitarDropNotes;
@@ -258,46 +333,84 @@ export default function FretboardVisualizer({
     return scaleNotes;
   }, [isBass, guitarChordOverlay, guitarDropNotes, bassHarmonyMode, bassHarmonyNotes, scaleNotes]);
 
-  const playNote = useCallback(
-    (midi: number, durationSec = 0.45) => {
-      if (isBass) {
-        audioEngine.playBassNote(midi, durationSec, 0, 0.25);
-      } else if (playFn) {
-        try {
-          playFn(midi, durationSec);
-        } catch { /* noop */ }
-      }
-      setActiveMidi(midi);
-      window.setTimeout(() => {
-        setActiveMidi((cur) => (cur === midi ? null : cur));
-      }, durationSec * 1000);
-    },
-    [playFn, isBass]
+  const articulationSummary = useMemo(
+    () => getArticulationMarks(notes.slice(0, 8), articulation).join(' · '),
+    [notes, articulation]
   );
+
+  const playSingleOrPair = useCallback(
+    (midi: number, durationSec = 0.55, pairedMidi?: number, scheduledTime?: number) => {
+      if (isBass) {
+        audioEngine.playBassNote(midi, durationSec, 0, 0.26, scheduledTime);
+        if (pairedMidi !== undefined) {
+          audioEngine.playBassNote(pairedMidi, durationSec, 0, 0.22, scheduledTime);
+        }
+      } else if (onPlayNote && scheduledTime === undefined && pairedMidi === undefined) {
+        try {
+          onPlayNote(midi, durationSec);
+        } catch {
+          audioEngine.playGuitarNote(midi, durationSec, 0, 0.22, scheduledTime);
+        }
+      } else {
+        audioEngine.playGuitarNote(midi, durationSec, 0, 0.22, scheduledTime);
+        if (pairedMidi !== undefined) {
+          audioEngine.playGuitarNote(pairedMidi, durationSec * 1.15, 0, 0.18, scheduledTime);
+        }
+      }
+    },
+    [isBass, onPlayNote]
+  );
+
+  const playNote = useCallback(
+    (midi: number, durationSec = 0.5, pairedMidi?: number) => {
+      playSingleOrPair(midi, durationSec, pairedMidi);
+      setActiveMidi(midi);
+      audioEngine.registerAudioTimeout(() => {
+        setActiveMidi((cur) => (cur === midi ? null : cur));
+      }, Math.round(durationSec * 1000));
+    },
+    [playSingleOrPair]
+  );
+
+  const handlePlayIiVI = useCallback(() => {
+    const iiNotes = generateGuitarDropShape((rootPitchClass + 2) % 12, [0, 3, 7, 10], instrument, voicingFamily, stringSet, inversion);
+    const vNotes = generateGuitarDropShape((rootPitchClass + 7) % 12, [0, 4, 7, 10], instrument, voicingFamily, stringSet, inversion);
+    const iNotes = generateGuitarDropShape(rootPitchClass, effectiveChordIntervals, instrument, voicingFamily, stringSet, inversion);
+
+    const playSet = (list: FretNote[], delayMs: number) => {
+      audioEngine.registerAudioTimeout(() => {
+        list.forEach((n, idx) => audioEngine.playGuitarNote(n.midi, 0.85, idx * 0.025, 0.16));
+        if (list[0]) {
+          setActiveMidi(list[0].midi);
+          audioEngine.registerAudioTimeout(() => setActiveMidi(null), 700);
+        }
+      }, delayMs);
+    };
+    playSet(iiNotes, 0);
+    playSet(vNotes, 900);
+    playSet(iNotes, 1800);
+  }, [rootPitchClass, instrument, voicingFamily, stringSet, inversion, effectiveChordIntervals]);
 
   const playActiveShape = useCallback(
     (arpeggiate = false) => {
       const target = notes.slice().sort((a, b) => a.midi - b.midi);
       if (target.length === 0) return;
-      if (isBass) {
-        target.forEach((n, i) => {
-          audioEngine.playBassNote(n.midi, arpeggiate ? 0.65 : 1.1, i * (arpeggiate ? 0.22 : 0.03), 0.24);
-        });
-      } else {
-        audioEngine.playChord(
-          target.map((n) => n.midi),
-          1.4,
-          arpeggiate ? 0.14 : 0.025
-        );
-      }
+      target.forEach((n, i) => {
+        const offset = i * (arpeggiate ? 0.18 : 0.028);
+        if (isBass) {
+          audioEngine.playBassNote(n.midi, arpeggiate ? 0.65 : 1.15, offset, 0.24);
+        } else {
+          audioEngine.playGuitarNote(n.midi, arpeggiate ? 0.72 : 1.25, offset, 0.18);
+        }
+      });
     },
     [notes, isBass]
   );
 
   const stopPlayback = useCallback(() => {
-    if (playbackRef.current) {
-      playbackRef.current.stop();
-      playbackRef.current = null;
+    if (schedulerRef.current) {
+      schedulerRef.current.stop();
+      schedulerRef.current = null;
     }
     setIsPlaying(false);
     setActiveMidi(null);
@@ -308,84 +421,47 @@ export default function FretboardVisualizer({
     const sequence = reorderForPattern(notes, movement);
     if (sequence.length === 0) return;
 
-    const stepMs = (60 / bpm) * 1000;
-    let cancelled = false;
-    let timerId: number | null = null;
-    let index = 0;
-
-    const tick = () => {
-      if (cancelled) return;
-      if (index >= sequence.length) {
-        setIsPlaying(false);
-        setActiveMidi(null);
-        playbackRef.current = null;
-        return;
-      }
-      const note = sequence[index++];
-      playNote(note.midi, Math.min(0.55, (stepMs / 1000) * 0.85));
-      timerId = window.setTimeout(tick, stepMs);
-    };
-
-    playbackRef.current = {
-      stop: () => {
-        cancelled = true;
-        if (timerId !== null) window.clearTimeout(timerId);
+    const sched = new audioEngine.AudioPrecisionScheduler({
+      bpm,
+      swingFactor: 0.5,
+      metroSound: 'silent',
+      bpmLadder: false,
+      subdivisionsPerBeat: 1,
+      onStep: ({ stepIndex, audioTime }) => {
+        const note = sequence[stepIndex];
+        if (!note) return;
+        setActiveMidi(note.midi);
+        const dur = note.letRing ? 1.45 : Math.min(0.65, (60 / bpm) * 0.9);
+        playSingleOrPair(note.midi, dur, note.pairedMidi, audioTime);
       },
-    };
+    });
+    schedulerRef.current = sched;
     setIsPlaying(true);
-    tick();
-  }, [notes, movement, bpm, playNote, stopPlayback]);
+    sched.start(sequence.length, 0);
+  }, [notes, movement, bpm, playSingleOrPair, stopPlayback]);
 
-  const startDrone = useCallback(() => {
-    if (droneRef.current) droneRef.current.stop();
-    if (typeof window === 'undefined') return;
-    const AudioCtor =
-      window.AudioContext ||
-      (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
-    if (!AudioCtor) return;
-    try {
-      const ctx = new AudioCtor();
-      const rootMidi = (isBass ? 36 : 48) + rootPitchClass;
-      const rootHz = 440 * Math.pow(2, (rootMidi - 69) / 12);
-      const fifthHz = rootHz * Math.pow(2, 7 / 12);
+  // Global STOP_ALL_AUDIO_EVENT cleanup + shared audio.ts Drone (no raw AudioContext leak!)
+  useEffect(() => {
+    const onStop = () => {
+      stopPlayback();
+      setDroneOn(false);
+      audioEngine.stopDrone();
+    };
+    window.addEventListener(audioEngine.STOP_ALL_AUDIO_EVENT, onStop);
+    return () => {
+      window.removeEventListener(audioEngine.STOP_ALL_AUDIO_EVENT, onStop);
+      stopPlayback();
+      audioEngine.stopDrone();
+    };
+  }, [stopPlayback]);
 
-      const make = (hz: number, vol: number) => {
-        const osc = ctx.createOscillator();
-        const gain = ctx.createGain();
-        osc.type = 'sine';
-        osc.frequency.value = hz;
-        gain.gain.value = vol;
-        osc.connect(gain).connect(ctx.destination);
-        osc.start();
-        return { osc };
-      };
-
-      const r = make(rootHz, 0.06);
-      const f = make(fifthHz, 0.04);
-
-      droneRef.current = {
-        stop: () => {
-          try {
-            r.osc.stop();
-            f.osc.stop();
-            ctx.close();
-          } catch { /* noop */ }
-        },
-      };
-    } catch {
-      droneRef.current = null;
+  useEffect(() => {
+    if (droneOn) {
+      audioEngine.startDrone(rootPitchClass, true, 0.11);
+    } else {
+      audioEngine.stopDrone();
     }
-  }, [rootPitchClass, isBass]);
-
-  const stopDrone = useCallback(() => {
-    if (droneRef.current) {
-      droneRef.current.stop();
-      droneRef.current = null;
-    }
-  }, []);
-
-  useEffect(() => () => { stopPlayback(); stopDrone(); }, [stopPlayback, stopDrone]);
-  useEffect(() => { if (droneOn) startDrone(); else stopDrone(); }, [droneOn, startDrone, stopDrone]);
+  }, [droneOn, rootPitchClass]);
 
   const runDetection = useCallback(() => {
     if (selectedFrets.length < 3) { setDetectedScales([]); return; }
@@ -398,7 +474,7 @@ export default function FretboardVisualizer({
         const scalePcs = new Set(scale.intervals.map((iv) => (root + iv) % 12));
         const contains = [...selectedPcs].every((pc) => scalePcs.has(pc));
         if (contains) {
-          matches.push({ scale, root, label: `${NOTE_NAMES[root]} ${scale.name}` });
+          matches.push({ scale, root, label: `${pcToCanonicalKey(root)} ${scale.name}` });
         }
       }
     }
@@ -435,7 +511,7 @@ export default function FretboardVisualizer({
       else q = '?';
       out.push({
         degree: i + 1,
-        name: `${NOTE_NAMES[rootPc]}${q}`,
+        name: `${pcToCanonicalKey(rootPc)}${q}`,
         degrees: [i, deg2, deg3],
       });
     }
@@ -443,11 +519,12 @@ export default function FretboardVisualizer({
   }, [rootPitchClass, scaleIntervals]);
 
   const playChordDegree = (chord: { degrees: number[] }) => {
-    for (const degIdx of chord.degrees) {
+    chord.degrees.forEach((degIdx, i) => {
       const iv = scaleIntervals[degIdx];
       const midi = (isBass ? 36 : 48) + ((rootPitchClass + iv) % 12);
-      playNote(midi, 0.8);
-    }
+      playSingleOrPair(midi, 0.85, undefined, undefined);
+      if (i === 0) setActiveMidi(midi);
+    });
     setActiveChordDegrees(chord.degrees.map((d) => d + 1));
   };
 
@@ -470,14 +547,12 @@ export default function FretboardVisualizer({
 
   const svgWidth = LABEL_WIDTH + maxFrets * FRET_SPACING + 24;
   const svgHeight = TOP_PADDING + numStrings * STRING_SPACING + BOTTOM_PADDING;
-
-  const stringY = (s: number) =>
-    TOP_PADDING + (leftHanded ? numStrings - 1 - s : s) * STRING_SPACING;
-
+  const stringY = (s: number) => TOP_PADDING + (leftHanded ? numStrings - 1 - s : s) * STRING_SPACING;
   const fretX = (f: number) => LABEL_WIDTH + f * FRET_SPACING;
   const noteCenterX = (f: number) => fretX(f) - (f === 0 ? 0 : FRET_SPACING / 2);
 
   const labelFor = (note: FretNote): string => {
+    if (labelMode === 'articulation') return note.articulation ?? 'Π';
     if (note.roleTag && labelMode === 'intervals') return note.roleTag;
     switch (labelMode) {
       case 'fingers': return note.finger > 0 ? String(note.finger) : '0';
@@ -492,11 +567,11 @@ export default function FretboardVisualizer({
 
   return (
     <div className={`flex flex-col gap-3.5 ${className}`}>
-      {/* Instrument & Mode Controls */}
+      {/* Instrument & Primary Controls */}
       <div className="flex flex-wrap gap-3 items-end justify-between">
         <div className="flex flex-wrap gap-3 items-end">
           <label className="flex flex-col text-xs font-medium text-muted">
-            Instrumento
+            Instrumento / Afinación
             <select
               value={instrument}
               onChange={(e) => {
@@ -504,17 +579,21 @@ export default function FretboardVisualizer({
                 setInstrument(nextInst);
                 if (nextInst === 'bass_4' || nextInst === 'bass_5') {
                   setSystem('bass_low_pos');
-                } else if (system.startsWith('bass_')) {
-                  setSystem('pos_1');
+                  setSingleStringNum(1);
+                  setStringPairKey('2-1');
+                } else {
+                  if (system.startsWith('bass_')) setSystem('pos_1');
+                  setSingleStringNum(2);
+                  setStringPairKey('3-2');
                 }
               }}
               className="mt-1 px-2.5 py-1.5 text-sm rounded-lg bg-surface text-ink border border-line focus:border-accent focus:outline-none"
             >
-              <option value="guitar_6">Guitarra 6 cuerdas</option>
-              <option value="guitar_7">Guitarra 7 cuerdas</option>
-              <option value="drop_d">Guitarra Drop D</option>
-              <option value="bass_4">Bajo 4 cuerdas</option>
-              <option value="bass_5">Bajo 5 cuerdas</option>
+              <option value="guitar_6">Guitarra 6 cuerdas (EADGBE)</option>
+              <option value="guitar_7">Guitarra 7 cuerdas (BEADGBE)</option>
+              <option value="drop_d">Guitarra Drop D (DADGBE)</option>
+              <option value="bass_4">Bajo 4 cuerdas (EADG)</option>
+              <option value="bass_5">Bajo 5 cuerdas (BEADG)</option>
             </select>
           </label>
 
@@ -527,7 +606,7 @@ export default function FretboardVisualizer({
                   !guitarChordOverlay ? 'bg-surface text-accent shadow-xs' : 'text-muted hover:text-ink'
                 }`}
               >
-                4 Recorridos de Escala
+                Geometría y Escalas
               </button>
               <button
                 type="button"
@@ -563,16 +642,17 @@ export default function FretboardVisualizer({
           )}
 
           <label className="flex flex-col text-xs font-medium text-muted">
-            Etiquetas (Grados / Notas / Dedos)
+            Etiquetas
             <select
               value={labelMode}
               onChange={(e) => setLabelMode(e.target.value as LabelMode)}
               className="mt-1 px-2.5 py-1.5 text-sm rounded-lg bg-surface text-ink border border-line focus:border-accent focus:outline-none"
             >
               <option value="fingers">Dedos (1–4)</option>
-              <option value="notes">Notas (C, E, G)</option>
+              <option value="notes">Notas (C, Eb, G)</option>
               <option value="degrees">Grados (1, 3, 5)</option>
-              <option value="intervals">Intervalos / Roles (R, 3ª, 7ª)</option>
+              <option value="intervals">Intervalos / Roles</option>
+              <option value="articulation">Articulación (Π/V · p-i-m-a)</option>
               <option value="empty">Memoria (vacío)</option>
             </select>
           </label>
@@ -586,7 +666,7 @@ export default function FretboardVisualizer({
                 : 'bg-surface text-ink border-line hover:border-accent/50'
             }`}
           >
-            {detectMode ? 'Modo Detectar: ON' : 'Modo Detectar'}
+            {detectMode ? 'Detectar: ON' : 'Modo Detectar'}
           </button>
         </div>
 
@@ -595,13 +675,169 @@ export default function FretboardVisualizer({
             type="button"
             onClick={onOpenConnections}
             className="px-3 py-1.5 text-xs font-semibold rounded-lg bg-accent-soft text-accent border border-accent/25 hover:bg-accent/15 cursor-pointer whitespace-nowrap transition-colors"
-            title="Comparar cómo se resuelve este principio en otros instrumentos"
           >
             Ver en Piano / Bajo / Melódicos
           </button>
         )}
       </div>
 
+      {/* Geometry, Position Zone, Polyphonic & Articulation Selector (Scale Mode) */}
+      {!guitarChordOverlay && !bassHarmonyMode && (
+        <div className="flex flex-col gap-2.5 p-3 rounded-xl bg-subtle/70 border border-line text-xs">
+          <div className="flex flex-wrap items-center gap-1.5">
+            <span className="font-semibold text-muted mr-1">Geometría:</span>
+            {([
+              { id: 'pos_1' as FingeringSystem, label: 'Vertical (Box)' },
+              { id: 'horiz_1' as FingeringSystem, label: 'Horizontal 1 cda.' },
+              { id: 'horiz_2' as FingeringSystem, label: 'Horizontal 2 cdas.' },
+              { id: 'diag_tl_br' as FingeringSystem, label: 'Diagonal ↘' },
+              { id: 'diag_tr_bl' as FingeringSystem, label: 'Diagonal Inv. ↙' },
+              { id: 'set_skip' as FingeringSystem, label: 'Saltos de cuerda' },
+              { id: 'all_neck' as FingeringSystem, label: 'Todo el mástil' },
+            ]).map((g) => (
+              <button
+                key={g.id}
+                type="button"
+                onClick={() => {
+                  setPolyphonicMode('single');
+                  setSystem(g.id);
+                }}
+                className={`px-2.5 py-1 rounded-lg border font-semibold cursor-pointer whitespace-nowrap transition ${
+                  polyphonicMode === 'single' && system === g.id
+                    ? 'bg-accent text-white border-accent'
+                    : 'bg-surface text-ink border-line hover:border-accent/50'
+                }`}
+              >
+                {g.label}
+              </button>
+            ))}
+          </div>
+
+          <div className="flex flex-wrap items-center gap-3">
+            {/* Position zone selector */}
+            <label className="inline-flex items-center gap-1.5 text-muted font-medium">
+              <span>Zona:</span>
+              <select
+                value={positionZone}
+                onChange={(e) => setPositionZone(e.target.value as PositionZone)}
+                className="px-2 py-1 rounded-lg bg-surface text-ink border border-line font-medium"
+              >
+                {POSITION_ZONES.map((z) => (
+                  <option key={z.id} value={z.id}>{z.label}</option>
+                ))}
+              </select>
+            </label>
+
+            {system === 'horiz_1' && polyphonicMode === 'single' && (
+              <label className="inline-flex items-center gap-1.5 text-muted font-medium">
+                <span>Cuerda:</span>
+                <select
+                  value={singleStringNum}
+                  onChange={(e) => setSingleStringNum(Number(e.target.value))}
+                  className="px-2 py-1 rounded-lg bg-surface text-ink border border-line font-mono"
+                >
+                  {Array.from({ length: numStrings }, (_, i) => i + 1).map((sn) => (
+                    <option key={sn} value={sn}>{sn}ª ({pcToCanonicalKey(openMidis[numStrings - sn] % 12)})</option>
+                  ))}
+                </select>
+              </label>
+            )}
+
+            {system === 'horiz_2' && polyphonicMode === 'single' && (
+              <label className="inline-flex items-center gap-1.5 text-muted font-medium">
+                <span>Par:</span>
+                <select
+                  value={stringPairKey}
+                  onChange={(e) => setStringPairKey(e.target.value)}
+                  className="px-2 py-1 rounded-lg bg-surface text-ink border border-line font-mono"
+                >
+                  {availablePairs.map((pair) => (
+                    <option key={pair} value={pair}>Cuerdas {pair}</option>
+                  ))}
+                </select>
+              </label>
+            )}
+
+            {scaleApproach === 'diagonal' && system === 'diag_tl_br' && polyphonicMode === 'single' && (
+              <div className="inline-flex items-center gap-1">
+                {([
+                  { id: '3nps' as const, label: '3 notas/cda' },
+                  { id: '2_1_2' as const, label: '2-1-2' },
+                ]).map((dp) => (
+                  <button
+                    key={dp.id}
+                    type="button"
+                    onClick={() => setDiagonalPattern(dp.id)}
+                    className={`px-2 py-1 rounded-md border font-semibold cursor-pointer ${
+                      diagonalPattern === dp.id
+                        ? 'bg-accent text-white border-accent'
+                        : 'bg-surface text-muted border-line'
+                    }`}
+                  >
+                    {dp.label}
+                  </button>
+                ))}
+              </div>
+            )}
+
+            {/* Polyphonic modes */}
+            <label className="inline-flex items-center gap-1.5 text-muted font-medium">
+              <span>Modo:</span>
+              <select
+                value={polyphonicMode}
+                onChange={(e) => setPolyphonicMode(e.target.value as PolyphonicMode)}
+                className="px-2 py-1 rounded-lg bg-surface text-ink border border-line font-medium"
+              >
+                <option value="single">Monofónico</option>
+                <option value="double_stops">Double Stops (Dobles cuerdas)</option>
+                <option value="campanella">Campanella (let ring)</option>
+                <option value="pedal_melody">Bajo Pedal + Melodía</option>
+              </select>
+            </label>
+
+            {polyphonicMode === 'double_stops' && (
+              <div className="inline-flex items-center gap-1">
+                {(['3rds', '6ths', '10ths'] as DoubleStopInterval[]).map((iv) => (
+                  <button
+                    key={iv}
+                    type="button"
+                    onClick={() => setDoubleStopInterval(iv)}
+                    className={`px-2 py-1 rounded-md border font-semibold cursor-pointer ${
+                      doubleStopInterval === iv
+                        ? 'bg-emerald-600 text-white border-emerald-600'
+                        : 'bg-surface text-muted border-line'
+                    }`}
+                  >
+                    {iv === '3rds' ? '3ªs' : iv === '6ths' ? '6ªs' : '10ªs'}
+                  </button>
+                ))}
+              </div>
+            )}
+
+            {/* Articulation selector */}
+            <label className="inline-flex items-center gap-1.5 text-muted font-medium">
+              <span>Articulación:</span>
+              <select
+                value={articulation}
+                onChange={(e) => setArticulation(e.target.value as ArticulationMode)}
+                className="px-2 py-1 rounded-lg bg-surface text-ink border border-line font-medium"
+              >
+                {ARTICULATION_MODES.map((am) => (
+                  <option key={am.id} value={am.id}>{am.label} ({am.badge})</option>
+                ))}
+              </select>
+            </label>
+          </div>
+
+          {articulationSummary && (
+            <div className="text-[11px] font-mono text-muted">
+              Patrón derecha sugerido: <strong className="text-ink">{articulationSummary}</strong>
+            </div>
+          )}
+        </div>
+      )}
+
+      {/* Guitar Voicings Bar */}
       {!isBass && guitarChordOverlay && (
         <div className="flex flex-wrap items-center gap-2.5 p-3 rounded-xl bg-subtle/70 border border-line">
           <div className="flex flex-wrap items-center gap-1">
@@ -631,12 +867,10 @@ export default function FretboardVisualizer({
             aria-label="Calidad de acorde"
             value={chordQuality}
             onChange={(e) => setChordQuality(e.target.value)}
-            className="px-2.5 py-1 text-xs rounded-lg bg-surface text-ink font-semibold border border-line focus:border-accent focus:outline-none"
+            className="px-2.5 py-1 text-xs rounded-lg bg-surface text-ink font-semibold border border-line"
           >
             {CHORD_QUALITY_OPTIONS.map((cq) => (
-              <option key={cq.id} value={cq.id}>
-                Acorde: {cq.label}
-              </option>
+              <option key={cq.id} value={cq.id}>Acorde: {cq.label}</option>
             ))}
           </select>
 
@@ -644,7 +878,7 @@ export default function FretboardVisualizer({
             aria-label="Set de cuerdas"
             value={stringSet}
             onChange={(e) => setStringSet(e.target.value as GuitarStringSet)}
-            className="px-2.5 py-1 text-xs rounded-lg bg-surface text-ink border border-line focus:border-accent focus:outline-none"
+            className="px-2.5 py-1 text-xs rounded-lg bg-surface text-ink border border-line"
           >
             <option value="1-2-3">Cuerdas 1-2-3</option>
             <option value="2-3-4">Cuerdas 2-3-4</option>
@@ -653,6 +887,7 @@ export default function FretboardVisualizer({
             <option value="1-2-3-4">Set 1-2-3-4</option>
             <option value="2-3-4-5">Set 2-3-4-5</option>
             <option value="3-4-5-6">Set 3-4-5-6</option>
+            {numStrings >= 7 && <option value="4-5-6-7">Set 4-5-6-7 (7ª cda)</option>}
             <option value="skip">Saltos de cuerda</option>
           </select>
 
@@ -676,29 +911,28 @@ export default function FretboardVisualizer({
           <button
             type="button"
             onClick={() => playActiveShape(false)}
-            className="px-3 py-1 text-xs font-semibold rounded-lg bg-emerald-600 text-white hover:bg-emerald-700 cursor-pointer transition-colors"
+            className="px-3 py-1 text-xs font-semibold rounded-lg bg-emerald-600 text-white hover:bg-emerald-700 cursor-pointer"
           >
             Sonar acorde
           </button>
           <button
             type="button"
             onClick={() => playActiveShape(true)}
-            className="px-2.5 py-1 text-xs font-semibold rounded-lg bg-surface text-ink border border-line hover:border-accent/50 cursor-pointer transition-colors"
+            className="px-2.5 py-1 text-xs font-semibold rounded-lg bg-surface text-ink border border-line hover:border-accent/50 cursor-pointer"
           >
             Arpegiar
           </button>
           <button
             type="button"
             onClick={handlePlayIiVI}
-            className="px-3 py-1 text-xs font-semibold rounded-lg bg-accent text-white hover:bg-accent-hover cursor-pointer transition-colors"
-            title="Reproducir conducción ii – V – I por movimiento mínimo de voces"
+            className="px-3 py-1 text-xs font-semibold rounded-lg bg-accent text-white hover:bg-accent-hover cursor-pointer"
           >
             Enlazar II–V–I
           </button>
         </div>
       )}
 
-      {/* Bass Specific Controls: Electric (1-2-3-4) vs Simandl (1-2-4), Pathways & Low-Register Harmony */}
+      {/* Bass Controls */}
       {isBass && (
         <div className="flex flex-wrap items-center justify-between gap-2.5 p-3 rounded-xl bg-subtle/70 border border-line">
           <div className="flex flex-wrap items-center gap-1.5">
@@ -706,10 +940,8 @@ export default function FretboardVisualizer({
             <button
               type="button"
               onClick={() => setBassStyle('upright_simandl')}
-              className={`px-2.5 py-1 text-xs font-semibold rounded-lg border cursor-pointer whitespace-nowrap transition-colors ${
-                bassStyle === 'upright_simandl'
-                  ? 'bg-accent text-white border-accent'
-                  : 'bg-surface text-muted border-line hover:text-ink'
+              className={`px-2.5 py-1 text-xs font-semibold rounded-lg border cursor-pointer whitespace-nowrap ${
+                bassStyle === 'upright_simandl' ? 'bg-accent text-white border-accent' : 'bg-surface text-muted border-line'
               }`}
             >
               Contrabajo Simandl (1-2-4)
@@ -717,13 +949,11 @@ export default function FretboardVisualizer({
             <button
               type="button"
               onClick={() => setBassStyle('electric_1fpf')}
-              className={`px-2.5 py-1 text-xs font-semibold rounded-lg border cursor-pointer whitespace-nowrap transition-colors ${
-                bassStyle === 'electric_1fpf'
-                  ? 'bg-accent text-white border-accent'
-                  : 'bg-surface text-muted border-line hover:text-ink'
+              className={`px-2.5 py-1 text-xs font-semibold rounded-lg border cursor-pointer whitespace-nowrap ${
+                bassStyle === 'electric_1fpf' ? 'bg-accent text-white border-accent' : 'bg-surface text-muted border-line'
               }`}
             >
-              Eléctrico (1 dedo/traste 1-2-3-4)
+              Eléctrico (1-2-3-4)
             </button>
           </div>
 
@@ -739,10 +969,8 @@ export default function FretboardVisualizer({
                   key={s.id}
                   type="button"
                   onClick={() => setSystem(s.id)}
-                  className={`px-2.5 py-1 text-xs font-semibold rounded-lg border cursor-pointer whitespace-nowrap transition-colors ${
-                    system === s.id
-                      ? 'bg-accent text-white border-accent'
-                      : 'bg-surface text-muted border-line hover:text-ink'
+                  className={`px-2.5 py-1 text-xs font-semibold rounded-lg border cursor-pointer whitespace-nowrap ${
+                    system === s.id ? 'bg-accent text-white border-accent' : 'bg-surface text-muted border-line'
                   }`}
                 >
                   {s.label}
@@ -761,10 +989,8 @@ export default function FretboardVisualizer({
                   key={preset.id}
                   type="button"
                   onClick={() => setBassHarmonyPreset(preset.id)}
-                  className={`px-2.5 py-1 text-xs font-semibold rounded-lg border cursor-pointer whitespace-nowrap transition-colors ${
-                    bassHarmonyPreset === preset.id
-                      ? 'bg-amber-500 text-white border-amber-500'
-                      : 'bg-surface text-muted border-line hover:text-ink'
+                  className={`px-2.5 py-1 text-xs font-semibold rounded-lg border cursor-pointer whitespace-nowrap ${
+                    bassHarmonyPreset === preset.id ? 'bg-amber-500 text-white border-amber-500' : 'bg-surface text-muted border-line'
                   }`}
                 >
                   {preset.label}
@@ -773,9 +999,9 @@ export default function FretboardVisualizer({
               <button
                 type="button"
                 onClick={() => playActiveShape(bassHarmonyPreset === 'walking')}
-                className="px-3 py-1 text-xs font-semibold rounded-lg bg-emerald-600 text-white hover:bg-emerald-700 cursor-pointer transition-colors"
+                className="px-3 py-1 text-xs font-semibold rounded-lg bg-emerald-600 text-white hover:bg-emerald-700 cursor-pointer"
               >
-                Sonar línea/acorde
+                Sonar
               </button>
             </div>
           )}
@@ -789,7 +1015,7 @@ export default function FretboardVisualizer({
           <select
             value={movement}
             onChange={(e) => setMovement(e.target.value as MovementPattern)}
-            className="mt-1 px-2.5 py-1.5 text-sm rounded-lg bg-surface text-ink border border-line focus:border-accent focus:outline-none"
+            className="mt-1 px-2.5 py-1.5 text-sm rounded-lg bg-surface text-ink border border-line"
           >
             <option value="up_down">Subiendo y bajando</option>
             <option value="thirds">Terceras</option>
@@ -806,7 +1032,11 @@ export default function FretboardVisualizer({
             min={40}
             max={240}
             value={bpm}
-            onChange={(e) => setBpm(Number(e.target.value))}
+            onChange={(e) => {
+              const next = Number(e.target.value);
+              setBpm(next);
+              schedulerRef.current?.setBpm(next);
+            }}
             className="mt-1.5 w-32 accent-accent"
           />
         </label>
@@ -834,14 +1064,9 @@ export default function FretboardVisualizer({
         </button>
       </div>
 
-      {/* SVG Neck (kept dark slate inside rounded-xl frame for crisp fret/dot contrast) */}
+      {/* SVG Neck */}
       <div className="w-full max-w-full overflow-x-auto bg-[#1E242B] rounded-xl border border-line p-3">
-        <svg
-          width={svgWidth}
-          height={svgHeight}
-          viewBox={`0 0 ${svgWidth} ${svgHeight}`}
-          className="select-none"
-        >
+        <svg width={svgWidth} height={svgHeight} viewBox={`0 0 ${svgWidth} ${svgHeight}`} className="select-none">
           {Array.from({ length: maxFrets + 1 }, (_, f) => (
             <line
               key={`fret-${f}`}
@@ -854,29 +1079,10 @@ export default function FretboardVisualizer({
             />
           ))}
 
-          {/* Visible fret numbers at standard positions 0, 3, 5, 7, 9, 12, 15, 17, 19, 21 */}
           {[0, 3, 5, 7, 9, 12, 15, 17, 19, 21].filter((f) => f <= maxFrets).map((f) => (
             <g key={`fnum-${f}`}>
-              <text
-                x={noteCenterX(f)}
-                y={14}
-                textAnchor="middle"
-                fontSize="10"
-                fontWeight={700}
-                fill="#94a3b8"
-              >
-                {f}
-              </text>
-              <text
-                x={noteCenterX(f)}
-                y={svgHeight - 4}
-                textAnchor="middle"
-                fontSize="10"
-                fontWeight={700}
-                fill="#94a3b8"
-              >
-                {f}
-              </text>
+              <text x={noteCenterX(f)} y={14} textAnchor="middle" fontSize="10" fontWeight={700} fill="#94a3b8">{f}</text>
+              <text x={noteCenterX(f)} y={svgHeight - 4} textAnchor="middle" fontSize="10" fontWeight={700} fill="#94a3b8">{f}</text>
             </g>
           ))}
 
@@ -886,12 +1092,7 @@ export default function FretboardVisualizer({
               return (
                 <g key={`dot-${f}`}>
                   <circle cx={cx} cy={stringY(0) + STRING_SPACING * 0.75} r={3} fill="#334155" />
-                  <circle
-                    cx={cx}
-                    cy={stringY(numStrings - 1) - STRING_SPACING * 0.75}
-                    r={3}
-                    fill="#334155"
-                  />
+                  <circle cx={cx} cy={stringY(numStrings - 1) - STRING_SPACING * 0.75} r={3} fill="#334155" />
                 </g>
               );
             }
@@ -907,7 +1108,7 @@ export default function FretboardVisualizer({
               x2={fretX(maxFrets)}
               y2={stringY(s)}
               stroke="#94a3b8"
-              strokeWidth={1 + (numStrings - s) * 0.15}
+              strokeWidth={1 + (numStrings - s) * 0.16}
             />
           ))}
 
@@ -921,7 +1122,7 @@ export default function FretboardVisualizer({
               fill="#94a3b8"
               fontWeight={600}
             >
-              {NOTE_NAMES[midi % 12]}
+              {pcToCanonicalKey(midi % 12)}
             </text>
           ))}
 
@@ -936,7 +1137,7 @@ export default function FretboardVisualizer({
               ? '#22d3ee'
               : note.isRoot
               ? '#f97316'
-              : note.roleTag === '3ª' || note.roleTag === '7ª' || note.roleTag === '10ª'
+              : note.roleTag === '3ª' || note.roleTag === '7ª' || note.roleTag === '10ª' || note.letRing
               ? '#10b981'
               : '#6366f1';
             const textColor = active || inChord || note.isRoot ? '#0f172a' : '#f1f5f9';
@@ -950,7 +1151,7 @@ export default function FretboardVisualizer({
                   fill={bg}
                   stroke={note.isRoot ? '#fed7aa' : 'rgba(255,255,255,0.2)'}
                   strokeWidth={note.isRoot ? 1.5 : 1}
-                  onClick={() => playNote(note.midi, 0.55)}
+                  onClick={() => playNote(note.midi, note.letRing ? 1.35 : 0.65, note.pairedMidi)}
                   style={{ cursor: 'pointer' }}
                 />
                 {label && (
@@ -958,7 +1159,7 @@ export default function FretboardVisualizer({
                     x={cx}
                     y={cy + 3.5}
                     textAnchor="middle"
-                    fontSize="9"
+                    fontSize={label.length > 2 ? '7.5' : '9'}
                     fontWeight={700}
                     fill={textColor}
                     pointerEvents="none"
@@ -975,9 +1176,7 @@ export default function FretboardVisualizer({
               Array.from({ length: maxFrets + 1 }, (_, f) => {
                 const cx = noteCenterX(f);
                 const cy = stringY(s);
-                const isSelected = selectedFrets.some(
-                  (sel) => sel.stringIndex === s && sel.fret === f
-                );
+                const isSelected = selectedFrets.some((sel) => sel.stringIndex === s && sel.fret === f);
                 const hasNote = notes.some((n) => n.stringIndex === s && n.fret === f);
                 return (
                   <circle
@@ -985,13 +1184,7 @@ export default function FretboardVisualizer({
                     cx={cx}
                     cy={cy}
                     r={isSelected ? 13 : 9}
-                    fill={
-                      isSelected
-                        ? '#ef4444'
-                        : hasNote
-                        ? 'rgba(99,102,241,0.35)'
-                        : 'transparent'
-                    }
+                    fill={isSelected ? '#ef4444' : hasNote ? 'rgba(99,102,241,0.35)' : 'transparent'}
                     stroke={hasNote || isSelected ? '#e2e8f0' : 'transparent'}
                     strokeWidth={1}
                     onClick={() => toggleFretSelection(s, f)}
@@ -1003,29 +1196,14 @@ export default function FretboardVisualizer({
         </svg>
       </div>
 
-      {/* Leyenda de colores y funciones armónicas */}
+      {/* Legend */}
       <div className="flex flex-wrap items-center gap-4 text-xs text-muted px-3.5 py-2.5 bg-subtle/70 rounded-xl border border-line">
-        <span className="font-semibold text-ink">Leyenda armónica:</span>
-        <span className="inline-flex items-center gap-1.5">
-          <span className="w-3 h-3 rounded-full bg-[#f97316] inline-block" />
-          <span>Tónica (Root / R)</span>
-        </span>
-        <span className="inline-flex items-center gap-1.5">
-          <span className="w-3 h-3 rounded-full bg-[#10b981] inline-block" />
-          <span>Notas guía (3ª / 7ª)</span>
-        </span>
-        <span className="inline-flex items-center gap-1.5">
-          <span className="w-3 h-3 rounded-full bg-[#6366f1] inline-block" />
-          <span>Tensiones / Grados</span>
-        </span>
-        <span className="inline-flex items-center gap-1.5">
-          <span className="w-3 h-3 rounded-full bg-[#22d3ee] inline-block" />
-          <span>Acorde en foco</span>
-        </span>
-        <span className="inline-flex items-center gap-1.5">
-          <span className="w-3 h-3 rounded-full bg-[#facc15] inline-block" />
-          <span>Sonando en vivo</span>
-        </span>
+        <span className="font-semibold text-ink">Leyenda:</span>
+        <span className="inline-flex items-center gap-1.5"><span className="w-3 h-3 rounded-full bg-[#f97316]" />Tónica</span>
+        <span className="inline-flex items-center gap-1.5"><span className="w-3 h-3 rounded-full bg-[#10b981]" />3ª / 7ª / Ring</span>
+        <span className="inline-flex items-center gap-1.5"><span className="w-3 h-3 rounded-full bg-[#6366f1]" />Grados</span>
+        <span className="inline-flex items-center gap-1.5"><span className="w-3 h-3 rounded-full bg-[#22d3ee]" />Acorde</span>
+        <span className="inline-flex items-center gap-1.5"><span className="w-3 h-3 rounded-full bg-[#facc15]" />Sonando</span>
       </div>
 
       {detectMode && (
@@ -1039,14 +1217,14 @@ export default function FretboardVisualizer({
                 type="button"
                 onClick={runDetection}
                 disabled={selectedFrets.length < 3}
-                className="px-3 py-1 text-xs font-semibold rounded-lg bg-accent text-white hover:bg-accent-hover disabled:opacity-40 cursor-pointer"
+                className="px-3 py-1 text-xs font-semibold rounded-lg bg-accent text-white disabled:opacity-40 cursor-pointer"
               >
                 Detectar escalas
               </button>
               <button
                 type="button"
                 onClick={() => { setSelectedFrets([]); setDetectedScales([]); }}
-                className="px-3 py-1 text-xs font-semibold rounded-lg bg-surface text-ink border border-line hover:border-accent/50 cursor-pointer"
+                className="px-3 py-1 text-xs font-semibold rounded-lg bg-surface text-ink border border-line cursor-pointer"
               >
                 Limpiar
               </button>
@@ -1056,8 +1234,7 @@ export default function FretboardVisualizer({
             <div className="flex flex-wrap gap-2 text-xs font-medium text-emerald-700">
               {detectedScales.map((match, i) => (
                 <span key={`${match.scale.id}-${match.root}-${i}`}>
-                  {match.label}
-                  {i < detectedScales.length - 1 ? ' ·' : ''}
+                  {match.label}{i < detectedScales.length - 1 ? ' ·' : ''}
                 </span>
               ))}
             </div>
@@ -1081,9 +1258,7 @@ export default function FretboardVisualizer({
                   type="button"
                   onClick={() => playChordDegree(chord)}
                   className={`px-3 py-1.5 text-xs font-semibold rounded-lg border cursor-pointer transition-colors ${
-                    active
-                      ? 'bg-accent text-white border-accent'
-                      : 'bg-surface text-ink border-line hover:border-accent/50'
+                    active ? 'bg-accent text-white border-accent' : 'bg-surface text-ink border-line hover:border-accent/50'
                   }`}
                 >
                   {chord.degree}. {chord.name}

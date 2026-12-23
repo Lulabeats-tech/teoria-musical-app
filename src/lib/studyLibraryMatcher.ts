@@ -12,7 +12,12 @@ export interface LibraryMatchItem {
   sourceKind: 'section' | 'citation' | 'bibliography' | 'verified';
   score: number;
   hasVerifiedPage: boolean;
+  hasFullText?: boolean;
   preview?: string;
+  publisher?: string;
+  year?: string;
+  detail?: string;
+  tags?: string[];
 }
 
 export interface BookMappedChapter {
@@ -115,14 +120,25 @@ const AUTHOR_KEYWORDS_BY_SOURCE_ID: Record<string, string[]> = {
   hoenig_gramani_poly: ['hoenig', 'gramani', 'weidenmueller'],
 };
 
+const NORM_CACHE = new Map<string, string>();
+const MAX_NORM_CACHE = 6000;
+
 export function normalizeText(text: string): string {
-  return (text || '')
+  const key = text || '';
+  const hit = NORM_CACHE.get(key);
+  if (hit !== undefined) return hit;
+  const normalized = key
     .toLowerCase()
     .normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '')
     .replace(/[«»"*_—–·()[\]]/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();
+  if (NORM_CACHE.size >= MAX_NORM_CACHE) {
+    NORM_CACHE.clear();
+  }
+  NORM_CACHE.set(key, normalized);
+  return normalized;
 }
 
 export function splitAuthorAndBook(raw: string): { author: string; bookTitle: string } {
@@ -259,6 +275,15 @@ function scoreText(text: string, strong: string[], normal: string[]): number {
   return score;
 }
 
+interface MatchCacheEntry {
+  sourcesRef: SourcesRawPayload | null;
+  contentRef: Record<string, string> | null;
+  coreRef: CoreDataModule | null;
+  results: LibraryMatchItem[];
+}
+
+const TOPIC_MATCH_CACHE = new Map<string, MatchCacheEntry>();
+
 export function matchLibraryForTopic(
   topic: Topic,
   sourcesData: SourcesRawPayload | null,
@@ -267,6 +292,17 @@ export function matchLibraryForTopic(
   maxItems = 60
 ): LibraryMatchItem[] {
   if (!sourcesData && !coreData && !contentData) return [];
+
+  const cacheKey = `${topic.id}::${maxItems}`;
+  const cached = TOPIC_MATCH_CACHE.get(cacheKey);
+  if (
+    cached &&
+    cached.sourcesRef === sourcesData &&
+    cached.contentRef === contentData &&
+    cached.coreRef === coreData
+  ) {
+    return cached.results;
+  }
 
   const { strong, normal } = extractTopicKeywords(topic);
   const results: LibraryMatchItem[] = [];
@@ -330,7 +366,9 @@ export function matchLibraryForTopic(
           sourceKind: 'section',
           score: Math.round(score + (parsed.hasVerifiedPage ? 4 : 0)),
           hasVerifiedPage: parsed.hasVerifiedPage,
+          hasFullText: rawBody.trim().length > 40,
           preview: sec.resumen,
+          tags: sec.tags,
         });
         emitted += 1;
       }
@@ -352,7 +390,9 @@ export function matchLibraryForTopic(
           sourceKind: 'section',
           score: Math.round(score),
           hasVerifiedPage: false,
+          hasFullText: rawBody.trim().length > 40,
           preview: sec.resumen,
+          tags: sec.tags,
         });
       }
     }
@@ -403,7 +443,12 @@ export function matchLibraryForTopic(
       sourceKind: 'verified',
       score: Math.round(sc + (vs.locatorStatus === 'known' ? 5 : 0)),
       hasVerifiedPage: vs.locatorStatus === 'known',
+      hasFullText: false,
       preview: vs.detail,
+      detail: vs.detail,
+      publisher: vs.publisher,
+      year: vs.year ? String(vs.year) : undefined,
+      tags: topic.tags,
     });
   }
 
@@ -416,7 +461,14 @@ export function matchLibraryForTopic(
     return a.bookTitle.localeCompare(b.bookTitle, 'es');
   });
 
-  return results.slice(0, maxItems);
+  const sliced = results.slice(0, maxItems);
+  TOPIC_MATCH_CACHE.set(cacheKey, {
+    sourcesRef: sourcesData,
+    contentRef: contentData,
+    coreRef: coreData,
+    results: sliced,
+  });
+  return sliced;
 }
 
 export function buildBookAuthorIndex(

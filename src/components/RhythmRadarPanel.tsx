@@ -85,12 +85,28 @@ function polarToCartesian(cx: number, cy: number, r: number, phase: number) {
   };
 }
 
-export function RhythmRadarPanel() {
+export function RhythmRadarPanel({
+  initialBpm,
+  onBpmChange,
+}: {
+  initialBpm?: number;
+  onBpmChange?: (bpm: number) => void;
+} = {}) {
   const initial = GENRE_PATTERNS.find((p) => p.id === "4_over_3") ?? GENRE_PATTERNS[0];
 
   const [genreFilter, setGenreFilter] = useState<GenreId | "todos">("todos");
   const [presetId, setPresetId] = useState<string>(initial.id);
-  const [bpm, setBpm] = useState<number>(initial.bpm);
+  const [bpm, setBpm] = useState<number>(() =>
+    typeof initialBpm === "number" && Number.isFinite(initialBpm)
+      ? Math.max(40, Math.min(210, Math.round(initialBpm)))
+      : initial.bpm
+  );
+
+  useEffect(() => {
+    if (typeof initialBpm === "number" && Number.isFinite(initialBpm)) {
+      setBpm(Math.max(40, Math.min(210, Math.round(initialBpm))));
+    }
+  }, [initialBpm]);
   const [cycleBeats, setCycleBeats] = useState<number>(initial.cycleBeats);
   const [stepsA, setStepsA] = useState<number>(initial.stepsA);
   const [patternA, setPatternA] = useState<StepState[]>(initial.patternA);
@@ -373,6 +389,7 @@ export function RhythmRadarPanel() {
           const nextBarDur = (60 / nextBpm) * s.cycleBeats;
           schedulerRef.current?.updateConfig({ bpm: 60 / nextBarDur });
           setBpm(nextBpm);
+          onBpmChange?.(nextBpm);
           setSpeedStatusNote(
             hasEnoughTaps
               ? `¡Estable (${stats.meanAbsMs} ms)! +5 BPM → ${nextBpm}`
@@ -403,6 +420,7 @@ export function RhythmRadarPanel() {
   const applyPreset = (p: GenrePattern) => {
     setPresetId(p.id);
     setBpm(p.bpm);
+    onBpmChange?.(p.bpm);
     setCycleBeats(p.cycleBeats);
     setStepsA(p.stepsA);
     setPatternA([...p.patternA]);
@@ -874,7 +892,11 @@ export function RhythmRadarPanel() {
               min={40}
               max={210}
               value={bpm}
-              onChange={(e) => setBpm(Number(e.target.value))}
+              onChange={(e) => {
+                const next = Number(e.target.value);
+                setBpm(next);
+                onBpmChange?.(next);
+              }}
               className="w-full accent-blue-800 cursor-pointer"
             />
             <div className="flex flex-wrap items-center justify-between gap-2">

@@ -8,6 +8,8 @@ interface QuickSearchModalProps {
   onClose: () => void;
   onOpenSection: (id: string) => void;
   onOpenConcept: (conceptId: string) => void;
+  onOpenAuthor?: (author: string) => void;
+  onOpenBook?: (bookId: string, secId?: string) => void;
 }
 
 function norm(s: string): string {
@@ -33,9 +35,12 @@ export function QuickSearchModal({
   open,
   onClose,
   onOpenSection,
-  onOpenConcept
+  onOpenConcept,
+  onOpenAuthor,
+  onOpenBook
 }: QuickSearchModalProps) {
   const [query, setQuery] = useState("");
+  const [debouncedQuery, setDebouncedQuery] = useState("");
   const [activeChip, setActiveChip] = useState<FilterChip>("todos");
   const inputRef = useRef<HTMLInputElement>(null);
 
@@ -44,9 +49,19 @@ export function QuickSearchModal({
       setTimeout(() => inputRef.current?.focus(), 40);
     } else {
       setQuery("");
+      setDebouncedQuery("");
       setActiveChip("todos");
     }
   }, [open]);
+
+  useEffect(() => {
+    if (!query.trim()) {
+      setDebouncedQuery("");
+      return;
+    }
+    const tid = window.setTimeout(() => setDebouncedQuery(query), 150);
+    return () => window.clearTimeout(tid);
+  }, [query]);
 
   useEffect(() => {
     if (!open) return;
@@ -57,28 +72,52 @@ export function QuickSearchModal({
     return () => window.removeEventListener("keydown", onKey);
   }, [open, onClose]);
 
-  const allItems = useMemo(() => getAllSearchIndexItems(), []);
+  const indexedItems = useMemo(
+    () =>
+      getAllSearchIndexItems().map((item) => ({
+        item,
+        normTitle: norm(item.title),
+      })),
+    []
+  );
+  const allItemsCount = indexedItems.length;
 
   const filteredItems = useMemo(() => {
-    const q = norm(query.trim());
-    return allItems.filter((item) => {
+    const q = norm(debouncedQuery.trim());
+    const results: SearchIndexItem[] = [];
+    for (let i = 0; i < indexedItems.length; i++) {
+      const { item, normTitle } = indexedItems[i];
       if (activeChip !== "todos" && item.nodeType !== activeChip) {
-        return false;
+        continue;
       }
-      if (!q) return true;
-      return item.normalizedText.includes(q) || norm(item.title).includes(q);
-    }).slice(0, 30);
-  }, [allItems, query, activeChip]);
+      if (!q || item.normalizedText.includes(q) || normTitle.includes(q)) {
+        results.push(item);
+        if (results.length >= 30) break;
+      }
+    }
+    return results;
+  }, [indexedItems, debouncedQuery, activeChip]);
 
   if (!open) return null;
 
   const handleSelectItem = (item: SearchIndexItem) => {
-    if (item.sectionId || item.nodeType === "section") {
+    if (item.nodeType === "author" && onOpenAuthor) {
+      onOpenAuthor(item.title || item.id);
+    } else if (
+      (item.nodeType === "work" ||
+        item.nodeType === "volume" ||
+        item.nodeType === "series" ||
+        item.nodeType === "chapter") &&
+      item.bookId &&
+      onOpenBook
+    ) {
+      onOpenBook(item.bookId, item.sectionId);
+    } else if (item.sectionId || item.nodeType === "section") {
       onOpenSection(item.sectionId || item.id);
+    } else if (item.bookId && onOpenBook) {
+      onOpenBook(item.bookId);
     } else if (item.conceptId || item.nodeType === "concept" || item.nodeType === "glossaryTerm") {
       onOpenConcept(item.conceptId || item.id);
-    } else if (item.sectionId) {
-      onOpenSection(item.sectionId);
     } else {
       onOpenConcept(item.id);
     }
@@ -123,7 +162,7 @@ export function QuickSearchModal({
             type="text"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder={`Buscar en ${allItems.length} elementos del catálogo unificado…`}
+            placeholder={`Buscar en ${allItemsCount} elementos del catálogo unificado…`}
             className="flex-1 bg-transparent text-sm text-ink placeholder:text-muted focus:outline-none"
           />
           {query && (

@@ -11,6 +11,7 @@ import { ArrowLeftRight } from "lucide-react";
 import { STORAGE_KEYS, STORAGE_SYNC_EVENTS } from "../lib/storage";
 import { pcToCanonicalKey } from "../lib/noteNames";
 import { writeStudySession } from "../lib/sessionState";
+import { stopAllAudio } from "../lib/audio";
 
 export type InstrumentFocus = "piano" | "guitar" | "bass" | "melodic" | "theory";
 export type InstrumentProfile = InstrumentFocus | "percussion";
@@ -272,6 +273,7 @@ export function InstrumentProvider({ children }: { children: ReactNode }) {
 
   const setInstrumentProfile = useCallback(
     (next: InstrumentProfile) => {
+      stopAllAudio();
       if (next === "percussion") {
         setIsPercussionState(true);
         setFocusState("theory");

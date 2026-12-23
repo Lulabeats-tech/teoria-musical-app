@@ -179,15 +179,34 @@ function presetToGrid(preset: Record<string, string>, steps: number): Record<Row
   };
 }
 
-export function BodyPercussionRoutineLab() {
+export interface RhythmLabBpmProps {
+  initialBpm?: number;
+  onBpmChange?: (bpm: number) => void;
+}
+
+export function BodyPercussionRoutineLab({ initialBpm, onBpmChange }: RhythmLabBpmProps = {}) {
   const { data: rhythmArchive } = useRhythmArchive();
   if (!rhythmArchive) {
     return <ViewLoadingFallback label="Cargando rutina corporal y archivo rítmico..." compact />;
   }
-  return <BodyPercussionRoutineLabInner rhythmArchive={rhythmArchive} />;
+  return (
+    <BodyPercussionRoutineLabInner
+      rhythmArchive={rhythmArchive}
+      initialBpm={initialBpm}
+      onBpmChange={onBpmChange}
+    />
+  );
 }
 
-function BodyPercussionRoutineLabInner({ rhythmArchive }: { rhythmArchive: RhythmArchivePayload }) {
+function BodyPercussionRoutineLabInner({
+  rhythmArchive,
+  initialBpm,
+  onBpmChange,
+}: {
+  rhythmArchive: RhythmArchivePayload;
+  initialBpm?: number;
+  onBpmChange?: (bpm: number) => void;
+}) {
   const STAGES = rhythmArchive.rutinaRitmica.stages;
   const MATERIALS: RoutineMaterial[] = rhythmArchive.rutinaRitmica.materials;
   const BODY_PERCUSSION = rhythmArchive.rutinaRitmica.bodyPercussion;
@@ -202,7 +221,17 @@ function BodyPercussionRoutineLabInner({ rhythmArchive }: { rhythmArchive: Rhyth
   const [progress, setProgress] = useState<BodyProgressState>(() => loadProgress(MATERIAL_MAP));
   const [activeStageIdx, setActiveStageIdx] = useState<number>(0);
   const [steps, setSteps] = useState<8 | 16>(16);
-  const [bpm, setBpm] = useState<number>(84);
+  const [bpm, setBpm] = useState<number>(() =>
+    typeof initialBpm === "number" && Number.isFinite(initialBpm)
+      ? Math.max(40, Math.min(140, Math.round(initialBpm)))
+      : 84
+  );
+
+  useEffect(() => {
+    if (typeof initialBpm === "number" && Number.isFinite(initialBpm)) {
+      setBpm(Math.max(40, Math.min(140, Math.round(initialBpm))));
+    }
+  }, [initialBpm]);
   const [voiceCue, setVoiceCue] = useState<boolean>(false);
   const [isPlaying, setIsPlaying] = useState<boolean>(false);
   const [currentStep, setCurrentStep] = useState<number>(-1);
@@ -435,6 +464,7 @@ function BodyPercussionRoutineLabInner({ rhythmArchive }: { rhythmArchive: Rhyth
         } else {
           const nextBpm = Math.min(140, bpm + 5);
           setBpm(nextBpm);
+          onBpmChange?.(nextBpm);
           setUnlockNotice(`¡${pct}% de precisión! Velocidad subida a ${nextBpm} BPM.`);
         }
         setSessionHits(0);
@@ -814,7 +844,11 @@ function BodyPercussionRoutineLabInner({ rhythmArchive }: { rhythmArchive: Rhyth
                   min={48}
                   max={140}
                   value={bpm}
-                  onChange={(e) => setBpm(Number(e.target.value))}
+                  onChange={(e) => {
+                    const next = Number(e.target.value);
+                    setBpm(next);
+                    onBpmChange?.(next);
+                  }}
                   className="w-24 accent-indigo-500 cursor-pointer"
                 />
               </label>

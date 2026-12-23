@@ -159,6 +159,154 @@ export function playPianoNote(
   osc2.stop(now + duration + 0.04);
 }
 
+/**
+ * Plucked acoustic/jazz guitar timbre using filtered saw+triangle with rapid lowpass pluck decay.
+ */
+export function playGuitarNote(
+  midi: number,
+  duration = 0.95,
+  startOffset = 0,
+  gainPeak = 0.22,
+  scheduledTime?: number
+): void {
+  const ctx = getContext();
+  if (!ctx || !Number.isFinite(midi)) return;
+  const now = scheduledTime !== undefined ? scheduledTime : ctx.currentTime + Math.max(0, startOffset);
+  const freq = midiToFreq(Math.max(35, Math.min(96, midi)));
+  if (!Number.isFinite(freq) || freq <= 20) return;
+
+  const master = ctx.createGain();
+  master.gain.setValueAtTime(0.0001, now);
+  master.gain.linearRampToValueAtTime(gainPeak, now + 0.004);
+  master.gain.exponentialRampToValueAtTime(Math.max(0.0002, gainPeak * 0.52), now + 0.14);
+  master.gain.exponentialRampToValueAtTime(0.0001, now + Math.max(0.2, duration));
+
+  // Classic Karplus-like lowpass pluck sweep
+  const filter = ctx.createBiquadFilter();
+  filter.type = "lowpass";
+  filter.Q.setValueAtTime(1.15, now);
+  filter.frequency.setValueAtTime(Math.min(5400, freq * 9.5), now);
+  filter.frequency.exponentialRampToValueAtTime(Math.max(340, freq * 1.8), now + Math.min(0.65, duration * 0.8));
+
+  const osc1 = ctx.createOscillator();
+  osc1.type = "sawtooth";
+  osc1.frequency.setValueAtTime(freq, now);
+
+  const osc2 = ctx.createOscillator();
+  osc2.type = "triangle";
+  osc2.frequency.setValueAtTime(freq, now);
+  osc2.detune.setValueAtTime(3.2, now);
+  const g2 = ctx.createGain();
+  g2.gain.setValueAtTime(0.65, now);
+
+  osc1.connect(filter);
+  osc2.connect(g2);
+  g2.connect(filter);
+  filter.connect(master);
+  master.connect(ctx.destination);
+
+  disconnectNodesOnEnd(osc1, [osc2, g2, filter, master]);
+  osc1.start(now);
+  osc2.start(now);
+  osc1.stop(now + duration + 0.04);
+  osc2.stop(now + duration + 0.04);
+}
+
+/**
+ * Soft wind / bowed string timbre with gentle breath attack (no raw square waves).
+ */
+export function playWindNote(
+  midi: number,
+  duration = 0.75,
+  startOffset = 0,
+  gainPeak = 0.18,
+  scheduledTime?: number
+): void {
+  const ctx = getContext();
+  if (!ctx || !Number.isFinite(midi)) return;
+  const now = scheduledTime !== undefined ? scheduledTime : ctx.currentTime + Math.max(0, startOffset);
+  const freq = midiToFreq(Math.max(34, Math.min(100, midi)));
+  if (!Number.isFinite(freq) || freq <= 20) return;
+
+  const master = ctx.createGain();
+  master.gain.setValueAtTime(0.0001, now);
+  master.gain.linearRampToValueAtTime(gainPeak, now + 0.045);
+  master.gain.setValueAtTime(gainPeak * 0.92, now + Math.max(0.06, duration * 0.72));
+  master.gain.exponentialRampToValueAtTime(0.0001, now + Math.max(0.2, duration));
+
+  const filter = ctx.createBiquadFilter();
+  filter.type = "lowpass";
+  filter.frequency.setValueAtTime(Math.min(3400, freq * 4.5), now);
+  filter.Q.setValueAtTime(0.85, now);
+
+  const osc1 = ctx.createOscillator();
+  osc1.type = "triangle";
+  osc1.frequency.setValueAtTime(freq, now);
+
+  const osc2 = ctx.createOscillator();
+  osc2.type = "sine";
+  osc2.frequency.setValueAtTime(freq * 2, now);
+  const g2 = ctx.createGain();
+  g2.gain.setValueAtTime(0.24, now);
+
+  osc1.connect(filter);
+  osc2.connect(g2);
+  g2.connect(filter);
+  filter.connect(master);
+  master.connect(ctx.destination);
+
+  disconnectNodesOnEnd(osc1, [osc2, g2, filter, master]);
+  osc1.start(now);
+  osc2.start(now);
+  osc1.stop(now + duration + 0.04);
+  osc2.stop(now + duration + 0.04);
+}
+
+/**
+ * Clean vibraphone reference timbre for tonal exercises when Percussion profile is active.
+ */
+export function playVibraphoneNote(
+  midi: number,
+  duration = 1.05,
+  startOffset = 0,
+  gainPeak = 0.2,
+  scheduledTime?: number
+): void {
+  const ctx = getContext();
+  if (!ctx || !Number.isFinite(midi)) return;
+  const now = scheduledTime !== undefined ? scheduledTime : ctx.currentTime + Math.max(0, startOffset);
+  const freq = midiToFreq(Math.max(48, Math.min(96, midi)));
+  if (!Number.isFinite(freq) || freq <= 20) return;
+
+  const master = ctx.createGain();
+  master.gain.setValueAtTime(0.0001, now);
+  master.gain.linearRampToValueAtTime(gainPeak, now + 0.006);
+  master.gain.exponentialRampToValueAtTime(0.0001, now + Math.max(0.3, duration));
+
+  const osc1 = ctx.createOscillator();
+  osc1.type = "sine";
+  osc1.frequency.setValueAtTime(freq, now);
+
+  // Vibraphone characteristic 4th harmonic overtone bar
+  const osc2 = ctx.createOscillator();
+  osc2.type = "sine";
+  osc2.frequency.setValueAtTime(freq * 4, now);
+  const g2 = ctx.createGain();
+  g2.gain.setValueAtTime(0.18, now);
+  g2.gain.exponentialRampToValueAtTime(0.0001, now + Math.min(0.22, duration * 0.4));
+
+  osc1.connect(master);
+  osc2.connect(g2);
+  g2.connect(master);
+  master.connect(ctx.destination);
+
+  disconnectNodesOnEnd(osc1, [osc2, g2, master]);
+  osc1.start(now);
+  osc2.start(now);
+  osc1.stop(now + duration + 0.04);
+  osc2.stop(now + duration + 0.04);
+}
+
 export function playMetronomeClick(accent = false, gainLevel = 0.25, scheduledTime?: number): void {
   const ctx = getContext();
   if (!ctx) return;
@@ -1275,11 +1423,41 @@ export function computeEuclideanRhythm(hits: number, steps: number, rotation = 0
   return raw.map((_, i) => raw[(i - rot + n) % n]);
 }
 
+const activeAudioTimeouts = new Set<number>();
+const activeAudioIntervals = new Set<number>();
+
+export function registerAudioTimeout(fn: () => void, ms: number): number {
+  const id = window.setTimeout(() => {
+    activeAudioTimeouts.delete(id);
+    fn();
+  }, ms);
+  activeAudioTimeouts.add(id);
+  return id;
+}
+
+export function registerAudioInterval(fn: () => void, ms: number): number {
+  const id = window.setInterval(fn, ms);
+  activeAudioIntervals.add(id);
+  return id;
+}
+
+export function clearTrackedAudioTimer(id: number | null): void {
+  if (id === null) return;
+  if (activeAudioTimeouts.has(id)) {
+    window.clearTimeout(id);
+    activeAudioTimeouts.delete(id);
+  }
+  if (activeAudioIntervals.has(id)) {
+    window.clearInterval(id);
+    activeAudioIntervals.delete(id);
+  }
+}
+
 /**
  * Globally halts every active audio source in the application:
  * drone oscillators, all active AudioPrecisionScheduler instances,
- * Spanish speech synthesis, and broadcasts STOP_ALL_AUDIO_EVENT so
- * component-level lookahead loops can stop cleanly.
+ * all tracked timeouts/intervals, Spanish speech synthesis, and broadcasts
+ * STOP_ALL_AUDIO_EVENT so component-level lookahead loops can stop cleanly.
  */
 export function stopAllAudio(): void {
   stopDrone();
@@ -1291,6 +1469,16 @@ export function stopAllAudio(): void {
     }
   }
   activeSchedulers.clear();
+  if (typeof window !== "undefined") {
+    for (const id of Array.from(activeAudioTimeouts)) {
+      window.clearTimeout(id);
+    }
+    activeAudioTimeouts.clear();
+    for (const id of Array.from(activeAudioIntervals)) {
+      window.clearInterval(id);
+    }
+    activeAudioIntervals.clear();
+  }
   cancelSpeech();
   if (typeof window !== "undefined") {
     try {

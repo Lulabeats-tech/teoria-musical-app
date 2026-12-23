@@ -171,11 +171,27 @@ const FOLKLORE_PATTERNS: FolklorePattern[] = [
   }
 ];
 
-export function BombometroFolkloreLab() {
+export function BombometroFolkloreLab({
+  initialBpm,
+  onBpmChange,
+}: {
+  initialBpm?: number;
+  onBpmChange?: (bpm: number) => void;
+} = {}) {
   const { data: rhythmArchive } = useRhythmArchive();
   const senasList = rhythmArchive?.laboratorioRitmico.senas ?? [];
   const [patternId, setPatternId] = useState<string>("chacarera");
-  const [bpm, setBpm] = useState<number>(108);
+  const [bpm, setBpm] = useState<number>(() =>
+    typeof initialBpm === "number" && Number.isFinite(initialBpm)
+      ? Math.max(40, Math.min(160, Math.round(initialBpm)))
+      : 108
+  );
+
+  useEffect(() => {
+    if (typeof initialBpm === "number" && Number.isFinite(initialBpm)) {
+      setBpm(Math.max(40, Math.min(160, Math.round(initialBpm))));
+    }
+  }, [initialBpm]);
   const [playing, setPlaying] = useState(false);
   const [activeStep, setActiveStep] = useState(0);
   const [voiceCue, setVoiceCue] = useState(true);
@@ -272,6 +288,7 @@ export function BombometroFolkloreLab() {
   const selectPattern = (pat: FolklorePattern) => {
     setPatternId(pat.id);
     setBpm(pat.bpm);
+    onBpmChange?.(pat.bpm);
     stepRef.current = 0;
     if (voiceCue && playing) speakSpanish(pat.name);
   };
@@ -345,7 +362,11 @@ export function BombometroFolkloreLab() {
             min={50}
             max={160}
             value={bpm}
-            onChange={(e) => setBpm(Number(e.target.value))}
+            onChange={(e) => {
+              const next = Number(e.target.value);
+              setBpm(next);
+              onBpmChange?.(next);
+            }}
             className="flex-1 accent-accent"
           />
         </div>

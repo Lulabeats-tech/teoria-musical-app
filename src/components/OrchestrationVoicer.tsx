@@ -281,7 +281,7 @@ export function OrchestrationVoicer() {
     const track = voiceTracks[idx];
     if (track) {
       setTranspositionPreset(track.spec.transpositionPresetId);
-      setClef(track.spec.clef);
+      setClef(track.spec.clef === "bass" ? "bass" : "treble");
     }
   };
 
@@ -651,7 +651,13 @@ export function OrchestrationVoicer() {
               {inspectedTrack.spec.name}
             </div>
             <div className="text-[11px] text-muted">
-              Clave: {inspectedTrack.spec.clef === "bass" ? "Fa" : "Sol"} · Transposición:{" "}
+              Clave:{" "}
+              {inspectedTrack.spec.clef === "bass"
+                ? "Fa"
+                : inspectedTrack.spec.clef === "alto"
+                ? "Do en 3ª"
+                : "Sol"}{" "}
+              · Transposición:{" "}
               {inspectedTransposeSemitones === 0
                 ? "Do (0 st)"
                 : `+${inspectedTransposeSemitones} st`}
@@ -663,7 +669,7 @@ export function OrchestrationVoicer() {
             events={inspectedEvents}
             concertRootPc={0}
             transposeSemitones={inspectedTransposeSemitones}
-            clef={inspectedTrack.spec.clef}
+            clef={inspectedTrack.spec.clef === "bass" ? "bass" : "treble"}
             visualStyle="editorial"
             atrilMode={true}
             activeEventId={
