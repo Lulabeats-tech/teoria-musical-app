@@ -4,6 +4,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { Download, Mic, Square, Trash2 } from "lucide-react";
+import { STOP_ALL_AUDIO_EVENT } from "../lib/audio";
 
 interface RecordedTake {
   id: string;
@@ -48,8 +49,11 @@ export function AudioSelfRecorder({
   }, [takes]);
 
   useEffect(() => {
-    return () => {
-      if (timerRef.current !== null) window.clearInterval(timerRef.current);
+    const stopActiveRecording = () => {
+      if (timerRef.current !== null) {
+        window.clearInterval(timerRef.current);
+        timerRef.current = null;
+      }
       if (mediaRecorderRef.current && mediaRecorderRef.current.state !== "inactive") {
         try {
           mediaRecorderRef.current.stop();
@@ -58,6 +62,12 @@ export function AudioSelfRecorder({
         }
       }
       streamRef.current?.getTracks().forEach((t) => t.stop());
+      setRecording(false);
+    };
+    window.addEventListener(STOP_ALL_AUDIO_EVENT, stopActiveRecording);
+    return () => {
+      window.removeEventListener(STOP_ALL_AUDIO_EVENT, stopActiveRecording);
+      stopActiveRecording();
       takesRef.current.forEach((tk) => URL.revokeObjectURL(tk.url));
     };
   }, []);

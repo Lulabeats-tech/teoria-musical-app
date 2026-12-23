@@ -236,7 +236,7 @@ export function ConnectionsDrawer({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex justify-end bg-ink/35 backdrop-blur-[1px]"
+      className="fixed inset-0 z-[65] flex justify-end bg-ink/35 backdrop-blur-[1px]"
       role="dialog"
       aria-modal="true"
       aria-label={`Conexiones y libros de ${target.title}`}

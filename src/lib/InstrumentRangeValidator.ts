@@ -1,5 +1,5 @@
 import { NOTE_NAMES } from "./audio";
-import type { TranspositionPresetId } from "../context/InstrumentContext";
+import type { InstrumentProfile, TranspositionPresetId } from "../context/InstrumentContext";
 
 export type InstrumentFamily = "maderas" | "metales" | "cuerdas" | "armónicos";
 export type RangeZoneStatus = "optimo" | "extremo_grave" | "extremo_agudo" | "fuera_de_rango";
@@ -180,16 +180,77 @@ export const ORCHESTRAL_RANGES: InstrumentRangeSpec[] = [
 ];
 
 export function formatMidiName(midi: number): string {
-  const pc = ((midi % 12) + 12) % 12;
-  const oct = Math.floor(midi / 12) - 1;
+  if (!Number.isFinite(midi)) return "—";
+  const rounded = Math.round(midi);
+  const pc = ((rounded % 12) + 12) % 12;
+  const oct = Math.floor(rounded / 12) - 1;
   return `${NOTE_NAMES[pc]}${oct}`;
 }
 
 export function classifyMidiForInstrument(midi: number, spec: InstrumentRangeSpec): RangeZoneStatus {
-  if (midi < spec.absMin || midi > spec.absMax) return "fuera_de_rango";
+  if (!Number.isFinite(midi) || midi < spec.absMin || midi > spec.absMax) return "fuera_de_rango";
   if (midi < spec.comfortMin) return "extremo_grave";
   if (midi > spec.comfortMax) return "extremo_agudo";
   return "optimo";
+}
+
+export function getRangeSpecForProfile(profile?: InstrumentProfile): InstrumentRangeSpec {
+  if (profile === "guitar") {
+    return ORCHESTRAL_RANGES.find((r) => r.id === "guitar")!;
+  }
+  if (profile === "bass") {
+    return ORCHESTRAL_RANGES.find((r) => r.id === "bass")!;
+  }
+  if (profile === "melodic") {
+    return {
+      id: "melodic_generic",
+      name: "Vientos / Cuerdas Melódicas",
+      family: "maderas",
+      transpositionPresetId: "C",
+      clef: "treble",
+      absMin: 48,
+      comfortMin: 55,
+      comfortMax: 84,
+      absMax: 92,
+      tip: "Rango melódico seguro para lectura en clave de Sol o Fa.",
+    };
+  }
+  return ORCHESTRAL_RANGES.find((r) => r.id === "piano")!;
+}
+
+/**
+ * Filters out NaN/Infinity/undefined MIDI values and shifts any out-of-range
+ * pitches by octaves so they fit safely inside the target instrument range.
+ */
+export function sanitizeMidisForProfile(
+  rawMidis: unknown,
+  profile?: InstrumentProfile,
+  fallbackMidi = 60
+): number[] {
+  const safeFallback = Number.isFinite(fallbackMidi) ? Math.round(fallbackMidi) : 60;
+  if (!Array.isArray(rawMidis)) return [safeFallback];
+  const spec = getRangeSpecForProfile(profile);
+  const out: number[] = [];
+
+  for (const item of rawMidis) {
+    if (typeof item !== "number" || !Number.isFinite(item)) continue;
+    let m = Math.round(item);
+    let guard = 0;
+    while (m < spec.absMin && guard < 12) {
+      m += 12;
+      guard++;
+    }
+    guard = 0;
+    while (m > spec.absMax && guard < 12) {
+      m -= 12;
+      guard++;
+    }
+    if (m < spec.absMin) m = spec.absMin;
+    if (m > spec.absMax) m = spec.absMax;
+    out.push(m);
+  }
+
+  return out.length > 0 ? out : [Math.max(spec.absMin, Math.min(spec.absMax, safeFallback))];
 }
 
 export function validateMidisForInstrument(

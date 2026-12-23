@@ -1,11 +1,11 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Sparkles } from "lucide-react";
 import { NOTE_NAMES_ES_SHARP } from "../../data/noteNames";
 import rawRecorder from "../../data/recorderData.json";
 import type { RecorderAltGroup, RecorderFingering } from "../../data/htmlArchive";
 import { useHtmlArchiveData } from "../../lib/lazyDataLoader";
 import { ViewLoadingFallback } from "../ViewLoadingFallback";
-import { playPianoNote, playTimedSequence } from "../../lib/audio";
+import { playPianoNote, playTimedSequence, stopAllAudio } from "../../lib/audio";
 import type { PracticeConfig } from "../../lib/data";
 import { TRANSPOSITION_OPTIONS, type MelodicTransposition } from "../MelodicCellPlayer";
 
@@ -74,6 +74,13 @@ export function InstrumentsSessionViews({
   const [sessionLevel, setSessionLevel] = useState<1 | 2 | 3>(1);
   const [sessionMinutes, setSessionMinutes] = useState<number>(30);
   const [ord4Idx, setOrd4Idx] = useState<number>(0);
+
+  useEffect(() => {
+    stopAllAudio();
+    return () => {
+      stopAllAudio();
+    };
+  }, [lab]);
 
   const activeSessionPlan = useMemo(() => {
     if (!htmlArchive) return null;

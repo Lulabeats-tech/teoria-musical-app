@@ -29,6 +29,7 @@ import type { SkillNodeDef } from "../data/skillTreeData";
 import { SECTION_BY_ID } from "../lib/data";
 import { loadProgress, type StudyProgress } from "../lib/storage";
 import { SkillTreeMapPanel } from "./SkillTreeMapPanel";
+import { StudyPathsHub, type RequestedStudyTopic } from "./StudyPathsHub";
 
 export type StudyLevel = "inicial" | "intermedio" | "avanzado";
 export type MasterPlanMonth = 1 | 2 | 3 | 4 | 5 | 6;
@@ -40,6 +41,9 @@ interface GuidedRoadmapViewProps {
   onPracticeSkillNode?: (node: SkillNodeDef, keyPc: number) => void;
   onNavigateFromSkillMap?: (tab: SkillNodeDef["targetTab"]) => void;
   onOpenRoutines?: () => void;
+  onOpenLibrary?: () => void;
+  requestedStudyTopic?: RequestedStudyTopic | null;
+  onActiveStudyTopicChange?: (topicId: string) => void;
 }
 
 interface RoadmapStorageState {
@@ -193,6 +197,9 @@ export function GuidedRoadmapView({
   onPracticeSkillNode,
   onNavigateFromSkillMap,
   onOpenRoutines,
+  onOpenLibrary,
+  requestedStudyTopic,
+  onActiveStudyTopicChange,
 }: GuidedRoadmapViewProps) {
   const {
     instrumentProfile,
@@ -207,6 +214,7 @@ export function GuidedRoadmapView({
   const [secondsLeft, setSecondsLeft] = useState<number>(45 * 60);
   const [timerRunning, setTimerRunning] = useState(false);
   const [showFullDailyPlan, setShowFullDailyPlan] = useState(false);
+  const [showClassicOverview, setShowClassicOverview] = useState(false);
 
   const effectiveProgress = useMemo(
     () => progress ?? loadProgress(),
@@ -627,6 +635,45 @@ export function GuidedRoadmapView({
 
   return (
     <div className="w-full max-w-[1200px] mx-auto px-4 sm:px-6 md:px-8 py-6 md:py-10 space-y-8 overflow-x-hidden">
+      {/* 0. Vista principal limpia: Los 3 Caminos + Planificador Diario de Jerry Coker */}
+      <StudyPathsHub
+        activeKeyPc={activeKeyPc}
+        onChangeKeyPc={setActiveKeyPc}
+        onOpenRoutines={onOpenRoutines}
+        onOpenLibrary={onOpenLibrary}
+        onReadTheory={onReadTheory}
+        requestedTopic={requestedStudyTopic}
+        onActiveTopicChange={onActiveStudyTopicChange}
+      />
+
+      {/* Acceso discreto al Mapa Visual, recomendación diaria y plan clásico de 45 min */}
+      <div className="border-t border-line pt-6 space-y-6">
+        <button
+          type="button"
+          onClick={() => setShowClassicOverview((v) => !v)}
+          aria-expanded={showClassicOverview}
+          className="w-full bg-surface border border-line rounded-xl px-5 py-4 flex items-center justify-between gap-4 text-left hover:border-accent/50 transition-colors cursor-pointer"
+        >
+          <div className="min-w-0">
+            <h2 className="font-display text-base font-semibold text-ink">
+              Mapa de Rutas, sugerencia inteligente y plan clásico (45 min)
+            </h2>
+            <p className="text-xs text-muted mt-0.5">
+              Conserva tu recomendación automática del día, el árbol de habilidades y la bitácora clásica.
+            </p>
+          </div>
+          <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-accent shrink-0">
+            <span>{showClassicOverview ? "Ocultar" : "Mostrar"}</span>
+            {showClassicOverview ? (
+              <ChevronUp className="w-4 h-4" aria-hidden="true" />
+            ) : (
+              <ChevronDown className="w-4 h-4" aria-hidden="true" />
+            )}
+          </span>
+        </button>
+
+        {showClassicOverview && (
+          <div className="space-y-8">
       {/* 1. Hero de Acción Inmediata ("Arrancar de una") */}
       <section
         aria-label="Inicio rápido de estudio"
@@ -1029,6 +1076,9 @@ export function GuidedRoadmapView({
           </div>
         )}
       </section>
+          </div>
+        )}
+      </div>
     </div>
   );
 }

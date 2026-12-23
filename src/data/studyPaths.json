@@ -1,0 +1,1270 @@
+{
+  "paths": [
+    {
+      "id": "melody",
+      "title": "Melodía",
+      "shortTitle": "Melodía",
+      "subtitle": "Escalas, células, bebop y cromatismo",
+      "description": "Construye vocabulario melódico progresivo desde recorridos a 2 octavas e intervalos quebrados hasta Bergonzi, Barry Harris, Slonimsky, Lateef y Liebman.",
+      "badgeLabel": "Camino 1 · Melodía",
+      "levels": [
+        {
+          "id": "mel-l1",
+          "order": 1,
+          "title": "Nivel 1 · Fundamentos del recorrido melódico",
+          "description": "Control de registro, articulación pareja y flexibilidad interválica en las 12 tonalidades.",
+          "topics": [
+            {
+              "id": "mel-scales-2oct",
+              "pathId": "melody",
+              "levelId": "mel-l1",
+              "order": 1,
+              "title": "Recorridos de escala a 2 octavas",
+              "subtitle": "Homogeneidad tímbrica, digitación y dirección melódica",
+              "summary": "Domina la escala mayor, menor melódica y modos principales subiendo y bajando 2 octavas completas con pulso firme, afinación mental previa y acento regular.",
+              "objectives": [
+                "Ejecutar la escala a 2 octavas ascendente y descendente sin cortar el pulso.",
+                "Anticipar mentalmente la sensible y la tónica antes de cada cambio de registro.",
+                "Transportar por ciclo de cuartas manteniendo idéntica articulación."
+              ],
+              "durationMin": 15,
+              "tags": ["escalas", "2 octavas", "digitación", "técnica"],
+              "sourceRefs": [
+                {
+                  "sourceId": "coker_patterns_for_jazz",
+                  "locator": "pp. 4–18",
+                  "note": "Recorridos diatónicos iniciales en las 12 tonalidades."
+                },
+                {
+                  "sourceId": "coker_how_to_practice_jazz",
+                  "locator": "pp. 18–23",
+                  "note": "Práctica de escalas como activación técnica diaria."
+                }
+              ],
+              "lab": {
+                "trainer": "scale_runner",
+                "bpmDefault": 84,
+                "bpmRange": [50, 180],
+                "beatsPerBar": 4,
+                "scaleLabel": "Escala Mayor (2 octavas)",
+                "scaleIntervals": [0, 2, 4, 5, 7, 9, 11, 12, 14, 16, 17, 19, 21, 23, 24],
+                "instructions": "Toca y canta las notas en negras o corcheas mientras escuchas el recorrido de 2 octavas en la tonalidad elegida.",
+                "cabinLink": {
+                  "label": "Abrir herramienta completa en Cabina",
+                  "pillar": "practicar",
+                  "subTab": "voicings",
+                  "toolId": "piano88",
+                  "explorerMode": "escala",
+                  "presetId": "ionian"
+                }
+              }
+            },
+            {
+              "id": "mel-broken-intervals",
+              "pathId": "melody",
+              "levelId": "mel-l1",
+              "order": 2,
+              "title": "Intervalos quebrados (2as a 10as)",
+              "subtitle": "Saltos diatónicos ascendentes, descendentes e invertidos",
+              "summary": "Entrena el oído y la digitación saltando por 3as, 4as, 5as, 6as, 7as, 8as y 10as dentro de la escala para romper el movimiento exclusivamente por grados conjuntos.",
+              "objectives": [
+                "Sostener saltos limpios de 3as, 4as y 5as dentro de la tonalidad.",
+                "Alternar la dirección (subir en un salto, bajar en el siguiente).",
+                "Incorporar 6as, 7as y 10as para expandir el registro expresivo."
+              ],
+              "durationMin": 15,
+              "tags": ["intervalos", "saltos", "diatónico", "2as-10as"],
+              "sourceRefs": [
+                {
+                  "sourceId": "coker_patterns_for_jazz",
+                  "locator": "pp. 19–52",
+                  "note": "Secuencias interválicas diatónicas y patrones quebrados."
+                },
+                {
+                  "sourceId": "coker_teaching_of_jazz",
+                  "locator": "pp. 35–46",
+                  "note": "Progresión interválica para improvisadores en formación."
+                }
+              ],
+              "lab": {
+                "trainer": "pattern_drill",
+                "bpmDefault": 76,
+                "bpmRange": [46, 160],
+                "beatsPerBar": 4,
+                "patternLabel": "Intervalos quebrados (3as / 4as / 5as / 6as / 7as / 10as)",
+                "patternSteps": [1, 3, 2, 4, 3, 5, 4, 6, 5, 7, 6, 8],
+                "scaleIntervals": [0, 2, 4, 5, 7, 9, 11, 12, 14, 16, 17, 19, 21, 23, 24],
+                "instructions": "Elige la apertura del intervalo y repite cada secuencia en pulso constante hasta que el salto suene relajado.",
+                "cabinLink": {
+                  "label": "Abrir herramienta completa en Cabina",
+                  "pillar": "practicar",
+                  "subTab": "voicings",
+                  "toolId": "diapason",
+                  "explorerMode": "escala",
+                  "presetId": "ionian"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "mel-l2",
+          "order": 2,
+          "title": "Nivel 2 · Lenguaje jazz y células",
+          "description": "Patrones digitales de Coker, permutaciones y pentatónicas de Bergonzi, y escala bebop con reglas de semitono.",
+          "topics": [
+            {
+              "id": "mel-coker-digital",
+              "pathId": "melody",
+              "levelId": "mel-l2",
+              "order": 1,
+              "title": "Patrones digitales de Jerry Coker",
+              "subtitle": "Células 1-2-3-5, 1-3-5-7 y secuencias #1–326",
+              "summary": "Aplica las fórmulas clásicas de Patterns for Jazz sobre acordes mayores, menores, dominantes y cadencias II–V–I con transporte fluido.",
+              "objectives": [
+                "Memorizar la fórmula numérica 1-2-3-5 y su inversión 5-3-2-1.",
+                "Transportar la célula por ciclo de cuartas sin pausa.",
+                "Conectar el final de una célula con la guía armónica siguiente."
+              ],
+              "durationMin": 20,
+              "tags": ["Coker", "patrones digitales", "1-2-3-5", "II-V-I"],
+              "sourceRefs": [
+                {
+                  "sourceId": "coker_patterns_for_jazz",
+                  "locator": "Patrones #1–326, pp. 4–172",
+                  "note": "Corpus completo de patrones digitales sobre acordes y secuencias."
+                }
+              ],
+              "lab": {
+                "trainer": "pattern_drill",
+                "bpmDefault": 96,
+                "bpmRange": [54, 190],
+                "beatsPerBar": 4,
+                "patternLabel": "Fórmula digital 1–2–3–5",
+                "patternSteps": [1, 2, 3, 5, 2, 3, 4, 6, 3, 4, 5, 7, 4, 5, 6, 8],
+                "scaleIntervals": [0, 2, 4, 5, 7, 9, 11, 12, 14, 16, 17, 19, 21, 23, 24],
+                "instructions": "Escucha el pulso y dispara el patrón digital 1-2-3-5 subiendo grado a grado o en ciclo de cuartas.",
+                "cabinLink": {
+                  "label": "Abrir herramienta completa en Cabina",
+                  "pillar": "practicar",
+                  "subTab": "impro",
+                  "toolId": "celulas"
+                }
+              }
+            },
+            {
+              "id": "mel-bergonzi-cells",
+              "pathId": "melody",
+              "levelId": "mel-l2",
+              "order": 2,
+              "title": "Células y agrupaciones de Bergonzi",
+              "subtitle": "Permutaciones de 4 notas (1-2-3-5 y sus 24 variantes)",
+              "summary": "Usa el enfoque de agrupación melódica de Jerry Bergonzi para transformar una misma tétrada o célula digital en decenas de líneas coherentes.",
+              "objectives": [
+                "Reconocer y tocar al menos 4 permutaciones de la célula 1-2-3-5.",
+                "Encadenar cambios de acorde manteniendo la misma forma digital.",
+                "Controlar acentos en contratiempo para dar intención swing."
+              ],
+              "durationMin": 20,
+              "tags": ["Bergonzi", "células", "permutaciones", "improvisación"],
+              "sourceRefs": [
+                {
+                  "sourceId": "bergonzi_inside_series",
+                  "locator": "Inside Improvisation Vol. 1 (Melodic Structures)",
+                  "note": "Agrupaciones numéricas y conducción de líneas por células."
+                }
+              ],
+              "lab": {
+                "trainer": "bergonzi_groupings",
+                "bpmDefault": 100,
+                "bpmRange": [56, 200],
+                "beatsPerBar": 4,
+                "cellOptions": ["1-2-3-5", "1-3-2-5", "2-3-5-1", "3-5-2-1", "5-3-2-1", "1-3-5-2"],
+                "instructions": "Selecciona una permutación de Bergonzi, reprodúcela con el audio guía y enlázala sobre acordes mayores y menores.",
+                "cabinLink": {
+                  "label": "Abrir herramienta completa en Cabina",
+                  "pillar": "practicar",
+                  "subTab": "impro",
+                  "toolId": "celulas"
+                }
+              }
+            },
+            {
+              "id": "mel-bergonzi-pentatonics",
+              "pathId": "melody",
+              "levelId": "mel-l2",
+              "order": 3,
+              "title": "Pentatónicas superpuestas de Bergonzi",
+              "subtitle": "Colores desde 1ª, 2ª, 5ª, ♭3ª y ♭7ª sobre acordes de jazz",
+              "summary": "Amplía el vocabulario modal y post-bop superponiendo distintas pentatónicas mayores y menores sobre un mismo centro armónico para revelar tensiones (9ª, 11ª♯, 13ª).",
+              "objectives": [
+                "Escuchar el contraste entre la pentatónica desde la raíz y desde la 5ª o 2ª.",
+                "Resaltar notas guía (3ª y 7ª) junto con las tensiones superiores.",
+                "Aplicar la superposición sin perder la referencia de la fundamental."
+              ],
+              "durationMin": 20,
+              "tags": ["Bergonzi", "pentatónicas", "superposición", "tensiones"],
+              "sourceRefs": [
+                {
+                  "sourceId": "bergonzi_inside_series",
+                  "locator": "Inside Improvisation Vol. 2 (Pentatonics)",
+                  "note": "Diccionario de pentatónicas aplicadas a acordes Maj7, m7 y 7."
+                }
+              ],
+              "lab": {
+                "trainer": "bergonzi_pentatonic",
+                "bpmDefault": 92,
+                "bpmRange": [52, 180],
+                "beatsPerBar": 4,
+                "instructions": "Alterna la fundamental de la pentatónica superpuesta sobre el acorde pedal y escucha cómo cambian las tensiones resultantes.",
+                "cabinLink": {
+                  "label": "Abrir herramienta completa en Cabina",
+                  "pillar": "practicar",
+                  "subTab": "impro",
+                  "toolId": "celulas"
+                }
+              }
+            },
+            {
+              "id": "mel-bop-barry-harris",
+              "pathId": "melody",
+              "levelId": "mel-l2",
+              "order": 4,
+              "title": "Escala bebop y reglas de Barry Harris",
+              "subtitle": "Notas de paso cromáticas y encaje de tiempos fuertes",
+              "summary": "Estudia la escala bebop dominante y mayor (8 sonidos) junto con las reglas de semitonos descendentes de Barry Harris para que las notas del acorde caigan en tiempo fuerte.",
+              "objectives": [
+                "Identificar el semitono cromático que alinea 1-3-5-7 con los tiempos fuertes.",
+                "Aplicar 1, 2 o 3 notas cromáticas descendentes desde tiempos fuertes.",
+                "Improvisar frases fluidas en corcheas swing conectando acordes."
+              ],
+              "durationMin": 20,
+              "tags": ["bebop", "Barry Harris", "semitonos", "swing"],
+              "sourceRefs": [
+                {
+                  "sourceId": "bergonzi_inside_series",
+                  "locator": "Inside Improvisation Vols. 3 y 6",
+                  "note": "Líneas bebop, encaje métrico y resolución cromática."
+                },
+                {
+                  "sourceId": "barry_harris_method",
+                  "locator": "Clínica BA 2017 y reglas del semitono",
+                  "note": "Reglas de semitonos descendentes y escala de 6ª disminuida."
+                }
+              ],
+              "lab": {
+                "trainer": "bergonzi_bop_scale",
+                "bpmDefault": 112,
+                "bpmRange": [60, 220],
+                "beatsPerBar": 4,
+                "instructions": "Alterna entre Bebop Dominante, Bebop Mayor y 6ª Disminuida observando qué grados caen en tiempo fuerte.",
+                "cabinLink": {
+                  "label": "Abrir herramienta completa en Cabina",
+                  "pillar": "practicar",
+                  "subTab": "impro",
+                  "toolId": "generador"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "mel-l3",
+          "order": 3,
+          "title": "Nivel 3 · Cromatismo avanzado y simetría",
+          "description": "Interpolaciones geométricas de Slonimsky, escalas sintéticas de Lateef y superposición cromática de Liebman.",
+          "topics": [
+            {
+              "id": "mel-slonimsky",
+              "pathId": "melody",
+              "levelId": "mel-l3",
+              "order": 1,
+              "title": "Interpolaciones de Slonimsky",
+              "subtitle": "Divisiones simétricas de la octava e infra/ultrapolaciones",
+              "summary": "Explora la geometría del Thesaurus dividiendo la octava en partes iguales (tritono, ditono, sesquitono) y añadiendo notas de paso interpoladas.",
+              "objectives": [
+                "Construir la progresión simétrica por tritono (2 partes) y ditono (3 partes).",
+                "Añadir 1 o 2 notas interpoladas entre cada nodo principal.",
+                "Escuchar el color simétrico fuera de la tonalidad funcional."
+              ],
+              "durationMin": 20,
+              "tags": ["Slonimsky", "simetría", "interpolación", "tritono"],
+              "sourceRefs": [
+                {
+                  "sourceId": "slonimsky_thesaurus",
+                  "locator": "pp. ii, 1–136 y pp. 137–242",
+                  "note": "Divisiones iguales de la octava, interpolaciones e infra/ultrapolaciones."
+                }
+              ],
+              "lab": {
+                "trainer": "pattern_drill",
+                "bpmDefault": 88,
+                "bpmRange": [48, 176],
+                "beatsPerBar": 4,
+                "patternLabel": "División simétrica por tritono + interpolación",
+                "patternSteps": [1, 2, 3, 4, 5, 6, 7, 8],
+                "scaleIntervals": [0, 1, 6, 7, 12, 13, 18, 19, 24],
+                "instructions": "Toca la simetría por tritono con nota interpolada y compárala con la división por terceras mayores (ditono).",
+                "cabinLink": {
+                  "label": "Abrir herramienta completa en Cabina",
+                  "pillar": "practicar",
+                  "subTab": "voicings",
+                  "toolId": "piano88",
+                  "explorerMode": "escala",
+                  "presetId": "wholetone"
+                }
+              }
+            },
+            {
+              "id": "mel-lateef",
+              "pathId": "melody",
+              "levelId": "mel-l3",
+              "order": 2,
+              "title": "Escalas sintéticas de Yusef Lateef",
+              "subtitle": "Paletas no diatónicas, intervalos simétricos y color modal",
+              "summary": "Amplía tu paleta melódica con escalas exóticas, sintéticas e interválicas del Repository de Lateef para improvisación modal y composición contemporánea.",
+              "objectives": [
+                "Reconocer sonoridades de segunda aumentada y combinaciones asimétricas.",
+                "Improvisar motivos cortos y cantables sobre un pedal tónico.",
+                "Transportar la escala sintética respetando su estructura interválica exacta."
+              ],
+              "durationMin": 20,
+              "tags": ["Lateef", "escalas sintéticas", "modal", "color"],
+              "sourceRefs": [
+                {
+                  "sourceId": "lateef_repository",
+                  "locator": "pp. 1–236",
+                  "note": "Colección de escalas sintéticas, simétricas y patrones melódicos."
+                }
+              ],
+              "lab": {
+                "trainer": "scale_runner",
+                "bpmDefault": 78,
+                "bpmRange": [46, 150],
+                "beatsPerBar": 4,
+                "scaleLabel": "Escala Sintética Doble Armónica (estilo Lateef)",
+                "scaleIntervals": [0, 1, 4, 5, 7, 8, 11, 12, 13, 16, 17, 19, 20, 23, 24],
+                "instructions": "Escucha el color de las segundas aumentadas sobre el pulso lento y construye motivos de 3 a 5 notas.",
+                "cabinLink": {
+                  "label": "Abrir herramienta completa en Cabina",
+                  "pillar": "practicar",
+                  "subTab": "voicings",
+                  "toolId": "universal",
+                  "explorerMode": "escala",
+                  "presetId": "phrygdom"
+                }
+              }
+            },
+            {
+              "id": "mel-liebman-chromatic",
+              "pathId": "melody",
+              "levelId": "mel-l3",
+              "order": 3,
+              "title": "Superposición cromática de Liebman",
+              "subtitle": "12 técnicas de aproximación y desplazamiento fuera/dentro",
+              "summary": "Aplica el pensamiento cromático de David Liebman combinando movimiento paralelo, superposición de tríadas, desplazamiento de medio tono y resolución clara sobre la armonía real.",
+              "objectives": [
+                "Alternar tensión cromática (outside) con resolución diatónica (inside).",
+                "Superponer centros tonales alejados sobre cambios rápidos.",
+                "Mantener el fraseo rítmico firme para que la disonancia suene intencional."
+              ],
+              "durationMin": 25,
+              "tags": ["Liebman", "cromatismo", "outside", "superposición"],
+              "sourceRefs": [
+                {
+                  "sourceId": "liebman_chromatic",
+                  "locator": "pp. vi–viii (12 técnicas) y pp. 1–114 (solos)",
+                  "note": "Aplicación sistemática de cromatismo y superposición sobre standards."
+                }
+              ],
+              "lab": {
+                "trainer": "coltrane_changes",
+                "bpmDefault": 108,
+                "bpmRange": [60, 210],
+                "beatsPerBar": 4,
+                "instructions": "Sigue los centros de terceras mayores / superposición y dispara el clic para practicar resoluciones dentro-fuera.",
+                "cabinLink": {
+                  "label": "Abrir herramienta completa en Cabina",
+                  "pillar": "practicar",
+                  "subTab": "impro",
+                  "toolId": "progresiones"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "harmony",
+      "title": "Armonía",
+      "shortTitle": "Armonía",
+      "subtitle": "Voicings, conducción, rearmonización y raíces del sur",
+      "description": "Desde disposiciones cerradas e inversiones hasta Drop 2/3/2&4, cuartales, rootless A/B, estructuras superiores, tonos guía II–V–I, bajos cromáticos UNLP y tradiciones sudamericanas.",
+      "badgeLabel": "Camino 2 · Armonía",
+      "levels": [
+        {
+          "id": "har-l1",
+          "order": 1,
+          "title": "Nivel 1 · Disposiciones e inversiones",
+          "description": "Control físico y auditivo de tríadas y tétradas en posición cerrada, abierta y sistema Drop.",
+          "topics": [
+            {
+              "id": "har-close-open-inv",
+              "pathId": "harmony",
+              "levelId": "har-l1",
+              "order": 1,
+              "title": "Disposición cerrada, abierta e inversiones",
+              "subtitle": "Fundamental, 1ª, 2ª y 3ª inversión con voz superior estable",
+              "summary": "Construye cada acorde en posición cerrada y abierta recorriendo todas sus inversiones para escuchar el color del bajo y la melodía superior.",
+              "objectives": [
+                "Identificar por oído la nota más grave y la nota más aguda en cada inversión.",
+                "Enlazar inversiones manteniendo notas comunes.",
+                "Alternar posición cerrada y abierta sobre la misma progresión."
+              ],
+              "durationMin": 15,
+              "tags": ["disposición cerrada", "abierta", "inversiones", "tétradas"],
+              "sourceRefs": [
+                {
+                  "sourceId": "unlp_croma_bajos",
+                  "locator": "Apunte de disposiciones e inversiones",
+                  "note": "Clasificación acústica y conducción básica de 4 voces."
+                },
+                {
+                  "sourceId": "coker_patterns_for_jazz",
+                  "locator": "pp. 26–64",
+                  "note": "Arpegios e inversiones en las 12 tonalidades."
+                }
+              ],
+              "lab": {
+                "trainer": "voicing_drill",
+                "bpmDefault": 72,
+                "bpmRange": [40, 140],
+                "beatsPerBar": 4,
+                "voicingStyle": "Cerrada / Abierta / Inversiones",
+                "chords": [
+                  { "symbol": "Maj7 (Fund.)", "label": "Cerrada 1-3-5-7", "rootOffset": 0, "intervals": [0, 4, 7, 11] },
+                  { "symbol": "Maj7 (1ª inv.)", "label": "3-5-7-1", "rootOffset": 0, "intervals": [4, 7, 11, 12] },
+                  { "symbol": "Maj7 (2ª inv.)", "label": "5-7-1-3", "rootOffset": 0, "intervals": [7, 11, 12, 16] },
+                  { "symbol": "Maj7 (Abierta)", "label": "1-5-3-7", "rootOffset": 0, "intervals": [0, 7, 16, 23] }
+                ],
+                "instructions": "Dispara cada disposición para escuchar la diferencia tímbrica entre posición cerrada, inversiones y apertura.",
+                "cabinLink": {
+                  "label": "Abrir herramienta completa en Cabina",
+                  "pillar": "practicar",
+                  "subTab": "voicings",
+                  "toolId": "piano88",
+                  "explorerMode": "acorde",
+                  "presetId": "maj7"
+                }
+              }
+            },
+            {
+              "id": "har-drops",
+              "pathId": "harmony",
+              "levelId": "har-l1",
+              "order": 2,
+              "title": "Voicings Drop 2, Drop 3 y Drop 2&4",
+              "subtitle": "Separación de voces para guitarra, piano y arreglos de sección",
+              "summary": "Aplica el descenso de octava sobre la 2ª voz (Drop 2), la 3ª voz (Drop 3) o simultáneamente 2ª y 4ª (Drop 2&4) para lograr sonoridades abiertas y enlazables.",
+              "objectives": [
+                "Derivar Drop 2, Drop 3 y Drop 2&4 a partir de una posición cerrada.",
+                "Memorizar los 4 sets de cuerdas o disposiciones de mano para cada Drop.",
+                "Mover un acorde por inversiones Drop enlazando notas vecinas."
+              ],
+              "durationMin": 20,
+              "tags": ["Drop 2", "Drop 3", "Drop 2&4", "arreglos"],
+              "sourceRefs": [
+                {
+                  "sourceId": "unlp_croma_bajos",
+                  "locator": "Módulo Drop y disposiciones instrumentales",
+                  "note": "Uso de Drop 2, Drop 3 y Drop 2&4 en armonía de jazz y arreglo."
+                }
+              ],
+              "lab": {
+                "trainer": "voicing_drill",
+                "bpmDefault": 76,
+                "bpmRange": [44, 144],
+                "beatsPerBar": 4,
+                "voicingStyle": "Sistema Drop (2, 3, 2&4)",
+                "chords": [
+                  { "symbol": "Drop 2 (Maj7)", "label": "5-1-3-7", "rootOffset": 0, "intervals": [-5, 0, 4, 11] },
+                  { "symbol": "Drop 3 (Maj7)", "label": "3-1-5-7", "rootOffset": 0, "intervals": [-8, 0, 7, 11] },
+                  { "symbol": "Drop 2&4 (Maj7)", "label": "1-5-3-7", "rootOffset": 0, "intervals": [-12, -5, 4, 11] },
+                  { "symbol": "Drop 2 (m7)", "label": "5-1-♭3-♭7", "rootOffset": 2, "intervals": [-5, 0, 3, 10] }
+                ],
+                "instructions": "Escucha el ensanchamiento espacial de cada Drop y reprodúcelo en tu instrumento respetando la voz líder superior.",
+                "cabinLink": {
+                  "label": "Abrir herramienta completa en Cabina",
+                  "pillar": "practicar",
+                  "subTab": "voicings",
+                  "toolId": "diapason",
+                  "explorerMode": "acorde",
+                  "presetId": "maj7"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "har-l2",
+          "order": 2,
+          "title": "Nivel 2 · Jazz moderno y conducción de voces",
+          "description": "Cuartales, rootless A/B, 2 manos, estructuras superiores, tonos guía II–V–I y bajos cromáticos.",
+          "topics": [
+            {
+              "id": "har-quartal-rootless",
+              "pathId": "harmony",
+              "levelId": "har-l2",
+              "order": 1,
+              "title": "Cuartales y Rootless (Tipos A y B)",
+              "subtitle": "Voicings sin fundamental para acompañamiento moderno",
+              "summary": "Domina las disposiciones por cuartas (estilo So What) y los voicings rootless Tipo A (desde 3ª) y Tipo B (desde 7ª) para acompañar II–V–I con mínima movilidad.",
+              "objectives": [
+                "Alternar Tipo A → Tipo B → Tipo A sobre la cadencia II–V–I.",
+                "Construir acordes cuartales de 3 y 4 notas sobre modos dórico y mixolidio.",
+                "Escuchar cómo la 3ª y 7ª se mueven por semitono o se mantienen comunes."
+              ],
+              "durationMin": 20,
+              "tags": ["cuartales", "rootless", "Tipo A", "Tipo B"],
+              "sourceRefs": [
+                {
+                  "sourceId": "unlp_croma_bajos",
+                  "locator": "Voicings sin fundamental y superposiciones cuartales",
+                  "note": "Enlace económico Tipo A y B sobre progresión II–V–I."
+                }
+              ],
+              "lab": {
+                "trainer": "voicing_drill",
+                "bpmDefault": 84,
+                "bpmRange": [46, 160],
+                "beatsPerBar": 4,
+                "voicingStyle": "Cuartales y Rootless A/B",
+                "chords": [
+                  { "symbol": "IIm9 (A)", "label": "♭3-5-♭7-9", "rootOffset": 2, "intervals": [3, 7, 10, 14] },
+                  { "symbol": "V13 (B)", "label": "♭7-9-3-13", "rootOffset": 7, "intervals": [-2, 2, 4, 9] },
+                  { "symbol": "IMaj9 (A)", "label": "3-5-7-9", "rootOffset": 0, "intervals": [4, 7, 11, 14] },
+                  { "symbol": "Cuartal (So What)", "label": "1-4-♭7-♭3-5", "rootOffset": 2, "intervals": [-12, -7, -2, 3, 7] }
+                ],
+                "instructions": "Toca el II–V–I enlazando Tipo A con Tipo B y compara su color con el acorde cuartal modal.",
+                "cabinLink": {
+                  "label": "Abrir herramienta completa en Cabina",
+                  "pillar": "practicar",
+                  "subTab": "voicings",
+                  "toolId": "universal",
+                  "explorerMode": "acorde",
+                  "presetId": "maj9"
+                }
+              }
+            },
+            {
+              "id": "har-two-hand-upper",
+              "pathId": "harmony",
+              "levelId": "har-l2",
+              "order": 2,
+              "title": "A 2 manos y estructuras superiores",
+              "subtitle": "Shells en izquierda + tríadas mayores/menores de tensión en derecha",
+              "summary": "Combina fundamental/3ª/7ª en el registro grave con tríadas de tensión (♭VI, II, VI, ♭II) en el agudo para lograr dominantes alteradas y colores orquestales.",
+              "objectives": [
+                "Identificar las tríadas superiores más usadas sobre dominantes (II/V7, ♭VI/V7, ♭II/V7).",
+                "Separar claramente el registro grave (shell) del agudo (color).",
+                "Resolver cada estructura superior hacia el Maj9 o m9 de destino."
+              ],
+              "durationMin": 20,
+              "tags": ["2 manos", "estructuras superiores", "upper structures", "alterado"],
+              "sourceRefs": [
+                {
+                  "sourceId": "unlp_croma_bajos",
+                  "locator": "Estructuras superiores y conducción a dos manos",
+                  "note": "Superposición de tríadas sobre tritono dominante."
+                }
+              ],
+              "lab": {
+                "trainer": "voicing_drill",
+                "bpmDefault": 74,
+                "bpmRange": [42, 140],
+                "beatsPerBar": 4,
+                "voicingStyle": "Shell + Estructura Superior",
+                "chords": [
+                  { "symbol": "V7 (US II)", "label": "3-♭7 + tríada II (#11, 13, 9)", "rootOffset": 7, "intervals": [-8, -2, 2, 6, 9] },
+                  { "symbol": "V7alt (US ♭VI)", "label": "3-♭7 + tríada ♭VI (♭13, 1, ♭9)", "rootOffset": 7, "intervals": [-8, -2, 8, 12, 15] },
+                  { "symbol": "V7alt (US ♭II)", "label": "3-♭7 + tríada ♭II (♭9, 4, ♭13)", "rootOffset": 7, "intervals": [-8, -2, 1, 5, 8] },
+                  { "symbol": "I Maj9 (2 manos)", "label": "1-7 + 3-5-9", "rootOffset": 0, "intervals": [-12, -1, 4, 7, 14] }
+                ],
+                "instructions": "Escucha el contraste de cada tríada superior sobre el mismo tritono (3ª y ♭7ª) y su resolución al acorde I.",
+                "cabinLink": {
+                  "label": "Abrir herramienta completa en Cabina",
+                  "pillar": "componer",
+                  "subTab": "rearm",
+                  "toolId": "upper"
+                }
+              }
+            },
+            {
+              "id": "har-guide-tones-subs",
+              "pathId": "harmony",
+              "levelId": "har-l2",
+              "order": 3,
+              "title": "Tonos guía II–V–I y sustituciones",
+              "subtitle": "Enlaces 3ª→7ª, sustituto tritonal y ciclos Coltrane",
+              "summary": "Asegura la espina dorsal de cualquier standard enlazando solo las 3ªs y 7ªs, e introduce la sustitución tritonal (♭II7) y los cambios por terceras mayores.",
+              "objectives": [
+                "Cantar y tocar la línea de tonos guía (3ª–7ª) en todo un II–V–I.",
+                "Reemplazar el V7 por su sustituto tritonal preservando el mismo tritono.",
+                "Navegar un giro rápido tipo Giant Steps (ciclo de 3ªs mayores)."
+              ],
+              "durationMin": 20,
+              "tags": ["tonos guía", "II-V-I", "tritono", "Coltrane"],
+              "sourceRefs": [
+                {
+                  "sourceId": "coker_patterns_for_jazz",
+                  "locator": "pp. 120–160",
+                  "note": "Progresiones II–V–I, sustituciones tritonales y cadencias avanzadas."
+                },
+                {
+                  "sourceId": "liebman_chromatic",
+                  "locator": "pp. 1–40",
+                  "note": "Reinterpretación de tonos guía mediante aproximación cromática."
+                }
+              ],
+              "lab": {
+                "trainer": "coltrane_changes",
+                "bpmDefault": 96,
+                "bpmRange": [52, 200],
+                "beatsPerBar": 4,
+                "instructions": "Sigue la matriz de centros tonales y escucha el enlace de tonos guía con sustitución tritonal y terceras mayores.",
+                "cabinLink": {
+                  "label": "Abrir herramienta completa en Cabina",
+                  "pillar": "practicar",
+                  "subTab": "impro",
+                  "toolId": "progresiones"
+                }
+              }
+            },
+            {
+              "id": "har-unlp-chromatic-bass",
+              "pathId": "harmony",
+              "levelId": "har-l2",
+              "order": 4,
+              "title": "Bajos cromáticos y enlaces UNLP",
+              "subtitle": "Líneas descendentes, inversiones de paso y dominantes secundarios",
+              "summary": "Construye progresiones cantables con movimiento cromático descendente o ascendente en el bajo, típico de la tradición de arreglos y cátedra UNLP.",
+              "objectives": [
+                "Reconocer la conducción del bajo por semitono en cadencias menores y mayores.",
+                "Distinguir el acorde de paso disminuido del sustituto tritonal.",
+                "Mantener voces internas estables mientras el bajo desciende."
+              ],
+              "durationMin": 15,
+              "tags": ["bajos cromáticos", "UNLP", "conducción", "disminuidos"],
+              "sourceRefs": [
+                {
+                  "sourceId": "unlp_croma_bajos",
+                  "locator": "Apunte de Bajos Cromáticos ILMT / UNLP",
+                  "note": "Sistematización de enlaces cromáticos en el bajo y cifrados funcionales."
+                }
+              ],
+              "lab": {
+                "trainer": "voicing_drill",
+                "bpmDefault": 72,
+                "bpmRange": [40, 140],
+                "beatsPerBar": 4,
+                "voicingStyle": "Cliché y Bajo Cromático",
+                "chords": [
+                  { "symbol": "Im", "label": "Bajo en 1", "rootOffset": 0, "intervals": [-12, 3, 7, 12] },
+                  { "symbol": "Im(Maj7)/7", "label": "Bajo cromático 7", "rootOffset": 0, "intervals": [-13, 3, 7, 11] },
+                  { "symbol": "Im7/♭7", "label": "Bajo cromático ♭7", "rootOffset": 0, "intervals": [-14, 3, 7, 10] },
+                  { "symbol": "IV9/6 (o IIø)", "label": "Bajo cromático 6", "rootOffset": 0, "intervals": [-15, 3, 5, 9] }
+                ],
+                "instructions": "Escucha cómo la línea del bajo desciende por semitono mientras las voces superiores sostienen el color menor.",
+                "cabinLink": {
+                  "label": "Abrir herramienta completa en Cabina",
+                  "pillar": "componer",
+                  "subTab": "rearm",
+                  "toolId": "rearm"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "har-l3",
+          "order": 3,
+          "title": "Nivel 3 · Tradiciones armónicas sudamericanas",
+          "description": "Tango rioplatense, folklore argentino y música brasileña integrados con armonía contemporánea.",
+          "topics": [
+            {
+              "id": "har-tango",
+              "pathId": "harmony",
+              "levelId": "har-l3",
+              "order": 1,
+              "title": "Tango: marcato, síncopa y bordoneos",
+              "subtitle": "Arrastres, yumba, síncopa a tierra y resolución V7–Im",
+              "summary": "Combina las células de acompañamiento porteño (marcato en 4, síncopa, bordoneo) con armonía menor, dominantes secundarios y bajos cromáticos.",
+              "objectives": [
+                "Diferenciar la acentuación del marcato en 4 del marcato en 2.",
+                "Ejecutar la síncopa clásica sobre una cadencia Im–V7–Im.",
+                "Incorporar bordoneos ascendentes y descendentes como enlace."
+              ],
+              "durationMin": 20,
+              "tags": ["tango", "marcato", "síncopa", "bordoneo"],
+              "sourceRefs": [
+                {
+                  "sourceId": "tradiciones_sur",
+                  "locator": "Laboratorio de Tradiciones · Tango",
+                  "note": "Texturas de acompañamiento, articulación y armonía porteña."
+                }
+              ],
+              "lab": {
+                "trainer": "generic",
+                "bpmDefault": 116,
+                "bpmRange": [66, 168],
+                "beatsPerBar": 4,
+                "instructions": "Activa el metrónomo y articula alternando marcato en 4, arrastre al 1 y síncopa (1-y-2 / 3-4) sobre Im – V7/IV – IVm – V7 – Im.",
+                "cabinLink": {
+                  "label": "Abrir herramienta completa en Cabina",
+                  "pillar": "componer",
+                  "subTab": "generos",
+                  "toolId": "estilos"
+                }
+              }
+            },
+            {
+              "id": "har-folklore-ar",
+              "pathId": "harmony",
+              "levelId": "har-l3",
+              "order": 2,
+              "title": "Folklore argentino: armonía y rasgueos",
+              "subtitle": "Polirritmia 6/8–3/4 en chacarera, zamba y vidala",
+              "summary": "Acompaña chacarera, zamba y vidala articulando el cruce natural entre el pulso binario de 6/8 y el apoyo ternario de 3/4 con voicings abiertos.",
+              "objectives": [
+                "Sostener la ambigüedad 6/8 y 3/4 sin perder el cierre de frase.",
+                "Utilizar inversiones y pedales de bajo en cadencias I–V7–I y IV–V7–I.",
+                "Articular el chasquido y el grave del pulso folklórico."
+              ],
+              "durationMin": 20,
+              "tags": ["folklore", "chacarera", "zamba", "6/8"],
+              "sourceRefs": [
+                {
+                  "sourceId": "tradiciones_sur",
+                  "locator": "Laboratorio de Tradiciones · Folklore AR",
+                  "note": "Patrones de rasgueo, chasquido y armonía criolla."
+                }
+              ],
+              "lab": {
+                "trainer": "generic",
+                "bpmDefault": 124,
+                "bpmRange": [70, 176],
+                "beatsPerBar": 6,
+                "instructions": "Sigue el compás de 6/8 enfatizando los apoyos de 3/4 (tiempos 1, 3, 5) en la armonía y (1, 4) en el canto.",
+                "cabinLink": {
+                  "label": "Abrir herramienta completa en Cabina",
+                  "pillar": "componer",
+                  "subTab": "generos",
+                  "toolId": "estilos"
+                }
+              }
+            },
+            {
+              "id": "har-brasil",
+              "pathId": "harmony",
+              "levelId": "har-l3",
+              "order": 3,
+              "title": "Música brasileña: samba y bossa nova",
+              "subtitle": "Extensiones Maj9/6, m9, dominantes con ♭13 y síncopa",
+              "summary": "Combina los voicings cálidos y compactos de la bossa nova y el samba con el empuje sincopado de la clave brasileña y las inversiones suaves del bajo.",
+              "objectives": [
+                "Enlazar acordes Maj6/9, m9 y 7(♭13) con conducción mínima.",
+                "Sentir la anticipación de semicorchea típica del samba y bossa.",
+                "Alternar bajo en 1 y 5 con la síncopa de la mano derecha."
+              ],
+              "durationMin": 20,
+              "tags": ["Brasil", "bossa nova", "samba", "voicings"],
+              "sourceRefs": [
+                {
+                  "sourceId": "tradiciones_sur",
+                  "locator": "Laboratorio de Tradiciones · Brasil",
+                  "note": "Claves, patrones de bossa/samba y armonía de MPB."
+                }
+              ],
+              "lab": {
+                "trainer": "voicing_drill",
+                "bpmDefault": 118,
+                "bpmRange": [68, 172],
+                "beatsPerBar": 4,
+                "voicingStyle": "Bossa / Samba (6/9, m9, 7♭13)",
+                "chords": [
+                  { "symbol": "I 6/9", "label": "1-3-6-9-5", "rootOffset": 0, "intervals": [-12, 4, 9, 14, 19] },
+                  { "symbol": "VI7(♭13)", "label": "1-♭7-3-♭13", "rootOffset": 9, "intervals": [-12, -2, 4, 8] },
+                  { "symbol": "IIm9", "label": "1-♭7-♭3-9", "rootOffset": 2, "intervals": [-12, -2, 3, 14] },
+                  { "symbol": "V13(♭9)", "label": "1-♭7-♭9-3-13", "rootOffset": 7, "intervals": [-12, -2, 1, 4, 9] }
+                ],
+                "instructions": "Dispara cada voicing y practica la anticipación del tercer pulso típica de la bossa y el samba.",
+                "cabinLink": {
+                  "label": "Abrir herramienta completa en Cabina",
+                  "pillar": "componer",
+                  "subTab": "generos",
+                  "toolId": "brasil"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rhythm",
+      "title": "Ritmo",
+      "shortTitle": "Ritmo",
+      "subtitle": "Subdivisión, desplazamiento, polimetría y folklore",
+      "description": "Entrena el pulso interno desde la escala rítmica (blancas a nonillos) y amalgamas hasta desplazamiento, ritmo negativo, polimetrías, percusión corporal y Bombómetro.",
+      "badgeLabel": "Camino 3 · Ritmo",
+      "levels": [
+        {
+          "id": "rhy-l1",
+          "order": 1,
+          "title": "Nivel 1 · Recorridos del pulso",
+          "description": "Control continuo de subdivisiones y estabilidad en compases aditivos.",
+          "topics": [
+            {
+              "id": "rhy-scale-pulse",
+              "pathId": "rhythm",
+              "levelId": "rhy-l1",
+              "order": 1,
+              "title": "Escala rítmica (blancas a nonillos)",
+              "subtitle": "Transiciones fluidas de 1 a 9 golpes por pulso",
+              "summary": "Recorre las subdivisiones clave sobre un tempo estable: blancas, negras, corcheas, tresillos, semicorcheas, quintillos, seisillos, septillos, fusas y nonillos.",
+              "objectives": [
+                "Pasar de una subdivisión a la siguiente sin acelerar ni frenar el pulso.",
+                "Acentuar con claridad el primer ataque de cada grupo.",
+                "Internalizar el contraste binario (2, 4, 8) frente a impar (3, 5, 7, 9)."
+              ],
+              "durationMin": 15,
+              "tags": ["subdivisión", "tresillos", "quintillos", "nonillos"],
+              "sourceRefs": [
+                {
+                  "sourceId": "hoenig_gramani_poly",
+                  "locator": "Escala de subdivisiones y precisión de pulso",
+                  "note": "Control de densidades rítmicas sobre metrónomo constante."
+                }
+              ],
+              "lab": {
+                "trainer": "rhythm_lab",
+                "bpmDefault": 60,
+                "bpmRange": [38, 120],
+                "beatsPerBar": 4,
+                "subdivisionSteps": [1, 2, 3, 4, 5, 6, 7, 8, 9],
+                "subdivisionLabels": ["Blanca/Negra", "Corchea (2)", "Tresillo (3)", "Semicorchea (4)", "Quintillo (5)", "Seisillo (6)", "Septillo (7)", "Fusa (8)", "Nonillo (9)"],
+                "accentPattern": [true, false, false, false],
+                "instructions": "Selecciona una subdivisión (de 2 a 9 ataques por pulso) y mantén el tiempo 1 alineado con el metrónomo.",
+                "cabinLink": {
+                  "label": "Abrir herramienta completa en Cabina",
+                  "pillar": "practicar",
+                  "subTab": "ritmo",
+                  "toolId": "subdivisiones"
+                }
+              }
+            },
+            {
+              "id": "rhy-amalgams",
+              "pathId": "rhythm",
+              "levelId": "rhy-l1",
+              "order": 2,
+              "title": "Amalgamas y compases irregulares",
+              "subtitle": "Agrupaciones 5/8 (3+2 / 2+3), 7/8 (2+2+3) y 9/8 (2+2+2+3)",
+              "summary": "Construye naturalidad física en métricas irregulares sintiéndolas como combinaciones de pulsos cortos (2) y largos (3).",
+              "objectives": [
+                "Percibir el ciclo completo como fraseo natural y no como conteo rígido.",
+                "Alternar entre 3+2 y 2+3 en 5/8.",
+                "Improvisar motivos rítmicos cortos respetando los acentos de la amalgama."
+              ],
+              "durationMin": 15,
+              "tags": ["amalgamas", "5/8", "7/8", "9/8"],
+              "sourceRefs": [
+                {
+                  "sourceId": "hoenig_gramani_poly",
+                  "locator": "Métricas aditivas y acentuaciones",
+                  "note": "Organización de compases irregulares mediante agrupaciones de 2 y 3."
+                }
+              ],
+              "lab": {
+                "trainer": "rhythm_lab",
+                "bpmDefault": 116,
+                "bpmRange": [60, 190],
+                "beatsPerBar": 7,
+                "subdivisionSteps": [2, 3, 4],
+                "subdivisionLabels": ["5/8 (3+2)", "7/8 (2+2+3)", "9/8 (2+2+2+3)"],
+                "accentPattern": [true, false, true, false, true, false, false],
+                "instructions": "Marca los acentos de cada agrupación (2+2+3, 3+2, etc.) mientras la corchea mantiene velocidad constante.",
+                "cabinLink": {
+                  "label": "Abrir herramienta completa en Cabina",
+                  "pillar": "practicar",
+                  "subTab": "ritmo",
+                  "toolId": "subdivisiones"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "rhy-l2",
+          "order": 2,
+          "title": "Nivel 2 · Desplazamiento y polimetría",
+          "description": "Ilusiones rítmicas, ritmo negativo y superposición de ciclos asimétricos.",
+          "topics": [
+            {
+              "id": "rhy-gavin-displacement",
+              "pathId": "rhythm",
+              "levelId": "rhy-l2",
+              "order": 1,
+              "title": "Desplazamiento y ritmo negativo",
+              "subtitle": "Corrimiento de patrones y silencios activos (Gavin Harrison)",
+              "summary": "Desplaza una figura simple una corchea o semicorchea hacia adelante y escucha cómo cambia su gravedad sobre el pulso fijo. Practica también el ritmo negativo (silenciar el pulso y tocar el espacio).",
+              "objectives": [
+                "Desplazar una célula de 4 golpes +1 semicorchea sin perder el 1 real.",
+                "Mantener el pulso en el pie mientras la frase suena invertida.",
+                "Resolver nuevamente al tiempo 1 tras un ciclo completo."
+              ],
+              "durationMin": 20,
+              "tags": ["Gavin Harrison", "desplazamiento", "ritmo negativo", "ilusiones"],
+              "sourceRefs": [
+                {
+                  "sourceId": "gavin_harrison_illusions",
+                  "locator": "Rhythmic Illusions · Desplazamiento y override",
+                  "note": "Concepto de desplazar patrones y escuchar el pulso oculto."
+                }
+              ],
+              "lab": {
+                "trainer": "rhythm_lab",
+                "bpmDefault": 86,
+                "bpmRange": [48, 150],
+                "beatsPerBar": 4,
+                "subdivisionSteps": [4],
+                "subdivisionLabels": ["Desplazamiento +1 semi"],
+                "accentPattern": [false, true, false, false, false, true, false, false, false, true, false, false, false, true, false, false],
+                "instructions": "Escucha el clic desplazado fuera del tiempo fuerte mientras tu pie sostiene el 1–2–3–4 original.",
+                "cabinLink": {
+                  "label": "Abrir herramienta completa en Cabina",
+                  "pillar": "practicar",
+                  "subTab": "ritmo",
+                  "toolId": "desplaza"
+                }
+              }
+            },
+            {
+              "id": "rhy-hoenig-gramani-poly",
+              "pathId": "rhythm",
+              "levelId": "rhy-l2",
+              "order": 2,
+              "title": "Polimetrías (Ari Hoenig & Gramani)",
+              "subtitle": "Superposición 3:2, 4:3, 5:4 y 7:4 con independencia",
+              "summary": "Superpone dos ciclos periódicos distintos (por ejemplo 3 contra 2, 4 contra 3 o 5 contra 4) hasta percibir su melodía compuesta como una única frase.",
+              "objectives": [
+                "Ejecutar 3:2 y 4:3 alternando manos (Voz A en izquierda, Voz B en derecha).",
+                "Reconocer el punto de reencuentro de ambos ciclos.",
+                "Improvisar acentos sobre una capa mientras se mantiene constante la otra."
+              ],
+              "durationMin": 20,
+              "tags": ["polimetría", "Ari Hoenig", "Gramani", "polirritmo"],
+              "sourceRefs": [
+                {
+                  "sourceId": "hoenig_gramani_poly",
+                  "locator": "Intro to Polyrhythms Vol. 1 y Rítmica (Gramani)",
+                  "note": "Entrenamiento de ciclos superpuestos y modulación métrica."
+                }
+              ],
+              "lab": {
+                "trainer": "polyrhythm_lab",
+                "bpmDefault": 92,
+                "bpmRange": [46, 170],
+                "beatsPerBar": 4,
+                "polyA": 3,
+                "polyB": 2,
+                "polyLabelA": "Voz A (Aguda / Clave)",
+                "polyLabelB": "Voz B (Grave / Pulso)",
+                "instructions": "Ajusta los ratios A:B (3:2, 4:3, 5:4, 7:4) y reproduce ambas voces juntas o por separado para internalizar el cruce.",
+                "cabinLink": {
+                  "label": "Abrir herramienta completa en Cabina",
+                  "pillar": "practicar",
+                  "subTab": "ritmo",
+                  "toolId": "claves"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "rhy-l3",
+          "order": 3,
+          "title": "Nivel 3 · Cuerpo y raíz folklórica",
+          "description": "Internalización física con percusión corporal y patrones de bombo legüero.",
+          "topics": [
+            {
+              "id": "rhy-body-percussion",
+              "pathId": "rhythm",
+              "levelId": "rhy-l3",
+              "order": 1,
+              "title": "Percusión corporal y coordinación",
+              "subtitle": "Pies, palmas, muslos y voz integrados en rutina",
+              "summary": "Traslada el pulso y las claves directamente al cuerpo para consolidar coordinación independiente, acentuación y fraseo sin depender del instrumento.",
+              "objectives": [
+                "Mantener el pulso base en los pies mientras palmas ejecutan el patrón.",
+                "Alternar voz rítmica (sílabas) con golpes corporales sin rigidez.",
+                "Ejecutar las rutinas de coordinación a tempo lento y medio."
+              ],
+              "durationMin": 15,
+              "tags": ["percusión corporal", "coordinación", "pulso", "rutina"],
+              "sourceRefs": [
+                {
+                  "sourceId": "hoenig_gramani_poly",
+                  "locator": "Independencia voz-cuerpo y ostinato",
+                  "note": "Aplicación corporal de contratiempos y agrupaciones irregulares."
+                }
+              ],
+              "lab": {
+                "trainer": "rhythm_lab",
+                "bpmDefault": 84,
+                "bpmRange": [50, 150],
+                "beatsPerBar": 4,
+                "subdivisionSteps": [2, 3, 4],
+                "subdivisionLabels": ["Binario (pies+palmas)", "Ternario (6/8)", "Semicorcheas"],
+                "accentPattern": [true, false, false, true, false, false, true, false],
+                "instructions": "Marca 1 y 3 con los pies y dispara el acento en palmas/muslos sobre la guía rítmica.",
+                "cabinLink": {
+                  "label": "Abrir herramienta completa en Cabina",
+                  "pillar": "practicar",
+                  "subTab": "ritmo",
+                  "toolId": "claves",
+                  "action": "routines"
+                }
+              }
+            },
+            {
+              "id": "rhy-bombometro",
+              "pathId": "rhythm",
+              "levelId": "rhy-l3",
+              "order": 2,
+              "title": "Bombómetro y folklore argentino",
+              "subtitle": "Parche, aro y cruce 6/8–3/4 en chacarera, zamba y escondido",
+              "summary": "Internaliza el balanceo del bombo legüero combinando timbre grave (parche) y agudo (aro) sobre patrones tradicionales de chacarera, zamba y gato.",
+              "objectives": [
+                "Distinguir la función de aro (conducción) y parche (peso grave).",
+                "Tocar la célula básica de chacarera (aro–parche–aro–parche–parche).",
+                "Sentir el reposo característico en el tiempo 3 de cada compás."
+              ],
+              "durationMin": 20,
+              "tags": ["bombómetro", "bombo legüero", "chacarera", "zamba"],
+              "sourceRefs": [
+                {
+                  "sourceId": "tradiciones_sur",
+                  "locator": "Bombómetro Folklore · Archivo Rítmico",
+                  "note": "Transcripciones y síntesis de toque de parche y aro."
+                }
+              ],
+              "lab": {
+                "trainer": "rhythm_lab",
+                "bpmDefault": 116,
+                "bpmRange": [66, 170],
+                "beatsPerBar": 6,
+                "subdivisionSteps": [6],
+                "subdivisionLabels": ["Chacarera 6/8 (parche/aro)"],
+                "accentPattern": [true, false, true, true, false, true],
+                "instructions": "Usa el clic guía de aro/parche y abre el Bombómetro completo en Cabina para programar variaciones de chacarera y zamba.",
+                "cabinLink": {
+                  "label": "Abrir herramienta completa en Cabina",
+                  "pillar": "practicar",
+                  "subTab": "ritmo",
+                  "toolId": "bombometro"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dailyPlanner": [
+    {
+      "totalMinutes": 60,
+      "title": "Plan Diario · 60 minutos (Esencial)",
+      "subtitle": "Distribución equilibrada de 1 hora inspirada en Jerry Coker",
+      "citation": "J. Coker — How To Practice Jazz (pp. 18–37 y pp. 38–43)",
+      "blocks": [
+        {
+          "id": "p60-early",
+          "phase": "Early",
+          "label": "Early · Calentamiento y técnica",
+          "minutes": 20,
+          "activities": [
+            "Recorridos de escala a 2 octavas (1 tonalidad)",
+            "Intervalos quebrados y fórmula 1-2-3-5 de Coker"
+          ],
+          "suggestedPathId": "melody",
+          "suggestedTopicId": "mel-scales-2oct",
+          "sourceRef": {
+            "sourceId": "coker_how_to_practice_jazz",
+            "locator": "pp. 18–25, 38–39",
+            "note": "Actividades tempranas de afinación, técnica y patrones."
+          }
+        },
+        {
+          "id": "p60-middle",
+          "phase": "Middle",
+          "label": "Middle · Armonía y lenguaje",
+          "minutes": 20,
+          "activities": [
+            "Enlace de tonos guía II–V–I y voicings rootless A/B",
+            "Aplicación de 1 célula de Bergonzi sobre el cambio"
+          ],
+          "suggestedPathId": "harmony",
+          "suggestedTopicId": "har-quartal-rootless",
+          "sourceRef": {
+            "sourceId": "coker_how_to_practice_jazz",
+            "locator": "pp. 26–32, 39–41",
+            "note": "Vocabulario armónico e improvisación dirigida."
+          }
+        },
+        {
+          "id": "p60-latter",
+          "phase": "Latter",
+          "label": "Latter · Ritmo y cierre musical",
+          "minutes": 20,
+          "activities": [
+            "Escala rítmica (corcheas a quintillos) o polimetría 3:2",
+            "Improvisación libre aplicando el material del día"
+          ],
+          "suggestedPathId": "rhythm",
+          "suggestedTopicId": "rhy-scale-pulse",
+          "sourceRef": {
+            "sourceId": "coker_how_to_practice_jazz",
+            "locator": "pp. 33–37, 41–43",
+            "note": "Integración rítmica y toque musical real."
+          }
+        }
+      ]
+    },
+    {
+      "totalMinutes": 120,
+      "title": "Plan Diario · 120 minutos (Intensivo)",
+      "subtitle": "Sesión de 2 horas en 3 bloques progresivos de Coker",
+      "citation": "J. Coker — How To Practice Jazz (pp. 18–37 y pp. 38–43)",
+      "blocks": [
+        {
+          "id": "p120-early",
+          "phase": "Early",
+          "label": "Early · Fundamentos y precisión",
+          "minutes": 40,
+          "activities": [
+            "Escalas a 2 octavas e intervalos quebrados en 3 tonalidades",
+            "Patrones digitales de Coker (#1–326) con metrónomo",
+            "Escala rítmica y subdivisión interna limpia"
+          ],
+          "suggestedPathId": "melody",
+          "suggestedTopicId": "mel-coker-digital",
+          "sourceRef": {
+            "sourceId": "coker_how_to_practice_jazz",
+            "locator": "pp. 18–25, 38–40",
+            "note": "Bloque Early para fijar precisión motora y auditiva."
+          }
+        },
+        {
+          "id": "p120-middle",
+          "phase": "Middle",
+          "label": "Middle · Voicings, células y bebop",
+          "minutes": 45,
+          "activities": [
+            "Drop 2/3 o estructuras superiores a dos manos",
+            "Pentatónicas superpuestas y escala bebop / Barry Harris",
+            "Análisis y enlace de tonos guía en 1 standard"
+          ],
+          "suggestedPathId": "harmony",
+          "suggestedTopicId": "har-two-hand-upper",
+          "sourceRef": {
+            "sourceId": "coker_how_to_practice_jazz",
+            "locator": "pp. 26–33, 40–42",
+            "note": "Bloque Middle dedicado a vocabulario armónico-melódico."
+          }
+        },
+        {
+          "id": "p120-latter",
+          "phase": "Latter",
+          "label": "Latter · Polimetría, tradición y creatividad",
+          "minutes": 35,
+          "activities": [
+            "Polimetrías (3:2 / 4:3) o Bombómetro de chacarera",
+            "Aplicación sobre tango, folklore o bossa nova",
+            "Registro de notas y metas en la pestaña Mi avance"
+          ],
+          "suggestedPathId": "rhythm",
+          "suggestedTopicId": "rhy-hoenig-gramani-poly",
+          "sourceRef": {
+            "sourceId": "coker_how_to_practice_jazz",
+            "locator": "pp. 34–37, 42–43",
+            "note": "Bloque Latter centrado en creatividad y transferencia real."
+          }
+        }
+      ]
+    },
+    {
+      "totalMinutes": 240,
+      "title": "Plan Diario · 240 minutos (Inmersión)",
+      "subtitle": "Jornada completa de 4 horas basada en las 18 actividades de Coker",
+      "citation": "J. Coker — How To Practice Jazz (pp. 18–37 y pp. 38–43)",
+      "blocks": [
+        {
+          "id": "p240-early",
+          "phase": "Early",
+          "label": "Early · Técnica total y pulso",
+          "minutes": 80,
+          "activities": [
+            "Escalas a 2 octavas e intervalos quebrados en las 12 tonalidades",
+            "Patrones digitales de Coker y permutaciones de Bergonzi",
+            "Escala rítmica (blancas a nonillos) y amalgamas 5/8–7/8"
+          ],
+          "suggestedPathId": "melody",
+          "suggestedTopicId": "mel-broken-intervals",
+          "sourceRef": {
+            "sourceId": "coker_how_to_practice_jazz",
+            "locator": "pp. 18–26, 38–40",
+            "note": "Base técnica y rítmica exhaustiva de la jornada."
+          }
+        },
+        {
+          "id": "p240-middle",
+          "phase": "Middle",
+          "label": "Middle · Armonía, cromatismo y lenguaje",
+          "minutes": 90,
+          "activities": [
+            "Disposiciones cerrada/abierta, Drops, cuartales y rootless A/B",
+            "Bajos cromáticos UNLP y estructuras superiores",
+            "Interpolaciones de Slonimsky, Lateef y cromatismo de Liebman"
+          ],
+          "suggestedPathId": "melody",
+          "suggestedTopicId": "mel-liebman-chromatic",
+          "sourceRef": {
+            "sourceId": "coker_how_to_practice_jazz",
+            "locator": "pp. 27–33, 40–42",
+            "note": "Exploración profunda de materiales melódicos y armónicos."
+          }
+        },
+        {
+          "id": "p240-latter",
+          "phase": "Latter",
+          "label": "Latter · Géneros, percusión e integración",
+          "minutes": 70,
+          "activities": [
+            "Desplazamiento, ritmo negativo (Gavin Harrison) y polimetrías",
+            "Tango, folklore argentino (Bombómetro) y música brasileña",
+            "Transcripción de coro, improvisación libre y registro de progreso"
+          ],
+          "suggestedPathId": "harmony",
+          "suggestedTopicId": "har-tango",
+          "sourceRef": {
+            "sourceId": "coker_how_to_practice_jazz",
+            "locator": "pp. 34–37, 42–43",
+            "note": "Cierre integrando repertorio, tradición e improvisación real."
+          }
+        }
+      ]
+    }
+  ]
+}

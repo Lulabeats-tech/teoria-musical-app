@@ -495,7 +495,7 @@ export default function FretboardVisualizer({
       {/* Instrument & Mode Controls */}
       <div className="flex flex-wrap gap-3 items-end justify-between">
         <div className="flex flex-wrap gap-3 items-end">
-          <label className="flex flex-col text-xs text-slate-400">
+          <label className="flex flex-col text-xs font-medium text-muted">
             Instrumento
             <select
               value={instrument}
@@ -508,7 +508,7 @@ export default function FretboardVisualizer({
                   setSystem('pos_1');
                 }
               }}
-              className="mt-1 px-2.5 py-1.5 text-sm rounded bg-slate-800 text-slate-100 border border-slate-700"
+              className="mt-1 px-2.5 py-1.5 text-sm rounded-lg bg-surface text-ink border border-line focus:border-accent focus:outline-none"
             >
               <option value="guitar_6">Guitarra 6 cuerdas</option>
               <option value="guitar_7">Guitarra 7 cuerdas</option>
@@ -519,12 +519,12 @@ export default function FretboardVisualizer({
           </label>
 
           {!isBass ? (
-            <div className="flex items-center gap-1 p-1 bg-slate-800/80 rounded-lg border border-slate-700">
+            <div className="flex flex-wrap items-center gap-1 p-1 bg-subtle rounded-lg border border-line">
               <button
                 type="button"
                 onClick={() => setGuitarChordOverlay(false)}
                 className={`px-3 py-1 text-xs font-semibold rounded-md transition-colors cursor-pointer whitespace-nowrap ${
-                  !guitarChordOverlay ? 'bg-indigo-600 text-white' : 'text-slate-300 hover:text-white'
+                  !guitarChordOverlay ? 'bg-surface text-accent shadow-xs' : 'text-muted hover:text-ink'
                 }`}
               >
                 4 Recorridos de Escala
@@ -533,19 +533,19 @@ export default function FretboardVisualizer({
                 type="button"
                 onClick={() => setGuitarChordOverlay(true)}
                 className={`px-3 py-1 text-xs font-semibold rounded-md transition-colors cursor-pointer whitespace-nowrap ${
-                  guitarChordOverlay ? 'bg-amber-500 text-slate-950' : 'text-slate-300 hover:text-white'
+                  guitarChordOverlay ? 'bg-amber-500 text-white shadow-xs' : 'text-muted hover:text-ink'
                 }`}
               >
                 Drops, Tríadas y Sistema V
               </button>
             </div>
           ) : (
-            <div className="flex items-center gap-1 p-1 bg-slate-800/80 rounded-lg border border-slate-700">
+            <div className="flex flex-wrap items-center gap-1 p-1 bg-subtle rounded-lg border border-line">
               <button
                 type="button"
                 onClick={() => setBassHarmonyMode(false)}
                 className={`px-3 py-1 text-xs font-semibold rounded-md transition-colors cursor-pointer whitespace-nowrap ${
-                  !bassHarmonyMode ? 'bg-indigo-600 text-white' : 'text-slate-300 hover:text-white'
+                  !bassHarmonyMode ? 'bg-surface text-accent shadow-xs' : 'text-muted hover:text-ink'
                 }`}
               >
                 Escalas y Posiciones
@@ -554,7 +554,7 @@ export default function FretboardVisualizer({
                 type="button"
                 onClick={() => setBassHarmonyMode(true)}
                 className={`px-3 py-1 text-xs font-semibold rounded-md transition-colors cursor-pointer whitespace-nowrap ${
-                  bassHarmonyMode ? 'bg-amber-500 text-slate-950' : 'text-slate-300 hover:text-white'
+                  bassHarmonyMode ? 'bg-amber-500 text-white shadow-xs' : 'text-muted hover:text-ink'
                 }`}
               >
                 Armonía en Registro Grave
@@ -562,12 +562,12 @@ export default function FretboardVisualizer({
             </div>
           )}
 
-          <label className="flex flex-col text-xs text-slate-400">
+          <label className="flex flex-col text-xs font-medium text-muted">
             Etiquetas (Grados / Notas / Dedos)
             <select
               value={labelMode}
               onChange={(e) => setLabelMode(e.target.value as LabelMode)}
-              className="mt-1 px-2.5 py-1.5 text-sm rounded bg-slate-800 text-slate-100 border border-slate-700"
+              className="mt-1 px-2.5 py-1.5 text-sm rounded-lg bg-surface text-ink border border-line focus:border-accent focus:outline-none"
             >
               <option value="fingers">Dedos (1–4)</option>
               <option value="notes">Notas (C, E, G)</option>
@@ -580,10 +580,10 @@ export default function FretboardVisualizer({
           <button
             type="button"
             onClick={() => setDetectMode((v) => !v)}
-            className={`px-3 py-1.5 text-xs font-semibold rounded cursor-pointer ${
+            className={`px-3 py-1.5 text-xs font-semibold rounded-lg border cursor-pointer transition-colors ${
               detectMode
-                ? 'bg-amber-500 text-slate-900'
-                : 'bg-slate-800 text-slate-100 border border-slate-700'
+                ? 'bg-amber-500 text-white border-amber-500'
+                : 'bg-surface text-ink border-line hover:border-accent/50'
             }`}
           >
             {detectMode ? 'Modo Detectar: ON' : 'Modo Detectar'}
@@ -594,7 +594,7 @@ export default function FretboardVisualizer({
           <button
             type="button"
             onClick={onOpenConnections}
-            className="px-3 py-1.5 text-xs font-semibold rounded bg-indigo-600/30 text-indigo-200 border border-indigo-500/50 hover:bg-indigo-600/40 cursor-pointer whitespace-nowrap"
+            className="px-3 py-1.5 text-xs font-semibold rounded-lg bg-accent-soft text-accent border border-accent/25 hover:bg-accent/15 cursor-pointer whitespace-nowrap transition-colors"
             title="Comparar cómo se resuelve este principio en otros instrumentos"
           >
             Ver en Piano / Bajo / Melódicos
@@ -603,7 +603,7 @@ export default function FretboardVisualizer({
       </div>
 
       {!isBass && guitarChordOverlay && (
-        <div className="flex flex-wrap items-center gap-2.5 p-2.5 rounded-lg bg-slate-900/70 border border-slate-800">
+        <div className="flex flex-wrap items-center gap-2.5 p-3 rounded-xl bg-subtle/70 border border-line">
           <div className="flex flex-wrap items-center gap-1">
             {[
               { id: 'triads' as GuitarVoicingFamily, label: 'Tríadas' },
@@ -616,10 +616,10 @@ export default function FretboardVisualizer({
                 key={fam.id}
                 type="button"
                 onClick={() => setVoicingFamily(fam.id)}
-                className={`px-2.5 py-1 text-xs font-semibold rounded cursor-pointer whitespace-nowrap ${
+                className={`px-2.5 py-1 text-xs font-semibold rounded-lg border cursor-pointer whitespace-nowrap transition-colors ${
                   voicingFamily === fam.id
-                    ? 'bg-amber-500 text-slate-950'
-                    : 'bg-slate-800 text-slate-300 hover:text-white'
+                    ? 'bg-amber-500 text-white border-amber-500'
+                    : 'bg-surface text-muted border-line hover:text-ink'
                 }`}
               >
                 {fam.label}
@@ -631,7 +631,7 @@ export default function FretboardVisualizer({
             aria-label="Calidad de acorde"
             value={chordQuality}
             onChange={(e) => setChordQuality(e.target.value)}
-            className="px-2.5 py-1 text-xs rounded bg-slate-800 text-amber-300 font-semibold border border-slate-700"
+            className="px-2.5 py-1 text-xs rounded-lg bg-surface text-ink font-semibold border border-line focus:border-accent focus:outline-none"
           >
             {CHORD_QUALITY_OPTIONS.map((cq) => (
               <option key={cq.id} value={cq.id}>
@@ -644,7 +644,7 @@ export default function FretboardVisualizer({
             aria-label="Set de cuerdas"
             value={stringSet}
             onChange={(e) => setStringSet(e.target.value as GuitarStringSet)}
-            className="px-2.5 py-1 text-xs rounded bg-slate-800 text-slate-100 border border-slate-700"
+            className="px-2.5 py-1 text-xs rounded-lg bg-surface text-ink border border-line focus:border-accent focus:outline-none"
           >
             <option value="1-2-3">Cuerdas 1-2-3</option>
             <option value="2-3-4">Cuerdas 2-3-4</option>
@@ -662,10 +662,10 @@ export default function FretboardVisualizer({
                 key={inv}
                 type="button"
                 onClick={() => setInversion(inv)}
-                className={`px-2 py-1 text-[11px] font-semibold rounded cursor-pointer ${
+                className={`px-2 py-1 text-[11px] font-semibold rounded-lg border cursor-pointer transition-colors ${
                   inversion === inv
-                    ? 'bg-cyan-500 text-slate-950'
-                    : 'bg-slate-800 text-slate-300 hover:text-white'
+                    ? 'bg-accent text-white border-accent'
+                    : 'bg-surface text-muted border-line hover:text-ink'
                 }`}
               >
                 {inv === 0 ? 'Fund.' : `${inv}ª inv`}
@@ -676,21 +676,21 @@ export default function FretboardVisualizer({
           <button
             type="button"
             onClick={() => playActiveShape(false)}
-            className="px-3 py-1 text-xs font-semibold rounded bg-emerald-500 text-slate-950 hover:bg-emerald-400 cursor-pointer"
+            className="px-3 py-1 text-xs font-semibold rounded-lg bg-emerald-600 text-white hover:bg-emerald-700 cursor-pointer transition-colors"
           >
             Sonar acorde
           </button>
           <button
             type="button"
             onClick={() => playActiveShape(true)}
-            className="px-2.5 py-1 text-xs font-semibold rounded bg-slate-800 text-slate-100 border border-slate-700 hover:bg-slate-700 cursor-pointer"
+            className="px-2.5 py-1 text-xs font-semibold rounded-lg bg-surface text-ink border border-line hover:border-accent/50 cursor-pointer transition-colors"
           >
             Arpegiar
           </button>
           <button
             type="button"
             onClick={handlePlayIiVI}
-            className="px-3 py-1 text-xs font-semibold rounded bg-indigo-600 text-white hover:bg-indigo-500 cursor-pointer"
+            className="px-3 py-1 text-xs font-semibold rounded-lg bg-accent text-white hover:bg-accent-hover cursor-pointer transition-colors"
             title="Reproducir conducción ii – V – I por movimiento mínimo de voces"
           >
             Enlazar II–V–I
@@ -700,16 +700,16 @@ export default function FretboardVisualizer({
 
       {/* Bass Specific Controls: Electric (1-2-3-4) vs Simandl (1-2-4), Pathways & Low-Register Harmony */}
       {isBass && (
-        <div className="flex flex-wrap items-center justify-between gap-2.5 p-2.5 rounded-lg bg-slate-900/70 border border-slate-800">
+        <div className="flex flex-wrap items-center justify-between gap-2.5 p-3 rounded-xl bg-subtle/70 border border-line">
           <div className="flex flex-wrap items-center gap-1.5">
-            <span className="text-[11px] text-slate-400 font-medium mr-1">Digitación:</span>
+            <span className="text-[11px] text-muted font-medium mr-1">Digitación:</span>
             <button
               type="button"
               onClick={() => setBassStyle('upright_simandl')}
-              className={`px-2.5 py-1 text-xs font-semibold rounded cursor-pointer whitespace-nowrap ${
+              className={`px-2.5 py-1 text-xs font-semibold rounded-lg border cursor-pointer whitespace-nowrap transition-colors ${
                 bassStyle === 'upright_simandl'
-                  ? 'bg-indigo-600 text-white'
-                  : 'bg-slate-800 text-slate-300 hover:text-white'
+                  ? 'bg-accent text-white border-accent'
+                  : 'bg-surface text-muted border-line hover:text-ink'
               }`}
             >
               Contrabajo Simandl (1-2-4)
@@ -717,10 +717,10 @@ export default function FretboardVisualizer({
             <button
               type="button"
               onClick={() => setBassStyle('electric_1fpf')}
-              className={`px-2.5 py-1 text-xs font-semibold rounded cursor-pointer whitespace-nowrap ${
+              className={`px-2.5 py-1 text-xs font-semibold rounded-lg border cursor-pointer whitespace-nowrap transition-colors ${
                 bassStyle === 'electric_1fpf'
-                  ? 'bg-indigo-600 text-white'
-                  : 'bg-slate-800 text-slate-300 hover:text-white'
+                  ? 'bg-accent text-white border-accent'
+                  : 'bg-surface text-muted border-line hover:text-ink'
               }`}
             >
               Eléctrico (1 dedo/traste 1-2-3-4)
@@ -739,10 +739,10 @@ export default function FretboardVisualizer({
                   key={s.id}
                   type="button"
                   onClick={() => setSystem(s.id)}
-                  className={`px-2.5 py-1 text-xs font-semibold rounded cursor-pointer whitespace-nowrap ${
+                  className={`px-2.5 py-1 text-xs font-semibold rounded-lg border cursor-pointer whitespace-nowrap transition-colors ${
                     system === s.id
-                      ? 'bg-cyan-500 text-slate-950'
-                      : 'bg-slate-800 text-slate-300 hover:text-white'
+                      ? 'bg-accent text-white border-accent'
+                      : 'bg-surface text-muted border-line hover:text-ink'
                   }`}
                 >
                   {s.label}
@@ -761,10 +761,10 @@ export default function FretboardVisualizer({
                   key={preset.id}
                   type="button"
                   onClick={() => setBassHarmonyPreset(preset.id)}
-                  className={`px-2.5 py-1 text-xs font-semibold rounded cursor-pointer whitespace-nowrap ${
+                  className={`px-2.5 py-1 text-xs font-semibold rounded-lg border cursor-pointer whitespace-nowrap transition-colors ${
                     bassHarmonyPreset === preset.id
-                      ? 'bg-amber-500 text-slate-950'
-                      : 'bg-slate-800 text-slate-300 hover:text-white'
+                      ? 'bg-amber-500 text-white border-amber-500'
+                      : 'bg-surface text-muted border-line hover:text-ink'
                   }`}
                 >
                   {preset.label}
@@ -773,7 +773,7 @@ export default function FretboardVisualizer({
               <button
                 type="button"
                 onClick={() => playActiveShape(bassHarmonyPreset === 'walking')}
-                className="px-3 py-1 text-xs font-semibold rounded bg-emerald-500 text-slate-950 hover:bg-emerald-400 cursor-pointer"
+                className="px-3 py-1 text-xs font-semibold rounded-lg bg-emerald-600 text-white hover:bg-emerald-700 cursor-pointer transition-colors"
               >
                 Sonar línea/acorde
               </button>
@@ -784,12 +784,12 @@ export default function FretboardVisualizer({
 
       {/* Playback Controls */}
       <div className="flex flex-wrap gap-3 items-end">
-        <label className="flex flex-col text-xs text-slate-400">
+        <label className="flex flex-col text-xs font-medium text-muted">
           Patrón
           <select
             value={movement}
             onChange={(e) => setMovement(e.target.value as MovementPattern)}
-            className="mt-1 px-2 py-1 text-sm rounded bg-slate-800 text-slate-100 border border-slate-700"
+            className="mt-1 px-2.5 py-1.5 text-sm rounded-lg bg-surface text-ink border border-line focus:border-accent focus:outline-none"
           >
             <option value="up_down">Subiendo y bajando</option>
             <option value="thirds">Terceras</option>
@@ -799,7 +799,7 @@ export default function FretboardVisualizer({
           </select>
         </label>
 
-        <label className="flex flex-col text-xs text-slate-400 tabular-nums">
+        <label className="flex flex-col text-xs font-medium text-muted tabular-nums">
           BPM: {bpm}
           <input
             type="range"
@@ -807,15 +807,15 @@ export default function FretboardVisualizer({
             max={240}
             value={bpm}
             onChange={(e) => setBpm(Number(e.target.value))}
-            className="mt-1 w-32 accent-indigo-500"
+            className="mt-1.5 w-32 accent-accent"
           />
         </label>
 
         <button
           type="button"
           onClick={() => (isPlaying ? stopPlayback() : startPlayback())}
-          className={`px-4 py-1.5 text-sm font-semibold rounded cursor-pointer ${
-            isPlaying ? 'bg-red-600 text-white' : 'bg-indigo-600 text-white'
+          className={`px-4 py-1.5 text-sm font-semibold rounded-lg cursor-pointer transition-colors ${
+            isPlaying ? 'bg-rose-600 text-white hover:bg-rose-700' : 'bg-accent text-white hover:bg-accent-hover'
           }`}
         >
           {isPlaying ? 'Detener' : 'Reproducir'}
@@ -824,18 +824,18 @@ export default function FretboardVisualizer({
         <button
           type="button"
           onClick={() => setDroneOn((v) => !v)}
-          className={`px-3 py-1.5 text-xs font-semibold rounded cursor-pointer ${
+          className={`px-3 py-1.5 text-xs font-semibold rounded-lg border cursor-pointer transition-colors ${
             droneOn
-              ? 'bg-emerald-500 text-slate-900'
-              : 'bg-slate-800 text-slate-100 border border-slate-700'
+              ? 'bg-emerald-600 text-white border-emerald-600'
+              : 'bg-surface text-ink border-line hover:border-accent/50'
           }`}
         >
           {droneOn ? 'Bordón: ON' : 'Bordón (Tónica + 5ª)'}
         </button>
       </div>
 
-      {/* SVG Neck */}
-      <div className="overflow-x-auto bg-slate-900/60 rounded-lg border border-slate-800 p-2">
+      {/* SVG Neck (kept dark slate inside rounded-xl frame for crisp fret/dot contrast) */}
+      <div className="w-full max-w-full overflow-x-auto bg-[#1E242B] rounded-xl border border-line p-3">
         <svg
           width={svgWidth}
           height={svgHeight}
@@ -1004,56 +1004,56 @@ export default function FretboardVisualizer({
       </div>
 
       {/* Leyenda de colores y funciones armónicas */}
-      <div className="flex flex-wrap items-center gap-4 text-xs text-slate-300 px-3.5 py-2.5 bg-slate-900/70 rounded-lg border border-slate-800">
-        <span className="font-semibold text-slate-400">Leyenda armónica:</span>
+      <div className="flex flex-wrap items-center gap-4 text-xs text-muted px-3.5 py-2.5 bg-subtle/70 rounded-xl border border-line">
+        <span className="font-semibold text-ink">Leyenda armónica:</span>
         <span className="inline-flex items-center gap-1.5">
-          <span className="w-3.5 h-3.5 rounded-full bg-[#f97316] inline-block shadow-xs" />
+          <span className="w-3 h-3 rounded-full bg-[#f97316] inline-block" />
           <span>Tónica (Root / R)</span>
         </span>
         <span className="inline-flex items-center gap-1.5">
-          <span className="w-3.5 h-3.5 rounded-full bg-[#10b981] inline-block shadow-xs" />
+          <span className="w-3 h-3 rounded-full bg-[#10b981] inline-block" />
           <span>Notas guía (3ª / 7ª)</span>
         </span>
         <span className="inline-flex items-center gap-1.5">
-          <span className="w-3.5 h-3.5 rounded-full bg-[#6366f1] inline-block shadow-xs" />
+          <span className="w-3 h-3 rounded-full bg-[#6366f1] inline-block" />
           <span>Tensiones / Grados</span>
         </span>
         <span className="inline-flex items-center gap-1.5">
-          <span className="w-3.5 h-3.5 rounded-full bg-[#22d3ee] inline-block shadow-xs" />
+          <span className="w-3 h-3 rounded-full bg-[#22d3ee] inline-block" />
           <span>Acorde en foco</span>
         </span>
         <span className="inline-flex items-center gap-1.5">
-          <span className="w-3.5 h-3.5 rounded-full bg-[#facc15] inline-block shadow-xs" />
+          <span className="w-3 h-3 rounded-full bg-[#facc15] inline-block" />
           <span>Sonando en vivo</span>
         </span>
       </div>
 
       {detectMode && (
-        <div className="flex flex-col gap-2 bg-slate-900/60 rounded-lg border border-slate-800 p-3">
-          <div className="flex items-center justify-between gap-2">
-            <span className="text-xs text-slate-400">
-              Notas seleccionadas: {selectedFrets.length}
+        <div className="flex flex-col gap-2 bg-subtle/70 rounded-xl border border-line p-3.5">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <span className="text-xs text-muted">
+              Notas seleccionadas: <strong className="text-ink">{selectedFrets.length}</strong>
             </span>
             <div className="flex gap-2">
               <button
                 type="button"
                 onClick={runDetection}
                 disabled={selectedFrets.length < 3}
-                className="px-3 py-1 text-xs font-semibold rounded bg-indigo-600 text-white disabled:opacity-40"
+                className="px-3 py-1 text-xs font-semibold rounded-lg bg-accent text-white hover:bg-accent-hover disabled:opacity-40 cursor-pointer"
               >
                 Detectar escalas
               </button>
               <button
                 type="button"
                 onClick={() => { setSelectedFrets([]); setDetectedScales([]); }}
-                className="px-3 py-1 text-xs font-semibold rounded bg-slate-800 text-slate-100 border border-slate-700"
+                className="px-3 py-1 text-xs font-semibold rounded-lg bg-surface text-ink border border-line hover:border-accent/50 cursor-pointer"
               >
                 Limpiar
               </button>
             </div>
           </div>
           {detectedScales.length > 0 && (
-            <div className="flex flex-wrap gap-2 text-xs text-emerald-300">
+            <div className="flex flex-wrap gap-2 text-xs font-medium text-emerald-700">
               {detectedScales.map((match, i) => (
                 <span key={`${match.scale.id}-${match.root}-${i}`}>
                   {match.label}
@@ -1066,8 +1066,8 @@ export default function FretboardVisualizer({
       )}
 
       {diatonicChords.length > 0 && !guitarChordOverlay && !bassHarmonyMode && (
-        <div className="flex flex-col gap-2 bg-slate-900/60 rounded-lg border border-slate-800 p-3">
-          <span className="text-xs text-slate-400">
+        <div className="flex flex-col gap-2 bg-subtle/70 rounded-xl border border-line p-3.5">
+          <span className="text-xs font-medium text-muted">
             Acordes diatónicos{scaleName ? ` · ${scaleName}` : ''}
           </span>
           <div className="flex flex-wrap gap-1.5">
@@ -1080,10 +1080,10 @@ export default function FretboardVisualizer({
                   key={`chord-${chord.degree}`}
                   type="button"
                   onClick={() => playChordDegree(chord)}
-                  className={`px-3 py-1 text-xs font-semibold rounded border cursor-pointer ${
+                  className={`px-3 py-1.5 text-xs font-semibold rounded-lg border cursor-pointer transition-colors ${
                     active
-                      ? 'bg-cyan-500 text-slate-900 border-cyan-400'
-                      : 'bg-slate-800 text-slate-100 border-slate-700 hover:bg-slate-700'
+                      ? 'bg-accent text-white border-accent'
+                      : 'bg-surface text-ink border-line hover:border-accent/50'
                   }`}
                 >
                   {chord.degree}. {chord.name}

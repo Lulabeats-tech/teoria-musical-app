@@ -5,6 +5,7 @@ export type FocusStep = 1 | 2 | 3;
 interface FocusModeBarProps {
   activeStep: FocusStep;
   contextTitle?: string;
+  backLabel?: string;
   onBackToMap: () => void;
   onGoStep1Theory?: () => void;
   onGoStep2Practice?: () => void;
@@ -16,6 +17,7 @@ interface FocusModeBarProps {
 export function FocusModeBar({
   activeStep,
   contextTitle,
+  backLabel = "Volver al Mapa",
   onBackToMap,
   onGoStep1Theory,
   onGoStep2Practice,
@@ -40,17 +42,17 @@ export function FocusModeBar({
     <div
       role="navigation"
       aria-label="Guía de estudio en 3 pasos"
-      className="bg-surface border-b border-line print:hidden"
+      className="sticky top-12 z-30 bg-surface border-b border-line print:hidden"
     >
       <div className="max-w-[1440px] mx-auto px-4 md:px-6 lg:px-8 py-2.5 flex flex-wrap items-center justify-between gap-3">
         <div className="flex items-center gap-3 min-w-0">
           <button
             type="button"
             onClick={onBackToMap}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-ink bg-canvas border border-line hover:border-accent/60 hover:text-accent rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-ink bg-canvas border border-line hover:border-accent/60 hover:text-accent rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer max-w-[320px]"
           >
-            <ArrowLeft className="w-3.5 h-3.5" aria-hidden="true" />
-            <span>Volver al Mapa</span>
+            <ArrowLeft className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+            <span className="truncate">{backLabel}</span>
           </button>
 
           {contextTitle && (

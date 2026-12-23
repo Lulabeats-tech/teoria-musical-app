@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { BookOpen, Copy, Check, Minus, Music2, Plus, RotateCcw, Square, Volume2 } from "lucide-react";
-import { playChord } from "../lib/audio";
+import { playChord, STOP_ALL_AUDIO_EVENT } from "../lib/audio";
 import {
   CHORDPRO_PRESETS,
   formatChordNotation,
@@ -31,7 +31,17 @@ export function SongbookPanel() {
   };
 
   useEffect(() => {
+    const onStop = () => {
+      if (timerRef.current !== null) {
+        window.clearInterval(timerRef.current);
+        timerRef.current = null;
+      }
+      setIsPlaying(false);
+      setActiveChordIdx(null);
+    };
+    window.addEventListener(STOP_ALL_AUDIO_EVENT, onStop);
     return () => {
+      window.removeEventListener(STOP_ALL_AUDIO_EVENT, onStop);
       if (timerRef.current !== null) window.clearInterval(timerRef.current);
     };
   }, []);

@@ -1,5 +1,6 @@
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Accidental, Beam, Formatter, Renderer, Stave, StaveNote, Voice } from "vexflow";
+import { sanitizeMidisForProfile } from "../lib/InstrumentRangeValidator";
 
 export interface VexScoreEvent {
   midis: number[];
@@ -147,7 +148,8 @@ function midiToVexKeyWithKeySig(
   useFlats: boolean,
   keyAccByLetter: Record<string, "#" | "b">
 ): { key: string; accidental: string | null } {
-  const clamped = Math.max(24, Math.min(96, Math.round(midi)));
+  const safeMidi = Number.isFinite(midi) ? midi : 60;
+  const clamped = Math.max(24, Math.min(96, Math.round(safeMidi)));
   const pc = ((clamped % 12) + 12) % 12;
   const octave = Math.floor(clamped / 12) - 1;
   const spelling = (useFlats ? FLAT_SPELLING : SHARP_SPELLING)[pc];
@@ -199,6 +201,21 @@ export function VexFlowScore({
   onNoteClick
 }: VexFlowScoreProps) {
   const containerRef = useRef<HTMLDivElement>(null);
+  const [containerWidth, setContainerWidth] = useState<number>(0);
+
+  useEffect(() => {
+    const el = containerRef.current;
+    if (!el) return;
+    const measure = () => {
+      const w = Math.floor(el.parentElement?.clientWidth ?? el.clientWidth ?? 0);
+      if (w > 50) setContainerWidth((prev) => (prev === w ? prev : w));
+    };
+    measure();
+    if (typeof ResizeObserver === "undefined") return;
+    const ro = new ResizeObserver(measure);
+    ro.observe(el.parentElement ?? el);
+    return () => ro.disconnect();
+  }, [events.length]);
 
   useEffect(() => {
     const el = containerRef.current;
@@ -206,6 +223,13 @@ export function VexFlowScore({
     el.innerHTML = "";
     if (!events || events.length === 0) return;
 
+    const measuredWidth = Math.floor(el.parentElement?.clientWidth ?? el.clientWidth ?? containerWidth);
+    if (measuredWidth <= 50) {
+      // Wait for container to become visible with valid width via ResizeObserver
+      return;
+    }
+
+    const cleanupHandlers: Array<{ el: SVGGElement; fn: () => void }> = [];
     const noteSpacing = events.length > 10 ? 48 : events.length > 6 ? 62 : 76;
     const width = Math.max(360, events.length * noteSpacing + 128);
 
@@ -247,9 +271,14 @@ export function VexFlowScore({
 
       const staveNotes = events.map((ev, idx) => {
         const dur = ev.duration ?? "8";
-        const baseMidis = ev.midis.length > 0 ? ev.midis : [60];
+        const baseMidis = sanitizeMidisForProfile(
+          ev.midis,
+          clef === "bass" ? "bass" : "piano",
+          clef === "bass" ? 48 : 60
+        );
+        const safeTranspose = Number.isFinite(transposeSemitones) ? transposeSemitones : 0;
         const displayMidis =
-          transposeSemitones !== 0 ? baseMidis.map((m) => m + transposeSemitones) : baseMidis;
+          safeTranspose !== 0 ? baseMidis.map((m) => m + safeTranspose) : baseMidis;
         const converted = displayMidis.map((m) =>
           midiToVexKeyWithKeySig(m, useFlats, keyAccByLetter)
         );
@@ -353,19 +382,31 @@ export function VexFlowScore({
       });
       context.restore();
 
-      // Attach click handlers cleanly returning ORIGINAL CONCERT PITCH events[idx].midis
+      // Attach click handlers cleanly returning sanitized ORIGINAL CONCERT PITCH midis
       if (onNoteClick && svg) {
         const noteEls = svg.querySelectorAll(".vf-stavenote");
         noteEls.forEach((node, idx) => {
           if (!events[idx]) return;
           const g = node as SVGGElement;
           g.style.cursor = "pointer";
-          g.addEventListener("click", () => onNoteClick(idx, events[idx].midis));
+          const fn = () => {
+            const safe = sanitizeMidisForProfile(events[idx].midis, undefined, 60);
+            onNoteClick(idx, safe);
+          };
+          g.addEventListener("click", fn);
+          cleanupHandlers.push({ el: g, fn });
         });
       }
     } catch {
       // Fail gracefully without breaking surrounding layout
     }
+
+    return () => {
+      for (const h of cleanupHandlers) {
+        h.el.removeEventListener("click", h.fn);
+      }
+      el.innerHTML = "";
+    };
   }, [
     events,
     clef,
@@ -377,13 +418,14 @@ export function VexFlowScore({
     preferFlats,
     beamSize,
     height,
-    onNoteClick
+    onNoteClick,
+    containerWidth
   ]);
 
   const hasHeader = Boolean(title || subtitle || showClefToggle || onClefChange);
 
   return (
-    <div className="bg-surface border border-line rounded-xl p-3 overflow-x-auto">
+    <div className="bg-surface border border-line rounded-xl p-3 w-full max-w-full overflow-x-auto">
       {hasHeader && (
         <div className="flex flex-wrap items-center justify-between gap-2 px-1 pb-2">
           <div className="min-w-0">
@@ -416,7 +458,13 @@ export function VexFlowScore({
           )}
         </div>
       )}
-      <div ref={containerRef} className="min-w-fit flex items-center" />
+      {!events || events.length === 0 ? (
+        <div className="py-6 text-center text-xs text-muted">
+          Sin notas para graficar en este patrón.
+        </div>
+      ) : (
+        <div ref={containerRef} className="min-w-fit flex items-center" />
+      )}
     </div>
   );
 }

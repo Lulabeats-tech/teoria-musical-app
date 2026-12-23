@@ -312,9 +312,9 @@ export function Piano88({
   };
 
   return (
-    <div className={`flex flex-col gap-2 ${className}`}>
+    <div className={`flex flex-col gap-2.5 w-full max-w-full ${className}`}>
       {showMinimap && (
-        <div className="relative h-6 rounded-md bg-slate-800/60 border border-slate-700 overflow-hidden">
+        <div className="relative h-7 rounded-lg bg-subtle border border-line overflow-hidden">
           {octaveBlocks.map((block) => {
             const leftPct = (block.startWhiteIdx / whites.length) * 100;
             const widthPct = (block.whiteCount / whites.length) * 100;
@@ -325,10 +325,10 @@ export function Piano88({
                 type="button"
                 onClick={() => scrollToMidi(block.targetMidi)}
                 style={{ left: `${leftPct}%`, width: `${widthPct}%` }}
-                className={`absolute inset-y-0 flex items-center justify-center text-[10px] font-semibold border-r border-slate-700 transition-colors cursor-pointer ${
+                className={`absolute inset-y-0 flex items-center justify-center text-[10px] font-semibold border-r border-line last:border-r-0 transition-colors cursor-pointer ${
                   active
-                    ? "bg-amber-400 text-slate-900"
-                    : "bg-transparent text-slate-400 hover:bg-slate-700/60"
+                    ? "bg-accent text-white"
+                    : "bg-transparent text-muted hover:bg-surface/80 hover:text-ink"
                 }`}
                 title={`Ir a ${block.label}`}
               >
@@ -341,7 +341,7 @@ export function Piano88({
 
       <div
         ref={scrollContainerRef}
-        className="overflow-x-auto pb-2 select-none"
+        className="w-full overflow-x-auto pb-2 select-none max-w-full"
         style={{ scrollbarWidth: "thin" }}
       >
         <div
@@ -356,31 +356,31 @@ export function Piano88({
         </div>
       </div>
 
-      <div className="flex flex-wrap items-center gap-3 text-[11px] text-slate-400">
-        <span className="flex items-center gap-1">
-          <span className="w-3 h-3 rounded bg-blue-500" />
+      <div className="flex flex-wrap items-center gap-3 text-[11px] text-muted">
+        <span className="flex items-center gap-1.5">
+          <span className="w-2.5 h-2.5 rounded-sm bg-blue-500" />
           RH
         </span>
-        <span className="flex items-center gap-1">
-          <span className="w-3 h-3 rounded bg-violet-500" />
+        <span className="flex items-center gap-1.5">
+          <span className="w-2.5 h-2.5 rounded-sm bg-violet-500" />
           LH
         </span>
-        <span className="flex items-center gap-1">
-          <span className="w-3 h-3 rounded bg-indigo-500" />
+        <span className="flex items-center gap-1.5">
+          <span className="w-2.5 h-2.5 rounded-sm bg-indigo-500" />
           Ambas
         </span>
-        <span className="flex items-center gap-1">
-          <span className="w-3 h-3 rounded bg-amber-400" />
+        <span className="flex items-center gap-1.5">
+          <span className="w-2.5 h-2.5 rounded-sm bg-amber-400" />
           Paso activo
         </span>
         {selectionMode && (
-          <span className="flex items-center gap-1">
-            <span className="w-3 h-3 rounded bg-emerald-500" />
+          <span className="flex items-center gap-1.5">
+            <span className="w-2.5 h-2.5 rounded-sm bg-emerald-500" />
             Seleccionada
           </span>
         )}
         {selectionMode && (
-          <span className="ml-auto font-mono text-emerald-400">
+          <span className="ml-auto font-mono font-semibold text-emerald-700">
             {selection.length} seleccionada{selection.length === 1 ? "" : "s"}
           </span>
         )}

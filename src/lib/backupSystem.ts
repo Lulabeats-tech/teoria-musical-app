@@ -1,4 +1,5 @@
 import type { FsrsCard } from "./fsrsScheduler";
+import { normalizeKeyList } from "./noteNames";
 import {
   DEFAULT_PROGRESS,
   STORAGE_KEYS,
@@ -13,6 +14,18 @@ export interface StorageLike {
   getItem(key: string): string | null;
   setItem(key: string, value: string): void;
   removeItem?(key: string): void;
+  length?: number;
+  key?(index: number): string | null;
+}
+
+export const CUADERNO_NAMESPACE_PREFIX = "cuaderno-musical:";
+export const STUDY_PATH_PROGRESS_PREFIX = "cuaderno-musical:progress:";
+
+export interface StudyPathTopicSnapshot {
+  keys: string[];
+  notes: string;
+  completed: boolean;
+  updatedAt?: string;
 }
 
 export interface GuidedRoadmapSnapshot {
@@ -49,6 +62,8 @@ export interface UnifiedBackupModules {
   coker18: string[];
   scoreVisualStyle: "editorial" | "realbook" | null;
   instrumentPreferences: InstrumentPreferencesSnapshot;
+  studyPathsProgress?: Record<string, StudyPathTopicSnapshot>;
+  cuadernoNamespace?: Record<string, string>;
 }
 
 export interface UnifiedBackupPayload {
@@ -77,6 +92,7 @@ export interface BackupSummaryCounts {
   skillTreeNodesCount: number;
   roadmapCompletedDays: number;
   cokerDoneCount: number;
+  studyPathsTopicsCount: number;
   weeklyMinutesTotal: number;
   instrumentLabel: string;
 }
@@ -222,6 +238,73 @@ function sanitizeCoker18(raw: unknown): string[] {
   ).slice(0, 50);
 }
 
+function sanitizeStudyPathsProgress(raw: unknown): Record<string, StudyPathTopicSnapshot> {
+  if (!raw || typeof raw !== "object" || Array.isArray(raw)) return {};
+  const out: Record<string, StudyPathTopicSnapshot> = {};
+  for (const [k, v] of Object.entries(raw as Record<string, unknown>)) {
+    if (!v || typeof v !== "object" || Array.isArray(v)) continue;
+    const topicId = k.startsWith(STUDY_PATH_PROGRESS_PREFIX)
+      ? k.slice(STUDY_PATH_PROGRESS_PREFIX.length)
+      : k;
+    if (!topicId) continue;
+    const rec = v as Partial<StudyPathTopicSnapshot>;
+    out[topicId.slice(0, 120)] = {
+      keys: normalizeKeyList(rec.keys).slice(0, 12),
+      notes: typeof rec.notes === "string" ? rec.notes.slice(0, 8000) : "",
+      completed: Boolean(rec.completed),
+      updatedAt: typeof rec.updatedAt === "string" ? rec.updatedAt : undefined,
+    };
+  }
+  return out;
+}
+
+function sanitizeCuadernoNamespace(raw: unknown): Record<string, string> {
+  if (!raw || typeof raw !== "object" || Array.isArray(raw)) return {};
+  const out: Record<string, string> = {};
+  for (const [k, v] of Object.entries(raw as Record<string, unknown>)) {
+    if (!k.startsWith(CUADERNO_NAMESPACE_PREFIX)) continue;
+    if (typeof v !== "string") continue;
+    out[k.slice(0, 160)] = v.slice(0, 32000);
+  }
+  return out;
+}
+
+function readCuadernoNamespaceFromStorage(
+  storage: StorageLike | null
+): Record<string, string> {
+  if (!storage || typeof storage.length !== "number" || typeof storage.key !== "function") {
+    return {};
+  }
+  const out: Record<string, string> = {};
+  for (let i = 0; i < storage.length; i++) {
+    const k = storage.key(i);
+    if (!k || !k.startsWith(CUADERNO_NAMESPACE_PREFIX)) continue;
+    const raw = storage.getItem(k);
+    if (typeof raw === "string") {
+      out[k] = raw;
+    }
+  }
+  return sanitizeCuadernoNamespace(out);
+}
+
+function readStudyPathsProgressFromStorage(
+  storage: StorageLike | null
+): Record<string, StudyPathTopicSnapshot> {
+  if (!storage || typeof storage.length !== "number" || typeof storage.key !== "function") {
+    return {};
+  }
+  const collected: Record<string, unknown> = {};
+  for (let i = 0; i < storage.length; i++) {
+    const k = storage.key(i);
+    if (!k || !k.startsWith(STUDY_PATH_PROGRESS_PREFIX)) continue;
+    const parsed = safeReadJSON<unknown>(storage, k);
+    if (parsed && typeof parsed === "object") {
+      collected[k] = parsed;
+    }
+  }
+  return sanitizeStudyPathsProgress(collected);
+}
+
 function sanitizeInstrumentPreferences(raw: unknown): InstrumentPreferencesSnapshot {
   const r = raw && typeof raw === "object" ? (raw as Partial<InstrumentPreferencesSnapshot>) : {};
   const focus =
@@ -296,6 +379,8 @@ export function collectUnifiedPayload(
     coker18: sanitizeCoker18(safeReadJSON(storage, STORAGE_KEYS.COKER_18)),
     scoreVisualStyle,
     instrumentPreferences: readInstrumentPreferencesFromStorage(storage),
+    studyPathsProgress: readStudyPathsProgressFromStorage(storage),
+    cuadernoNamespace: readCuadernoNamespaceFromStorage(storage),
   };
 
   return { progress, modules };
@@ -353,6 +438,7 @@ export function summarizeBackupPayload(payload: UnifiedBackupPayload): BackupSum
     skillTreeNodesCount: Object.keys(payload.modules.skillTree).length,
     roadmapCompletedDays: payload.modules.guidedRoadmap?.completedDays ?? 0,
     cokerDoneCount: payload.modules.coker18.length,
+    studyPathsTopicsCount: Object.keys(payload.modules.studyPathsProgress ?? {}).length,
     weeklyMinutesTotal,
     instrumentLabel: instLabel,
   };
@@ -438,6 +524,8 @@ export function parseAndValidateUnifiedBackup(raw: string): BackupValidationResu
         ? rawModules.scoreVisualStyle
         : null,
     instrumentPreferences: sanitizeInstrumentPreferences(rawModules.instrumentPreferences),
+    studyPathsProgress: sanitizeStudyPathsProgress(rawModules.studyPathsProgress),
+    cuadernoNamespace: sanitizeCuadernoNamespace(rawModules.cuadernoNamespace),
   };
 
   const payload: UnifiedBackupPayload = { progress, modules };
@@ -552,6 +640,54 @@ export function restoreUnifiedBackup(
     storage.setItem(STORAGE_KEYS.SCORE_CLEF, pref.clef);
     storage.setItem(STORAGE_KEYS.ACTIVE_KEY_PC, String(pref.activeKeyPc));
     storage.setItem(STORAGE_KEYS.DAILY_KEYS, JSON.stringify(pref.dailyKeys));
+
+    const studyPathsMap = modules.studyPathsProgress ?? {};
+    const nsMap = modules.cuadernoNamespace ?? {};
+    const hasStudyPathsData = Object.keys(studyPathsMap).length > 0;
+    const hasNamespaceData = Object.keys(nsMap).length > 0;
+    if (
+      !preserveMissing &&
+      storage.removeItem &&
+      typeof storage.length === "number" &&
+      typeof storage.key === "function"
+    ) {
+      const toRemove: string[] = [];
+      for (let i = 0; i < storage.length; i++) {
+        const k = storage.key(i);
+        if (k && k.startsWith(CUADERNO_NAMESPACE_PREFIX)) {
+          toRemove.push(k);
+        }
+      }
+      for (const k of toRemove) {
+        storage.removeItem(k);
+      }
+    }
+    if (hasNamespaceData) {
+      for (const [k, rawVal] of Object.entries(nsMap)) {
+        if (k.startsWith(STUDY_PATH_PROGRESS_PREFIX)) {
+          try {
+            const parsed = JSON.parse(rawVal) as Partial<StudyPathTopicSnapshot>;
+            const normalized = {
+              ...parsed,
+              keys: normalizeKeyList(parsed.keys),
+            };
+            storage.setItem(k, JSON.stringify(normalized));
+          } catch {
+            storage.setItem(k, rawVal);
+          }
+        } else {
+          storage.setItem(k, rawVal);
+        }
+      }
+    }
+    if (hasStudyPathsData) {
+      for (const [topicId, snapshot] of Object.entries(studyPathsMap)) {
+        storage.setItem(
+          `${STUDY_PATH_PROGRESS_PREFIX}${topicId}`,
+          JSON.stringify({ ...snapshot, keys: normalizeKeyList(snapshot.keys) })
+        );
+      }
+    }
   }
 
   if (typeof window !== "undefined") {
@@ -646,6 +782,15 @@ export function getPersistenceInventory(
       category: "Práctica",
       hasData: s.cokerDoneCount > 0,
       detail: `${s.cokerDoneCount} actividades completadas`,
+    },
+    {
+      key: `${CUADERNO_NAMESPACE_PREFIX}*`,
+      label: "Los 3 Caminos y sesión activa (12 tonos, notas, tempo)",
+      category: "Progreso",
+      hasData:
+        s.studyPathsTopicsCount > 0 ||
+        Object.keys(payload.modules.cuadernoNamespace ?? {}).length > 0,
+      detail: `${s.studyPathsTopicsCount} temas · ${Object.keys(payload.modules.cuadernoNamespace ?? {}).length} claves`,
     },
     {
       key: STORAGE_KEYS.INSTRUMENT_FOCUS,

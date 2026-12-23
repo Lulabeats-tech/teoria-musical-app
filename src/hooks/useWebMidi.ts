@@ -95,20 +95,23 @@ export function useWebMidi(options: UseWebMidiOptions = {}): UseWebMidiResult {
     if (!supported || !enabled) return;
     let active = true;
 
-    navigator
-      .requestMIDIAccess()
-      .then((access) => {
-        if (!active) return;
-        accessRef.current = access;
-        bindInputs(access);
-        access.onstatechange = () => {
-          if (!active || !accessRef.current) return;
-          bindInputs(accessRef.current);
-        };
-      })
-      .catch(() => {
-        // Silent fallback when Web MIDI is denied or unsupported in iframe
-      });
+    try {
+      Promise.resolve(navigator.requestMIDIAccess())
+        .then((access) => {
+          if (!active) return;
+          accessRef.current = access;
+          bindInputs(access);
+          access.onstatechange = () => {
+            if (!active || !accessRef.current) return;
+            bindInputs(accessRef.current);
+          };
+        })
+        .catch(() => {
+          // Silent fallback when Web MIDI is denied or unsupported in iframe
+        });
+    } catch {
+      // Synchronous SecurityError in restricted iframe contexts
+    }
 
     return () => {
       active = false;

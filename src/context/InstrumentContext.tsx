@@ -9,6 +9,8 @@ import {
 } from "react";
 import { ArrowLeftRight } from "lucide-react";
 import { STORAGE_KEYS, STORAGE_SYNC_EVENTS } from "../lib/storage";
+import { pcToCanonicalKey } from "../lib/noteNames";
+import { writeStudySession } from "../lib/sessionState";
 
 export type InstrumentFocus = "piano" | "guitar" | "bass" | "melodic" | "theory";
 export type InstrumentProfile = InstrumentFocus | "percussion";
@@ -322,7 +324,8 @@ export function InstrumentProvider({ children }: { children: ReactNode }) {
   }, []);
 
   const setActiveKeyPc = useCallback((pc: number) => {
-    const normalized = ((pc % 12) + 12) % 12;
+    const safe = Number.isFinite(pc) ? Math.trunc(pc) : 0;
+    const normalized = ((safe % 12) + 12) % 12;
     setActiveKeyPcState(normalized);
     if (typeof window !== "undefined") {
       try {
@@ -330,11 +333,15 @@ export function InstrumentProvider({ children }: { children: ReactNode }) {
       } catch {
         // Ignore storage write failure
       }
+      writeStudySession({ rootKey: pcToCanonicalKey(normalized) });
     }
   }, []);
 
   const setDailyKeys = useCallback((keys: number[]) => {
-    const cleaned = keys.map((k) => ((k % 12) + 12) % 12);
+    const cleaned = keys.map((k) => {
+      const safe = Number.isFinite(k) ? Math.trunc(k) : 0;
+      return ((safe % 12) + 12) % 12;
+    });
     setDailyKeysState(cleaned);
     if (typeof window !== "undefined") {
       try {

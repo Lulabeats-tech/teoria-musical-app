@@ -4,7 +4,13 @@ import {
   BRAZILIAN_PROGRESSIONS,
   transposeBrazilianProgression,
 } from "../lib/brazilianHarmonyEngine";
-import { NOTE_NAMES, playBassNote, playChord, playPianoNote } from "../lib/audio";
+import {
+  NOTE_NAMES,
+  STOP_ALL_AUDIO_EVENT,
+  playBassNote,
+  playChord,
+  playPianoNote,
+} from "../lib/audio";
 
 export function BrazilianHarmonyLab() {
   const [presetId, setPresetId] = useState<string>(BRAZILIAN_PROGRESSIONS[0].id);
@@ -37,7 +43,14 @@ export function BrazilianHarmonyLab() {
     setActiveLevadaStep(null);
   };
 
-  useEffect(() => () => stopPlayback(), []);
+  useEffect(() => {
+    const onStop = () => stopPlayback();
+    window.addEventListener(STOP_ALL_AUDIO_EVENT, onStop);
+    return () => {
+      window.removeEventListener(STOP_ALL_AUDIO_EVENT, onStop);
+      stopPlayback();
+    };
+  }, []);
 
   const handleSelectPreset = (id: string) => {
     stopPlayback();

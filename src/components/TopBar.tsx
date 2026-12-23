@@ -1,11 +1,9 @@
 import { useEffect, useRef, useState } from "react";
 import {
-  ChevronDown,
   Database,
   Menu,
-  PanelLeftClose,
-  PanelLeftOpen,
   Search,
+  Settings,
   ShieldCheck,
   VolumeX,
 } from "lucide-react";
@@ -32,28 +30,20 @@ export type AppTab =
 export type PrimaryPillar = "mapa" | "biblioteca" | "cabina";
 
 interface TopBarProps {
-  activeTab: AppTab;
-  activePillar: PrimaryPillar;
+  activeTab?: AppTab;
+  activePillar?: PrimaryPillar;
   sidebarOpen: boolean;
   onToggleSidebar: () => void;
-  onSelectPillar: (pillar: PrimaryPillar) => void;
+  onSelectPillar?: (pillar: PrimaryPillar) => void;
   onNavigateHome: () => void;
   onOpenSearch: () => void;
   onOpenQA?: () => void;
   onOpenBackup?: () => void;
 }
 
-const PILLAR_ITEMS: Array<{ id: PrimaryPillar; label: string }> = [
-  { id: "mapa", label: "Mi Mapa y Hoy" },
-  { id: "biblioteca", label: "Biblioteca y Autores" },
-  { id: "cabina", label: "Cabina Libre" },
-];
-
 export function TopBar({
-  activePillar,
   sidebarOpen,
   onToggleSidebar,
-  onSelectPillar,
   onNavigateHome,
   onOpenSearch,
   onOpenQA,
@@ -67,18 +57,18 @@ export function TopBar({
     dailyKeys,
   } = useInstrument();
   const dailySet = new Set(dailyKeys);
-  const [toolsOpen, setToolsOpen] = useState(false);
+  const [settingsOpen, setSettingsOpen] = useState(false);
   const menuRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    if (!toolsOpen) return;
+    if (!settingsOpen) return;
     const onOutside = (e: MouseEvent) => {
       if (menuRef.current && !menuRef.current.contains(e.target as Node)) {
-        setToolsOpen(false);
+        setSettingsOpen(false);
       }
     };
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") setToolsOpen(false);
+      if (e.key === "Escape") setSettingsOpen(false);
     };
     window.addEventListener("mousedown", onOutside);
     window.addEventListener("keydown", onKey);
@@ -86,67 +76,35 @@ export function TopBar({
       window.removeEventListener("mousedown", onOutside);
       window.removeEventListener("keydown", onKey);
     };
-  }, [toolsOpen]);
+  }, [settingsOpen]);
 
   return (
     <header className="sticky top-0 z-40 bg-surface/95 backdrop-blur-sm border-b border-line print:hidden">
-      <div className="w-full px-4 md:px-6 h-16 flex items-center justify-between gap-4">
-        {/* Zone 1: Menu toggle + Single-element Brand Wordmark */}
-        <div className="flex items-center gap-2.5 shrink-0">
+      <div className="w-full px-3 sm:px-5 h-12 flex items-center justify-between gap-2 sm:gap-4">
+        {/* Izquierda: Menú desplegable "Temario y Libros" */}
+        <div className="flex items-center gap-2 shrink-0 min-w-0">
           <button
             type="button"
             onClick={onToggleSidebar}
-            className="inline-flex items-center justify-center w-9 h-9 text-ink hover:bg-subtle rounded-lg transition-colors cursor-pointer shrink-0"
-            aria-label={sidebarOpen ? "Ocultar menú lateral" : "Mostrar menú lateral"}
-            title={sidebarOpen ? "Ocultar menú lateral" : "Mostrar menú lateral"}
+            aria-expanded={sidebarOpen}
+            aria-label={sidebarOpen ? "Cerrar Temario y Libros" : "Abrir Temario y Libros"}
+            className="inline-flex items-center gap-2 h-8 px-2.5 sm:px-3 rounded-lg bg-canvas border border-line hover:border-accent/50 hover:bg-subtle text-ink text-xs font-semibold transition-colors whitespace-nowrap shrink-0 cursor-pointer"
           >
-            <span className="hidden lg:inline-flex">
-              {sidebarOpen ? (
-                <PanelLeftClose className="w-4 h-4" aria-hidden="true" />
-              ) : (
-                <PanelLeftOpen className="w-4 h-4" aria-hidden="true" />
-              )}
-            </span>
-            <span className="lg:hidden inline-flex">
-              <Menu className="w-4 h-4" aria-hidden="true" />
-            </span>
+            <Menu className="w-4 h-4 text-accent shrink-0" aria-hidden="true" />
+            <span className="hidden xs:inline sm:inline">Temario y Libros</span>
           </button>
 
           <button
             type="button"
             onClick={onNavigateHome}
-            className="font-display text-base md:text-lg font-semibold tracking-tight text-ink whitespace-nowrap cursor-pointer hover:text-accent transition-colors shrink-0"
+            className="hidden md:inline-flex font-display text-sm font-semibold tracking-tight text-muted hover:text-ink whitespace-nowrap cursor-pointer transition-colors shrink-0"
           >
             Cuaderno Musical
           </button>
         </div>
 
-        {/* Zone 2: 3 Clear Main Pillars */}
-        <nav
-          aria-label="Navegación principal"
-          className="hidden lg:flex items-center gap-6"
-        >
-          {PILLAR_ITEMS.map((item) => {
-            const active = activePillar === item.id;
-            return (
-              <button
-                key={item.id}
-                type="button"
-                onClick={() => onSelectPillar(item.id)}
-                className={`py-1.5 text-sm whitespace-nowrap shrink-0 transition-colors cursor-pointer border-b-2 ${
-                  active
-                    ? "text-accent font-semibold border-accent"
-                    : "text-muted font-medium border-transparent hover:text-ink"
-                }`}
-              >
-                {item.label}
-              </button>
-            );
-          })}
-        </nav>
-
-        {/* Zone 3: Essential Controls (Instrument, Key, Search, Mute, Backup/QA menu) */}
-        <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
+        {/* Centro: Selectores compactos de Instrumento y Tonalidad */}
+        <div className="flex items-center gap-1.5 sm:gap-2 min-w-0">
           <label className="sr-only" htmlFor="topbar-instrument">
             Instrumento principal
           </label>
@@ -154,7 +112,7 @@ export function TopBar({
             id="topbar-instrument"
             value={instrumentProfile}
             onChange={(e) => setInstrumentProfile(e.target.value as InstrumentProfile)}
-            className="hidden sm:block px-2.5 py-1.5 text-xs font-medium bg-canvas border border-line rounded-lg text-ink cursor-pointer hover:border-accent/50 max-w-[130px]"
+            className="h-8 px-2 sm:px-2.5 text-xs font-medium bg-canvas border border-line rounded-lg text-ink cursor-pointer hover:border-accent/50 max-w-[116px] sm:max-w-[140px]"
           >
             {INSTRUMENT_PROFILE_OPTIONS.map((opt) => (
               <option key={opt.id} value={opt.id}>
@@ -171,7 +129,7 @@ export function TopBar({
             value={activeKeyPc}
             onChange={(e) => setActiveKeyPc(Number(e.target.value))}
             title="Tonalidad activa global (★ = tonalidades del día)"
-            className="px-2 py-1.5 text-xs font-semibold bg-canvas border border-line rounded-lg text-ink cursor-pointer hover:border-accent/50"
+            className="h-8 px-2 text-xs font-semibold bg-canvas border border-line rounded-lg text-ink cursor-pointer hover:border-accent/50"
           >
             {NOTE_NAMES.map((name, pc) => (
               <option key={name} value={pc}>
@@ -180,43 +138,57 @@ export function TopBar({
               </option>
             ))}
           </select>
+        </div>
+
+        {/* Derecha: Buscar (Ctrl+K), Silenciar, y Ajustes (Respaldo/QA) */}
+        <div className="flex items-center gap-1.5 shrink-0">
+          <button
+            type="button"
+            onClick={onOpenSearch}
+            aria-label="Buscar (Ctrl+K)"
+            title="Buscar (Ctrl+K)"
+            className="inline-flex items-center justify-center gap-1.5 h-8 px-2.5 text-xs font-semibold text-white bg-accent hover:bg-accent-hover rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+          >
+            <Search className="w-3.5 h-3.5" aria-hidden="true" />
+            <span className="hidden sm:inline">Buscar</span>
+          </button>
 
           <button
             type="button"
             onClick={() => stopAllAudio()}
-            className="inline-flex items-center justify-center gap-1.5 px-2.5 py-1.5 text-xs font-semibold text-ink bg-canvas hover:bg-rose-50 hover:text-rose-700 hover:border-rose-200 border border-line rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer"
-            title="Detener todo el audio, loops, metrónomos y voz"
+            className="inline-flex items-center justify-center gap-1.5 h-8 px-2 sm:px-2.5 text-xs font-semibold text-ink bg-canvas hover:bg-rose-50 hover:text-rose-700 hover:border-rose-200 border border-line rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+            title="Silenciar todo el audio, metrónomos y loops"
             aria-label="Silenciar todo el audio"
           >
             <VolumeX className="w-3.5 h-3.5" aria-hidden="true" />
-            <span className="hidden xl:inline">Silenciar</span>
+            <span className="hidden lg:inline">Silenciar</span>
           </button>
 
           {(onOpenBackup || onOpenQA) && (
             <div className="relative" ref={menuRef}>
               <button
                 type="button"
-                onClick={() => setToolsOpen((v) => !v)}
-                aria-expanded={toolsOpen}
+                onClick={() => setSettingsOpen((v) => !v)}
+                aria-expanded={settingsOpen}
                 aria-haspopup="menu"
-                aria-label="Herramientas de respaldo y calidad"
-                className="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-semibold text-ink bg-canvas hover:bg-subtle border border-line rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+                aria-label="Respaldo y calidad del catálogo"
+                title="Respaldo y calidad del catálogo"
+                className="inline-flex items-center justify-center w-8 h-8 text-ink bg-canvas hover:bg-subtle border border-line rounded-lg transition-colors shrink-0 cursor-pointer"
               >
-                <span className="hidden md:inline">Herramientas</span>
-                <ChevronDown className="w-3.5 h-3.5 text-muted" aria-hidden="true" />
+                <Settings className="w-3.5 h-3.5 text-muted" aria-hidden="true" />
               </button>
 
-              {toolsOpen && (
+              {settingsOpen && (
                 <div
                   role="menu"
-                  className="absolute right-0 mt-1.5 w-52 bg-surface border border-line rounded-xl shadow-lg py-1.5 z-50"
+                  className="absolute right-0 mt-1.5 w-56 bg-surface border border-line rounded-xl shadow-lg py-1.5 z-50"
                 >
                   {onOpenBackup && (
                     <button
                       type="button"
                       role="menuitem"
                       onClick={() => {
-                        setToolsOpen(false);
+                        setSettingsOpen(false);
                         onOpenBackup();
                       }}
                       className="w-full px-3.5 py-2 text-left text-xs font-medium text-ink hover:bg-subtle flex items-center gap-2.5 cursor-pointer"
@@ -230,7 +202,7 @@ export function TopBar({
                       type="button"
                       role="menuitem"
                       onClick={() => {
-                        setToolsOpen(false);
+                        setSettingsOpen(false);
                         onOpenQA();
                       }}
                       className="w-full px-3.5 py-2 text-left text-xs font-medium text-ink hover:bg-subtle flex items-center gap-2.5 cursor-pointer"
@@ -243,16 +215,6 @@ export function TopBar({
               )}
             </div>
           )}
-
-          <button
-            type="button"
-            onClick={onOpenSearch}
-            aria-label="Buscar (Ctrl+K)"
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-white bg-accent hover:bg-accent-hover rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer"
-          >
-            <Search className="w-3.5 h-3.5" aria-hidden="true" />
-            <span className="hidden sm:inline">Buscar</span>
-          </button>
         </div>
       </div>
     </header>

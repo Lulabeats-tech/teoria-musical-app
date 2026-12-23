@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Play, Pause, Upload, Repeat, BookmarkPlus, Trash2, Music2, RotateCcw } from "lucide-react";
-import { midiToFreq } from "../lib/audio";
+import { midiToFreq, STOP_ALL_AUDIO_EVENT } from "../lib/audio";
 
 interface SectionMarker {
   id: string;
@@ -145,7 +145,16 @@ export function TranscribeStation() {
   }, []);
 
   useEffect(() => {
-    return () => stopPlayback();
+    const onStop = () => stopPlayback();
+    window.addEventListener(STOP_ALL_AUDIO_EVENT, onStop);
+    return () => {
+      window.removeEventListener(STOP_ALL_AUDIO_EVENT, onStop);
+      stopPlayback();
+      if (audioCtxRef.current) {
+        void audioCtxRef.current.close().catch(() => {});
+        audioCtxRef.current = null;
+      }
+    };
   }, [stopPlayback]);
 
   // Draw crisp high-DPI waveform canvas

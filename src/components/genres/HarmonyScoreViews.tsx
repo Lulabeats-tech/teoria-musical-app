@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { AlertTriangle, ArrowLeftRight, CheckCircle2, Play } from "lucide-react";
 import { NOTE_NAMES_ES_SHARP } from "../../data/noteNames";
 import {
@@ -8,7 +8,7 @@ import {
   TETRAD_V_GROUPS_D4,
   TRIAD_SPACINGS_D3
 } from "../../data/auditExtras";
-import { playBassNote, playChord, playPianoNote, playTimedSequence } from "../../lib/audio";
+import { playBassNote, playChord, playPianoNote, playTimedSequence, stopAllAudio } from "../../lib/audio";
 import type { PracticeConfig } from "../../lib/data";
 import type { InstrumentFocus } from "../../context/InstrumentContext";
 import FretboardVisualizer from "../FretboardVisualizer";
@@ -37,6 +37,13 @@ export function HarmonyScoreViews({
   const [cifChord, setCifChord] = useState<string>("maj7");
   const [cifMelPc, setCifMelPc] = useState<number>(4);
   const [cifBassPc, setCifBassPc] = useState<number>(0);
+
+  useEffect(() => {
+    stopAllAudio();
+    return () => {
+      stopAllAudio();
+    };
+  }, [lab]);
 
   // Mirror score (native VexFlow!)
   const mirrorBaseMidis = useMemo(() => {

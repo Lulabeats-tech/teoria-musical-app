@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { GitBranch, Play, Square } from "lucide-react";
-import { playChord } from "../lib/audio";
+import { playChord, STOP_ALL_AUDIO_EVENT } from "../lib/audio";
 import { solveUpperStructurePaths } from "../lib/upperStructureGraph";
 
 const PRESET_PROGRESSIONS = [
@@ -29,7 +29,17 @@ export function UpperStructureGraphPanel() {
   };
 
   useEffect(() => {
+    const onStop = () => {
+      if (timerRef.current !== null) {
+        window.clearInterval(timerRef.current);
+        timerRef.current = null;
+      }
+      setIsPlaying(false);
+      setPlayingIdx(null);
+    };
+    window.addEventListener(STOP_ALL_AUDIO_EVENT, onStop);
     return () => {
+      window.removeEventListener(STOP_ALL_AUDIO_EVENT, onStop);
       if (timerRef.current !== null) window.clearInterval(timerRef.current);
     };
   }, []);

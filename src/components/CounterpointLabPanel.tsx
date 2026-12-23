@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { AlertTriangle, CheckCircle2, Minus, Play, Plus, ShieldCheck, Square, XCircle } from "lucide-react";
-import { NOTE_NAMES, playChord } from "../lib/audio";
+import { NOTE_NAMES, playChord, STOP_ALL_AUDIO_EVENT } from "../lib/audio";
 import {
   COUNTERPOINT_PRESETS,
   type CounterpointMode,
@@ -46,7 +46,17 @@ export function CounterpointLabPanel() {
   };
 
   useEffect(() => {
+    const onStop = () => {
+      if (timerRef.current !== null) {
+        window.clearInterval(timerRef.current);
+        timerRef.current = null;
+      }
+      setIsPlaying(false);
+      setPlayingBar(null);
+    };
+    window.addEventListener(STOP_ALL_AUDIO_EVENT, onStop);
     return () => {
+      window.removeEventListener(STOP_ALL_AUDIO_EVENT, onStop);
       if (timerRef.current !== null) window.clearInterval(timerRef.current);
     };
   }, []);

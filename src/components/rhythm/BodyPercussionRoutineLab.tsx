@@ -468,7 +468,7 @@ function BodyPercussionRoutineLabInner({ rhythmArchive }: { rhythmArchive: Rhyth
   }, [doneToday.length, progress.masteredIds.length]);
 
   return (
-    <section className="rounded-2xl border border-line bg-surface p-5 shadow-xs space-y-5">
+    <section className="rounded-xl border border-line bg-surface p-5 shadow-xs space-y-5">
       {/* Header */}
       <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-4 border-b border-line pb-4">
         <div className="space-y-1">

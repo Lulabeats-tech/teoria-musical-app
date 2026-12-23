@@ -15,7 +15,13 @@ import {
   playBrazilianGrooveTick,
   type BrazilianGrooveId,
 } from "../lib/brazilianGrooveEngine";
-import { NOTE_NAMES, playBassNote, playChord, playPianoNote } from "../lib/audio";
+import {
+  NOTE_NAMES,
+  STOP_ALL_AUDIO_EVENT,
+  playBassNote,
+  playChord,
+  playPianoNote,
+} from "../lib/audio";
 
 type MastersSubTab = "baixaria" | "hermeto" | "groove";
 
@@ -89,7 +95,14 @@ export function BrazilianMastersLab() {
     setActiveGrooveStep(null);
   };
 
-  useEffect(() => () => stopAll(), []);
+  useEffect(() => {
+    const onStop = () => stopAll();
+    window.addEventListener(STOP_ALL_AUDIO_EVENT, onStop);
+    return () => {
+      window.removeEventListener(STOP_ALL_AUDIO_EVENT, onStop);
+      stopAll();
+    };
+  }, []);
 
   const baixariaBars = useMemo(
     () => generateBaixariaLines(progInput, technique, pedalMidi),

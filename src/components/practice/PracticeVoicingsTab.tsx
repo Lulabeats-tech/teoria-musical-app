@@ -568,7 +568,7 @@ export function PracticeVoicingsTab({
                 <button
                   type="button"
                   onClick={() => onOpenInAtril(fretInstrument)}
-                  className="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-semibold text-indigo-700 bg-indigo-50 border border-indigo-200 hover:bg-indigo-100 rounded-lg cursor-pointer transition-colors"
+                  className="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-semibold text-accent bg-accent-soft border border-accent/25 hover:bg-accent/15 rounded-lg cursor-pointer transition-colors"
                 >
                   <span>Modo Atril →</span>
                 </button>
@@ -721,7 +721,7 @@ export function PracticeVoicingsTab({
                 <button
                   type="button"
                   onClick={() => onOpenInAtril("piano_88")}
-                  className="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-semibold text-indigo-700 bg-indigo-50 border border-indigo-200 hover:bg-indigo-100 rounded-lg cursor-pointer transition-colors"
+                  className="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-semibold text-accent bg-accent-soft border border-accent/25 hover:bg-accent/15 rounded-lg cursor-pointer transition-colors"
                 >
                   <span>Modo Atril →</span>
                 </button>
@@ -918,7 +918,7 @@ export function PracticeVoicingsTab({
               }}
             />
 
-            <div className="bg-slate-900 rounded-xl p-4 border border-slate-800">
+            <div className="bg-surface rounded-xl p-4 border border-line max-w-full overflow-hidden">
               <Piano88
                 steps={pianoSequence}
                 hand={pianoHand}

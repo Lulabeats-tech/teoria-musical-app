@@ -30,6 +30,7 @@ import type { MelodicApproach, MelodicTransposition } from "./MelodicCellPlayer"
 import { AudioSelfRecorder } from "./AudioSelfRecorder";
 import { PedagogicalHeader } from "./PedagogicalHeader";
 import { ViewLoadingFallback } from "./ViewLoadingFallback";
+import { ErrorBoundary } from "./ErrorBoundary";
 import type {
   PianoScaleApproach,
   PianoVoicingMode,
@@ -99,6 +100,7 @@ const VALID_RITMO_MODES: ReadonlySet<string> = new Set([
   "bombometro",
   "rasgueo",
   "dictado",
+  "corporal",
 ]);
 
 export function PracticeStudio({
@@ -415,6 +417,9 @@ export function PracticeStudio({
     stopAllAudio();
 
     if (typeof navigationTarget.rootKey === "number") setRootPc(navigationTarget.rootKey);
+    if (typeof navigationTarget.bpm === "number" && Number.isFinite(navigationTarget.bpm)) {
+      setFretBpm(Math.max(30, Math.min(260, Math.round(navigationTarget.bpm))));
+    }
     if (navigationTarget.explorerMode) setExplorerMode(navigationTarget.explorerMode);
     if (navigationTarget.presetId) setPresetId(navigationTarget.presetId);
     if (navigationTarget.instrument === "bass") setFretInstrument("bass_4");
@@ -525,10 +530,10 @@ export function PracticeStudio({
       )}
 
       {activePracticeConfig && (
-        <div className="mb-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3 px-4 py-3 bg-indigo-50 border border-indigo-200 rounded-lg">
-          <div className="text-sm text-indigo-900">
+        <div className="mb-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3 px-4 py-3 bg-accent-soft border border-accent/25 rounded-xl">
+          <div className="text-sm text-ink">
             Sesión de Atril: <strong className="font-semibold">{activePracticeConfig.title}</strong>
-            <span className="ml-2 text-xs text-indigo-700/70">
+            <span className="ml-2 text-xs text-muted">
               · {activePracticeConfig.instrument} · {NOTE_NAMES[activePracticeConfig.rootPitchClass]}{" "}
               {activePracticeConfig.scaleName}
             </span>
@@ -539,7 +544,7 @@ export function PracticeStudio({
               stopAllAudio();
               launchPractice({ ...activePracticeConfig, atrilMode: true });
             }}
-            className="self-start sm:self-auto px-3 py-1.5 text-xs font-semibold text-white bg-indigo-600 hover:bg-indigo-700 rounded-lg transition-colors cursor-pointer"
+            className="self-start sm:self-auto px-3 py-1.5 text-xs font-semibold text-white bg-accent hover:bg-accent-hover rounded-lg transition-colors cursor-pointer"
           >
             Reabrir Modo Atril →
           </button>
@@ -579,6 +584,7 @@ export function PracticeStudio({
         <AudioSelfRecorder contextLabel={topicBanner?.sourceTitle ?? activePreset.label} />
       </div>
 
+      <ErrorBoundary panelTitle="Herramienta de Práctica">
       <Suspense fallback={<ViewLoadingFallback label="Cargando herramienta de práctica..." compact />}>
         {practicarGroup === "voicings" && (
           <PracticeVoicingsTab
@@ -678,6 +684,7 @@ export function PracticeStudio({
           </section>
         )}
       </Suspense>
+      </ErrorBoundary>
     </div>
   );
 }

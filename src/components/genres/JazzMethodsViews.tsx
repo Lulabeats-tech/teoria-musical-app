@@ -15,7 +15,7 @@ import {
   RUS_PRINCIPAL_SCALES,
   TRUMPET_VALVES
 } from "../../data/auditExtras";
-import { playChord, playPianoNote, playTimedSequence } from "../../lib/audio";
+import { playChord, playPianoNote, playTimedSequence, stopAllAudio } from "../../lib/audio";
 import { STORAGE_KEYS, STORAGE_SYNC_EVENTS } from "../../lib/storage";
 import { TRANSPOSITION_OPTIONS, type MelodicTransposition } from "../MelodicCellPlayer";
 import { VexFlowScore } from "../VexFlowScore";
@@ -49,6 +49,13 @@ export function JazzMethodsViews({
   const [bhFormulaIdx, setBhFormulaIdx] = useState<number>(0);
   const [bhRuleId, setBhRuleId] = useState<string>("1");
   const [lfbScaleId, setLfbScaleId] = useState<string>(LEFKOWITZ_BROWN_SCALES[0].id);
+
+  useEffect(() => {
+    stopAllAudio();
+    return () => {
+      stopAllAudio();
+    };
+  }, [lab]);
 
   useEffect(() => {
     const onRestore = () => {

@@ -9,8 +9,10 @@ import { SubdivisionsElasticLab } from "../rhythm/SubdivisionsElasticLab";
 import { DisplacementNegativeLab } from "../rhythm/DisplacementNegativeLab";
 import { ClavesGroovesPolyLab } from "../rhythm/ClavesGroovesPolyLab";
 import { BombometroFolkloreLab } from "../rhythm/BombometroFolkloreLab";
+import { BodyPercussionRoutineLab } from "../rhythm/BodyPercussionRoutineLab";
 import { StrumPatternBuilder } from "../StrumPatternBuilder";
 import { RhythmicDictationPanel } from "../RhythmicDictationPanel";
+import { ErrorBoundary } from "../ErrorBoundary";
 
 export type RitmoViewMode =
   | "radar"
@@ -18,6 +20,7 @@ export type RitmoViewMode =
   | "desplaza"
   | "claves"
   | "bombometro"
+  | "corporal"
   | "rasgueo"
   | "dictado";
 
@@ -39,6 +42,7 @@ export function PracticeRhythmTab({
       { id: "desplaza" as const, label: "Desplazamiento, Ritmo Negativo y Modulación" },
       { id: "claves" as const, label: "Claves, Grooves y Polimetría" },
       { id: "bombometro" as const, label: "Bombómetro Folklore" },
+      { id: "corporal" as const, label: "Percusión Corporal" },
       { id: "dictado" as const, label: "Dictado y Lectura RCS" },
       {
         id: "rasgueo" as const,
@@ -46,14 +50,15 @@ export function PracticeRhythmTab({
       },
     ];
     const orderByInst: Record<string, Array<(typeof all)[number]["id"]>> = {
-      guitar: ["rasgueo", "bombometro", "claves", "subdivisiones", "desplaza", "radar", "dictado"],
-      percussion: ["claves", "subdivisiones", "desplaza", "bombometro", "radar", "dictado", "rasgueo"],
+      guitar: ["rasgueo", "bombometro", "claves", "corporal", "subdivisiones", "desplaza", "radar", "dictado"],
+      percussion: ["claves", "corporal", "subdivisiones", "desplaza", "bombometro", "radar", "dictado", "rasgueo"],
     };
     const order = orderByInst[instrumentProfile] ?? [
       "radar",
       "subdivisiones",
       "desplaza",
       "claves",
+      "corporal",
       "bombometro",
       "dictado",
       "rasgueo",
@@ -91,21 +96,25 @@ export function PracticeRhythmTab({
           </button>
         ))}
       </div>
-      {ritmoViewMode === "radar" ? (
-        <RhythmRadarPanel />
-      ) : ritmoViewMode === "subdivisiones" ? (
-        <SubdivisionsElasticLab />
-      ) : ritmoViewMode === "desplaza" ? (
-        <DisplacementNegativeLab />
-      ) : ritmoViewMode === "claves" ? (
-        <ClavesGroovesPolyLab />
-      ) : ritmoViewMode === "bombometro" ? (
-        <BombometroFolkloreLab />
-      ) : ritmoViewMode === "rasgueo" ? (
-        <StrumPatternBuilder />
-      ) : (
-        <RhythmicDictationPanel />
-      )}
+      <ErrorBoundary panelTitle="Laboratorio de Ritmo">
+        {ritmoViewMode === "radar" ? (
+          <RhythmRadarPanel />
+        ) : ritmoViewMode === "subdivisiones" ? (
+          <SubdivisionsElasticLab />
+        ) : ritmoViewMode === "desplaza" ? (
+          <DisplacementNegativeLab />
+        ) : ritmoViewMode === "claves" ? (
+          <ClavesGroovesPolyLab />
+        ) : ritmoViewMode === "corporal" ? (
+          <BodyPercussionRoutineLab />
+        ) : ritmoViewMode === "bombometro" ? (
+          <BombometroFolkloreLab />
+        ) : ritmoViewMode === "rasgueo" ? (
+          <StrumPatternBuilder />
+        ) : (
+          <RhythmicDictationPanel />
+        )}
+      </ErrorBoundary>
     </section>
   );
 }

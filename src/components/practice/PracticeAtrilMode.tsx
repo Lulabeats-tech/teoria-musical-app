@@ -467,7 +467,7 @@ export function PracticeAtrilMode({ config, onExit }: PracticeAtrilModeProps) {
                 onClick={() => setMetroSound(snd)}
                 className={`px-2.5 py-1 rounded text-xs font-semibold transition-colors cursor-pointer ${
                   metroSound === snd
-                    ? "bg-indigo-500 text-white shadow-xs"
+                    ? "bg-accent text-white shadow-xs"
                     : "text-white/60 hover:text-white"
                 }`}
               >
@@ -529,7 +529,7 @@ export function PracticeAtrilMode({ config, onExit }: PracticeAtrilModeProps) {
                     onClick={() => toggleAnalyzerNote(pc)}
                     className={`py-2.5 text-sm font-semibold rounded-lg border transition-colors cursor-pointer ${
                       active
-                        ? "bg-indigo-500 border-indigo-400 text-white"
+                        ? "bg-accent border-blue-400 text-white"
                         : "bg-white/5 border-white/10 hover:bg-white/10"
                     }`}
                   >
@@ -599,7 +599,7 @@ export function PracticeAtrilMode({ config, onExit }: PracticeAtrilModeProps) {
                   const isB = i === loopB;
                   const isCurrent = i === currentIndex;
                   let cls = "bg-white/10";
-                  if (isCurrent) cls = "bg-indigo-500";
+                  if (isCurrent) cls = "bg-accent";
                   else if (isA || isB) cls = "bg-amber-400";
                   else if (inLoop) cls = "bg-amber-400/40";
                   return <div key={i} className={`flex-1 rounded ${cls}`} />;
@@ -629,7 +629,7 @@ export function PracticeAtrilMode({ config, onExit }: PracticeAtrilModeProps) {
                         onClick={() => setAtrilHand(h)}
                         className={`px-2 py-0.5 text-[11px] font-semibold rounded cursor-pointer transition-colors ${
                           atrilHand === h
-                            ? "bg-indigo-500 text-white"
+                            ? "bg-accent text-white"
                             : "text-white/60 hover:text-white"
                         }`}
                       >
@@ -682,7 +682,7 @@ export function PracticeAtrilMode({ config, onExit }: PracticeAtrilModeProps) {
           <button
             type="button"
             onClick={() => setIsPlaying((p) => !p)}
-            className="w-12 h-12 flex items-center justify-center rounded-lg bg-indigo-500 hover:bg-indigo-400 transition-colors cursor-pointer"
+            className="w-12 h-12 flex items-center justify-center rounded-lg bg-accent hover:bg-accent-hover transition-colors cursor-pointer"
             aria-label={isPlaying ? "Pausa" : "Reproducir"}
           >
             {isPlaying ? <Pause className="w-5 h-5" /> : <Play className="w-5 h-5" />}

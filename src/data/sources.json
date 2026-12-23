@@ -3912,5 +3912,115 @@
     "Yu. I. Markin — Школа джазовой импровизации",
     "Сборник упражнений по мелодической фигурации джаза",
     "Школа джазовой импровизации"
-  ]
+  ],
+  "verifiedSources": {
+    "liebman_chromatic": {
+      "id": "liebman_chromatic",
+      "author": "David Liebman",
+      "title": "How to Approach Standards Chromatically",
+      "year": "2006",
+      "publisher": "Jamey Aebersold Jazz",
+      "pages": "pp. vi–viii (12 técnicas) y pp. 1–114 (solos comentados)",
+      "locatorStatus": "known",
+      "detail": "Sistematización de 12 técnicas de aproximación cromática, superposición y desplazamiento aplicadas sobre standards de jazz."
+    },
+    "slonimsky_thesaurus": {
+      "id": "slonimsky_thesaurus",
+      "author": "Nicolas Slonimsky",
+      "title": "Thesaurus of Scales and Melodic Patterns",
+      "year": "1947",
+      "publisher": "Charles Scribner’s Sons / Schirmer",
+      "pages": "pp. ii, 1–136 (escalas e interpolaciones) y pp. 137–242 (patrones)",
+      "locatorStatus": "known",
+      "detail": "Clasificación geométrica de divisiones simétricas de la octava (tritono, ditono, sesquitono, etc.) con interpolaciones, infrapolaciones y ultrapolaciones."
+    },
+    "lateef_repository": {
+      "id": "lateef_repository",
+      "author": "Yusef A. Lateef",
+      "title": "Repository of Scales and Melodic Patterns",
+      "year": "1981",
+      "publisher": "Fana Music",
+      "pages": "pp. 1–236",
+      "locatorStatus": "known",
+      "detail": "Compendio de escalas sintéticas, simétricas, asiáticas, africanas e intervalos aplicados al fraseo e improvisación modal."
+    },
+    "coker_patterns_for_jazz": {
+      "id": "coker_patterns_for_jazz",
+      "author": "Jerry Coker, Jimmy Casale, Gary Campbell y Jerry Greene",
+      "title": "Patterns for Jazz",
+      "year": "1970",
+      "publisher": "Studio P/R / Alfred Music",
+      "pages": "Patrones #1–326, pp. 4–172",
+      "locatorStatus": "known",
+      "detail": "Entrenamiento progresivo de patrones digitales, arpegios, secuencias diatónicas, alteradas y cadencias II–V–I en las 12 tonalidades."
+    },
+    "coker_how_to_practice_jazz": {
+      "id": "coker_how_to_practice_jazz",
+      "author": "Jerry Coker",
+      "title": "How To Practice Jazz",
+      "year": "1990",
+      "publisher": "Jamey Aebersold Jazz",
+      "pages": "pp. 18–37 (18 actividades) y pp. 38–43 (bloques Early/Middle/Latter + planes 1h/2h/4h)",
+      "locatorStatus": "known",
+      "detail": "Metodología de práctica deliberada organizada en 18 actividades esenciales distribuidas en bloques tempranos, medios y finales."
+    },
+    "coker_teaching_of_jazz": {
+      "id": "coker_teaching_of_jazz",
+      "author": "Jerry Coker",
+      "title": "The Teaching of Jazz",
+      "year": "1989",
+      "publisher": "Rottenburg / Advance Music",
+      "pages": "pp. 35–46, 85–89, 156–160",
+      "locatorStatus": "known",
+      "detail": "Secuenciación pedagógica para enseñanza de improvisación, entrenamiento auditivo, repertorio y evaluación por etapas."
+    },
+    "bergonzi_inside_series": {
+      "id": "bergonzi_inside_series",
+      "author": "Jerry Bergonzi",
+      "title": "Inside Improvisation Series (Vols. 1–7)",
+      "pages": "Ver biblioteca Bergonzi integrada en Cuaderno Musical",
+      "locatorStatus": "not_applicable",
+      "detail": "Agrupaciones numéricas, pentatónicas superpuestas, escala bebop, líneas de jazz, ritmos melódicos y hexatónicas."
+    },
+    "barry_harris_method": {
+      "id": "barry_harris_method",
+      "author": "Barry Harris (compilación Rees, Galliano, Kingstone y Clínica BA 2017)",
+      "title": "El Método del Semitono y la Escala de 6ª Disminuida",
+      "pages": "Material compilado sin paginación unificada",
+      "locatorStatus": "not_applicable",
+      "detail": "Reglas de semitonos cromáticos descendentes, intercambio acorde-escala de 6ª disminuida y movimiento por terceras/tritonos."
+    },
+    "unlp_croma_bajos": {
+      "id": "unlp_croma_bajos",
+      "author": "Cátedra ILMT / UNLP",
+      "title": "Bajos Cromáticos, Conducción de Voces y Disposiciones",
+      "pages": "Apuntes de cátedra (sin paginación única)",
+      "locatorStatus": "not_applicable",
+      "detail": "Estudio de enlaces armónicos con bajos cromáticos, disposiciones cerrada/abierta, Drop 2/3/2&4 y estructuras superiores."
+    },
+    "tradiciones_sur": {
+      "id": "tradiciones_sur",
+      "author": "Tradición Popular Sudamericana (Tango, Folklore AR y Brasil)",
+      "title": "Acompañamiento, Bordoneos, Marcato, Bombo Legüero y Síncopa Brasileña",
+      "pages": "Fichas del laboratorio de géneros y Archivo Rítmico",
+      "locatorStatus": "not_applicable",
+      "detail": "Patrones idiomáticos de tango (marcato, síncopa, bordoneo), folklore argentino (chacarera, zamba, vidala) y música brasileña (samba, bossa, partido alto)."
+    },
+    "gavin_harrison_illusions": {
+      "id": "gavin_harrison_illusions",
+      "author": "Gavin Harrison",
+      "title": "Rhythmic Illusions",
+      "pages": "Referencias en Laboratorio de Desplazamiento y Archivo Rítmico",
+      "locatorStatus": "not_applicable",
+      "detail": "Desplazamiento métrico, ritmo negativo, agrupaciones desplazadas y modulación rítmica sobre pulso estable."
+    },
+    "hoenig_gramani_poly": {
+      "id": "hoenig_gramani_poly",
+      "author": "Ari Hoenig, Johannes Weidenmueller y José Eduardo Gramani",
+      "title": "Intro to Polyrhythms / Metric Modulations / Rítmica",
+      "pages": "Referencias en Laboratorio de Polimetría y Claves",
+      "locatorStatus": "not_applicable",
+      "detail": "Superposición de ciclos asimétricos, polimetría sobre pulso constante y acentuaciones desplazadas (clave/ostinato)."
+    }
+  }
 }

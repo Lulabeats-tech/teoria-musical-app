@@ -512,7 +512,7 @@ export function PracticeImproTab({
               const lh = chordMidis.filter((m) => m < 58);
               const rh = chordMidis.filter((m) => m >= 58);
               return (
-                <div className="bg-slate-900 rounded-xl p-4 border border-slate-800">
+                <div className="bg-surface rounded-xl p-4 border border-line max-w-full overflow-hidden">
                   <Piano88
                     hand="both"
                     labelMode="note"
@@ -631,7 +631,7 @@ export function PracticeImproTab({
             )}
           </div>
 
-          <div className="bg-slate-900 rounded-xl p-4 border border-slate-800">
+          <div className="bg-surface rounded-xl p-4 border border-line max-w-full overflow-hidden">
             <Piano88
               hand="RH"
               labelMode="note"

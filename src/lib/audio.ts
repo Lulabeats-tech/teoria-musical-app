@@ -1,10 +1,40 @@
 // Web Audio synthesizer for piano playback, ear training, metronome, drone, and progressions
 
+import { CANONICAL_KEYS } from "./noteNames";
+
 let audioCtx: AudioContext | null = null;
-let droneNodes: { oscs: OscillatorNode[]; master: GainNode } | null = null;
+let droneNodes: {
+  oscs: OscillatorNode[];
+  gains: GainNode[];
+  filter: BiquadFilterNode;
+  master: GainNode;
+  cleanupTimer: number | null;
+} | null = null;
 
 export const STOP_ALL_AUDIO_EVENT = "cm:stop-all-audio";
 const activeSchedulers = new Set<{ stop: () => void }>();
+
+function safeDisconnect(node: AudioNode | null | undefined): void {
+  if (!node) return;
+  try {
+    node.disconnect();
+  } catch {
+    // Already disconnected
+  }
+}
+
+function disconnectNodesOnEnd(
+  source: AudioScheduledSourceNode,
+  nodes: Array<AudioNode | null | undefined>
+): void {
+  source.onended = () => {
+    safeDisconnect(source);
+    for (const node of nodes) {
+      safeDisconnect(node);
+    }
+    source.onended = null;
+  };
+}
 
 function getContext(): AudioContext | null {
   try {
@@ -25,7 +55,9 @@ function getContext(): AudioContext | null {
 }
 
 export function midiToFreq(midi: number): number {
-  return 440 * Math.pow(2, (midi - 69) / 12);
+  if (!Number.isFinite(midi)) return NaN;
+  const clamped = Math.max(0, Math.min(127, midi));
+  return 440 * Math.pow(2, (clamped - 69) / 12);
 }
 
 export function playFreqNote(
@@ -65,6 +97,7 @@ export function playFreqNote(
   filter.connect(master);
   master.connect(ctx.destination);
 
+  disconnectNodesOnEnd(osc1, [osc2, g2, filter, master]);
   osc1.start(now);
   osc2.start(now);
   osc1.stop(now + duration + 0.04);
@@ -86,9 +119,10 @@ export function playPianoNote(
   scheduledTime?: number
 ): void {
   const ctx = getContext();
-  if (!ctx) return;
+  if (!ctx || !Number.isFinite(midi)) return;
   const now = scheduledTime !== undefined ? scheduledTime : ctx.currentTime + Math.max(0, startOffset);
   const freq = midiToFreq(midi);
+  if (!Number.isFinite(freq) || freq <= 20) return;
 
   const master = ctx.createGain();
   master.gain.setValueAtTime(0.0001, now);
@@ -118,6 +152,7 @@ export function playPianoNote(
   filter.connect(master);
   master.connect(ctx.destination);
 
+  disconnectNodesOnEnd(osc1, [osc2, g2, filter, master]);
   osc1.start(now);
   osc2.start(now);
   osc1.stop(now + duration + 0.04);
@@ -141,6 +176,7 @@ export function playMetronomeClick(accent = false, gainLevel = 0.25, scheduledTi
 
   osc.connect(gain);
   gain.connect(ctx.destination);
+  disconnectNodesOnEnd(osc, [gain]);
   osc.start(now);
   osc.stop(now + 0.08);
 }
@@ -193,6 +229,8 @@ export function playRideCymbal(scheduledTime?: number, accent = false, gainLevel
   oscPing.connect(pingGain);
   pingGain.connect(ctx.destination);
 
+  disconnectNodesOnEnd(noise, [hpFilter, bpFilter, noiseGain]);
+  disconnectNodesOnEnd(oscPing, [pingGain]);
   noise.start(now);
   noise.stop(now + dur + 0.02);
   oscPing.start(now);
@@ -225,6 +263,7 @@ export function playPercKick(accent = false, gainLevel = 0.34, scheduledTime?: n
 
   osc.connect(gain);
   gain.connect(ctx.destination);
+  disconnectNodesOnEnd(osc, [gain]);
   osc.start(now);
   osc.stop(now + 0.24);
 }
@@ -246,6 +285,7 @@ export function playPercRim(accent = false, gainLevel = 0.22, scheduledTime?: nu
   oscGain.gain.exponentialRampToValueAtTime(0.0001, now + 0.04);
   osc.connect(oscGain);
   oscGain.connect(ctx.destination);
+  disconnectNodesOnEnd(osc, [oscGain]);
   osc.start(now);
   osc.stop(now + 0.048);
 
@@ -264,6 +304,7 @@ export function playPercRim(accent = false, gainLevel = 0.22, scheduledTime?: nu
   osc2.connect(bp);
   bp.connect(g2);
   g2.connect(ctx.destination);
+  disconnectNodesOnEnd(osc2, [bp, g2]);
   osc2.start(now);
   osc2.stop(now + 0.022);
 }
@@ -294,6 +335,7 @@ export function playPercClave(accent = false, gainLevel = 0.24, scheduledTime?: 
   osc2.connect(g2);
   g2.connect(gain);
   gain.connect(ctx.destination);
+  disconnectNodesOnEnd(osc1, [osc2, g2, gain]);
   osc1.start(now);
   osc2.start(now);
   osc1.stop(now + 0.068);
@@ -328,6 +370,7 @@ export function playPercCowbell(accent = false, gainLevel = 0.16, scheduledTime?
   bp.connect(gain);
   gain.connect(ctx.destination);
 
+  disconnectNodesOnEnd(osc1, [osc2, bp, gain]);
   osc1.start(now);
   osc2.start(now);
   osc1.stop(now + 0.18);
@@ -353,9 +396,10 @@ export function playAcousticBassNote(
   scheduledTime?: number
 ): void {
   const ctx = getContext();
-  if (!ctx) return;
+  if (!ctx || !Number.isFinite(midi)) return;
   const now = scheduledTime !== undefined ? scheduledTime : ctx.currentTime;
   const freq = midiToFreq(Math.max(28, Math.min(64, midi)));
+  if (!Number.isFinite(freq) || freq <= 20) return;
 
   const filter = ctx.createBiquadFilter();
   filter.type = "lowpass";
@@ -385,6 +429,7 @@ export function playAcousticBassNote(
   filter.connect(gain);
   gain.connect(ctx.destination);
 
+  disconnectNodesOnEnd(osc1, [osc2, subGain, filter, gain]);
   osc1.start(now);
   osc2.start(now);
   osc1.stop(now + duration + 0.04);
@@ -416,6 +461,7 @@ export function playHiHatChick(gainLevel = 0.085, scheduledTime?: number): void 
   noise.connect(hp);
   hp.connect(g);
   g.connect(ctx.destination);
+  disconnectNodesOnEnd(noise, [hp, g]);
   noise.start(now);
   noise.stop(now + dur + 0.01);
 }
@@ -434,10 +480,12 @@ export function startDrone(rootPc: number, includeFifth = true, volume = 0.14): 
   filter.type = "lowpass";
   filter.frequency.setValueAtTime(640, now);
 
-  const rootMidi = 36 + (rootPc % 12); // C2..B2 warm register
+  const safeRootPc = Number.isFinite(rootPc) ? ((Math.round(rootPc) % 12) + 12) % 12 : 0;
+  const rootMidi = 36 + safeRootPc; // C2..B2 warm register
   const freqs = [midiToFreq(rootMidi), midiToFreq(rootMidi + 12)];
   if (includeFifth) freqs.push(midiToFreq(rootMidi + 7));
 
+  const gains: GainNode[] = [];
   const oscs: OscillatorNode[] = freqs.map((f, i) => {
     const osc = ctx.createOscillator();
     osc.type = i === 0 ? "sawtooth" : "triangle";
@@ -447,22 +495,26 @@ export function startDrone(rootPc: number, includeFifth = true, volume = 0.14): 
     osc.connect(g);
     g.connect(filter);
     osc.start(now);
+    gains.push(g);
     return osc;
   });
 
   filter.connect(master);
   master.connect(ctx.destination);
-  droneNodes = { oscs, master };
+  droneNodes = { oscs, gains, filter, master, cleanupTimer: null };
 }
 
 export function updateDroneVolume(volume: number): void {
-  if (!droneNodes || !audioCtx) return;
-  droneNodes.master.gain.setTargetAtTime(volume, audioCtx.currentTime, 0.05);
+  if (!droneNodes || !audioCtx || !Number.isFinite(volume)) return;
+  droneNodes.master.gain.setTargetAtTime(Math.max(0.0001, volume), audioCtx.currentTime, 0.05);
 }
 
 export function stopDrone(): void {
   if (!droneNodes || !audioCtx) return;
-  const { oscs, master } = droneNodes;
+  const { oscs, gains, filter, master, cleanupTimer } = droneNodes;
+  if (cleanupTimer !== null && typeof window !== "undefined") {
+    window.clearTimeout(cleanupTimer);
+  }
   droneNodes = null;
   try {
     const now = audioCtx.currentTime;
@@ -476,8 +528,22 @@ export function stopDrone(): void {
         // Already stopped
       }
     });
+    const disconnectAll = () => {
+      oscs.forEach((osc) => safeDisconnect(osc));
+      gains.forEach((g) => safeDisconnect(g));
+      safeDisconnect(filter);
+      safeDisconnect(master);
+    };
+    if (typeof window !== "undefined") {
+      window.setTimeout(disconnectAll, 260);
+    } else {
+      disconnectAll();
+    }
   } catch {
-    // Ignore context teardown errors
+    oscs.forEach((osc) => safeDisconnect(osc));
+    gains.forEach((g) => safeDisconnect(g));
+    safeDisconnect(filter);
+    safeDisconnect(master);
   }
 }
 
@@ -507,9 +573,10 @@ export function playBassNote(
   scheduledTime?: number
 ): void {
   const ctx = getContext();
-  if (!ctx) return;
+  if (!ctx || !Number.isFinite(midi)) return;
   const now = scheduledTime !== undefined ? scheduledTime : ctx.currentTime + Math.max(0, startOffset);
   const freq = midiToFreq(midi);
+  if (!Number.isFinite(freq) || freq <= 20) return;
 
   const master = ctx.createGain();
   master.gain.setValueAtTime(0.0001, now);
@@ -538,6 +605,7 @@ export function playBassNote(
   filter.connect(master);
   master.connect(ctx.destination);
 
+  disconnectNodesOnEnd(osc, [sub, subG, filter, master]);
   osc.start(now);
   sub.start(now);
   osc.stop(now + duration + 0.04);
@@ -571,6 +639,7 @@ export function playHiHat(startOffset = 0, gainLevel = 0.08, open = false): void
   noise.connect(filter);
   filter.connect(gain);
   gain.connect(ctx.destination);
+  disconnectNodesOnEnd(noise, [filter, gain]);
   noise.start(now);
   noise.stop(now + dur + 0.01);
 }
@@ -662,8 +731,8 @@ export function playGrooveChordSegment(
   }
 }
 
-export const NOTE_NAMES = ["C", "D♭", "D", "E♭", "E", "F", "G♭", "G", "A♭", "A", "B♭", "B"];
-export const NOTE_NAMES_ES = ["Do", "Re♭", "Re", "Mi♭", "Mi", "Fa", "Sol♭", "Sol", "La♭", "La", "Si♭", "Si"];
+export const NOTE_NAMES: string[] = [...CANONICAL_KEYS];
+export const NOTE_NAMES_ES = ["Do", "Re♭", "Re", "Mi♭", "Mi", "Fa", "Fa♯", "Sol", "La♭", "La", "Si♭", "Si"];
 export const CIRCLE_OF_FOURTHS = [0, 5, 10, 3, 8, 1, 6, 11, 4, 9, 2, 7];
 
 export interface PresetDef {
@@ -1052,6 +1121,7 @@ export function playBomboParche(accent = false, gainLevel = 0.42, scheduledTime?
   osc.connect(lpf);
   lpf.connect(gain);
   gain.connect(ctx.destination);
+  disconnectNodesOnEnd(osc, [lpf, gain]);
   osc.start(now);
   osc.stop(now + 0.36);
 }
@@ -1080,6 +1150,7 @@ export function playBomboAro(accent = false, gainLevel = 0.28, scheduledTime?: n
   osc.connect(bp);
   bp.connect(gain);
   gain.connect(ctx.destination);
+  disconnectNodesOnEnd(osc, [bp, gain]);
   osc.start(now);
   osc.stop(now + 0.065);
 }
@@ -1112,6 +1183,7 @@ export function playCaja(accent = false, gainLevel = 0.24, scheduledTime?: numbe
   noise.connect(bp);
   bp.connect(nGain);
   nGain.connect(ctx.destination);
+  disconnectNodesOnEnd(noise, [bp, nGain]);
   noise.start(now);
   noise.stop(now + dur + 0.01);
 
@@ -1125,6 +1197,7 @@ export function playCaja(accent = false, gainLevel = 0.24, scheduledTime?: numbe
   bGain.gain.exponentialRampToValueAtTime(0.0001, now + 0.06);
   body.connect(bGain);
   bGain.connect(ctx.destination);
+  disconnectNodesOnEnd(body, [bGain]);
   body.start(now);
   body.stop(now + 0.07);
 }
@@ -1156,6 +1229,7 @@ export function playShaker(accent = false, gainLevel = 0.12, scheduledTime?: num
   noise.connect(hp);
   hp.connect(gain);
   gain.connect(ctx.destination);
+  disconnectNodesOnEnd(noise, [hp, gain]);
   noise.start(now);
   noise.stop(now + dur + 0.01);
 }

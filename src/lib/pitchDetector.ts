@@ -22,13 +22,21 @@ export function detectPitchYIN(
   maxFreq = 1200, // Winds / upper melody
   threshold = 0.16
 ): DetectedPitch | null {
+  if (!buffer || buffer.length < 4 || !Number.isFinite(sampleRate) || sampleRate <= 0) {
+    return null;
+  }
+  if (!Number.isFinite(minFreq) || !Number.isFinite(maxFreq) || minFreq <= 0 || maxFreq <= minFreq) {
+    return null;
+  }
   const n = buffer.length;
   let rmsSum = 0;
   for (let i = 0; i < n; i++) {
-    rmsSum += buffer[i] * buffer[i];
+    const sample = buffer[i];
+    if (!Number.isFinite(sample)) return null;
+    rmsSum += sample * sample;
   }
   const rms = Math.sqrt(rmsSum / n);
-  if (rms < 0.014) return null; // Silence gate
+  if (!Number.isFinite(rms) || rms < 0.014) return null; // Silence gate
 
   const minLag = Math.max(2, Math.floor(sampleRate / maxFreq));
   const maxLag = Math.min(Math.floor(n / 2), Math.floor(sampleRate / minFreq));

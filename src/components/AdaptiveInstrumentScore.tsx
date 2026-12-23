@@ -20,6 +20,7 @@ import { getWrittenKeyInfo, type VexScoreEvent } from "./VexFlowScore";
 import { Piano88 } from "./Piano88";
 import FretboardVisualizer from "./FretboardVisualizer";
 import { playBassNote, playChord, playPianoNote } from "../lib/audio";
+import { sanitizeMidisForProfile } from "../lib/InstrumentRangeValidator";
 
 export interface AdaptiveScoreEvent extends VexScoreEvent {
   percussionKeys?: string[];
@@ -109,7 +110,8 @@ function midiToVexKeyWithKeySig(
   useFlats: boolean,
   keyAccByLetter: Record<string, "#" | "b">
 ): { key: string; accidental: string | null } {
-  const clamped = Math.max(24, Math.min(96, Math.round(midi)));
+  const safeMidi = Number.isFinite(midi) ? midi : 60;
+  const clamped = Math.max(24, Math.min(96, Math.round(safeMidi)));
   const pc = ((clamped % 12) + 12) % 12;
   const octave = Math.floor(clamped / 12) - 1;
   const spelling = (useFlats ? FLAT_SPELLING : SHARP_SPELLING)[pc];
@@ -153,10 +155,18 @@ function durationToBeats(dur: string): number {
 }
 
 function fitToRange(midi: number, minMidi: number, maxMidi: number): number {
-  let m = Math.round(midi);
-  while (m < minMidi) m += 12;
-  while (m > maxMidi) m -= 12;
-  return m;
+  let m = Number.isFinite(midi) ? Math.round(midi) : Math.round((minMidi + maxMidi) / 2);
+  let guard = 0;
+  while (m < minMidi && guard < 12) {
+    m += 12;
+    guard++;
+  }
+  guard = 0;
+  while (m > maxMidi && guard < 12) {
+    m -= 12;
+    guard++;
+  }
+  return Math.max(minMidi, Math.min(maxMidi, m));
 }
 
 function mapMidisToTabPositions(
@@ -245,15 +255,23 @@ export function AdaptiveInstrumentScore({
   const [bassStrings, setBassStrings] = useState<4 | 5>(4);
   const [showVisualizer, setShowVisualizer] = useState<boolean>(showInteractiveInstrument);
   const containerRef = useRef<HTMLDivElement>(null);
+  const [containerWidth, setContainerWidth] = useState<number>(0);
 
   useEffect(() => {
     setShowVisualizer(showInteractiveInstrument);
   }, [showInteractiveInstrument]);
 
-  const effectiveEvents = useMemo(
-    () => (events && events.length > 0 ? events : [{ midis: [60, 64, 67, 71], duration: "h" as const }]),
-    [events]
-  );
+  const effectiveEvents = useMemo(() => {
+    const fallback = activeInstrument === "bass" ? 36 : activeInstrument === "guitar" ? 52 : 60;
+    const raw =
+      events && events.length > 0
+        ? events
+        : [{ midis: [60, 64, 67, 71], duration: "h" as const }];
+    return raw.map((ev) => ({
+      ...ev,
+      midis: sanitizeMidisForProfile(ev.midis, activeInstrument, fallback),
+    }));
+  }, [events, activeInstrument]);
 
   const transposeSemitones =
     activeInstrument === "melodic" ? transpositionMeta.semitonesUp : 0;
@@ -261,9 +279,29 @@ export function AdaptiveInstrumentScore({
   useEffect(() => {
     const el = containerRef.current;
     if (!el) return;
+    const measure = () => {
+      const w = Math.floor(el.parentElement?.clientWidth ?? el.clientWidth ?? 0);
+      if (w > 50) setContainerWidth((prev) => (prev === w ? prev : w));
+    };
+    measure();
+    if (typeof ResizeObserver === "undefined") return;
+    const ro = new ResizeObserver(measure);
+    ro.observe(el.parentElement ?? el);
+    return () => ro.disconnect();
+  }, [effectiveEvents.length, activeInstrument]);
+
+  useEffect(() => {
+    const el = containerRef.current;
+    if (!el) return;
     el.innerHTML = "";
     if (!effectiveEvents || effectiveEvents.length === 0) return;
 
+    const measuredWidth = Math.floor(el.parentElement?.clientWidth ?? el.clientWidth ?? containerWidth);
+    if (measuredWidth <= 50) {
+      return;
+    }
+
+    const cleanupHandlers: Array<{ el: SVGGElement; fn: () => void }> = [];
     const noteSpacing =
       effectiveEvents.length > 10 ? 50 : effectiveEvents.length > 6 ? 64 : 78;
     const width = Math.max(380, effectiveEvents.length * noteSpacing + 148);
@@ -662,7 +700,7 @@ export function AdaptiveInstrumentScore({
           if (!ev) return;
           const g = node as SVGGElement;
           g.style.cursor = "pointer";
-          g.addEventListener("click", () => {
+          const fn = () => {
             if (onNoteClick) {
               onNoteClick(evIdx, ev.midis);
             } else if (ev.midis.length > 1) {
@@ -674,12 +712,21 @@ export function AdaptiveInstrumentScore({
                 playPianoNote(ev.midis[0], 0.65);
               }
             }
-          });
+          };
+          g.addEventListener("click", fn);
+          cleanupHandlers.push({ el: g, fn });
         });
       }
     } catch {
       // Fail gracefully without breaking surrounding layout
     }
+
+    return () => {
+      for (const h of cleanupHandlers) {
+        h.el.removeEventListener("click", h.fn);
+      }
+      el.innerHTML = "";
+    };
   }, [
     effectiveEvents,
     activeInstrument,
@@ -693,6 +740,7 @@ export function AdaptiveInstrumentScore({
     preferFlats,
     beamSize,
     onNoteClick,
+    containerWidth,
   ]);
 
   const visualSelectedMidis = useMemo(() => {
@@ -720,7 +768,7 @@ export function AdaptiveInstrumentScore({
 
   return (
     <div
-      className={`bg-surface border border-line rounded-xl p-3 space-y-2.5 ${className}`}
+      className={`bg-surface border border-line rounded-xl p-3 space-y-2.5 w-full max-w-full overflow-x-hidden ${className}`}
     >
       <div className="flex flex-wrap items-center justify-between gap-2 px-1">
         <div className="min-w-0">
@@ -829,12 +877,18 @@ export function AdaptiveInstrumentScore({
         </div>
       </div>
 
-      <div className="overflow-x-auto">
-        <div ref={containerRef} className="min-w-fit flex items-center" />
+      <div className="max-w-full overflow-x-auto">
+        {effectiveEvents.length === 0 ? (
+          <div className="py-6 text-center text-xs text-muted">
+            Sin notas para graficar en este ejercicio.
+          </div>
+        ) : (
+          <div ref={containerRef} className="min-w-fit flex items-center" />
+        )}
       </div>
 
       {showVisualizer && (
-        <div className="pt-2 border-t border-line/70">
+        <div className="pt-2 border-t border-line/70 w-full max-w-full overflow-x-auto">
           {activeInstrument === "guitar" ? (
             <FretboardVisualizer
               instrument="guitar_6"

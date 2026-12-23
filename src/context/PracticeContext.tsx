@@ -67,19 +67,31 @@ export interface PracticeConfig {
 }
 
 import type { InstrumentProfile } from './InstrumentContext';
+import type { LabSubTab } from '../components/genres/genreTraditionsData';
+import type { PathId } from '../types/lab';
 
 export type AppPillar = 'ruta' | 'aprender' | 'practicar' | 'componer';
+
+export interface ReturnToStudyTopic {
+  pathId: PathId;
+  topicId: string;
+  levelId: string;
+  title: string;
+}
 
 export interface NavigationTarget {
   pillar: AppPillar;
   subTab?: string;
   toolId?: string;
   rootKey?: number;
+  bpm?: number;
   instrument?: InstrumentProfile;
   sectionId?: string;
   presetId?: string;
   explorerMode?: 'acorde' | 'escala';
+  genreLab?: LabSubTab;
   dropType?: string;
+  returnToStudyTopic?: ReturnToStudyTopic;
   nonce?: number;
 }
 
@@ -89,8 +101,10 @@ interface PracticeContextValue {
   activePracticeConfig: PracticeConfig | null;
   isAtrilMode: boolean;
   navigationTarget: NavigationTarget | null;
+  activeReturnToStudyTopic: ReturnToStudyTopic | null;
   navigateToTool: (target: NavigationTarget) => void;
   clearNavigationTarget: () => void;
+  clearReturnToStudyTopic: () => void;
   launchPractice: (config: PracticeConfig) => void;
   closeAtrilMode: () => void;
   clearPracticeConfig: () => void;
@@ -111,8 +125,15 @@ export function PracticeProvider({
     useState<PracticeConfig | null>(null);
   const [navigationTarget, setNavigationTarget] =
     useState<NavigationTarget | null>(null);
+  const [activeReturnToStudyTopic, setActiveReturnToStudyTopic] =
+    useState<ReturnToStudyTopic | null>(null);
 
   const navigateToTool = useCallback((target: NavigationTarget) => {
+    if (target.returnToStudyTopic) {
+      setActiveReturnToStudyTopic(target.returnToStudyTopic);
+    } else if (target.pillar === 'ruta') {
+      setActiveReturnToStudyTopic(null);
+    }
     setNavigationTarget({
       ...target,
       nonce: target.nonce ?? Date.now(),
@@ -121,6 +142,10 @@ export function PracticeProvider({
 
   const clearNavigationTarget = useCallback(() => {
     setNavigationTarget(null);
+  }, []);
+
+  const clearReturnToStudyTopic = useCallback(() => {
+    setActiveReturnToStudyTopic(null);
   }, []);
 
   const launchPractice = useCallback(
@@ -162,8 +187,10 @@ export function PracticeProvider({
       activePracticeConfig,
       isAtrilMode,
       navigationTarget,
+      activeReturnToStudyTopic,
       navigateToTool,
       clearNavigationTarget,
+      clearReturnToStudyTopic,
       launchPractice,
       closeAtrilMode,
       clearPracticeConfig,
@@ -172,8 +199,10 @@ export function PracticeProvider({
       activePracticeConfig,
       isAtrilMode,
       navigationTarget,
+      activeReturnToStudyTopic,
       navigateToTool,
       clearNavigationTarget,
+      clearReturnToStudyTopic,
       launchPractice,
       closeAtrilMode,
       clearPracticeConfig,

@@ -272,26 +272,29 @@ export function RhythmRadarPanel() {
     };
     if (!playing || !nav.requestMIDIAccess) return;
     let active = true;
-    nav
-      .requestMIDIAccess()
-      .then((access) => {
-        if (!active) return;
-        let found = false;
-        access.inputs.forEach((input) => {
-          found = true;
-          input.onmidimessage = (msg) => {
-            if (!msg.data || msg.data.length < 3) return;
-            const status = msg.data[0];
-            const velocity = msg.data[2];
-            const isNoteOn = (status & 0xf0) === 0x90 && velocity > 0;
-            if (isNoteOn) registerTapHit();
-          };
+    try {
+      Promise.resolve(nav.requestMIDIAccess())
+        .then((access) => {
+          if (!active) return;
+          let found = false;
+          access.inputs.forEach((input) => {
+            found = true;
+            input.onmidimessage = (msg) => {
+              if (!msg.data || msg.data.length < 3) return;
+              const status = msg.data[0];
+              const velocity = msg.data[2];
+              const isNoteOn = (status & 0xf0) === 0x90 && velocity > 0;
+              if (isNoteOn) registerTapHit();
+            };
+          });
+          setMidiActive(found);
+        })
+        .catch(() => {
+          setMidiActive(false);
         });
-        setMidiActive(found);
-      })
-      .catch(() => {
-        setMidiActive(false);
-      });
+    } catch {
+      setMidiActive(false);
+    }
     return () => {
       active = false;
     };

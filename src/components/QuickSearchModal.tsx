@@ -106,7 +106,7 @@ export function QuickSearchModal({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-start justify-center pt-[8vh] px-4 bg-ink/50 backdrop-blur-[3px]"
+      className="fixed inset-0 z-[70] flex items-start justify-center pt-[8vh] px-4 bg-ink/50 backdrop-blur-[3px]"
       onClick={onClose}
       role="dialog"
       aria-modal="true"

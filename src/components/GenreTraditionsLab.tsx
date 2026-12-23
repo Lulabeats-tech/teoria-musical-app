@@ -44,6 +44,13 @@ export function GenreTraditionsLab({
   }, [activeKeyPc]);
 
   useEffect(() => {
+    if (initialLab) {
+      stopAllAudio();
+      setLab(initialLab);
+    }
+  }, [initialLab]);
+
+  useEffect(() => {
     if (!visibleLabs.some((t) => t.id === lab) && visibleLabs.length > 0) {
       stopAllAudio();
       setLab(visibleLabs[0].id);

@@ -1,10 +1,12 @@
 import { Suspense, lazy, useEffect, useState } from "react";
 import { PedagogicalHeader } from "./PedagogicalHeader";
 import { ViewLoadingFallback } from "./ViewLoadingFallback";
+import { ErrorBoundary } from "./ErrorBoundary";
 import { useInstrument } from "../context/InstrumentContext";
 import { stopAllAudio } from "../lib/audio";
 import type { PracticeConfig } from "../lib/data";
 import type { ConnectionsTarget } from "./ConnectionsDrawer";
+import type { LabSubTab } from "./genres/genreTraditionsData";
 
 const ReharmonizationLabPanel = lazy(() =>
   import("./ReharmonizationLabPanel").then((m) => ({ default: m.ReharmonizationLabPanel }))
@@ -51,6 +53,8 @@ export type ComponerGroup = "rearm" | "contrapunto" | "generos";
 interface ComponerWorkspaceProps {
   initialGroup?: ComponerGroup;
   initialTool?: string;
+  initialGenreLab?: LabSubTab;
+  initialNonce?: number;
   onStartPractice: (config: PracticeConfig) => void;
   onOpenConnections?: (target: ConnectionsTarget) => void;
 }
@@ -64,6 +68,8 @@ const GROUP_LABELS: Array<{ id: ComponerGroup; label: string }> = [
 export function ComponerWorkspace({
   initialGroup,
   initialTool,
+  initialGenreLab,
+  initialNonce,
   onStartPractice,
   onOpenConnections,
 }: ComponerWorkspaceProps) {
@@ -85,7 +91,7 @@ export function ComponerWorkspace({
         setGeneroTool(initialTool);
       }
     }
-  }, [initialGroup, initialTool]);
+  }, [initialGroup, initialTool, initialNonce]);
 
   return (
     <div className="max-w-[1240px] mx-auto px-5 md:px-8 py-8 space-y-6">
@@ -120,6 +126,7 @@ export function ComponerWorkspace({
         </div>
       </header>
 
+      <ErrorBoundary panelTitle="Laboratorio de Composición">
       <Suspense fallback={<ViewLoadingFallback label="Cargando laboratorio creativo..." compact />}>
       {group === "rearm" && (
         <div className="space-y-5">
@@ -385,6 +392,7 @@ export function ComponerWorkspace({
                 ]}
               />
               <GenreTraditionsLab
+                initialLab={initialGenreLab}
                 onStartPractice={onStartPractice}
                 onOpenConnections={onOpenConnections}
               />
@@ -408,6 +416,7 @@ export function ComponerWorkspace({
         </div>
       )}
       </Suspense>
+      </ErrorBoundary>
     </div>
   );
 }

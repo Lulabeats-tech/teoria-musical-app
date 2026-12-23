@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Hand, Play, RotateCcw, Square } from "lucide-react";
-import { NOTE_NAMES, playPianoNote } from "../lib/audio";
+import { NOTE_NAMES, playPianoNote, STOP_ALL_AUDIO_EVENT } from "../lib/audio";
 import {
   type Finger,
   type FingerLock,
@@ -66,7 +66,16 @@ export function PianoFingeringPanel({ rootPc: propRootPc }: { rootPc?: number })
   };
 
   useEffect(() => {
+    const onStop = () => {
+      if (timerRef.current !== null) {
+        window.clearInterval(timerRef.current);
+        timerRef.current = null;
+      }
+      setPlayingIdx(null);
+    };
+    window.addEventListener(STOP_ALL_AUDIO_EVENT, onStop);
     return () => {
+      window.removeEventListener(STOP_ALL_AUDIO_EVENT, onStop);
       if (timerRef.current !== null) window.clearInterval(timerRef.current);
     };
   }, []);
