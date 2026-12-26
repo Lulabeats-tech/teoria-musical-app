@@ -29,8 +29,18 @@ import { getBookById, getSectionSourceMeta } from "../lib/bookCatalog";
 import { renderInlineTextWithFullGlossary } from "../lib/glossaryMatcher";
 import { triggerPrintStudySheet } from "../lib/printSheet";
 import type { CardStudyStatus, CrossBookNote } from "../lib/storage";
-import { InstrumentFocusBar, useInstrument } from "../context/InstrumentContext";
+import {
+  InstrumentFocusBar,
+  getActiveInstrumentLabel,
+  useInstrument,
+} from "../context/InstrumentContext";
 import { BookCombinerPanel } from "./BookCombinerPanel";
+import { AdaptiveInstrumentScore } from "./AdaptiveInstrumentScore";
+import {
+  buildPedagogyScoreEvents,
+  findPedagogyForBookChapter,
+  BOOK_PEDAGOGY_LIBRARY,
+} from "../data/bookPedagogyEnrichment";
 
 interface BookReaderViewProps {
   bookId: string;
@@ -93,7 +103,8 @@ export function BookReaderView({
   onBack
 }: BookReaderViewProps) {
   const book = getBookById(bookId);
-  const { focus, meta: focusMeta } = useInstrument();
+  const { focus, instrumentProfile, transpositionMeta } = useInstrument();
+  const activeInstrumentLabel = getActiveInstrumentLabel(instrumentProfile, transpositionMeta);
 
   const [chapterQuery, setChapterQuery] = useState("");
   const [selectedSecId, setSelectedSecId] = useState<string>(
@@ -187,8 +198,8 @@ export function BookReaderView({
   const activeNote = currentSection ? notesMap[currentSection.id] ?? "" : "";
 
   return (
-    <div className="max-w-[1400px] mx-auto px-4 md:px-6 lg:px-8 pt-6 pb-24">
-      <div className="screen-only-chrome space-y-6">
+    <div className="max-w-[1400px] mx-auto px-4 md:px-6 lg:px-8 pt-6 pb-24 overflow-x-hidden">
+      <div className="screen-only-chrome space-y-6 min-w-0">
       {/* Top Bar: Back + Print + View Mode Toggle (Libro <-> Tarjetas) */}
       <div className="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-line">
         <div className="flex flex-wrap items-center gap-3">
@@ -373,11 +384,11 @@ export function BookReaderView({
       <InstrumentFocusBar compact />
 
       {/* Main 2-column Book Workspace: Sidebar Index + Chapter Reader */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start min-w-0">
         {/* Índice lateral fiel al libro */}
         <aside
           aria-label="Índice del libro"
-          className="lg:col-span-4 bg-surface border border-line rounded-xl flex flex-col max-h-[calc(100vh-140px)] lg:sticky lg:top-20 overflow-hidden"
+          className="lg:col-span-4 min-w-0 w-full bg-surface border border-line rounded-xl flex flex-col max-h-[calc(100vh-140px)] lg:sticky lg:top-20 overflow-hidden"
         >
           <div className="p-4 border-b border-line space-y-3">
             <div className="flex items-center justify-between gap-2">
@@ -504,7 +515,7 @@ export function BookReaderView({
                       className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold text-white bg-accent hover:bg-accent-hover rounded-lg transition-colors cursor-pointer whitespace-nowrap shrink-0"
                     >
                       <Play className="w-3.5 h-3.5" aria-hidden="true" />
-                      <span>Practicar este capítulo en {focusMeta.shortLabel}</span>
+                      <span>Practicar este capítulo en {activeInstrumentLabel}</span>
                     </button>
 
                     <button
@@ -568,11 +579,63 @@ export function BookReaderView({
                     <span>Tocá cualquier término subrayado para abrir su definición</span>
                   </div>
 
-                  {currentParagraphs.length === 0 ? (
-                    <p className="text-sm text-muted italic">
-                      Este capítulo funciona como módulo de aplicación directa en instrumento. Usá el botón "Practicar este capítulo" superior para abrirlo configurado en la Cabina.
-                    </p>
-                  ) : (
+                  {(() => {
+                    const matchedPed =
+                      findPedagogyForBookChapter(
+                        `${book.author ?? ""} ${book.title ?? ""}`,
+                        `${currentChapter.title ?? ""} ${currentSection.titulo ?? ""}`
+                      ) ??
+                      (currentParagraphs.length === 0 ? BOOK_PEDAGOGY_LIBRARY[0] : null);
+                    const hasEmptyText = currentParagraphs.length === 0;
+                    return (
+                      <>
+                        {matchedPed && (
+                          <div className="rounded-xl border border-accent/25 bg-accent-soft/20 p-4 space-y-3">
+                            <div className="flex flex-wrap items-baseline justify-between gap-2">
+                              <div>
+                                <p className="font-mono text-[10px] font-semibold uppercase tracking-wide text-accent">
+                                  Guía pedagógica y ejemplo interactivo · {matchedPed.author}
+                                </p>
+                                <h4 className="font-display text-base font-semibold text-ink">
+                                  {matchedPed.workTitle}
+                                </h4>
+                              </div>
+                            </div>
+                            <p className="text-xs sm:text-sm text-ink/90 leading-relaxed">
+                              {matchedPed.explanation}
+                            </p>
+                            <p className="text-xs text-muted">
+                              <strong className="text-ink">Cuándo usarlo:</strong> {matchedPed.whenToUse}
+                            </p>
+                            <ul className="space-y-1 text-xs text-ink">
+                              {matchedPed.formulas.map((f, fi) => (
+                                <li key={fi} className="flex items-start gap-2 bg-surface border border-line rounded-lg px-2.5 py-1.5">
+                                  <span className="font-mono font-bold text-accent shrink-0">{fi + 1}.</span>
+                                  <span>{f}</span>
+                                </li>
+                              ))}
+                            </ul>
+                            <AdaptiveInstrumentScore
+                              events={buildPedagogyScoreEvents(matchedPed, 0)}
+                              concertRootPc={0}
+                              timeSignature={matchedPed.timeSignature}
+                              barsPerSystem={2}
+                              showInteractiveInstrument={false}
+                              title={`Ejemplo reproducible · ${matchedPed.author} (C)`}
+                              subtitle="Compases reales de 4/4 adaptados a tu instrumento activo · Usá ▶ Escuchar o hacé clic en cualquier nota"
+                            />
+                          </div>
+                        )}
+                        {hasEmptyText && !matchedPed && (
+                          <p className="text-sm text-muted italic">
+                            Este capítulo funciona como módulo de aplicación directa en instrumento. Usá el botón "Practicar este capítulo" superior para abrirlo configurado en la Cabina.
+                          </p>
+                        )}
+                      </>
+                    );
+                  })()}
+
+                  {currentParagraphs.length > 0 && (
                     currentParagraphs.map((para, pIdx) => {
                       if (/^#{1,4}\s+/.test(para)) {
                         return (

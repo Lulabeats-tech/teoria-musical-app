@@ -58,6 +58,8 @@ export interface FretboardVisualizerProps {
   leftHanded?: boolean;
   className?: string;
   maxFrets?: number;
+  /** External currently-playing concert MIDI notes (highlighted live during score playback) */
+  activeMidis?: number[];
 }
 
 const DEFAULT_CATALOG: ScaleEntry[] = [
@@ -174,6 +176,7 @@ export default function FretboardVisualizer({
   leftHanded = false,
   className = '',
   maxFrets = 24,
+  activeMidis,
 }: FretboardVisualizerProps) {
   const stored = useMemo(() => readStoredPrefs(), []);
 
@@ -1129,7 +1132,12 @@ export default function FretboardVisualizer({
           {notes.map((note, i) => {
             const cx = noteCenterX(note.fret);
             const cy = stringY(note.stringIndex);
-            const active = activeMidi === note.midi;
+            const active =
+              activeMidi === note.midi ||
+              (Array.isArray(activeMidis) &&
+                activeMidis.length > 0 &&
+                (activeMidis.includes(note.midi) ||
+                  activeMidis.some((m) => ((m % 12) + 12) % 12 === ((note.midi % 12) + 12) % 12)));
             const inChord = highlightedChordMidis.has(note.midi);
             const bg = active
               ? '#facc15'

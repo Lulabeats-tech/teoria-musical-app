@@ -1,11 +1,19 @@
 import { useEffect, useRef, useState } from "react";
-import { Accidental, Beam, Formatter, Renderer, Stave, StaveNote, Voice } from "vexflow";
+import { Accidental, Beam, Formatter, Renderer, Stave, StaveNote, Stem, TextBracket, Voice } from "vexflow";
 import { sanitizeMidisForProfile } from "../lib/InstrumentRangeValidator";
+import {
+  computeHalfBarBeamGroups,
+  detectOctaveBracket,
+  durationToBeats as editorialDurationToBeats,
+  getUniformStemDirection,
+  padBarEventsToExactBeats,
+} from "../lib/vexEditorialRules";
 
 export interface VexScoreEvent {
   midis: number[];
   duration?: "w" | "h" | "q" | "8" | "16";
   label?: string;
+  isRest?: boolean;
 }
 
 export interface WrittenKeyInfo {
@@ -225,13 +233,54 @@ export function VexFlowScore({
 
     const measuredWidth = Math.floor(el.parentElement?.clientWidth ?? el.clientWidth ?? containerWidth);
     if (measuredWidth <= 50) {
-      // Wait for container to become visible with valid width via ResizeObserver
       return;
     }
 
     const cleanupHandlers: Array<{ el: SVGGElement; fn: () => void }> = [];
-    const noteSpacing = events.length > 10 ? 48 : events.length > 6 ? 62 : 76;
-    const width = Math.max(360, events.length * noteSpacing + 128);
+    const effectiveTimeSig = timeSignature ?? "4/4";
+    const beatsPerBar = effectiveTimeSig.startsWith("3/")
+      ? 3
+      : effectiveTimeSig.startsWith("2/")
+      ? 2
+      : effectiveTimeSig.startsWith("6/")
+      ? 3
+      : 4;
+
+    // Partition events strictly into real bars and pad the final partial bar to exact beatsPerBar
+    const bars: Array<Array<{ ev: VexScoreEvent; globalIndex: number }>> = [];
+    let curBar: Array<{ ev: VexScoreEvent; globalIndex: number }> = [];
+    let curBeats = 0;
+    for (let i = 0; i < events.length; i++) {
+      const b = editorialDurationToBeats(events[i].duration ?? "8");
+      if (curBar.length > 0 && curBeats + b > beatsPerBar + 1e-6) {
+        bars.push(curBar);
+        curBar = [];
+        curBeats = 0;
+      }
+      curBar.push({ ev: events[i], globalIndex: i });
+      curBeats += b;
+    }
+    if (curBar.length > 0) {
+      const paddedBar = padBarEventsToExactBeats(
+        curBar.map((item) => ({ ...item, duration: item.ev.duration ?? "8", isRest: item.ev.isRest })),
+        beatsPerBar,
+        (dur) => ({
+          ev: { midis: [], duration: dur, isRest: true },
+          globalIndex: -1,
+          duration: dur,
+          isRest: true,
+        })
+      );
+      bars.push(paddedBar.map(({ ev, globalIndex }) => ({ ev, globalIndex })));
+    }
+
+    const barsPerSystem = bars.length <= 2 ? Math.max(1, bars.length) : 2;
+    const numSystems = Math.max(1, Math.ceil(bars.length / barsPerSystem));
+    const rowHeight = Math.max(158, height);
+    const svgWidth = Math.max(540, Math.min(960, measuredWidth - 8));
+    const svgHeight = numSystems * rowHeight + 12;
+    const marginX = 16;
+    const usableW = svgWidth - marginX * 2;
 
     const derivedKeyInfo =
       typeof concertRootPc === "number"
@@ -245,148 +294,218 @@ export function VexFlowScore({
 
     try {
       const renderer = new Renderer(el, Renderer.Backends.SVG);
-      renderer.resize(width, height);
+      renderer.resize(svgWidth, svgHeight);
       const context = renderer.getContext();
       context.setFillStyle("#1F2421");
       context.setStrokeStyle("#1F2421");
 
-      const staveY = Math.max(12, Math.floor((height - 96) / 2));
-      const stave = new Stave(12, staveY, width - 24);
-      stave.addClef(clef);
-      if (effectiveKeySignature && effectiveKeySignature !== "C") {
-        try {
-          stave.addKeySignature(effectiveKeySignature);
-        } catch {
-          // ignore invalid key signature
-        }
-      }
-      if (timeSignature) {
-        try {
-          stave.addTimeSignature(timeSignature);
-        } catch {
-          // ignore invalid time signature
-        }
-      }
-      stave.setContext(context).draw();
+      const noteMetaByGlobalIndex = new Map<
+        number,
+        { note: StaveNote; labelY: number; sysTop: number; stave: Stave }
+      >();
 
-      const staveNotes = events.map((ev, idx) => {
-        const dur = ev.duration ?? "8";
-        const baseMidis = sanitizeMidisForProfile(
-          ev.midis,
-          clef === "bass" ? "bass" : "piano",
-          clef === "bass" ? 48 : 60
-        );
-        const safeTranspose = Number.isFinite(transposeSemitones) ? transposeSemitones : 0;
-        const displayMidis =
-          safeTranspose !== 0 ? baseMidis.map((m) => m + safeTranspose) : baseMidis;
-        const converted = displayMidis.map((m) =>
-          midiToVexKeyWithKeySig(m, useFlats, keyAccByLetter)
-        );
-        const note = new StaveNote({
-          clef,
-          keys: converted.map((c) => c.key),
-          duration: dur
-        });
+      for (let sysIdx = 0; sysIdx < numSystems; sysIdx++) {
+        const sysBars = bars.slice(sysIdx * barsPerSystem, (sysIdx + 1) * barsPerSystem);
+        const sysTop = sysIdx * rowHeight + 10;
+        const staveY = sysTop + 14;
+        const firstExtra = sysBars.length > 1 ? 62 : 0;
+        const barBaseW = (usableW - firstExtra) / sysBars.length;
+        let cursorX = marginX;
 
-        converted.forEach((c, ki) => {
-          if (c.accidental) {
-            note.addModifier(new Accidental(c.accidental), ki);
+        sysBars.forEach((bar, colIdx) => {
+          const isSystemStart = colIdx === 0;
+          const isVeryFirst = sysIdx === 0 && colIdx === 0;
+          const barW = barBaseW + (isSystemStart ? firstExtra : 0);
+
+          const stave = new Stave(cursorX, staveY, barW);
+          if (isSystemStart) {
+            stave.addClef(clef);
+            if (effectiveKeySignature && effectiveKeySignature !== "C") {
+              try {
+                stave.addKeySignature(effectiveKeySignature);
+              } catch {
+                // ignore invalid key signature
+              }
+            }
           }
-        });
+          if (isVeryFirst && effectiveTimeSig) {
+            try {
+              stave.addTimeSignature(effectiveTimeSig);
+            } catch {
+              // ignore invalid time signature
+            }
+          }
+          stave.setContext(context).draw();
 
-        if (idx === activeIndex) {
-          note.setStyle({ fillStyle: "#1E3A8A", strokeStyle: "#1E3A8A" });
-          note.setStemStyle({ strokeStyle: "#1E3A8A" });
-        }
-
-        return note;
-      });
-
-      const totalBeats = events.reduce(
-        (sum, ev) => sum + durationToBeats(ev.duration ?? "8"),
-        0
-      );
-      const voice = new Voice({
-        numBeats: Math.max(1, Math.ceil(totalBeats)),
-        beatValue: 4
-      }).setStrict(false);
-      voice.addTickables(staveNotes);
-
-      const beams: Beam[] = [];
-      if (beamSize >= 2) {
-        for (let i = 0; i < staveNotes.length; i += beamSize) {
-          const chunk = staveNotes.slice(i, i + beamSize);
-          const allBeamable = chunk.every((_, ci) => {
-            const d = events[i + ci]?.duration ?? "8";
-            return d === "8" || d === "16";
+          const displayMidisPerNote: number[][] = [];
+          const staveNotes = bar.map(({ ev, globalIndex }) => {
+            const dur = ev.duration ?? "8";
+            if (ev.isRest) {
+              displayMidisPerNote.push([]);
+              return new StaveNote({
+                clef,
+                keys: [clef === "bass" ? "d/3" : "b/4"],
+                duration: `${dur}r`,
+              });
+            }
+            const baseMidis = sanitizeMidisForProfile(
+              ev.midis,
+              clef === "bass" ? "bass" : "piano",
+              clef === "bass" ? 48 : 60
+            );
+            const safeTranspose = Number.isFinite(transposeSemitones) ? transposeSemitones : 0;
+            const displayMidis =
+              safeTranspose !== 0 ? baseMidis.map((m) => m + safeTranspose) : baseMidis;
+            displayMidisPerNote.push(displayMidis);
+            const converted = displayMidis.map((m) =>
+              midiToVexKeyWithKeySig(m, useFlats, keyAccByLetter)
+            );
+            const stemDir = getUniformStemDirection(displayMidis, clef);
+            const note = new StaveNote({
+              clef,
+              keys: converted.map((c) => c.key),
+              duration: dur,
+              autoStem: false,
+              ...(dur !== "w" ? { stemDirection: stemDir === -1 ? Stem.DOWN : Stem.UP } : {}),
+            });
+            converted.forEach((c, ki) => {
+              if (c.accidental) note.addModifier(new Accidental(c.accidental), ki);
+            });
+            if (globalIndex >= 0 && globalIndex === activeIndex) {
+              note.setStyle({ fillStyle: "#1E3A8A", strokeStyle: "#1E3A8A" });
+              note.setStemStyle({ strokeStyle: "#1E3A8A" });
+            }
+            if (globalIndex >= 0) {
+              noteMetaByGlobalIndex.set(globalIndex, {
+                note,
+                labelY: sysTop + rowHeight - 24,
+                sysTop,
+                stave,
+              });
+            }
+            return note;
           });
-          if (chunk.length >= 2 && allBeamable) {
-            beams.push(new Beam(chunk));
+
+          const barBeats = bar.reduce(
+            (sum, item) => sum + durationToBeats(item.ev.duration ?? "8"),
+            0
+          );
+          const voice = new Voice({
+            numBeats: Math.max(beatsPerBar, Math.ceil(barBeats)),
+            beatValue: 4,
+          }).setStrict(false);
+          voice.addTickables(staveNotes);
+
+          // Strict half-bar editorial beaming (max 4 eighths per beam, uniform stem direction)
+          const beamGroups = computeHalfBarBeamGroups(
+            bar.map((item) => item.ev.duration ?? "8"),
+            bar.map((item) => Boolean(item.ev.isRest)),
+            beatsPerBar,
+            beamSize
+          );
+          const beams: Beam[] = beamGroups.map((indices) => {
+            const chunkMidis = indices.flatMap((idx) => displayMidisPerNote[idx] ?? []);
+            const dir = getUniformStemDirection(chunkMidis, clef) === -1 ? Stem.DOWN : Stem.UP;
+            const chunkNotes = indices.map((idx) => {
+              staveNotes[idx].setStemDirection(dir);
+              return staveNotes[idx];
+            });
+            return new Beam(chunkNotes);
+          });
+
+          const formatW = Math.max(80, barW - (stave.getNoteStartX() - cursorX) - 18);
+          new Formatter().joinVoices([voice]).format([voice], formatW);
+          voice.draw(context, stave);
+          beams.forEach((b) => b.setContext(context).draw());
+
+          // Editorial 8va / 8vb bracket when notes exceed >2 ledger lines
+          const allBarMidis = displayMidisPerNote.flat();
+          const octBracket = detectOctaveBracket(allBarMidis, clef);
+          if (octBracket && staveNotes.length > 0) {
+            const bracket = new TextBracket({
+              start: staveNotes[0],
+              stop: staveNotes[staveNotes.length - 1],
+              text: octBracket,
+              superscript: "",
+              position: octBracket === "8va" ? TextBracket.Position.TOP : TextBracket.Position.BOTTOM,
+            });
+            bracket.setFont({ family: "Inter, sans-serif", size: 10, weight: "700" });
+            bracket.setContext(context).draw();
           }
-        }
-      } else {
-        const auto = Beam.generateBeams(staveNotes);
-        beams.push(...auto);
+
+          cursorX += barW;
+        });
       }
 
-      new Formatter().joinVoices([voice]).format([voice], Math.max(220, width - 132));
-      voice.draw(context, stave);
-      beams.forEach((b) => b.setContext(context).draw());
-
-      // Draw vertical highlight cursor behind the active notehead
+      // Draw vertical highlight cursor behind active notehead
       const svg = el.querySelector("svg");
-      if (svg && activeIndex >= 0 && staveNotes[activeIndex]) {
-        const activeNote = staveNotes[activeIndex];
-        const centerX = activeNote.getAbsoluteX() + 5;
-        const rectW = 24;
-        const rectX = centerX - rectW / 2;
-        const topY = Math.max(4, stave.getYForLine(0) - 18);
-        const bottomY = Math.min(height - 24, stave.getYForLine(4) + 22);
-        const svgNS = "http://www.w3.org/2000/svg";
+      if (svg && activeIndex >= 0) {
+        const activeMeta = noteMetaByGlobalIndex.get(activeIndex);
+        if (activeMeta) {
+          const centerX = activeMeta.note.getAbsoluteX() + 5;
+          const rectW = 24;
+          const rectX = centerX - rectW / 2;
+          const topY = Math.max(4, activeMeta.stave.getYForLine(0) - 18);
+          const bottomY = activeMeta.stave.getYForLine(4) + 22;
+          const svgNS = "http://www.w3.org/2000/svg";
 
-        const cursorGroup = document.createElementNS(svgNS, "g");
-        cursorGroup.setAttribute("class", "vf-active-cursor");
+          const cursorGroup = document.createElementNS(svgNS, "g");
+          cursorGroup.setAttribute("class", "vf-active-cursor");
 
-        const rect = document.createElementNS(svgNS, "rect");
-        rect.setAttribute("x", String(rectX));
-        rect.setAttribute("y", String(topY));
-        rect.setAttribute("width", String(rectW));
-        rect.setAttribute("height", String(Math.max(36, bottomY - topY)));
-        rect.setAttribute("rx", "6");
-        rect.setAttribute("fill", "rgba(30, 58, 138, 0.12)");
-        rect.setAttribute("stroke", "rgba(30, 58, 138, 0.38)");
-        rect.setAttribute("stroke-width", "1.2");
-        cursorGroup.appendChild(rect);
+          const rect = document.createElementNS(svgNS, "rect");
+          rect.setAttribute("x", String(rectX));
+          rect.setAttribute("y", String(topY));
+          rect.setAttribute("width", String(rectW));
+          rect.setAttribute("height", String(Math.max(40, bottomY - topY)));
+          rect.setAttribute("rx", "6");
+          rect.setAttribute("fill", "rgba(30, 58, 138, 0.12)");
+          rect.setAttribute("stroke", "rgba(30, 58, 138, 0.38)");
+          rect.setAttribute("stroke-width", "1.2");
+          cursorGroup.appendChild(rect);
 
-        const cap = document.createElementNS(svgNS, "rect");
-        cap.setAttribute("x", String(rectX + 4));
-        cap.setAttribute("y", String(topY - 2));
-        cap.setAttribute("width", String(rectW - 8));
-        cap.setAttribute("height", "3.5");
-        cap.setAttribute("rx", "2");
-        cap.setAttribute("fill", "#1E3A8A");
-        cursorGroup.appendChild(cap);
+          const cap = document.createElementNS(svgNS, "rect");
+          cap.setAttribute("x", String(rectX + 4));
+          cap.setAttribute("y", String(topY - 2));
+          cap.setAttribute("width", String(rectW - 8));
+          cap.setAttribute("height", "3.5");
+          cap.setAttribute("rx", "2");
+          cap.setAttribute("fill", "#1E3A8A");
+          cursorGroup.appendChild(cap);
 
-        svg.insertBefore(cursorGroup, svg.firstChild);
+          svg.insertBefore(cursorGroup, svg.firstChild);
+        }
       }
 
-      // Draw optional compact labels below each notehead
+      // Draw compact labels below each bar row with horizontal collision stagger
       context.save();
       context.setFont("Inter, sans-serif", 10, "600");
-      staveNotes.forEach((sn, idx) => {
-        const label = events[idx]?.label;
-        if (!label) return;
-        const x = sn.getAbsoluteX() + 4;
-        context.setFillStyle(idx === activeIndex ? "#1E3A8A" : "#64748B");
-        context.fillText(label, x - label.length * 2.6, height - 10);
+      const lastRightByRow = new Map<number, number>();
+      const lastStagByRow = new Map<number, boolean>();
+      noteMetaByGlobalIndex.forEach((meta, idx) => {
+        const rawLabel = (events[idx]?.label ?? "").trim();
+        if (!rawLabel) return;
+        const label = rawLabel.length > 12 ? `${rawLabel.slice(0, 11)}…` : rawLabel;
+        const centerX = meta.note.getAbsoluteX() + 4;
+        const estW = Math.max(14, label.length * 6);
+        const startX = Math.max(marginX, centerX - estW / 2);
+        const rowKey = Math.round(meta.sysTop);
+        const prevRight = lastRightByRow.get(rowKey) ?? -Infinity;
+        const prevStag = lastStagByRow.get(rowKey) ?? false;
+        const collides = startX < prevRight + 4;
+        const useStag = collides && !prevStag;
+        const drawY = useStag ? meta.labelY + 12 : meta.labelY;
+        context.setFillStyle(idx === activeIndex ? "#1E3A8A" : "#475569");
+        context.fillText(label, startX, drawY);
+        lastRightByRow.set(rowKey, startX + estW);
+        lastStagByRow.set(rowKey, useStag);
       });
       context.restore();
 
-      // Attach click handlers cleanly returning sanitized ORIGINAL CONCERT PITCH midis
+      // Attach click handlers returning sanitized ORIGINAL CONCERT PITCH midis
       if (onNoteClick && svg) {
         const noteEls = svg.querySelectorAll(".vf-stavenote");
         noteEls.forEach((node, idx) => {
-          if (!events[idx]) return;
+          if (!events[idx] || events[idx].isRest) return;
           const g = node as SVGGElement;
           g.style.cursor = "pointer";
           const fn = () => {

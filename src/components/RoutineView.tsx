@@ -143,7 +143,22 @@ export function RoutineView({
 }: RoutineViewProps) {
   const { launchPractice } = usePractice();
   const { focus, meta } = useInstrument();
-  const rs = progress.routineState;
+  const rawRs = progress?.routineState;
+  const rs: RoutineState = {
+    cycleDay: Number.isFinite(rawRs?.cycleDay) ? rawRs.cycleDay : 0,
+    activeTab: rawRs?.activeTab ?? "plan",
+    integralShortMode: Boolean(rawRs?.integralShortMode),
+    activeMaterials: rawRs?.activeMaterials && typeof rawRs.activeMaterials === "object" ? rawRs.activeMaterials : {},
+    materialLevels: rawRs?.materialLevels && typeof rawRs.materialLevels === "object" ? rawRs.materialLevels : {},
+    materialDays: rawRs?.materialDays && typeof rawRs.materialDays === "object" ? rawRs.materialDays : {},
+    completedTodayDate: rawRs?.completedTodayDate ?? "",
+    completedTodayIds: Array.isArray(rawRs?.completedTodayIds) ? rawRs.completedTodayIds : [],
+    spacedReview: rawRs?.spacedReview && typeof rawRs.spacedReview === "object" ? rawRs.spacedReview : {},
+    streakDays: Number.isFinite(rawRs?.streakDays) ? rawRs.streakDays : 0,
+    lastPracticeDate: rawRs?.lastPracticeDate ?? "",
+    weeklyGoalMinutes: Number.isFinite(rawRs?.weeklyGoalMinutes) ? rawRs.weeklyGoalMinutes : 150,
+    weeklyGoalDays: Number.isFinite(rawRs?.weeklyGoalDays) ? rawRs.weeklyGoalDays : 5,
+  };
   const [selectedTrack, setSelectedTrack] = useState<RoutineTrack>("escalas");
   const [showCatalogModal, setShowCatalogModal] = useState(false);
   const [showGuideModal, setShowGuideModal] = useState(false);
@@ -247,8 +262,9 @@ export function RoutineView({
     });
   };
 
-  const keyGroup = DAILY_KEY_GROUPS[rs.cycleDay % DAILY_KEY_GROUPS.length];
-  const primaryKeyPc = keyGroup.pcs[0];
+  const safeCycleIdx = ((rs.cycleDay % DAILY_KEY_GROUPS.length) + DAILY_KEY_GROUPS.length) % DAILY_KEY_GROUPS.length;
+  const keyGroup = DAILY_KEY_GROUPS[safeCycleIdx] ?? DAILY_KEY_GROUPS[0];
+  const primaryKeyPc = keyGroup?.pcs?.[0] ?? 0;
   const today = todayISO();
 
   const isActive = (mat: RoutineMaterial): boolean => {
@@ -1099,10 +1115,11 @@ export function RoutineView({
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
               {activeTrackMaterials.map((mat) => {
                 const lvNum = getLevel(mat);
-                const lvInfo = mat.levels[lvNum - 1];
+                const lvInfo = mat.levels[lvNum - 1] ?? mat.levels[0];
+                if (!lvInfo) return null;
                 const done = isDoneToday(mat.id);
                 const days = getDays(mat.id);
-                const pct = Math.round((lvNum / mat.levels.length) * 100);
+                const pct = Math.round((lvNum / Math.max(1, mat.levels.length)) * 100);
 
                 return (
                   <article

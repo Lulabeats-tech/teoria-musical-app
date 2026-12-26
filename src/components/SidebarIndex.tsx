@@ -1,5 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import {
+  Activity,
+  BookMarked,
   BookOpen,
   Check,
   CheckCircle2,
@@ -7,11 +9,14 @@ import {
   ChevronRight,
   Compass,
   Drum,
+  Headphones,
+  Layers,
   Library,
   Music2,
   Search,
   Sliders,
   StickyNote,
+  Wrench,
   X,
 } from "lucide-react";
 import { PILAR_LABELS, PILAR_ORDER, type RutaEstudio } from "../data/navMap";
@@ -76,9 +81,26 @@ function norm(s: string): string {
 }
 
 function getPathIcon(pathId: PathId) {
-  if (pathId === "melody") return Music2;
-  if (pathId === "harmony") return Sliders;
-  return Drum;
+  switch (pathId) {
+    case "melody":
+      return Music2;
+    case "harmony":
+      return Sliders;
+    case "rhythm":
+      return Drum;
+    case "orchestration":
+      return Layers;
+    case "acoustics":
+      return Activity;
+    case "lutherie":
+      return Wrench;
+    case "production":
+      return Headphones;
+    case "songbook":
+      return BookMarked;
+    default:
+      return Music2;
+  }
 }
 
 const LIBRARY_QUICK_LINKS: Array<{
@@ -385,6 +407,11 @@ export function SidebarIndex({
     melody: true,
     harmony: false,
     rhythm: false,
+    orchestration: false,
+    acoustics: false,
+    lutherie: false,
+    production: false,
+    songbook: false,
   });
   const [expandedBooksTopicId, setExpandedBooksTopicId] = useState<string | null>(null);
   const [expandedGroups, setExpandedGroups] = useState<Record<string, boolean>>({
@@ -449,7 +476,7 @@ export function SidebarIndex({
     if (onSelectStudyTopic) {
       onSelectStudyTopic(pathId, topicId);
     } else {
-      onSelectTarget({ tab: "ruta", label: "Los 3 Caminos" });
+      onSelectTarget({ tab: "ruta", label: "Los 8 Caminos" });
     }
     onClose();
   };
@@ -499,7 +526,7 @@ export function SidebarIndex({
           <div className="grid grid-cols-3 gap-1 p-0.5 bg-subtle rounded-lg" role="tablist">
             {(
               [
-                { id: "caminos", label: "3 Caminos" },
+                { id: "caminos", label: "8 Caminos" },
                 { id: "libros", label: "Libros" },
                 { id: "cabinas", label: "Cabinas" },
               ] as Array<{ id: DrawerTab; label: string }>
@@ -522,10 +549,10 @@ export function SidebarIndex({
           </div>
         </div>
 
-        {/* Tab 1: Los 3 Caminos con libros y páginas dentro de cada tema */}
+        {/* Tab 1: Los 8 Caminos con libros y páginas dentro de cada tema */}
         {drawerTab === "caminos" && (
           <nav
-            aria-label="Los 3 Caminos"
+            aria-label="Los 8 Caminos"
             className="flex-1 overflow-y-auto px-3 py-3 space-y-2.5"
           >
             {STUDY_PATHS_DATA.paths.map((path) => {
@@ -560,7 +587,9 @@ export function SidebarIndex({
                     </span>
                   </button>
 
-                  {isOpen && (
+                  {isOpen && (() => {
+                    let pathStepNum = 0;
+                    return (
                     <div className="divide-y divide-line">
                       {path.levels.map((level) => (
                         <div key={level.id} className="p-2 space-y-1">
@@ -568,6 +597,8 @@ export function SidebarIndex({
                             {level.title}
                           </div>
                           {level.topics.map((topic) => {
+                            pathStepNum += 1;
+                            const stepNum = pathStepNum;
                             const rec = readTopicProgress(topic.id);
                             const done = rec.completed || rec.keys.length >= 12;
                             const isCurrent = activeTab === "ruta" && activeStudyTopicId === topic.id;
@@ -598,6 +629,9 @@ export function SidebarIndex({
                                               : "font-medium text-ink"
                                         }`}
                                       >
+                                        <span className="font-mono text-[10px] opacity-70 mr-1.5 tabular-nums">
+                                          Paso {stepNum}
+                                        </span>
                                         {topic.title}
                                       </span>
                                       <span className="block text-[10px] font-mono text-muted">
@@ -647,7 +681,8 @@ export function SidebarIndex({
                         </div>
                       ))}
                     </div>
-                  )}
+                    );
+                  })()}
                 </div>
               );
             })}

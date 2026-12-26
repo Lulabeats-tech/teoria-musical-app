@@ -1,6 +1,16 @@
 import { NOTE_NAMES } from "./audio";
 
-export type VoiceLeadingMode = "piano_rootless" | "piano_drop2" | "piano_shell" | "guitar_drop2";
+export type VoiceLeadingMode =
+  | "piano_rootless"
+  | "piano_drop2"
+  | "piano_shell"
+  | "piano_two_hands"
+  | "guitar_drop2"
+  | "string_drop3"
+  | "string_shell"
+  | "string_upper_triad"
+  | "melodic_arpeggio";
+
 export type GuitarSetKey = "1-2-3-4" | "2-3-4-5" | "3-4-5-6";
 
 export interface ParsedChord {
@@ -14,14 +24,16 @@ export interface ParsedChord {
 }
 
 export interface FretNotePosition {
-  stringIdx: number; // 0 = low E (6th string) .. 5 = high E (1st string)
-  stringNum: number; // 6 .. 1
+  stringIdx: number; // 0 = lowest string .. N-1 = highest string
+  stringNum: number; // N .. 1 (1 = highest string)
   fret: number;
   midi: number;
 }
 
 export interface VoicingCandidate {
-  midis: number[]; // sorted low -> high
+  midis: number[]; // sorted low -> high (sounding pitch)
+  lhMidis?: number[]; // optional explicit left-hand split for Grand Staff / Piano88
+  rhMidis?: number[]; // optional explicit right-hand split for Grand Staff / Piano88
   fretPositions?: FretNotePosition[];
   label: string;
 }
@@ -195,17 +207,31 @@ export function parseProgressionText(input: string): ParsedChord[] {
 
 function getCoreFourPcs(chord: ParsedChord, mode: VoiceLeadingMode): number[] {
   const pc5 = (chord.rootPc + (chord.quality === "hdim" || chord.quality === "dim" ? 6 : 7)) % 12;
-  if (mode === "piano_shell") {
+  if (mode === "piano_shell" || mode === "string_shell") {
     return Array.from(new Set([chord.rootPc, ...chord.essentialPcs]));
   }
-  if (mode === "piano_rootless") {
+  if (mode === "piano_rootless" || mode === "melodic_arpeggio") {
     // Prioritize 3rd, 7th, 9th/b9, 13th/b13/5th
     const list = [...chord.essentialPcs, ...chord.colorPcs];
     if (list.length < 4 && !list.includes(pc5)) list.push(pc5);
     if (list.length < 4 && !list.includes(chord.rootPc)) list.push(chord.rootPc);
     return Array.from(new Set(list)).slice(0, 4);
   }
-  // Drop 2 (piano or guitar): 3rd, 7th, best color or 5th/root
+  if (mode === "piano_two_hands") {
+    // LH: [root, 7th], RH: [3rd, 9th/color or 5th]
+    const third = chord.essentialPcs[0] ?? chord.rootPc;
+    const seventh = chord.essentialPcs[1] ?? pc5;
+    const top = chord.colorPcs[0] ?? pc5;
+    return Array.from(new Set([chord.rootPc, seventh, third, top])).slice(0, 4);
+  }
+  if (mode === "string_upper_triad") {
+    // Upper structure triad: 3rd, 7th, color (or 5th)
+    const third = chord.essentialPcs[0] ?? chord.rootPc;
+    const seventh = chord.essentialPcs[1] ?? pc5;
+    const colorOr5 = chord.colorPcs[0] ?? pc5;
+    return Array.from(new Set([third, seventh, colorOr5])).slice(0, 3);
+  }
+  // Drop 2 / Drop 3: 3rd, 7th, best color or 5th/root
   const list = [...chord.essentialPcs];
   if (chord.colorPcs.length > 0) list.push(chord.colorPcs[0]);
   if (!list.includes(chord.rootPc)) list.push(chord.rootPc);
@@ -221,7 +247,63 @@ function permuteCloseToDrop2(closeFour: number[]): number[] {
   return drop.sort((a, b) => a - b);
 }
 
+function permuteCloseToDrop3(closeFour: number[]): number[] {
+  const sorted = [...closeFour].sort((a, b) => a - b);
+  if (sorted.length < 4) return sorted;
+  // Drop 3rd highest note down one octave
+  const drop = [sorted[1] - 12, sorted[0], sorted[2], sorted[3]];
+  return drop.sort((a, b) => a - b);
+}
+
+function generatePianoTwoHandsCandidates(chord: ParsedChord): VoicingCandidate[] {
+  const pc5 = (chord.rootPc + (chord.quality === "hdim" || chord.quality === "dim" ? 6 : 7)) % 12;
+  const third = chord.essentialPcs[0] ?? chord.rootPc;
+  const seventh = chord.essentialPcs[1] ?? pc5;
+  const color = chord.colorPcs[0] ?? pc5;
+
+  const candidates: VoicingCandidate[] = [];
+  const seen = new Set<string>();
+
+  // LH holds Root + 7th in clean bass/tenor range (C2–G3..C4)
+  for (const lhRootOct of [36, 48]) {
+    const lhRoot = lhRootOct + chord.rootPc;
+    if (lhRoot < 38 || lhRoot > 54) continue;
+    let lh7 = lhRoot + 1;
+    while (lh7 % 12 !== seventh) lh7++;
+    if (lh7 - lhRoot > 11) lh7 -= 12;
+    if (lh7 < lhRoot) lh7 += 12;
+    if (lh7 > 62) continue;
+
+    // RH holds 3rd + 9th/color (above LH, cleanly voiced in E4–A5 or C4–G5)
+    for (const rhBase of [55, 60, 64, 67]) {
+      let n3 = rhBase;
+      while (n3 % 12 !== third) n3++;
+      if (n3 < 58 || n3 > 74 || n3 <= lh7 + 1) continue;
+      let nTop = n3 + 1;
+      while (nTop % 12 !== color) nTop++;
+      if (nTop - n3 > 12) continue;
+      const rhMidis = [n3, nTop].sort((a, b) => a - b);
+      const lhMidis = [lhRoot, lh7].sort((a, b) => a - b);
+      const all = [...lhMidis, ...rhMidis];
+      const key = all.join(",");
+      if (seen.has(key)) continue;
+      seen.add(key);
+      candidates.push({
+        midis: all,
+        lhMidis,
+        rhMidis,
+        label: "2 Manos · 1–7 / 3–9",
+      });
+    }
+  }
+
+  return candidates.length > 0 ? candidates : generatePianoCandidates(chord, "piano_drop2");
+}
+
 function generatePianoCandidates(chord: ParsedChord, mode: VoiceLeadingMode): VoicingCandidate[] {
+  if (mode === "piano_two_hands") {
+    return generatePianoTwoHandsCandidates(chord);
+  }
   const pcs = getCoreFourPcs(chord, mode);
   const candidates: VoicingCandidate[] = [];
   const seen = new Set<string>();
@@ -229,9 +311,16 @@ function generatePianoCandidates(chord: ParsedChord, mode: VoiceLeadingMode): Vo
   const minMidi = mode === "piano_shell" ? 45 : 48; // A2 / C3
   const maxMidi = 79; // G5
 
-  // Generate inversions across octaves
+  // Generate compact inversions across octaves
   for (let inv = 0; inv < pcs.length; inv++) {
-    const orderedPcs = [...pcs.slice(inv), ...pcs.slice(0, inv)];
+    const bassPc = pcs[inv];
+    // Sort remaining pitch classes in ascending cyclic distance above bassPc (true close position!)
+    const orderedPcs = [
+      bassPc,
+      ...pcs
+        .filter((p) => p !== bassPc)
+        .sort((a, b) => ((a - bassPc + 12) % 12) - ((b - bassPc + 12) % 12)),
+    ];
     for (let baseOct = 2; baseOct <= 5; baseOct++) {
       let current = (baseOct + 1) * 12 + orderedPcs[0];
       const close: number[] = [current];
@@ -244,8 +333,7 @@ function generatePianoCandidates(chord: ParsedChord, mode: VoiceLeadingMode): Vo
 
       const finalMidis = mode === "piano_drop2" ? permuteCloseToDrop2(close) : close;
       if (finalMidis[0] < minMidi || finalMidis[finalMidis.length - 1] > maxMidi) continue;
-      // Avoid excessive hand span (> 20 semitones for 2-hand drop2, > 15 for single-hand rootless)
-      const maxSpan = mode === "piano_drop2" ? 21 : 15;
+      const maxSpan = mode === "piano_drop2" ? 21 : 16;
       if (finalMidis[finalMidis.length - 1] - finalMidis[0] > maxSpan) continue;
 
       const key = finalMidis.join(",");
@@ -254,87 +342,252 @@ function generatePianoCandidates(chord: ParsedChord, mode: VoiceLeadingMode): Vo
 
       const invLabel =
         mode === "piano_rootless"
-          ? inv === 0
+          ? bassPc === chord.essentialPcs[0]
             ? "Forma A (3ª abajo)"
-            : inv === 1
+            : bassPc === chord.essentialPcs[1]
             ? "Forma B (7ª abajo)"
-            : `Inv. ${inv + 1}`
+            : `Inv. ${NOTE_NAMES[bassPc]}`
           : mode === "piano_drop2"
           ? `Drop 2 · ${NOTE_NAMES[finalMidis[0] % 12]} en bajo`
-          : `Shell · ${inv === 0 ? "Fund." : `Inv. ${inv + 1}`}`;
+          : `Shell · ${bassPc === chord.rootPc ? "Fund." : `Inv. ${NOTE_NAMES[bassPc]}`}`;
 
-      candidates.push({ midis: finalMidis, label: invLabel });
+      let lhMidis: number[] | undefined;
+      let rhMidis: number[] | undefined;
+      if (mode === "piano_drop2" && finalMidis.length >= 4) {
+        lhMidis = finalMidis.slice(0, 2);
+        rhMidis = finalMidis.slice(2);
+      } else if (mode === "piano_shell") {
+        lhMidis = finalMidis.slice(0, 1);
+        rhMidis = finalMidis.slice(1);
+      } else {
+        // Rootless splits cleanly around middle C (60) for Grand Staff clarity
+        const low = finalMidis.filter((m) => m < 60);
+        const high = finalMidis.filter((m) => m >= 60);
+        if (low.length > 0 && high.length > 0) {
+          lhMidis = low;
+          rhMidis = high;
+        } else if (low.length === 0) {
+          lhMidis = [];
+          rhMidis = high;
+        } else {
+          lhMidis = low;
+          rhMidis = [];
+        }
+      }
+
+      candidates.push({ midis: finalMidis, lhMidis, rhMidis, label: invLabel });
     }
   }
 
   return candidates.length > 0
     ? candidates
-    : [{ midis: pcs.map((p, i) => 55 + p + (i > 1 ? 12 : 0)).sort((a, b) => a - b), label: "Estándar" }];
+    : [{ midis: pcs.map((p, i) => 60 + p + (i > 1 ? 12 : 0)).sort((a, b) => a - b), label: "Estándar" }];
 }
 
-function generateGuitarCandidates(chord: ParsedChord, stringSet: GuitarSetKey): VoicingCandidate[] {
-  const stringIndices = GUITAR_SET_INDICES[stringSet]; // 4 strings low -> high
-  const targetPcs = new Set(getCoreFourPcs(chord, "guitar_drop2"));
+function resolveStringIndices(
+  openMidis: number[],
+  mode: VoiceLeadingMode,
+  stringSet: GuitarSetKey
+): number[] {
+  const n = openMidis.length;
+  const isBass = n <= 5;
+
+  if (mode === "string_upper_triad") {
+    // 3 adjacent upper strings
+    if (isBass) return [n - 3, n - 2, n - 1];
+    if (stringSet === "3-4-5-6") return [n - 5, n - 4, n - 3];
+    if (stringSet === "2-3-4-5") return [n - 4, n - 3, n - 2];
+    return [n - 3, n - 2, n - 1];
+  }
+
+  if (mode === "string_shell") {
+    // Bass: 2 high guide-tone strings (or root + 3rd/7th open 10th); Guitar: 3 strings [bass, middle, treble]
+    if (isBass) {
+      return stringSet === "2-3-4-5" ? [0, n - 2, n - 1].filter((v, i, a) => a.indexOf(v) === i) : [n - 2, n - 1];
+    }
+    if (stringSet === "3-4-5-6") return [n - 6, n - 4, n - 3]; // 6-4-3
+    if (stringSet === "2-3-4-5") return [n - 5, n - 3, n - 2]; // 5-3-2
+    return [n - 4, n - 2, n - 1]; // 4-2-1
+  }
+
+  if (mode === "string_drop3") {
+    // Drop 3 skips one string above the bass note
+    if (isBass) {
+      if (n === 5) return [0, 2, 3, 4];
+      return [0, 2, 3]; // 4-string bass: skip A string (4-2-1) for clean open 10th/shell Drop 3
+    }
+    if (stringSet === "3-4-5-6" || stringSet === "2-3-4-5") {
+      return [n - 6, n - 4, n - 3, n - 2]; // strings 6-4-3-2
+    }
+    return [n - 5, n - 3, n - 2, n - 1]; // strings 5-3-2-1
+  }
+
+  // guitar_drop2 (4 adjacent strings)
+  if (isBass) {
+    if (n === 5) return stringSet === "2-3-4-5" ? [0, 1, 2, 3] : [1, 2, 3, 4];
+    return [0, 1, 2, 3];
+  }
+  const baseIndices = GUITAR_SET_INDICES[stringSet]; // relative to 6 strings (0..5)
+  const shift = n - 6; // +1 for 7-string guitar keeps top sets intact
+  return baseIndices.map((idx) => Math.max(0, Math.min(n - 1, idx + shift)));
+}
+
+function generateFrettedCandidates(
+  chord: ParsedChord,
+  mode: VoiceLeadingMode,
+  stringSet: GuitarSetKey,
+  openMidis: number[]
+): VoicingCandidate[] {
+  const numStrings = openMidis.length;
+  const isBass = numStrings <= 5;
+  const stringIndices = resolveStringIndices(openMidis, mode, stringSet);
+  const voiceCount = stringIndices.length;
+
+  const targetPcs = new Set(getCoreFourPcs(chord, mode));
   const essentialSet = new Set(chord.essentialPcs);
   const candidates: VoicingCandidate[] = [];
   const seen = new Set<string>();
 
-  // Slide fret window along neck (frets 0..14)
-  for (let startFret = 0; startFret <= 11; startFret++) {
-    const endFret = startFret + 4;
+  const maxStart = isBass ? 12 : 11;
+  const maxSpan = isBass ? 5 : 4;
+  const minFretFloor = isBass && (mode === "string_shell" || mode === "string_upper_triad") ? 2 : 0;
+
+  const search = (
+    depth: number,
+    optionsPerString: FretNotePosition[][],
+    acc: FretNotePosition[]
+  ) => {
+    if (depth === voiceCount) {
+      const pcsUsed = new Set(acc.map((n) => n.midi % 12));
+      // Enforce essential guide tones (3rd & 7th)
+      for (const e of essentialSet) {
+        if (!pcsUsed.has(e)) return;
+      }
+      if (pcsUsed.size < Math.min(voiceCount, targetPcs.size)) return;
+
+      const fretted = acc.map((n) => n.fret).filter((f) => f > 0);
+      const span = fretted.length > 0 ? Math.max(...fretted) - Math.min(...fretted) : 0;
+      if (span > maxSpan) return;
+
+      const sortedMidis = acc.map((n) => n.midi).sort((a, b) => a - b);
+      // Avoid severe mud in bass low register for tight chords
+      if (isBass && sortedMidis.length >= 2 && sortedMidis[0] < 40 && sortedMidis[1] - sortedMidis[0] < 4) {
+        return;
+      }
+
+      const key = acc.map((n) => `${n.stringNum}:${n.fret}`).join(",");
+      if (seen.has(key)) return;
+      seen.add(key);
+
+      const minF = fretted.length > 0 ? Math.min(...fretted) : 0;
+      const setLabel = acc.map((n) => n.stringNum).join("-");
+      const modeTag =
+        mode === "string_drop3"
+          ? "Drop 3"
+          : mode === "string_shell"
+          ? "Shell"
+          : mode === "string_upper_triad"
+          ? "Tríada sup."
+          : "Drop 2";
+
+      candidates.push({
+        midis: sortedMidis,
+        fretPositions: [...acc],
+        label: `${modeTag} · Tr. ${minF} (${setLabel})`,
+      });
+      return;
+    }
+    for (const opt of optionsPerString[depth]) {
+      acc.push(opt);
+      search(depth + 1, optionsPerString, acc);
+      acc.pop();
+    }
+  };
+
+  for (let startFret = minFretFloor; startFret <= maxStart; startFret++) {
+    const endFret = Math.min(18, startFret + maxSpan);
     const optionsPerString: FretNotePosition[][] = stringIndices.map((sIdx) => {
-      const openMidi = GUITAR_OPEN_MIDIS[sIdx];
+      const openMidi = openMidis[sIdx];
       const opts: FretNotePosition[] = [];
-      for (let f = Math.max(0, startFret); f <= Math.min(15, endFret); f++) {
+      for (let f = Math.max(0, startFret); f <= endFret; f++) {
         const midi = openMidi + f;
         if (targetPcs.has(midi % 12)) {
-          opts.push({ stringIdx: sIdx, stringNum: 6 - sIdx, fret: f, midi });
+          opts.push({ stringIdx: sIdx, stringNum: numStrings - sIdx, fret: f, midi });
         }
       }
       return opts;
     });
-
     if (optionsPerString.some((arr) => arr.length === 0)) continue;
+    search(0, optionsPerString, []);
+  }
 
-    // Cartesian search over 4 strings inside the 4-fret window (tiny search space)
-    for (const n0 of optionsPerString[0]) {
-      for (const n1 of optionsPerString[1]) {
-        for (const n2 of optionsPerString[2]) {
-          for (const n3 of optionsPerString[3]) {
-            const combo = [n0, n1, n2, n3];
-            const pcsUsed = new Set(combo.map((n) => n.midi % 12));
-            // Must contain all essential guide tones (3rd & 7th) and at least 3 distinct pitch classes
-            let hasEssentials = true;
-            for (const e of essentialSet) {
-              if (!pcsUsed.has(e)) {
-                hasEssentials = false;
-                break;
-              }
-            }
-            if (!hasEssentials || pcsUsed.size < Math.min(4, targetPcs.size)) continue;
+  if (candidates.length > 0) return candidates;
 
-            const fretted = combo.map((n) => n.fret).filter((f) => f > 0);
-            const span = fretted.length > 0 ? Math.max(...fretted) - Math.min(...fretted) : 0;
-            if (span > 4) continue;
-
-            const sortedMidis = combo.map((n) => n.midi).sort((a, b) => a - b);
-            const key = combo.map((n) => `${n.stringNum}:${n.fret}`).join(",");
-            if (seen.has(key)) continue;
-            seen.add(key);
-
-            const minF = fretted.length > 0 ? Math.min(...fretted) : 0;
-            candidates.push({
-              midis: sortedMidis,
-              fretPositions: combo,
-              label: `Tr. ${minF} · Set ${stringSet}`
-            });
-          }
+  // Safe bass/guitar fallback using exact chord tones mapped cleanly onto active tuning
+  const fallbackPcs = Array.from(targetPcs);
+  const baseMidi = isBass ? 40 : 52;
+  const fallbackMidis: number[] = [];
+  let cursor = baseMidi;
+  for (const pc of fallbackPcs.slice(0, isBass ? 2 : 3)) {
+    let m = cursor;
+    while (m % 12 !== pc) m++;
+    fallbackMidis.push(m);
+    cursor = m + (isBass ? 4 : 3);
+  }
+  const fbPositions: FretNotePosition[] = [];
+  const used = new Set<number>();
+  for (const m of fallbackMidis) {
+    let best: FretNotePosition | null = null;
+    for (let sIdx = 0; sIdx < numStrings; sIdx++) {
+      if (used.has(sIdx)) continue;
+      const fret = m - openMidis[sIdx];
+      if (fret >= 0 && fret <= 17) {
+        if (!best || fret < best.fret) {
+          best = { stringIdx: sIdx, stringNum: numStrings - sIdx, fret, midi: m };
         }
       }
     }
+    if (best) {
+      used.add(best.stringIdx);
+      fbPositions.push(best);
+    }
   }
+  return [
+    {
+      midis: fbPositions.length > 0 ? fbPositions.map((p) => p.midi).sort((a, b) => a - b) : fallbackMidis,
+      fretPositions: fbPositions.length > 0 ? fbPositions : undefined,
+      label: isBass ? "Tonos guía (Bajo)" : "Estándar",
+    },
+  ];
+}
 
-  return candidates.length > 0 ? candidates : generatePianoCandidates(chord, "piano_drop2");
+function generateMelodicArpeggioCandidates(chord: ParsedChord): VoicingCandidate[] {
+  // Ordered guide-tone line: 3rd -> 7th -> 9th/color -> 5th
+  const pc5 = (chord.rootPc + (chord.quality === "hdim" || chord.quality === "dim" ? 6 : 7)) % 12;
+  const third = chord.essentialPcs[0] ?? chord.rootPc;
+  const seventh = chord.essentialPcs[1] ?? pc5;
+  const ninth = chord.colorPcs[0] ?? chord.rootPc;
+  const linePcs = [third, seventh, ninth, pc5];
+
+  const candidates: VoicingCandidate[] = [];
+  for (const baseOct of [48, 60]) {
+    let first = baseOct + linePcs[0];
+    if (first < 55) first += 12;
+    if (first > 74) first -= 12;
+    const midis = [first];
+    for (let i = 1; i < linePcs.length; i++) {
+      let next = midis[i - 1] + 1;
+      while (next % 12 !== linePcs[i]) next++;
+      // Keep arpeggio inside comfortable horn/voice range (~1 octave)
+      if (next - first > 13 && next - 12 >= 53) next -= 12;
+      midis.push(next);
+    }
+    candidates.push({
+      midis,
+      label: "3ª → 7ª → 9ª → 5ª",
+    });
+  }
+  return candidates;
 }
 
 export function transitionCost(prev: VoicingCandidate, next: VoicingCandidate): number {
@@ -361,7 +614,7 @@ export function transitionCost(prev: VoicingCandidate, next: VoicingCandidate): 
   const topJump = Math.abs(next.midis[next.midis.length - 1] - prev.midis[prev.midis.length - 1]);
   if (topJump > 7) cost += (topJump - 7) * 1.5;
 
-  // Guitar-specific neck position shift penalty
+  // Guitar / Bass neck position shift penalty
   if (prev.fretPositions && next.fretPositions) {
     const avgPrev =
       prev.fretPositions.reduce((s, p) => s + p.fret, 0) / prev.fretPositions.length;
@@ -389,15 +642,26 @@ export function solveProgressionVoiceLeading(
   chords: ParsedChord[],
   mode: VoiceLeadingMode,
   stringSet: GuitarSetKey = "1-2-3-4",
-  preferredCenterMidi = 60
+  preferredCenterMidi = 60,
+  customOpenMidis?: number[]
 ): VoiceLeadingResult {
   if (chords.length === 0) {
     return { steps: [], totalSemitoneMovement: 0, naiveRootMovement: 0, savedSemitones: 0 };
   }
 
-  const allCandidates = chords.map((c) =>
-    mode === "guitar_drop2" ? generateGuitarCandidates(c, stringSet) : generatePianoCandidates(c, mode)
-  );
+  const isFretted =
+    mode === "guitar_drop2" ||
+    mode === "string_drop3" ||
+    mode === "string_shell" ||
+    mode === "string_upper_triad";
+  const openMidis =
+    customOpenMidis && customOpenMidis.length >= 4 ? customOpenMidis : GUITAR_OPEN_MIDIS;
+
+  const allCandidates = chords.map((c) => {
+    if (mode === "melodic_arpeggio") return generateMelodicArpeggioCandidates(c);
+    if (isFretted) return generateFrettedCandidates(c, mode, stringSet, openMidis);
+    return generatePianoCandidates(c, mode);
+  });
 
   // Viterbi Dynamic Programming for globally optimal voice leading path
   const dp: Array<Array<{ cost: number; prevIdx: number }>> = [];

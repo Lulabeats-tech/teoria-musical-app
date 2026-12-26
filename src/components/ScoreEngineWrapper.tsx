@@ -1,10 +1,15 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { Accidental, Beam, Formatter, Renderer, Stave, StaveNote, Voice } from "vexflow";
+import { Accidental, Beam, Formatter, Renderer, Stave, StaveNote, Stem, Voice } from "vexflow";
 import { getWrittenKeyInfo } from "./VexFlowScore";
 import type { ScoreTimemapEvent } from "../lib/musicXmlCodec";
 import { midiToStepAlterOct } from "../lib/musicXmlCodec";
 import type { LoopRange } from "../hooks/useScorePlayback";
 import { transposeChordSymbol } from "../lib/chordProParser";
+import {
+  buildRestDurationsForBeats,
+  computeHalfBarBeamGroups,
+  getUniformStemDirection,
+} from "../lib/vexEditorialRules";
 
 export type ScoreVisualStyle = "editorial" | "realbook";
 
@@ -50,7 +55,7 @@ export function ScoreEngineWrapper({
     if (!el) return;
     const ro = new ResizeObserver((entries) => {
       const w = entries[0]?.contentRect.width;
-      if (w && w > 120) setContainerWidth(Math.floor(w));
+      if (w && w > 50) setContainerWidth(Math.floor(w));
     });
     ro.observe(el);
     return () => ro.disconnect();
@@ -181,7 +186,7 @@ export function ScoreEngineWrapper({
           context.fillText(
             displayedChord,
             cursorX + (isFirstInSys ? 68 : 16),
-            y - 12
+            y - 14
           );
         }
         context.restore();
@@ -190,6 +195,9 @@ export function ScoreEngineWrapper({
         const barEvents = bar.events;
         let totalBarBeats = barEvents.reduce((s, e) => s + e.durationBeats, 0);
         const vexNotes: StaveNote[] = [];
+        const noteDurs: string[] = [];
+        const noteIsRest: boolean[] = [];
+        const noteMidis: number[][] = [];
 
         barEvents.forEach((ev) => {
           const isActive = activeEventId === ev.id;
@@ -199,46 +207,80 @@ export function ScoreEngineWrapper({
             note = new StaveNote({
               clef,
               keys: [clef === "bass" ? "d/3" : "b/4"],
-              duration: `${ev.durationCode}r`
+              duration: `${ev.durationCode}r`,
             });
+            noteIsRest.push(true);
+            noteMidis.push([]);
           } else {
             const writtenMidis = ev.concertMidis.map((m) => m + transposeSemitones);
             const mapped = writtenMidis.map((wm) => midiToVexKey(wm, preferFlats));
+            const dir = getUniformStemDirection(writtenMidis, clef) === -1 ? Stem.DOWN : Stem.UP;
             note = new StaveNote({
               clef,
               keys: mapped.map((x) => x.key),
-              duration: ev.durationCode
+              duration: ev.durationCode,
+              autoStem: false,
+              ...(ev.durationCode !== "w" ? { stemDirection: dir } : {}),
             });
             mapped.forEach((x, idx) => {
               if (x.acc) {
                 note.addModifier(new Accidental(x.acc), idx);
               }
             });
+            noteIsRest.push(false);
+            noteMidis.push(writtenMidis);
           }
+          noteDurs.push(ev.durationCode);
 
           if (isActive) {
             note.setStyle({ fillStyle: "#4f46e5", strokeStyle: "#4f46e5" });
           }
-
-          // Store click mapping on note element after render
           vexNotes.push(note);
         });
 
-        // Pad empty/incomplete bars with quarter rests so VexFlow Voice validates cleanly
+        // Pad empty or incomplete bars with exact minimal rests to reach 4.0 beats
         if (vexNotes.length === 0) {
-          vexNotes.push(
-            new StaveNote({
-              clef,
-              keys: [clef === "bass" ? "d/3" : "b/4"],
-              duration: "wr"
-            })
-          );
+          const wr = new StaveNote({
+            clef,
+            keys: [clef === "bass" ? "d/3" : "b/4"],
+            duration: "wr",
+          });
+          wr.setCenterAlignment(true);
+          vexNotes.push(wr);
+          noteDurs.push("w");
+          noteIsRest.push(true);
+          noteMidis.push([]);
+          totalBarBeats = 4;
+        } else if (totalBarBeats < 4 - 1e-6) {
+          const padRests = buildRestDurationsForBeats(4 - totalBarBeats);
+          padRests.forEach((rd) => {
+            vexNotes.push(
+              new StaveNote({
+                clef,
+                keys: [clef === "bass" ? "d/3" : "b/4"],
+                duration: `${rd}r`,
+              })
+            );
+            noteDurs.push(rd);
+            noteIsRest.push(true);
+            noteMidis.push([]);
+          });
           totalBarBeats = 4;
         }
 
-        const voice = new Voice({ numBeats: Math.max(1, totalBarBeats), beatValue: 4 }).setStrict(false);
+        const voice = new Voice({ numBeats: Math.max(4, Math.ceil(totalBarBeats)), beatValue: 4 }).setStrict(false);
         voice.addTickables(vexNotes);
-        const beams = Beam.generateBeams(vexNotes.filter((n) => !n.isRest()));
+        const beamGroups = computeHalfBarBeamGroups(noteDurs, noteIsRest, 4);
+        const beams = beamGroups.map((indices) => {
+          const chunkMidis = indices.flatMap((idx) => noteMidis[idx] ?? []);
+          const dir = getUniformStemDirection(chunkMidis, clef) === -1 ? Stem.DOWN : Stem.UP;
+          return new Beam(
+            indices.map((idx) => {
+              vexNotes[idx].setStemDirection(dir);
+              return vexNotes[idx];
+            })
+          );
+        });
         new Formatter().joinVoices([voice]).format([voice], Math.max(60, barW - (isFirstInSys ? 86 : 26)));
         voice.draw(context, stave);
         beams.forEach((b) => b.setContext(context).draw());
@@ -263,6 +305,10 @@ export function ScoreEngineWrapper({
         cursorX += barW;
       });
     });
+
+    return () => {
+      host.innerHTML = "";
+    };
   }, [
     groupedBars,
     barsPerSystem,

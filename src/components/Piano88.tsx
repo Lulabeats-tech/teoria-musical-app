@@ -143,12 +143,13 @@ export function Piano88({
         visBlacks.push({ midi: m, afterWhiteIdx: wIdx - 1 });
       }
     }
-    const sOct = Math.floor(startC / 12) - 1;
-    const eOct = Math.floor(endMidi / 12) - 1;
+    const sOct = Number.isFinite(startC) ? Math.floor(startC / 12) - 1 : 3;
+    const eOct = Number.isFinite(endMidi) ? Math.floor(endMidi / 12) - 1 : 6;
+    const safeLabel = visWhites.length > 0 ? `C${sOct}–C${eOct}` : "C3–C6";
     return {
       whites: visWhites.length > 0 ? visWhites : allWhites,
-      blacks: visBlacks,
-      windowLabel: `C${sOct}–C${eOct}`,
+      blacks: visWhites.length > 0 ? visBlacks : allBlacks,
+      windowLabel: safeLabel || "C3–C6",
     };
   }, [focused, allWhites, allBlacks, steps, selection, lhMidis, rhMidis]);
 
@@ -428,14 +429,15 @@ export function Piano88({
   return (
     <div className={`flex flex-col gap-2.5 w-full max-w-full ${className}`}>
       {showFocusToggle && (
-        <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+        <div className="flex flex-wrap items-center justify-between gap-2 px-3 py-2 rounded-lg bg-slate-900 border border-slate-700/80 text-xs">
           <span className="font-mono text-[11px] text-slate-300">
-            Rango visible: <strong className="text-white">{windowLabel}</strong>
+            Rango visible:{" "}
+            <strong className="text-white font-semibold">{windowLabel || "C3–C6"}</strong>
           </span>
           <button
             type="button"
             onClick={() => setFocused((v) => !v)}
-            className="shrink-0 whitespace-nowrap px-3 py-1.5 rounded-lg border border-slate-600 bg-slate-800 text-[11px] font-semibold text-white hover:bg-slate-700 cursor-pointer transition-colors"
+            className="shrink-0 whitespace-nowrap px-3 py-1 rounded-md border border-slate-600 bg-slate-800 text-[11px] font-semibold text-white hover:bg-slate-700 cursor-pointer transition-colors"
           >
             {focused ? "Ver 88 teclas" : "Vista focalizada (3 octavas)"}
           </button>
@@ -485,7 +487,7 @@ export function Piano88({
         </div>
       </div>
 
-      <div className="flex flex-wrap items-center gap-3 text-[11px] text-slate-400">
+      <div className="flex flex-wrap items-center gap-3 text-[11px] text-slate-600 dark:text-slate-300">
         <span className="flex items-center gap-1.5">
           <span className="w-2.5 h-2.5 rounded-sm bg-blue-500" />
           MD (RH)
@@ -509,7 +511,7 @@ export function Piano88({
           </span>
         )}
         {selectionMode && (
-          <span className="ml-auto font-mono font-semibold text-emerald-400">
+          <span className="ml-auto font-mono font-semibold text-emerald-600 dark:text-emerald-400">
             {selection.length} seleccionada{selection.length === 1 ? "" : "s"}
           </span>
         )}

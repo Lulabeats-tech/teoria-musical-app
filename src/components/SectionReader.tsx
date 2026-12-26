@@ -40,7 +40,11 @@ import { getSectionSourceMeta } from "../lib/bookCatalog";
 import { renderInlineTextWithFullGlossary } from "../lib/glossaryMatcher";
 import { triggerPrintStudySheet } from "../lib/printSheet";
 import type { CardStudyStatus } from "../lib/storage";
-import { InstrumentFocusBar, useInstrument } from "../context/InstrumentContext";
+import {
+  InstrumentFocusBar,
+  getActiveInstrumentLabel,
+  useInstrument,
+} from "../context/InstrumentContext";
 import type { ConnectionsTarget } from "./ConnectionsDrawer";
 
 interface SectionReaderProps {
@@ -234,7 +238,8 @@ export function SectionReader({
   onOpenConnections
 }: SectionReaderProps) {
   const sec = SECTION_BY_ID[sectionId];
-  const { focus, meta: focusMeta } = useInstrument();
+  const { focus, instrumentProfile, transpositionMeta } = useInstrument();
+  const activeInstrumentLabel = getActiveInstrumentLabel(instrumentProfile, transpositionMeta);
   const [popoverConcept, setPopoverConcept] = useState<RichGlossaryEntry | null>(null);
   const [isIdiomModalOpen, setIsIdiomModalOpen] = useState(false);
   const popoverRef = useRef<HTMLDivElement>(null);
@@ -290,8 +295,8 @@ export function SectionReader({
   );
 
   return (
-    <div className="max-w-[1280px] mx-auto px-5 md:px-8 pt-6 pb-24">
-      <div className="screen-only-chrome">
+    <div className="max-w-[1280px] mx-auto px-5 md:px-8 pt-6 pb-24 overflow-x-hidden">
+      <div className="screen-only-chrome min-w-0">
       {/* CAPA 1: Barra superior de navegación y cambio rápido a Modo Libro */}
       <div className="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-line">
         <button
@@ -373,7 +378,7 @@ export function SectionReader({
       </div>
 
       {/* Main 3-layer reading layout */}
-      <div className="pt-7 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+      <div className="pt-7 grid grid-cols-1 lg:grid-cols-12 gap-6 xl:gap-8 items-start min-w-0">
         <article className="lg:col-span-8 min-w-0 space-y-7">
           {/* CAPA 1: Contexto + Metadatos exactos */}
           <header className="bg-surface border border-line rounded-xl p-6 md:p-8">
@@ -584,8 +589,10 @@ export function SectionReader({
                         onClick={() =>
                           onStartPractice({
                             tab: "progresiones",
+                            improTool: "progresiones",
                             progressionId: st.progressionId,
                             focusInstrument: focus,
+                            preserveInstrument: true,
                             rootPc: 0,
                             sourceSectionId: sec.id,
                             sourceTitle: `${sec.titulo} en ${st.title}`,
@@ -612,7 +619,7 @@ export function SectionReader({
               </p>
               <p className="text-xs text-muted">
                 Tocá los términos <span className="underline decoration-dotted decoration-accent/70 underline-offset-4">subrayados</span> para ver su definición · Cada tarjeta abre directo en{" "}
-                <strong className="text-ink">{focusMeta.shortLabel}</strong>
+                <strong className="text-ink">{activeInstrumentLabel}</strong>
               </p>
             </div>
 
@@ -684,7 +691,7 @@ export function SectionReader({
                       className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-accent hover:bg-accent-hover text-white text-xs font-semibold cursor-pointer transition-colors"
                     >
                       <Play className="w-3.5 h-3.5" aria-hidden="true" />
-                      <span>Practicar este tema en la Cabina →</span>
+                      <span>Practicar en {activeInstrumentLabel} →</span>
                     </button>
                   )}
                   {onOpenBook && sourceMeta.primaryBookId && (
@@ -714,16 +721,16 @@ export function SectionReader({
                   return (
                     <div
                       key={cIdx}
-                      className={`border rounded-xl p-5 md:p-6 space-y-3 ${cardMeta.wrapper}`}
+                      className={`border rounded-xl p-5 md:p-6 space-y-3 min-w-0 overflow-hidden ${cardMeta.wrapper}`}
                     >
                       <div className="flex flex-wrap items-center justify-between gap-2">
-                        <div className={`flex items-center gap-2 text-xs font-semibold ${cardMeta.header}`}>
+                        <div className={`flex items-center gap-2 text-xs font-semibold min-w-0 ${cardMeta.header}`}>
                           <Icon className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
                           <span>{cardMeta.label}</span>
                           {card.heading && (
                             <>
                               <span className="text-muted font-normal" aria-hidden="true">·</span>
-                              <span className="text-ink font-medium">{card.heading}</span>
+                              <span className="text-ink font-medium break-words">{card.heading}</span>
                             </>
                           )}
                         </div>
@@ -734,17 +741,17 @@ export function SectionReader({
                           className="inline-flex items-center gap-1.5 px-2.5 py-1 text-[11px] font-semibold text-accent bg-accent-soft hover:bg-accent hover:text-white rounded-md transition-colors cursor-pointer whitespace-nowrap shrink-0"
                         >
                           <Play className="w-3 h-3" aria-hidden="true" />
-                          <span>Practicar en {focusMeta.shortLabel}</span>
+                          <span>Practicar en {activeInstrumentLabel}</span>
                         </button>
                       </div>
 
                       {card.heading && (
-                        <h3 className="font-display text-lg md:text-xl font-semibold text-ink leading-snug">
+                        <h3 className="font-display text-lg md:text-xl font-semibold text-ink leading-snug break-words">
                           {card.heading}
                         </h3>
                       )}
 
-                      <div className="space-y-2.5">
+                      <div className="space-y-2.5 min-w-0">
                         {card.lines.map((line, lIdx) => {
                           const isBullet = /^[-•*]\s+/.test(line);
                           const clean = isBullet ? line.replace(/^[-•*]\s+/, "") : line;
@@ -756,13 +763,13 @@ export function SectionReader({
                                 className="mt-2.5 w-1.5 h-1.5 rounded-full bg-accent/60 shrink-0"
                                 aria-hidden="true"
                               />
-                              <p className="min-w-0 flex-1">
+                              <p className="min-w-0 flex-1 break-words">
                                 {renderInlineTextWithFullGlossary(clean, setPopoverConcept)}
                               </p>
                             </div>
                           ) : (
                             <p
-                              className={`text-[15px] leading-[1.68] min-w-0 flex-1 ${
+                              className={`text-[15px] leading-[1.68] min-w-0 flex-1 break-words ${
                                 card.kind === "formula"
                                   ? "font-mono text-[13.5px] text-ink bg-surface/80 px-3 py-2 rounded-lg border border-line/80"
                                   : "text-ink/90"
@@ -776,7 +783,7 @@ export function SectionReader({
                             return (
                               <div
                                 key={lIdx}
-                                className="pt-2 border-t border-line/60 first:pt-0 first:border-t-0 flex flex-col sm:flex-row sm:items-start justify-between gap-2"
+                                className="pt-2 border-t border-line/60 first:pt-0 first:border-t-0 flex flex-col sm:flex-row sm:items-start justify-between gap-2 min-w-0"
                               >
                                 {rowBody}
                                 <button
@@ -786,11 +793,11 @@ export function SectionReader({
                                       inferPracticePresetForBlock(sec, subBlockLabel, [clean], focus)
                                     )
                                   }
-                                  title={`Llevar "${subBlockLabel}" directo a ${focusMeta.shortLabel} en Cabina`}
+                                  title={`Llevar "${subBlockLabel}" directo a ${activeInstrumentLabel} en Cabina`}
                                   className="inline-flex items-center gap-1 px-2 py-1 text-[11px] font-semibold text-ink bg-canvas border border-line hover:border-accent hover:text-accent rounded-md transition-colors cursor-pointer whitespace-nowrap shrink-0 self-start"
                                 >
                                   <Play className="w-2.5 h-2.5 text-accent" aria-hidden="true" />
-                                  <span>Practicar en instrumento</span>
+                                  <span>Practicar en {activeInstrumentLabel}</span>
                                 </button>
                               </div>
                             );
@@ -848,7 +855,7 @@ export function SectionReader({
                 className="inline-flex items-center justify-center gap-2 px-5 py-3 text-sm font-semibold text-ink bg-white hover:bg-accent-soft rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer"
               >
                 <Play className="w-4 h-4 text-accent" aria-hidden="true" />
-                <span>Practicar este tema ahora</span>
+                <span>Practicar en {activeInstrumentLabel}</span>
               </button>
             </section>
           )}
@@ -897,29 +904,29 @@ export function SectionReader({
         </article>
 
         {/* Quiet sidebar metadata, Bergonzi links & glossary concepts */}
-        <aside className="lg:col-span-4 space-y-6 lg:sticky lg:top-20">
+        <aside className="lg:col-span-4 min-w-0 w-full space-y-6 lg:sticky lg:top-20">
           {practicePreset && (
             <button
               type="button"
               onClick={() => onStartPractice(practicePreset)}
               className="w-full inline-flex items-center justify-center gap-2 px-4 py-3 text-sm font-semibold text-white bg-accent hover:bg-accent-hover rounded-xl transition-colors cursor-pointer"
             >
-              <Play className="w-4 h-4" aria-hidden="true" />
-              <span>Practicar este tema ahora</span>
+              <Play className="w-4 h-4 shrink-0" aria-hidden="true" />
+              <span className="truncate">Practicar en {activeInstrumentLabel}</span>
             </button>
           )}
 
           {/* Mis apuntes (autosaved in localStorage) */}
-          <div className="bg-surface border border-line rounded-xl p-5">
+          <div className="bg-surface border border-line rounded-xl p-5 min-w-0 overflow-hidden">
             <div className="flex items-center justify-between gap-2 mb-2.5">
               <label
                 htmlFor={`note-${sec.id}`}
                 className="text-xs font-semibold text-ink tracking-wide inline-flex items-center gap-1.5"
               >
-                <StickyNote className="w-3.5 h-3.5 text-amber-600" aria-hidden="true" />
+                <StickyNote className="w-3.5 h-3.5 text-amber-600 shrink-0" aria-hidden="true" />
                 <span>Mis apuntes</span>
               </label>
-              <span className="text-[11px] text-muted">
+              <span className="text-[11px] text-muted shrink-0">
                 {noteValue.trim().length > 0 ? "Guardado localmente" : "Autoguardado"}
               </span>
             </div>
@@ -934,8 +941,8 @@ export function SectionReader({
           </div>
 
           {/* Ficha bibliográfica exacta */}
-          <div className="bg-surface border border-line rounded-xl p-5 space-y-3">
-            <div className="flex items-center justify-between gap-2">
+          <div className="bg-surface border border-line rounded-xl p-5 space-y-3 min-w-0 overflow-hidden">
+            <div className="flex flex-wrap items-center justify-between gap-2">
               <h2 className="text-xs font-semibold text-ink tracking-wide">Ficha bibliográfica</h2>
               {sourceMeta.primaryBookId && onOpenBook && (
                 <button
@@ -948,42 +955,42 @@ export function SectionReader({
               )}
             </div>
             <dl className="space-y-2.5 text-xs divide-y divide-line">
-              <div className="pt-2 first:pt-0 flex justify-between gap-4">
-                <dt className="text-muted">Concepto base</dt>
-                <dd className="text-ink text-right font-semibold">{sourceMeta.baseConceptLabel}</dd>
+              <div className="pt-2 first:pt-0 flex items-start justify-between gap-3 min-w-0">
+                <dt className="text-muted shrink-0">Concepto base</dt>
+                <dd className="text-ink text-right font-semibold min-w-0 break-words">{sourceMeta.baseConceptLabel}</dd>
               </div>
-              <div className="pt-2.5 flex justify-between gap-4">
-                <dt className="text-muted">Capítulo</dt>
-                <dd className="text-ink text-right font-medium">{sourceMeta.exactChapter}</dd>
+              <div className="pt-2.5 flex items-start justify-between gap-3 min-w-0">
+                <dt className="text-muted shrink-0">Capítulo</dt>
+                <dd className="text-ink text-right font-medium min-w-0 break-words">{sourceMeta.exactChapter}</dd>
               </div>
-              <div className="pt-2.5 flex justify-between gap-4">
-                <dt className="text-muted">Página PDF</dt>
-                <dd className="text-accent text-right font-semibold tabular-nums">{sourceMeta.exactPdfPage}</dd>
+              <div className="pt-2.5 flex items-start justify-between gap-3 min-w-0">
+                <dt className="text-muted shrink-0">Página PDF</dt>
+                <dd className="text-accent text-right font-semibold tabular-nums min-w-0 break-words">{sourceMeta.exactPdfPage}</dd>
               </div>
-              <div className="pt-2.5 flex justify-between gap-4">
-                <dt className="text-muted">Estilo</dt>
-                <dd className="text-ink text-right font-medium">
+              <div className="pt-2.5 flex items-start justify-between gap-3 min-w-0">
+                <dt className="text-muted shrink-0">Estilo</dt>
+                <dd className="text-ink text-right font-medium min-w-0 break-words">
                   {sec.estilo.map((e) => ESTILO_LABELS[e]).join(", ")}
                 </dd>
               </div>
-              <div className="pt-2.5 flex justify-between gap-4">
-                <dt className="text-muted">Categoría</dt>
-                <dd className="text-ink text-right">{sec.categoriaOriginal}</dd>
+              <div className="pt-2.5 flex items-start justify-between gap-3 min-w-0">
+                <dt className="text-muted shrink-0">Categoría</dt>
+                <dd className="text-ink text-right min-w-0 break-words">{sec.categoriaOriginal}</dd>
               </div>
-              <div className="pt-2.5 flex justify-between gap-4">
-                <dt className="text-muted">Modo</dt>
-                <dd className="text-ink text-right">
+              <div className="pt-2.5 flex items-start justify-between gap-3 min-w-0">
+                <dt className="text-muted shrink-0">Modo</dt>
+                <dd className="text-ink text-right min-w-0 break-words">
                   {sec.modo === "practica" ? "Práctica" : "Lectura"}
                 </dd>
               </div>
             </dl>
 
             {sec.citations && sec.citations.books.length > 0 && (
-              <div className="pt-3 border-t border-line">
+              <div className="pt-3 border-t border-line min-w-0">
                 <p className="text-[11px] font-semibold text-muted mb-1.5">Fuentes citadas</p>
-                <ul className="space-y-1.5 text-xs text-ink/85 leading-relaxed">
+                <ul className="space-y-1.5 text-xs text-ink/85 leading-relaxed break-words">
                   {sec.citations.books.map((book, bIdx) => (
-                    <li key={bIdx}>{book}</li>
+                    <li key={bIdx} className="break-words">{book}</li>
                   ))}
                 </ul>
               </div>
@@ -992,14 +999,14 @@ export function SectionReader({
 
           {/* Related sections */}
           {relatedSections.length > 0 && (
-            <div className="bg-surface border border-line rounded-xl p-5">
+            <div className="bg-surface border border-line rounded-xl p-5 min-w-0 overflow-hidden">
               <h2 className="text-xs font-semibold text-ink tracking-wide mb-3 inline-flex items-center gap-1.5">
-                <Link2 className="w-3.5 h-3.5 text-accent" aria-hidden="true" />
+                <Link2 className="w-3.5 h-3.5 text-accent shrink-0" aria-hidden="true" />
                 <span>Capítulos y secciones relacionadas ({relatedSections.length})</span>
               </h2>
               <ul className="divide-y divide-line max-h-[280px] overflow-y-auto pr-1">
                 {relatedSections.map((rel) => (
-                  <li key={rel.id} className="py-2 first:pt-0 last:pb-0">
+                  <li key={rel.id} className="py-2 first:pt-0 last:pb-0 min-w-0">
                     <button
                       type="button"
                       onClick={() =>
@@ -1009,12 +1016,12 @@ export function SectionReader({
                           null
                         )
                       }
-                      className="text-left w-full group cursor-pointer"
+                      className="text-left w-full group cursor-pointer min-w-0"
                     >
-                      <p className="text-xs font-semibold text-ink group-hover:text-accent leading-snug">
+                      <p className="text-xs font-semibold text-ink group-hover:text-accent leading-snug break-words">
                         {rel.titulo}
                       </p>
-                      <p className="text-[11px] text-muted mt-0.5">
+                      <p className="text-[11px] text-muted mt-0.5 break-words">
                         Nivel {rel.nivel} · {rel.autor}
                       </p>
                     </button>
@@ -1026,7 +1033,7 @@ export function SectionReader({
 
           {/* Conceptos vinculados */}
           {allConceptIds.length > 0 && (
-            <div className="bg-surface border border-line rounded-xl p-5">
+            <div className="bg-surface border border-line rounded-xl p-5 min-w-0 overflow-hidden">
               <h2 className="text-xs font-semibold text-ink tracking-wide mb-3">
                 Glosario de esta sección ({allConceptIds.length})
               </h2>
@@ -1035,16 +1042,16 @@ export function SectionReader({
                   const entry = GLOSSARY_RICH_MAP[cid];
                   if (!entry) return null;
                   return (
-                    <li key={cid} className="py-2.5 first:pt-0 last:pb-0">
+                    <li key={cid} className="py-2.5 first:pt-0 last:pb-0 min-w-0">
                       <button
                         type="button"
                         onClick={() => setPopoverConcept(entry)}
-                        className="text-left w-full group cursor-pointer"
+                        className="text-left w-full group cursor-pointer min-w-0"
                       >
-                        <p className="text-sm font-semibold text-accent group-hover:underline">
+                        <p className="text-sm font-semibold text-accent group-hover:underline break-words">
                           {entry.label}
                         </p>
-                        <p className="text-xs text-muted mt-0.5 leading-relaxed line-clamp-2">
+                        <p className="text-xs text-muted mt-0.5 leading-relaxed line-clamp-2 break-words">
                           {entry.def}
                         </p>
                       </button>

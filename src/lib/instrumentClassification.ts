@@ -239,7 +239,7 @@ export const LAB_INSTRUMENTS_MAP: Record<string, InstrumentFocus[]> = {
   boogie: ["piano", "bass"],
   neosoul: ["piano", "guitar"],
   cifrados: ["theory", "piano", "guitar", "bass"],
-  flauta: ["melodic"],
+  flauta: ["theory", "melodic", "piano", "guitar", "bass"],
   sesion: ["theory", "melodic", "piano", "guitar", "bass"]
 };
 

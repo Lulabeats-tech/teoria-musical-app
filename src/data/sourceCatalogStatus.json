@@ -1,0 +1,4708 @@
+[
+  {
+    "sourceId": "elementos-tecnicos-de-tango-apunte",
+    "title": "— «Elementos técnicos de tango» (apunte)",
+    "author": "Apunte / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "tangoinstrumentos"
+    ]
+  },
+  {
+    "sourceId": "101-bass-tips",
+    "title": "101 Bass Tips",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 3,
+    "linkedConceptIds": [
+      "anticipacion",
+      "bajoelectrico",
+      "genealogia"
+    ]
+  },
+  {
+    "sourceId": "101-montunos",
+    "title": "101 Montunos",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "clave",
+      "salsapiano"
+    ]
+  },
+  {
+    "sourceId": "51-exercises",
+    "title": "51 Exercises",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 4,
+    "linkedConceptIds": [
+      "manouche",
+      "notaevitada",
+      "sweep",
+      "tecnicapiano"
+    ]
+  },
+  {
+    "sourceId": "8-concert-etudes",
+    "title": "8 Concert Etudes",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 4,
+    "linkedConceptIds": [
+      "manouche",
+      "notaevitada",
+      "sweep",
+      "tecnicapiano"
+    ]
+  },
+  {
+    "sourceId": "a-practical-method-of-playing-changes",
+    "title": "A Practical Method of Playing Changes",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "bebop",
+      "patronesjazz"
+    ]
+  },
+  {
+    "sourceId": "a-ra",
+    "title": "A rã",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 4,
+    "linkedConceptIds": [
+      "folkloreargentino",
+      "rasguidos",
+      "rearmonizacionmodal",
+      "rearmonizarfolklore"
+    ]
+  },
+  {
+    "sourceId": "a-realistic-philosophy-of-music-education",
+    "title": "A Realistic Philosophy of Music Education",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "recursosdramaticos"
+    ]
+  },
+  {
+    "sourceId": "a-a-lazaro-ejercicios-de-independencia-con-la-cascara",
+    "title": "Ejercicios de independencia con la cáscara",
+    "author": "A. A. Lázaro",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "percusionorq"
+    ]
+  },
+  {
+    "sourceId": "a-blatter-instrumentation-and-orchestration",
+    "title": "Instrumentation and Orchestration",
+    "author": "A. Blatter",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "texturafuncional"
+    ]
+  },
+  {
+    "sourceId": "a-colli-apunte-teorico-relativos-en-sentido-ampliado",
+    "title": "apunte teórico «Relativos en sentido ampliado»",
+    "author": "A. Colli",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "relativosampliados"
+    ]
+  },
+  {
+    "sourceId": "a-colli-apuntes-de-la-catedra-de-recursos-compositivos-unlp",
+    "title": "apuntes de la cátedra de Recursos Compositivos (UNLP)",
+    "author": "A. Colli",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "formasolo"
+    ]
+  },
+  {
+    "sourceId": "a-colli-el-motivo-ritmico-en-la-musica-latinoamericana-2-congres",
+    "title": "El motivo rítmico en la música latinoamericana (2º Congreso Internacional de Música Popular, FBA-UNLP, 2018)",
+    "author": "A. Colli",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "motivo"
+    ]
+  },
+  {
+    "sourceId": "a-colli-unlp-apuntes-de-catedra-cromatismo-melodico",
+    "title": "apuntes de catedra (cromatismo melodico)",
+    "author": "A. Colli (UNLP)",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "notasajenas"
+    ]
+  },
+  {
+    "sourceId": "a-colli-unlp-clase-4-la-idea-de-clave-milonga",
+    "title": "Clase 4 · La idea de clave — Milonga",
+    "author": "A. Colli (UNLP)",
+    "status": "linked",
+    "linkedConcepts": 7,
+    "linkedConceptIds": [
+      "anticipacion",
+      "binternario",
+      "clave",
+      "desplazamiento",
+      "genealogia",
+      "guitarratango",
+      "ritmotango"
+    ]
+  },
+  {
+    "sourceId": "a-colli-unlp-investigacion-propia",
+    "title": "investigación propia",
+    "author": "A. Colli (UNLP)",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "armonianofuncional"
+    ]
+  },
+  {
+    "sourceId": "a-cortot-rational-principles-of-pianoforte-technique-1928",
+    "title": "Rational Principles of Pianoforte Technique (1928)",
+    "author": "A. Cortot",
+    "status": "linked",
+    "linkedConcepts": 4,
+    "linkedConceptIds": [
+      "manouche",
+      "notaevitada",
+      "sweep",
+      "tecnicapiano"
+    ]
+  },
+  {
+    "sourceId": "a-e-heacox-y-j-wagner-p-l-alexander-project-lessons-in-orchestra",
+    "title": "Project Lessons in Orchestration / Professional Orchestration",
+    "author": "A. E. Heacox y J. Wagner / P. L. Alexander",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "figuracionpianistica"
+    ]
+  },
+  {
+    "sourceId": "a-garay-aproximacion-en-el-piano-gato-chacarera-zamba-cancion-de",
+    "title": "Aproximación en el piano: gato, chacarera, zamba, canción del litoral, huayno (ISM-UNL)",
+    "author": "Á. Garay",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "folkloreargentino"
+    ]
+  },
+  {
+    "sourceId": "a-hoenig-y-j-weidenmueller-intro-to-polyrhythms-vol-1",
+    "title": "Intro to Polyrhythms (Vol. 1)",
+    "author": "A. Hoenig y J. Weidenmueller",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "patronesbateria"
+    ]
+  },
+  {
+    "sourceId": "a-hoenig-y-j-weidenmueller-metric-modulations-vol-2",
+    "title": "Metric Modulations (Vol. 2)",
+    "author": "A. Hoenig y J. Weidenmueller",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "motivo"
+    ]
+  },
+  {
+    "sourceId": "a-jaffe-jazz-harmony",
+    "title": "Jazz Harmony",
+    "author": "A. Jaffe",
+    "status": "linked",
+    "linkedConcepts": 21,
+    "linkedConceptIds": [
+      "acordepivote",
+      "acordesbarra",
+      "analisisfuncional",
+      "aproximaciones",
+      "armonizacionmelodia",
+      "bajoacerc",
+      "corchetesflechas",
+      "domsecundario",
+      "escalaporacorde",
+      "grupoarmonico",
+      "gtstriada",
+      "intercambiomodal",
+      "inversionacordes",
+      "lidiocromatico",
+      "matrixkey",
+      "menuvoicings",
+      "modoscromaticos",
+      "nivelestiempo",
+      "patronesbateria",
+      "patronesjazz",
+      "sustitucion"
+    ]
+  },
+  {
+    "sourceId": "a-kingstone-the-barry-harris-harmonic-method-for-guitar",
+    "title": "The Barry Harris Harmonic Method for Guitar",
+    "author": "A. Kingstone",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "barryharris"
+    ]
+  },
+  {
+    "sourceId": "a-laverne-handbook-of-chord-substitutions",
+    "title": "Handbook of Chord Substitutions",
+    "author": "A. LaVerne",
+    "status": "linked",
+    "linkedConcepts": 4,
+    "linkedConceptIds": [
+      "analisisfuncional",
+      "menuvoicings",
+      "rearmonizarmelodia",
+      "sustitucion"
+    ]
+  },
+  {
+    "sourceId": "a-l-rodriguez-lenguaje-musical-iii-unlp-apunte-de-catedra",
+    "title": "Lenguaje Musical III (UNLP, apunte de catedra)",
+    "author": "A.L. Rodriguez",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "notasajenas"
+    ]
+  },
+  {
+    "sourceId": "a-l-rodriguez-lenguaje-musical-iii-unlp-clase-el-motivo-y-su-des",
+    "title": "Lenguaje Musical III (UNLP), clase «El motivo y su desarrollo»",
+    "author": "A.L. Rodriguez",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "motivo"
+    ]
+  },
+  {
+    "sourceId": "acompanamientos",
+    "title": "Acompañamientos",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 3,
+    "linkedConceptIds": [
+      "comping",
+      "pianotango",
+      "ritmotango"
+    ]
+  },
+  {
+    "sourceId": "acompanamientos-para-piano-en-la-musica-popular",
+    "title": "Acompañamientos para piano en la música popular",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "bajoacerc",
+      "comping"
+    ]
+  },
+  {
+    "sourceId": "acorde-en-el-bajo",
+    "title": "Acorde en el Bajo",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 3,
+    "linkedConceptIds": [
+      "anticipacion",
+      "bajoelectrico",
+      "genealogia"
+    ]
+  },
+  {
+    "sourceId": "acordes-de-septima",
+    "title": "Acordes de Séptima",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "gtstriada"
+    ]
+  },
+  {
+    "sourceId": "acordes-para-contrabaixo",
+    "title": "Acordes para contrabaixo",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "contrabajoacordes"
+    ]
+  },
+  {
+    "sourceId": "apunte-de-catedra-armonia-recursos-compositivos-unlp",
+    "title": "apunte de cátedra (Armonía / Recursos Compositivos, UNLP)",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "tetracordios"
+    ]
+  },
+  {
+    "sourceId": "armonia",
+    "title": "Armonía",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 29,
+    "linkedConceptIds": [
+      "acordepivote",
+      "acordesbarra",
+      "aproximaciones",
+      "armarprogresion",
+      "armonianofuncional",
+      "armonizacionmelodia",
+      "bajoacerc",
+      "blockchord",
+      "bloqueshearing",
+      "contrabajoacordes",
+      "contrapunto",
+      "contrapuntoinvertible",
+      "cpguit",
+      "cpopia",
+      "cuartal",
+      "disposicionacordes",
+      "domsecundario",
+      "escrituravoces",
+      "estructurasconstantes",
+      "estructurasuperior",
+      "grupoarmonico",
+      "guidetone",
+      "inversionacordes",
+      "lidiocromatico",
+      "modoscromaticos",
+      "rasguidos",
+      "realirreal",
+      "textura",
+      "tonomenor"
+    ]
+  },
+  {
+    "sourceId": "armonia-aplicada-a-la-guitarra-1",
+    "title": "Armonía aplicada a la guitarra 1",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "gtstriada"
+    ]
+  },
+  {
+    "sourceId": "armonia-funcional-aplicada-a-la-guitarra",
+    "title": "Armonía funcional aplicada a la guitarra",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "disminuidopreparacion"
+    ]
+  },
+  {
+    "sourceId": "armonia-ii",
+    "title": "Armonía II",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "blockchord"
+    ]
+  },
+  {
+    "sourceId": "arranging-for-large-jazz-ensemble",
+    "title": "Arranging for Large Jazz Ensemble",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 3,
+    "linkedConceptIds": [
+      "enlaceacordes",
+      "escrituravoces",
+      "spreadvientos"
+    ]
+  },
+  {
+    "sourceId": "arranjo",
+    "title": "Arranjo",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "soli"
+    ]
+  },
+  {
+    "sourceId": "arranjo-metodo-pratico",
+    "title": "Arranjo, método prático",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 13,
+    "linkedConceptIds": [
+      "analisismel",
+      "anticipacion",
+      "aproximaciones",
+      "bajoelectrico",
+      "base-arreglo",
+      "contracanto",
+      "contrapunto",
+      "estructurasuperior",
+      "formaarreglo",
+      "funcionmelodica",
+      "genealogia",
+      "orquestacion",
+      "rearmonizacionmodal"
+    ]
+  },
+  {
+    "sourceId": "b-dobbins-jazz-arranging-and-composing-a-linear-approach",
+    "title": "Jazz Arranging and Composing: A Linear Approach",
+    "author": "B. Dobbins",
+    "status": "linked",
+    "linkedConcepts": 5,
+    "linkedConceptIds": [
+      "armarprogresion",
+      "armonizacionmelodia",
+      "base-arreglo",
+      "escrituravoces",
+      "guidetone"
+    ]
+  },
+  {
+    "sourceId": "b-kane-constructing-melodic-jazz-improvisation",
+    "title": "Constructing Melodic Jazz Improvisation",
+    "author": "B. Kane",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "formasolo",
+      "preguntarespuesta"
+    ]
+  },
+  {
+    "sourceId": "b-ligon-comprehensive-technique-for-jazz-musicians",
+    "title": "Comprehensive Technique for Jazz Musicians",
+    "author": "B. Ligon",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "pardostriadas",
+      "vocesinternas"
+    ]
+  },
+  {
+    "sourceId": "b-ligon-connecting-chords-with-linear-harmony",
+    "title": "Connecting Chords with Linear Harmony",
+    "author": "B. Ligon",
+    "status": "linked",
+    "linkedConcepts": 10,
+    "linkedConceptIds": [
+      "acordesbarra",
+      "armonianofuncional",
+      "blockchord",
+      "chordmelody",
+      "contrabajoacordes",
+      "disposicionacordes",
+      "movfundamentales",
+      "outlinemelodico",
+      "realirreal",
+      "vocesinternas"
+    ]
+  },
+  {
+    "sourceId": "b-ligon-jazz-theory-resources",
+    "title": "Jazz Theory Resources",
+    "author": "B. Ligon",
+    "status": "linked",
+    "linkedConcepts": 7,
+    "linkedConceptIds": [
+      "aproximaciones",
+      "finalesjazz",
+      "hexatonica",
+      "outlinemelodico",
+      "patronesjazz",
+      "sustitucion",
+      "tonalidadescercanas"
+    ]
+  },
+  {
+    "sourceId": "b-nettles-r-graf-the-chord-scale-theory-jazz-harmony",
+    "title": "The Chord Scale Theory & Jazz Harmony",
+    "author": "B. Nettles & R. Graf",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "dominantescontiguos"
+    ]
+  },
+  {
+    "sourceId": "b-pilkington-counterpoint-in-jazz-arranging",
+    "title": "Counterpoint in Jazz Arranging",
+    "author": "B. Pilkington",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "contrapunto"
+    ]
+  },
+  {
+    "sourceId": "bach-to-the-beach-premier-guitar",
+    "title": "Bach to the Beach! (Premier Guitar)",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "contrapunto",
+      "cpguit"
+    ]
+  },
+  {
+    "sourceId": "bajo-electrico-formacion-basica-iii",
+    "title": "Bajo Eléctrico, Formación Básica III",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "tappingbajo"
+    ]
+  },
+  {
+    "sourceId": "bapne-body-percussion",
+    "title": "Body Percussion",
+    "author": "BAPNE",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "percusionorq"
+    ]
+  },
+  {
+    "sourceId": "bass-tips-triads-open-strings-and-melodic-bass-playing-bass-musi",
+    "title": "Bass Tips: Triads, Open Strings, and Melodic Bass Playing (Bass Musician Magazine)",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "triadasbajo"
+    ]
+  },
+  {
+    "sourceId": "bass-escalas-y-arpegios",
+    "title": "Bass: escalas y arpegios",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 3,
+    "linkedConceptIds": [
+      "anticipacion",
+      "bajoelectrico",
+      "genealogia"
+    ]
+  },
+  {
+    "sourceId": "bebop-bible",
+    "title": "Bebop Bible",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "bebop",
+      "patronesjazz"
+    ]
+  },
+  {
+    "sourceId": "bebop-cookbook",
+    "title": "Bebop Cookbook",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "bebop",
+      "patronesjazz"
+    ]
+  },
+  {
+    "sourceId": "bebop-scales",
+    "title": "Bebop Scales",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 4,
+    "linkedConceptIds": [
+      "bebop",
+      "escaladisminuta",
+      "matrixkey",
+      "patronesjazz"
+    ]
+  },
+  {
+    "sourceId": "bombometro-metronomo-con-loops-de-folklore",
+    "title": "Metrónomo con loops de folklore",
+    "author": "Bombómetro",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "flamenco",
+      "generosiiv"
+    ]
+  },
+  {
+    "sourceId": "brazilian-piano-styles",
+    "title": "Brazilian Piano Styles",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "pianobrasileno"
+    ]
+  },
+  {
+    "sourceId": "c-alexander-advanced-jazz-improvisation-masterclass-workbook",
+    "title": "Advanced Jazz Improvisation (MasterClass workbook)",
+    "author": "C. Alexander",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "bebop",
+      "sustitucion"
+    ]
+  },
+  {
+    "sourceId": "c-campos-salsa-and-afro-cuban-montunos-for-piano",
+    "title": "Salsa and Afro-Cuban Montunos for Piano",
+    "author": "C. Campos",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "clave",
+      "salsapiano"
+    ]
+  },
+  {
+    "sourceId": "c-chaves-hernandez-uso-y-caracteristicas-de-la-armonizacion-en-s",
+    "title": "Uso y características de la armonización en spread para grupos de 5 vientos a big-band (tesis, Universidad INCCA de Colombia, 2010)",
+    "author": "C. Chaves Hernández",
+    "status": "linked",
+    "linkedConcepts": 3,
+    "linkedConceptIds": [
+      "enlaceacordes",
+      "escrituravoces",
+      "spreadvientos"
+    ]
+  },
+  {
+    "sourceId": "c-christiansen-essential-jazz-lines-in-the-style-of-charlie-park",
+    "title": "Essential Jazz Lines in the Style of Charlie Parker — Guitar Edition",
+    "author": "C. Christiansen",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "bebop",
+      "patronesjazz"
+    ]
+  },
+  {
+    "sourceId": "c-czerny-the-school-of-velocity-op-299",
+    "title": "The School of Velocity, Op. 299",
+    "author": "C. Czerny",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "tecbasica"
+    ]
+  },
+  {
+    "sourceId": "c-davey-y-f-poloney-learn-boogie-woogie-piano",
+    "title": "Learn Boogie-Woogie Piano",
+    "author": "C. Davey y F. Poloney",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "boogiewoogie"
+    ]
+  },
+  {
+    "sourceId": "c-del-puerto-y-s-vergara-the-true-cuban-bass",
+    "title": "The True Cuban Bass",
+    "author": "C. Del Puerto y S. Vergara",
+    "status": "linked",
+    "linkedConcepts": 3,
+    "linkedConceptIds": [
+      "anticipacion",
+      "bajoelectrico",
+      "genealogia"
+    ]
+  },
+  {
+    "sourceId": "c-donnelly-jazz-counterpoint-improvising-melody-bass-at-the-pian",
+    "title": "«Jazz Counterpoint – Improvising Melody & Bass at the Piano» (articulo web)",
+    "author": "C. Donnelly",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "contracanto",
+      "contrapunto"
+    ]
+  },
+  {
+    "sourceId": "c-gabis-armonia-funcional",
+    "title": "Armonía funcional",
+    "author": "C. Gabis",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "cadencias"
+    ]
+  },
+  {
+    "sourceId": "c-gabis-las-escalas-pentatonicas-y-sus-escalas-afines",
+    "title": "Las escalas pentatónicas y sus escalas afines",
+    "author": "C. Gabis",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "pentatonica"
+    ]
+  },
+  {
+    "sourceId": "c-garcia-el-piano-en-el-tango",
+    "title": "El piano en el tango",
+    "author": "C. García",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "pianotango"
+    ]
+  },
+  {
+    "sourceId": "c-l-hanon-el-pianista-virtuoso-en-60-ejercicios",
+    "title": "El pianista virtuoso en 60 ejercicios",
+    "author": "C. L. Hanon",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "tecbasica"
+    ]
+  },
+  {
+    "sourceId": "c-lefkowitz-brown-pentatonic-patterns-for-jazz-improvisation",
+    "title": "Pentatonic Patterns for Jazz Improvisation",
+    "author": "C. Lefkowitz-Brown",
+    "status": "linked",
+    "linkedConcepts": 3,
+    "linkedConceptIds": [
+      "escalaporacorde",
+      "patronesjazz",
+      "pentatonica"
+    ]
+  },
+  {
+    "sourceId": "c-lefkowitz-brown-scales-for-jazz-improvisation",
+    "title": "Scales for Jazz Improvisation",
+    "author": "C. Lefkowitz-Brown",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "patronesjazz"
+    ]
+  },
+  {
+    "sourceId": "c-lefkowitz-brown-inspiracion-no-transcripcion-50-major-ii-v-i-p",
+    "title": "50 Major II-V-I Phrases",
+    "author": "C. Lefkowitz-Brown (inspiración, no transcripción)",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "patronesjazz"
+    ]
+  },
+  {
+    "sourceId": "c-lefkowitz-brown-inspiracion-no-transcripcion-approach-note-enc",
+    "title": "Approach Note & Enclosure Phrase Workouts · 15 Approach Note and Enclosure Exercises",
+    "author": "C. Lefkowitz-Brown (inspiración, no transcripción)",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "aproximaciones",
+      "patronesjazz"
+    ]
+  },
+  {
+    "sourceId": "c-mastrogiannidis-konnakol",
+    "title": "Konnakol",
+    "author": "C. Mastrogiannidis",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "konnakol"
+    ]
+  },
+  {
+    "sourceId": "c-metcalf-jazz-harmony-from-the-bottom-up",
+    "title": "Jazz Harmony From The Bottom Up",
+    "author": "C. Metcalf",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "acordesporgrado"
+    ]
+  },
+  {
+    "sourceId": "catedra-de-lenguaje-musical-iii-musica-popular-fba-unlp-bajos-cr",
+    "title": "Música Popular (FBA-UNLP) — «Bajos Cromáticos» (consigna de cátedra)",
+    "author": "Cátedra de Lenguaje Musical III",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "domsecundario",
+      "inversionacordes"
+    ]
+  },
+  {
+    "sourceId": "catedra-de-lenguaje-musical-iii-musica-popular-fba-unlp-patrones",
+    "title": "Musica Popular (FBA-UNLP) — «Patrones ritmicos de acompanamiento para candombe» (apunte)",
+    "author": "Catedra de Lenguaje Musical III",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "candombe"
+    ]
+  },
+  {
+    "sourceId": "catedra-de-lenguaje-musical-iii-musica-popular-fba-unlp-ejercici",
+    "title": "Musica Popular (FBA-UNLP) — ejercicio «Contracanto pasivo en Luna Tucumana»",
+    "author": "Catedra de Lenguaje Musical III",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "contracanto",
+      "contrapunto"
+    ]
+  },
+  {
+    "sourceId": "catedra-de-lenguaje-musical-iii-unlp-mirada-2-apunte-de-catedra",
+    "title": "«Mirada 2» (apunte de catedra)",
+    "author": "Catedra de Lenguaje Musical III (UNLP)",
+    "status": "linked",
+    "linkedConcepts": 3,
+    "linkedConceptIds": [
+      "enlaceacordes",
+      "escrituravoces",
+      "spreadvientos"
+    ]
+  },
+  {
+    "sourceId": "catedra-de-lenguaje-musical-iii-unlp-apunte-de-catedra-soli-a-2-",
+    "title": "apunte de catedra — Soli a 2 voces",
+    "author": "Catedra de Lenguaje Musical III (UNLP)",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "soli"
+    ]
+  },
+  {
+    "sourceId": "catedra-de-lenguaje-musical-iii-unlp-apunte-de-catedra-soli-a-3-",
+    "title": "apunte de catedra — Soli a 3 voces",
+    "author": "Catedra de Lenguaje Musical III (UNLP)",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "soli"
+    ]
+  },
+  {
+    "sourceId": "catedra-de-recursos-compositivos-unlp-apunte-de-catedra",
+    "title": "apunte de cátedra",
+    "author": "Cátedra de Recursos Compositivos (UNLP)",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "escalaporacorde"
+    ]
+  },
+  {
+    "sourceId": "ch-koechlin-traite-de-l-orchestration-vol-i",
+    "title": "Traité de l'orchestration, Vol. I",
+    "author": "Ch. Koechlin",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "volintens"
+    ]
+  },
+  {
+    "sourceId": "chopbuilder-the-ultimate-guitar-workout",
+    "title": "Chopbuilder: The Ultimate Guitar Workout",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 4,
+    "linkedConceptIds": [
+      "manouche",
+      "notaevitada",
+      "sweep",
+      "tecnicapiano"
+    ]
+  },
+  {
+    "sourceId": "chromatic-transposition-of-ii-v-i-bebop-lines",
+    "title": "Chromatic Transposition of ii-V-I Bebop Lines",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "bebop",
+      "patronesjazz"
+    ]
+  },
+  {
+    "sourceId": "classic-funk-and-r-amp-b-grooves-for-bass",
+    "title": "Classic Funk and R&amp;B Grooves for Bass",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 3,
+    "linkedConceptIds": [
+      "anticipacion",
+      "bajoelectrico",
+      "genealogia"
+    ]
+  },
+  {
+    "sourceId": "clinica-de-jazz-manouche-improvisando-en-el-acorde-mayor",
+    "title": "Clínica de Jazz Manouche: improvisando en el acorde mayor",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 4,
+    "linkedConceptIds": [
+      "manouche",
+      "notaevitada",
+      "sweep",
+      "tecnicapiano"
+    ]
+  },
+  {
+    "sourceId": "comprehensive-technique-for-jazz-musicians",
+    "title": "Comprehensive Technique for Jazz Musicians",
+    "author": "B. Ligon",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "arpegioacorde"
+    ]
+  },
+  {
+    "sourceId": "connecting-chords-with-linear-harmony",
+    "title": "Connecting Chords with Linear Harmony",
+    "author": "Varios / Tradición",
+    "status": "theoretical-only",
+    "linkedConcepts": 0,
+    "pendingReason": "Obra teórica, histórica, de repertorio o referencia sin ejercicios discretos"
+  },
+  {
+    "sourceId": "constructing-melodic-jazz-improvisation",
+    "title": "Constructing Melodic Jazz Improvisation",
+    "author": "C. Crook / G. Campbell",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "analisisarmonico"
+    ]
+  },
+  {
+    "sourceId": "conversaciones-en-clave",
+    "title": "Conversaciones en clave",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 7,
+    "linkedConceptIds": [
+      "anticipacion",
+      "binternario",
+      "clave",
+      "desplazamiento",
+      "genealogia",
+      "guitarratango",
+      "ritmotango"
+    ]
+  },
+  {
+    "sourceId": "creative-improvisation-jazz-contemporary-music-and-beyond",
+    "title": "Creative Improvisation: Jazz, Contemporary Music and Beyond",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "deanimprov"
+    ]
+  },
+  {
+    "sourceId": "curso-de-tango",
+    "title": "Curso de Tango",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 13,
+    "linkedConceptIds": [
+      "anticipacion",
+      "armoniatango",
+      "bateriatango",
+      "binternario",
+      "clave",
+      "cuartal",
+      "desplazamiento",
+      "efectospercusionviolin",
+      "genealogia",
+      "guitarratango",
+      "pianotango",
+      "ritmotango",
+      "tangoinstrumentos"
+    ]
+  },
+  {
+    "sourceId": "d-pipi-piazzolla-bateria-contemporanea",
+    "title": "Batería Contemporánea",
+    "author": "D. \"Pipi\" Piazzolla",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "bateriatango"
+    ]
+  },
+  {
+    "sourceId": "d-pipi-piazzolla-la-bateria-en-el-tango-moderno",
+    "title": "La batería en el tango moderno",
+    "author": "D. \"Pipi\" Piazzolla",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "bateriatango"
+    ]
+  },
+  {
+    "sourceId": "d-baker-how-to-play-bebop-vol-1",
+    "title": "How to Play Bebop, Vol. 1",
+    "author": "D. Baker",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "patronesjazz"
+    ]
+  },
+  {
+    "sourceId": "d-baker-how-to-play-bebop-vol-2",
+    "title": "How to Play Bebop, Vol. 2",
+    "author": "D. Baker",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "patronesjazz"
+    ]
+  },
+  {
+    "sourceId": "d-baker-how-to-play-bebop-vol-3",
+    "title": "How to Play Bebop, Vol. 3",
+    "author": "D. Baker",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "patronesjazz"
+    ]
+  },
+  {
+    "sourceId": "d-baker-jazz-improvisation-a-comprehensive-method-for-all-musici",
+    "title": "Jazz Improvisation: A Comprehensive Method for All Musicians",
+    "author": "D. Baker",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "recursosdramaticos"
+    ]
+  },
+  {
+    "sourceId": "d-baker-the-jazz-style-of-charlie-parker",
+    "title": "The Jazz Style of Charlie Parker",
+    "author": "D. Baker",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "ritmobebop",
+      "sustitucion"
+    ]
+  },
+  {
+    "sourceId": "d-baker-the-jazz-style-of-john-coltrane",
+    "title": "The Jazz Style of John Coltrane",
+    "author": "D. Baker",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "preferenciascoltrane"
+    ]
+  },
+  {
+    "sourceId": "d-baker-inspiracion-no-transcripcion-a-creative-approach-to-prac",
+    "title": "A Creative Approach to Practicing Jazz",
+    "author": "D. Baker (inspiración, no transcripción)",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "nivelesarmonicos"
+    ]
+  },
+  {
+    "sourceId": "d-baker-inspiracion-no-transcripcion-arranging-composing-for-the",
+    "title": "Arranging & Composing for the Small Ensemble",
+    "author": "D. Baker (inspiración, no transcripción)",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "bitonalidad"
+    ]
+  },
+  {
+    "sourceId": "d-baker-j-k-chang-w-escoffery-how-to-play-bebop-chromatic-transp",
+    "title": "How to Play Bebop / Chromatic Transposition of ii-V-I Bebop Lines / A Practical Method of Playing Changes",
+    "author": "D. Baker / J.-K. Chang / W. Escoffery",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "bebop",
+      "patronesjazz"
+    ]
+  },
+  {
+    "sourceId": "d-baker-l-wise-j-riposo-how-to-play-bebop-bebop-bible-bebop-scal",
+    "title": "How to Play Bebop / Bebop Bible / Bebop Scales",
+    "author": "D. Baker / L. Wise / J. Riposo",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "bebop",
+      "patronesjazz"
+    ]
+  },
+  {
+    "sourceId": "d-cope-techniques-of-the-contemporary-composer",
+    "title": "Techniques of the Contemporary Composer",
+    "author": "D. Cope",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "cuartal"
+    ]
+  },
+  {
+    "sourceId": "d-famularo-y-s-chamberland-the-weaker-side",
+    "title": "The Weaker Side",
+    "author": "D. Famularo y S. Chamberland",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "patronesbateria"
+    ]
+  },
+  {
+    "sourceId": "d-fascio-matrix-key-abstract-harmony-2020",
+    "title": "«Matrix Key» (Abstract Harmony, 2020)",
+    "author": "D. Fascio",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "matrixkey",
+      "rearmonizarmelodia"
+    ]
+  },
+  {
+    "sourceId": "d-fascio-armonia-contemporanea-en-el-jazz-y-otras-musicas",
+    "title": "Armonía contemporánea en el jazz y otras músicas",
+    "author": "D. Fascio",
+    "status": "linked",
+    "linkedConcepts": 3,
+    "linkedConceptIds": [
+      "blockchord",
+      "cuartal",
+      "sustitucion"
+    ]
+  },
+  {
+    "sourceId": "d-fascio-libro-de-practica-de-armonia-contemporanea",
+    "title": "Libro de práctica de Armonía contemporánea",
+    "author": "D. Fascio",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "flamenco",
+      "generosiiv"
+    ]
+  },
+  {
+    "sourceId": "d-gazmuri-metodo-de-bajo-electrico-nivel-basico-y-intermedio",
+    "title": "Método de Bajo eléctrico (Nivel Básico y Intermedio)",
+    "author": "D. Gazmuri",
+    "status": "linked",
+    "linkedConcepts": 3,
+    "linkedConceptIds": [
+      "anticipacion",
+      "bajoelectrico",
+      "genealogia"
+    ]
+  },
+  {
+    "sourceId": "d-johansen-apunte-emc-unidad-5-soli-a-4-voces",
+    "title": "apunte EMC, «Unidad 5: Soli a 4 voces»",
+    "author": "D. Johansen",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "soli"
+    ]
+  },
+  {
+    "sourceId": "d-marchand-salsa-piano-methode-d-accompagnement-14-grands-standa",
+    "title": "Salsa Piano: Methode d'accompagnement (14 grands standards)",
+    "author": "D. Marchand",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "clave",
+      "salsapiano"
+    ]
+  },
+  {
+    "sourceId": "d-mercado-el-piano-en-el-tango",
+    "title": "El piano en el tango",
+    "author": "D. Mercado",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "tangoinstrumentos"
+    ]
+  },
+  {
+    "sourceId": "d-niedt-tips-on-playing-bach-s-bourree-bwv-996",
+    "title": "Tips on Playing Bach's Bourree, BWV 996",
+    "author": "D. Niedt",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "contrapunto",
+      "cpguit"
+    ]
+  },
+  {
+    "sourceId": "d-p-nelson-solkattu-manual",
+    "title": "Solkattu Manual",
+    "author": "D. P. Nelson",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "motivo"
+    ]
+  },
+  {
+    "sourceId": "d-silbermanas-introduccion-a-las-congas",
+    "title": "Introducción a las congas",
+    "author": "D. Silbermanas",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "percusionorq"
+    ]
+  },
+  {
+    "sourceId": "d-silbermanas-tecnica-ritmos-y-rudimentos-en-las-congas",
+    "title": "Técnica, ritmos y rudimentos en las congas",
+    "author": "D. Silbermanas",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "percusionorq"
+    ]
+  },
+  {
+    "sourceId": "d-terefenko-jazz-theory-from-basic-to-advanced-study",
+    "title": "Jazz Theory: From Basic to Advanced Study",
+    "author": "D. Terefenko",
+    "status": "linked",
+    "linkedConcepts": 8,
+    "linkedConceptIds": [
+      "escaladisminuta",
+      "estructurasuperior",
+      "finalesjazz",
+      "matrixkey",
+      "modelosfrase",
+      "pentatonica",
+      "sustitucion",
+      "vocesinternas"
+    ]
+  },
+  {
+    "sourceId": "d-terefenko-c-donnelly-jazz-theory-from-basic-to-advanced-study-",
+    "title": "Jazz Theory: From Basic to Advanced Study / «Jazz Counterpoint – Improvising Melody & Bass at the Piano»",
+    "author": "D. Terefenko / C. Donnelly",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "contracanto",
+      "contrapunto"
+    ]
+  },
+  {
+    "sourceId": "de-bajo-candombe",
+    "title": "De Bajo Candombe",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 3,
+    "linkedConceptIds": [
+      "anticipacion",
+      "bajoelectrico",
+      "genealogia"
+    ]
+  },
+  {
+    "sourceId": "e-a-rodriguez-seminario-de-konnakkol-fda-unlp",
+    "title": "Seminario de Konnakkol (FDA-UNLP)",
+    "author": "E. A. Rodríguez",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "motivo"
+    ]
+  },
+  {
+    "sourceId": "e-de-cosmo-the-path-to-jazz-improvisation",
+    "title": "The Path to Jazz Improvisation",
+    "author": "E. De Cosmo",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "pentatonica",
+      "pook"
+    ]
+  },
+  {
+    "sourceId": "e-de-cosmo-the-path-to-jazz-improvisation",
+    "title": "The Path To Jazz Improvisation",
+    "author": "E. De Cosmo",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "pentatonica",
+      "pook"
+    ]
+  },
+  {
+    "sourceId": "e-ferraudi-ritmos-del-folclore",
+    "title": "Ritmos del Folclore",
+    "author": "E. Ferraudi",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "flamenco",
+      "generosiiv"
+    ]
+  },
+  {
+    "sourceId": "e-friedland-hal-leonard-bass-method-complete-edition",
+    "title": "Hal Leonard Bass Method, Complete Edition",
+    "author": "E. Friedland",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "diapasoninteractivo",
+      "tecbasica"
+    ]
+  },
+  {
+    "sourceId": "e-friedland-slap-bass-the-ultimate-guide",
+    "title": "Slap Bass: The Ultimate Guide",
+    "author": "E. Friedland",
+    "status": "linked",
+    "linkedConcepts": 3,
+    "linkedConceptIds": [
+      "anticipacion",
+      "bajoelectrico",
+      "genealogia"
+    ]
+  },
+  {
+    "sourceId": "e-herrera-teoria-musical-y-armonia-moderna-vol-ii",
+    "title": "Teoría Musical y Armonía Moderna, Vol. II",
+    "author": "E. Herrera",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "pentatonica"
+    ]
+  },
+  {
+    "sourceId": "e-von-dohnanyi-essential-finger-exercises",
+    "title": "Essential Finger Exercises",
+    "author": "E. von Dohnányi",
+    "status": "linked",
+    "linkedConcepts": 4,
+    "linkedConceptIds": [
+      "manouche",
+      "notaevitada",
+      "sweep",
+      "tecnicapiano"
+    ]
+  },
+  {
+    "sourceId": "el-pianista-virtuoso",
+    "title": "El pianista virtuoso",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 4,
+    "linkedConceptIds": [
+      "manouche",
+      "notaevitada",
+      "sweep",
+      "tecnicapiano"
+    ]
+  },
+  {
+    "sourceId": "el-piano-en-el-tango-marcato",
+    "title": "El piano en el tango",
+    "author": "H. Salgán / Tradición Tango",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "armoniatango"
+    ]
+  },
+  {
+    "sourceId": "el-piano-en-el-tango-acompanamiento",
+    "title": "El piano en el Tango",
+    "author": "N. Marconi / Tradición Tango",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "armoniatango"
+    ]
+  },
+  {
+    "sourceId": "el-violin-en-el-tango",
+    "title": "El violín en el tango",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "efectospercusionviolin"
+    ]
+  },
+  {
+    "sourceId": "escuela-de-musica-popular-de-avellaneda-empa-bajo-electrico-form",
+    "title": "Bajo Eléctrico, Formación Básica III",
+    "author": "Escuela de Música Popular de Avellaneda (EMPA)",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "tappingbajo"
+    ]
+  },
+  {
+    "sourceId": "essential-finger-exercises",
+    "title": "Essential Finger Exercises",
+    "author": "E. Dohnányi",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "bajoelectrico"
+    ]
+  },
+  {
+    "sourceId": "estudios-tecnicos",
+    "title": "Estudios técnicos",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 4,
+    "linkedConceptIds": [
+      "manouche",
+      "notaevitada",
+      "sweep",
+      "tecnicapiano"
+    ]
+  },
+  {
+    "sourceId": "exercises-in-elementary-counterpoint",
+    "title": "Exercises in Elementary Counterpoint",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "contrapunto"
+    ]
+  },
+  {
+    "sourceId": "expansive-pentatonic",
+    "title": "Expansive Pentatonic",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "pentatonica"
+    ]
+  },
+  {
+    "sourceId": "f-arreseygor-v-wagner-k-alvarez-r-palma-y-n-ciocchini-la-textura",
+    "title": "La textura en la cancion popular latinoamericana (libro de catedra, UNLP, 2024)",
+    "author": "F. Arreseygor, V. Wagner, K. Alvarez, R. Palma y N. Ciocchini",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "textura"
+    ]
+  },
+  {
+    "sourceId": "f-galliano-notes-on-the-method-of-barry-harris-articulo-online-h",
+    "title": "«Notes on the method of Barry Harris» (articulo online + hilo de jazzguitar.be)",
+    "author": "F. Galliano",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "barryharris"
+    ]
+  },
+  {
+    "sourceId": "f-gambale-chopbuilder-the-ultimate-guitar-workout",
+    "title": "Chopbuilder: The Ultimate Guitar Workout",
+    "author": "F. Gambale",
+    "status": "linked",
+    "linkedConcepts": 4,
+    "linkedConceptIds": [
+      "manouche",
+      "notaevitada",
+      "sweep",
+      "tecnicapiano"
+    ]
+  },
+  {
+    "sourceId": "f-sor-d-aguado-a-segovia-f-tarrega-a-carlevaro-f-gambale-s-antik",
+    "title": "recogidos en J.J. Bustos / Chopbuilder: The Ultimate Guitar Workout / Clinica de Jazz Manouche",
+    "author": "F. Sor / D. Aguado / A. Segovia / F. Tárrega / A. Carlevaro / F. Gambale / S. Antik y D. Marchesin",
+    "status": "linked",
+    "linkedConcepts": 4,
+    "linkedConceptIds": [
+      "manouche",
+      "notaevitada",
+      "sweep",
+      "tecnicapiano"
+    ]
+  },
+  {
+    "sourceId": "flamenco-al-piano-1-solea",
+    "title": "Flamenco al Piano 1: Soleá",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "flamenco"
+    ]
+  },
+  {
+    "sourceId": "flamenco-al-piano-2-tangos",
+    "title": "Flamenco al Piano 2: Tangos",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "flamenco"
+    ]
+  },
+  {
+    "sourceId": "flamenco-al-piano-5-seguiriya",
+    "title": "Flamenco al Piano 5: Seguiriya",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "flamenco"
+    ]
+  },
+  {
+    "sourceId": "g-assis-brasil-the-guitarist-s-guide-to-counterpoint",
+    "title": "The Guitarist's Guide to Counterpoint",
+    "author": "G. Assis-Brasil",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "contrapunto",
+      "cpguit"
+    ]
+  },
+  {
+    "sourceId": "g-c-krick-sobre-m-carcassi-the-carcassi-guitar-method-the-etude-",
+    "title": "«The Carcassi Guitar Method», The Etude, vol. LIX n.º 9 (1941)",
+    "author": "G. C. Krick (sobre M. Carcassi)",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "tecbasica"
+    ]
+  },
+  {
+    "sourceId": "g-campbell-connecting-jazz-theory",
+    "title": "Connecting Jazz Theory",
+    "author": "G. Campbell",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "pentatonica"
+    ]
+  },
+  {
+    "sourceId": "g-campbell-expansions",
+    "title": "Expansions",
+    "author": "G. Campbell",
+    "status": "linked",
+    "linkedConcepts": 4,
+    "linkedConceptIds": [
+      "barryharris",
+      "hexatonica",
+      "pardostriadas",
+      "pentatonica"
+    ]
+  },
+  {
+    "sourceId": "g-campbell-triad-pairs-for-jazz",
+    "title": "Triad Pairs for Jazz",
+    "author": "G. Campbell",
+    "status": "linked",
+    "linkedConcepts": 8,
+    "linkedConceptIds": [
+      "agrupairreg",
+      "dominantescontiguos",
+      "domsecundario",
+      "pardostriadas",
+      "rutinapractica",
+      "spreadvientos",
+      "sustitucion",
+      "triadasbajo"
+    ]
+  },
+  {
+    "sourceId": "g-campbell-triad-pairs-for-jazz-alfred-2001",
+    "title": "Triad Pairs for Jazz (Alfred, 2001)",
+    "author": "G. Campbell",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "pardostriadas",
+      "sustitucion"
+    ]
+  },
+  {
+    "sourceId": "g-chaffee-linear-time-playing",
+    "title": "Linear Time Playing",
+    "author": "G. Chaffee",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "patronesbateria"
+    ]
+  },
+  {
+    "sourceId": "g-chaffee-rhythm-meter-patterns",
+    "title": "Rhythm & Meter Patterns",
+    "author": "G. Chaffee",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "acordepivote"
+    ]
+  },
+  {
+    "sourceId": "g-chaffee-sticking-patterns",
+    "title": "Sticking Patterns",
+    "author": "G. Chaffee",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "agrupairreg"
+    ]
+  },
+  {
+    "sourceId": "g-chaffee-technique-patterns",
+    "title": "Technique Patterns",
+    "author": "G. Chaffee",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "bajoelectrico"
+    ]
+  },
+  {
+    "sourceId": "g-chaffee-time-functioning-patterns",
+    "title": "Time Functioning Patterns",
+    "author": "G. Chaffee",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "patronesbateria"
+    ]
+  },
+  {
+    "sourceId": "g-chester-the-new-breed",
+    "title": "The New Breed",
+    "author": "G. Chester",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "patronesbateria"
+    ]
+  },
+  {
+    "sourceId": "g-cooper-y-l-b-meyer-the-rhythmic-structure-of-music",
+    "title": "The Rhythmic Structure of Music",
+    "author": "G. Cooper y L. B. Meyer",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "motivo"
+    ]
+  },
+  {
+    "sourceId": "g-harrison-rhythmic-illusions",
+    "title": "Rhythmic Illusions",
+    "author": "G. Harrison",
+    "status": "linked",
+    "linkedConcepts": 3,
+    "linkedConceptIds": [
+      "desplazamiento",
+      "outlinemelodico",
+      "patronesbateria"
+    ]
+  },
+  {
+    "sourceId": "g-l-stone-stick-control-for-the-snare-drummer-1935",
+    "title": "Stick Control for the Snare Drummer (1935)",
+    "author": "G. L. Stone",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "patronesbateria"
+    ]
+  },
+  {
+    "sourceId": "g-lindsay-jazz-arranging-techniques-from-quartet-to-big-band",
+    "title": "Jazz Arranging Techniques: From Quartet to Big Band",
+    "author": "G. Lindsay",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "bigband",
+      "drop2"
+    ]
+  },
+  {
+    "sourceId": "g-moody-handbook-of-harmony-substitutions-and-passing-chords",
+    "title": "Handbook of Harmony Substitutions and Passing Chords",
+    "author": "G. Moody",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "armonizarbajo"
+    ]
+  },
+  {
+    "sourceId": "g-paulucci-el-piano-en-la-musica-argentina-zamba-el-cirko-2021",
+    "title": "El piano en la musica argentina: Zamba (El Cirko, 2021)",
+    "author": "G. Paulucci",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "folkloreargentino"
+    ]
+  },
+  {
+    "sourceId": "g-russell-the-lydian-chromatic-concept-of-tonal-organization-vol",
+    "title": "The Lydian Chromatic Concept of Tonal Organization, Vol. 1",
+    "author": "G. Russell",
+    "status": "linked",
+    "linkedConcepts": 3,
+    "linkedConceptIds": [
+      "analisisfuncional",
+      "armarprogresion",
+      "lidiocromatico"
+    ]
+  },
+  {
+    "sourceId": "g-soria-acompanamientos-para-piano-en-la-musica-popular-parte-ii",
+    "title": "Acompanamientos para piano en la musica popular, parte II",
+    "author": "G. Soria",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "bajoacerc",
+      "comping"
+    ]
+  },
+  {
+    "sourceId": "g-soria-acompanamientos-parte-iv-piano-armonico-ii",
+    "title": "Acompanamientos parte IV / Piano Armonico II",
+    "author": "G. Soria",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "comping"
+    ]
+  },
+  {
+    "sourceId": "g-soria-armonia-ii-clase-7-piano-armonico-ii-clases-5-y-6",
+    "title": "Armonia II (clase 7) / Piano Armonico II (clases 5 y 6)",
+    "author": "G. Soria",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "blockchord"
+    ]
+  },
+  {
+    "sourceId": "g-soria-piano-armonico-ii",
+    "title": "Piano Armonico II",
+    "author": "G. Soria",
+    "status": "linked",
+    "linkedConcepts": 5,
+    "linkedConceptIds": [
+      "blockchord",
+      "comping",
+      "cuartal",
+      "enlaceacordes",
+      "tensiones"
+    ]
+  },
+  {
+    "sourceId": "g-t-toussaint-the-geometry-of-musical-rhythm",
+    "title": "The Geometry of Musical Rhythm",
+    "author": "G. T. Toussaint",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "clave",
+      "salsapiano"
+    ]
+  },
+  {
+    "sourceId": "g-willis-101-bass-tips",
+    "title": "101 Bass Tips",
+    "author": "G. Willis",
+    "status": "linked",
+    "linkedConcepts": 4,
+    "linkedConceptIds": [
+      "anticipacion",
+      "bajoelectrico",
+      "diapasoninteractivo",
+      "genealogia"
+    ]
+  },
+  {
+    "sourceId": "guitar-etudes",
+    "title": "Guitar Etudes",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 4,
+    "linkedConceptIds": [
+      "manouche",
+      "notaevitada",
+      "sweep",
+      "tecnicapiano"
+    ]
+  },
+  {
+    "sourceId": "guitar9-com-diatonic-harmony-part-2-articulo-web",
+    "title": "«Diatonic Harmony, part 2» (articulo web)",
+    "author": "guitar9.com",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "barryharris"
+    ]
+  },
+  {
+    "sourceId": "h-berlioz-y-r-strauss-treatise-on-instrumentation",
+    "title": "Treatise on Instrumentation",
+    "author": "H. Berlioz y R. Strauss",
+    "status": "linked",
+    "linkedConcepts": 8,
+    "linkedConceptIds": [
+      "balanceorquestal",
+      "direccion",
+      "espejopartitura",
+      "grupoarmonico",
+      "lenguetadoble",
+      "metalesorq",
+      "orquestacion",
+      "percusionorq"
+    ]
+  },
+  {
+    "sourceId": "h-eisenmann-y-t-lienhard-negative-rhythms",
+    "title": "Negative Rhythms",
+    "author": "H. Eisenmann y T. Lienhard",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "motivo"
+    ]
+  },
+  {
+    "sourceId": "h-galper-forward-motion",
+    "title": "Forward Motion",
+    "author": "H. Galper",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "notameta",
+      "patronesbateria"
+    ]
+  },
+  {
+    "sourceId": "h-hernandez-conversations-in-clave",
+    "title": "Conversations in Clave",
+    "author": "H. Hernández",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "clave",
+      "salsapiano"
+    ]
+  },
+  {
+    "sourceId": "h-hill-251-drill-with-inner-voice-movement-pianogroove-com",
+    "title": "«251 Drill with Inner Voice Movement» (pianogroove.com)",
+    "author": "H. Hill",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "vocesinternas"
+    ]
+  },
+  {
+    "sourceId": "h-hill-add-inner-voices-to-your-voicings-pianogroove-com",
+    "title": "«Add Inner Voices To Your Voicings» (pianogroove.com)",
+    "author": "H. Hill",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "vocesinternas"
+    ]
+  },
+  {
+    "sourceId": "h-hill-what-is-inner-voice-movement-pianogroove-com-seminario",
+    "title": "«What is Inner Voice Movement?» (pianogroove.com, seminario)",
+    "author": "H. Hill",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "vocesinternas"
+    ]
+  },
+  {
+    "sourceId": "h-hill-pianogroove-com-seccion-de-piano-gospel",
+    "title": "pianogroove.com (seccion de piano gospel)",
+    "author": "H. Hill",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "vocesinternas"
+    ]
+  },
+  {
+    "sourceId": "h-l-clarke-technical-studies-for-the-cornet-1912",
+    "title": "Technical Studies for the Cornet (1912)",
+    "author": "H. L. Clarke",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "tecbasica"
+    ]
+  },
+  {
+    "sourceId": "h-lopez-el-contrapulso",
+    "title": "El contrapulso",
+    "author": "H. López",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "anticipacion"
+    ]
+  },
+  {
+    "sourceId": "h-lopez-los-tres-golpes",
+    "title": "Los Tres Golpes",
+    "author": "H. López",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "anticipacion"
+    ]
+  },
+  {
+    "sourceId": "h-lopez-metodo-de-disociacion-ritmica-corporal",
+    "title": "Método de disociación rítmica corporal",
+    "author": "H. López",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "percusionorq"
+    ]
+  },
+  {
+    "sourceId": "h-martin-the-evolution-of-improvisation-in-early-jazz-piano-peda",
+    "title": "«The Evolution of Improvisation in Early Jazz Piano Pedagogy», Music Theory Online 31.3 (2025)",
+    "author": "H. Martin",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "contrapunto"
+    ]
+  },
+  {
+    "sourceId": "h-rees-f-galliano-chris-parks-m-tovar-m-davalos-el-metodo-del-se",
+    "title": "El metodo del semitono de Barry Harris (varios articulos y apuntes web: «Barry Harris Workshop Video», «Notes on the method of Barry Harris», «Half-Step Rules», «Lineas basado en la metodologia de Barry Harris», «Genesis musical de Barry Harris»)",
+    "author": "H. Rees / F. Galliano / Chris Parks / M. Tovar / M. Davalos",
+    "status": "linked",
+    "linkedConcepts": 5,
+    "linkedConceptIds": [
+      "barryharris",
+      "matrixkey",
+      "notapivote",
+      "ritmobebop",
+      "texturafuncional"
+    ]
+  },
+  {
+    "sourceId": "harmonia-e-arranjo",
+    "title": "Harmonia e Arranjo",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "bigband",
+      "drop2"
+    ]
+  },
+  {
+    "sourceId": "harmonia-metodo-pratico",
+    "title": "Harmonia, método prático",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 7,
+    "linkedConceptIds": [
+      "analisisfuncional",
+      "disminuidopreparacion",
+      "escaladisminuta",
+      "modosfolkloricos",
+      "resoluciondecept",
+      "sustitucion",
+      "tonomenor"
+    ]
+  },
+  {
+    "sourceId": "herramientas-fundamentales-del-tango",
+    "title": "Herramientas fundamentales del tango",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 7,
+    "linkedConceptIds": [
+      "anticipacion",
+      "binternario",
+      "clave",
+      "desplazamiento",
+      "genealogia",
+      "guitarratango",
+      "ritmotango"
+    ]
+  },
+  {
+    "sourceId": "hnos-abalos-1er-album-para-piano",
+    "title": "1er Álbum para piano",
+    "author": "Hnos. Ábalos",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "folkloreargentino"
+    ]
+  },
+  {
+    "sourceId": "holberg-suite",
+    "title": "Holberg Suite",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 4,
+    "linkedConceptIds": [
+      "direccion",
+      "disenointervalico",
+      "figuracionpianistica",
+      "volintens"
+    ]
+  },
+  {
+    "sourceId": "how-to-play-bebop",
+    "title": "How to Play Bebop",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "bebop",
+      "patronesjazz"
+    ]
+  },
+  {
+    "sourceId": "i-guest-arranjo-metodo-pratico-vol-1",
+    "title": "Arranjo, método prático Vol. 1",
+    "author": "I. Guest",
+    "status": "linked",
+    "linkedConcepts": 8,
+    "linkedConceptIds": [
+      "analisismel",
+      "anticipacion",
+      "bajoelectrico",
+      "base-arreglo",
+      "formaarreglo",
+      "funcionmelodica",
+      "genealogia",
+      "orquestacion"
+    ]
+  },
+  {
+    "sourceId": "i-guest-arranjo-metodo-pratico-vol-1-y-2",
+    "title": "Arranjo, metodo pratico Vol. 1 y 2",
+    "author": "I. Guest",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "contracanto",
+      "contrapunto"
+    ]
+  },
+  {
+    "sourceId": "i-guest-arranjo-metodo-pratico-vol-2",
+    "title": "Arranjo, método prático Vol. 2",
+    "author": "I. Guest",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "aproximaciones"
+    ]
+  },
+  {
+    "sourceId": "i-guest-arranjo-metodo-pratico-vol-3",
+    "title": "Arranjo, método prático Vol. 3",
+    "author": "I. Guest",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "estructurasuperior",
+      "rearmonizacionmodal"
+    ]
+  },
+  {
+    "sourceId": "i-guest-harmonia-metodo-pratico-vol-1",
+    "title": "Harmonia, método prático Vol. 1",
+    "author": "I. Guest",
+    "status": "linked",
+    "linkedConcepts": 3,
+    "linkedConceptIds": [
+      "disminuidopreparacion",
+      "sustitucion",
+      "tonomenor"
+    ]
+  },
+  {
+    "sourceId": "i-guest-harmonia-metodo-pratico-vol-2",
+    "title": "Harmonia, metodo pratico Vol. 2",
+    "author": "I. Guest",
+    "status": "linked",
+    "linkedConcepts": 3,
+    "linkedConceptIds": [
+      "analisisfuncional",
+      "escaladisminuta",
+      "resoluciondecept"
+    ]
+  },
+  {
+    "sourceId": "i-guest-harmonia-metodo-pratico-vol-2",
+    "title": "Harmonia, método prático Vol. 2",
+    "author": "I. Guest",
+    "status": "linked",
+    "linkedConcepts": 3,
+    "linkedConceptIds": [
+      "analisisfuncional",
+      "escaladisminuta",
+      "resoluciondecept"
+    ]
+  },
+  {
+    "sourceId": "i-guest-harmonia-metodo-pratico-vol-3",
+    "title": "Harmonia, método prático Vol. 3",
+    "author": "I. Guest",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "modosfolkloricos"
+    ]
+  },
+  {
+    "sourceId": "ilmt-apunte-teorico-2024-introduccion-al-lenguaje-musical-tonal",
+    "title": "Introduccion al Lenguaje Musical Tonal",
+    "author": "ILMT (apunte teorico 2024)",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "notasajenas"
+    ]
+  },
+  {
+    "sourceId": "ilmt-catedra-castro-pissinis-stoppani-y-mesa-introduccion-al-len",
+    "title": "Introduccion al Lenguaje Musical Tonal (apunte, 2024)",
+    "author": "ILMT (catedra, Castro, Pissinis, Stoppani y Mesa)",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "notasajenas"
+    ]
+  },
+  {
+    "sourceId": "ilmt-catedra-j-bergonzi-introduccion-al-lenguaje-musical-tonal-a",
+    "title": "Introduccion al Lenguaje Musical Tonal (apunte 2024) / Inside Improvisation vol. 2",
+    "author": "ILMT (catedra) / J. Bergonzi",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "notasajenas"
+    ]
+  },
+  {
+    "sourceId": "improvisacion-en-3-pasos",
+    "title": "Improvisación en 3 pasos",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "ornamentacion"
+    ]
+  },
+  {
+    "sourceId": "improvisacion-en-saxo",
+    "title": "Improvisación en Saxo",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "inflexionsax"
+    ]
+  },
+  {
+    "sourceId": "improvisational-patterns-the-bebop-era",
+    "title": "Improvisational Patterns: The Bebop Era",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "bebop",
+      "patronesjazz"
+    ]
+  },
+  {
+    "sourceId": "improvising-with-the-diminished-scale",
+    "title": "Improvising with the Diminished Scale",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "patronesjazz"
+    ]
+  },
+  {
+    "sourceId": "inside-improvisation",
+    "title": "Inside Improvisation",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 11,
+    "linkedConceptIds": [
+      "analisisfuncional",
+      "aproximaciones",
+      "contrapuntoinvertible",
+      "escalaporacorde",
+      "guidetone",
+      "hexatonica",
+      "outlinemelodico",
+      "patronesjazz",
+      "pentatonica",
+      "pentgen",
+      "ritmomelodico"
+    ]
+  },
+  {
+    "sourceId": "inside-improvisation-7-hexatonics",
+    "title": "Inside Improvisation 7: Hexatonics",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "pardostriadas",
+      "sustitucion"
+    ]
+  },
+  {
+    "sourceId": "inside-improvisation-series-vol-7-hexatonics",
+    "title": "Inside Improvisation Series, Vol. 7: Hexatonics",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "hexatonica",
+      "pardostriadas"
+    ]
+  },
+  {
+    "sourceId": "intervallic-improvisation",
+    "title": "Intervallic Improvisation",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 21,
+    "linkedConceptIds": [
+      "agrupairreg",
+      "aproximaciones",
+      "armarprogresion",
+      "bajoacerc",
+      "enlaceacordes",
+      "formaarreglo",
+      "formasolo",
+      "funcionmelodica",
+      "goalnote",
+      "gtstriada",
+      "guidetone",
+      "hexatonica",
+      "inversionacordes",
+      "notaevitada",
+      "outlinemelodico",
+      "pardostriadas",
+      "ritmomelodico",
+      "sesentaacordes",
+      "sustitucion",
+      "tonomenor",
+      "triadasbajo"
+    ]
+  },
+  {
+    "sourceId": "j-b-arban-complete-conservatory-method-for-trumpet",
+    "title": "Complete Conservatory Method for Trumpet",
+    "author": "J. B. Arban",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "tecbasica"
+    ]
+  },
+  {
+    "sourceId": "j-bergonzi-inside-improvisation-series-vol-7-hexatonics",
+    "title": "Inside Improvisation Series, Vol. 7: Hexatonics",
+    "author": "J. Bergonzi",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "hexatonica",
+      "pardostriadas"
+    ]
+  },
+  {
+    "sourceId": "j-bergonzi-inspiracion-no-transcripcion-inside-improvisation-ser",
+    "title": "Inside Improvisation Series, Vol. 3: Jazz Line",
+    "author": "J. Bergonzi (inspiración, no transcripción)",
+    "status": "linked",
+    "linkedConcepts": 7,
+    "linkedConceptIds": [
+      "aproximaciones",
+      "bebop",
+      "disenointervalico",
+      "motivo",
+      "ritmomelodico",
+      "secuenciamodal",
+      "sustitucion"
+    ]
+  },
+  {
+    "sourceId": "j-bergonzi-inspiracion-no-transcripcion-inside-improvisation-ser",
+    "title": "Inside Improvisation Series, Vol. 4: Ritmos Melódicos",
+    "author": "J. Bergonzi (inspiración, no transcripción)",
+    "status": "linked",
+    "linkedConcepts": 7,
+    "linkedConceptIds": [
+      "aproximaciones",
+      "bebop",
+      "disenointervalico",
+      "motivo",
+      "ritmomelodico",
+      "secuenciamodal",
+      "sustitucion"
+    ]
+  },
+  {
+    "sourceId": "j-bergonzi-inspiracion-no-transcripcion-inside-improvisation-ser",
+    "title": "Inside Improvisation Series, Vol. 5: Thesaurus of Intervallic Melodies",
+    "author": "J. Bergonzi (inspiración, no transcripción)",
+    "status": "linked",
+    "linkedConcepts": 7,
+    "linkedConceptIds": [
+      "aproximaciones",
+      "bebop",
+      "disenointervalico",
+      "motivo",
+      "ritmomelodico",
+      "secuenciamodal",
+      "sustitucion"
+    ]
+  },
+  {
+    "sourceId": "j-bergonzi-inspiracion-no-transcripcion-inside-improvisation-ser",
+    "title": "Inside Improvisation Series, Vol. 6: Desarrollo del Lenguaje del Jazz",
+    "author": "J. Bergonzi (inspiración, no transcripción)",
+    "status": "linked",
+    "linkedConcepts": 7,
+    "linkedConceptIds": [
+      "aproximaciones",
+      "bebop",
+      "disenointervalico",
+      "motivo",
+      "ritmomelodico",
+      "secuenciamodal",
+      "sustitucion"
+    ]
+  },
+  {
+    "sourceId": "j-bergonzi-parafrasis-no-transcripcion-inside-improvisation-seri",
+    "title": "Inside Improvisation Series, Vol. 6: Desarrollo del Lenguaje del Jazz",
+    "author": "J. Bergonzi (paráfrasis, no transcripción)",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "matizsonoro"
+    ]
+  },
+  {
+    "sourceId": "j-brent-modalogy",
+    "title": "Modalogy",
+    "author": "J. Brent",
+    "status": "linked",
+    "linkedConcepts": 14,
+    "linkedConceptIds": [
+      "acusticaviento",
+      "clarinete",
+      "cuartal",
+      "cuerdasarco",
+      "formasolo",
+      "hexatonica",
+      "intercambiomodal",
+      "metales",
+      "metalesorq",
+      "modalogyglosario",
+      "modoscromaticos",
+      "seriearmonica",
+      "tetracordios",
+      "volintens"
+    ]
+  },
+  {
+    "sourceId": "j-brent-prol-r-rawlins-modalogy-scales-modes-chords",
+    "title": "Modalogy: Scales, Modes & Chords",
+    "author": "J. Brent (pról. R. Rawlins)",
+    "status": "linked",
+    "linkedConcepts": 9,
+    "linkedConceptIds": [
+      "cadenciamodal",
+      "cuartal",
+      "escalasmenores",
+      "hexatonica",
+      "pentatonica",
+      "realirreal",
+      "simetriaradial",
+      "sustitucion",
+      "tetracordios"
+    ]
+  },
+  {
+    "sourceId": "j-brent-y-a-barkley-modalogy",
+    "title": "Modalogy",
+    "author": "J. Brent y A. Barkley",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "hexatonica",
+      "tetracordios"
+    ]
+  },
+  {
+    "sourceId": "j-brent-y-a-barkley-modalogy-scales-modes-chords",
+    "title": "Modalogy: Scales, Modes & Chords",
+    "author": "J. Brent y A. Barkley",
+    "status": "linked",
+    "linkedConcepts": 5,
+    "linkedConceptIds": [
+      "doriocentrico",
+      "escalasmenores",
+      "modalogyglosario",
+      "modoscromaticos",
+      "seriearmonica"
+    ]
+  },
+  {
+    "sourceId": "j-c-rojas-timbal-y-drums-cubano",
+    "title": "Timbal y Drums Cubano",
+    "author": "J. C. Rojas",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "percusionorq"
+    ]
+  },
+  {
+    "sourceId": "j-chapin-advanced-techniques-for-the-modern-drummer",
+    "title": "Advanced Techniques for the Modern Drummer",
+    "author": "J. Chapin",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "patronesbateria"
+    ]
+  },
+  {
+    "sourceId": "j-coker-elements-of-the-jazz-language-for-the-developing-improvi",
+    "title": "Elements of the Jazz Language for the Developing Improvisor",
+    "author": "J. Coker",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "bebop",
+      "patronesjazz"
+    ]
+  },
+  {
+    "sourceId": "j-coker-how-to-practice-jazz",
+    "title": "How To Practice Jazz",
+    "author": "J. Coker",
+    "status": "linked",
+    "linkedConcepts": 5,
+    "linkedConceptIds": [
+      "analisisfuncional",
+      "armarprogresion",
+      "modalogyglosario",
+      "patronesjazz",
+      "rutinapractica"
+    ]
+  },
+  {
+    "sourceId": "j-coker-j-casale-g-campbell-y-j-greene-patterns-for-jazz-studio-",
+    "title": "Patterns for Jazz (Studio P/R, 1970)",
+    "author": "J. Coker, J. Casale, G. Campbell y J. Greene",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "patronesjazz"
+    ]
+  },
+  {
+    "sourceId": "j-des-pres-classic-funk-and-r-b-grooves-for-bass",
+    "title": "Classic Funk and R&B Grooves for Bass",
+    "author": "J. des Prés",
+    "status": "linked",
+    "linkedConcepts": 3,
+    "linkedConceptIds": [
+      "anticipacion",
+      "bajoelectrico",
+      "genealogia"
+    ]
+  },
+  {
+    "sourceId": "j-diorio-inspiracion-no-transcripcion-21st-century-intervallic-d",
+    "title": "21st Century Intervallic Designs",
+    "author": "J. Diorio (inspiración, no transcripción)",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "disenointervalico"
+    ]
+  },
+  {
+    "sourceId": "j-dorsey-metodo-para-saxofon-una-escuela-de-ejecucion-ritmica-mo",
+    "title": "Método para saxofón: una escuela de ejecución rítmica moderna",
+    "author": "J. Dorsey",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "tecnicaviento"
+    ]
+  },
+  {
+    "sourceId": "j-e-gramani-ritmica",
+    "title": "Rítmica",
+    "author": "J. E. Gramani",
+    "status": "linked",
+    "linkedConcepts": 4,
+    "linkedConceptIds": [
+      "arrflex",
+      "base-arreglo",
+      "flamenco",
+      "generosiiv"
+    ]
+  },
+  {
+    "sourceId": "j-graciano-metodo-de-guitarra-tango",
+    "title": "Método de guitarra tango",
+    "author": "J. Graciano",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "guitarratango",
+      "sustitucion"
+    ]
+  },
+  {
+    "sourceId": "j-graciano-m-botto-metodo-de-guitarra-tango-como-tocar-tango-en-",
+    "title": "Metodo de guitarra tango / Como tocar tango en guitarra",
+    "author": "J. Graciano / M. Botto",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "tangoinstrumentos"
+    ]
+  },
+  {
+    "sourceId": "j-mehegan-inspiracion-no-transcripcion-jazz-improvisation-1-tona",
+    "title": "Jazz Improvisation 1: Tonal and Rhythmic Principles",
+    "author": "J. Mehegan (inspiración, no transcripción)",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "centrotonal",
+      "sesentaacordes"
+    ]
+  },
+  {
+    "sourceId": "j-mehegan-inspiracion-no-transcripcion-jazz-improvisation-2-jazz",
+    "title": "Jazz Improvisation 2: Jazz Rhythm and the Improvised Line",
+    "author": "J. Mehegan (inspiración, no transcripción)",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "nivelestiempo",
+      "sincopajazz"
+    ]
+  },
+  {
+    "sourceId": "j-mehegan-inspiracion-no-transcripcion-jazz-improvisation-3-swin",
+    "title": "Jazz Improvisation 3: Swing and Early Progressive Piano Style",
+    "author": "J. Mehegan (inspiración, no transcripción)",
+    "status": "linked",
+    "linkedConcepts": 4,
+    "linkedConceptIds": [
+      "acordepivote",
+      "agrupairreg",
+      "bloqueshearing",
+      "decimasswing"
+    ]
+  },
+  {
+    "sourceId": "j-migues-los-ritmos-del-flamenco-ebook-i",
+    "title": "Los Ritmos del Flamenco, eBook I",
+    "author": "J. Migues",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "flamenco",
+      "generosiiv"
+    ]
+  },
+  {
+    "sourceId": "j-pischna-f-liszt-c-l-hanon-j-brahms-c-czerny-r-joseffy-m-moszko",
+    "title": "Technical Studies / Estudios tecnicos / El pianista virtuoso / 51 Exercises / Op. 599-636-299-740 / School of Advanced Piano Playing / School of Double Notes / School of Octave-Playing",
+    "author": "J. Pischna / F. Liszt / C.L. Hanon / J. Brahms / C. Czerny / R. Joseffy / M. Moszkowski / T. Kullak",
+    "status": "linked",
+    "linkedConcepts": 4,
+    "linkedConceptIds": [
+      "manouche",
+      "notaevitada",
+      "sweep",
+      "tecnicapiano"
+    ]
+  },
+  {
+    "sourceId": "j-polanuer-improvisacion-en-saxo",
+    "title": "Improvisación en Saxo",
+    "author": "J. Polanuer",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "inflexionsax"
+    ]
+  },
+  {
+    "sourceId": "j-reilly-the-harmony-of-bill-evans",
+    "title": "The Harmony of Bill Evans",
+    "author": "J. Reilly",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "analisisarmonico"
+    ]
+  },
+  {
+    "sourceId": "j-santos-neto-brazilian-piano-styles",
+    "title": "Brazilian Piano Styles",
+    "author": "J. Santos Neto",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "pianobrasileno"
+    ]
+  },
+  {
+    "sourceId": "jaco-pastorius-j-jemmott-modern-electric-bass",
+    "title": "Modern Electric Bass",
+    "author": "Jaco Pastorius / J. Jemmott",
+    "status": "linked",
+    "linkedConcepts": 3,
+    "linkedConceptIds": [
+      "anticipacion",
+      "bajoelectrico",
+      "genealogia"
+    ]
+  },
+  {
+    "sourceId": "jazz-arranging-and-composing-a-linear-approach",
+    "title": "Jazz Arranging and Composing: A Linear Approach",
+    "author": "B. Dobbins",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "arrflex"
+    ]
+  },
+  {
+    "sourceId": "jazz-composition-theory-and-practice",
+    "title": "Jazz Composition: Theory and Practice",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "cuartalinv"
+    ]
+  },
+  {
+    "sourceId": "jazz-exercises-minuets-etudes-and-pieces-for-the-young-pianist",
+    "title": "Jazz Exercises, Minuets, Etudes and Pieces for the Young Pianist",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "pianojazzjoven"
+    ]
+  },
+  {
+    "sourceId": "jazz-improvisation-2-bebop",
+    "title": "Jazz Improvisation 2: Bebop",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "bebop",
+      "patronesjazz"
+    ]
+  },
+  {
+    "sourceId": "jazz-improvisation-using-simple-melodic-embellishment",
+    "title": "Jazz Improvisation Using Simple Melodic Embellishment",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "aproximaciones"
+    ]
+  },
+  {
+    "sourceId": "jazz-improvisation-a-comprehensive-method-for-all-musicians",
+    "title": "Jazz Improvisation: A Comprehensive Method for All Musicians",
+    "author": "J. Coker / Varios",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "bebop"
+    ]
+  },
+  {
+    "sourceId": "jazz-improvisation-the-goal-note-method",
+    "title": "Jazz Improvisation: The Goal-Note Method",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "goalnote"
+    ]
+  },
+  {
+    "sourceId": "jazz-theory",
+    "title": "Jazz Theory",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 5,
+    "linkedConceptIds": [
+      "contracanto",
+      "contrapunto",
+      "cuartal",
+      "cuartalinv",
+      "vocesinternas"
+    ]
+  },
+  {
+    "sourceId": "jazz-theory-resources",
+    "title": "Jazz Theory Resources",
+    "author": "Varios / Tradición",
+    "status": "theoretical-only",
+    "linkedConcepts": 0,
+    "pendingReason": "Obra teórica, histórica, de repertorio o referencia sin ejercicios discretos"
+  },
+  {
+    "sourceId": "k-guin-bass-tips-triads-open-strings-and-melodic-bass-playing",
+    "title": "Bass Tips: Triads, Open Strings, and Melodic Bass Playing",
+    "author": "K. Guin",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "triadasbajo"
+    ]
+  },
+  {
+    "sourceId": "k-kennan-counterpoint-4-ed",
+    "title": "Counterpoint (4ª ed.)",
+    "author": "K. Kennan",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "contrapuntoinvertible"
+    ]
+  },
+  {
+    "sourceId": "k-pullig-y-d-lowell-via-c-chaves-hernandez-arranging-for-large-j",
+    "title": "Arranging for Large Jazz Ensemble, Berklee Press 2001",
+    "author": "K. Pullig y D. Lowell (vía C. Chaves Hernández)",
+    "status": "linked",
+    "linkedConcepts": 3,
+    "linkedConceptIds": [
+      "enlaceacordes",
+      "escrituravoces",
+      "spreadvientos"
+    ]
+  },
+  {
+    "sourceId": "k-wyatt-musicians-institute-harmony-and-theory",
+    "title": "Musicians Institute: Harmony and Theory",
+    "author": "K. Wyatt",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "escaladisminuta"
+    ]
+  },
+  {
+    "sourceId": "kingmetronome-laboratorio-ritmico-modulos-interactivos",
+    "title": "Laboratorio Rítmico (Módulos interactivos)",
+    "author": "KingMetronome",
+    "status": "linked",
+    "linkedConcepts": 3,
+    "linkedConceptIds": [
+      "clave",
+      "patronesbateria",
+      "salsapiano"
+    ]
+  },
+  {
+    "sourceId": "l-bellson-modern-reading-text-in-4-4",
+    "title": "Modern Reading Text in 4/4",
+    "author": "L. Bellson",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "anticipacion"
+    ]
+  },
+  {
+    "sourceId": "l-bustos-mis-apuntes-de-guitarra",
+    "title": "Mis apuntes de guitarra",
+    "author": "L. Bustos",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "rearmonizarfolklore"
+    ]
+  },
+  {
+    "sourceId": "l-dunlap-the-ii-v-i-progression",
+    "title": "The II-V-I Progression",
+    "author": "L. Dunlap",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "bebop",
+      "patronesjazz"
+    ]
+  },
+  {
+    "sourceId": "l-fernandez-marin-flamenco-al-piano-1-solea-oscar-herrero-edicio",
+    "title": "Flamenco al Piano 1: Solea (Oscar Herrero Ediciones, 2015)",
+    "author": "L. Fernandez Marin",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "flamenco"
+    ]
+  },
+  {
+    "sourceId": "l-fernandez-marin-flamenco-al-piano-1-solea-flamenco-al-piano-2-",
+    "title": "Flamenco al Piano 1: Solea / Flamenco al Piano 2: Tangos (Oscar Herrero Ediciones, 2015)",
+    "author": "L. Fernandez Marin",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "flamenco"
+    ]
+  },
+  {
+    "sourceId": "l-young-konnakkol-manual",
+    "title": "Konnakkol Manual",
+    "author": "L. Young",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "motivo"
+    ]
+  },
+  {
+    "sourceId": "la-armonia-en-el-tango-un-estudio-desde-el-analisis-armonico",
+    "title": "La armonía en el tango. Un estudio desde el análisis armónico",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "armoniatango",
+      "intercambiomodal"
+    ]
+  },
+  {
+    "sourceId": "la-bateria-en-el-tango-moderno",
+    "title": "La batería en el tango moderno",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "bateriatango"
+    ]
+  },
+  {
+    "sourceId": "la-textura-en-la-cancion-popular-latinoamericana",
+    "title": "La textura en la canción popular latinoamericana",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "textura"
+    ]
+  },
+  {
+    "sourceId": "learn-boogie-woogie-piano-the-artistry-of-albert-ammons-pete-joh",
+    "title": "Learn Boogie-Woogie Piano: The Artistry of Albert Ammons, Pete Johnson and Meade Lux Lewis",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "boogiewoogie"
+    ]
+  },
+  {
+    "sourceId": "m-arriazu-libro-de-armonia-cap-5",
+    "title": "(libro de armonía, cap. 5)",
+    "author": "M. Arriazu",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "intercambiomodal"
+    ]
+  },
+  {
+    "sourceId": "m-arriazu-curso-de-rearmonizacion",
+    "title": "Curso de Rearmonización",
+    "author": "M. Arriazu",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "dominanteoculto",
+      "sustitucion"
+    ]
+  },
+  {
+    "sourceId": "m-arriazu-libro-de-armonia",
+    "title": "libro de Armonía",
+    "author": "M. Arriazu",
+    "status": "linked",
+    "linkedConcepts": 5,
+    "linkedConceptIds": [
+      "arpegioextendido",
+      "cuartal",
+      "estructurasconstantes",
+      "notapivote",
+      "pardostriadas"
+    ]
+  },
+  {
+    "sourceId": "m-carcassi-methode-complete-pour-la-guitare-op-59",
+    "title": "Méthode complète pour la guitare, Op. 59",
+    "author": "M. Carcassi",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "rasguidos",
+      "tecbasica"
+    ]
+  },
+  {
+    "sourceId": "m-dahlgren-y-e-fine-4-way-coordination",
+    "title": "4-Way Coordination",
+    "author": "M. Dahlgren y E. Fine",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "patronesbateria"
+    ]
+  },
+  {
+    "sourceId": "m-del-c-aguilar-folklore-para-armar-1991",
+    "title": "Folklore para armar (1991)",
+    "author": "M. del C. Aguilar",
+    "status": "linked",
+    "linkedConcepts": 3,
+    "linkedConceptIds": [
+      "flamenco",
+      "folkloreargentino",
+      "generosiiv"
+    ]
+  },
+  {
+    "sourceId": "m-dicciani-intro-to-afro-cuban-mambo-rhythms",
+    "title": "Intro to Afro-Cuban Mambo Rhythms",
+    "author": "M. Dicciani",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "clave",
+      "salsapiano"
+    ]
+  },
+  {
+    "sourceId": "m-goodrick-the-advancing-guitarist",
+    "title": "The Advancing Guitarist",
+    "author": "M. Goodrick",
+    "status": "linked",
+    "linkedConcepts": 46,
+    "linkedConceptIds": [
+      "acordesporgrado",
+      "acusticaviento",
+      "analisisarmonico",
+      "analisisfuncional",
+      "anticipacion",
+      "armonizacionmelodia",
+      "arpegioextendido",
+      "bajoacerc",
+      "bajoelectrico",
+      "barryharris",
+      "bigband",
+      "boogiewoogie",
+      "candombe",
+      "celulamotivica",
+      "comping",
+      "compperc",
+      "contrapuntoinvertible",
+      "cpguit",
+      "cpopia",
+      "cuerdasarco",
+      "diapasoninteractivo",
+      "digitacionbajo",
+      "disenointervalico",
+      "drop2",
+      "efectospercusionviolin",
+      "escalaporacorde",
+      "figuracionpianistica",
+      "formaarreglo",
+      "formasolo",
+      "genealogia",
+      "gtstriada",
+      "guidetone",
+      "menuvoicings",
+      "modelosfrase",
+      "pardostriadas",
+      "pianobrasileno",
+      "pianotango",
+      "pook",
+      "recursosdramaticos",
+      "soli",
+      "sustitucion",
+      "tangoinstrumentos",
+      "tappingbajo",
+      "tecbasica",
+      "tecnicapiano",
+      "triadasbajo"
+    ]
+  },
+  {
+    "sourceId": "m-johnston-linear-drumming",
+    "title": "Linear Drumming",
+    "author": "M. Johnston",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "patronesbateria"
+    ]
+  },
+  {
+    "sourceId": "m-levine-el-libro-del-jazz-piano",
+    "title": "El libro del jazz piano",
+    "author": "M. Levine",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "escalasencadenadas",
+      "estructurasuperior"
+    ]
+  },
+  {
+    "sourceId": "m-levine-how-to-voice-standards-at-the-piano-the-menu",
+    "title": "How To Voice Standards at the Piano – The Menu",
+    "author": "M. Levine",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "menuvoicings"
+    ]
+  },
+  {
+    "sourceId": "m-levine-the-drop-2-book",
+    "title": "The Drop 2 Book",
+    "author": "M. Levine",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "bigband",
+      "drop2"
+    ]
+  },
+  {
+    "sourceId": "m-levine-the-jazz-piano-book",
+    "title": "The Jazz Piano Book",
+    "author": "M. Levine",
+    "status": "linked",
+    "linkedConcepts": 6,
+    "linkedConceptIds": [
+      "bigband",
+      "disposicionacordes",
+      "drop2",
+      "escala4notas",
+      "escalaporacorde",
+      "menuvoicings"
+    ]
+  },
+  {
+    "sourceId": "m-levine-the-jazz-theory-book",
+    "title": "The Jazz Theory Book",
+    "author": "M. Levine",
+    "status": "linked",
+    "linkedConcepts": 9,
+    "linkedConceptIds": [
+      "acordesbarra",
+      "analisisfuncional",
+      "armarprogresion",
+      "guidetone",
+      "lecturacifrado",
+      "modalogyglosario",
+      "pentatonica",
+      "rearmonizarmelodia",
+      "sustitucion"
+    ]
+  },
+  {
+    "sourceId": "m-marshall-bach-to-the-beach",
+    "title": "Bach to the Beach!",
+    "author": "M. Marshall",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "contrapunto",
+      "cpguit"
+    ]
+  },
+  {
+    "sourceId": "m-moguilevsky-y-f-codino-lenguaje-musical-iv-unlp-procedimientos",
+    "title": "Lenguaje Musical IV (UNLP), «Procedimientos compositivos»",
+    "author": "M. Moguilevsky y F. Codino",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "motivo"
+    ]
+  },
+  {
+    "sourceId": "m-pagliaro-the-musical-instrument-desk-reference",
+    "title": "The Musical Instrument Desk Reference",
+    "author": "M. Pagliaro",
+    "status": "linked",
+    "linkedConcepts": 8,
+    "linkedConceptIds": [
+      "acusticaviento",
+      "clarinete",
+      "cuerdasarco",
+      "lengueta",
+      "metales",
+      "metalesorq",
+      "rutinapractica",
+      "sordinasmetales"
+    ]
+  },
+  {
+    "sourceId": "m-rodriguez-de-bajo-candombe",
+    "title": "De Bajo Candombe",
+    "author": "M. Rodriguez",
+    "status": "linked",
+    "linkedConcepts": 3,
+    "linkedConceptIds": [
+      "anticipacion",
+      "bajoelectrico",
+      "genealogia"
+    ]
+  },
+  {
+    "sourceId": "m-titlebaum-jazz-improvisation-using-simple-melodic-embellishmen",
+    "title": "Jazz Improvisation Using Simple Melodic Embellishment",
+    "author": "M. Titlebaum",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "aproximaciones"
+    ]
+  },
+  {
+    "sourceId": "m-videla-metodo-completo-para-flauta-dulce-contralto-tomo-1",
+    "title": "Método completo para flauta dulce contralto, Tomo 1",
+    "author": "M. Videla",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "tecbasica"
+    ]
+  },
+  {
+    "sourceId": "manual-de-arpegios",
+    "title": "Manual de arpegios",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 3,
+    "linkedConceptIds": [
+      "anticipacion",
+      "bajoelectrico",
+      "genealogia"
+    ]
+  },
+  {
+    "sourceId": "mastering-pentatonic-tension-amp-release",
+    "title": "Mastering Pentatonic Tension &amp; Release",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "pentatonica"
+    ]
+  },
+  {
+    "sourceId": "mastering-the-dominant-bebop-scale",
+    "title": "Mastering the Dominant Bebop Scale",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "bebop",
+      "patronesjazz"
+    ]
+  },
+  {
+    "sourceId": "metodo-de-bajo-electrico",
+    "title": "Método de Bajo eléctrico",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 3,
+    "linkedConceptIds": [
+      "anticipacion",
+      "bajoelectrico",
+      "genealogia"
+    ]
+  },
+  {
+    "sourceId": "metodo-de-guitarra-tango",
+    "title": "Método de guitarra tango",
+    "author": "C. Roldán / Tradición Tango",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "armoniatango"
+    ]
+  },
+  {
+    "sourceId": "metodo-para-saxofon",
+    "title": "Método para saxofón",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "tecnicaviento"
+    ]
+  },
+  {
+    "sourceId": "metodo-progresivo-de-piano-tango",
+    "title": "Método progresivo de piano tango",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "pianotango",
+      "ritmotango"
+    ]
+  },
+  {
+    "sourceId": "mikrokosmos",
+    "title": "Mikrokosmos",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 5,
+    "linkedConceptIds": [
+      "analisisfuncional",
+      "manouche",
+      "notaevitada",
+      "sweep",
+      "tecnicapiano"
+    ]
+  },
+  {
+    "sourceId": "modalogy",
+    "title": "Modalogy",
+    "author": "J. Brent",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "acordenomodal"
+    ]
+  },
+  {
+    "sourceId": "modalogy-scales-modes-chords-the-primordial-building-blocks-of-m",
+    "title": "The Primordial Building Blocks of Music",
+    "author": "Modalogy: Scales, Modes & Chords",
+    "status": "linked",
+    "linkedConcepts": 10,
+    "linkedConceptIds": [
+      "cadenciamodal",
+      "doriocentrico",
+      "escalasmenores",
+      "modalogyglosario",
+      "modoscromaticos",
+      "pentatonica",
+      "realirreal",
+      "seriearmonica",
+      "simetriaradial",
+      "sustitucion"
+    ]
+  },
+  {
+    "sourceId": "modern-electric-bass",
+    "title": "Modern Electric Bass",
+    "author": "J. Pastorius",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "acordepivote"
+    ]
+  },
+  {
+    "sourceId": "modern-jazz-voicings",
+    "title": "Modern Jazz Voicings",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 3,
+    "linkedConceptIds": [
+      "enlaceacordes",
+      "escrituravoces",
+      "spreadvientos"
+    ]
+  },
+  {
+    "sourceId": "music-theory-online",
+    "title": "Music Theory Online",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "contrapunto"
+    ]
+  },
+  {
+    "sourceId": "n-crespo-triadas-abiertas-1-y-2-acordes-de-septima-serie-20-20",
+    "title": "Triadas Abiertas 1 y 2 / Acordes de Septima (Serie 20&20)",
+    "author": "N. Crespo",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "gtstriada"
+    ]
+  },
+  {
+    "sourceId": "n-kellman-20-neo-soul-improv-exercises-jazz-piano-concepts",
+    "title": "20 Neo Soul Improv Exercises (Jazz Piano Concepts)",
+    "author": "N. Kellman",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "neosoul"
+    ]
+  },
+  {
+    "sourceId": "n-olmstead-solo-jazz-piano-the-linear-approach",
+    "title": "Solo Jazz Piano: The Linear Approach",
+    "author": "N. Olmstead",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "contrapunto",
+      "cpopia"
+    ]
+  },
+  {
+    "sourceId": "n-rimsky-korsakov-principles-of-orchestration",
+    "title": "Principles of Orchestration",
+    "author": "N. Rimsky-Korsakov",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "balanceorquestal"
+    ]
+  },
+  {
+    "sourceId": "o-de-elia-y-j-trepiana-g-soria-metodo-progresivo-de-piano-tango-",
+    "title": "Metodo progresivo de piano tango Vol.1 / Acompanamientos parte III",
+    "author": "O. De Elia y J. Trepiana / G. Soria",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "pianotango",
+      "ritmotango"
+    ]
+  },
+  {
+    "sourceId": "o-peterson-jazz-exercises-minuets-etudes-and-pieces-for-the-youn",
+    "title": "Jazz Exercises, Minuets, Etudes and Pieces for the Young Pianist",
+    "author": "O. Peterson",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "pianojazzjoven"
+    ]
+  },
+  {
+    "sourceId": "o-peterson-oscar-peterson-complete-jazz-for-the-young-pianist",
+    "title": "Oscar Peterson Complete Jazz for the Young Pianist",
+    "author": "O. Peterson",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "pianojazzjoven"
+    ]
+  },
+  {
+    "sourceId": "oscar-peterson-complete-jazz-for-the-young-pianist",
+    "title": "Oscar Peterson Complete Jazz for the Young Pianist",
+    "author": "O. Peterson",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "analisisarmonico"
+    ]
+  },
+  {
+    "sourceId": "p-bellora-armonizacion-con-triadas-pedrobellora-com-ar",
+    "title": "«Armonización con tríadas» (pedrobellora.com.ar)",
+    "author": "P. Bellora",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "triadasarea"
+    ]
+  },
+  {
+    "sourceId": "p-bellora-drops-con-inversiones-pedrobellora-com-ar",
+    "title": "«Drops con inversiones» (pedrobellora.com.ar)",
+    "author": "P. Bellora",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "drop2"
+    ]
+  },
+  {
+    "sourceId": "p-bellora-inversions-vs-drops-pedrobellora-com-ar",
+    "title": "«Inversions vs Drops» (pedrobellora.com.ar)",
+    "author": "P. Bellora",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "drop2"
+    ]
+  },
+  {
+    "sourceId": "p-bellora-y-chordmelodyguitar-blogspot-com-drops-con-inversiones",
+    "title": "«Drops con inversiones» / «Gráficas drop 2 y drop 3»",
+    "author": "P. Bellora y chordmelodyguitar.blogspot.com",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "drop2"
+    ]
+  },
+  {
+    "sourceId": "p-fain-herramientas-fundamentales-del-tango",
+    "title": "Herramientas fundamentales del tango",
+    "author": "P. Fain",
+    "status": "linked",
+    "linkedConcepts": 7,
+    "linkedConceptIds": [
+      "anticipacion",
+      "binternario",
+      "clave",
+      "desplazamiento",
+      "genealogia",
+      "guitarratango",
+      "ritmotango"
+    ]
+  },
+  {
+    "sourceId": "p-goetschius-exercises-in-elementary-counterpoint-schirmer-1910-",
+    "title": "Exercises in Elementary Counterpoint (Schirmer, 1910; archive.org)",
+    "author": "P. Goetschius",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "contrapunto"
+    ]
+  },
+  {
+    "sourceId": "p-hindemith-adiestramiento-elemental-para-musicos",
+    "title": "Adiestramiento elemental para músicos",
+    "author": "P. Hindemith",
+    "status": "linked",
+    "linkedConcepts": 3,
+    "linkedConceptIds": [
+      "analisisfuncional",
+      "armarprogresion",
+      "rutinapractica"
+    ]
+  },
+  {
+    "sourceId": "p-lockett-symmetrical-stickings-for-the-snare-drum",
+    "title": "Symmetrical Stickings for the Snare Drum",
+    "author": "P. Lockett",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "patronesbateria"
+    ]
+  },
+  {
+    "sourceId": "p-magadini-polyrhythms-the-musician-s-guide",
+    "title": "Polyrhythms: The Musician's Guide",
+    "author": "P. Magadini",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "patronesbateria"
+    ]
+  },
+  {
+    "sourceId": "p-magadini-the-complete-drumset-rudiments",
+    "title": "The Complete Drumset Rudiments",
+    "author": "P. Magadini",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "agrupairreg"
+    ]
+  },
+  {
+    "sourceId": "p-martin-vidal-y-c-pua-reyes-la-armonia-en-el-tango-un-estudio-d",
+    "title": "La armonía en el tango. Un estudio desde el análisis armónico",
+    "author": "P. Martin Vidal y C. Púa Reyes",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "armoniatango",
+      "intercambiomodal"
+    ]
+  },
+  {
+    "sourceId": "p-schlesinger-improvisacion-en-3-pasos",
+    "title": "Improvisacion en 3 pasos",
+    "author": "P. Schlesinger",
+    "status": "linked",
+    "linkedConcepts": 4,
+    "linkedConceptIds": [
+      "anticipacion",
+      "deanimprov",
+      "lengueta",
+      "ornamentacion"
+    ]
+  },
+  {
+    "sourceId": "p-schlesinger-improvisacion-en-3-pasos",
+    "title": "Improvisación en 3 pasos",
+    "author": "P. Schlesinger",
+    "status": "linked",
+    "linkedConcepts": 4,
+    "linkedConceptIds": [
+      "anticipacion",
+      "deanimprov",
+      "lengueta",
+      "ornamentacion"
+    ]
+  },
+  {
+    "sourceId": "p-valdez-triadic-concepts-for-guitar",
+    "title": "Triadic Concepts for Guitar",
+    "author": "P. Valdez",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "gtstriada"
+    ]
+  },
+  {
+    "sourceId": "patterns-for-jazz",
+    "title": "Patterns for Jazz",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 39,
+    "linkedConceptIds": [
+      "acordesporgrado",
+      "analisisfuncional",
+      "aproximaciones",
+      "armoniatango",
+      "arpegioextendido",
+      "arrflex",
+      "bajoacerc",
+      "bateriatango",
+      "cadenciamodal",
+      "cuartal",
+      "cuartalinv",
+      "direccion",
+      "disenointervalico",
+      "disminuidopreparacion",
+      "dominantescontiguos",
+      "enlaceacordes",
+      "escala4notas",
+      "escalasencadenadas",
+      "escrituravoces",
+      "funcionmelodica",
+      "goalnote",
+      "guidetone",
+      "inversionacordes",
+      "matrixkey",
+      "menuvoicings",
+      "notaevitada",
+      "notameta",
+      "notapivote",
+      "notasajenas",
+      "patronesjazz",
+      "pentatonica",
+      "pianojazzjoven",
+      "preferenciascoltrane",
+      "recursosdramaticos",
+      "ritmomelodico",
+      "sesentaacordes",
+      "sincopajazz",
+      "spreadvientos",
+      "texturafuncional"
+    ]
+  },
+  {
+    "sourceId": "pentatonic-etudes-on-jazz-standards",
+    "title": "Pentatonic Etudes on Jazz Standards",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "pentatonica"
+    ]
+  },
+  {
+    "sourceId": "pentatonic-patterns-for-jazz-improvisation",
+    "title": "Pentatonic Patterns for Jazz Improvisation",
+    "author": "R. Weiskopf / J. Bergonzi",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "aumentada"
+    ]
+  },
+  {
+    "sourceId": "piano-armonico-ii",
+    "title": "Piano Armónico II",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "contornoarmonico"
+    ]
+  },
+  {
+    "sourceId": "piano-with-jonny-create-inner-voice-movement-for-jazz-piano-10-v",
+    "title": "«Create Inner Voice Movement for Jazz Piano» / «10 Voice Leading Techniques» (pianowithjonny.com)",
+    "author": "Piano With Jonny",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "vocesinternas"
+    ]
+  },
+  {
+    "sourceId": "practica-habitual-del-piano-solo",
+    "title": "práctica habitual del piano solo",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "masgeneros"
+    ]
+  },
+  {
+    "sourceId": "practica-habitual-del-piano-solo-y-del-chord-melody",
+    "title": "práctica habitual del piano solo y del chord melody",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "chordmelody"
+    ]
+  },
+  {
+    "sourceId": "principles-of-orchestration",
+    "title": "Principles of Orchestration",
+    "author": "Varios / Tradición",
+    "status": "theoretical-only",
+    "linkedConcepts": 0,
+    "pendingReason": "Obra teórica, histórica, de repertorio o referencia sin ejercicios discretos"
+  },
+  {
+    "sourceId": "professional-orchestration-a-practical-handbook-from-piano-to-st",
+    "title": "From Piano to Strings",
+    "author": "Professional Orchestration: A Practical Handbook",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "figuracionpianistica"
+    ]
+  },
+  {
+    "sourceId": "project-lessons-in-orchestration",
+    "title": "Project Lessons in Orchestration",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "figuracionpianistica"
+    ]
+  },
+  {
+    "sourceId": "r-alchourron-composicion-y-arreglos-de-musica-popular",
+    "title": "Composición y arreglos de música popular",
+    "author": "R. Alchourrón",
+    "status": "linked",
+    "linkedConcepts": 7,
+    "linkedConceptIds": [
+      "analisismel",
+      "armarprogresion",
+      "arrflex",
+      "cuartal",
+      "escrituravoces",
+      "espejopartitura",
+      "funcionmelodica"
+    ]
+  },
+  {
+    "sourceId": "r-appleman-y-j-viola-chord-studies-for-electric-bass",
+    "title": "Chord Studies for Electric Bass",
+    "author": "R. Appleman y J. Viola",
+    "status": "linked",
+    "linkedConcepts": 3,
+    "linkedConceptIds": [
+      "arpegioacorde",
+      "digitacionbajo",
+      "tensiones"
+    ]
+  },
+  {
+    "sourceId": "r-beato-the-beato-book-edicion-guitarra",
+    "title": "The Beato Book (edición guitarra)",
+    "author": "R. Beato",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "bajoacerc",
+      "compperc"
+    ]
+  },
+  {
+    "sourceId": "r-e-blanco-ejercicios-de-timba-para-la-mano-izquierda",
+    "title": "Ejercicios de timba para la mano izquierda",
+    "author": "R. E. Blanco",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "clave",
+      "salsapiano"
+    ]
+  },
+  {
+    "sourceId": "r-e-blanco-ejercicios-de-timba-para-la-mano-izquierda-un-acercam",
+    "title": "Ejercicios de Timba para la Mano Izquierda: un acercamiento al piano cubano moderno",
+    "author": "R. E. Blanco",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "clave",
+      "salsapiano"
+    ]
+  },
+  {
+    "sourceId": "r-felts-techniques-of-rearmonization",
+    "title": "Techniques of Rearmonization",
+    "author": "R. Felts",
+    "status": "linked",
+    "linkedConcepts": 8,
+    "linkedConceptIds": [
+      "analisisfuncional",
+      "cadenciamodal",
+      "disminuidopreparacion",
+      "dominantescontiguos",
+      "estructurasconstantes",
+      "intercambiomodal",
+      "sustitucion",
+      "vocesinternas"
+    ]
+  },
+  {
+    "sourceId": "r-filz-body-percussion-sounds-and-rhythms",
+    "title": "Body Percussion: Sounds and Rhythms",
+    "author": "R. Filz",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "percusionorq"
+    ]
+  },
+  {
+    "sourceId": "r-gallo-el-violin-en-el-tango",
+    "title": "El violín en el tango",
+    "author": "R. Gallo",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "efectospercusionviolin"
+    ]
+  },
+  {
+    "sourceId": "r-mauleon-101-montunos",
+    "title": "101 Montunos",
+    "author": "R. Mauleón",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "clave",
+      "salsapiano"
+    ]
+  },
+  {
+    "sourceId": "r-mauleon-salsa-guidebook-for-piano-and-ensemble",
+    "title": "Salsa Guidebook for Piano and Ensemble",
+    "author": "R. Mauleón",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "clave",
+      "salsapiano"
+    ]
+  },
+  {
+    "sourceId": "r-miller-modal-jazz-composition-and-harmony-vol-1",
+    "title": "Modal Jazz Composition and Harmony, Vol. 1",
+    "author": "R. Miller",
+    "status": "linked",
+    "linkedConcepts": 3,
+    "linkedConceptIds": [
+      "acordenomodal",
+      "contornoarmonico",
+      "grupoarmonico"
+    ]
+  },
+  {
+    "sourceId": "r-miller-modal-jazz-composition-and-harmony-vol-2",
+    "title": "Modal Jazz Composition and Harmony, Vol. 2",
+    "author": "R. Miller",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "pentgen"
+    ]
+  },
+  {
+    "sourceId": "r-ozan-armonia-funcional-aplicada-a-la-guitarra",
+    "title": "Armonía funcional aplicada a la guitarra",
+    "author": "R. Ozán",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "domsecundario",
+      "sustitucion"
+    ]
+  },
+  {
+    "sourceId": "r-peckham-the-berklee-jazz-guitar-chord-dictionary",
+    "title": "The Berklee Jazz Guitar Chord Dictionary",
+    "author": "R. Peckham",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "guidetone",
+      "triadasbajo"
+    ]
+  },
+  {
+    "sourceId": "r-ricker-escalas-pentatonicas-para-improvisacion-de-jazz",
+    "title": "Escalas pentatónicas para improvisación de jazz",
+    "author": "R. Ricker",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "pentatonica"
+    ]
+  },
+  {
+    "sourceId": "r-ruggieri-ten-approaches-to-jazz-improvisation",
+    "title": "Ten Approaches to (Jazz) Improvisation",
+    "author": "R. Ruggieri",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "celulamotivica"
+    ]
+  },
+  {
+    "sourceId": "r-schneider-how-to-improvise-in-modern-music",
+    "title": "How to Improvise in Modern Music",
+    "author": "R. Schneider",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "intercambiomodal"
+    ]
+  },
+  {
+    "sourceId": "r-schneider-modern-harmony-step-by-step",
+    "title": "Modern Harmony Step by Step",
+    "author": "R. Schneider",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "cadenciamodal"
+    ]
+  },
+  {
+    "sourceId": "r-t-dean-creative-improvisation-jazz-contemporary-music-and-beyo",
+    "title": "Creative Improvisation: Jazz, Contemporary Music and Beyond",
+    "author": "R. T. Dean",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "deanimprov"
+    ]
+  },
+  {
+    "sourceId": "rational-principles-of-pianoforte-technique",
+    "title": "Rational Principles of Pianoforte Technique",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 4,
+    "linkedConceptIds": [
+      "manouche",
+      "notaevitada",
+      "sweep",
+      "tecnicapiano"
+    ]
+  },
+  {
+    "sourceId": "rick-beato-the-beato-book-4-0",
+    "title": "The Beato Book 4.0",
+    "author": "Rick Beato",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "pardostriadas"
+    ]
+  },
+  {
+    "sourceId": "ritmatica-vivencia-1-modulos-1-3",
+    "title": "Vivencia 1 (Módulos 1–3)",
+    "author": "Ritmática",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "percusionorq"
+    ]
+  },
+  {
+    "sourceId": "rythmes-espagnols-pour-piano",
+    "title": "Rythmes Espagnols pour Piano",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "flamenco"
+    ]
+  },
+  {
+    "sourceId": "s-abadie-armonia-aplicada-a-la-guitarra-1",
+    "title": "Armonia aplicada a la guitarra 1",
+    "author": "S. Abadie",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "gtstriada"
+    ]
+  },
+  {
+    "sourceId": "s-adler-the-study-of-orchestration",
+    "title": "The Study of Orchestration",
+    "author": "S. Adler",
+    "status": "linked",
+    "linkedConcepts": 8,
+    "linkedConceptIds": [
+      "analisisfuncional",
+      "armarprogresion",
+      "armonicos",
+      "cuerdasarco",
+      "espejopartitura",
+      "metales",
+      "modalogyglosario",
+      "sordinasmetales"
+    ]
+  },
+  {
+    "sourceId": "s-antik-y-d-marchesin-clinica-de-jazz-manouche-improvisando-en-e",
+    "title": "Clínica de Jazz Manouche: improvisando en el acorde mayor",
+    "author": "S. Antik y D. Marchesin",
+    "status": "linked",
+    "linkedConcepts": 4,
+    "linkedConceptIds": [
+      "manouche",
+      "notaevitada",
+      "sweep",
+      "tecnicapiano"
+    ]
+  },
+  {
+    "sourceId": "s-berg-essentials-of-jazz-theory-book-3",
+    "title": "Essentials of Jazz Theory, Book 3",
+    "author": "S. Berg",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "escaladisminuta"
+    ]
+  },
+  {
+    "sourceId": "s-berg-jazz-improvisation-the-goal-note-method",
+    "title": "Jazz Improvisation: The Goal-Note Method",
+    "author": "S. Berg",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "goalnote"
+    ]
+  },
+  {
+    "sourceId": "s-camargo-entrenador-rcs-ritmo-con-senas",
+    "title": "Entrenador RCS (Ritmo con Señas)",
+    "author": "S. Camargo",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "motivo"
+    ]
+  },
+  {
+    "sourceId": "s-kettner-brazilian-rhythms-for-drum-set",
+    "title": "Brazilian Rhythms for Drum Set",
+    "author": "S. Kettner",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "flamenco",
+      "generosiiv"
+    ]
+  },
+  {
+    "sourceId": "s-langone-advanced-rhythmic-concepts",
+    "title": "Advanced Rhythmic Concepts",
+    "author": "S. Langone",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "aumentada"
+    ]
+  },
+  {
+    "sourceId": "s-nestico-the-complete-arranger",
+    "title": "The Complete Arranger",
+    "author": "S. Nestico",
+    "status": "linked",
+    "linkedConcepts": 4,
+    "linkedConceptIds": [
+      "bigband",
+      "drop2",
+      "escrituravoces",
+      "estructurasuperior"
+    ]
+  },
+  {
+    "sourceId": "s-pereira-acorde-en-el-bajo",
+    "title": "Acorde en el Bajo",
+    "author": "S. Pereira",
+    "status": "linked",
+    "linkedConcepts": 3,
+    "linkedConceptIds": [
+      "anticipacion",
+      "bajoelectrico",
+      "genealogia"
+    ]
+  },
+  {
+    "sourceId": "s-pereira-acordes-para-contrabaixo",
+    "title": "Acordes para contrabaixo",
+    "author": "S. Pereira",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "contrabajoacordes"
+    ]
+  },
+  {
+    "sourceId": "s-vazquez-manual-de-ritmo-y-percusion-con-senas",
+    "title": "Manual de Ritmo y Percusión con Señas",
+    "author": "S. Vázquez",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "percusionorq"
+    ]
+  },
+  {
+    "sourceId": "salsa-and-afro-cuban-montunos-for-piano",
+    "title": "Salsa and Afro-Cuban Montunos for Piano",
+    "author": "C. Campos / R. Mauleón",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "clave"
+    ]
+  },
+  {
+    "sourceId": "salsa-guidebook-for-piano-and-ensemble",
+    "title": "Salsa Guidebook for Piano and Ensemble",
+    "author": "Varios / Tradición",
+    "status": "theoretical-only",
+    "linkedConcepts": 0,
+    "pendingReason": "Obra teórica, histórica, de repertorio o referencia sin ejercicios discretos"
+  },
+  {
+    "sourceId": "salsa-piano",
+    "title": "Salsa Piano",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "clave",
+      "salsapiano"
+    ]
+  },
+  {
+    "sourceId": "school-of-advanced-piano-playing",
+    "title": "School of Advanced Piano Playing",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 4,
+    "linkedConceptIds": [
+      "manouche",
+      "notaevitada",
+      "sweep",
+      "tecnicapiano"
+    ]
+  },
+  {
+    "sourceId": "school-of-double-notes",
+    "title": "School of Double Notes",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 4,
+    "linkedConceptIds": [
+      "manouche",
+      "notaevitada",
+      "sweep",
+      "tecnicapiano"
+    ]
+  },
+  {
+    "sourceId": "school-of-octave-playing",
+    "title": "School of Octave-Playing",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 4,
+    "linkedConceptIds": [
+      "manouche",
+      "notaevitada",
+      "sweep",
+      "tecnicapiano"
+    ]
+  },
+  {
+    "sourceId": "simplified-sight-reading-for-bass",
+    "title": "Simplified Sight-Reading for Bass",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 3,
+    "linkedConceptIds": [
+      "anticipacion",
+      "bajoelectrico",
+      "genealogia"
+    ]
+  },
+  {
+    "sourceId": "slap-bass-the-ultimate-guide",
+    "title": "Slap Bass: The Ultimate Guide",
+    "author": "Varios / Tradición",
+    "status": "theoretical-only",
+    "linkedConcepts": 0,
+    "pendingReason": "Obra teórica, histórica, de repertorio o referencia sin ejercicios discretos"
+  },
+  {
+    "sourceId": "solo-jazz-piano-the-linear-approach",
+    "title": "Solo Jazz Piano: The Linear Approach",
+    "author": "Varios / Tradición",
+    "status": "theoretical-only",
+    "linkedConcepts": 0,
+    "pendingReason": "Obra teórica, histórica, de repertorio o referencia sin ejercicios discretos"
+  },
+  {
+    "sourceId": "sonho-de-um-carnaval",
+    "title": "Sonho de um carnaval",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "rearmonizacionmodal"
+    ]
+  },
+  {
+    "sourceId": "superposicion-de-triadas",
+    "title": "Superposición de Tríadas",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "gtstriada"
+    ]
+  },
+  {
+    "sourceId": "t-cruz-the-tomas-cruz-conga-method-vol-i",
+    "title": "The Tomás Cruz Conga Method, Vol. I",
+    "author": "T. Cruz",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "percusionorq"
+    ]
+  },
+  {
+    "sourceId": "t-greene-solo-guitar-strategies-and-concepts-voice-leading-tedgr",
+    "title": "«Solo Guitar Strategies and Concepts» / «Voice-Leading» (tedgreene.com)",
+    "author": "T. Greene",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "vocesinternas"
+    ]
+  },
+  {
+    "sourceId": "t-pease-jazz-composition-theory-and-practice",
+    "title": "Jazz Composition: Theory and Practice",
+    "author": "T. Pease",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "cuartalinv"
+    ]
+  },
+  {
+    "sourceId": "technical-studies",
+    "title": "Technical Studies",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 4,
+    "linkedConceptIds": [
+      "manouche",
+      "notaevitada",
+      "sweep",
+      "tecnicapiano"
+    ]
+  },
+  {
+    "sourceId": "techniques-of-the-contemporary-composer",
+    "title": "Techniques of the Contemporary Composer",
+    "author": "D. Cope",
+    "status": "theoretical-only",
+    "linkedConcepts": 0,
+    "pendingReason": "Tratado teórico de composición contemporánea, estética y técnicas extendidas sin ejercicios discretos por tonalidad"
+  },
+  {
+    "sourceId": "ten-approaches-to-jazz-improvisation",
+    "title": "Ten Approaches to (Jazz) Improvisation",
+    "author": "D. Liebman / Varios",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "acordepivote"
+    ]
+  },
+  {
+    "sourceId": "teoria-de-la-armonia",
+    "title": "Teoría de la armonía",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "analisisarmonico"
+    ]
+  },
+  {
+    "sourceId": "teoria-musical-del-flamenco-ritmo-armonia-melodia-y-forma",
+    "title": "Teoría Musical del Flamenco: ritmo, armonía, melodía y forma",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "flamenco"
+    ]
+  },
+  {
+    "sourceId": "teoria-musical-y-armonia-moderna",
+    "title": "Teoría Musical y Armonía Moderna",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "pentatonica",
+      "sustitucion"
+    ]
+  },
+  {
+    "sourceId": "the-drop-2-book",
+    "title": "The Drop 2 Book",
+    "author": "R. Vincent",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "bigband"
+    ]
+  },
+  {
+    "sourceId": "the-guitarist-s-guide-to-counterpoint-premier-guitar",
+    "title": "The Guitarist's Guide to Counterpoint (Premier Guitar)",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "contrapunto",
+      "cpguit"
+    ]
+  },
+  {
+    "sourceId": "the-harmony-of-bill-evans",
+    "title": "The Harmony of Bill Evans",
+    "author": "Varios / Tradición",
+    "status": "theoretical-only",
+    "linkedConcepts": 0,
+    "pendingReason": "Obra teórica, histórica, de repertorio o referencia sin ejercicios discretos"
+  },
+  {
+    "sourceId": "the-jazz-piano-book",
+    "title": "The Jazz Piano Book",
+    "author": "M. Levine",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "bigband"
+    ]
+  },
+  {
+    "sourceId": "the-jazz-theory-book",
+    "title": "The Jazz Theory Book",
+    "author": "Varios / Tradición",
+    "status": "theoretical-only",
+    "linkedConcepts": 0,
+    "pendingReason": "Obra teórica, histórica, de repertorio o referencia sin ejercicios discretos"
+  },
+  {
+    "sourceId": "the-meaning-of-music",
+    "title": "The Meaning of Music",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "recursosdramaticos"
+    ]
+  },
+  {
+    "sourceId": "the-musical-instrument-desk-reference",
+    "title": "The Musical Instrument Desk Reference",
+    "author": "M. J. Pagliaro",
+    "status": "theoretical-only",
+    "linkedConcepts": 0,
+    "pendingReason": "Obra de referencia organológica (construcción, tesituras y acústica de instrumentos) sin ejercicios prácticos"
+  },
+  {
+    "sourceId": "the-study-of-orchestration",
+    "title": "The Study of Orchestration",
+    "author": "Varios / Tradición",
+    "status": "theoretical-only",
+    "linkedConcepts": 0,
+    "pendingReason": "Obra teórica, histórica, de repertorio o referencia sin ejercicios discretos"
+  },
+  {
+    "sourceId": "the-true-cuban-bass",
+    "title": "The True Cuban Bass",
+    "author": "C. del Puerto / S. Vergara",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "armonizarbajo"
+    ]
+  },
+  {
+    "sourceId": "transcripcion-de-r-clavell-clinica-de-barry-harris-en-buenos-air",
+    "title": "clínica de Barry Harris en Buenos Aires (2017)",
+    "author": "transcripción de R. Clavell",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "barryharris"
+    ]
+  },
+  {
+    "sourceId": "tratado-de-armonia",
+    "title": "Tratado de armonía",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "textura"
+    ]
+  },
+  {
+    "sourceId": "treatise-on-instrumentation",
+    "title": "Treatise on Instrumentation",
+    "author": "Varios / Tradición",
+    "status": "theoretical-only",
+    "linkedConcepts": 0,
+    "pendingReason": "Obra teórica, histórica, de repertorio o referencia sin ejercicios discretos"
+  },
+  {
+    "sourceId": "triad-pairs-for-jazz",
+    "title": "Triad Pairs for Jazz",
+    "author": "G. Campbell",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "acordepivote"
+    ]
+  },
+  {
+    "sourceId": "triadas-abiertas-1-y-2",
+    "title": "Tríadas Abiertas 1 y 2",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "gtstriada"
+    ]
+  },
+  {
+    "sourceId": "triadic-concepts-for-guitar",
+    "title": "Triadic Concepts for Guitar",
+    "author": "G. Goodrick / Varios",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "aumentada"
+    ]
+  },
+  {
+    "sourceId": "uso-y-caracteristicas-de-la-armonizacion-en-spread-para-grupos-d",
+    "title": "Uso y características de la armonización en spread para grupos de 5 vientos a big-band",
+    "author": "Varios / Tradición",
+    "status": "linked",
+    "linkedConcepts": 3,
+    "linkedConceptIds": [
+      "enlaceacordes",
+      "escrituravoces",
+      "spreadvientos"
+    ]
+  },
+  {
+    "sourceId": "v-persichetti-armonia-del-siglo-xx",
+    "title": "Armonía del siglo XX",
+    "author": "V. Persichetti",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "movfundamentales"
+    ]
+  },
+  {
+    "sourceId": "varios-wikipedia-teoria-com-bourree-en-mi-menor-bwv-996",
+    "title": "Bourrée en Mi menor, BWV 996",
+    "author": "Varios (Wikipedia, teoria.com)",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "contrapunto",
+      "cpguit"
+    ]
+  },
+  {
+    "sourceId": "w-leavitt-a-modern-method-for-guitar-vol-1",
+    "title": "A Modern Method for Guitar, Vol. 1",
+    "author": "W. Leavitt",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "diapasoninteractivo",
+      "tecbasica"
+    ]
+  },
+  {
+    "sourceId": "w-malosetti-guitarra-jazz",
+    "title": "Guitarra Jazz",
+    "author": "W. Malosetti",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "modosmayor",
+      "sustitucion"
+    ]
+  },
+  {
+    "sourceId": "w-piston-orchestration",
+    "title": "Orchestration",
+    "author": "W. Piston",
+    "status": "linked",
+    "linkedConcepts": 3,
+    "linkedConceptIds": [
+      "armarprogresion",
+      "espejopartitura",
+      "texturafuncional"
+    ]
+  },
+  {
+    "sourceId": "w-weiskopf-intervallic-improvisation",
+    "title": "Intervallic Improvisation",
+    "author": "W. Weiskopf",
+    "status": "linked",
+    "linkedConcepts": 2,
+    "linkedConceptIds": [
+      "pardostriadas",
+      "sustitucion"
+    ]
+  },
+  {
+    "sourceId": "w-weiskopf-y-r-ricker-the-augmented-scale-in-jazz",
+    "title": "The Augmented Scale in Jazz",
+    "author": "W. Weiskopf y R. Ricker",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "aumentada"
+    ]
+  },
+  {
+    "sourceId": "yu-i-markin",
+    "title": "Школа джазовой импровизации",
+    "author": "Yu. I. Markin",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "celulamotivica"
+    ]
+  },
+  {
+    "sourceId": "ru-melodic-figuration-jazz-exercises",
+    "title": "Сборник упражнений по мелодической фигурации джаза",
+    "author": "V. Manuilov / Escuela Rusa Jazz",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "acordepivote"
+    ]
+  },
+  {
+    "sourceId": "ru-school-of-jazz-improvisation",
+    "title": "Школа джазовой импровизации",
+    "author": "I. Bril / Escuela Rusa Jazz",
+    "status": "linked",
+    "linkedConcepts": 1,
+    "linkedConceptIds": [
+      "analisisarmonico"
+    ]
+  }
+]

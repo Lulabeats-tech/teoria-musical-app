@@ -1,4 +1,23 @@
-export type PathId = 'melody' | 'harmony' | 'rhythm';
+export type PathId =
+  | 'melody'
+  | 'harmony'
+  | 'rhythm'
+  | 'orchestration'
+  | 'acoustics'
+  | 'lutherie'
+  | 'production'
+  | 'songbook';
+
+export const ALL_PATH_IDS: PathId[] = [
+  'melody',
+  'harmony',
+  'rhythm',
+  'orchestration',
+  'acoustics',
+  'lutherie',
+  'production',
+  'songbook',
+];
 
 export type PracticeTab = 'theory' | 'practice' | 'progress';
 
@@ -41,6 +60,7 @@ export interface CabinLink {
   pillar: 'ruta' | 'aprender' | 'practicar' | 'componer';
   subTab?: string;
   toolId?: string;
+  genreLab?: string;
   explorerMode?: 'acorde' | 'escala';
   presetId?: string;
   sectionId?: string;

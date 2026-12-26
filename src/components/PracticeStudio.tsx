@@ -134,22 +134,34 @@ export function PracticeStudio({
     setActiveKeyPc,
   } = useInstrument();
 
-  const [practicarGroup, setPracticarGroup] = useState<PracticarGroup>(() =>
-    instrumentProfile === "percussion"
+  const [practicarGroup, setPracticarGroup] = useState<PracticarGroup>(() => {
+    if (externalFocus && externalFocus.nonce > 0) return externalFocus.group;
+    if (initialConfig?.group) return initialConfig.group;
+    if (initialConfig?.tab === "celulas" || initialConfig?.tab === "progresiones") return "impro";
+    if (initialConfig?.tab === "ritmo") return "ritmo";
+    if (initialConfig?.tab === "oido") return "oido";
+    if (initialConfig?.tab === "piano" || initialConfig?.tab === "diapason") return "voicings";
+    return instrumentProfile === "percussion"
       ? "ritmo"
       : instrumentProfile === "melodic"
       ? "impro"
-      : "voicings"
-  );
-  const [voicingTool, setVoicingTool] = useState<VoicingToolId>(() =>
-    instrumentProfile === "guitar" || instrumentProfile === "bass" ? "diapason" : "universal"
-  );
-  const [improTool, setImproTool] = useState<ImproToolId>(() =>
-    instrumentProfile === "bass" ? "backing" : "celulas"
-  );
-  const [oidoTool, setOidoTool] = useState<OidoToolId>("funcional");
+      : "voicings";
+  });
+  const [voicingTool, setVoicingTool] = useState<VoicingToolId>(() => {
+    if (initialConfig?.voicingTool) return initialConfig.voicingTool;
+    if (initialConfig?.tab === "diapason") return "diapason";
+    if (initialConfig?.tab === "piano") return "piano88";
+    return instrumentProfile === "guitar" || instrumentProfile === "bass" ? "diapason" : "universal";
+  });
+  const [improTool, setImproTool] = useState<ImproToolId>(() => {
+    if (initialConfig?.improTool) return initialConfig.improTool;
+    if (initialConfig?.tab === "progresiones") return "progresiones";
+    if (initialConfig?.tab === "celulas") return "celulas";
+    return instrumentProfile === "bass" ? "backing" : "celulas";
+  });
+  const [oidoTool, setOidoTool] = useState<OidoToolId>(() => initialConfig?.oidoTool ?? "funcional");
   const [ritmoViewMode, setRitmoViewMode] = useState<RitmoViewMode>(() =>
-    instrumentProfile === "guitar" ? "rasgueo" : "radar"
+    initialConfig?.ritmoViewMode ?? (instrumentProfile === "guitar" ? "rasgueo" : "radar")
   );
 
   const [topicBanner, setTopicBanner] = useState<TopicBannerState | null>(null);
@@ -160,6 +172,8 @@ export function PracticeStudio({
   const [presetId, setPresetId] = useState<string>("ionian");
   const prevProfileRef = useRef(instrumentProfile);
   const lastNavNonceRef = useRef<number | null>(null);
+  const lastExternalNonceRef = useRef<number | null>(null);
+  const skipProfileResetRef = useRef<boolean>(false);
 
   // Shared instrument & playback presets (used across tabs & deep-linking)
   const [pianoOctaves, setPianoOctaves] = useState<1 | 2>(1);
@@ -182,11 +196,15 @@ export function PracticeStudio({
   const [bassHarmonyPreset, setBassHarmonyPreset] = useState<BassHarmonyPreset>("tenths");
 
   const [progressionId, setProgressionId] = useState<string>("ii_v_i_maj");
-  const [cellId, setCellId] = useState<string>("b1_1235");
+  const [cellId, setCellId] = useState<string>(() => initialConfig?.cellId ?? "coker_1235");
   const [melodicTransposition, setMelodicTransposition] =
     useState<MelodicTransposition>(transpositionKey);
-  const [melodicApproach, setMelodicApproach] = useState<MelodicApproach>("bergonzi");
-  const [melodicViewMode, setMelodicViewMode] = useState<MelodicViewMode>("celulas");
+  const [melodicApproach, setMelodicApproach] = useState<MelodicApproach>(
+    () => initialConfig?.melodicApproach ?? "bergonzi"
+  );
+  const [melodicViewMode, setMelodicViewMode] = useState<MelodicViewMode>(
+    () => initialConfig?.melodicViewMode ?? "celulas"
+  );
 
   useEffect(() => {
     setMelodicTransposition(transpositionKey);
@@ -328,18 +346,31 @@ export function PracticeStudio({
     if (cfg.melodicApproach) setMelodicApproach(cfg.melodicApproach);
     if (cfg.earCategory) {
       setCategory(cfg.earCategory);
-      setOidoTool("clasico");
+      setOidoTool(cfg.oidoTool ?? "clasico");
+    } else if (cfg.oidoTool) {
+      setOidoTool(cfg.oidoTool);
     }
     if (cfg.earLevel) setLevel(cfg.earLevel);
-    if (cfg.focusInstrument) setFocus(cfg.focusInstrument);
+    if (cfg.melodicViewMode) setMelodicViewMode(cfg.melodicViewMode);
+    if (cfg.ritmoViewMode && VALID_RITMO_MODES.has(cfg.ritmoViewMode)) {
+      setRitmoViewMode(cfg.ritmoViewMode);
+    }
+
+    // Only switch global instrument focus when explicitly requested (never clobber user's TopBar choice)
+    if (!cfg.preserveInstrument && cfg.focusInstrument && cfg.focusInstrument !== instrumentProfile) {
+      skipProfileResetRef.current = true;
+      setFocus(cfg.focusInstrument);
+    }
 
     const tabMap: Record<string, [PracticarGroup, string?]> = {
-      piano: ["voicings", "piano88"],
-      diapason: ["voicings", "diapason"],
-      celulas: ["impro", "celulas"],
-      progresiones: ["impro", "progresiones"],
-      ritmo: ["ritmo"],
-      oido: ["oido", "clasico"],
+      piano: ["voicings", cfg.voicingTool ?? "piano88"],
+      diapason: ["voicings", cfg.voicingTool ?? "diapason"],
+      voicings: ["voicings", cfg.voicingTool ?? "universal"],
+      celulas: ["impro", cfg.improTool ?? "celulas"],
+      impro: ["impro", cfg.improTool ?? "celulas"],
+      progresiones: ["impro", cfg.improTool ?? "progresiones"],
+      ritmo: ["ritmo", cfg.ritmoViewMode],
+      oido: ["oido", cfg.oidoTool ?? "clasico"],
     };
     const [nextGroup, nextTool] =
       (cfg.tab && tabMap[cfg.tab]) ||
@@ -347,6 +378,12 @@ export function PracticeStudio({
     setPracticarGroup(nextGroup);
     if (nextGroup === "voicings" && nextTool) setVoicingTool(nextTool as VoicingToolId);
     if (nextGroup === "impro" && nextTool) setImproTool(nextTool as ImproToolId);
+    if (nextGroup === "impro" && cfg.tab === "celulas" && !cfg.melodicViewMode) {
+      setMelodicViewMode("celulas");
+    }
+    if (nextGroup === "ritmo" && nextTool && VALID_RITMO_MODES.has(nextTool)) {
+      setRitmoViewMode(nextTool as RitmoViewMode);
+    }
     if (nextGroup === "oido" && nextTool) setOidoTool(nextTool as OidoToolId);
 
     setTopicBanner({
@@ -356,7 +393,7 @@ export function PracticeStudio({
       focusInstrument: cfg.focusInstrument,
     });
     onConsumeConfig?.();
-  }, [initialConfig, onConsumeConfig, setFocus, setTranspositionKey]);
+  }, [initialConfig, instrumentProfile, onConsumeConfig, setFocus, setTranspositionKey]);
 
   // Adapt active tool ordering & fret preset when global instrumentProfile changes in TopBar
   useEffect(() => {
@@ -374,6 +411,10 @@ export function PracticeStudio({
       setRitmoViewMode("radar");
     } else if (instrumentProfile === "percussion") {
       setRitmoViewMode("radar");
+    }
+    if (skipProfileResetRef.current) {
+      skipProfileResetRef.current = false;
+      return;
     }
     if (navigationTarget && lastNavNonceRef.current !== (navigationTarget.nonce ?? 0)) return;
 
@@ -444,12 +485,16 @@ export function PracticeStudio({
     return () => window.clearTimeout(tid);
   }, [navigationTarget, clearNavigationTarget, applyGroupToolFocus]);
 
-  // Sync external pillar / roadmap mission focus
+  // Sync external pillar / roadmap mission / reading-card focus
   useEffect(() => {
     if (!externalFocus) return;
+    // Ignore stale initial placeholder (nonce === 0) when an explicit initialConfig is present
+    if (externalFocus.nonce === 0 && initialConfig) return;
+    if (lastExternalNonceRef.current === externalFocus.nonce) return;
+    lastExternalNonceRef.current = externalFocus.nonce;
     stopAllAudio();
     applyGroupToolFocus(externalFocus.group, externalFocus.tool);
-  }, [externalFocus, applyGroupToolFocus]);
+  }, [externalFocus, initialConfig, applyGroupToolFocus]);
 
   const orderedGroups = useMemo(() => {
     const labels: Record<PracticarGroup, string> = {

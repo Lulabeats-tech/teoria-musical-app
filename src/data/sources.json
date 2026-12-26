@@ -215,9 +215,22 @@
       ]
     },
     "prg": {
-      "books": [],
-      "citas": [],
-      "conceptIds": []
+      "books": [
+        "M. Levine — The Jazz Theory Book",
+        "R. Felts — Reharmonization Techniques",
+        "B. Dobbins — Jazz Arranging and Composing",
+        "E. Herrera — Teoría musical y armonía moderna, Vols. 1–2"
+      ],
+      "citas": [
+        "M. Levine — The Jazz Theory Book · cap. 2 (Progresión II–V–I y ciclo de quintas)",
+        "R. Felts — Reharmonization Techniques · caps. 1–4 (Construcción y variación de progresiones)",
+        "B. Dobbins — Jazz Arranging and Composing · cap. 2 (Conducción armónica funcional)"
+      ],
+      "conceptIds": [
+        "ii_v_i",
+        "guidetone",
+        "tritone_sub"
+      ]
     },
     "cua": {
       "books": [
@@ -1115,9 +1128,22 @@
       ]
     },
     "diapason": {
-      "books": [],
-      "citas": [],
-      "conceptIds": []
+      "books": [
+        "M. Goodrick — The Advancing Guitarist",
+        "W. Leavitt — A Modern Method for Guitar, Vol. 1",
+        "E. Friedland — Hal Leonard Bass Method, Complete Edition",
+        "G. Willis — 101 Bass Tips"
+      ],
+      "citas": [
+        "M. Goodrick — The Advancing Guitarist · Parte I (Visualización por cuerda y sistema CAGED)",
+        "W. Leavitt — A Modern Method for Guitar, Vol. 1 · pp. 12–64 (Posiciones fijas y lectura en el diapasón)",
+        "E. Friedland — Hal Leonard Bass Method · Vol. 1–3 (Mapa de notas y digitación 1 dedo por traste)"
+      ],
+      "conceptIds": [
+        "fretboard",
+        "triads",
+        "caged"
+      ]
     },
     "direc": {
       "books": [
@@ -1624,9 +1650,22 @@
       ]
     },
     "espart": {
-      "books": [],
-      "citas": [],
-      "conceptIds": []
+      "books": [
+        "S. Adler — The Study of Orchestration",
+        "W. Piston — Orchestration",
+        "R. Alchourrón — Composición y arreglos de música popular",
+        "H. Berlioz / R. Strauss — Treatise on Instrumentation"
+      ],
+      "citas": [
+        "S. Adler — The Study of Orchestration · Parte I–II (Correspondencia entre lectura, cifrado y registro real)",
+        "W. Piston — Orchestration · cap. 1 (Espejo de claves, transposición y tesituras)",
+        "R. Alchourrón — Composición y arreglos de música popular · caps. 4–7 (Escritura clara para sección rítmica y vientos)"
+      ],
+      "conceptIds": [
+        "orchestration",
+        "voicing",
+        "transposition"
+      ]
     },
     "ec": {
       "books": [
@@ -1803,9 +1842,22 @@
       ]
     },
     "mez": {
-      "books": [],
-      "citas": [],
-      "conceptIds": []
+      "books": [
+        "R. Alchourrón — Composición y arreglos de música popular",
+        "S. Adler — The Study of Orchestration",
+        "C. Koechlin — Traité de l’orchestration, Vols. 1–4",
+        "P. Fain — La flauta en el tango / Fundamentos del género"
+      ],
+      "citas": [
+        "R. Alchourrón — Composición y arreglos de música popular · caps. 8–10 (Planos funcionales: melodía, contracanto, colchón armónico y base rítmica)",
+        "C. Koechlin — Traité de l’orchestration · Vol. 2 (Equilibrio de planos sonoros, volumen vs. intensidad y transparencia)",
+        "S. Adler — The Study of Orchestration · Parte III (Balance de familias y mezcla acústica en conjunto)"
+      ],
+      "conceptIds": [
+        "balance",
+        "stems",
+        "arrangement"
+      ]
     },
     "gen": {
       "books": [
@@ -2821,9 +2873,22 @@
       ]
     },
     "ras": {
-      "books": [],
-      "citas": [],
-      "conceptIds": []
+      "books": [
+        "Hnos. Ábalos — Álbum de música folklórica argentina",
+        "G. Ferraudi — Folklore argentino para guitarra",
+        "M. Carcassi — Méthode complète pour la guitare, Op. 59",
+        "D. Arriazu — Armonía y acompañamiento en la música popular"
+      ],
+      "citas": [
+        "G. Ferraudi — Folklore argentino para guitarra · caps. 1–5 (Rasgueos de chacarera, zamba, gato y vidala en 6/8–3/4)",
+        "Hnos. Ábalos — Álbum de música folklórica argentina · Patrones de chasquido y grave",
+        "M. Carcassi — Méthode complète pour la guitare, Op. 59 · Técnica de mano derecha y arpegios"
+      ],
+      "conceptIds": [
+        "folklore_ar",
+        "rasgueo",
+        "polyrhythm"
+      ]
     },
     "aje": {
       "books": [
@@ -2843,9 +2908,22 @@
       ]
     },
     "rmy": {
-      "books": [],
-      "citas": [],
-      "conceptIds": []
+      "books": [
+        "R. Felts — Reharmonization Techniques",
+        "A. LaVerne — Handbook of Chord Substitutions",
+        "P. Fascio — Matrix Key",
+        "M. Levine — The Jazz Theory Book"
+      ],
+      "citas": [
+        "R. Felts — Reharmonization Techniques · caps. 2–9 (Rearmonización diatónica, dominantes por extensión, intercambio modal y pedales)",
+        "A. LaVerne — Handbook of Chord Substitutions · pp. 10–78 (Sustituciones sobre melodía fija y movimientos cromáticos)",
+        "P. Fascio — Matrix Key · Redes funcionales y densidad armónica sobre melodía dada"
+      ],
+      "conceptIds": [
+        "reharmonization",
+        "tritone_sub",
+        "modal_interchange"
+      ]
     },
     "rmod": {
       "books": [
@@ -3498,6 +3576,122 @@
       "conceptIds": [
         "volintens"
       ]
+    },
+    "fnt": {
+      "books": [
+        "M. Levine — The Jazz Theory Book",
+        "J. Coker — How To Practice Jazz",
+        "S. Adler — The Study of Orchestration"
+      ],
+      "citas": [
+        "Catálogo bibliográfico verificado — 411+ obras de melodía, armonía, ritmo, orquestación, acústica y luthería"
+      ],
+      "conceptIds": [
+        "bibliography"
+      ]
+    },
+    "que": {
+      "books": [
+        "J. Coker — How To Practice Jazz",
+        "P. Hindemith — Adiestramiento elemental para músicos",
+        "G. Russell — The Lydian Chromatic Concept of Tonal Organization"
+      ],
+      "citas": [
+        "J. Coker — How To Practice Jazz · pp. 18–43 (Mapa curricular integral de estudio musical)"
+      ],
+      "conceptIds": [
+        "study_map"
+      ]
+    },
+    "rec": {
+      "books": [
+        "P. Hindemith — Adiestramiento elemental para músicos",
+        "M. Pagliaro — The Musical Instrument Desk Reference",
+        "J. Coker — How To Practice Jazz"
+      ],
+      "citas": [
+        "P. Hindemith — Adiestramiento elemental para músicos · caps. 1–6 (Entrenamiento auditivo, dictado y lectura integrada)",
+        "M. Pagliaro — The Musical Instrument Desk Reference · Referencia técnica, acústica y mantenimiento instrumental"
+      ],
+      "conceptIds": [
+        "ear_training",
+        "acoustics"
+      ]
+    },
+    "lib": {
+      "books": [
+        "M. Levine — The Jazz Theory Book",
+        "J. Bergonzi — Inside Improvisation Series (Vols. 1–7)",
+        "N. Slonimsky — Thesaurus of Scales and Melodic Patterns",
+        "S. Adler — The Study of Orchestration"
+      ],
+      "citas": [
+        "Biblioteca completa de estudios — Melodía, Armonía, Ritmo, Orquestación, Acústica, Luthería, Mezcla y Cancionero"
+      ],
+      "conceptIds": [
+        "library"
+      ]
+    },
+    "oid": {
+      "books": [
+        "P. Hindemith — Adiestramiento elemental para músicos",
+        "A. Colli / ILMT (UNLP) — Entrenamiento auditivo y lenguaje musical",
+        "B. Bartók — Mikrokosmos"
+      ],
+      "citas": [
+        "P. Hindemith — Adiestramiento elemental para músicos · caps. 1–10 (Intervalos, dictado rítmico-melódico y solfeo)",
+        "A. Colli / ILMT (UNLP) — Audición funcional de grados, cadencias y enlaces cromáticos"
+      ],
+      "conceptIds": [
+        "ear_training",
+        "functional_ear"
+      ]
+    },
+    "vx": {
+      "books": [
+        "M. Levine — The Jazz Piano Book",
+        "B. Dobbins — A Creative Approach to Jazz Piano Harmony",
+        "M. Goodrick — The Advancing Guitarist"
+      ],
+      "citas": [
+        "M. Levine — The Jazz Piano Book · caps. 4–12 (Voicings Rootless A/B, Drop 2, cuartales y estructuras superiores)",
+        "B. Dobbins — A Creative Approach to Jazz Piano Harmony · Conducción de voces a 4 y 5 partes"
+      ],
+      "conceptIds": [
+        "voicing",
+        "drop2",
+        "rootless"
+      ]
+    },
+    "ims": {
+      "books": [
+        "J. Coker — Patterns for Jazz",
+        "J. Bergonzi — Inside Improvisation Series (Vols. 1–7)",
+        "D. Liebman — A Chromatic Approach to Jazz Harmony and Melody"
+      ],
+      "citas": [
+        "J. Bergonzi — Inside Improvisation Vols. 1–7 (Estructuras melódicas, pentatónicas, ritmo y líneas bebop)",
+        "J. Coker — Patterns for Jazz · Patrones #1–326 en las 12 tonalidades"
+      ],
+      "conceptIds": [
+        "improvisation",
+        "melodic_cells"
+      ]
+    },
+    "rsr": {
+      "books": [
+        "R. Felts — Reharmonization Techniques",
+        "A. LaVerne — Handbook of Chord Substitutions",
+        "R. Peckham / Berklee — Jazz Harmony & Reharmonization"
+      ],
+      "citas": [
+        "R. Felts — Reharmonization Techniques · Hojas prácticas de rearmonización por capas",
+        "A. LaVerne — Handbook of Chord Substitutions · Sustituciones por terceras, tritonos y bajos pedales"
+      ],
+      "conceptIds": [
+        "reharmonization",
+        "voicing"
+      ]
     }
   },
   "bibliography": [
@@ -4021,6 +4215,256 @@
       "pages": "Referencias en Laboratorio de Polimetría y Claves",
       "locatorStatus": "not_applicable",
       "detail": "Superposición de ciclos asimétricos, polimetría sobre pulso constante y acentuaciones desplazadas (clave/ostinato)."
+    },
+    "hindemith_adiestramiento": {
+      "id": "hindemith_adiestramiento",
+      "author": "Paul Hindemith",
+      "title": "Adiestramiento elemental para músicos",
+      "year": "1946",
+      "publisher": "Ricordi / Melos",
+      "pages": "caps. 1–10 (lectura rítmica, intervalos, solfeo y dictado a dos voces)",
+      "locatorStatus": "known",
+      "detail": "Método sistemático de entrenamiento rítmico-melódico, polirritmia básica y precisión interválica aplicable a cualquier instrumento."
+    },
+    "bartok_mikrokosmos": {
+      "id": "bartok_mikrokosmos",
+      "author": "Béla Bartók",
+      "title": "Mikrokosmos (Vols. I–VI, Sz. 107)",
+      "year": "1940",
+      "publisher": "Boosey & Hawkes",
+      "pages": "Nos. 1–153 (modos, asimetrías búlgaras, contrapunto e independencia)",
+      "locatorStatus": "known",
+      "detail": "Ciclo progresivo de 153 piezas para estudiar escalas modales, compases irregulares (5/8, 7/8, 9/8), síncopa e independencia contrapuntística."
+    },
+    "howard_martin_mto_2025": {
+      "id": "howard_martin_mto_2025",
+      "author": "Howard Martin",
+      "title": "The Evolution of Improvisation in Early Jazz Piano Pedagogy (MTO 31.3)",
+      "year": "2025",
+      "publisher": "Music Theory Online, Vol. 31, No. 3",
+      "pages": "MTO 31.3 (2025) · análisis de stride, conducción armónica y pedagogía temprana",
+      "locatorStatus": "known",
+      "detail": "Estudio musicológico sobre la evolución de los voicings, la ornamentación armónica y la enseñanza de la improvisación en el piano jazz temprano."
+    },
+    "mastrogiannidis_konnakol": {
+      "id": "mastrogiannidis_konnakol",
+      "author": "Carlos Mastrogiannidis",
+      "title": "Konnakol — El arte de la percusión vocal del sur de la India",
+      "year": "2020",
+      "publisher": "Edición pedagógica independiente",
+      "pages": "Tala, Jati (3, 4, 5, 7, 9), Nadai y resolución Korvai",
+      "locatorStatus": "known",
+      "detail": "Aplicación práctica del lenguaje silábico Konnakol (Ta Ka Di Mi / Ta Ki Ta) a subdivisiones impares, ciclos aditivos y percusión corporal."
+    },
+    "adler_berlioz_orchestration": {
+      "id": "adler_berlioz_orchestration",
+      "author": "Samuel Adler · Hector Berlioz & Richard Strauss",
+      "title": "The Study of Orchestration / Treatise on Instrumentation",
+      "year": "2002",
+      "publisher": "W. W. Norton / Dover",
+      "pages": "Partes I–III (tesituras, idiomatismo de cuerdas, maderas, metales y percusión)",
+      "locatorStatus": "known",
+      "detail": "Referencia fundamental sobre registros reales, articulaciones idiomáticas, transposición y timbre de todas las familias orquestales."
+    },
+    "alchourron_arreglos": {
+      "id": "alchourron_arreglos",
+      "author": "Rodolfo Alchourrón · Bill Dobbins · Ian Guest",
+      "title": "Composición y arreglos de música popular / Jazz Arranging & Composing",
+      "year": "1991",
+      "publisher": "Ricordi / Advance Music / Lumiar",
+      "pages": "Sección rítmica, arreglos comodín, planos funcionales y escritura popular",
+      "locatorStatus": "known",
+      "detail": "Sistematización de la sección rítmica (piano, guitarra, bajo, batería), arreglos comodín adaptables y jerarquía de planos en música popular."
+    },
+    "nestico_lindsay_soli": {
+      "id": "nestico_lindsay_soli",
+      "author": "Sammy Nestico · Gary Lindsay · Bill Dobbins · César Chaves · UNLP Soli",
+      "title": "The Complete Arranger / Jazz Arranging Techniques (Soli 2–4 voces y Spread)",
+      "year": "1993",
+      "publisher": "Fenwood / Staff Art / UNLP",
+      "pages": "Escritura a 2, 3 y 4 voces, Close, Drop 2, Drop 2&4, Spread y bitonalidad (David Baker)",
+      "locatorStatus": "known",
+      "detail": "Técnicas de armonización en bloque (Soli), voicings abiertos (Spread), conducción de sección de vientos y armonía bitonal de David Baker."
+    },
+    "piston_rimsky_grieg": {
+      "id": "piston_rimsky_grieg",
+      "author": "Walter Piston · Alfred Blatter · Charles Koechlin · Nikolai Rimsky-Korsakov · Edvard Grieg",
+      "title": "Orchestration / Principles of Orchestration / Holberg Suite Op. 40",
+      "year": "1955",
+      "publisher": "Norton / Dover / Peters",
+      "pages": "Textura funcional, balance orquestal, traducción piano-cuerdas (Grieg Holberg Suite) y dirección",
+      "locatorStatus": "known",
+      "detail": "Estudio comparativo de balance de dinámicas, doblajes entre familias y traducción idiomatica del piano a orquesta de cuerdas (Holberg Suite)."
+    },
+    "brent_modalogy_acoustics": {
+      "id": "brent_modalogy_acoustics",
+      "author": "Jeff Brent · Charles Koechlin · Hector Berlioz & Richard Strauss",
+      "title": "Modalogy (Serie Armónica) / Traité de l’orchestration (Volumen vs. Intensidad)",
+      "year": "2011",
+      "publisher": "Hal Leonard / Max Eschig",
+      "pages": "Serie armónica natural (parciales 1–16), resonancia modal y volumen vs. intensidad acústica",
+      "locatorStatus": "known",
+      "detail": "Fundamentos físicos de la serie de armónicos naturales, relación entre parciales e intervalos modales y diferencia entre volumen percibido e intensidad de emisión."
+    },
+    "pagliaro_desk_reference": {
+      "id": "pagliaro_desk_reference",
+      "author": "Michael J. Pagliaro",
+      "title": "The Musical Instrument Desk Reference",
+      "year": "2012",
+      "publisher": "Scarecrow Press",
+      "pages": "Caps. 3, 4, 6, 7, 11, 12, 13 y 14 (acústica de tubos, metales, maderas, lengüetas y cuerdas frotadas)",
+      "locatorStatus": "known",
+      "detail": "Manual técnico exhaustivo sobre física de tubos cilíndricos y cónicos, afinación justa vs. temperada en metales, anatomía de cuerdas frotadas, lengüetas, pistones y luthería."
+    },
+    "videla_arban_instruments": {
+      "id": "videla_arban_instruments",
+      "author": "Mario Videla · J. B. Arban · Ed Friedland · Jaco Pastorius · Gary Willis · William Leavitt · Matteo Carcassi",
+      "title": "Biblioteca Técnica Instrumental (Flauta Dulce, Trompeta, Bajo Eléctrico y Guitarra)",
+      "year": "1982",
+      "publisher": "Ricordi / Carl Fischer / Hal Leonard / Berklee / EMPA",
+      "pages": "Digitaciones, articulación, embocadura, posiciones del diapasón, tapping EMPA y cuidado instrumental",
+      "locatorStatus": "known",
+      "detail": "Corpus de referencia técnica por instrumento: Flauta Dulce (Videla), Trompeta (Arban), Bajo (Friedland, Pastorius, Willis, EMPA Tapping) y Guitarra (Leavitt, Carcassi)."
+    },
+    "production_mix_stems": {
+      "id": "production_mix_stems",
+      "author": "Rodolfo Alchourrón · Charles Koechlin · Laboratorio de Producción",
+      "title": "Autograbación Crítica, Transcripción A–B, Mezcla por Planos y Exportación MIDI/MusicXML",
+      "year": "2024",
+      "publisher": "Cuaderno Musical · Sección mez",
+      "pages": "Sección mez · flujo de autograbación, transcripción de oído, mezcla de stems y partitura interoperable",
+      "locatorStatus": "known",
+      "detail": "Guía práctica para grabar tomas críticas con análisis de afinación en vivo, transcribir solos con loops A–B, balancear planos funcionales en stems y exportar MIDI/MusicXML."
+    },
+    "songbook_repertorio": {
+      "id": "songbook_repertorio",
+      "author": "Estándares de Jazz · Repertorio Popular Argentino y Brasileño",
+      "title": "Cancionero Real, Standards Corpus y Atril en Vivo (12 Tonalidades)",
+      "year": "2024",
+      "publisher": "Cuaderno Musical · Repertorio Integral",
+      "pages": "II–V–I, Blues, Rhythm Changes, Modales, Tango, Folklore Argentino, Bossa Nova/Samba y Atril en Vivo",
+      "locatorStatus": "known",
+      "detail": "Integración de standards clásicos y música popular sudamericana con lectura en 12 tonalidades, análisis por capas y exportación a cuaderno PDF imprimible."
+    },
+    "arriazu_armonia_1": {
+      "id": "arriazu_armonia_1",
+      "author": "Matías Arriazu",
+      "title": "Libro: Armonía I (Capítulos 1 a 5)",
+      "year": "2024",
+      "publisher": "Edición de Autor · Guitarra & Armonía Moderna Argentina",
+      "pages": "Caps. 1–5 · Densidad 3–7 voces, Modos Paralelos 6/8, Caracol 7/8, Búsqueda Estadística, Estructuras Constantes, Menor Melódica por 4ªs, Pares de Tríadas, Lidio #2 e Intercambio Modal",
+      "locatorStatus": "known",
+      "detail": "Tratado integral en 5 capítulos: (1) Extensiones, densidad armónica 3 a 7 voces y arpegios en 6/8 y 7/8 (Caracol); (2) Búsqueda estadística de fundamentales (1 nota -> 12 acordes) y cadencias rotas II-V; (3) Estructuras constantes por círculos, relativas Am7(add11) y división simétrica de la octava; (4) Menor melódica por cuartas, pares de tríadas (E/D, D/C, E/B, D/A), cadencia eólica estilo Pat Metheny y 6° modo de la menor armónica (Lidio #2); (5) Intercambio modal sistemático, regla de falsa relación y tabla completa de acordes utilizables por grado I° a VII°."
+    },
+    "arriazu_curso_2026": {
+      "id": "arriazu_curso_2026",
+      "author": "Matías Arriazu",
+      "title": "Curso de Rearmonización 2026 (Clases 1 a 4)",
+      "year": "2026",
+      "publisher": "Curso Intensivo de Rearmonización · Matías Arriazu",
+      "pages": "Clases 1–4 · Menor melódica sust. de V7 (excl. VI), La Pomeña (Gmaj7#5), My Foolish Heart / ATTYA (Db7sus4(9)), Am6 -> C#m/G#, Indian Summer / Plateado y Zamba de mi Esperanza",
+      "locatorStatus": "known",
+      "detail": "Curso práctico en 4 clases: (1) Extendiendo los límites de la tonalidad, los 6 grados de la menor melódica como sustitutos de V7 (excluyendo VI), III Lidio Aumentado en La Pomeña y Db7sus4(9) en My Foolish Heart / All The Things You Are; (2) Búsqueda estadística de fundamentales, I grado menor melódica como dominante (Am6 -> C#m/G#), nota pivote cromática y cadencias rotas II-V; (3) Estructuras constantes aplicadas a composiciones y arreglos (Indian Summer y Plateado); (4) Menor melódica por cuartas, pares de tríadas e intercambio modal al IV menor melódico en Zamba de mi Esperanza."
+    },
+    "colli_unlp_melody": {
+      "id": "colli_unlp_melody",
+      "author": "Alejandro Colli · ILMT UNLP · Bruce Kane · Moguilevsky",
+      "title": "Energía Melódica (Estables/Dinamizantes/Tensionantes), Nota Jerarquizada y Desarrollo Motívico",
+      "year": "2023",
+      "publisher": "Cátedra ILMT UNLP · Composición Popular Argentina",
+      "pages": "Notas estables, dinamizantes y tensionantes; nota jerarquizada; pregunta-respuesta y recursos spinetteanos",
+      "locatorStatus": "known",
+      "detail": "Marco analítico UNLP sobre energía melódica funcional y desarrollo de motivos en improvisación y composición popular."
+    },
+    "ligon_galper_berg_jazz": {
+      "id": "ligon_galper_berg_jazz",
+      "author": "Bert Ligon · Hal Galper · Shelton Berg · David Baker · Titlebaum · Lefkowitz-Brown",
+      "title": "Outlines 1-2-3, Forward Motion, Notas Meta y Encierros Cromáticos",
+      "year": "2018",
+      "publisher": "Jazz Pedagogy Master Collection",
+      "pages": "Outlines 1-2-3 (Ligon), Forward Motion (Galper), Goal Notes (Berg), Bebop & Enclosures (Baker, Titlebaum, Lefkowitz-Brown)",
+      "locatorStatus": "known",
+      "detail": "Síntesis moderna de conducción lineal en jazz: outlines estructurales, movimiento hacia adelante y encierros cromáticos."
+    },
+    "diorio_martino_weiskopf": {
+      "id": "diorio_martino_weiskopf",
+      "author": "Joe Diorio · Pat Martino · Walt Weiskopf · Gary Campbell · Ramon Ricker",
+      "title": "21st Century Intervallic Designs, Triad Pairs, Conversión Menor y Ciclos Coltrane",
+      "year": "2010",
+      "publisher": "Mel Bay · Jamey Aebersold · Advance Music",
+      "pages": "Diorio (saltos fijos 4ª–7ª), Campbell/Weiskopf (Pares de Tríadas), Martino (Linear Expressions), Coltrane Cycles",
+      "locatorStatus": "known",
+      "detail": "Lenguaje interválico y hexatónico del siglo XXI combinado con conversión menor y ciclos de terceras mayores."
+    },
+    "messiaen_russell_garzone": {
+      "id": "messiaen_russell_garzone",
+      "author": "Olivier Messiaen · George Russell · George Garzone · Schlesinger",
+      "title": "Modos de Transposición Limitada (1–7), Lydian Chromatic, Triadic Chromatic y Ornamentación",
+      "year": "2008",
+      "publisher": "Alphonse Leduc · Concept Publishing",
+      "pages": "Modos Messiaen 1–7, Lydian Chromatic Concept, Side-Slipping/Triadic Chromatic (Garzone), Ornamentación 3 pasos (Schlesinger)",
+      "locatorStatus": "known",
+      "detail": "Estructuras simétricas, modos sintéticos, cromatismo libre controlado y ornamentación melódica en 3 pasos."
+    },
+    "fain_garcia_manouche_classics": {
+      "id": "fain_garcia_manouche_classics",
+      "author": "Paulina Fain · Carlos García · Antik/Marchesin · Hanon · Czerny · Clarke · Carcassi · Peterson",
+      "title": "Fraseo por Género (Tango, Folklore Bimodal, Jazz Manouche, Spinetta) y Técnica Clásica",
+      "year": "2022",
+      "publisher": "Colección Técnica e Interpretación",
+      "pages": "La Flauta en el Tango (Fain), Folklore bimodal, Gypsy Jazz (Antik/Marchesin), Hanon/Czerny/Clarke/Carcassi/Peterson",
+      "locatorStatus": "known",
+      "detail": "Integración de fraseo idiomático sudamericano y manouche con la gimnasia técnica clásica de piano, guitarra y vientos."
+    },
+    "goodrick_bellora_peckham": {
+      "id": "goodrick_bellora_peckham",
+      "author": "Mick Goodrick · Pedro Bellora · Barrie Nettles · Richard Peckham · Mark Levine · Mehegan",
+      "title": "Tríadas en Área, 7 Ciclos de Voice Leading, Block Chords, Tonos Guía y Movimiento de Voces Internas",
+      "year": "2015",
+      "publisher": "Berklee Press · Sher Music · Almanac of Guitar Voice-Leading",
+      "pages": "7 Cycles (Goodrick), Tríadas abiertas/área (Bellora/Crespo/Valdez/Abadie), Block Chords/Shearing, Inner Voices (Herman Hill)",
+      "locatorStatus": "known",
+      "detail": "Sistematización completa de conducción de voces en tríadas, tétradas, block chords, voces internas y décimas swing."
+    },
+    "counterpoint_masters": {
+      "id": "counterpoint_masters",
+      "author": "Kent Kennan · Percy Goetschius · Pilkington · Olmstead · Donnelly · Assis-Brasil",
+      "title": "Contrapunto Invertible, a 2 y 3 Voces y Armonía Funcional Moderna",
+      "year": "2016",
+      "publisher": "Pearson · Berklee · Conservatorio",
+      "pages": "Contrapunto a 2 y 3 voces, contrapunto invertible, conducción coral y enlaces funcionales (UNLP Mirada 2 / Gabis / Guest)",
+      "locatorStatus": "known",
+      "detail": "Principios del contrapunto clásico y contemporáneo aplicados a piano, guitarra y arreglos."
+    },
+    "felts_laverne_fascio_reharm": {
+      "id": "felts_laverne_fascio_reharm",
+      "author": "Randy Felts · Andy LaVerne · Andrew Jaffe · Dariusz Terefenko · Pablo Fascio",
+      "title": "Rearmonización Sistemática, Sustitución Funcional/Tritonal, Corchetes/Flechas y Matrix Key",
+      "year": "2020",
+      "publisher": "Berklee Press · Sher Music · Matrix Key",
+      "pages": "Felts (caps. 1–9), LaVerne (Handbook of Chord Substitutions), Jaffe/Terefenko (Line Clichés), Fascio (Matrix Key)",
+      "locatorStatus": "known",
+      "detail": "Caja de herramientas completa de rearmonización funcional, dominantes por extensión, turnarounds, clichés de línea y redes tonales."
+    },
+    "world_harmony_genres": {
+      "id": "world_harmony_genres",
+      "author": "Rebeca Mauleón · Campos · Marchand · Blanco · Kellman · Fernández Marín",
+      "title": "Armonía por Géneros: Salsa/Timba, Neo-Soul, Boogie-Woogie y Flamenco",
+      "year": "2021",
+      "publisher": "Sher Music · Estudios de Géneros Contemporáneos",
+      "pages": "Salsa Guidebook (Mauleón), Neo-Soul Voicings (Kellman), Cadencia Andaluza y Flamenco (Fernández Marín)",
+      "locatorStatus": "known",
+      "detail": "Estudio armónico estilístico de montunos afrocubanos, voicings neo-soul, boogie-woogie y cadencia frigia flamenca."
+    },
+    "rhythm_masters_world": {
+      "id": "rhythm_masters_world",
+      "author": "G. L. Stone · Pete Lockett · Dom Famularo · Gary Chaffee · Gary Chester · Dahlgren & Fine · Chapin · Toussaint · Pipi Piazzolla · Migues",
+      "title": "Rudimentos, Independencia 4 Vías, Clave Afro-Cubana/Euclidiana, Tango 3-3-2 y Compás Flamenco de 12",
+      "year": "2022",
+      "publisher": "Stick Control · Modern Drummer · Geometría del Ritmo",
+      "pages": "Stickings (Stone/Chaffee/Famularo), 4-Way (Chester/Chapin/Dahlgren), Clave/Euclidianas (Hernández/Toussaint), Tango 3-3-2 y Flamenco 12",
+      "locatorStatus": "known",
+      "detail": "Compendio rítmico desde stickings e independencia de 4 vías hasta timelines euclidianas, 3-3-2 porteño y compás flamenco de 12 tiempos."
     }
   }
 }

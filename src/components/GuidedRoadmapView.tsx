@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { Suspense, lazy, useEffect, useMemo, useState } from "react";
 import {
   ArrowRight,
   BookOpen,
@@ -7,9 +7,13 @@ import {
   ChevronDown,
   ChevronUp,
   Clock,
+  Compass,
+  GitBranch,
+  Layers,
   Pause,
   Play,
   RotateCcw,
+  Route,
   StickyNote,
 } from "lucide-react";
 import { getCatalogBundle } from "../catalog/masterCatalog";
@@ -30,6 +34,22 @@ import { SECTION_BY_ID } from "../lib/data";
 import { loadProgress, type StudyProgress } from "../lib/storage";
 import { SkillTreeMapPanel } from "./SkillTreeMapPanel";
 import { StudyPathsHub, type RequestedStudyTopic } from "./StudyPathsHub";
+import { ViewLoadingFallback } from "./ViewLoadingFallback";
+
+const ConceptView = lazy(() =>
+  import("./ConceptView").then((m) => ({ default: m.ConceptView }))
+);
+const ConceptTreeView = lazy(() =>
+  import("./ConceptTreeView").then((m) => ({ default: m.ConceptTreeView }))
+);
+const StudyPathView = lazy(() =>
+  import("./StudyPathView").then((m) => ({ default: m.StudyPathView }))
+);
+const MechanicalPracticeView = lazy(() =>
+  import("./MechanicalPracticeView").then((m) => ({ default: m.MechanicalPracticeView }))
+);
+
+type RoadmapV2View = "paths8" | "branching" | "tree" | "concept" | "mecanica";
 
 export type StudyLevel = "inicial" | "intermedio" | "avanzado";
 export type MasterPlanMonth = 1 | 2 | 3 | 4 | 5 | 6;
@@ -215,6 +235,13 @@ export function GuidedRoadmapView({
   const [timerRunning, setTimerRunning] = useState(false);
   const [showFullDailyPlan, setShowFullDailyPlan] = useState(false);
   const [showClassicOverview, setShowClassicOverview] = useState(false);
+  const [roadmapV2View, setRoadmapV2View] = useState<RoadmapV2View>("paths8");
+  const [focusedConceptId, setFocusedConceptId] = useState<string | null>(null);
+  const [mechanicalTarget, setMechanicalTarget] = useState<{
+    conceptId: string;
+    exerciseId?: string;
+    key?: "C" | "Db" | "D" | "Eb" | "E" | "F" | "F#" | "G" | "Ab" | "A" | "Bb" | "B";
+  } | null>(null);
 
   const effectiveProgress = useMemo(
     () => progress ?? loadProgress(),
@@ -634,8 +661,112 @@ export function GuidedRoadmapView({
       : instLabelFromProfile(activeInstrumentChoice);
 
   return (
-    <div className="w-full max-w-[1200px] mx-auto px-4 sm:px-6 md:px-8 py-6 md:py-10 space-y-8 overflow-x-hidden">
-      {/* 0. Vista principal limpia: Los 3 Caminos + Planificador Diario de Jerry Coker */}
+    <div className="w-full max-w-[1200px] mx-auto px-4 sm:px-6 md:px-8 py-6 md:py-10 space-y-6 overflow-x-hidden">
+      {/* Navegación rápida v2.0 dentro de Mi Mapa */}
+      <div
+        className="flex flex-wrap items-center gap-1.5 p-1.5 bg-surface border border-line rounded-2xl"
+        role="tablist"
+        aria-label="Vistas de Mi Mapa de Estudio"
+      >
+        {(
+          [
+            { id: "paths8" as const, label: "8 Caminos de Estudio", icon: BookOpen },
+            { id: "branching" as const, label: "Camino Ramificado", icon: Route },
+            { id: "tree" as const, label: "Árbol de Conceptos (DAG / Radial)", icon: GitBranch },
+            { id: "concept" as const, label: "Concepto Compartido", icon: Layers },
+            { id: "mecanica" as const, label: "Mecánica → Impro → Tocar", icon: Compass },
+          ]
+        ).map((tab) => {
+          const Icon = tab.icon;
+          const active = roadmapV2View === tab.id;
+          return (
+            <button
+              key={tab.id}
+              type="button"
+              role="tab"
+              aria-selected={active}
+              onClick={() => setRoadmapV2View(tab.id)}
+              className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold transition-colors cursor-pointer whitespace-nowrap ${
+                active
+                  ? "bg-accent text-white shadow-xs"
+                  : "text-muted hover:text-ink hover:bg-subtle"
+              }`}
+            >
+              <Icon className="w-3.5 h-3.5" />
+              <span>{tab.label}</span>
+            </button>
+          );
+        })}
+      </div>
+
+      {roadmapV2View === "branching" && (
+        <Suspense fallback={<ViewLoadingFallback label="Cargando camino ramificado..." compact />}>
+          <StudyPathView
+            onOpenConcept={(cid) => {
+              setFocusedConceptId(cid);
+              setRoadmapV2View("concept");
+            }}
+            onPracticeMechanical={(cid, exId, k) => {
+              setFocusedConceptId(cid);
+              setMechanicalTarget({ conceptId: cid, exerciseId: exId, key: k });
+              setRoadmapV2View("mecanica");
+            }}
+          />
+        </Suspense>
+      )}
+
+      {roadmapV2View === "tree" && (
+        <Suspense fallback={<ViewLoadingFallback label="Cargando árbol de conceptos..." compact />}>
+          <ConceptTreeView
+            initialConceptId={focusedConceptId}
+            progress={effectiveProgress}
+            onOpenConcept={(cid) => {
+              setFocusedConceptId(cid);
+              setRoadmapV2View("concept");
+            }}
+          />
+        </Suspense>
+      )}
+
+      {roadmapV2View === "concept" && (
+        <Suspense fallback={<ViewLoadingFallback label="Cargando concepto compartido..." compact />}>
+          <ConceptView
+            conceptId={focusedConceptId}
+            onSelectConcept={(cid) => setFocusedConceptId(cid)}
+            onBack={() => setRoadmapV2View("tree")}
+            onOpenInTree={(cid) => {
+              setFocusedConceptId(cid);
+              setRoadmapV2View("tree");
+            }}
+            onOpenSection={onReadTheory}
+            onPracticeMechanical={(cid, exId, k) => {
+              setFocusedConceptId(cid);
+              setMechanicalTarget({ conceptId: cid, exerciseId: exId, key: k });
+              setRoadmapV2View("mecanica");
+            }}
+          />
+        </Suspense>
+      )}
+
+      {roadmapV2View === "mecanica" && (
+        <Suspense fallback={<ViewLoadingFallback label="Cargando Modo Mecánica..." compact />}>
+          <MechanicalPracticeView
+            initialConceptId={mechanicalTarget?.conceptId ?? focusedConceptId}
+            initialExerciseId={mechanicalTarget?.exerciseId}
+            initialKey={mechanicalTarget?.key ?? "F"}
+            onBack={() => setRoadmapV2View("concept")}
+            onOpenConcept={(cid) => {
+              setFocusedConceptId(cid);
+              setRoadmapV2View("concept");
+            }}
+            onLogMinutes={onLogMinutes}
+          />
+        </Suspense>
+      )}
+
+      {roadmapV2View === "paths8" && (
+        <>
+      {/* 0. Vista principal limpia: Los 8 Caminos + Planificador Diario de Jerry Coker */}
       <StudyPathsHub
         activeKeyPc={activeKeyPc}
         onChangeKeyPc={setActiveKeyPc}
@@ -1079,6 +1210,8 @@ export function GuidedRoadmapView({
           </div>
         )}
       </div>
+        </>
+      )}
     </div>
   );
 }

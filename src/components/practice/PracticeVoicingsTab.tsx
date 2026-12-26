@@ -11,7 +11,9 @@ import {
   playBassNote,
   playChord,
   playPianoNote,
+  startChordDrone,
   stopAllAudio,
+  stopDrone,
 } from "../../lib/audio";
 import type { PracticeConfig as LegacyPracticeConfig } from "../../lib/data";
 import type { InstrumentProfile } from "../../context/InstrumentContext";
@@ -23,6 +25,7 @@ import {
 } from "../../lib/pianoEngine";
 import {
   generateFretboardPattern,
+  TUNINGS,
   type BassFingeringStyle,
   type BassHarmonyPreset,
   type FingeringSystem,
@@ -40,7 +43,21 @@ import { GoodrickCyclesPanel } from "../GoodrickCyclesPanel";
 import { ChordFlashcardGym } from "../ChordFlashcardGym";
 import { DropVoicingLab } from "../DropVoicingLab";
 import { PedagogicalHeader } from "../PedagogicalHeader";
-import { AdaptiveInstrumentScore } from "../AdaptiveInstrumentScore";
+import { AdaptiveInstrumentScore, type AdaptiveScoreEvent } from "../AdaptiveInstrumentScore";
+import { buildScalePassageMidis, solveOptimalFingering } from "../../lib/pianoFingeringHelper";
+import {
+  BASE_CHORD_OPTIONS,
+  CARDINALITY_FILTERS,
+  SCALES_CATALOG,
+  TRAVERSAL_MODE_OPTIONS,
+  buildTraversalEvents,
+  classifyMelodicEnergy,
+  filterScalesCatalog,
+  rotateScaleIntervals,
+  type BaseChordQuality,
+  type ScaleCardinalityFilter,
+  type TraversalModeId,
+} from "../../data/scalesAndTraversalsCatalog";
 
 export type VoicingToolId =
   | "universal"
@@ -101,11 +118,133 @@ const PIANO_VOICING_OPTIONS: Array<{ id: PianoVoicingMode; label: string; tip: s
 ];
 
 const PIANO_SCALE_APPROACH_OPTIONS: Array<{ id: PianoScaleApproach; label: string; tip: string }> = [
-  { id: "one_hand", label: "1 mano", tip: "Foco en paso de pulgar 1-2-3 / 1-2-3-4 en una octava." },
-  { id: "two_hands_parallel", label: "2 manos paralelo", tip: "Ambas manos a distancia de octava vigilando cruce de dedos." },
-  { id: "two_hands_contrary", label: "2 manos contrario", tip: "Movimiento simétrico opuesto desde la tónica central." },
-  { id: "thirds_sixths_tenths", label: "3ªs / 6ªs / 10ªs", tip: "Escala armonizada por intervalos paralelos entre LH y RH." },
+  { id: "one_hand", label: "1 Mano (Sol)", tip: "Solo mano derecha en Clave de Sol, sin repetir la nota pivote." },
+  { id: "two_hands_parallel", label: "2 Manos · Octavas Paralelas", tip: "MD (C4→C5→C4) + MI una octava abajo (C3→C4→C3)." },
+  { id: "parallel_tenths", label: "2 Manos · Paralelo a 10ªs", tip: "MI arranca en tónica grave y MD una 10ª diatónica arriba." },
+  { id: "two_hands_contrary", label: "2 Manos · Movimiento Contrario", tip: "MD sube mientras MI baja en espejo simétrico diatónico." },
+  { id: "canon_2beats", label: "2 Manos · Canon (Desfase 2 tiempos)", tip: "MD inicia en tiempo 1; MI entra 2 tiempos después tras silencio de blanca." },
+  { id: "cross_speed_2_1", label: "2 Manos · Velocidad Cruzada (2:1)", tip: "MD toca 2 octavas en corcheas mientras MI toca 1 octava en negras." },
 ];
+
+type ScoreDur = "w" | "h" | "q" | "8" | "16";
+
+function durationToBeatsLocal(dur?: string): number {
+  if (dur === "w") return 4;
+  if (dur === "h") return 2;
+  if (dur === "q") return 1;
+  if (dur === "8") return 0.5;
+  if (dur === "16") return 0.25;
+  return 0.5;
+}
+
+function appendRestsForBeats(events: AdaptiveScoreEvent[], targetExtraBeats: number): AdaptiveScoreEvent[] {
+  let rem = targetExtraBeats;
+  if (rem < 0.25 - 1e-6) return events;
+  const out = [...events];
+  while (rem >= 0.25 - 1e-6) {
+    if (rem >= 4 - 1e-6) {
+      out.push({ midis: [], duration: "w", isRest: true });
+      rem -= 4;
+    } else if (rem >= 2 - 1e-6) {
+      out.push({ midis: [], duration: "h", isRest: true });
+      rem -= 2;
+    } else if (rem >= 1 - 1e-6) {
+      out.push({ midis: [], duration: "q", isRest: true });
+      rem -= 1;
+    } else if (rem >= 0.5 - 1e-6) {
+      out.push({ midis: [], duration: "8", isRest: true });
+      rem -= 0.5;
+    } else {
+      out.push({ midis: [], duration: "16", isRest: true });
+      rem -= 0.25;
+    }
+  }
+  return out;
+}
+
+/**
+ * Pads events so total beats equals `targetBeats` (default: next exact multiple of 4 beats).
+ */
+function padEventsToExactBeats(events: AdaptiveScoreEvent[], targetBeats?: number): AdaptiveScoreEvent[] {
+  if (events.length === 0) return events;
+  const beats = events.reduce((sum, ev) => sum + durationToBeatsLocal(ev.duration), 0);
+  const goal = targetBeats ?? Math.ceil(beats / 4 - 1e-6) * 4;
+  return appendRestsForBeats(events, goal - beats);
+}
+
+/**
+ * Returns the diatonic MIDI pitch at `degreeOffset` steps above/below `rootMidi`.
+ */
+function getDiatonicMidi(rootMidi: number, uniqueIv: number[], degreeOffset: number): number {
+  const n = uniqueIv.length;
+  const oct = Math.floor(degreeOffset / n);
+  const idx = ((degreeOffset % n) + n) % n;
+  return rootMidi + oct * 12 + uniqueIv[idx];
+}
+
+function noteNameFromMidi(midi: number): string {
+  return NOTE_NAMES[((midi % 12) + 12) % 12];
+}
+
+interface TimelinePlaybackStep {
+  beat: number;
+  stepBeats: number;
+  attackMidis: number[];
+  rhMidis: number[];
+  lhMidis: number[];
+  activeRhIdx: number;
+  activeLhIdx: number;
+}
+
+function buildBeatAlignedTimeline(
+  rhEvents: AdaptiveScoreEvent[],
+  lhEvents: AdaptiveScoreEvent[]
+): TimelinePlaybackStep[] {
+  interface Placed {
+    startBeat: number;
+    endBeat: number;
+    midis: number[];
+    idx: number;
+  }
+  const placeStream = (list: AdaptiveScoreEvent[]): Placed[] => {
+    const out: Placed[] = [];
+    let b = 0;
+    list.forEach((ev, idx) => {
+      const dur = durationToBeatsLocal(ev.duration);
+      if (!ev.isRest && ev.midis.length > 0) {
+        out.push({ startBeat: b, endBeat: b + dur, midis: ev.midis, idx });
+      }
+      b += dur;
+    });
+    return out;
+  };
+  const rhPlaced = placeStream(rhEvents);
+  const lhPlaced = placeStream(lhEvents);
+  const beatSet = new Set<number>();
+  for (const p of rhPlaced) beatSet.add(Math.round(p.startBeat * 100) / 100);
+  for (const p of lhPlaced) beatSet.add(Math.round(p.startBeat * 100) / 100);
+  const sortedBeats = Array.from(beatSet).sort((a, b) => a - b);
+
+  return sortedBeats.map((beat, i) => {
+    const rhHit = rhPlaced.find((p) => Math.abs(p.startBeat - beat) < 1e-4);
+    const lhHit = lhPlaced.find((p) => Math.abs(p.startBeat - beat) < 1e-4);
+    const rhActive = rhPlaced.find((p) => p.startBeat <= beat + 1e-4 && beat < p.endBeat - 1e-4);
+    const lhActive = lhPlaced.find((p) => p.startBeat <= beat + 1e-4 && beat < p.endBeat - 1e-4);
+    const nextBeat = sortedBeats[i + 1];
+    const lastEnd = Math.max(rhActive?.endBeat ?? beat, lhActive?.endBeat ?? beat, beat + 0.5);
+    const stepBeats = nextBeat !== undefined ? Math.max(0.25, nextBeat - beat) : Math.max(0.5, lastEnd - beat);
+    const attackMidis = Array.from(new Set([...(lhHit?.midis ?? []), ...(rhHit?.midis ?? [])]));
+    return {
+      beat,
+      stepBeats,
+      attackMidis,
+      rhMidis: rhActive?.midis ?? [],
+      lhMidis: lhActive?.midis ?? [],
+      activeRhIdx: rhActive?.idx ?? -1,
+      activeLhIdx: lhActive?.idx ?? -1,
+    };
+  });
+}
 
 export interface PracticeVoicingsTabProps {
   instrumentProfile: InstrumentProfile;
@@ -175,8 +314,117 @@ export function PracticeVoicingsTab({
   const [pianoPlaying, setPianoPlaying] = useState(false);
   const pianoTimerRef = useRef<number | null>(null);
 
-  const presetList = explorerMode === "acorde" ? CHORD_PRESETS : SCALE_PRESETS;
-  const activePreset = presetList.find((p) => p.id === presetId) ?? presetList[0];
+  // Melody & Improvisation Consolidation controls
+  const [cardinalityFilter, setCardinalityFilter] = useState<ScaleCardinalityFilter>("all");
+  const [scaleSearch, setScaleSearch] = useState("");
+  const [baseChordQuality, setBaseChordQuality] = useState<BaseChordQuality>("Maj7");
+  const [chordDroneOn, setChordDroneOn] = useState(false);
+  const [showEnergyColli, setShowEnergyColli] = useState(false);
+  const [startDegreeIdx, setStartDegreeIdx] = useState(0);
+  const [traversalMode, setTraversalMode] = useState<TraversalModeId>("scale_mode");
+  const [autoAccelOn, setAutoAccelOn] = useState(false);
+  const [accelBpm, setAccelBpm] = useState<number>(fretBpm);
+  const [playbackLoops, setPlaybackLoops] = useState(0);
+  const accelBpmRef = useRef<number>(fretBpm);
+  const autoAccelRef = useRef<boolean>(false);
+
+  useEffect(() => {
+    setAccelBpm(fretBpm);
+    accelBpmRef.current = fretBpm;
+  }, [fretBpm]);
+
+  useEffect(() => {
+    autoAccelRef.current = autoAccelOn;
+  }, [autoAccelOn]);
+
+  const effectiveScaleApproach: PianoScaleApproach =
+    pianoScaleApproach === "thirds_sixths_tenths" ? "parallel_tenths" : pianoScaleApproach;
+
+  const filteredCatalogScales = useMemo(
+    () => filterScalesCatalog(cardinalityFilter, scaleSearch),
+    [cardinalityFilter, scaleSearch]
+  );
+
+  const presetList = useMemo(() => {
+    if (explorerMode === "acorde") return CHORD_PRESETS;
+    // Merge catalog entries matching active cardinality/search first, keeping fallback to SCALE_PRESETS
+    if (filteredCatalogScales.length > 0) {
+      return filteredCatalogScales.map((sc) => ({
+        id: sc.id,
+        label: `${sc.label} (${sc.cardinality}n)`,
+        intervals: sc.intervals,
+        desc: `${sc.formula} · ${sc.author}`,
+        author: sc.author,
+        book: sc.book,
+        cardinality: sc.cardinality,
+        suggestedChord: sc.suggestedChord,
+      }));
+    }
+    return SCALE_PRESETS;
+  }, [explorerMode, filteredCatalogScales]);
+
+  const activePreset = useMemo(() => {
+    if (explorerMode === "acorde") {
+      return CHORD_PRESETS.find((p) => p.id === presetId) ?? CHORD_PRESETS[0];
+    }
+    const inFiltered = presetList.find((p) => p.id === presetId);
+    if (inFiltered) return inFiltered;
+    const inCatalog = SCALES_CATALOG.find((s) => s.id === presetId);
+    if (inCatalog && cardinalityFilter === "all" && !scaleSearch.trim()) {
+      return {
+        id: inCatalog.id,
+        label: `${inCatalog.label} (${inCatalog.cardinality}n)`,
+        intervals: inCatalog.intervals,
+        desc: `${inCatalog.formula} · ${inCatalog.author}`,
+      };
+    }
+    return presetList[0] ?? SCALE_PRESETS[0];
+  }, [explorerMode, presetId, presetList, cardinalityFilter, scaleSearch]);
+
+  const baseUniqueScalePcs = useMemo(
+    () =>
+      Array.from(
+        new Set(activePreset.intervals.map((iv) => ((iv % 12) + 12) % 12))
+      ).sort((a, b) => a - b),
+    [activePreset.intervals]
+  );
+
+  // Clamp startDegreeIdx when switching to a smaller cardinality scale
+  useEffect(() => {
+    if (startDegreeIdx >= baseUniqueScalePcs.length) {
+      setStartDegreeIdx(0);
+    }
+  }, [baseUniqueScalePcs.length, startDegreeIdx]);
+
+  const rotationInfo = useMemo(
+    () => rotateScaleIntervals(activePreset.intervals, startDegreeIdx),
+    [activePreset.intervals, startDegreeIdx]
+  );
+
+  // Manage fixed chord drone cleanly
+  useEffect(() => {
+    if (!chordDroneOn) {
+      stopDrone();
+      return;
+    }
+    const def = BASE_CHORD_OPTIONS.find((c) => c.id === baseChordQuality) ?? BASE_CHORD_OPTIONS[0];
+    const safeRoot = ((Math.round(rootPc) % 12) + 12) % 12;
+    startChordDrone(def.droneVoicing.map((off) => 48 + safeRoot + off), 0.085);
+    return () => {
+      stopDrone();
+    };
+  }, [chordDroneOn, baseChordQuality, rootPc]);
+
+  useEffect(() => {
+    const onStop = () => setChordDroneOn(false);
+    window.addEventListener(STOP_ALL_AUDIO_EVENT, onStop);
+    return () => window.removeEventListener(STOP_ALL_AUDIO_EVENT, onStop);
+  }, []);
+
+  const activeCatalogMeta = useMemo(
+    () => SCALES_CATALOG.find((s) => s.id === activePreset.id) ?? null,
+    [activePreset.id]
+  );
 
   const highlightedMidis = useMemo(() => {
     const base = 60 + rootPc;
@@ -270,6 +518,227 @@ export function PracticeVoicingsTab({
     });
   }, [rootPc, activePreset.intervals, pianoOctaves, movementPattern]);
 
+  const pianoModePassage = useMemo<{
+    rhEvents: AdaptiveScoreEvent[];
+    lhEvents: AdaptiveScoreEvent[];
+    timeline: TimelinePlaybackStep[];
+    steps: PianoStep[];
+    singleHandOnly?: "RH" | "LH";
+    previewRh: number[];
+    previewLh: number[];
+    noteCount: number;
+    hasTwoHands: boolean;
+  }>(() => {
+    const uniqueIv = Array.from(
+      new Set(activePreset.intervals.map((iv) => ((iv % 12) + 12) % 12))
+    ).sort((a, b) => a - b);
+    const rootMidi = 60 + (((Math.round(rootPc) % 12) + 12) % 12);
+    const degreeCount = uniqueIv.length * pianoOctaves;
+
+    const toSteps = (rhMidis: number[], lhMidis: number[]): PianoStep[] => {
+      const rhFingers = solveOptimalFingering(rhMidis, "RH", [], "academic");
+      const lhFingers =
+        lhMidis.length === rhMidis.length
+          ? solveOptimalFingering(lhMidis, "LH", [], "academic")
+          : solveOptimalFingering(
+              rhMidis.map((m) => m - 12),
+              "LH",
+              [],
+              "academic"
+            );
+      const blackPcs = new Set([1, 3, 6, 8, 10]);
+      return rhMidis.map((m, i) => {
+        const pc = ((m % 12) + 12) % 12;
+        const semi = (((m - rootMidi) % 12) + 12) % 12;
+        const degIdx = uniqueIv.indexOf(semi);
+        return {
+          index: i,
+          midi: m,
+          noteName: noteNameFromMidi(m),
+          isBlack: blackPcs.has(pc),
+          degree: degIdx >= 0 ? degIdx + 1 : 1,
+          fingerRH: rhFingers[i] ?? 1,
+          fingerLH: lhFingers[i] ?? 5,
+          duration: i === rhMidis.length - 1 ? 1 : 0.5,
+        };
+      });
+    };
+
+    const formatEventLabel = (midi: number, fallback?: string): string => {
+      const noteName = fallback ?? noteNameFromMidi(midi);
+      if (!showEnergyColli) return noteName;
+      const semiFromChordRoot = (((midi - (60 + rootPc)) % 12) + 12) % 12;
+      const energy = classifyMelodicEnergy(semiFromChordRoot, baseChordQuality);
+      return `${noteName}${energy.symbol}`;
+    };
+
+    const mkEvents = (midis: number[], durLast: ScoreDur = "q", durBody: ScoreDur = "8", showLabels = true): AdaptiveScoreEvent[] =>
+      midis.map((m, i) => ({
+        midis: [m],
+        duration: i === midis.length - 1 ? durLast : durBody,
+        ...(showLabels ? { label: formatEventLabel(m) } : {}),
+      }));
+
+    const finalize = (
+      rhRaw: AdaptiveScoreEvent[],
+      lhRaw: AdaptiveScoreEvent[],
+      steps: PianoStep[],
+      previewRh: number[],
+      previewLh: number[],
+      noteCount: number,
+      singleHandOnly?: "RH" | "LH"
+    ) => {
+      const hasTwoHands = lhRaw.some((e) => !e.isRest && e.midis.length > 0);
+      const rhBeats = rhRaw.reduce((s, e) => s + durationToBeatsLocal(e.duration), 0);
+      const lhBeats = lhRaw.reduce((s, e) => s + durationToBeatsLocal(e.duration), 0);
+      const targetBeats = Math.max(4, Math.ceil(Math.max(rhBeats, lhBeats) / 4 - 1e-6) * 4);
+      const rhEvents = padEventsToExactBeats(rhRaw, targetBeats);
+      const lhEvents = hasTwoHands ? padEventsToExactBeats(lhRaw, targetBeats) : [];
+      const timeline = buildBeatAlignedTimeline(rhEvents, lhEvents);
+      return {
+        rhEvents,
+        lhEvents,
+        timeline,
+        steps,
+        singleHandOnly: hasTwoHands ? undefined : singleHandOnly ?? "RH",
+        previewRh,
+        previewLh,
+        noteCount,
+        hasTwoHands,
+      };
+    };
+
+    // 0. Cyclic Chains, Chord Traversals, or 7 Arpegio+Escala variants
+    if (traversalMode !== "scale_mode") {
+      const generated = buildTraversalEvents(
+        traversalMode,
+        rootPc,
+        activePreset.intervals,
+        startDegreeIdx,
+        4
+      );
+      const rhRaw: AdaptiveScoreEvent[] = generated.events.map((ev) => {
+        if (ev.isRest) return { midis: [], duration: ev.duration, isRest: true };
+        const label =
+          ev.midis.length > 1
+            ? ev.label
+            : showEnergyColli
+            ? formatEventLabel(ev.midis[0], ev.label)
+            : ev.label;
+        return { midis: ev.midis, duration: ev.duration, label };
+      });
+      const flatPreview = generated.events
+        .filter((e) => !e.isRest && e.midis.length > 0)
+        .map((e) => e.midis[0]);
+      return finalize(
+        rhRaw,
+        [],
+        toSteps(flatPreview, []),
+        flatPreview,
+        [],
+        flatPreview.length,
+        "RH"
+      );
+    }
+
+    // Apply starting-note rotation while keeping the exact scale & fixed chord drone
+    const effRootPc = (rootPc + rotationInfo.startOffset) % 12;
+    const effIntervals = rotationInfo.rotatedIntervals;
+    const effRootMidi = 60 + effRootPc;
+    const effUniqueIv = Array.from(
+      new Set(effIntervals.map((iv) => ((iv % 12) + 12) % 12))
+    ).sort((a, b) => a - b);
+
+    // 1. 1 Mano (Sol): RH only, zero duplicate pivot
+    if (effectiveScaleApproach === "one_hand") {
+      const rhMidis = buildScalePassageMidis(effRootPc, effIntervals, 4, pianoOctaves);
+      return finalize(mkEvents(rhMidis), [], toSteps(rhMidis, []), rhMidis, [], rhMidis.length, "RH");
+    }
+
+    // Helper override for 2-hand rotated runs
+    const runRotatedTwoHand = (rhMidis: number[], lhMidis: number[], rhRaw?: AdaptiveScoreEvent[]) =>
+      finalize(
+        rhRaw ?? mkEvents(rhMidis),
+        mkEvents(lhMidis, "q", "8", false),
+        toSteps(rhMidis, lhMidis),
+        rhMidis,
+        lhMidis,
+        rhMidis.length
+      );
+
+    if (effectiveScaleApproach === "two_hands_parallel") {
+      const rhMidis = buildScalePassageMidis(effRootPc, effIntervals, 4, pianoOctaves);
+      const lhMidis = rhMidis.map((m) => m - 12);
+      return runRotatedTwoHand(rhMidis, lhMidis);
+    }
+
+    if (effectiveScaleApproach === "parallel_tenths") {
+      const upDegrees: number[] = [];
+      for (let d = 0; d <= effUniqueIv.length * pianoOctaves; d++) upDegrees.push(d);
+      const degrees = [...upDegrees, ...upDegrees.slice(0, -1).reverse()];
+      const lhMidis = degrees.map((d) => getDiatonicMidi(effRootMidi - 12, effUniqueIv, d));
+      const rhMidis = degrees.map((d) => getDiatonicMidi(effRootMidi - 12, effUniqueIv, d + 9));
+      const rhRaw: AdaptiveScoreEvent[] = rhMidis.map((m, i) => ({
+        midis: [m],
+        duration: i === rhMidis.length - 1 ? "q" : "8",
+        label: showEnergyColli
+          ? formatEventLabel(m)
+          : `${noteNameFromMidi(lhMidis[i])}–${noteNameFromMidi(m)}`,
+      }));
+      return runRotatedTwoHand(rhMidis, lhMidis, rhRaw);
+    }
+
+    if (effectiveScaleApproach === "two_hands_contrary") {
+      const upDegrees: number[] = [];
+      for (let d = 0; d <= effUniqueIv.length * pianoOctaves; d++) upDegrees.push(d);
+      const degrees = [...upDegrees, ...upDegrees.slice(0, -1).reverse()];
+      const rhMidis = degrees.map((d) => getDiatonicMidi(effRootMidi, effUniqueIv, d));
+      const lhMidis = degrees.map((d) => getDiatonicMidi(effRootMidi, effUniqueIv, -d));
+      const rhRaw: AdaptiveScoreEvent[] = rhMidis.map((m, i) => ({
+        midis: [m],
+        duration: i === rhMidis.length - 1 ? "q" : "8",
+        label: showEnergyColli
+          ? formatEventLabel(m)
+          : m === lhMidis[i]
+          ? noteNameFromMidi(m)
+          : `${noteNameFromMidi(lhMidis[i])}/${noteNameFromMidi(m)}`,
+      }));
+      return runRotatedTwoHand(rhMidis, lhMidis, rhRaw);
+    }
+
+    if (effectiveScaleApproach === "canon_2beats") {
+      const rhMidis = buildScalePassageMidis(effRootPc, effIntervals, 4, pianoOctaves);
+      const lhMidis = rhMidis.map((m) => m - 12);
+      const rhRaw = mkEvents(rhMidis);
+      const lhRaw: AdaptiveScoreEvent[] = [
+        { midis: [], duration: "h", isRest: true },
+        ...mkEvents(lhMidis, "q", "8", false),
+      ];
+      return finalize(rhRaw, lhRaw, toSteps(rhMidis, lhMidis), rhMidis, lhMidis, rhMidis.length);
+    }
+
+    const rhMidis = buildScalePassageMidis(effRootPc, effIntervals, 4, 2);
+    const lhMidis = buildScalePassageMidis(effRootPc, effIntervals, 3, 1);
+    return finalize(
+      mkEvents(rhMidis, "q", "8", true),
+      mkEvents(lhMidis, "q", "q", false),
+      toSteps(rhMidis, []),
+      rhMidis,
+      lhMidis,
+      rhMidis.length
+    );
+  }, [
+    rootPc,
+    activePreset.intervals,
+    pianoOctaves,
+    effectiveScaleApproach,
+    traversalMode,
+    startDegreeIdx,
+    rotationInfo,
+    showEnergyColli,
+    baseChordQuality,
+  ]);
+
   const stopPianoPlayback = useCallback(() => {
     if (pianoTimerRef.current !== null) {
       window.clearTimeout(pianoTimerRef.current);
@@ -277,6 +746,7 @@ export function PracticeVoicingsTab({
     }
     setPianoPlaying(false);
     setPianoActiveIdx(null);
+    setPlaybackLoops(0);
   }, []);
 
   useEffect(() => () => stopPianoPlayback(), [stopPianoPlayback]);
@@ -288,13 +758,67 @@ export function PracticeVoicingsTab({
 
   useEffect(() => {
     stopPianoPlayback();
-  }, [rootPc, activePreset.id, pianoOctaves, movementPattern, voicingTool, stopPianoPlayback]);
+  }, [
+    rootPc,
+    activePreset.id,
+    pianoOctaves,
+    movementPattern,
+    effectiveScaleApproach,
+    traversalMode,
+    startDegreeIdx,
+    voicingTool,
+    stopPianoPlayback,
+  ]);
+
+  const activeTimelineStep =
+    explorerMode === "escala" && pianoActiveIdx !== null
+      ? pianoModePassage.timeline[pianoActiveIdx] ?? null
+      : null;
 
   const handlePlayPianoSequence = () => {
     if (pianoPlaying) {
       stopPianoPlayback();
       return;
     }
+    if (explorerMode === "escala") {
+      const tl = pianoModePassage.timeline;
+      if (tl.length === 0) return;
+      setPianoPlaying(true);
+      setPlaybackLoops(0);
+      let idx = 0;
+      let loops = 0;
+      const tick = () => {
+        if (idx >= tl.length) {
+          loops += 1;
+          setPlaybackLoops(loops);
+          if (autoAccelRef.current) {
+            if (loops % 2 === 0 && accelBpmRef.current < 200) {
+              const next = Math.min(200, accelBpmRef.current + 4);
+              accelBpmRef.current = next;
+              setAccelBpm(next);
+            }
+            idx = 0;
+          } else {
+            stopPianoPlayback();
+            return;
+          }
+        }
+        const step = tl[idx];
+        const beatMs = Math.max(190, Math.round((60 / Math.max(40, accelBpmRef.current)) * 1000 * 1.05));
+        const stepMs = Math.max(120, Math.round(beatMs * step.stepBeats));
+        setPianoActiveIdx(idx);
+        if (step.attackMidis.length > 1) {
+          playChord(step.attackMidis, Math.max(0.32, stepMs / 1000), 0);
+        } else if (step.attackMidis.length === 1) {
+          playPianoNote(step.attackMidis[0], Math.max(0.25, stepMs / 1000));
+        }
+        idx += 1;
+        pianoTimerRef.current = window.setTimeout(tick, stepMs);
+      };
+      tick();
+      return;
+    }
+
     if (pianoSequence.length === 0) return;
     setPianoPlaying(true);
     let idx = 0;
@@ -304,9 +828,8 @@ export function PracticeVoicingsTab({
         stopPianoPlayback();
         return;
       }
-      const step = pianoSequence[idx];
       setPianoActiveIdx(idx);
-      playPianoNote(step.midi, Math.max(0.25, stepMs / 1000));
+      playPianoNote(pianoSequence[idx].midi, Math.max(0.25, stepMs / 1000));
       idx += 1;
       pianoTimerRef.current = window.setTimeout(tick, stepMs);
     };
@@ -338,17 +861,17 @@ export function PracticeVoicingsTab({
     return order.map((id) => all.find((t) => t.id === id)!);
   }, [instrumentProfile]);
 
-  const fretboardPreviewEvents = useMemo(
-    () =>
-      generateFretboardPattern(rootPc, activePreset.intervals, fretInstrument, fretSystem)
-        .slice(0, 32)
-        .map((n) => ({
-          midis: [n.midi],
-          duration: "8" as const,
-          label: n.noteName,
-        })),
-    [rootPc, activePreset.intervals, fretInstrument, fretSystem]
-  );
+  const fretboardPreviewEvents = useMemo(() => {
+    const numStrings = TUNINGS[fretInstrument].openMidis.length;
+    return generateFretboardPattern(rootPc, activePreset.intervals, fretInstrument, fretSystem)
+      .slice(0, 32)
+      .map((n) => ({
+        midis: [n.midi],
+        duration: "8" as const,
+        label: n.noteName,
+        tabPositions: [{ str: numStrings - n.stringIndex, fret: n.fret }],
+      }));
+  }, [rootPc, activePreset.intervals, fretInstrument, fretSystem]);
 
   return (
     <div className="mt-4 space-y-6">
@@ -557,7 +1080,18 @@ export function PracticeVoicingsTab({
             <AdaptiveInstrumentScore
               events={fretboardPreviewEvents}
               concertRootPc={rootPc}
+              timeSignature="4/4"
+              barsPerSystem={2}
               instrumentOverride={fretInstrument.startsWith("bass") ? "bass" : "guitar"}
+              guitarPresetOverride={
+                fretInstrument === "guitar_7"
+                  ? "guitar_7"
+                  : fretInstrument === "drop_d"
+                  ? "drop_d"
+                  : "guitar_6"
+              }
+              guitarStringsOverride={fretInstrument === "guitar_7" ? 7 : 6}
+              bassStringsOverride={fretInstrument === "bass_5" ? 5 : 4}
               allowPercussion={false}
               allowVisualToggle={false}
               scaleIntervals={activePreset.intervals}
@@ -682,17 +1216,29 @@ export function PracticeVoicingsTab({
                 </button>
                 <button
                   type="button"
-                  onClick={() =>
+                  onClick={() => {
+                    const source =
+                      explorerMode === "escala"
+                        ? pianoModePassage.rhEvents
+                            .filter((ev) => !ev.isRest)
+                            .flatMap((ev) =>
+                              Array.from(new Set(ev.midis)).map((midi) => ({
+                                midi,
+                                duration: (durationToBeatsLocal(ev.duration) * 60) / fretBpm,
+                                velocity: 92,
+                              }))
+                            )
+                        : pianoSequence.map((s) => ({
+                            midi: s.midi,
+                            duration: 60 / fretBpm,
+                            velocity: 92,
+                          }));
                     downloadSequenceAsMidi(
-                      pianoSequence.map((s) => ({
-                        midi: s.midi,
-                        duration: 60 / fretBpm,
-                        velocity: 92,
-                      })),
-                      `${NOTE_NAMES[rootPc]}_${activePreset.label}_piano`,
+                      source,
+                      `${NOTE_NAMES[rootPc]}_${activePreset.label}_${effectiveScaleApproach}_piano`,
                       fretBpm
-                    )
-                  }
+                    );
+                  }}
                   className="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-semibold text-ink bg-subtle hover:bg-line rounded-lg cursor-pointer transition-colors"
                 >
                   <Download className="w-3.5 h-3.5" />
@@ -793,6 +1339,216 @@ export function PracticeVoicingsTab({
               </div>
             </div>
 
+            {/* Consolidation Controls: Cardinality Filter (5-9), Fixed Base Chord + Drone, Colli/UNLP Energy, Starting-Note Rotation, Cyclic Chains & Arp+Scale */}
+            {explorerMode === "escala" && (
+              <div className="bg-canvas border border-line rounded-xl p-4 space-y-4">
+                {/* Row 1: Cardinality Filter + Author/Book search */}
+                <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-2.5">
+                  <div className="flex flex-wrap items-center gap-1.5" role="group" aria-label="Filtrar escalas por cantidad de notas">
+                    <span className="text-[11px] font-semibold text-muted uppercase tracking-wider mr-1">Notas:</span>
+                    {CARDINALITY_FILTERS.map((cf) => (
+                      <button
+                        key={String(cf.id)}
+                        type="button"
+                        onClick={() => {
+                          setCardinalityFilter(cf.id);
+                          const nextList = filterScalesCatalog(cf.id, scaleSearch);
+                          if (nextList.length > 0 && !nextList.some((s) => s.id === activePreset.id)) {
+                            onChangePresetId(nextList[0].id);
+                            setBaseChordQuality(nextList[0].suggestedChord);
+                          }
+                        }}
+                        className={`px-2.5 py-1 text-[11px] font-semibold rounded-md border cursor-pointer transition-colors ${
+                          cardinalityFilter === cf.id
+                            ? "bg-accent text-white border-accent"
+                            : "bg-surface text-muted border-line hover:text-ink"
+                        }`}
+                      >
+                        {cf.label}
+                      </button>
+                    ))}
+                  </div>
+                  <input
+                    type="search"
+                    value={scaleSearch}
+                    onChange={(e) => setScaleSearch(e.target.value)}
+                    placeholder="Filtrar autor o escala (Russell, Flamenca, Blues 9n...)"
+                    aria-label="Filtrar escala por autor o nombre"
+                    className="w-full lg:w-72 px-3 py-1.5 text-xs bg-surface border border-line rounded-lg text-ink"
+                  />
+                </div>
+
+                {/* Row 2: Fixed Base Chord + Drone Toggle + Colli/UNLP Energy Toggle + Auto-Accel */}
+                <div className="flex flex-wrap items-center justify-between gap-2.5 pt-2.5 border-t border-line">
+                  <div className="flex flex-wrap items-center gap-1.5">
+                    <span className="text-[11px] font-semibold text-muted uppercase tracking-wider mr-1">Acorde fijo:</span>
+                    {BASE_CHORD_OPTIONS.map((ch) => (
+                      <button
+                        key={ch.id}
+                        type="button"
+                        title={ch.description}
+                        onClick={() => setBaseChordQuality(ch.id)}
+                        className={`px-2.5 py-1 text-[11px] font-mono font-semibold rounded-md border cursor-pointer ${
+                          baseChordQuality === ch.id
+                            ? "bg-indigo-600 text-white border-indigo-600"
+                            : "bg-surface text-ink border-line hover:border-accent/50"
+                        }`}
+                      >
+                        {NOTE_NAMES[rootPc]}{ch.label}
+                      </button>
+                    ))}
+                  </div>
+
+                  <div className="flex flex-wrap items-center gap-1.5">
+                    <button
+                      type="button"
+                      onClick={() => setChordDroneOn((v) => !v)}
+                      aria-pressed={chordDroneOn}
+                      className={`px-3 py-1.5 text-[11px] font-semibold rounded-lg border cursor-pointer transition-colors ${
+                        chordDroneOn
+                          ? "bg-emerald-600 text-white border-emerald-600"
+                          : "bg-surface text-ink border-line hover:border-accent/50"
+                      }`}
+                    >
+                      {chordDroneOn ? "🔊 Drone Activo" : "🔊 Drone Acorde"}
+                    </button>
+
+                    <button
+                      type="button"
+                      onClick={() => setShowEnergyColli((v) => !v)}
+                      aria-pressed={showEnergyColli}
+                      className={`px-3 py-1.5 text-[11px] font-semibold rounded-lg border cursor-pointer transition-colors ${
+                        showEnergyColli
+                          ? "bg-amber-600 text-white border-amber-600"
+                          : "bg-surface text-ink border-line hover:border-accent/50"
+                      }`}
+                    >
+                      🎨 Energía Melódica (Colli / UNLP)
+                    </button>
+
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setAutoAccelOn((v) => {
+                          const next = !v;
+                          if (next) {
+                            accelBpmRef.current = fretBpm;
+                            setAccelBpm(fretBpm);
+                          }
+                          return next;
+                        });
+                      }}
+                      aria-pressed={autoAccelOn}
+                      title="Acelera automáticamente +4 BPM cada 2 vueltas completas en reproducción"
+                      className={`px-3 py-1.5 text-[11px] font-semibold rounded-lg border cursor-pointer transition-colors ${
+                        autoAccelOn
+                          ? "bg-accent text-white border-accent"
+                          : "bg-surface text-ink border-line hover:border-accent/50"
+                      }`}
+                    >
+                      ⚡ +4 BPM / 2 vueltas{autoAccelOn ? ` (${accelBpm} BPM${playbackLoops > 0 ? ` · v${playbackLoops}` : ""})` : ""}
+                    </button>
+                  </div>
+                </div>
+
+                {/* Colli / ILMT UNLP Energy Legend & Scale Degrees Breakdown */}
+                {showEnergyColli && (
+                  <div className="p-3 rounded-lg bg-surface border border-line space-y-2">
+                    <div className="flex flex-wrap items-center justify-between gap-2 text-[11px]">
+                      <span className="font-semibold text-ink">
+                        Análisis de Energía Melódica (Colli / ILMT UNLP) sobre {NOTE_NAMES[rootPc]}{baseChordQuality}:
+                      </span>
+                      <div className="flex flex-wrap gap-2 text-[10px] font-mono">
+                        <span className="px-1.5 py-0.5 rounded bg-emerald-500/15 text-emerald-700 border border-emerald-500/30">● Estable (acorde)</span>
+                        <span className="px-1.5 py-0.5 rounded bg-amber-500/15 text-amber-800 border border-amber-500/35">↑/↓ Dinamizante (½ tono)</span>
+                        <span className="px-1.5 py-0.5 rounded bg-rose-500/15 text-rose-700 border border-rose-500/30">◆ Tensionante (color)</span>
+                      </div>
+                    </div>
+                    <div className="flex flex-wrap gap-1.5">
+                      {baseUniqueScalePcs.map((semi, idx) => {
+                        const noteLabel = NOTE_NAMES[(rootPc + semi) % 12];
+                        const en = classifyMelodicEnergy(semi, baseChordQuality);
+                        return (
+                          <span
+                            key={semi}
+                            title={en.resolutionHint}
+                            className={`px-2 py-1 rounded-md border text-[11px] font-mono font-semibold ${en.badgeClass}`}
+                          >
+                            {idx + 1}ª {noteLabel} {en.symbol}
+                          </span>
+                        );
+                      })}
+                    </div>
+                  </div>
+                )}
+
+                {/* Row 3: Starting-Note Rotation (keep scale & fixed chord drone!) */}
+                <div className="flex flex-wrap items-center gap-1.5 pt-2.5 border-t border-line">
+                  <span className="text-[11px] font-semibold text-muted uppercase tracking-wider mr-1">
+                    Empezar en (escala fija):
+                  </span>
+                  {baseUniqueScalePcs.map((semi, idx) => {
+                    const degNote = NOTE_NAMES[(rootPc + semi) % 12];
+                    return (
+                      <button
+                        key={`${idx}-${semi}`}
+                        type="button"
+                        onClick={() => setStartDegreeIdx(idx)}
+                        className={`px-2.5 py-1 text-[11px] font-mono font-semibold rounded-md border cursor-pointer ${
+                          startDegreeIdx === idx
+                            ? "bg-accent text-white border-accent"
+                            : "bg-surface text-ink border-line hover:border-accent/50"
+                        }`}
+                      >
+                        {idx + 1}ª ({degNote})
+                      </button>
+                    );
+                  })}
+                </div>
+
+                {/* Row 4: Continuous Cyclic Chains, Recorrido por Acordes & 7 Arp+Escala Variants */}
+                <div className="space-y-2 pt-2.5 border-t border-line">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <span className="text-[11px] font-semibold text-muted uppercase tracking-wider">
+                      Cadenas Cíclicas · Recorrido por Acordes · Arpegio + Escala (7 variantes)
+                    </span>
+                    <span className="text-[11px] text-muted">
+                      {TRAVERSAL_MODE_OPTIONS.find((t) => t.id === traversalMode)?.tip}
+                    </span>
+                  </div>
+                  <div className="flex flex-wrap gap-1.5">
+                    {TRAVERSAL_MODE_OPTIONS.map((tm) => (
+                      <button
+                        key={tm.id}
+                        type="button"
+                        onClick={() => setTraversalMode(tm.id)}
+                        className={`px-2.5 py-1 text-[11px] font-semibold rounded-md border cursor-pointer transition-colors ${
+                          traversalMode === tm.id
+                            ? tm.group === "cyclic"
+                              ? "bg-indigo-600 text-white border-indigo-600"
+                              : tm.group === "chord_traversal"
+                              ? "bg-emerald-600 text-white border-emerald-600"
+                              : tm.group === "arp_scale"
+                              ? "bg-amber-600 text-white border-amber-600"
+                              : "bg-accent text-white border-accent"
+                            : "bg-surface text-ink border-line hover:border-accent/50"
+                        }`}
+                      >
+                        {tm.shortLabel}
+                      </button>
+                    ))}
+                  </div>
+                  {activeCatalogMeta && (
+                    <p className="text-[11px] text-muted">
+                      Fuente: <span className="font-semibold text-ink">{activeCatalogMeta.author}</span> ·{" "}
+                      <span>{activeCatalogMeta.book}</span> ·{" "}
+                      <span className="font-mono text-accent">{activeCatalogMeta.cardinality} notas</span>
+                    </p>
+                  )}
+                </div>
+              </div>
+            )}
+
             {/* Piano physical mechanics bar: Voicing modes (Acordes) OR Scale pathways (Escalas) */}
             <div className="bg-canvas border border-line rounded-xl p-4 space-y-2.5">
               <div className="flex flex-wrap items-center justify-between gap-2">
@@ -834,11 +1590,12 @@ export function PracticeVoicingsTab({
                       key={sc.id}
                       type="button"
                       onClick={() => {
+                        setTraversalMode("scale_mode");
                         onChangePianoScaleApproach(sc.id);
                         onChangePianoHand(sc.id === "one_hand" ? "RH" : "both");
                       }}
                       className={`px-3 py-1.5 text-xs font-semibold rounded-lg border cursor-pointer transition-colors whitespace-nowrap shrink-0 ${
-                        pianoScaleApproach === sc.id
+                        traversalMode === "scale_mode" && effectiveScaleApproach === sc.id
                           ? "bg-accent text-white border-accent"
                           : "bg-surface text-ink border-line hover:border-accent/50"
                       }`}
@@ -857,7 +1614,9 @@ export function PracticeVoicingsTab({
                 </h2>
                 <p className="mt-1 text-sm text-muted">
                   Estructura: <span className="font-mono text-ink">{activePreset.desc}</span> ·{" "}
-                  <span className="font-mono text-xs">{pianoSequence.length} pasos</span>
+                  <span className="font-mono text-xs">
+                    {explorerMode === "escala" ? pianoModePassage.noteCount : pianoSequence.length} pasos
+                  </span>
                 </p>
               </div>
               <p className="font-mono text-sm text-accent">
@@ -874,33 +1633,58 @@ export function PracticeVoicingsTab({
                           pianoSplitVoicing.lhMidis.length > 0 || pianoSplitVoicing.rhMidis.length > 0
                             ? [...pianoSplitVoicing.lhMidis, ...pianoSplitVoicing.rhMidis]
                             : highlightedMidis,
+                        rhMidis: pianoSplitVoicing.rhMidis.length > 0 ? pianoSplitVoicing.rhMidis : undefined,
+                        lhMidis: pianoSplitVoicing.lhMidis.length > 0 ? pianoSplitVoicing.lhMidis : undefined,
                         duration: "w" as const,
                         label: `${NOTE_NAMES[rootPc]} ${activePreset.label}`,
                       },
                     ]
-                  : pianoSequence.map((s) => ({
-                      midis: [s.midi],
-                      duration: "8" as const,
-                      label: s.noteName,
-                    }))
+                  : pianoModePassage.rhEvents
               }
+              rhEvents={
+                explorerMode === "escala" && pianoModePassage.hasTwoHands
+                  ? pianoModePassage.rhEvents
+                  : undefined
+              }
+              lhEvents={
+                explorerMode === "escala" && pianoModePassage.hasTwoHands
+                  ? pianoModePassage.lhEvents
+                  : undefined
+              }
+              activeRhIndex={activeTimelineStep?.activeRhIdx ?? -1}
+              activeLhIndex={activeTimelineStep?.activeLhIdx ?? -1}
+              instrumentOverride={
+                explorerMode === "escala" && pianoModePassage.hasTwoHands ? "piano" : undefined
+              }
+              singleHandOnly={explorerMode === "escala" ? pianoModePassage.singleHandOnly : undefined}
+              timeSignature="4/4"
+              barsPerSystem={2}
               concertRootPc={rootPc}
-              activeIndex={pianoActiveIdx ?? -1}
+              activeIndex={
+                explorerMode === "escala" && !pianoModePassage.hasTwoHands
+                  ? activeTimelineStep?.activeRhIdx ?? -1
+                  : -1
+              }
               allowPercussion={false}
               allowVisualToggle={false}
               scaleIntervals={activePreset.intervals}
               scaleName={activePreset.label}
               title={`Partitura en vivo · ${NOTE_NAMES[rootPc]} ${activePreset.label}`}
               subtitle={
-                instrumentProfile === "melodic"
+                instrumentProfile === "melodic" && !(explorerMode === "escala" && pianoModePassage.hasTwoHands)
                   ? "Partitura transportada en tamaño ampliado (sin teclado ni diapasón superpuestos)"
+                  : explorerMode === "escala"
+                  ? `Modo activo: ${
+                      PIANO_SCALE_APPROACH_OPTIONS.find((s) => s.id === effectiveScaleApproach)?.label ?? ""
+                    } · ${pianoModePassage.hasTwoHands ? "Grand Staff (Sol + Fa)" : "Clave de Sol"} · 4/4`
                   : "Adaptada al instrumento activo (Grand Staff / TAB / Transporte real)"
               }
               className={instrumentProfile === "melodic" ? "p-5" : ""}
-              onNoteClick={(idx, midis) => {
-                setPianoActiveIdx(idx);
-                if (midis.length > 1) playChord(midis, 1.1, 0.02);
-                else if (midis[0]) playPianoNote(midis[0], 0.65);
+              onNoteClick={(_idx, midis) => {
+                if (midis.length === 0) return;
+                const uniq = Array.from(new Set(midis));
+                if (uniq.length > 1) playChord(uniq, 1.1, 0);
+                else if (uniq[0]) playPianoNote(uniq[0], 0.65);
               }}
             />
 
@@ -939,12 +1723,32 @@ export function PracticeVoicingsTab({
               <>
                 <div className="bg-surface rounded-xl p-4 border border-line w-full max-w-full overflow-hidden">
                   <Piano88
-                    steps={pianoSequence}
+                    steps={explorerMode === "escala" ? pianoModePassage.steps : pianoSequence}
                     hand={pianoHand}
                     labelMode={pianoLabelMode}
-                    activeIndex={pianoActiveIdx}
-                    lhMidis={explorerMode === "acorde" ? pianoSplitVoicing.lhMidis : []}
-                    rhMidis={explorerMode === "acorde" ? pianoSplitVoicing.rhMidis : []}
+                    activeIndex={
+                      explorerMode === "escala" && pianoModePassage.hasTwoHands
+                        ? null
+                        : explorerMode === "escala"
+                        ? activeTimelineStep?.activeRhIdx ?? null
+                        : pianoActiveIdx
+                    }
+                    lhMidis={
+                      explorerMode === "acorde"
+                        ? pianoSplitVoicing.lhMidis
+                        : activeTimelineStep
+                        ? activeTimelineStep.lhMidis
+                        : pianoModePassage.previewLh
+                    }
+                    rhMidis={
+                      explorerMode === "acorde"
+                        ? pianoSplitVoicing.rhMidis
+                        : activeTimelineStep
+                        ? activeTimelineStep.rhMidis
+                        : pianoModePassage.hasTwoHands
+                        ? pianoModePassage.previewRh
+                        : []
+                    }
                     guideMidis={explorerMode === "acorde" ? pianoSplitVoicing.guideMidis : []}
                     onKeyClick={(midi) => playPianoNote(midi, 0.8)}
                     autoScroll

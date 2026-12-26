@@ -13,8 +13,18 @@ export interface StudySessionState {
   updatedAt?: string;
 }
 
-const VALID_PATH_IDS = new Set<PathId>(['melody', 'harmony', 'rhythm']);
+const VALID_PATH_IDS = new Set<PathId>([
+  'melody',
+  'harmony',
+  'rhythm',
+  'orchestration',
+  'acoustics',
+  'lutherie',
+  'production',
+  'songbook',
+]);
 const VALID_TABS = new Set<AppTab>([
+  'curriculum',
   'ruta',
   'rutinas',
   'conceptos',
@@ -25,6 +35,7 @@ const VALID_TABS = new Set<AppTab>([
   'mapa',
   'atlas',
   'practicar',
+  'mecanica',
   'componer',
 ]);
 
@@ -33,7 +44,7 @@ export function sanitizeSessionState(raw: unknown): StudySessionState | null {
   const r = raw as Partial<StudySessionState>;
   const pathId: PathId = r.pathId && VALID_PATH_IDS.has(r.pathId) ? r.pathId : 'melody';
   const topicId = typeof r.topicId === 'string' ? r.topicId.slice(0, 120) : '';
-  const activeTab: AppTab = r.activeTab && VALID_TABS.has(r.activeTab) ? r.activeTab : 'ruta';
+  const activeTab: AppTab = r.activeTab && VALID_TABS.has(r.activeTab) ? r.activeTab : 'curriculum';
   const rootKey = normalizeKeyName(r.rootKey ?? 'C');
   const bpmNum = typeof r.bpm === 'number' && Number.isFinite(r.bpm) ? Math.round(r.bpm) : 90;
   const bpm = Math.max(30, Math.min(260, bpmNum));
@@ -65,7 +76,7 @@ export function writeStudySession(patch: Partial<StudySessionState>): StudySessi
     const merged = sanitizeSessionState({
       pathId: patch.pathId ?? prev?.pathId ?? 'melody',
       topicId: patch.topicId ?? prev?.topicId ?? '',
-      activeTab: patch.activeTab ?? prev?.activeTab ?? 'ruta',
+      activeTab: patch.activeTab ?? prev?.activeTab ?? 'curriculum',
       rootKey: patch.rootKey ?? prev?.rootKey ?? 'C',
       bpm: patch.bpm ?? prev?.bpm ?? 90,
       updatedAt: new Date().toISOString(),

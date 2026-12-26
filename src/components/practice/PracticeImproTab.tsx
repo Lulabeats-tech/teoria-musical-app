@@ -33,6 +33,7 @@ import { BackingTrackPanel } from "../BackingTrackPanel";
 import { AbcQuickNotationPanel } from "../AbcQuickNotationPanel";
 import { SongbookPanel } from "../SongbookPanel";
 import { PedagogicalHeader } from "../PedagogicalHeader";
+import { BergonziLibraryPanel } from "../BergonziLibraryPanel";
 
 export type ImproToolId = "celulas" | "progresiones" | "backing" | "cancionero";
 export type MelodicViewMode = "celulas" | "generador" | "abc";
@@ -616,20 +617,27 @@ export function PracticeImproTab({
             </div>
 
             {melodicViewMode === "celulas" ? (
-              <MelodicCellPlayer
-                rootPc={rootPc}
-                cellId={cellId}
-                onChangeCellId={onChangeCellId}
-                bpm={bpm}
-                onChangeBpm={onChangeBpm}
-                onActiveMidiChange={setCellActiveMidi}
-                customCells={customCells}
-                onAddCustomCell={onAddCustomCell ?? (() => {})}
-                onDeleteCustomCell={onDeleteCustomCell ?? (() => {})}
-                transposition={melodicTransposition}
-                onChangeTransposition={onChangeMelodicTransposition}
-                melodicApproach={melodicApproach}
-              />
+              <div className="space-y-6">
+                <MelodicCellPlayer
+                  rootPc={rootPc}
+                  cellId={cellId}
+                  onChangeCellId={onChangeCellId}
+                  bpm={bpm}
+                  onChangeBpm={onChangeBpm}
+                  onActiveMidiChange={setCellActiveMidi}
+                  customCells={customCells}
+                  onAddCustomCell={onAddCustomCell ?? (() => {})}
+                  onDeleteCustomCell={onDeleteCustomCell ?? (() => {})}
+                  transposition={melodicTransposition}
+                  onChangeTransposition={onChangeMelodicTransposition}
+                  melodicApproach={melodicApproach}
+                />
+                <BergonziLibraryPanel
+                  rootPc={rootPc}
+                  bpm={bpm}
+                  onActiveMidiChange={setCellActiveMidi}
+                />
+              </div>
             ) : melodicViewMode === "generador" ? (
               <PhraseGeneratorPanel rootPc={rootPc} bpm={bpm} />
             ) : (
@@ -637,7 +645,7 @@ export function PracticeImproTab({
             )}
           </div>
 
-          {instrumentProfile !== "melodic" && (
+          {(instrumentProfile === "piano" || instrumentProfile === "theory") && (
             <div className="bg-surface rounded-xl p-4 border border-line max-w-full overflow-hidden">
               <Piano88
                 hand="RH"

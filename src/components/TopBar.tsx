@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import {
+  Compass,
   Database,
   Menu,
   Search,
@@ -15,6 +16,7 @@ import {
 } from "../context/InstrumentContext";
 
 export type AppTab =
+  | "curriculum"
   | "ruta"
   | "rutinas"
   | "conceptos"
@@ -25,6 +27,7 @@ export type AppTab =
   | "mapa"
   | "atlas"
   | "practicar"
+  | "mecanica"
   | "componer";
 
 export type PrimaryPillar = "mapa" | "biblioteca" | "cabina";
@@ -36,15 +39,18 @@ interface TopBarProps {
   onToggleSidebar: () => void;
   onSelectPillar?: (pillar: PrimaryPillar) => void;
   onNavigateHome: () => void;
+  onOpenMechanical?: () => void;
   onOpenSearch: () => void;
   onOpenQA?: () => void;
   onOpenBackup?: () => void;
 }
 
 export function TopBar({
+  activeTab,
   sidebarOpen,
   onToggleSidebar,
   onNavigateHome,
+  onOpenMechanical,
   onOpenSearch,
   onOpenQA,
   onOpenBackup,
@@ -97,7 +103,12 @@ export function TopBar({
           <button
             type="button"
             onClick={onNavigateHome}
-            className="hidden md:inline-flex font-display text-sm font-semibold tracking-tight text-muted hover:text-ink whitespace-nowrap cursor-pointer transition-colors shrink-0"
+            title="Inicio · Ruta Maestra Curricular (Pasos 1–177)"
+            className={`hidden md:inline-flex items-center gap-1.5 font-display text-sm font-semibold tracking-tight whitespace-nowrap cursor-pointer transition-colors shrink-0 ${
+              activeTab === "curriculum"
+                ? "text-accent"
+                : "text-muted hover:text-ink"
+            }`}
           >
             Cuaderno Musical
           </button>
@@ -140,8 +151,23 @@ export function TopBar({
           </select>
         </div>
 
-        {/* Derecha: Buscar (Ctrl+K), Silenciar, y Ajustes (Respaldo/QA) */}
+        {/* Derecha: Mecánica, Buscar (Ctrl+K), Silenciar, y Ajustes (Respaldo/QA) */}
         <div className="flex items-center gap-1.5 shrink-0">
+          {onOpenMechanical && (
+            <button
+              type="button"
+              onClick={onOpenMechanical}
+              title="Modo Mecánica (C fijo) → Improvisar → Tocar Standards"
+              className={`inline-flex items-center justify-center gap-1.5 h-8 px-2.5 text-xs font-semibold rounded-lg border transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
+                activeTab === "mecanica"
+                  ? "bg-ink text-white border-ink"
+                  : "bg-canvas text-ink border-line hover:border-accent hover:text-accent"
+              }`}
+            >
+              <Compass className="w-3.5 h-3.5" aria-hidden="true" />
+              <span className="hidden sm:inline">Mecánica</span>
+            </button>
+          )}
           <button
             type="button"
             onClick={onOpenSearch}

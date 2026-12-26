@@ -161,6 +161,117 @@ export function stringNumberToIndex(numStrings: number, stringNum: number): numb
   return Math.max(0, Math.min(numStrings - 1, numStrings - stringNum));
 }
 
+export interface TabPosition {
+  /** VexFlow 1-indexed string number (1 = thinnest/top line, N = thickest/bottom line). */
+  str: number;
+  /** Exact fret integer in [0, 22]. */
+  fret: number;
+  /** Exact sounding concert MIDI = openMidis[N - str] + fret. */
+  midi: number;
+}
+
+/**
+ * Computes ONE uniform multiple-of-12 octave shift for an entire phrase so
+ * sounding pitches sit comfortably on the target fretboard instrument while
+ * preserving exact melodic contour.
+ * - Bass 4/5: targets sounding C2 (36) – C3 (48) so written Bass clef stays in C3–C4.
+ * - Guitar 6/7/Drop D: targets sounding C3 (48) – G4 (67) so written Treble stays in C4–G5.
+ */
+export function getWholePhraseShiftForInstrument(
+  midis: number[],
+  preset: InstrumentPreset
+): number {
+  const valid = midis.filter((m) => Number.isFinite(m));
+  if (valid.length === 0) return 0;
+  const { openMidis, isBass } = TUNINGS[preset];
+  const minOpen = openMidis[0];
+  const maxPlayable = openMidis[openMidis.length - 1] + 22;
+
+  const avg = valid.reduce((s, m) => s + m, 0) / valid.length;
+  const targetCenter = isBass ? 42 : 57; // Bass ~F#2 (36..48 = C2..C3), Guitar ~A3 (48..67 = C3..G4)
+  let shift = Math.round((targetCenter - avg) / 12) * 12;
+
+  const minAfter = Math.min(...valid) + shift;
+  const maxAfter = Math.max(...valid) + shift;
+  if (minAfter < minOpen) {
+    shift += Math.ceil((minOpen - minAfter) / 12) * 12;
+  } else if (maxAfter > maxPlayable) {
+    shift -= Math.ceil((maxAfter - maxPlayable) / 12) * 12;
+  }
+  return shift;
+}
+
+/**
+ * Maps concert MIDI pitch(es) to mathematically exact VexFlow TAB positions
+ * derived exclusively from `TUNINGS[preset].openMidis` (never hardcoded frets).
+ * Guarantees: `openMidis[numStrings - pos.str] + pos.fret === pos.midi` and `0 <= pos.fret <= 22`.
+ */
+export function mapMidisToRealTabPositions(
+  concertMidis: number[],
+  preset: InstrumentPreset,
+  preferredFretCenter = 4,
+  maxFret = 22
+): { positions: TabPosition[]; nextCenter: number; soundingMidis: number[] } {
+  const { openMidis } = TUNINGS[preset];
+  const numStrings = openMidis.length;
+  const minOpen = openMidis[0];
+  const maxPlayable = openMidis[numStrings - 1] + maxFret;
+
+  const clampedMidis = concertMidis
+    .filter((m) => Number.isFinite(m))
+    .map((m) => {
+      let cur = Math.round(m);
+      let guard = 0;
+      while (cur < minOpen && guard < 12) { cur += 12; guard++; }
+      guard = 0;
+      while (cur > maxPlayable && guard < 12) { cur -= 12; guard++; }
+      return Math.max(minOpen, Math.min(maxPlayable, cur));
+    })
+    .sort((a, b) => b - a);
+
+  const usedStrings = new Set<number>();
+  const positions: TabPosition[] = [];
+  let sumFret = 0;
+  let countFret = 0;
+
+  for (const midi of clampedMidis) {
+    let best: { str: number; fret: number; cost: number } | null = null;
+    for (let sIdx = 0; sIdx < numStrings; sIdx++) {
+      const strNum = numStrings - sIdx; // VexFlow: 1 = thinnest/top, N = thickest/bottom
+      if (usedStrings.has(strNum)) continue;
+      const fret = midi - openMidis[sIdx];
+      if (fret < 0 || fret > maxFret) continue;
+      // Sanity check exact pitch match
+      if (openMidis[numStrings - strNum] + fret !== midi) continue;
+      const dist = Math.abs(fret - preferredFretCenter);
+      const lowPosBonus = fret >= 0 && fret <= 5 ? -0.4 : fret > 12 ? 2.5 : 0;
+      const cost = dist + lowPosBonus;
+      if (!best || cost < best.cost) {
+        best = { str: strNum, fret, cost };
+      }
+    }
+    if (best) {
+      usedStrings.add(best.str);
+      positions.push({ str: best.str, fret: best.fret, midi });
+      sumFret += best.fret;
+      countFret += 1;
+    }
+  }
+
+  if (positions.length === 0) {
+    const fallbackIdx = Math.min(1, numStrings - 1);
+    const fallbackStr = numStrings - fallbackIdx;
+    positions.push({ str: fallbackStr, fret: 0, midi: openMidis[fallbackIdx] });
+  }
+
+  const nextCenter = countFret > 0 ? sumFret / countFret : preferredFretCenter;
+  return {
+    positions,
+    nextCenter,
+    soundingMidis: positions.map((p) => p.midi).sort((a, b) => a - b),
+  };
+}
+
 function computeFinger(
   fret: number,
   anchorFret: number,

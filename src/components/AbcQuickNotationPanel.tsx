@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Play, Square, FileCode2 } from "lucide-react";
-import { playPianoNote } from "../lib/audio";
+import { playPianoNote, STOP_ALL_AUDIO_EVENT } from "../lib/audio";
 import { ABC_EXAMPLES, parseAbcMini } from "../lib/abcMiniParser";
 import { useInstrument } from "../context/InstrumentContext";
 import { VexFlowScore, getWrittenKeyInfo } from "./VexFlowScore";
@@ -68,6 +68,12 @@ export function AbcQuickNotationPanel({ rootPc, bpm }: AbcQuickNotationPanelProp
       if (timerRef.current) window.clearTimeout(timerRef.current);
     };
   }, [playing, parsed.notes, bpm]);
+
+  useEffect(() => {
+    const onStop = () => setPlaying(false);
+    window.addEventListener(STOP_ALL_AUDIO_EVENT, onStop);
+    return () => window.removeEventListener(STOP_ALL_AUDIO_EVENT, onStop);
+  }, []);
 
   return (
     <div className="bg-surface border border-line rounded-xl p-5 md:p-6 space-y-4">
@@ -144,10 +150,10 @@ export function AbcQuickNotationPanel({ rootPc, bpm }: AbcQuickNotationPanelProp
         events={displayEvents}
         clef={clef}
         keySignature={transpositionMeta.semitonesUp !== 0 ? writtenKeyInfo.keySignature : parsed.keySignature}
-        timeSignature={parsed.timeSignature}
+        timeSignature={parsed.timeSignature || "4/4"}
         activeIndex={activeIdx}
         beamSize={4}
-        height={162}
+        height={172}
         showClefToggle
         onClefChange={setClef}
         title={`${parsed.title}${transpositionMeta.semitonesUp !== 0 ? ` · Escrito (${transpositionMeta.shortLabel})` : ""}`}

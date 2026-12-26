@@ -74,16 +74,43 @@ const SkillTreeMapPanel = lazy(() =>
 const HarmonyAtlasView = lazy(() =>
   import("./HarmonyAtlasView").then((m) => ({ default: m.HarmonyAtlasView }))
 );
+const ConceptView = lazy(() =>
+  import("./ConceptView").then((m) => ({ default: m.ConceptView }))
+);
+const ConceptTreeView = lazy(() =>
+  import("./ConceptTreeView").then((m) => ({ default: m.ConceptTreeView }))
+);
+const StudyPathView = lazy(() =>
+  import("./StudyPathView").then((m) => ({ default: m.StudyPathView }))
+);
+const MergeDedupPanel = lazy(() =>
+  import("./MergeDedupPanel").then((m) => ({ default: m.MergeDedupPanel }))
+);
+const MechanicalPracticeView = lazy(() =>
+  import("./MechanicalPracticeView").then((m) => ({ default: m.MechanicalPracticeView }))
+);
 
 export type LearnSubTab = "conceptos" | "bibliografia" | "atlas";
 export type BibliaSubMode = "libros" | "autores" | "combinador" | "rutas";
 export type AtlasSubMode = "mapa" | "atlas";
-export type ExplorerMode = "tematico" | "az" | "autores" | "biblioteca" | "practica";
+export type ExplorerMode =
+  | "tematico"
+  | "az"
+  | "autores"
+  | "biblioteca"
+  | "practica"
+  | "compartidos"
+  | "arbol"
+  | "camino"
+  | "mecanica"
+  | "merge";
 
 interface LearnWorkspaceProps {
   initialSubTab?: LearnSubTab;
   initialBibliaMode?: BibliaSubMode;
   initialAtlasMode?: AtlasSubMode;
+  initialExplorerMode?: ExplorerMode;
+  initialExplorerNonce?: number;
   initialConceptId?: string | null;
   progress: StudyProgress;
   completedIds: Set<string>;
@@ -217,6 +244,8 @@ export function LearnWorkspace({
   initialSubTab = "conceptos",
   initialBibliaMode = "libros",
   initialAtlasMode = "mapa",
+  initialExplorerMode,
+  initialExplorerNonce,
   initialConceptId,
   progress,
   completedIds,
@@ -237,7 +266,22 @@ export function LearnWorkspace({
   const [subTab, setSubTab] = useState<LearnSubTab>(initialSubTab);
   const [bibliaMode, setBibliaMode] = useState<BibliaSubMode>(initialBibliaMode);
   const [atlasMode, setAtlasMode] = useState<AtlasSubMode>(initialAtlasMode);
-  const [explorerMode, setExplorerMode] = useState<ExplorerMode>("tematico");
+  const [explorerMode, setExplorerMode] = useState<ExplorerMode>(
+    initialExplorerMode ?? "tematico"
+  );
+
+  useEffect(() => {
+    if (initialExplorerMode) {
+      setSubTab("conceptos");
+      setExplorerMode(initialExplorerMode);
+    }
+  }, [initialExplorerMode, initialExplorerNonce]);
+
+  useEffect(() => {
+    if (initialConceptId) {
+      setActiveConceptId(initialConceptId);
+    }
+  }, [initialConceptId, initialExplorerNonce]);
 
   // Facets
   const [query, setQuery] = useState("");
@@ -246,6 +290,11 @@ export function LearnWorkspace({
   const [quickChip, setQuickChip] = useState<string | null>(null);
 
   const [activeConceptId, setActiveConceptId] = useState<string | null>(initialConceptId ?? null);
+  const [mechanicalCtx, setMechanicalCtx] = useState<{
+    conceptId: string;
+    exerciseId?: string;
+    key?: "C" | "Db" | "D" | "Eb" | "E" | "F" | "F#" | "G" | "Ab" | "A" | "Bb" | "B";
+  } | null>(null);
   const [selectedTopicId, setSelectedTopicId] = useState<string>("fundamentos");
   const [collapsedSubs, setCollapsedSubs] = useState<Record<string, boolean>>({});
   const [combinerBookId, setCombinerBookId] = useState<string>(() => BOOK_CATALOG[0]?.id ?? "");
@@ -440,11 +489,16 @@ export function LearnWorkspace({
             ]}
           />
 
-          {/* 5 Navigation Modes */}
+          {/* Navigation Modes (5 classic + 4 v2.0 ConceptGraph views) */}
           <div className="flex flex-wrap items-center gap-1.5 p-1.5 bg-surface border border-line rounded-xl">
             {(
               [
                 { id: "tematico" as const, label: "Temático (Árbol)" },
+                { id: "compartidos" as const, label: "★ Conceptos Compartidos" },
+                { id: "arbol" as const, label: "Árbol DAG / Radial" },
+                { id: "camino" as const, label: "Camino Ramificado" },
+                { id: "mecanica" as const, label: "⚙ Mecánica / Impro / Tocar" },
+                { id: "merge" as const, label: "Merge / Dedup" },
                 { id: "az" as const, label: "Índice A–Z" },
                 { id: "autores" as const, label: "Autores y Maestros" },
                 { id: "biblioteca" as const, label: "Biblioteca Bibliográfica" },
@@ -455,7 +509,7 @@ export function LearnWorkspace({
                 key={m.id}
                 type="button"
                 onClick={() => setExplorerMode(m.id)}
-                className={`px-4 py-2 text-xs font-semibold rounded-lg cursor-pointer transition-colors whitespace-nowrap ${
+                className={`px-3.5 py-2 text-xs font-semibold rounded-lg cursor-pointer transition-colors whitespace-nowrap ${
                   explorerMode === m.id
                     ? "bg-accent text-white shadow-xs"
                     : "bg-subtle text-muted hover:text-ink hover:bg-subtle/80"
@@ -466,7 +520,8 @@ export function LearnWorkspace({
             ))}
           </div>
 
-          {/* Combinable Persistent Facets (Search + Instrument + Level + Quick Chips) */}
+          {/* Combinable Persistent Facets (shown for classic explorer modes) */}
+          {!["compartidos", "arbol", "camino", "mecanica", "merge"].includes(explorerMode) && (
           <div className="bg-surface border border-line rounded-xl p-4 flex flex-col lg:flex-row lg:items-center justify-between gap-3">
             <div className="flex flex-1 flex-wrap items-center gap-3">
               <div className="relative flex-1 min-w-[220px]">
@@ -536,6 +591,7 @@ export function LearnWorkspace({
               ))}
             </div>
           </div>
+          )}
 
           {/* MODE 1: TEMÁTICO */}
           {explorerMode === "tematico" && (
@@ -726,6 +782,99 @@ export function LearnWorkspace({
                 ))}
               </div>
             </div>
+          )}
+
+          {/* V2.0 MODE: CONCEPTOS COMPARTIDOS */}
+          {explorerMode === "compartidos" && (
+            <Suspense fallback={<ViewLoadingFallback label="Cargando concepto compartido..." compact />}>
+              <ConceptView
+                conceptId={activeConceptId}
+                onSelectConcept={(cid) => setActiveConceptId(cid)}
+                onOpenInTree={(cid) => {
+                  setActiveConceptId(cid);
+                  setExplorerMode("arbol");
+                }}
+                onOpenSection={(sid) => onOpenSection(sid)}
+                onPracticeConcept={(concept, keyPc) => {
+                  const richEntry = GLOSSARY_RICH_MAP[concept.id] ?? {
+                    id: concept.id,
+                    label: concept.title,
+                    def: concept.description,
+                    category: "Melodía e Improvisación" as const,
+                    example: concept.sourceExercises[0]?.notesText || "",
+                    sectionIds: concept.sectionIds ?? [],
+                  };
+                  const preset = inferPracticePresetFromConcept(richEntry);
+                  onStartPractice({ ...preset, rootPc: keyPc });
+                }}
+                onPracticeMechanical={(cid, exId, k) => {
+                  setActiveConceptId(cid);
+                  setMechanicalCtx({ conceptId: cid, exerciseId: exId, key: k });
+                  setExplorerMode("mecanica");
+                }}
+              />
+            </Suspense>
+          )}
+
+          {/* V2.0 MODE: ÁRBOL DE CONCEPTOS (DAG + RADIAL) */}
+          {explorerMode === "arbol" && (
+            <Suspense fallback={<ViewLoadingFallback label="Cargando árbol de conceptos..." compact />}>
+              <ConceptTreeView
+                initialConceptId={activeConceptId}
+                progress={progress}
+                onOpenConcept={(cid) => {
+                  setActiveConceptId(cid);
+                  setExplorerMode("compartidos");
+                }}
+              />
+            </Suspense>
+          )}
+
+          {/* V2.0 MODE: CAMINO RAMIFICADO */}
+          {explorerMode === "camino" && (
+            <Suspense fallback={<ViewLoadingFallback label="Cargando camino ramificado..." compact />}>
+              <StudyPathView
+                onOpenConcept={(cid) => {
+                  setActiveConceptId(cid);
+                  setExplorerMode("compartidos");
+                }}
+                onPracticeMechanical={(cid, exId, k) => {
+                  setActiveConceptId(cid);
+                  setMechanicalCtx({ conceptId: cid, exerciseId: exId, key: k });
+                  setExplorerMode("mecanica");
+                }}
+              />
+            </Suspense>
+          )}
+
+          {/* V2.0 MODE: MECÁNICA -> IMPROVISAR -> TOCAR */}
+          {explorerMode === "mecanica" && (
+            <Suspense fallback={<ViewLoadingFallback label="Cargando Modo Mecánica..." compact />}>
+              <MechanicalPracticeView
+                initialConceptId={mechanicalCtx?.conceptId ?? activeConceptId}
+                initialExerciseId={mechanicalCtx?.exerciseId}
+                initialKey={mechanicalCtx?.key ?? "F"}
+                onBack={() => setExplorerMode("compartidos")}
+                onOpenConcept={(cid) => {
+                  setActiveConceptId(cid);
+                  setExplorerMode("compartidos");
+                }}
+              />
+            </Suspense>
+          )}
+
+          {/* V2.0 MODE: MERGE / DEDUP */}
+          {explorerMode === "merge" && (
+            <Suspense fallback={<ViewLoadingFallback label="Cargando panel de Merge / Dedup..." compact />}>
+              <div className="bg-surface border border-line rounded-2xl p-6">
+                <MergeDedupPanel
+                  onOpenConcept={(cid) => {
+                    setActiveConceptId(cid);
+                    setExplorerMode("compartidos");
+                  }}
+                />
+              </div>
+            </Suspense>
           )}
         </div>
       )}

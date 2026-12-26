@@ -2,6 +2,10 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { Search, X, ArrowRight, BookOpen, User, Sparkles, Layers, FileText } from "lucide-react";
 import { getAllSearchIndexItems } from "../catalog/projections/searchIndex";
 import { SearchIndexItem, NodeType } from "../catalog/schema";
+import {
+  getHydratedBookStatuses,
+  getHydratedConceptGraph,
+} from "../lib/conceptGraphEngine";
 
 interface QuickSearchModalProps {
   open: boolean;
@@ -72,13 +76,64 @@ export function QuickSearchModal({
     return () => window.removeEventListener("keydown", onKey);
   }, [open, onClose]);
 
+  const [v2ExtraItems, setV2ExtraItems] = useState<SearchIndexItem[]>([]);
+
+  useEffect(() => {
+    if (!open || v2ExtraItems.length > 0) return;
+    let active = true;
+    void Promise.all([getHydratedConceptGraph(), getHydratedBookStatuses()]).then(
+      ([graph, books]) => {
+        if (!active) return;
+        const baseItems = getAllSearchIndexItems();
+        const existingTitles = new Set(baseItems.map((i) => norm(i.title)));
+        const existingIds = new Set(baseItems.map((i) => i.id));
+        const extras: SearchIndexItem[] = [];
+
+        for (const c of graph.nodes) {
+          if (!existingIds.has(c.id) && !existingTitles.has(norm(c.title))) {
+            extras.push({
+              id: c.id,
+              nodeType: "concept",
+              title: c.title,
+              subtitle: c.description,
+              breadcrumbs: ["Conceptos v2.0", c.category],
+              normalizedText: norm(
+                `${c.title} ${c.description} ${c.aliases.join(" ")} ${c.tags.join(" ")}`
+              ),
+              conceptId: c.id,
+            });
+          }
+        }
+
+        for (const b of books) {
+          if (!existingTitles.has(norm(b.title))) {
+            extras.push({
+              id: `v2book-${b.sourceId}`,
+              nodeType: "work",
+              title: b.title,
+              subtitle: `${b.author} · ${b.status === "linked" ? `${b.linkedConcepts} concepto(s)` : "Referencia teórica"}`,
+              breadcrumbs: ["Biblioteca 411 libros", b.author],
+              normalizedText: norm(`${b.author} ${b.title} ${b.sourceId}`),
+              conceptId: b.linkedConceptIds?.[0],
+            });
+          }
+        }
+
+        setV2ExtraItems(extras);
+      }
+    );
+    return () => {
+      active = false;
+    };
+  }, [open, v2ExtraItems.length]);
+
   const indexedItems = useMemo(
     () =>
-      getAllSearchIndexItems().map((item) => ({
+      [...getAllSearchIndexItems(), ...v2ExtraItems].map((item) => ({
         item,
         normTitle: norm(item.title),
       })),
-    []
+    [v2ExtraItems]
   );
   const allItemsCount = indexedItems.length;
 

@@ -10,6 +10,11 @@ export interface UseMetronomeOptions {
   beatsPerBar?: number;
   gainLevel?: number;
   onBeat?: (beatIndex: number, scheduledTime?: number) => void;
+  autoAccelerate?: boolean;
+  accelStepBpm?: number;
+  accelEveryLoops?: number;
+  accelMaxBpm?: number;
+  onLoopComplete?: (loopCount: number, nextBpm: number) => void;
 }
 
 export interface UseMetronomeReturn {
@@ -19,6 +24,7 @@ export interface UseMetronomeReturn {
   setBeatsPerBar: (next: number) => void;
   isRunning: boolean;
   currentBeat: number;
+  loopCount: number;
   start: () => void;
   stop: () => void;
   toggle: () => void;
@@ -49,11 +55,19 @@ export function useMetronome(
   );
   const [isRunning, setIsRunning] = useState(false);
   const [currentBeat, setCurrentBeat] = useState(-1);
+  const [loopCount, setLoopCount] = useState(0);
 
   const bpmRef = useRef(bpm);
   const beatsPerBarRef = useRef(beatsPerBar);
   const gainRef = useRef(opts.gainLevel ?? 0.22);
   const onBeatRef = useRef(opts.onBeat);
+  const autoAccelRef = useRef(Boolean(opts.autoAccelerate));
+  const accelStepRef = useRef(opts.accelStepBpm ?? 4);
+  const accelEveryRef = useRef(Math.max(1, opts.accelEveryLoops ?? 2));
+  const accelMaxRef = useRef(clampBpm(opts.accelMaxBpm ?? 200));
+  const onLoopCompleteRef = useRef(opts.onLoopComplete);
+  const loopCountRef = useRef(0);
+
   const timerRef = useRef<number | null>(null);
   const uiTimersRef = useRef<number[]>([]);
   const nextNoteTimeRef = useRef<number>(0);
@@ -76,6 +90,20 @@ export function useMetronome(
     onBeatRef.current = opts.onBeat;
   }, [opts.onBeat]);
 
+  useEffect(() => {
+    autoAccelRef.current = Boolean(opts.autoAccelerate);
+    accelStepRef.current = opts.accelStepBpm ?? 4;
+    accelEveryRef.current = Math.max(1, opts.accelEveryLoops ?? 2);
+    accelMaxRef.current = clampBpm(opts.accelMaxBpm ?? 200);
+    onLoopCompleteRef.current = opts.onLoopComplete;
+  }, [
+    opts.autoAccelerate,
+    opts.accelStepBpm,
+    opts.accelEveryLoops,
+    opts.accelMaxBpm,
+    opts.onLoopComplete,
+  ]);
+
   const clearTimers = useCallback(() => {
     if (timerRef.current !== null) {
       window.clearInterval(timerRef.current);
@@ -95,7 +123,28 @@ export function useMetronome(
     setIsRunning(false);
     setCurrentBeat(-1);
     nextBeatIndexRef.current = 0;
+    loopCountRef.current = 0;
+    setLoopCount(0);
   }, [clearTimers]);
+
+  const advanceBarIfComplete = useCallback((justScheduledBeat: number) => {
+    if (justScheduledBeat === beatsPerBarRef.current - 1) {
+      const nextLoop = loopCountRef.current + 1;
+      loopCountRef.current = nextLoop;
+      let nextBpm = bpmRef.current;
+      if (
+        autoAccelRef.current &&
+        nextLoop % accelEveryRef.current === 0 &&
+        bpmRef.current < accelMaxRef.current
+      ) {
+        nextBpm = clampBpm(Math.min(accelMaxRef.current, bpmRef.current + accelStepRef.current));
+        bpmRef.current = nextBpm;
+        setBpmState(nextBpm);
+      }
+      setLoopCount(nextLoop);
+      onLoopCompleteRef.current?.(nextLoop, nextBpm);
+    }
+  }, []);
 
   const scheduleBeat = useCallback((beatIdx: number, scheduledTime?: number, delayMs = 0) => {
     const isAccent = beatIdx === 0;
@@ -116,6 +165,8 @@ export function useMetronome(
     clearTimers();
     isRunningRef.current = true;
     nextBeatIndexRef.current = 0;
+    loopCountRef.current = 0;
+    setLoopCount(0);
     setIsRunning(true);
 
     const nowAudio = getAudioCurrentTime();
@@ -131,6 +182,7 @@ export function useMetronome(
           scheduleBeat(beatIdx, nextNoteTimeRef.current, delayMs);
           const secondsPerBeat = 60 / bpmRef.current;
           nextNoteTimeRef.current += secondsPerBeat;
+          advanceBarIfComplete(beatIdx);
           nextBeatIndexRef.current = (beatIdx + 1) % beatsPerBarRef.current;
         }
       };
@@ -139,6 +191,7 @@ export function useMetronome(
     } else {
       let lastBeatAt = performance.now();
       scheduleBeat(0, undefined, 0);
+      advanceBarIfComplete(0);
       nextBeatIndexRef.current = 1 % beatsPerBarRef.current;
       timerRef.current = window.setInterval(() => {
         if (!isRunningRef.current) return;
@@ -148,11 +201,12 @@ export function useMetronome(
           lastBeatAt = now;
           const beatIdx = nextBeatIndexRef.current;
           scheduleBeat(beatIdx, undefined, 0);
+          advanceBarIfComplete(beatIdx);
           nextBeatIndexRef.current = (beatIdx + 1) % beatsPerBarRef.current;
         }
       }, LOOKAHEAD_MS);
     }
-  }, [clearTimers, scheduleBeat]);
+  }, [clearTimers, scheduleBeat, advanceBarIfComplete]);
 
   const toggle = useCallback(() => {
     if (isRunningRef.current) {
@@ -198,6 +252,7 @@ export function useMetronome(
     setBeatsPerBar,
     isRunning,
     currentBeat,
+    loopCount,
     start,
     stop,
     toggle,

@@ -11,6 +11,7 @@ import rawIndexData from "../data/rawIndex.json";
 import sourcesData from "../data/sources.json";
 import contentData from "../data/content.json";
 import bergonziData from "../data/bergonzi.json";
+import { resolveReadingContentDomain } from "./topicToCabinMapper";
 
 export interface GlossaryEntry {
   id: string;
@@ -433,10 +434,25 @@ export interface PracticeConfig {
   bassStyle?: "electric_1fpf" | "upright_simandl";
   bassHarmonyPreset?: "tenths" | "shell_high" | "guide_tones" | "walking";
   pianoVoicingMode?: "standard" | "drop2" | "drop3" | "lh_rh_split" | "shell" | "rootless_a" | "rootless_b" | "moody";
-  pianoScaleApproach?: "one_hand" | "two_hands_parallel" | "two_hands_contrary" | "thirds_sixths_tenths";
+  pianoScaleApproach?:
+    | "one_hand"
+    | "two_hands_parallel"
+    | "parallel_tenths"
+    | "two_hands_contrary"
+    | "canon_2beats"
+    | "cross_speed_2_1"
+    | "thirds_sixths_tenths";
   movementPattern?: "linear_up_down" | "thirds_step_up_down" | "thirds_all_up_then_down" | "broken_chords_up_down";
   melodicTransposition?: "C" | "Bb" | "Eb" | "F";
   melodicApproach?: "arpeggios" | "permutations" | "guide_tones" | "bergonzi" | "barry_harris" | "lefkowitz";
+  voicingTool?: "universal" | "piano88" | "diapason" | "goodrick" | "fingering" | "flashcards" | "drop_legacy";
+  improTool?: "celulas" | "progresiones" | "backing" | "cancionero";
+  melodicViewMode?: "celulas" | "generador" | "abc";
+  ritmoViewMode?: "radar" | "subdivisiones" | "desplaza" | "claves" | "bombometro" | "corporal" | "rasgueo" | "dictado";
+  oidoTool?: "funcional" | "funciones" | "clasico" | "gimnasio" | "transcribir" | "solfeo" | "en_vivo" | "fsrs" | "eq" | "stems";
+  group?: "voicings" | "impro" | "ritmo" | "oido" | "cuaderno";
+  toolId?: string;
+  preserveInstrument?: boolean;
   sourceSectionId?: string;
   sourceTitle?: string;
   practiceGuide?: string;
@@ -521,13 +537,39 @@ export function inferPracticePresetFromConcept(entry: RichGlossaryEntry): Practi
   }
   const t = `${entry.id} ${entry.label} ${entry.def}`.toLowerCase();
   const rootPc = detectRootPc(t);
+  const domainRoute = resolveReadingContentDomain({
+    title: entry.label,
+    category: entry.category,
+    blockText: entry.def,
+    conceptIds: [entry.id],
+  });
+  if (domainRoute && domainRoute.domain !== "voicings") {
+    return {
+      tab: domainRoute.tab,
+      improTool: domainRoute.improTool,
+      melodicViewMode: domainRoute.melodicViewMode,
+      melodicApproach: domainRoute.melodicApproach,
+      cellId: domainRoute.cellId,
+      ritmoViewMode: domainRoute.ritmoViewMode,
+      oidoTool: domainRoute.oidoTool,
+      earCategory: domainRoute.earCategory,
+      bpm: domainRoute.bpm,
+      rootPc,
+      preserveInstrument: true,
+      sourceTitle: entry.label,
+      practiceGuide: domainRoute.practiceGuide,
+      label: `Concepto: ${entry.label}`,
+    };
+  }
   if (/terceras|3as\s+diat/.test(t)) {
     return {
       tab: "celulas",
-      cellId: "diat_3rds_maj",
+      improTool: "celulas",
+      melodicViewMode: "celulas",
+      cellId: "int_3rds",
       rootPc,
-      focusInstrument: "melodic",
-      melodicApproach: "bergonzi",
+      preserveInstrument: true,
+      melodicApproach: "arpeggios",
       sourceTitle: entry.label,
       practiceGuide: "Ejecutá las terceras diatónicas cuidando ligado y digitación pareja.",
       label: `Concepto: ${entry.label}`
@@ -537,9 +579,11 @@ export function inferPracticePresetFromConcept(entry: RichGlossaryEntry): Practi
   if (scaleHit) {
     return {
       tab: "piano",
+      voicingTool: "piano88",
       explorerMode: "escala",
       presetId: scaleHit.presetId,
       rootPc,
+      preserveInstrument: true,
       sourceTitle: entry.label,
       practiceGuide: `Practicá ${scaleHit.label} en las tonalidades del ciclo.`,
       label: `Concepto: ${entry.label}`
@@ -549,9 +593,11 @@ export function inferPracticePresetFromConcept(entry: RichGlossaryEntry): Practi
   if (chordHit) {
     return {
       tab: "piano",
+      voicingTool: "universal",
       explorerMode: "acorde",
       presetId: chordHit.presetId,
       rootPc,
+      preserveInstrument: true,
       pianoVoicingMode: /drop\s*3/.test(t) ? "drop3" : /drop\s*2/.test(t) ? "drop2" : /shell/.test(t) ? "shell" : /moody/.test(t) ? "moody" : "rootless_a",
       sourceTitle: entry.label,
       practiceGuide: "Explorá el reparto LH/RH y la conducción mínima hacia el siguiente acorde.",
@@ -561,9 +607,11 @@ export function inferPracticePresetFromConcept(entry: RichGlossaryEntry): Practi
   if (/hexat|tr[ií]ada\s+superp/.test(t)) {
     return {
       tab: "celulas",
-      cellId: "b7_dc",
+      improTool: "celulas",
+      melodicViewMode: "celulas",
+      cellId: "wp_triad_d_c",
       rootPc,
-      focusInstrument: "melodic",
+      preserveInstrument: true,
       sourceTitle: entry.label,
       practiceGuide: "Alterná la tríada base con su tríada superior en tres tonalidades.",
       label: `Concepto: ${entry.label}`
@@ -652,14 +700,40 @@ export function inferPracticePresetFromBook(
     };
   }
 
+  const domainRoute = resolveReadingContentDomain({
+    title: bookTitle,
+    author,
+  });
+  if (domainRoute && domainRoute.domain !== "voicings") {
+    return {
+      tab: domainRoute.tab,
+      improTool: domainRoute.improTool,
+      melodicViewMode: domainRoute.melodicViewMode,
+      melodicApproach: domainRoute.melodicApproach,
+      cellId: domainRoute.cellId,
+      ritmoViewMode: domainRoute.ritmoViewMode,
+      oidoTool: domainRoute.oidoTool,
+      earCategory: domainRoute.earCategory,
+      bpm: domainRoute.bpm ?? 94,
+      rootPc,
+      preserveInstrument: true,
+      melodicTransposition: detectTransposition(text),
+      sourceTitle: `${bookTitle}${author ? ` (${author})` : ""}`,
+      practiceGuide: domainRoute.practiceGuide,
+      label: bookTitle,
+    };
+  }
+
   if (isMelodic) {
     const transp = detectTransposition(text);
     return {
       tab: "celulas",
-      focusInstrument: "melodic",
+      improTool: "celulas",
+      melodicViewMode: "celulas",
+      preserveInstrument: true,
       melodicTransposition: transp,
       melodicApproach: /lefkowitz/.test(text) ? "lefkowitz" : /bergonzi/.test(text) ? "bergonzi" : "arpeggios",
-      cellId: /vol\.?\s*7|triad/.test(text) ? "b7_dc" : /vol\.?\s*5/.test(text) ? "b5_int1" : "b1_1235",
+      cellId: /vol\.?\s*7|triad/.test(text) ? "wp_triad_d_c" : /vol\.?\s*5/.test(text) ? "diorio_skips_4ths" : "bg_v1_perm_1234",
       rootPc,
       bpm: 92,
       sourceTitle: bookTitle,
@@ -715,23 +789,67 @@ export function inferPracticePreset(sec: FullSection): PracticeConfig {
 
   const baseMeta = {
     focusInstrument,
+    preserveInstrument: true,
     sourceSectionId: sec.id,
     sourceTitle: sec.titulo
   };
 
-  // 1. Specific diatonic / interval / Bergonzi / Lefkowitz melodic cell exercises
-  if (/terceras\s+diat|en\s+terceras|monk\s+moves|pasos\s+crom[aá]ticos\s+entre\s+terceras/.test(text)) {
-    const cellId = /menor\s+mel[oó]d/.test(text)
-      ? "diat_3rds_melmin"
-      : /d[oó]ric/.test(text)
-      ? "diat_3rds_dorian"
-      : /menor/.test(text)
-      ? "diat_3rds_min"
-      : "diat_3rds_maj";
+  // 0. Intelligent domain routing (Melodía/Improvisación, Ritmo, Oído, Goodrick)
+  const domainRoute = resolveReadingContentDomain({
+    sectionId: sec.id,
+    title: sec.titulo,
+    author: sec.autor,
+    category: sec.categoriaOriginal,
+    pilar: sec.pilar,
+    tags: sec.tags,
+    conceptIds: sec.citations?.conceptIds,
+    blockText: `${sec.resumen} ${sec.content.slice(0, 600)}`,
+  });
+
+  if (domainRoute && domainRoute.domain !== "voicings") {
     return {
       ...baseMeta,
-      tab: isGuitar || isBass ? "diapason" : "celulas",
-      cellId,
+      tab: domainRoute.tab,
+      improTool: domainRoute.improTool,
+      melodicViewMode: domainRoute.melodicViewMode,
+      melodicApproach: domainRoute.melodicApproach,
+      cellId: domainRoute.cellId,
+      ritmoViewMode: domainRoute.ritmoViewMode,
+      oidoTool: domainRoute.oidoTool,
+      earCategory: domainRoute.earCategory,
+      earLevel: sec.nivel >= 2 ? "completo" : "basico",
+      rootPc,
+      bpm: domainRoute.bpm ?? 94,
+      viewMode,
+      melodicTransposition: detectTransposition(text),
+      practiceGuide: domainRoute.practiceGuide,
+      label: sec.titulo,
+    };
+  }
+
+  if (domainRoute?.voicingTool === "goodrick") {
+    return {
+      ...baseMeta,
+      tab: isGuitar || isBass ? "diapason" : "piano",
+      voicingTool: "goodrick",
+      explorerMode: "acorde",
+      presetId: "maj7",
+      rootPc,
+      bpm: 84,
+      viewMode,
+      practiceGuide: domainRoute.practiceGuide,
+      label: `Goodrick · ${sec.titulo}`,
+    };
+  }
+
+  // 1. Specific diatonic / interval / Bergonzi / Lefkowitz melodic cell exercises
+  if (/terceras\s+diat|en\s+terceras|monk\s+moves|pasos\s+crom[aá]ticos\s+entre\s+terceras/.test(text)) {
+    return {
+      ...baseMeta,
+      tab: "celulas",
+      improTool: "celulas",
+      melodicViewMode: "celulas",
+      cellId: "int_3rds",
       movementPattern: "thirds_step_up_down",
       fretInstrument: isBass ? "bass_4" : "guitar_6",
       rootPc,
@@ -746,7 +864,9 @@ export function inferPracticePreset(sec: FullSection): PracticeConfig {
     return {
       ...baseMeta,
       tab: "celulas",
-      cellId: "diat_6ths_maj",
+      improTool: "celulas",
+      melodicViewMode: "celulas",
+      cellId: "int_6ths",
       rootPc,
       bpm: 84,
       viewMode,
@@ -759,7 +879,9 @@ export function inferPracticePreset(sec: FullSection): PracticeConfig {
     return {
       ...baseMeta,
       tab: "celulas",
-      cellId: "diat_groups4_maj",
+      improTool: "celulas",
+      melodicViewMode: "celulas",
+      cellId: "coker_1235",
       rootPc,
       bpm: 92,
       viewMode,
@@ -769,15 +891,17 @@ export function inferPracticePreset(sec: FullSection): PracticeConfig {
     };
   }
   if (/hexat|pares\s+de\s+tr[ií]adas|d\/c|f#\/c|b♭\/cm/.test(text)) {
-    const cellId = /f#\/c|tritono/.test(text) ? "b7_fsc" : /b♭\/cm|d[oó]ric/.test(text) ? "b7_bbcm" : "b7_dc";
+    const cellId = /f#\/c|tritono/.test(text) ? "wp_triad_eb_db" : /b♭\/cm|d[oó]ric/.test(text) ? "wp_triad_c_dm" : "wp_triad_d_c";
     return {
       ...baseMeta,
       tab: "celulas",
+      improTool: "celulas",
+      melodicViewMode: "celulas",
       cellId,
       rootPc,
       bpm: 92,
       viewMode,
-      melodicApproach: "bergonzi",
+      melodicApproach: "arpeggios",
       melodicTransposition: detectTransposition(text),
       practiceGuide: "Alterná ambas tríadas sobre la fundamental para escuchar la hexatónica.",
       label: `Hexatónica / Par de tríadas · ${sec.titulo}`
@@ -787,7 +911,9 @@ export function inferPracticePreset(sec: FullSection): PracticeConfig {
     return {
       ...baseMeta,
       tab: "celulas",
-      cellId: "b5_int1",
+      improTool: "celulas",
+      melodicViewMode: "celulas",
+      cellId: "diorio_skips_4ths",
       rootPc,
       bpm: 96,
       viewMode,
@@ -798,7 +924,7 @@ export function inferPracticePreset(sec: FullSection): PracticeConfig {
     };
   }
   if (/1-2-3-5|1–2–3–5|bergonzi\s+vol\.\s*1|permutaci|lefkowitz|valvula|arban/.test(text)) {
-    const cellId = /3-5-7-9|3–5–7–9/.test(text) ? "b1_3579" : /2-3-5-1/.test(text) ? "b1_2351" : "b1_1235";
+    const cellId = /2-3-5-1/.test(text) ? "bg_v1_perm_2341" : /coker/.test(text) ? "coker_1235" : "bg_v1_perm_1234";
     const melodicApproach: PracticeConfig["melodicApproach"] = /lefkowitz|valvula/.test(text)
       ? "lefkowitz"
       : /permutaci/.test(text)
@@ -807,6 +933,8 @@ export function inferPracticePreset(sec: FullSection): PracticeConfig {
     return {
       ...baseMeta,
       tab: "celulas",
+      improTool: "celulas",
+      melodicViewMode: "celulas",
       cellId,
       rootPc,
       bpm: 96,
@@ -907,14 +1035,16 @@ export function inferPracticePreset(sec: FullSection): PracticeConfig {
 
   // 3. Barry Harris 6th diminished scale
   if (/barry\s*harris|6[ªa]\s+disminuid/.test(text)) {
-    const presetId = /menor|m6/.test(text) ? "bh_min6dim" : "bh_maj6dim";
+    const isMin = /menor|m6/.test(text);
     return {
       ...baseMeta,
-      tab: isMelodic ? "celulas" : "piano",
-      cellId: "bh_6dim_cell",
+      tab: "celulas",
+      improTool: "celulas",
+      melodicViewMode: "celulas",
+      cellId: isMin ? "bh_6dim_min" : "bh_6dim_maj",
       explorerMode: "escala",
       rootPc,
-      presetId,
+      presetId: isMin ? "bh_min6dim" : "bh_maj6dim",
       viewMode,
       melodicApproach: "barry_harris",
       melodicTransposition: detectTransposition(text),
@@ -929,6 +1059,7 @@ export function inferPracticePreset(sec: FullSection): PracticeConfig {
     return {
       ...baseMeta,
       tab: "oido",
+      oidoTool: "clasico",
       earCategory,
       earLevel: sec.nivel >= 2 ? "completo" : "basico",
       rootPc,
@@ -953,6 +1084,7 @@ export function inferPracticePreset(sec: FullSection): PracticeConfig {
     return {
       ...baseMeta,
       tab: "progresiones",
+      improTool: "progresiones",
       rootPc,
       progressionId,
       bpm: /tango/.test(text) ? 116 : 112,
@@ -967,10 +1099,11 @@ export function inferPracticePreset(sec: FullSection): PracticeConfig {
     return {
       ...baseMeta,
       tab: isMelodic ? "celulas" : "piano",
+      voicingTool: "piano88",
       explorerMode: "escala",
       rootPc,
       presetId: scaleHit.presetId,
-      cellId: "b1_1235",
+      cellId: "bg_v1_perm_1234",
       viewMode,
       melodicTransposition: detectTransposition(text),
       pianoScaleApproach: /contrario/.test(text)
@@ -1006,9 +1139,11 @@ export function inferPracticePreset(sec: FullSection): PracticeConfig {
       return {
         ...baseMeta,
         tab: "celulas",
+        improTool: "celulas",
+        melodicViewMode: "celulas",
         explorerMode: "acorde",
         presetId: chordHit.presetId,
-        cellId: "b1_3579",
+        cellId: "coker_3457",
         melodicApproach: "arpeggios",
         melodicTransposition: detectTransposition(text),
         rootPc,
@@ -1020,6 +1155,7 @@ export function inferPracticePreset(sec: FullSection): PracticeConfig {
     return {
       ...baseMeta,
       tab: "piano",
+      voicingTool: /drop|rootless|cuartal|shell/.test(text) ? "universal" : "piano88",
       explorerMode: "acorde",
       rootPc,
       presetId: chordHit.presetId,
@@ -1035,7 +1171,9 @@ export function inferPracticePreset(sec: FullSection): PracticeConfig {
     return {
       ...baseMeta,
       tab: "celulas",
-      cellId: "b1_1235",
+      improTool: "celulas",
+      melodicViewMode: "celulas",
+      cellId: "bg_v1_perm_1234",
       rootPc,
       bpm: 92,
       melodicApproach: "bergonzi",
@@ -1078,17 +1216,78 @@ export function inferPracticePresetForBlock(
     base.practiceGuide ??
     `Practicá este apartado de "${sec.titulo}" en 12 tonalidades.`;
 
-  // Explicitly honor the concrete sub-block physics & user's active instrument focus
+  // ── PRIORITY 1: Domain-driven routing (Melodía/Impro, Ritmo, Oído, Goodrick) ──
+  // Never override a melodic pattern (e.g. Coker 1-2-3-5), rhythm lab, or ear training card
+  // with Universal Voicing Lab just because the active instrument is Piano, Guitar, or Bass!
+  const blockDomain = resolveReadingContentDomain({
+    sectionId: sec.id,
+    title: sec.titulo,
+    author: sec.autor,
+    category: sec.categoriaOriginal,
+    pilar: sec.pilar,
+    tags: sec.tags,
+    conceptIds: sec.citations?.conceptIds,
+    blockHeading,
+    blockText: blockLines.join(" "),
+  });
+
+  if (blockDomain && blockDomain.domain !== "voicings") {
+    return {
+      ...base,
+      tab: blockDomain.tab,
+      improTool: blockDomain.improTool,
+      melodicViewMode: blockDomain.melodicViewMode,
+      melodicApproach: blockDomain.melodicApproach ?? base.melodicApproach,
+      cellId: blockDomain.cellId ?? base.cellId,
+      ritmoViewMode: blockDomain.ritmoViewMode,
+      oidoTool: blockDomain.oidoTool,
+      earCategory: blockDomain.earCategory ?? base.earCategory,
+      earLevel: sec.nivel >= 2 ? "completo" : "basico",
+      bpm: blockDomain.bpm ?? base.bpm ?? 94,
+      rootPc,
+      preserveInstrument: true,
+      focusInstrument: activeFocus,
+      melodicTransposition:
+        detectTransposition(blockText) !== "C"
+          ? detectTransposition(blockText)
+          : (base.melodicTransposition ?? "C"),
+      sourceSectionId: sec.id,
+      sourceTitle: shortTitle,
+      practiceGuide: `${blockDomain.practiceGuide} (${exampleSnippet})`,
+      label: shortTitle,
+    };
+  }
+
+  // If the section itself resolved to celulas / ritmo / oido / progresiones (and the block isn't explicitly a drop/voicing block)
+  const mentionsDrop = /drop\s*2\+4|drop\s*3|drop\s*2|sistema\s*v|tr[ií]ada|voicing|acorde/i.test(blockText);
+  if (
+    !mentionsDrop &&
+    (base.tab === "celulas" || base.tab === "ritmo" || base.tab === "oido" || base.tab === "progresiones")
+  ) {
+    return {
+      ...base,
+      rootPc,
+      preserveInstrument: true,
+      focusInstrument: activeFocus,
+      sourceSectionId: sec.id,
+      sourceTitle: shortTitle,
+      practiceGuide: exampleSnippet,
+      label: shortTitle,
+    };
+  }
+
+  // ── PRIORITY 2: Harmony / Voicings / Instrument-specific physical layout ──
   const mentionsBassOctaves = /bajo.*octav|octav.*bajo|guitarra.*octav|octav.*guitarra|bordoneo/i.test(blockText);
   const mentionsTenths = /d[eé]cim|10[ªa]s|paralel.*d[eé]cim|d[eé]cimas\s+paralelas/i.test(blockText);
-  const mentionsDrop = /drop\s*2\+4|drop\s*3|drop\s*2|sistema\s*v|tr[ií]ada|voicing|acorde/i.test(blockText);
 
   if (activeFocus === "guitar" || (/guitarra|m[aá]stil|cuerdas\s*\d-\d/.test(blockText) && activeFocus === "theory")) {
     const isChord = Boolean(chordHit) || mentionsDrop;
     return {
       ...base,
       tab: "diapason",
+      voicingTool: blockDomain?.voicingTool === "goodrick" ? "goodrick" : "diapason",
       viewMode: "diapason",
+      preserveInstrument: true,
       focusInstrument: "guitar",
       fretInstrument: "guitar_6",
       explorerMode: isChord ? "acorde" : "escala",
@@ -1128,7 +1327,9 @@ export function inferPracticePresetForBlock(
     return {
       ...base,
       tab: "diapason",
+      voicingTool: "diapason",
       viewMode: "diapason",
+      preserveInstrument: true,
       focusInstrument: "bass",
       fretInstrument: "bass_4",
       explorerMode: scaleHit && !mentionsTenths && !chordHit ? "escala" : "acorde",
@@ -1154,6 +1355,9 @@ export function inferPracticePresetForBlock(
     return {
       ...base,
       tab: "celulas",
+      improTool: "celulas",
+      melodicViewMode: "celulas",
+      preserveInstrument: true,
       focusInstrument: "melodic",
       explorerMode: chordHit ? "acorde" : "escala",
       presetId: scaleHit?.presetId ?? chordHit?.presetId ?? base.presetId ?? "dorian",
@@ -1168,10 +1372,10 @@ export function inferPracticePresetForBlock(
         ? "guide_tones"
         : "bergonzi",
       cellId: /tercera|3as|3\s*a/.test(blockText)
-        ? "diat_3rds_maj"
+        ? "int_3rds"
         : /arpeg/.test(blockText)
-        ? "b1_3579"
-        : base.cellId ?? "b1_1235",
+        ? "coker_3457"
+        : base.cellId ?? "bg_v1_perm_1234",
       rootPc,
       sourceSectionId: sec.id,
       sourceTitle: shortTitle,
@@ -1186,6 +1390,8 @@ export function inferPracticePresetForBlock(
       return {
         ...base,
         tab: "progresiones",
+        improTool: "progresiones",
+        preserveInstrument: true,
         focusInstrument: "piano",
         progressionId: /menor|iiø/.test(blockText) ? "ii_v_i_min" : /tango/.test(blockText) ? "tango_minor" : "ii_v_i_maj",
         rootPc,
@@ -1199,7 +1405,9 @@ export function inferPracticePresetForBlock(
     return {
       ...base,
       tab: "piano",
+      voicingTool: blockDomain?.voicingTool ?? (useScale ? "piano88" : "universal"),
       viewMode: "piano",
+      preserveInstrument: true,
       focusInstrument: "piano",
       explorerMode: useScale ? "escala" : chordHit || mentionsDrop || mentionsTenths ? "acorde" : base.explorerMode ?? "escala",
       presetId: useScale
@@ -1230,6 +1438,7 @@ export function inferPracticePresetForBlock(
   return {
     ...base,
     rootPc,
+    preserveInstrument: true,
     sourceSectionId: sec.id,
     sourceTitle: shortTitle,
     practiceGuide: exampleSnippet,

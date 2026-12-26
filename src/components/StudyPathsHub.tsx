@@ -1,7 +1,9 @@
 import { useEffect, useMemo, useState } from 'react';
 import {
+  Activity,
   ArrowLeft,
   ArrowRight,
+  BookMarked,
   BookOpen,
   Check,
   CheckCircle2,
@@ -10,12 +12,15 @@ import {
   Clock,
   Compass,
   Drum,
+  Headphones,
+  Layers,
   Library,
   ListTree,
   Music2,
   RotateCcw,
   Search,
   Sliders,
+  Wrench,
   X,
 } from 'lucide-react';
 import studyPathsRaw from '../data/studyPaths.json';
@@ -42,6 +47,7 @@ import {
 } from '../lib/studyLibraryMatcher';
 import { mapTopicToCabin } from '../lib/topicToCabinMapper';
 import {
+  ALL_PATH_IDS,
   KEYS_CIRCLE_OF_FIFTHS,
   pcToKeyLabel,
   type PathId,
@@ -51,6 +57,12 @@ import {
   type VerifiedSourceRecord,
 } from '../types/lab';
 import { PracticeLab } from './PracticeLab';
+import { AdaptiveInstrumentScore } from './AdaptiveInstrumentScore';
+import {
+  buildPedagogyScoreEvents,
+  findPedagogyForTopic,
+} from '../data/bookPedagogyEnrichment';
+import { NOTE_NAMES } from '../lib/audio';
 
 const STUDY_PATHS_DATA = studyPathsRaw as unknown as StudyPathsPayload;
 export const ACTIVE_STUDY_TOPIC_STORAGE_KEY = 'cuaderno-musical:active-topic';
@@ -77,44 +89,123 @@ interface FlattenedTopicEntry {
   path: StudyPath;
   levelTitle: string;
   topic: Topic;
+  stepInPath: number;
+  pathTotalSteps: number;
 }
 
-const ALL_TOPICS_FLAT: FlattenedTopicEntry[] = STUDY_PATHS_DATA.paths.flatMap((path) =>
-  path.levels.flatMap((lvl) =>
-    lvl.topics.map((topic) => ({
-      path,
-      levelTitle: lvl.title,
-      topic,
-    }))
-  )
-);
+const ALL_TOPICS_FLAT: FlattenedTopicEntry[] = STUDY_PATHS_DATA.paths.flatMap((path) => {
+  const pathTotalSteps = path.levels.reduce((acc, lvl) => acc + lvl.topics.length, 0);
+  let stepCounter = 0;
+  return path.levels.flatMap((lvl) =>
+    lvl.topics.map((topic) => {
+      stepCounter += 1;
+      return {
+        path,
+        levelTitle: lvl.title,
+        topic,
+        stepInPath: stepCounter,
+        pathTotalSteps,
+      };
+    })
+  );
+});
 
 function getPathIcon(pathId: PathId) {
-  if (pathId === 'melody') return Music2;
-  if (pathId === 'harmony') return Sliders;
-  return Drum;
+  switch (pathId) {
+    case 'melody':
+      return Music2;
+    case 'harmony':
+      return Sliders;
+    case 'rhythm':
+      return Drum;
+    case 'orchestration':
+      return Layers;
+    case 'acoustics':
+      return Activity;
+    case 'lutherie':
+      return Wrench;
+    case 'production':
+      return Headphones;
+    case 'songbook':
+      return BookMarked;
+    default:
+      return Music2;
+  }
 }
 
+const PATH_SHORT_LABELS: Record<PathId, string> = {
+  melody: 'Melodía',
+  harmony: 'Armonía',
+  rhythm: 'Ritmo',
+  orchestration: 'Orquestación',
+  acoustics: 'Acústica',
+  lutherie: 'Luthería',
+  production: 'Producción',
+  songbook: 'Cancionero',
+};
+
+const PATH_BADGE_LABELS: Record<PathId, string> = {
+  melody: 'Camino 1 · Melodía',
+  harmony: 'Camino 2 · Armonía',
+  rhythm: 'Camino 3 · Ritmo',
+  orchestration: 'Camino 4 · Orquestación',
+  acoustics: 'Camino 5 · Acústica',
+  lutherie: 'Camino 6 · Luthería',
+  production: 'Camino 7 · Producción',
+  songbook: 'Camino 8 · Cancionero',
+};
+
 function getPathAccentClasses(pathId: PathId) {
-  if (pathId === 'melody') {
-    return {
-      badge: 'bg-amber-500/12 text-amber-800 border-amber-500/30',
-      iconBg: 'bg-amber-500/12 text-amber-700',
-      bar: 'bg-amber-600',
-    };
+  switch (pathId) {
+    case 'melody':
+      return {
+        badge: 'bg-amber-500/12 text-amber-800 border-amber-500/30',
+        iconBg: 'bg-amber-500/12 text-amber-700',
+        bar: 'bg-amber-600',
+      };
+    case 'harmony':
+      return {
+        badge: 'bg-sky-500/12 text-sky-800 border-sky-500/30',
+        iconBg: 'bg-sky-500/12 text-sky-700',
+        bar: 'bg-sky-600',
+      };
+    case 'rhythm':
+      return {
+        badge: 'bg-emerald-500/12 text-emerald-800 border-emerald-500/30',
+        iconBg: 'bg-emerald-500/12 text-emerald-700',
+        bar: 'bg-emerald-600',
+      };
+    case 'orchestration':
+      return {
+        badge: 'bg-violet-500/12 text-violet-800 border-violet-500/30',
+        iconBg: 'bg-violet-500/12 text-violet-700',
+        bar: 'bg-violet-600',
+      };
+    case 'acoustics':
+      return {
+        badge: 'bg-cyan-500/12 text-cyan-800 border-cyan-500/30',
+        iconBg: 'bg-cyan-500/12 text-cyan-700',
+        bar: 'bg-cyan-600',
+      };
+    case 'lutherie':
+      return {
+        badge: 'bg-orange-500/12 text-orange-800 border-orange-500/30',
+        iconBg: 'bg-orange-500/12 text-orange-700',
+        bar: 'bg-orange-600',
+      };
+    case 'production':
+      return {
+        badge: 'bg-rose-500/12 text-rose-800 border-rose-500/30',
+        iconBg: 'bg-rose-500/12 text-rose-700',
+        bar: 'bg-rose-600',
+      };
+    case 'songbook':
+      return {
+        badge: 'bg-indigo-500/12 text-indigo-800 border-indigo-500/30',
+        iconBg: 'bg-indigo-500/12 text-indigo-700',
+        bar: 'bg-indigo-600',
+      };
   }
-  if (pathId === 'harmony') {
-    return {
-      badge: 'bg-sky-500/12 text-sky-800 border-sky-500/30',
-      iconBg: 'bg-sky-500/12 text-sky-700',
-      bar: 'bg-sky-600',
-    };
-  }
-  return {
-    badge: 'bg-emerald-500/12 text-emerald-800 border-emerald-500/30',
-    iconBg: 'bg-emerald-500/12 text-emerald-700',
-    bar: 'bg-emerald-600',
-  };
 }
 
 function findFlatEntryByTopicId(topicId: string | null | undefined): FlattenedTopicEntry | null {
@@ -156,6 +247,7 @@ function saveActiveTopicId(topicId: string): void {
 
 function TopicTheoryBlock({
   topic,
+  activeKeyPc,
   verifiedSources,
   sourcesData,
   contentData,
@@ -166,6 +258,7 @@ function TopicTheoryBlock({
   onPracticeTopic,
 }: {
   topic: Topic;
+  activeKeyPc: number;
   verifiedSources: Record<string, VerifiedSourceRecord>;
   sourcesData: SourcesRawPayload | null;
   contentData: Record<string, string> | null;
@@ -231,6 +324,66 @@ function TopicTheoryBlock({
       </div>
 
       <p className="text-sm text-muted leading-relaxed">{topic.summary}</p>
+
+      {/* Enriched Author Pedagogy + Step-by-Step Formulas + Live 4/4 Playable Score */}
+      {(() => {
+        const pedEntries = findPedagogyForTopic(topic.id, topic.title);
+        const primaryPed = pedEntries[0];
+        if (!primaryPed) return null;
+        const pedEvents = buildPedagogyScoreEvents(primaryPed, activeKeyPc);
+        return (
+          <div className="rounded-xl border border-accent/25 bg-accent-soft/25 p-4 sm:p-5 space-y-4">
+            <div className="flex flex-wrap items-start justify-between gap-2 border-b border-line pb-2.5">
+              <div>
+                <p className="text-[11px] font-mono font-semibold text-accent uppercase tracking-wide">
+                  Guía pedagógica completa · {primaryPed.author}
+                </p>
+                <h3 className="font-display text-base sm:text-lg font-semibold text-ink">
+                  {primaryPed.workTitle}
+                </h3>
+              </div>
+              <span className="px-2 py-0.5 rounded-md font-mono text-[11px] bg-surface border border-line text-ink">
+                Tonalidad: {NOTE_NAMES[activeKeyPc]}
+              </span>
+            </div>
+
+            <p className="text-xs sm:text-sm text-ink/90 leading-relaxed">
+              {primaryPed.explanation}
+            </p>
+            <p className="text-xs text-muted leading-relaxed">
+              <strong className="text-ink">Cuándo usarlo:</strong> {primaryPed.whenToUse}
+            </p>
+
+            <div className="space-y-1.5">
+              <h4 className="text-[11px] font-mono uppercase tracking-wide text-accent font-semibold">
+                Fórmulas prácticas paso a paso
+              </h4>
+              <ul className="space-y-1.5">
+                {primaryPed.formulas.map((f, fi) => (
+                  <li
+                    key={fi}
+                    className="flex items-start gap-2 text-xs text-ink bg-surface border border-line rounded-lg px-3 py-2"
+                  >
+                    <span className="font-mono font-bold text-accent shrink-0">{fi + 1}.</span>
+                    <span>{f}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <AdaptiveInstrumentScore
+              events={pedEvents}
+              concertRootPc={activeKeyPc}
+              timeSignature={primaryPed.timeSignature}
+              barsPerSystem={2}
+              defaultBpm={topic.lab?.bpmDefault ?? 96}
+              showInteractiveInstrument={false}
+              title={`Ejemplo en vivo · ${primaryPed.author} (${NOTE_NAMES[activeKeyPc]})`}
+              subtitle="Partitura real en compases de 4/4 adaptada a tu instrumento · Usá ▶ Escuchar, BPM y Loop o hacé clic en cualquier nota"
+            />
+          </div>
+        );
+      })()}
 
       <div className="space-y-2">
         <h3 className="text-xs font-mono uppercase tracking-wide text-muted">Objetivos de estudio</h3>
@@ -700,6 +853,11 @@ function BookAuthorBrowser({
       melody: [],
       harmony: [],
       rhythm: [],
+      orchestration: [],
+      acoustics: [],
+      lutherie: [],
+      production: [],
+      songbook: [],
     };
     if (!activeBook) return groups;
     for (const ch of activeBook.chapters) {
@@ -808,8 +966,7 @@ function BookAuthorBrowser({
               <div className="flex flex-wrap items-center gap-2">
                 {activeBook.pathsCovered.map((pid) => {
                   const accent = getPathAccentClasses(pid);
-                  const label =
-                    pid === 'melody' ? 'Melodía' : pid === 'harmony' ? 'Armonía' : 'Ritmo';
+                  const label = PATH_SHORT_LABELS[pid] ?? pid;
                   return (
                     <span
                       key={pid}
@@ -850,16 +1007,11 @@ function BookAuthorBrowser({
           </div>
 
           <div className="space-y-5">
-            {(['melody', 'harmony', 'rhythm'] as PathId[]).map((pid) => {
+            {ALL_PATH_IDS.map((pid) => {
               const items = chaptersByPath[pid];
               if (items.length === 0) return null;
               const accent = getPathAccentClasses(pid);
-              const pathLabel =
-                pid === 'melody'
-                  ? 'Camino 1 · Melodía'
-                  : pid === 'harmony'
-                    ? 'Camino 2 · Armonía'
-                    : 'Camino 3 · Ritmo';
+              const pathLabel = PATH_BADGE_LABELS[pid];
               return (
                 <div key={pid} className="space-y-2.5">
                   <div className="flex items-center gap-2">
@@ -943,6 +1095,7 @@ export function StudyPathsHub({
   const { data: coreData, loading: loadingCore } = useCoreDataModule();
 
   const [viewMode, setViewMode] = useState<HubViewMode>('sheet');
+  const [selectedOverviewPath, setSelectedOverviewPath] = useState<'all' | PathId>('all');
   const [activeTopicId, setActiveTopicId] = useState<string>(readInitialTopicId);
   const [plannerMinutes, setPlannerMinutes] = useState<60 | 120 | 240>(60);
   const [localKeyLabel, setLocalKeyLabel] = useState<string>(() => pcToKeyLabel(activeKeyPc));
@@ -1091,7 +1244,7 @@ export function StudyPathsHub({
             className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-line bg-surface text-xs font-semibold text-ink hover:border-accent/50 cursor-pointer"
           >
             <ListTree className="w-3.5 h-3.5 text-accent" />
-            <span>Ver mapa de 3 Caminos</span>
+            <span>Ver mapa de 8 Caminos</span>
           </button>
         </div>
 
@@ -1106,12 +1259,12 @@ export function StudyPathsHub({
     );
   }
 
-  // Sub-view: Overview of the 3 Paths + Jerry Coker Daily Planner
+  // Sub-view: Overview of the 8 Paths + Jerry Coker Daily Planner
   if (viewMode === 'overview') {
     return (
       <section
         className="space-y-7"
-        aria-label="Mapa de Los 3 Caminos"
+        aria-label="Mapa de Los 8 Caminos"
         data-tick={progressTick}
       >
         <div className="flex flex-wrap items-center justify-between gap-3">
@@ -1137,72 +1290,141 @@ export function StudyPathsHub({
           </button>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-          {STUDY_PATHS_DATA.paths.map((path) => {
-            const Icon = getPathIcon(path.id);
-            const accent = getPathAccentClasses(path.id);
-            const summary = readPathProgressSummary(path);
-            return (
-              <div
-                key={path.id}
-                className="bg-surface border border-line rounded-xl p-5 flex flex-col justify-between gap-5"
-              >
-                <div className="space-y-3">
-                  <div className="flex items-center justify-between gap-2">
-                    <span
-                      className={`w-10 h-10 rounded-xl flex items-center justify-center ${accent.iconBg}`}
-                    >
-                      <Icon className="w-5 h-5" />
-                    </span>
-                    <span
-                      className={`px-2.5 py-0.5 rounded-full text-[11px] font-semibold border ${accent.badge}`}
-                    >
-                      {summary.completedTopics}/{summary.totalTopics} · {summary.percent}%
-                    </span>
-                  </div>
-                  <div className="space-y-1">
-                    <h2 className="font-display text-xl font-semibold text-ink">{path.title}</h2>
-                    <p className="text-xs text-muted leading-relaxed">{path.description}</p>
-                  </div>
-                  <div className="h-1.5 rounded-full bg-subtle overflow-hidden">
-                    <div
-                      className={`h-full transition-all ${accent.bar}`}
-                      style={{ width: `${summary.percent}%` }}
-                    />
-                  </div>
-                </div>
+        {/* Barra superior de selección rápida de los 8 Caminos */}
+        <div
+          className="w-full overflow-x-auto pb-1 -mb-1"
+          role="tablist"
+          aria-label="Filtro rápido de los 8 Caminos"
+        >
+          <div className="inline-flex flex-nowrap items-center gap-1 p-1 bg-subtle rounded-xl border border-line/60 min-w-max">
+            <button
+              type="button"
+              role="tab"
+              aria-selected={selectedOverviewPath === 'all'}
+              onClick={() => setSelectedOverviewPath('all')}
+              className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors cursor-pointer whitespace-nowrap shrink-0 ${
+                selectedOverviewPath === 'all'
+                  ? 'bg-surface text-accent shadow-xs'
+                  : 'text-muted hover:text-ink'
+              }`}
+            >
+              Todos los 8 Caminos ({ALL_TOPICS_FLAT.length})
+            </button>
+            {STUDY_PATHS_DATA.paths.map((p, idx) => {
+              const PIcon = getPathIcon(p.id);
+              const isSelected = selectedOverviewPath === p.id;
+              return (
+                <button
+                  key={p.id}
+                  type="button"
+                  role="tab"
+                  aria-selected={isSelected}
+                  onClick={() => setSelectedOverviewPath(p.id)}
+                  className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors cursor-pointer whitespace-nowrap shrink-0 ${
+                    isSelected
+                      ? 'bg-surface text-accent shadow-xs'
+                      : 'text-muted hover:text-ink'
+                  }`}
+                >
+                  <PIcon className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                  <span className="font-mono text-[10px] opacity-65">{idx + 1}</span>
+                  <span>{p.shortTitle || p.title}</span>
+                </button>
+              );
+            })}
+          </div>
+        </div>
 
-                <div className="space-y-1.5 pt-2 border-t border-line/70">
-                  {path.levels.map((lvl) => (
-                    <div key={lvl.id} className="space-y-1">
-                      <div className="text-[10px] font-mono uppercase text-muted pt-1">
-                        {lvl.title}
-                      </div>
-                      {lvl.topics.map((t) => {
-                        const rec = readTopicProgress(t.id);
-                        const done = rec.completed || rec.keys.length >= 12;
-                        return (
-                          <button
-                            key={t.id}
-                            type="button"
-                            onClick={() => selectTopic(t.id)}
-                            className="w-full px-2.5 py-1.5 rounded-lg text-left text-xs flex items-center justify-between gap-2 hover:bg-subtle cursor-pointer transition-colors"
-                          >
-                            <span className={done ? 'text-emerald-800 font-medium truncate' : 'text-ink truncate'}>
-                              {t.title}
-                            </span>
-                            <span className="font-mono text-[10px] text-muted shrink-0">
-                              {done ? '✓' : `${rec.keys.length}/12`}
-                            </span>
-                          </button>
-                        );
-                      })}
+        <div
+          className={
+            selectedOverviewPath === 'all'
+              ? 'grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-4 items-start'
+              : 'grid grid-cols-1 gap-4 items-start'
+          }
+        >
+          {STUDY_PATHS_DATA.paths
+            .filter((p) => selectedOverviewPath === 'all' || p.id === selectedOverviewPath)
+            .map((path) => {
+              const Icon = getPathIcon(path.id);
+              const accent = getPathAccentClasses(path.id);
+              const summary = readPathProgressSummary(path);
+              let pathStepNum = 0;
+              return (
+                <div
+                  key={path.id}
+                  className="bg-surface border border-line rounded-xl p-4 sm:p-5 flex flex-col justify-start gap-3"
+                >
+                  <div className="space-y-2.5">
+                    <div className="flex items-center justify-between gap-2">
+                      <span
+                        className={`w-9 h-9 rounded-xl flex items-center justify-center ${accent.iconBg}`}
+                      >
+                        <Icon className="w-4.5 h-4.5" />
+                      </span>
+                      <span
+                        className={`px-2.5 py-0.5 rounded-full text-[11px] font-semibold border ${accent.badge}`}
+                      >
+                        {summary.completedTopics}/{summary.totalTopics} · {summary.percent}%
+                      </span>
                     </div>
-                  ))}
+                    <div className="space-y-1">
+                      <h2 className="font-display text-lg font-semibold text-ink leading-snug">
+                        {path.title}
+                      </h2>
+                      <p className="text-xs text-muted leading-relaxed">{path.description}</p>
+                    </div>
+                    <div className="h-1.5 rounded-full bg-subtle overflow-hidden">
+                      <div
+                        className={`h-full transition-all ${accent.bar}`}
+                        style={{ width: `${summary.percent}%` }}
+                      />
+                    </div>
+                  </div>
+
+                  <div className="space-y-2 pt-2 border-t border-line/70">
+                    {path.levels.map((lvl) => (
+                      <div key={lvl.id} className="space-y-0.5">
+                        <div className="text-[10px] font-mono uppercase tracking-wide text-muted pt-1 pb-0.5">
+                          {lvl.title}
+                        </div>
+                        {lvl.topics.map((t) => {
+                          pathStepNum += 1;
+                          const stepNum = pathStepNum;
+                          const rec = readTopicProgress(t.id);
+                          const done = rec.completed || rec.keys.length >= 12;
+                          return (
+                            <button
+                              key={t.id}
+                              type="button"
+                              onClick={() => selectTopic(t.id)}
+                              className="w-full px-2 py-1.5 rounded-lg text-left text-xs flex items-center justify-between gap-2 hover:bg-subtle cursor-pointer transition-colors"
+                            >
+                              <span className="flex items-center gap-1.5 min-w-0">
+                                <span className="font-mono text-[10px] text-muted/85 shrink-0 tabular-nums">
+                                  Paso {stepNum}
+                                </span>
+                                <span
+                                  className={
+                                    done
+                                      ? 'text-emerald-800 font-medium truncate'
+                                      : 'text-ink truncate'
+                                  }
+                                >
+                                  {t.title}
+                                </span>
+                              </span>
+                              <span className="font-mono text-[10px] text-muted shrink-0 tabular-nums">
+                                {done ? '✓' : `${rec.keys.length}/12`}
+                              </span>
+                            </button>
+                          );
+                        })}
+                      </div>
+                    ))}
+                  </div>
                 </div>
-              </div>
-            );
-          })}
+              );
+            })}
         </div>
 
         {/* Planificador Diario de Jerry Coker */}
@@ -1295,49 +1517,63 @@ export function StudyPathsHub({
     >
       {/* Clean Header & Quick Switchers */}
       <header className="space-y-4">
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <div className="inline-flex p-0.5 bg-subtle rounded-lg border border-line/60">
-            {STUDY_PATHS_DATA.paths.map((p) => {
-              const Icon = getPathIcon(p.id);
-              const isCurrentPath = p.id === activePath.id;
-              return (
-                <button
-                  key={p.id}
-                  type="button"
-                  onClick={() => jumpToPath(p.id)}
-                  className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md text-xs font-semibold transition-colors cursor-pointer ${
-                    isCurrentPath
-                      ? 'bg-surface text-accent shadow-xs'
-                      : 'text-muted hover:text-ink'
-                  }`}
-                >
-                  <Icon className="w-3.5 h-3.5" aria-hidden="true" />
-                  <span>{p.title}</span>
-                </button>
-              );
-            })}
+        <div className="flex flex-col gap-3">
+          <div className="flex items-center justify-between gap-3 flex-wrap">
+            <div className="text-[11px] font-mono uppercase tracking-wide text-muted">
+              Los 8 Caminos de Estudio · {ALL_TOPICS_FLAT.length} temas
+            </div>
+            <div className="flex flex-wrap items-center gap-2">
+              <button
+                type="button"
+                onClick={() => setViewMode('overview')}
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-line bg-surface text-xs font-semibold text-ink hover:border-accent/50 cursor-pointer transition-colors"
+              >
+                <Compass className="w-3.5 h-3.5 text-accent" />
+                <span>Mapa 8 Caminos y Plan diario</span>
+              </button>
+              <button
+                type="button"
+                onClick={() => setViewMode('books')}
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-line bg-surface text-xs font-semibold text-ink hover:border-accent/50 cursor-pointer transition-colors"
+              >
+                <BookOpen className="w-3.5 h-3.5 text-accent" />
+                <span>
+                  Por Libro / Autor
+                  {bookAuthorEntries.length > 0 ? ` (${bookAuthorEntries.length})` : ''}
+                </span>
+              </button>
+            </div>
           </div>
 
-          <div className="flex flex-wrap items-center gap-2">
-            <button
-              type="button"
-              onClick={() => setViewMode('overview')}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-line bg-surface text-xs font-semibold text-ink hover:border-accent/50 cursor-pointer transition-colors"
-            >
-              <Compass className="w-3.5 h-3.5 text-accent" />
-              <span>Mapa y Plan diario</span>
-            </button>
-            <button
-              type="button"
-              onClick={() => setViewMode('books')}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-line bg-surface text-xs font-semibold text-ink hover:border-accent/50 cursor-pointer transition-colors"
-            >
-              <BookOpen className="w-3.5 h-3.5 text-accent" />
-              <span>
-                Por Libro / Autor
-                {bookAuthorEntries.length > 0 ? ` (${bookAuthorEntries.length})` : ''}
-              </span>
-            </button>
+          <div
+            className="w-full overflow-x-auto pb-1 -mb-1"
+            role="tablist"
+            aria-label="Selector de los 8 Caminos de estudio"
+          >
+            <div className="inline-flex flex-nowrap items-center gap-0.5 p-1 bg-subtle rounded-xl border border-line/60 min-w-max">
+              {STUDY_PATHS_DATA.paths.map((p, idx) => {
+                const Icon = getPathIcon(p.id);
+                const isCurrentPath = p.id === activePath.id;
+                return (
+                  <button
+                    key={p.id}
+                    type="button"
+                    role="tab"
+                    aria-selected={isCurrentPath}
+                    onClick={() => jumpToPath(p.id)}
+                    className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors cursor-pointer whitespace-nowrap shrink-0 ${
+                      isCurrentPath
+                        ? 'bg-surface text-accent shadow-xs'
+                        : 'text-muted hover:text-ink'
+                    }`}
+                  >
+                    <Icon className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                    <span className="font-mono text-[10px] opacity-65">{idx + 1}</span>
+                    <span>{p.shortTitle || p.title}</span>
+                  </button>
+                );
+              })}
+            </div>
           </div>
         </div>
 
@@ -1348,6 +1584,12 @@ export function StudyPathsHub({
                 className={`px-2.5 py-0.5 rounded-full text-[11px] font-semibold border ${accent.badge}`}
               >
                 {activePath.badgeLabel}
+              </span>
+              <span className="font-mono text-[11px] font-semibold text-ink tabular-nums">
+                Paso {activeEntry.stepInPath} de {activeEntry.pathTotalSteps}
+              </span>
+              <span className="text-muted text-xs" aria-hidden="true">
+                ·
               </span>
               <span className="text-xs text-muted">{levelTitle}</span>
               <span className="text-muted text-xs" aria-hidden="true">
@@ -1396,6 +1638,7 @@ export function StudyPathsHub({
       {/* Bloque 1: Teoría y Libros completos desplegables */}
       <TopicTheoryBlock
         topic={activeTopic}
+        activeKeyPc={activeKeyPc}
         verifiedSources={verifiedSources}
         sourcesData={sourcesData}
         contentData={contentData}

@@ -11,6 +11,7 @@ import { PedagogicalHeader } from "./components/PedagogicalHeader";
 import { ViewLoadingFallback } from "./components/ViewLoadingFallback";
 import { ErrorBoundary } from "./components/ErrorBoundary";
 import type { ComponerGroup } from "./components/ComponerWorkspace";
+import type { ExplorerMode } from "./components/LearnWorkspace";
 import type { LabSubTab } from "./components/genres/genreTraditionsData";
 import type { PillarNavTarget, PracticeGroupId } from "./components/SidebarIndex";
 import type { RequestedStudyTopic } from "./components/StudyPathsHub";
@@ -18,9 +19,11 @@ import type { PathId } from "./types/lab";
 import type { ConnectionsTarget } from "./components/ConnectionsDrawer";
 import type { RutaEstudio } from "./data/navMap";
 import type { SkillNodeDef } from "./data/skillTreeData";
+import type { KeyName } from "./types/concepts";
 import { stopAllAudio } from "./lib/audio";
-import { readStudySession, writeStudySession } from "./lib/sessionState";
+import { writeStudySession } from "./lib/sessionState";
 import type { PracticeConfig } from "./lib/data";
+import { derivePracticeFocusFromConfig } from "./lib/topicToCabinMapper";
 import {
   getCachedLazyData,
   loadCoreDataModule,
@@ -83,6 +86,12 @@ const CatalogQualityPanel = lazy(() =>
 const BackupManagerModal = lazy(() =>
   import("./components/BackupManagerModal").then((m) => ({ default: m.BackupManagerModal }))
 );
+const MechanicalPracticeView = lazy(() =>
+  import("./components/MechanicalPracticeView").then((m) => ({ default: m.MechanicalPracticeView }))
+);
+const MasterCurriculumHub = lazy(() =>
+  import("./components/MasterCurriculumHub").then((m) => ({ default: m.MasterCurriculumHub }))
+);
 
 function AppContent() {
   const { focus, setActiveKeyPc, setInstrumentProfile } = useInstrument();
@@ -93,7 +102,18 @@ function AppContent() {
     clearReturnToStudyTopic,
   } = usePractice();
 
-  const [activeTab, setActiveTab] = useState<AppTab>(() => readStudySession()?.activeTab ?? "ruta");
+  const [activeTab, setActiveTab] = useState<AppTab>("curriculum");
+  const [learnExplorerReq, setLearnExplorerReq] = useState<{
+    mode?: ExplorerMode;
+    nonce: number;
+  }>({ nonce: 0 });
+  const [mechanicalInit, setMechanicalInit] = useState<{
+    conceptId?: string | null;
+    exerciseId?: string | null;
+    key?: KeyName;
+    stage?: "mecanica" | "improvisar" | "tocar";
+    nonce: number;
+  }>({ nonce: 0 });
   const [practiceFocus, setPracticeFocus] = useState<{
     group: PracticeGroupId;
     tool?: string;
@@ -103,6 +123,7 @@ function AppContent() {
     group: ComponerGroup;
     tool?: string;
     genreLab?: LabSubTab;
+    presetId?: string;
     nonce: number;
   }>({ group: "rearm", tool: "rearm", nonce: 0 });
 
@@ -484,6 +505,7 @@ function AppContent() {
   const openConcept = (conceptId: string) => {
     stopAllAudio();
     setSelectedConceptId(conceptId);
+    setLearnExplorerReq({ mode: "compartidos", nonce: Date.now() });
     setReadingId(null);
     setReadingBook(null);
     setReadingAuthor(null);
@@ -492,22 +514,75 @@ function AppContent() {
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
+  const openLearnExplorer = (mode: ExplorerMode) => {
+    stopAllAudio();
+    setLearnExplorerReq({ mode, nonce: Date.now() });
+    setReadingId(null);
+    setReadingBook(null);
+    setReadingAuthor(null);
+    setActiveRoute(null);
+    setActiveTab("conceptos");
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
+  const openMechanicalPractice = (
+    conceptId?: string,
+    stage: "mecanica" | "improvisar" | "tocar" = "mecanica",
+    exerciseId?: string | null,
+    key: KeyName = "C"
+  ) => {
+    stopAllAudio();
+    if (conceptId) setSelectedConceptId(conceptId);
+    setMechanicalInit({
+      conceptId: conceptId ?? selectedConceptId,
+      exerciseId: exerciseId ?? null,
+      key,
+      stage,
+      nonce: Date.now(),
+    });
+    setReadingId(null);
+    setReadingBook(null);
+    setReadingAuthor(null);
+    setActiveRoute(null);
+    setSidebarOpen(false);
+    setActiveTab("mecanica");
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
   const openPracticeWithConfig = (
     config?: PracticeConfig,
-    bookCtx?: { bookId: string; secId?: string }
+    bookCtx?: { bookId: string; secId?: string },
+    sectionId?: string
   ) => {
     stopAllAudio();
     setReturnBookContext(bookCtx ?? null);
     if (typeof config?.rootPc === "number") {
       setActiveKeyPc(config.rootPc);
     }
+    const derivedFocus = derivePracticeFocusFromConfig(
+      config,
+      sectionId ?? config?.sourceSectionId ?? bookCtx?.secId
+    );
+    setPracticeFocus({
+      group: derivedFocus.group,
+      tool: derivedFocus.tool,
+      nonce: Date.now(),
+    });
     setPracticeConfig(
       config
         ? {
             ...config,
+            group: config.group ?? derivedFocus.group,
             viewMode: config.viewMode ?? (config.tab === "diapason" ? "diapason" : "ambos"),
           }
-        : { rootPc: 0, tab: "piano", explorerMode: "escala", presetId: "ionian", viewMode: "ambos" }
+        : {
+            rootPc: 0,
+            tab: "piano",
+            group: derivedFocus.group,
+            explorerMode: "escala",
+            presetId: "ionian",
+            viewMode: "ambos",
+          }
     );
     setReadingId(null);
     setReadingBook(null);
@@ -530,16 +605,18 @@ function AppContent() {
     if (cached) {
       const sec = cached.SECTION_BY_ID[secId];
       openPracticeWithConfig(
-        sec ? { ...cached.inferPracticePreset(sec), focusInstrument: focus } : undefined,
-        bookCtx
+        sec ? { ...cached.inferPracticePreset(sec), focusInstrument: focus, preserveInstrument: true } : undefined,
+        bookCtx,
+        secId
       );
       return;
     }
     void loadCoreDataModule().then((mod) => {
       const sec = mod.SECTION_BY_ID[secId];
       openPracticeWithConfig(
-        sec ? { ...mod.inferPracticePreset(sec), focusInstrument: focus } : undefined,
-        bookCtx
+        sec ? { ...mod.inferPracticePreset(sec), focusInstrument: focus, preserveInstrument: true } : undefined,
+        bookCtx,
+        secId
       );
     });
   };
@@ -567,6 +644,7 @@ function AppContent() {
         group: grp,
         tool: navigationTarget.toolId,
         genreLab: navigationTarget.genreLab,
+        presetId: navigationTarget.presetId,
         nonce: navigationTarget.nonce ?? Date.now(),
       });
       navigateTab("componer", "Componer & Arreglar");
@@ -716,7 +794,8 @@ function AppContent() {
         sidebarOpen={sidebarOpen}
         onToggleSidebar={() => setSidebarOpen((v) => !v)}
         onSelectPillar={handleSelectPillar}
-        onNavigateHome={() => navigateTab("ruta")}
+        onNavigateHome={() => navigateTab("curriculum")}
+        onOpenMechanical={() => openMechanicalPractice(undefined, "mecanica")}
         onOpenSearch={() => setSearchOpen(true)}
         onOpenQA={() => setQaModalOpen(true)}
         onOpenBackup={() => setBackupModalOpen(true)}
@@ -774,7 +853,11 @@ function AppContent() {
                   onSelectBook={(nextBookId, nextSecId) => openBook(nextBookId, nextSecId)}
                   onSwitchToCardView={(secId, bookChapterIds) => openSection(secId, bookChapterIds, null)}
                   onStartPractice={(cfg, retBookId, retSecId) =>
-                    openPracticeWithConfig(cfg, retBookId ? { bookId: retBookId, secId: retSecId } : undefined)
+                    openPracticeWithConfig(
+                      cfg,
+                      retBookId ? { bookId: retBookId, secId: retSecId } : undefined,
+                      retSecId
+                    )
                   }
                   onOpenConcept={openConcept}
                   onOpenAuthor={openAuthor}
@@ -807,7 +890,11 @@ function AppContent() {
                   onOpenBook={openBook}
                   onOpenSection={(secId, list) => openSection(secId, list, null)}
                   onStartPractice={(cfg, retBookId, retSecId) =>
-                    openPracticeWithConfig(cfg, retBookId ? { bookId: retBookId, secId: retSecId } : undefined)
+                    openPracticeWithConfig(
+                      cfg,
+                      retBookId ? { bookId: retBookId, secId: retSecId } : undefined,
+                      retSecId
+                    )
                   }
                   onOpenConcept={openConcept}
                   onBack={() => {
@@ -855,7 +942,7 @@ function AppContent() {
                   onToggleBookmark={toggleBookmark}
                   onOpenSection={openSection}
                   onOpenConcept={openConcept}
-                  onStartPractice={(cfg) => openPracticeWithConfig(cfg)}
+                  onStartPractice={(cfg) => openPracticeWithConfig(cfg, undefined, readingId)}
                   onOpenBook={openBook}
                   onOpenAuthor={openAuthor}
                   onOpenConnections={(target) => setConnectionsTarget(target)}
@@ -863,6 +950,26 @@ function AppContent() {
               </Suspense>
               </ErrorBoundary>
             </>
+          ) : activeTab === "curriculum" ? (
+            <ErrorBoundary panelTitle="Ruta Maestra Curricular (10 Áreas × 48 Subcategorías)">
+              <Suspense fallback={<ViewLoadingFallback label="Cargando Ruta Maestra Curricular (177 pasos)..." />}>
+                <MasterCurriculumHub
+                  progress={progress}
+                  onChangeConceptMastery={updateConceptMastery}
+                  onOpenMechanical={(conceptId, stage, exerciseId, key) =>
+                    openMechanicalPractice(conceptId, stage, exerciseId, key)
+                  }
+                  onOpenConcept={(cid) => openConcept(cid)}
+                  onOpenBook={(bookId, secId) => openBook(bookId, secId)}
+                  onOpenSection={(secId) => openSection(secId, undefined, null)}
+                  onOpenConceptTree={() => openLearnExplorer("arbol")}
+                  onOpenStudyPath={() => openLearnExplorer("camino")}
+                  onOpenClassicPaths={() => navigateTab("ruta")}
+                  onOpenPracticeCabin={() => navigateTab("practicar")}
+                  onOpenLibrary={() => navigateTab("libros")}
+                />
+              </Suspense>
+            </ErrorBoundary>
           ) : activeTab === "ruta" ? (
             <ErrorBoundary panelTitle="Mi Mapa y Plan Diario">
             <Suspense fallback={<ViewLoadingFallback label="Cargando Mi Mapa y Plan Diario..." />}>
@@ -936,6 +1043,8 @@ function AppContent() {
                   initialSubTab={learnSubTab}
                   initialBibliaMode={learnBibliaMode}
                   initialAtlasMode={learnAtlasMode}
+                  initialExplorerMode={learnExplorerReq.mode}
+                  initialExplorerNonce={learnExplorerReq.nonce}
                   initialConceptId={selectedConceptId}
                   progress={progress}
                   completedIds={completedSet}
@@ -1002,6 +1111,23 @@ function AppContent() {
               </Suspense>
               </ErrorBoundary>
             </>
+          ) : activeTab === "mecanica" ? (
+            <div className="max-w-[1280px] mx-auto px-4 sm:px-6 md:px-8 py-6">
+              <ErrorBoundary panelTitle="Modo Mecánica, Improvisar y Tocar">
+                <Suspense fallback={<ViewLoadingFallback label="Cargando Modo Mecánica..." />}>
+                  <MechanicalPracticeView
+                    key={`mech-${mechanicalInit.nonce}`}
+                    initialConceptId={mechanicalInit.conceptId ?? selectedConceptId}
+                    initialExerciseId={mechanicalInit.exerciseId}
+                    initialKey={mechanicalInit.key ?? "C"}
+                    initialStage={mechanicalInit.stage}
+                    onBack={() => navigateTab("curriculum")}
+                    onOpenConcept={(cid) => openConcept(cid)}
+                    onLogMinutes={logMinutes}
+                  />
+                </Suspense>
+              </ErrorBoundary>
+            </div>
           ) : (
             <>
               <FocusModeBar
@@ -1023,6 +1149,7 @@ function AppContent() {
                   initialGroup={componerFocus.group}
                   initialTool={componerFocus.tool}
                   initialGenreLab={componerFocus.genreLab}
+                  initialPresetId={componerFocus.presetId}
                   initialNonce={componerFocus.nonce}
                   onStartPractice={(cfg) => openPracticeWithConfig(cfg)}
                   onOpenConnections={(target) => setConnectionsTarget(target)}
@@ -1041,8 +1168,11 @@ function AppContent() {
             {footerCounts.sources} fuentes
           </p>
           <div className="flex flex-wrap items-center gap-5">
+            <button type="button" onClick={() => navigateTab("curriculum")} className="hover:text-ink cursor-pointer">
+              Ruta Maestra (1–177)
+            </button>
             <button type="button" onClick={() => navigateTab("ruta")} className="hover:text-ink cursor-pointer">
-              Mi Mapa y Hoy
+              8 Caminos y Hoy
             </button>
             <button type="button" onClick={() => navigateTab("conceptos")} className="hover:text-ink cursor-pointer">
               Biblioteca y Autores

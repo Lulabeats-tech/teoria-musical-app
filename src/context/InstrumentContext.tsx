@@ -14,7 +14,7 @@ import { writeStudySession } from "../lib/sessionState";
 import { stopAllAudio } from "../lib/audio";
 
 export type InstrumentFocus = "piano" | "guitar" | "bass" | "melodic" | "theory";
-export type InstrumentProfile = InstrumentFocus | "percussion";
+export type InstrumentProfile = InstrumentFocus | "percussion" | "voice";
 export type TranspositionKey = "C" | "Bb" | "Eb" | "F";
 export type TranspositionPresetId = "C" | "Bb_std" | "Bb_tenor" | "Eb" | "F";
 export type ScoreClef = "treble" | "bass";
@@ -129,16 +129,38 @@ export interface InstrumentProfileOption {
 }
 
 export const INSTRUMENT_PROFILE_OPTIONS: InstrumentProfileOption[] = [
-  { id: "piano", label: "Piano", shortLabel: "Piano" },
-  { id: "guitar", label: "Guitarra", shortLabel: "Guitarra" },
-  { id: "bass", label: "Bajo", shortLabel: "Bajo" },
-  { id: "melodic", label: "Melódicos (Vientos / Cuerdas)", shortLabel: "Melódico / Viento" },
-  { id: "percussion", label: "Percusión y Ritmo", shortLabel: "Percusión" },
+  { id: "piano", label: "Piano y Teclados", shortLabel: "Piano" },
+  { id: "guitar", label: "Guitarra 6/7 Cuerdas", shortLabel: "Guitarra" },
+  { id: "bass", label: "Bajo 4/5 y Contrabajo", shortLabel: "Bajo" },
+  { id: "melodic", label: "Vientos (Maderas / Metales)", shortLabel: "Vientos" },
+  { id: "percussion", label: "Batería, Baqueta, Percusiones y Congas", shortLabel: "Batería / Perc." },
+  { id: "voice", label: "Voz (Canto)", shortLabel: "Voz" },
   { id: "theory", label: "Teoría General", shortLabel: "Teoría General" },
 ];
 
+export function getActiveInstrumentLabel(
+  instrumentProfile: InstrumentProfile,
+  transpositionMeta?: TranspositionPresetMeta
+): string {
+  if (instrumentProfile === "piano") return "Piano";
+  if (instrumentProfile === "guitar") return "Guitarra";
+  if (instrumentProfile === "bass") return "Bajo";
+  if (instrumentProfile === "percussion") return "Batería / Percusión";
+  if (instrumentProfile === "voice") return "Voz";
+  if (instrumentProfile === "theory") return "Teoría General";
+  if (instrumentProfile === "melodic") {
+    if (transpositionMeta?.id === "Eb") return "Saxo Alto (Mi♭)";
+    if (transpositionMeta?.id === "Bb_tenor") return "Saxo Tenor (Si♭)";
+    if (transpositionMeta?.id === "Bb_std") return "Trompeta / Si♭";
+    if (transpositionMeta?.id === "F") return "Corno (Fa)";
+    return "Vientos (Do)";
+  }
+  return "Piano";
+}
+
 const STORAGE_KEY = STORAGE_KEYS.INSTRUMENT_FOCUS;
 const PERCUSSION_STORAGE_KEY = STORAGE_KEYS.INSTRUMENT_PERCUSSION;
+const VOICE_STORAGE_KEY = "cuaderno_instrument_voice_v1";
 const TRANSP_STORAGE_KEY = STORAGE_KEYS.TRANSPOSITION_PRESET;
 const CLEF_STORAGE_KEY = STORAGE_KEYS.SCORE_CLEF;
 const ACTIVE_KEY_STORAGE = STORAGE_KEYS.ACTIVE_KEY_PC;
@@ -197,6 +219,15 @@ function readInitialPercussion(): boolean {
   }
 }
 
+function readInitialVoice(): boolean {
+  if (typeof window === "undefined") return false;
+  try {
+    return window.localStorage.getItem(VOICE_STORAGE_KEY) === "1";
+  } catch {
+    return false;
+  }
+}
+
 function readInitialTransposition(): TranspositionPresetId {
   if (typeof window === "undefined") return "C";
   try {
@@ -250,6 +281,7 @@ function readInitialDailyKeys(): number[] {
 export function InstrumentProvider({ children }: { children: ReactNode }) {
   const [focus, setFocusState] = useState<InstrumentFocus>(readInitialFocus);
   const [isPercussion, setIsPercussionState] = useState<boolean>(readInitialPercussion);
+  const [isVoice, setIsVoiceState] = useState<boolean>(readInitialVoice);
   const [transpositionPreset, setTranspositionPresetState] =
     useState<TranspositionPresetId>(readInitialTransposition);
   const [clef, setClefState] = useState<ScoreClef>(readInitialClef);
@@ -259,28 +291,49 @@ export function InstrumentProvider({ children }: { children: ReactNode }) {
   const setFocus = useCallback((next: InstrumentFocus) => {
     setFocusState(next);
     setIsPercussionState(false);
+    setIsVoiceState(false);
     if (typeof window !== "undefined") {
       try {
         window.localStorage.setItem(STORAGE_KEY, next);
         window.localStorage.setItem(PERCUSSION_STORAGE_KEY, "0");
+        window.localStorage.setItem(VOICE_STORAGE_KEY, "0");
       } catch {
         // Ignore storage write failure
       }
     }
   }, []);
 
-  const instrumentProfile: InstrumentProfile = isPercussion ? "percussion" : focus;
+  const instrumentProfile: InstrumentProfile = isPercussion
+    ? "percussion"
+    : isVoice
+    ? "voice"
+    : focus;
 
   const setInstrumentProfile = useCallback(
     (next: InstrumentProfile) => {
       stopAllAudio();
       if (next === "percussion") {
         setIsPercussionState(true);
+        setIsVoiceState(false);
         setFocusState("theory");
         if (typeof window !== "undefined") {
           try {
             window.localStorage.setItem(PERCUSSION_STORAGE_KEY, "1");
+            window.localStorage.setItem(VOICE_STORAGE_KEY, "0");
             window.localStorage.setItem(STORAGE_KEY, "theory");
+          } catch {
+            // Ignore storage write failure
+          }
+        }
+      } else if (next === "voice") {
+        setIsVoiceState(true);
+        setIsPercussionState(false);
+        setFocusState("melodic");
+        if (typeof window !== "undefined") {
+          try {
+            window.localStorage.setItem(VOICE_STORAGE_KEY, "1");
+            window.localStorage.setItem(PERCUSSION_STORAGE_KEY, "0");
+            window.localStorage.setItem(STORAGE_KEY, "melodic");
           } catch {
             // Ignore storage write failure
           }

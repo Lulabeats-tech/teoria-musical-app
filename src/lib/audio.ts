@@ -652,6 +652,41 @@ export function startDrone(rootPc: number, includeFifth = true, volume = 0.14): 
   droneNodes = { oscs, gains, filter, master, cleanupTimer: null };
 }
 
+export function startChordDrone(midis: number[], volume = 0.095): void {
+  stopDrone();
+  const ctx = getContext();
+  if (!ctx || midis.length === 0) return;
+  const now = ctx.currentTime;
+
+  const master = ctx.createGain();
+  master.gain.setValueAtTime(0.0001, now);
+  master.gain.linearRampToValueAtTime(volume, now + 0.25);
+
+  const filter = ctx.createBiquadFilter();
+  filter.type = "lowpass";
+  filter.frequency.setValueAtTime(920, now);
+
+  const uniqueMidis = Array.from(new Set(midis.filter((m) => Number.isFinite(m)))).slice(0, 6);
+  const perVoice = 0.62 / Math.max(1, uniqueMidis.length);
+  const gains: GainNode[] = [];
+  const oscs: OscillatorNode[] = uniqueMidis.map((midi, i) => {
+    const osc = ctx.createOscillator();
+    osc.type = i === 0 ? "triangle" : "sine";
+    osc.frequency.setValueAtTime(midiToFreq(midi), now);
+    const g = ctx.createGain();
+    g.gain.setValueAtTime(i === 0 ? perVoice * 1.35 : perVoice, now);
+    osc.connect(g);
+    g.connect(filter);
+    osc.start(now);
+    gains.push(g);
+    return osc;
+  });
+
+  filter.connect(master);
+  master.connect(ctx.destination);
+  droneNodes = { oscs, gains, filter, master, cleanupTimer: null };
+}
+
 export function updateDroneVolume(volume: number): void {
   if (!droneNodes || !audioCtx || !Number.isFinite(volume)) return;
   droneNodes.master.gain.setTargetAtTime(Math.max(0.0001, volume), audioCtx.currentTime, 0.05);

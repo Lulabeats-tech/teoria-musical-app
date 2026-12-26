@@ -468,6 +468,42 @@ export function sanitizeMidisForProfile(
   return out.length > 0 ? out : [Math.max(spec.absMin, Math.min(spec.absMax, safeFallback))];
 }
 
+export type ReadingClefMode = "treble" | "bass" | "alto" | "tenor" | "grand_staff";
+
+/**
+ * Returns the whole-sequence octave shift (multiple of 12 semitones) that places
+ * a phrase's center comfortably on the target clef without excessive ledger lines.
+ */
+export function getOctaveShiftForClef(
+  midis: number[],
+  clef: "treble" | "bass" | "alto" | "tenor"
+): number {
+  const valid = midis.filter((m) => Number.isFinite(m));
+  if (valid.length === 0) return 0;
+  const avg = valid.reduce((sum, m) => sum + m, 0) / valid.length;
+  // Target centers:
+  // - treble: 66 (F#4 -> keeps C4-C5 & C4-G4 cleanly centered at shift 0)
+  // - alto:   60 (C4 middle line -> keeps C4-G4 right on lines 3-5, F4-C5 shifts to F3-C4)
+  // - tenor:  57 (A3 middle line -> shifts C4-G4 to C3-G3, C4-C5 to C3-C4)
+  // - bass:   50 (D3 middle line -> shifts C4-C5 to C3-C4, C4-G4 to C3-G3)
+  const targetCenter =
+    clef === "bass" ? 50 : clef === "tenor" ? 57 : clef === "alto" ? 60 : 66;
+  const octaves = Math.round((targetCenter - avg) / 12);
+  return octaves * 12;
+}
+
+/**
+ * Shifts a MIDI array by a single uniform octave multiple to fit comfortably on the given clef.
+ */
+export function fitMidisOctaveForClef(
+  midis: number[],
+  clef: "treble" | "bass" | "alto" | "tenor"
+): number[] {
+  const shift = getOctaveShiftForClef(midis, clef);
+  if (shift === 0) return midis;
+  return midis.map((m) => (Number.isFinite(m) ? m + shift : m));
+}
+
 export function validateMidisForInstrument(
   concertMidis: number[],
   spec: InstrumentRangeSpec

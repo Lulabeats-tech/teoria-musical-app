@@ -54,6 +54,7 @@ interface ComponerWorkspaceProps {
   initialGroup?: ComponerGroup;
   initialTool?: string;
   initialGenreLab?: LabSubTab;
+  initialPresetId?: string;
   initialNonce?: number;
   onStartPractice: (config: PracticeConfig) => void;
   onOpenConnections?: (target: ConnectionsTarget) => void;
@@ -69,6 +70,7 @@ export function ComponerWorkspace({
   initialGroup,
   initialTool,
   initialGenreLab,
+  initialPresetId,
   initialNonce,
   onStartPractice,
   onOpenConnections,
@@ -165,7 +167,21 @@ export function ComponerWorkspace({
                   "Observa las etiquetas funcionales (subV7, iv7, ♯I°7) para aplicarlas a tus arreglos.",
                 ]}
               />
-              <ReharmonizationLabPanel />
+              <ReharmonizationLabPanel
+                initialTab={
+                  initialPresetId === "arriazu_armonia_1" || initialPresetId === "arriazu_curso_2026"
+                    ? "arriazu"
+                    : undefined
+                }
+                initialArriazuBook={
+                  initialPresetId === "arriazu_curso_2026"
+                    ? "curso-rearmonizacion-2026"
+                    : initialPresetId === "arriazu_armonia_1"
+                    ? "armonia-1"
+                    : undefined
+                }
+                initialNonce={initialNonce}
+              />
             </>
           )}
 

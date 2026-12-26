@@ -59,6 +59,7 @@ export const FEATURED_AUTHOR_PATTERNS: Array<{ label: string; query: string }> =
   { label: 'Felts', query: 'felts' },
   { label: 'Fascio', query: 'fascio' },
   { label: 'Colli', query: 'colli' },
+  { label: 'Matías Arriazu', query: 'arriazu' },
   { label: 'Salgán', query: 'salgan' },
   { label: 'Gramani', query: 'gramani' },
   { label: 'Gavin Harrison', query: 'harrison' },
@@ -66,6 +67,15 @@ export const FEATURED_AUTHOR_PATTERNS: Array<{ label: string; query: string }> =
   { label: 'Barry Harris', query: 'barry harris' },
   { label: 'Soria', query: 'soria' },
   { label: 'Alchourrón', query: 'alchourron' },
+  { label: 'Adler', query: 'adler' },
+  { label: 'Rimsky-Korsakov', query: 'rimsky' },
+  { label: 'Piston', query: 'piston' },
+  { label: 'Pagliaro', query: 'pagliaro' },
+  { label: 'Hindemith', query: 'hindemith' },
+  { label: 'Bartók', query: 'mikrokosmos' },
+  { label: 'Nestico', query: 'nestico' },
+  { label: 'Videla', query: 'videla' },
+  { label: 'Arban', query: 'arban' },
 ];
 
 const STOPWORDS = new Set([
@@ -79,30 +89,81 @@ const STOPWORDS = new Set([
 ]);
 
 const TOPIC_EXPANSIONS: Record<string, string[]> = {
-  'mel-scales-2oct': ['escala', 'escalas', 'digitacion', 'mayor', 'menor', 'modos', 'ionico', 'dorico', 'dos octavas', '2 octavas', 'tecnica', 'coker', 'hanon', 'czerny'],
-  'mel-broken-intervals': ['intervalo', 'intervalos', 'quebrado', 'terceras', 'cuartas', 'quintas', 'sextas', 'septimas', 'decimas', 'salto', 'saltos', 'coker', 'terefenko'],
-  'mel-coker-digital': ['coker', 'patron', 'patrones', 'digital', '1235', '1-2-3-5', 'arpegio', 'arpegios', 'secuencia', 'ii-v-i', 'improvisacion'],
-  'mel-bergonzi-cells': ['bergonzi', 'celula', 'celulas', 'permutacion', 'agrupacion', 'melodic structures', 'linea', 'lineas', 'motif', 'motivo', 'improvisacion'],
-  'mel-bergonzi-pentatonics': ['bergonzi', 'pentatonica', 'pentatonicas', 'superpuesta', 'hexatonica', 'modal', 'tensiones', 'colores', 'lefkowitz'],
-  'mel-bop-barry-harris': ['bebop', 'bop', 'barry harris', 'semitono', 'sexta disminuida', '6a disminuida', 'cromatica', 'swing', 'encaje', 'enclosure', 'rodear'],
-  'mel-slonimsky': ['slonimsky', 'thesaurus', 'simetria', 'simetrica', 'interpolacion', 'ultrapolacion', 'infrapolacion', 'tritono', 'ditono', 'sesquitono', 'tonos enteros', 'disminuida'],
+  'mel-scales-2oct': ['escala', 'escalas', 'digitacion', 'mayor', 'menor', 'modos', 'ionico', 'dorico', 'dos octavas', '2 octavas', 'tecnica', 'coker', 'hanon', 'czerny', 'dohnanyi', 'hindemith', 'bartok', 'mikrokosmos', 'leavitt', 'carcassi', 'malosetti', 'peterson', 'dorsey', 'polanuer', 'markin', 'garcia', 'fain', 'guest'],
+  'mel-broken-intervals': ['intervalo', 'intervalos', 'quebrado', 'terceras', 'cuartas', 'quintas', 'sextas', 'septimas', 'decimas', 'salto', 'saltos', 'coker', 'terefenko', 'diorio', 'weiskopf', 'ricker', 'de cosmo', 'pook', 'clarke', 'gambale', 'antik', 'marchesin'],
+  'mel-colli-energy-unlp': ['colli', 'unlp', 'energia melodica', 'climax', 'punto climatico', 'curva melodica', 'densidad', 'contorno', 'frase', 'tensión', 'relajacion', 'ilmt'],
+  'mel-motivic-qa': ['motivo', 'motivico', 'pregunta respuesta', 'antecedente', 'consecuente', 'desarrollo', 'celula', 'secuencia', 'variacion', 'coker', 'bergonzi', 'hal crook', 'berklee'],
+  'mel-coker-digital': ['coker', 'patron', 'patrones', 'digital', '1235', '1-2-3-5', 'arpegio', 'arpegios', 'secuencia', 'ii-v-i', 'improvisacion', 'aebersold', 'christiansen', 'dunlap', 'alexander', 'campbell', 'shelton berg', 'ligon'],
+  'mel-ligon-outlines': ['ligon', 'bert ligon', 'outline', 'outlines', 'connecting chords', 'linear harmony', 'guide tones', 'ii-v-i', 'shelton berg', 'jazz line'],
+  'mel-target-forward-motion': ['galper', 'hal galper', 'forward motion', 'target', 'target note', 'notas objetivo', 'tiempo fuerte', 'downbeat', 'fraseo', 'swing', 'anticipation'],
+  'mel-enclosures-chromatic': ['enclosure', 'enclosures', 'bordadura', 'aproximacion', 'cromatica', 'barry harris', 'bebop', 'charlie parker', 'rodear', 'diatonica'],
+  'mel-bergonzi-cells': ['bergonzi', 'celula', 'celulas', 'permutacion', 'agrupacion', 'melodic structures', 'linea', 'lineas', 'motif', 'motivo', 'improvisacion', 'ruggieri', 'schlesinger', 'titlebaum', 'mehegan', 'martino'],
+  'mel-bergonzi-pentatonics': ['bergonzi', 'pentatonica', 'pentatonicas', 'superpuesta', 'hexatonica', 'modal', 'tensiones', 'colores', 'lefkowitz', 'brecker', 'henderson', 'russell', 'brent', 'modalogy'],
+  'mel-triad-pairs-hex': ['pares de triadas', 'triad pairs', 'hexatonica', 'hexatonicas', 'weiskopf', 'ricker', 'bergonzi', 'vol 7', 'dos triadas', 'modern jazz'],
+  'mel-diorio-intervallic': ['diorio', 'joe diorio', '21st century', 'intervallic', 'intervallico', 'cuartas', 'quintas', 'sextas', 'septimas', 'saltos', 'modern guitar'],
+  'mel-martino-coltrane': ['pat martino', 'martino', 'minor conversion', 'conversion menor', 'coltrane', 'giant steps', 'terceras mayores', 'cycle', 'linear expressions'],
+  'mel-bop-barry-harris': ['bebop', 'bop', 'barry harris', 'semitono', 'sexta disminuida', '6a disminuida', 'cromatica', 'swing', 'encaje', 'enclosure', 'rodear', 'galper', 'bill evans', 'reilly', 'baker', 'howard martin', 'mto'],
+  'mel-slonimsky': ['slonimsky', 'thesaurus', 'simetria', 'simetrica', 'interpolacion', 'ultrapolacion', 'infrapolacion', 'tritono', 'ditono', 'sesquitono', 'tonos enteros', 'disminuida', 'aumentada'],
   'mel-lateef': ['lateef', 'repository', 'sintetica', 'sinteticas', 'exotica', 'oriental', 'doble armonica', 'simetrica', 'modal', 'hexatonica'],
-  'mel-liebman-chromatic': ['liebman', 'cromatico', 'cromatismo', 'superposicion', 'outside', 'inside', 'desplazamiento', 'alterado', 'poliacorde', 'coltrane'],
-  'har-close-open-inv': ['disposicion', 'cerrada', 'abierta', 'inversion', 'inversiones', 'triada', 'triadas', 'tetrada', 'tetradas', 'voicing', 'voicings', 'enlace', 'levine'],
-  'har-drops': ['drop', 'drop 2', 'drop 3', 'drop 2&4', 'drop 2 y 4', 'voicing', 'voicings', 'guitarra', 'seccion', 'arreglo', 'alchourron', 'goodrick'],
-  'har-quartal-rootless': ['cuartal', 'cuartales', 'quartal', 'rootless', 'sin fundamental', 'tipo a', 'tipo b', 'bill evans', 'so what', 'mcoy', 'tyner', 'soria', 'levine', 'dobbins', 'planing'],
-  'har-two-hand-upper': ['dos manos', '2 manos', 'estructura superior', 'estructuras superiores', 'upper structure', 'poliacorde', 'barra', 'slash', 'shell', 'tensiones', 'dominante', 'alterado', 'levine', 'jaffe'],
-  'har-guide-tones-subs': ['tono guia', 'tonos guia', 'guide tone', 'ii-v-i', 'sustitucion', 'tritonal', 'tritono', 'coltrane', 'giant steps', 'terceras mayores', 'rearmonizacion', 'felts', 'dobbins', 'terefenko'],
-  'har-unlp-chromatic-bass': ['bajo cromatico', 'bajos cromaticos', 'cromatico', 'unlp', 'ilmt', 'linea de bajo', 'cliche', 'disminuido', 'paso', 'dominante secundario', 'conduccion'],
-  'har-tango': ['tango', 'marcato', 'sincopa', 'bordoneo', 'arrastre', 'yumba', 'salgan', 'piazzolla', 'rioplatense', 'milonga', 'bandoneon', 'fascio'],
-  'har-folklore-ar': ['folklore', 'folclore', 'chacarera', 'zamba', 'vidala', 'gato', 'escondido', 'rasgueo', 'chasquido', 'bombo', 'leguero', '6/8', '3/4', 'argentino', 'fascio', 'colli'],
-  'har-brasil': ['brasil', 'brasilena', 'samba', 'bossa', 'bossa nova', 'choro', 'baiao', 'partido alto', 'mpb', 'jobim', 'joao gilberto', 'sincopa', 'clave'],
-  'rhy-scale-pulse': ['subdivision', 'subdivisiones', 'pulso', 'tresillo', 'quintillo', 'seisillo', 'septillo', 'nonillo', 'corchea', 'semicorchea', 'fusa', 'ritmo', 'escala ritmica', 'colli'],
-  'rhy-amalgams': ['amalgama', 'amalgamas', 'irregular', 'irregulares', '5/8', '7/8', '9/8', 'aditivo', 'compas', 'asimetrica', 'asimetrico', 'gramani', 'hoenig'],
-  'rhy-gavin-displacement': ['desplazamiento', 'desplazar', 'ritmo negativo', 'negativo', 'gavin', 'harrison', 'ilusion', 'override', 'contratiempo', 'sincopa', 'modulacion metrica'],
-  'rhy-hoenig-gramani-poly': ['polimetria', 'polirritmia', 'polirritmo', 'hoenig', 'gramani', 'weidenmueller', '3:2', '4:3', '5:4', '7:4', 'ostinato', 'clave', 'modulacion'],
-  'rhy-body-percussion': ['percusion corporal', 'corporal', 'cuerpo', 'palmas', 'pies', 'coordinacion', 'independencia', 'ostinato', 'rutina', 'voz'],
-  'rhy-bombometro': ['bombo', 'leguero', 'bombometro', 'parche', 'aro', 'chacarera', 'zamba', 'folklore', '6/8', '3/4', 'malambo', 'gato', 'escondido'],
+  'mel-messiaen-modes': ['messiaen', 'transposicion limitada', 'limited transposition', 'george russell', 'lydian chromatic', 'lidio cromatico', 'simetrica', 'octatonica', 'aumentada', 'tonos enteros'],
+  'mel-liebman-chromatic': ['liebman', 'cromatico', 'cromatismo', 'superposicion', 'outside', 'inside', 'desplazamiento', 'alterado', 'poliacorde', 'coltrane', 'garzone', 'triadic chromatic'],
+  'mel-genre-phrasing-south': ['fraseo', 'tango', 'folklore', 'brasil', 'choro', 'manouche', 'gypsy', 'fain', 'garcia', 'salgan', 'piazzolla', 'django', 'rubato', 'arrastre'],
+  'mel-classical-technique': ['hanon', 'czerny', 'dohnanyi', 'hindemith', 'bartok', 'mikrokosmos', 'carcassi', 'bach', 'estudios', 'tecnica clasica', 'articulacion', 'digitacion'],
+  'har-triads-area': ['triada', 'triadas', 'tetrada', 'tetradas', 'area funcional', 'tonica', 'subdominante', 'dominante', 'diatonico', 'grados', 'armonia funcional', 'herrera', 'gabis', 'piston'],
+  'har-close-open-inv': ['disposicion', 'cerrada', 'abierta', 'inversion', 'inversiones', 'triada', 'triadas', 'tetrada', 'tetradas', 'voicing', 'voicings', 'enlace', 'levine', 'herrera', 'gabis', 'beato', 'ted greene', 'howard martin', 'mto', 'kennan', 'goetschius', 'pilkington', 'olmstead', 'donnelly'],
+  'har-functional-minor14': ['dominante secundario', 'dominantes secundarios', 'modo menor', '14 acordes', 'menor armonica', 'menor melodica', 'cadencia', 'ii-v secundario', 'herrera', 'gabis', 'levine'],
+  'har-drops': ['drop', 'drop 2', 'drop 3', 'drop 2&4', 'drop 2 y 4', 'voicing', 'voicings', 'guitarra', 'seccion', 'arreglo', 'alchourron', 'goodrick', '7 cycles', 'pereira', 'appleman', 'viola', 'guin', 'bellora', 'crespo', 'valdez', 'abadie', 'peckham'],
+  'har-quartal-rootless': ['cuartal', 'cuartales', 'quartal', 'rootless', 'sin fundamental', 'tipo a', 'tipo b', 'bill evans', 'so what', 'mcoy', 'tyner', 'soria', 'levine', 'dobbins', 'planing', 'ron miller', 'metcalf', 'moody', 'herman hill', 'piano with jonny'],
+  'har-block-chords-shearing': ['block chords', 'locked hands', 'shearing', 'george shearing', 'red garland', 'drop 2', 'barry harris', 'diminished 6th', 'armonizacion de melodia'],
+  'har-two-hand-upper': ['dos manos', '2 manos', 'estructura superior', 'estructuras superiores', 'upper structure', 'poliacorde', 'barra', 'slash', 'shell', 'tensiones', 'dominante', 'alterado', 'levine', 'jaffe', 'pease', 'assis-brasil', 'marshall'],
+  'har-inner-voice-movement': ['voces internas', 'inner voice', 'line cliche', 'cliche', 'conduccion interna', 'ted greene', 'bill evans', 'movimiento oblicuo', 'contrapunto interno'],
+  'har-goodrick-7cycles': ['goodrick', 'mick goodrick', '7 cycles', 'almanac', 'voice leading', 'ciclos diatonicos', 'bellora', 'peckham', 'unitar', 'conduccion de voces'],
+  'har-counterpoint-invertible': ['contrapunto', 'fux', '5 especies', 'especies', 'invertible', 'kennan', 'goetschius', 'bach', 'coral', 'movimiento contrario', 'voz independiente'],
+  'har-pivot-swing-tenths': ['pivot', 'pivot voicing', 'decimas', 'tenths', 'swing', 'stride', 'howard martin', 'mto', 'early jazz', 'mano izquierda', 'walking bass'],
+  'har-guide-tones-subs': ['tono guia', 'tonos guia', 'guide tone', 'ii-v-i', 'sustitucion', 'tritonal', 'tritono', 'coltrane', 'giant steps', 'terceras mayores', 'rearmonizacion', 'felts', 'laverne', 'dobbins', 'terefenko', 'fascio', 'matrix key'],
+  'har-reharm-functional-tritone': ['rearmonizacion', 'felts', 'laverne', 'fascio', 'sustitucion tritonal', 'intercambio modal', 'coltrane changes', 'pedal', 'dominante sustituto', 'berklee'],
+  'har-unlp-chromatic-bass': ['bajo cromatico', 'bajos cromaticos', 'cromatico', 'unlp', 'ilmt', 'linea de bajo', 'cliche', 'disminuido', 'paso', 'dominante secundario', 'conduccion', 'colli', 'blanco', 'kellman', 'davey', 'poloney', 'marchand'],
+  'har-tango': ['tango', 'marcato', 'sincopa', 'bordoneo', 'arrastre', 'yumba', 'salgan', 'piazzolla', 'rioplatense', 'milonga', 'bandoneon', 'fascio', 'vidal', 'pua reyes', 'graciano', 'bustos'],
+  'har-folklore-ar': ['folklore', 'folclore', 'chacarera', 'zamba', 'vidala', 'gato', 'escondido', 'rasgueo', 'chasquido', 'bombo', 'leguero', '6/8', '3/4', 'argentino', 'fascio', 'colli', 'arriazu', 'abalos', 'ferraudi', 'aguilar', 'paulucci', 'garay'],
+  'har-brasil': ['brasil', 'brasilena', 'samba', 'bossa', 'bossa nova', 'choro', 'baiao', 'partido alto', 'mpb', 'jobim', 'joao gilberto', 'sincopa', 'clave', 'ian guest', 'santos neto', 'mauleon', 'campos', 'chediak'],
+  'har-salsa-neosoul-flamenco': ['salsa', 'timba', 'montuno', 'tumbao', 'mauleon', 'neo-soul', 'neosoul', 'gospel', 'flamenco', 'cadencia andaluza', 'frigio', 'manouche', 'gypsy jazz'],
+  'har-arriazu-a1-cap1': ['arriazu', 'armonia i', 'densidad armonica', 'arpegios extendidos', 'modos paralelos', 'caracol', '7/8', '6/8', 'extensiones', 'voicings'],
+  'har-arriazu-a1-cap2': ['arriazu', 'armonia i', 'busqueda estadistica', 'nota pivote', '12 acordes', 'cadencias rotas', 'rearmonizacion'],
+  'har-arriazu-a1-cap3': ['arriazu', 'armonia i', 'estructuras constantes', 'parallel harmony', 'division simetrica', 'am7add11', 'circulo de cuartas'],
+  'har-arriazu-a1-cap4': ['arriazu', 'armonia i', 'menor melodica por cuartas', 'pares de triadas', 'locrio #2', 'pat metheny', 'lidio #2', 'menor armonica'],
+  'har-arriazu-a1-cap5': ['arriazu', 'armonia i', 'intercambio modal', 'falsa relacion', 'cadencias plagales', 'acordes utilizables'],
+  'har-arriazu-c26-cl1': ['arriazu', 'curso de rearmonizacion 2026', 'clase 1', 'menor melodica', 'sustitutos v7', 'la pomena', 'gmaj7#5', 'db7sus4', 'my foolish heart', 'all the things you are'],
+  'har-arriazu-c26-cl2': ['arriazu', 'curso de rearmonizacion 2026', 'clase 2', 'am6', 'c#m/g#', 'busqueda estadistica', 'nota pivote', 'cadencias rotas'],
+  'har-arriazu-c26-cl3': ['arriazu', 'curso de rearmonizacion 2026', 'clase 3', 'estructuras constantes', 'indian summer', 'plateado'],
+  'har-arriazu-c26-cl4': ['arriazu', 'curso de rearmonizacion 2026', 'clase 4', 'zamba de mi esperanza', 'menor melodica por cuartas', 'pares de triadas', 'iv menor melodico'],
+  'rhy-scale-pulse': ['subdivision', 'subdivisiones', 'pulso', 'tresillo', 'quintillo', 'seisillo', 'septillo', 'nonillo', 'corchea', 'semicorchea', 'fusa', 'ritmo', 'escala ritmica', 'colli', 'stone', 'chaffee', 'famularo', 'johnston', 'bellson', 'hindemith'],
+  'rhy-rudiments-stickings': ['stick control', 'stone', 'george lawrence stone', 'chaffee', 'gary chaffee', 'paradiddle', 'rudimento', 'rudimentos', 'sticking', 'flam', 'roll', 'famularo', 'johnston'],
+  'rhy-amalgams': ['amalgama', 'amalgamas', 'irregular', 'irregulares', '5/8', '7/8', '9/8', 'aditivo', 'compas', 'asimetrica', 'asimetrico', 'gramani', 'hoenig', 'bartok', 'mikrokosmos', 'cooper', 'meyer', 'magadini', 'lockett'],
+  'rhy-4way-independence': ['independencia', '4 vias', 'four way', 'new breed', 'gary chester', 'jim chapin', 'dahlgren', 'fine', 'ostinato', 'coordinacion', 'bateria', 'extremidades'],
+  'rhy-gavin-displacement': ['desplazamiento', 'desplazar', 'ritmo negativo', 'negativo', 'gavin', 'harrison', 'ilusion', 'override', 'contratiempo', 'sincopa', 'modulacion metrica', 'eisenmann', 'lienhard', 'dahlgren', 'fine', 'chester', 'chapin'],
+  'rhy-hoenig-gramani-poly': ['polimetria', 'polirritmia', 'polirritmo', 'hoenig', 'gramani', 'weidenmueller', '3:2', '4:3', '5:4', '7:4', 'ostinato', 'clave', 'modulacion', 'langone', 'hernandez', 'toussaint', 'silbermanas', 'cruz', 'rojas', 'lazaro', 'dicciani', 'kettner'],
+  'rhy-afrocuban-euclidean': ['clave', 'afrocubano', 'son', 'rumba', 'cascara', 'tumbao', '6/8', 'bembe', 'toussaint', 'euclidiano', 'horacio hernandez', 'mauleon', 'salsa'],
+  'rhy-body-percussion': ['percusion corporal', 'corporal', 'cuerpo', 'palmas', 'pies', 'coordinacion', 'independencia', 'ostinato', 'rutina', 'voz', 'konnakol', 'mastrogiannidis', 'lisa young', 'nelson', 'filz', 'bapne', 'horacio lopez', 'santiago vazquez', 'rcs', 'migues', 'fernandez marin'],
+  'rhy-bombometro': ['bombo', 'leguero', 'bombometro', 'parche', 'aro', 'chacarera', 'zamba', 'folklore', '6/8', '3/4', 'malambo', 'gato', 'escondido', 'abalos', 'aguilar', 'ferraudi', 'garay', 'paulucci', 'piazzolla', 'candombe', 'maximo rodriguez'],
+  'rhy-tango-brasil-flamenco': ['tango', 'marcato', 'sincopa', 'samba', 'bossa', 'partido alto', 'candombe', 'clave', 'flamenco', 'buleria', 'alegria', 'solea', 'compas de 12'],
+  'orch-idiomatism-families': ['orquestacion', 'instrumentacion', 'adler', 'berlioz', 'strauss', 'tesitura', 'registro', 'cuerdas', 'maderas', 'metales', 'familias', 'transposicion', 'idiomatismo', 'espejo'],
+  'orch-rhythm-section-comodin': ['alchourron', 'dobbins', 'ian guest', 'seccion ritmica', 'comodin', 'arreglo', 'arreglos', 'comping', 'ensamble', 'popular', 'big band'],
+  'orch-soli-234-voices': ['soli', 'spread', 'nestico', 'lindsay', 'dobbins', 'chaves', 'unlp soli', 'johansen', '4 voces', '3 voces', '2 voces', 'bloque', 'saxos', 'vientos', 'arranging'],
+  'orch-bitonal-block-voicings': ['david baker', 'bitonal', 'bitonalidad', 'contracanto', 'contrapunto', 'fux', 'poliacorde', 'invertible', 'satb', 'coral', 'voces'],
+  'orch-texture-balance': ['piston', 'blatter', 'koechlin', 'textura', 'balance', 'doblaje', 'orquestal', 'equilibrio', 'dinamica', 'color'],
+  'orch-piano-to-strings': ['rimsky', 'korsakov', 'grieg', 'holberg', 'holberg suite', 'piano a cuerdas', 'cuerdas', 'arcos', 'divisi', 'direccion', 'berlioz', 'strauss'],
+  'aco-harmonic-series': ['acustica', 'serie armonica', 'parcial', 'parciales', 'jeff brent', 'modalogy', 'resonancia', 'frecuencia', 'hz', 'batimiento', 'armonico'],
+  'aco-volume-vs-intensity': ['volumen', 'intensidad', 'koechlin', 'berlioz', 'espectro', 'formante', 'timbre', 'eq', 'decibel', 'proyeccion'],
+  'aco-tubes-brass-tuning': ['pagliaro', 'tubo', 'tubos', 'clarinete', 'cilindrico', 'conico', 'afinacion', 'justa', 'temperada', 'temperamento', 'cents', 'metales', 'onda'],
+  'lut-bowed-strings-anatomy': ['lutheria', 'pagliaro', 'puente', 'alma', 'barra armonica', 'efes', 'arco', 'cerda', 'resina', 'abeto', 'arce', 'violin', 'viola', 'chelo', 'contrabajo', 'cuerdas frotadas'],
+  'lut-reeds-woodwinds-care': ['lengueta', 'cana', 'maderas', 'zapatilla', 'videla', 'flauta dulce', 'flauta', 'oboe', 'fagot', 'saxo', 'clarinete', 'pagliaro', 'humedad', 'embocadura'],
+  'lut-valves-pistons-instruments': ['valvula', 'piston', 'pistones', 'bomba', 'boquilla', 'pagliaro', 'arban', 'trompeta', 'friedland', 'pastorius', 'willis', 'empa', 'tapping', 'leavitt', 'carcassi', 'diapason', 'bajo electrico', 'guitarra', 'mantenimiento'],
+  'prod-self-recording-live': ['autograbacion', 'grabacion', 'microfono', 'midi', 'afinacion en vivo', 'escucha critica', 'toma', 'audio', 'latencia', 'oido'],
+  'prod-ear-transcription-ab': ['transcripcion', 'transcribir', 'loop', 'loops', 'ralentizar', 'dictado', 'oido', 'solfeo', 'fraseo'],
+  'prod-functional-mix-export': ['mezcla', 'mez', 'stems', 'planos funcionales', 'minus one', 'exportacion', 'musicxml', 'midi', 'daw', 'partitura', 'produccion'],
+  'song-jazz-standards-lens': ['standard', 'standards', 'real book', 'ii-v-i', 'blues', 'rhythm changes', 'autumn leaves', 'stella', 'so what', 'giant steps', 'repertorio', 'jazz'],
+  'song-popular-repertoire': ['cancionero', 'repertorio popular', 'songbook', 'tango', 'folklore', 'brasil', 'bossa', 'samba', 'choro', 'cifrado', 'canciones'],
+  'song-live-atril-print': ['atril', '12 tonalidades', 'impresion', 'pdf', 'cuaderno', 'transporte', 'escenario', 'ensayo', 'rutina'],
 };
 
 const AUTHOR_KEYWORDS_BY_SOURCE_ID: Record<string, string[]> = {
@@ -118,6 +179,31 @@ const AUTHOR_KEYWORDS_BY_SOURCE_ID: Record<string, string[]> = {
   tradiciones_sur: ['salgan', 'fascio', 'colli', 'tango', 'folklore', 'brasil'],
   gavin_harrison_illusions: ['harrison', 'gavin'],
   hoenig_gramani_poly: ['hoenig', 'gramani', 'weidenmueller'],
+  hindemith_adiestramiento: ['hindemith', 'adiestramiento'],
+  bartok_mikrokosmos: ['bartok', 'mikrokosmos'],
+  howard_martin_mto_2025: ['howard martin', 'music theory online', '31.3'],
+  mastrogiannidis_konnakol: ['mastrogiannidis', 'konnakol', 'lisa young'],
+  adler_berlioz_orchestration: ['adler', 'berlioz', 'strauss'],
+  alchourron_arreglos: ['alchourron', 'dobbins', 'ian guest'],
+  nestico_lindsay_soli: ['nestico', 'lindsay', 'chaves', 'johansen', 'david baker'],
+  piston_rimsky_grieg: ['piston', 'blatter', 'koechlin', 'rimsky', 'grieg', 'holberg'],
+  brent_modalogy_acoustics: ['brent', 'modalogy', 'koechlin', 'berlioz'],
+  pagliaro_desk_reference: ['pagliaro', 'desk reference'],
+  videla_arban_instruments: ['videla', 'arban', 'friedland', 'pastorius', 'willis', 'leavitt', 'carcassi', 'empa'],
+  production_mix_stems: ['mezcla', 'stems', 'transcripcion', 'musicxml', 'alchourron'],
+  songbook_repertorio: ['standard', 'cancionero', 'songbook', 'atril', 'repertorio'],
+  arriazu_armonia_1: ['arriazu', 'armonia i', 'caracol', 'falsa relacion', 'estructuras constantes', 'lidio #2'],
+  arriazu_curso_2026: ['arriazu', 'rearmonizacion 2026', 'la pomena', 'zamba de mi esperanza', 'indian summer', 'plateado'],
+  colli_unlp_melody: ['colli', 'unlp', 'energia melodica', 'climax', 'ilmt'],
+  ligon_galper_berg_jazz: ['ligon', 'galper', 'shelton berg', 'forward motion', 'outlines'],
+  diorio_martino_weiskopf: ['diorio', 'martino', 'weiskopf', 'ricker', 'triad pairs', 'intervallic'],
+  messiaen_russell_garzone: ['messiaen', 'george russell', 'lydian chromatic', 'garzone', 'triadic chromatic'],
+  fain_garcia_manouche_classics: ['fain', 'garcia', 'hanon', 'czerny', 'dohnanyi', 'manouche', 'django'],
+  goodrick_bellora_peckham: ['goodrick', 'bellora', 'peckham', 'ted greene', '7 cycles', 'shearing'],
+  counterpoint_masters: ['fux', 'kennan', 'goetschius', 'contrapunto', 'especies'],
+  felts_laverne_fascio_reharm: ['felts', 'laverne', 'fascio', 'herrera', 'gabis', 'rearmonizacion'],
+  world_harmony_genres: ['mauleon', 'salsa', 'timba', 'neo-soul', 'flamenco', 'manouche'],
+  rhythm_masters_world: ['stone', 'chaffee', 'chester', 'chapin', 'toussaint', 'horacio hernandez', 'dahlgren'],
 };
 
 const NORM_CACHE = new Map<string, string>();
@@ -242,18 +328,39 @@ function extractTopicKeywords(topic: Topic): { strong: string[]; normal: string[
 }
 
 function inferPathForSection(sec: FullSection): PathId {
+  const id = (sec.id ?? '').toLowerCase();
   const text = normalizeText(
     `${sec.pilar ?? ''} ${sec.categoriaOriginal ?? ''} ${sec.titulo ?? ''} ${(sec.tags ?? []).join(' ')}`
   );
+  if (id === 'mez' || /mezcla|stem|produccion|autograb|transcrib|grabador|musicxml|midi|ecu|eq\b/.test(text)) {
+    return 'production';
+  }
+  if (/luther|lenguet|cana|piston|valvul|puente|alma|barra armonica|cerda|flauta dulce|videla|arban|mantenimiento|calibrac/.test(text)) {
+    return 'lutherie';
+  }
+  if (/acustic|serie armonica|parciales|tubo|afinacion justa|temperament|volumen vs|intensidad|decibel|frecuencia/.test(text)) {
+    return 'acoustics';
+  }
   if (
-    /ritm|polim|polirr|subdiv|compas|clave|bombo|percusion|groov|amalg|chacarera|zamba|sincop|desplaz|modulacion metrica|gramani|hoenig|harrison/.test(
+    id === 'espart' ||
+    /orquest|arregl|soli|spread|tesitur|familias|adler|berlioz|rimsky|piston|blatter|koechlin|alchourron|nestico|lindsay|holberg|piano a cuerdas|bitonal/.test(
+      text
+    )
+  ) {
+    return 'orchestration';
+  }
+  if (/cancionero|songbook|standard|repertorio|atril|real book|rhythm changes|album/.test(text)) {
+    return 'songbook';
+  }
+  if (
+    /ritm|polim|polirr|subdiv|compas|clave|bombo|percusion|groov|amalg|chacarera|zamba|sincop|desplaz|modulacion metrica|gramani|hoenig|harrison|konnakol|bater|drum/.test(
       text
     )
   ) {
     return 'rhythm';
   }
   if (
-    /melod|impro|escala|bergonzi|bebop|bop|pentaton|celul|interval|slonimsky|lateef|liebman|frase|linea|enclos|arpeg|solo|coker|hexaton/.test(
+    /melod|impro|escala|bergonzi|bebop|bop|pentaton|celul|interval|slonimsky|lateef|liebman|frase|linea|enclos|arpeg|solo|coker|hexaton|hindemith|mikrokosmos/.test(
       text
     ) &&
     !/voicing|drop|cuartal|rootless|acordes con barra|upper structure|inversion/.test(text)
@@ -656,11 +763,21 @@ export function buildBookAuthorIndex(
       const hint = `${entry.author} ${entry.bookTitle}`;
       const norm = normalizeText(hint);
       const inferredPath: PathId =
-        /ritm|polirr|polim|drum|bater|perc|groov|gramani|hoenig|harrison|bombo|clave|sincop/.test(norm)
-          ? 'rhythm'
-          : /melod|impro|escala|scale|pattern|bergonzi|slonimsky|lateef|liebman|coker|bebop|bop|linea|solo|arpeg|etude|exercise/.test(norm)
-            ? 'melody'
-            : 'harmony';
+        /mezcla|stem|produccion|transcrip|grabac|musicxml|midi|audio/.test(norm)
+          ? 'production'
+          : /luther|pagliaro|videla|arban|flauta dulce|trompeta|lenguet|cana|piston|valvul|violin|cello|arco|puente|mantenimiento/.test(norm)
+            ? 'lutherie'
+            : /acustic|serie armonic|modalogy|frecuencia|tubo|temperament|afinacion/.test(norm)
+              ? 'acoustics'
+              : /orquest|arrang|arregl|adler|berlioz|strauss|rimsky|piston|blatter|koechlin|alchourron|nestico|lindsay|holberg|soli|spread|big band|instrumentation/.test(norm)
+                ? 'orchestration'
+                : /songbook|cancionero|standard|real book|repertor|anthology|album|fake book/.test(norm)
+                  ? 'songbook'
+                  : /ritm|polirr|polim|drum|bater|perc|groov|gramani|hoenig|harrison|bombo|clave|sincop|konnakol|stick|cajon|conga|timbal|candombe|bapne/.test(norm)
+                    ? 'rhythm'
+                    : /melod|impro|escala|scale|pattern|bergonzi|slonimsky|lateef|liebman|coker|bebop|bop|linea|solo|arpeg|etude|exercise|hanon|czerny|dohnanyi|hindemith|mikrokosmos|diorio|weiskopf|ricker|clarke|leavitt|carcassi|friedland|pastorius|willis|gambale/.test(norm)
+                      ? 'melody'
+                      : 'harmony';
       const target = pickBestTopic(inferredPath, hint);
       const tInfo = topicById.get(target.topic.id) ?? target;
       addChapter(entry, {

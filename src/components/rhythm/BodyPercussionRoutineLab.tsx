@@ -258,6 +258,7 @@ function BodyPercussionRoutineLabInner({
   });
 
   const timerRef = useRef<number | null>(null);
+  const visualTimersRef = useRef<number[]>([]);
   const nextTimeRef = useRef<number>(0);
   const stepRef = useRef<number>(0);
   const gridRef = useRef(grid);
@@ -325,6 +326,8 @@ function BodyPercussionRoutineLabInner({
       window.clearTimeout(timerRef.current);
       timerRef.current = null;
     }
+    for (const id of visualTimersRef.current) window.clearTimeout(id);
+    visualTimersRef.current = [];
     setIsPlaying(false);
     setCurrentStep(-1);
     cancelSpeech();
@@ -372,7 +375,11 @@ function BodyPercussionRoutineLabInner({
         const idx = stepRef.current;
         scheduleStep(idx, nextTimeRef.current);
         const delayMs = Math.max(0, (nextTimeRef.current - currNow) * 1000);
-        window.setTimeout(() => setCurrentStep(idx), delayMs);
+        const tid = window.setTimeout(() => setCurrentStep(idx), delayMs);
+        visualTimersRef.current.push(tid);
+        if (visualTimersRef.current.length > 32) {
+          visualTimersRef.current = visualTimersRef.current.slice(-16);
+        }
         nextTimeRef.current += stepSec;
         stepRef.current = (stepRef.current + 1) % stepsRef.current;
       }
