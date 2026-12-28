@@ -1,0 +1,4821 @@
+& b . j j c œ œ œ œ œ œ b œ ‰ j œ œ œ œ œ b œn œ œ œ œb 9.30 Guide tone lines in blues progression œ œ œ œ œ b œ œ œ œ b œ œ œ n # œ
+
+3
+
+F b b F7 B B7 F
+
+& b c n w b w n w b w w
+
+5
+
+
+
+The Bb b # resolved back to the guide tone A. The guide tone E was followed by the chromatic C which encircled and created more tension pointing to the guide tone D.
+
+9.31 Guide tone lines in blues progression
+
+
+
+& b œ œ œ b œ œ c Ó Œ ‰ ‰ j # ‰ Jœ J J œ œ œ ‰ jœ ‰ J œ ‰ J b œ
+
+
+
+& b c ∑ n w b w w F b F7 B
+
+5
+
+
+
+Montoliu suggested additional chromatic motion in m.2 with the Dn b b moving to D . The D suggested that b b the B major became B minor which created a traditional church sounding plagal cadence back to F: IV- iv - I. The harmonic motion in this passage was clear and was created by the harmonically specific melodic lines.
+
+9.32 Guide tone lines in blues progression
+
+
+
+& b œ œ œ œ œ 3 b œ œ œ œ b œ œ c b œ ‰ j 3 3 œ œ # œ 3 b œ œ œ œ n œ œ œ j œ œ b œ œ œ œ œ œ œ œ œ œ œ b œ . b b œ F b ˙ B 7 F F7 B ˙ b ˙ ˙ b c ( ) ˙ n ˙ & b w w
+
+
+
+BLUES ETUDE: GUIDE TONES
+
+Here is a short, simple blues etude based on guide tone lines. Try inventing, writing down and learning several blues choruses of your own. Borrow and steal from the examples here and others you may acquire from jazz artists.
+
+9.33
+
+
+
+& b œ œ b œ œ œ œ # c ‰ j . b œ œ œ Œ œ # œ œ œ œ œ œ# œ œn œ œb ‰ Jœ œ œ œ Jœ ‰ jœœ œ
+
+
+
+& b F b B7 F Cm7 b w F7 c ∑ w b w n w
+
+
+
+& b œ b Ó n œ Œ Ó œ b œ œ œ œ œ œ ‰ Jœ œ œ œb œ œ œ# ‰ œ œ œ œ œ#
+
+
+
+& b B b # 7 G °7/B F D7 w ˙ w ˙ . w # w œ # ˙
+
+
+
+& b œ œ b œ œ œ œ ‰ j œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ # n œ Ó œ œ
+
+
+
+& œ œ b Gm7 C7 F D7 Gm7 C7 œ w ˙ w ˙ wœ w
+
+˙ # œ œ ˙ œ
+
+
+
+GUIDE TONE LINE APPLICATIONS to STANDARD PROGRESSIONS
+
+Guide tones can be extremely helpful for creating lines through any progression. To determine a guide tone line for a harmonic progression, try beginning on the third of the first chord. This establishes the foundation from which the progression and the line will depart. Try to move only when necessary, finding a smooth path through the progression. Often a standard harmonic progression will lend itself to a guide tone line that moves only in steps. Dissonant notes should resolve across the measure line to a consonant note. When chords occur that modulate, the guide tone notes will often prove to be the notes necessary for modulation and will be important chord tones. Many progressions will loop so that after a series of harmonic excursions, the original chord will be heard again at the top of the form or at the
+
+second A section. As an example, progression no. 13 is a thirty-two measure ABAC form. The first half is b shown below. All of the harmony moves away from the tonic E chord, but returns to it for the second A section at m.17. In this way, the guide tone lines should lead back to the starting pitch.
+
+CREATING a GUIDE TONE LINE
+
+
+
+A guide tone line could begin on any pitch, but the third is the most definitive note. The line below be-b gins on the third of the tonic E chord. The G moves down a step to the third of the Dø7 chord. It is not necessary to move the F for the G7 chord. This is a case of the note changing its status from consonant to dissonant by the movement in the bass. The F is now the unstable seventh of G which resolves to the b b b third of Cm, E . The D is the third of B m7 and is the logical choice for the continuation of the line as b b b b b it moves down a step from the E . The D is chosen because it is the third of B m7, or since B m7 - E 7 b b b b b b modulates to A , the D is chosen as the required accidental to move from the key of E (3 s) to A (4 s). b b b b The D as the seventh of E 7 resolves to the consonant pitch C over the A major which must become C b b b over the D 7 chord. The D 7 is a backdoor dominant and standing in for an A m, the iv chord in a pla-b gal cadence, and therefore must have a C . Any pitch tends to resolve in the direction in which it has b b b b b been altered, so C wants to resolve to B over the E chord. B is not the third or seventh of E , but is a b good choice for this chord in the middle of the progression for at least two reasons: (1), the C required b n n the downward resolution, and (2), the B can then move smoothly to the next guide tone, A . Why is A b b the appropriate guide tone for the F7 chord? F7 is the V7 of B . B has the key signature of two flats, one b n b less than the key of E . The A is the note that must change and it is also the third of F7. The Fm7 - B 7 b b b signals the return to the key of E and that necessitates the addition of A . A is also the third of the Fm7 b b chord and the seventh of the B 7 chord which resolves down to the G, the third of E and the cycle is
+
+complete. The guide tone line is smooth, easy to hear and sing, harmonically very specific, and was b composed of mostly thirds and sevenths, with the one exception, the fifth of E . When the roots move down in fifths, there is a secondary seventh to third guide tone line which may be suggested and is shown below with smaller notes.
+
+9.34 Progression no. 13
+
+E b b b b 9
+
+
+
+& b b c .. w b maj7 Dø7 G7 Cm7 B m7 E 7 w w w w w ˙ b b n b w w ˙ ˙ ˙ b b b A
+
+
+
+& b ˙ w b maj7 D 9 E maj7 F9 Fm 7 B 7 w n w w b w w ..
+
+b w ˙ w
+
+
+
+GUIDE TONE LINES in PERFORMANCES
+
+These next several examples are from a live performance of Lou Donaldson and Clifford Brown. The vehicle used for improvisation was a tune based on progression no. 13.
+
+
+
+In m.7, Lou Donaldson landed on a Dn b b over the B m7 chord, but quickly came back to capture the D, b b clarifying the minor chord quality. The D is also the last note he played in the E 7 measure and led to b the C, the third of A major. After establishing the stability with the third of the chord, a melody line can venture far away and include a great deal of leaps and chromaticism. When the line returns to the
+
+third of next chord, a 3-5-7-9 arpeggio often follows, which removes any remaining harmonic ambiguity. b Donaldson used this principle over the A maj7.
+
+9.35
+
+B b b b b m 7 E 7 A maj7 3-5-7-9 arpeggio D9
+
+
+
+& b b 3 œ b œ Œ b c œ œ œ œ œ œ œ œ œ œ œ n œ n œ b œ b œ b œ œ œ œ œ
+
+
+
+Donaldson began the F7 measure with the An , went to the upper neighbor tone, descended the scale, and n after an arpeggio that suggested the 3-5-7-9 of Cm7, came back to the A surrounding it with its upper and lower neighbor tones.
+
+9.36
+
+F9
+
+
+
+& b b 3 œ b c œ œ œn œ œ# œ œ Œ n œ œ œ œ œ œ œ
+
+
+
+Ex. 9.37 immediately followed 9.36 in the Donaldson improvisation. Donaldson changed the An b to an A b b to accommodate the Fm7 chord pointing back to the key of E . The A was approached by an arpeggia-b tion of the F minor triad. There was a great deal of chromatic ambiguity over the B 7 chord which cre-
+
+ated a desirable instability over the chord that leads to the tonic. Two chromatic lines were suggested n n b n-#-n that pointed to the guide tone D : F-E-E-D from above and C C D from below. When the line n b reached the D , the third of B , Donaldson used the 3-5-7-9 arpeggio principle that cleared up the har-
+
+monic ambiguity of the first half of the measure. The last three notes of the arpeggio were octave dis-b placed. The line continued down to the guide tone note G, and then moved up, after encircling the E with neighbor tones, to the G in the upper octave.
+
+
+
+9.37 b b
+
+Fm 7 B 7 3-5-7-9 Arpeggio E m aj7
+
+
+
+& b œ œ œ œ œ œ b j b c Œ ‰ j b œ œ
+
+œ œ n œ œ œ b œ # œ b œ œ œ œ œ œ œ
+
+
+
+The guide tone thirds appeared on the downbeats for the Cm7 and B b n m7 chords. The D in the third b b measure over the E 7 chord is not an error. It would not be heard as the major seventh of the E 7 chord b but as the chromatic lower neighbor to the E note that followed. Again, when arriving at the third of the b A maj7 chord, Donaldson used an arpeggio.
+
+
+
+9.38 b b b
+
+Cm7 B m7 E 7 A maj7 Arpeggio
+
+
+
+& b œ œ b œ œ b c œ œ œ œ œ œ œ b 3 œ œ œ œ œ œ œ œ œ œ œ n œ n œ œn
+
+œ œ œ œ# œ œ œ
+
+
+
+Donaldson began this phrase on the guide tone Db b , then suggested the seventh to third guide tones A to b b b G between the B m7 and E 7 chord. Another arpeggio occurred after arriving at the third of A maj7.
+
+
+
+9.39 b b b
+
+B m7 E 7 A m aj7
+
+
+
+& b b œ b c ‰ b œ œ œn œ œ œ œb œ# 3 3 œ œ œ œ œ œ œ œ œ œ œ œ Œ œ œn œ œ 7 3 3-5-7-9 Arpeggio
+
+
+
+Clifford Brown played a very similar line to the Donaldson above. Both lines began on the Db and en-b b n b # circled the B with neighbor tones. Brown used an A paired with F to Donaldson’s A and F to point to # the G. Brown used notes borrowed from the parallel enharmonic minor key of G minor that created b b more tension when pointing to the A maj7. When Brown reached the third of A maj7 he used the principle of arpeggiating the 3-5-7-9 of the chord, but octave displaced the last three notes.
+
+9.40 b b b
+
+
+
+b B m 7 E 7 A m aj7 œ # œ b n œ # œ œ œ b œ œn œ
+
+& b b c œ b œ œ n œ œ œ œ b œ œ Œ œ œ
+
+3-5-7-9 Arpeggio
+
+Brown supplied the third of every chord on the downbeat in this progression. While C minor and Eb
+
+major share the same key signature, the key of C minor needs a Bn, the leading tone, to create the dominant chord G7. Brown played it on the downbeat and followed it with an inverted 3-5-7-9 arpeggio.
+
+
+
+9.41 b
+
+
+
+b 3 n Dø7 9 G7 3 Cm 7 œ b c œ œ œ œ œ œ œn œ#
+
+& b œ œ Ó œ œ œ b œ œ œ œ œ œ œ
+
+3-5-7-9 Arpeggio
+
+3 7 3 7 3
+
+The use of a 3-5-7-9 arpeggio as a way of elaborating a guide tone line is a universal jazz device. The 3-5-7-9 arpeggio may be found in ascending form or inverted where the last three notes, 5-7-9, are octave
+
+displaced. Tom Harrell sequenced this device in the following examples. The F7 arpeggio was inverted b and the arpeggio for the B m7 ascended in ex. 9.42.
+
+9.42
+
+b F7b 9 b Bm7 Arpeggio Arpeggio
+
+
+
+& b n œ œ œ œ œn œ bbb 43 œ œ œ œ œ œ œ œ œ œ œ
+
+
+
+The guide tone notes are circled in this excerpt from Tom Harrell. They do not always occur on the downbeat, but are always prepared and approached in a logical way. The 3-5-7-9 arpeggios are marked
+
+with brackets. Harrell made the sequence work in the last two measures even with the meter change on b the B m7 chord.
+
+9.43
+
+Gø7 b C7 Fm 7 Bm 7
+
+
+
+& b b 3 . œ œ œ œ 3 c bb 43 œ œ œ œ œ n œ œ œ œ œn œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ
+
+
+
+Contemporary improvisers are also aware of and use guide tones to identify and connect chords. John b Scofield aimed for the third and seventh of all the chords in the following progression. The B 7 chord is b b b b a secondary dominant chord and points away from the key of D (5 s) to the key of E minor (6 s plus a n b leading tone). The leading tone is D and the sixth flat is C . These are the first two pitches Scofield b b played over the B 7 chord. Scofield arpeggiated the E m7 chord 3-5-7, but stopped before reaching the b b ninth, and let the seventh resolve to the third of A 7. He almost used the 3-5-7-9 arpeggio over the D b chord, using a B instead of the C.
+
+9.44
+
+
+
+& b b B 7 œ . œ ‰ D b b b 9 œ œ Œ bbb c œ œ œ ¿ œ œ œ J J n œ œ œ ¿ œ œ ˙ b œ 3 œ 3 œ œ 7 3 b . b 7 b D . 7 b E m 7 A 7 œ . 3 œ œ œ œ œ n œ œ œ n b & b bbb œ œ œ œ œ œ œ œ œ J œ œ œn œ œ œ 7 3 7 3
+
+
+
+Standard jazz progressions are still attractive to contemporary jazz performers. Mike Stern used progression no. 7, from a tune published in 1947, to compose a new composition. This is a very common idea. Many of the compositions from the early bop era were newly composed pieces based on established harmonic progressions, usually borrowed from or similar to popular show tunes. There is something that is still interesting and challenging about these traditional progressions. Sometimes they offer a contemporary player an opportunity to improvise lines that contradict the underlying harmonic implica-
+
+tions, but here, Stern aimed for the coherent tones of each chord with at least one unexpected turn. The # F in the second measure informed the listener that F major was left behind. The D7 chord was arpeg-
+
+giated and its seventh, the restless dissonant tone C, resolved over the measure line to the consonant b third of Gm7. The B was encircled by upper and lower neighbor tones before continuing down the n n scale. At the C7 measure, a listener might expect to hear the F , the seventh of Gm7 resolve to a E , the # n third of C. Stern played an F , this time as part of an encircling of the G before moving down to the F which did finally resolve to E, not just anywhere, but on the strong third beat. The line continued down the scale sounding the seventh of C7 before resolving smoothly over the measure line to the consonant third of F.
+
+9.45
+
+
+
+& b c ˙ ˙ Fmaj7 D7 Gm7 C7 Fmaj7 œ œ œ œ œ œ œ œ œ œ œ œ œ
+
+# œ # œ œ œ œ n œ œ œ œ
+
+œ
+
+3 7 3 3 7 3
+
+The idea that melody lines can implicate and outline the harmonic motion should not be difficult to imagine. Historically, the entire concept of harmony came about as a result of melodic lines. The concepts of vertical sonorities, chords and harmonic progressions evolved from the convergence of linear melodies. The melodies were implicating the harmony before harmony existed. Many years ago students asked me for book recommendations for melodic ideas. I always suggested Bach, Mozart, and works of other time tested geniuses of melody. They always looked puzzled and sadly, few of them took me seriously. Listen to the strength of the single line against another single line in two-part inventions. There is no chordal accompaniments and yet the harmonic motion is crystal clear. This is because the lines themselves incorporate the important chord tones as guide tones. The six suites for cello solo and the solo sonatas and partitas for violin are excellent material for harmonically specific lines. What can be learned from the study of Clifford Brown and Charlie Parker can be learned from even older masters of melodic invention.
+
+There are several melodic lines implied in this Menuet from Suite no. 1 for cello solo. No double stops are used to indicate the harmonic motion, only the single note melody line implying up to three separate voices.
+
+9.46 J. S. Bach: Suite No. 1 for Cello Solo, Menuet II
+
+
+
+? œ œ œ œ œ 3 œ œ # œ œ œ œ œ œ œ # œ œ œ œ œ œ œ bb 4 œ œ œ œ œ œ œ œ œ
+
+
+
+1 œ œ œ œ œ œ œ œ ? œ œ # œ œ ˙ # # œ .. .. œ œ œ œ œ œ œ œ œ bb œ œ n œ œ œ œ œ
+
+n œ œ
+
+
+
+7 œ œ œ œ œ ? œ œ b œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ
+
+bb œ œ œ œ œ œ n œ œ
+
+
+
+13 œ œ œ œ œ œ œ œ œ œ ? # œ œ œ œ œ œ œ œ œ ..
+
+bb œ œ œ œ œ œ œ œ . ˙ # œ œ
+
+19
+
+
+
+The primary line in mm.1-4 suggests Bb # - A - G - F, a descending step line at the interval of a third and b b an octave over the bass line G - F - E - D. The B over the G in the first measure left no doubt that the # piece is in a minor key. The F , leading tone in m.4 and m.8 is the third of the implied D7 chord and is b approached from above and again made it clear that this piece is in G minor and not B major.
+
+Brown, Parker and Harrell used arpeggios from the thirds of chords. What about Bach? Examine the second part of the Menuet II. The chart below shows the implied harmonic progression and below details the melodic devices used to implicate the harmony.
+
+Implied harmony for second part of Menuet II:
+
+D7 b b b b Gm C7 F B E F7 B F7 B 9 10 11 12 13 14 15 16 Arpeggio Encircled Arpeggio Encircled Arpeggio Arpeggio Thirds Arpeggio
+
+# 3rd 3rd b n b # n F and E E points to E points to lack of F F indicates b b point to Gm key of F key of B also points B and not b
+
+to B Gm
+
+
+
+G7 b C m F7 B D7 Gm Aø7 D7 Gm 17 18 19 20 21 22 23 24 3-5-7-9 Arpeggio 3-5-7-9 Arpeggio 3-5-7-9 Arpeggio 3rds Root arpeggio arpeggio arpeggio
+
+with 7th -3rd with 7th -3rd with 7th -3rd
+
+resolution resolution resolution n b n # B and A F indicates Return of F b point to Cm B and not indicates G
+
+Gm minor, not b
+
+B major
+
+STEP PROGRESSION
+
+Many times the harmonic guide tones will suggest a simple step line over several chords. The first four measures of the Menuet II followed a step progression. The example below. IV - iii - ii - I shows the bass and the guide tone thirds following simple downward step progressions.
+
+9.47 Step Progression
+
+
+
+& c w w w w
+
+
+
+? w w c w w
+
+
+
+Mozart used this same step progression to create these longer florid lines. Mozart used ascending and descending diatonic scales to accentuate the guide tone step progression line in two octaves.
+
+9.48 Mozart: Sonata in C major, Allegro, KV 545
+
+
+
+& c œœ œœ œœ œ œ œ œœ œœœœ œœœœ œœœœœœœœœœœ œœœœ œœœœœœœœœœœ œœœœ œœœœœœœœœœœ
+
+
+
+? œ œ œ œ œ œ œ œ œ c Œ Œ œ Œ Œ œ Œ Œ œ Œ œ Œ œœ
+
+
+
+Using some basic harmonic substitutions, the Mozart line can be transformed into a jazzy sounding line.
+
+
+
+9.49 # b b b 9
+
+
+
+& c œ œ œ œ # œ œ œ œ œ œ œ œ œ œ œ œ œ œ Fmaj7 9 9 B7 13 Em 7 A7 Dm 7 G7 Cmaj7 œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œbœœœ
+
+b œ œ œ œ œ œ b œ œ ˙
+
+
+
+A step progression can be created using the primary guide tones over progression no. 13. This guide tone line is a harmonically specific step progression that begins and eventually returns to G after sixteen measures.
+
+
+
+9.50 Progression no. 13
+
+E b b b b 9
+
+
+
+& b b c .. w b maj7 Dø7 G7 Cm7 B m7 E 7 w w w w w ˙ b b n b w w ˙ ˙ ˙ b b b A
+
+
+
+& b ˙ w b maj7 D 9 E maj7 F9 Fm 7 B 7 w n w w b w w ..
+
+b w ˙ w
+
+
+
+Clifford Brown used an extended step progression in this excerpt. The step line was interrupted with neighbor tones, an inverted 3-5-7-9 arpeggio, and octave displacement. The line pointed to the third of every chord in the progression and moved toward the seventh which resolved to the third of the subse-
+
+quent chord. Some of the sevenths were delayed and resolved as 4 - 3 suspensions. This illustrates the b b b dual nature of some notes. The E over the F7 is the seventh and points to the D , the third of B m. The b b E is both the seventh of F7 and the upper neighbor to the E . Not matter which analysis and term is b b used, in both roles, the E is a dissonant note wanting to resolve to the D . The simplified step progression is shown on the bottom line.
+
+9.51
+
+
+
+& bbbb 3 Cm7 b b F7 B m 7 E7 3 j œ œ œ 3 œ œ b œ J 4 œ œn œ œ j b œ œ n œ n œ œ œ œ n œ b œ œ œ œ Œ œ œ œ œ œ
+
+
+
+& bbbb 3 œ œ 3 œ 7 3 7 3 7 3 œ œ œ 7 œ œ n œ œ œ œ 4 b œ œ œ œ œ
+
+
+
+A b b maj7 F7 3 Bm7 3 3 3 3
+
+
+
+& bbbb œ Œ n œ œ œ œ b œ œn œ œ œ œ n œ œ œ œ œ ˙
+
+
+
+& b œ œ bbbb œ 3 3 7 3 œ n œ
+
+œ œ
+
+
+
+Ex. 9.52 is another step progression example from Clifford Brown. Brown’s line incorporated the har-
+
+monically clear thirds in almost every measure. All twelve of the chromatic pitches were used, but never b at random. All chromatic tones were resolved in predictable ways. The D was a chromatic passing tone # # between D and C in the pick-up measure. In m.3, the C and the A pointed up to the chord tones D and # # B. The D in m.5 indicated a shift to the key of E minor, and was the anticipated third of B7. The G in n m.7 clarified the key of E major. The G in the last measure verifies the return to the key of G. The step line was twice interrupted by octave displacement. In both cases of octave displacement, Brown leapt from the harmonically clear third up to the ninth before descending again.
+
+9.52
+
+
+
+& œ œ # œ # Am7 D7 Gmaj7 n œ œ œ c œ b Œ n œ œ œn œ# ‰ Jœ ‰ Jœb œ œ œ œ
+
+# œ œ œ ‰ œ ‰ j œ œ J œ œ œ œ
+
+
+
+& # 3 - 9 bœ œ œ œ œ n c œ œ œ œ œ œ œ
+
+
+
+F #m 7 B7 Emaj7 Am 7 D7
+
+
+
+& Œ œ ‰ j # 3 œ œ œ œ # n œ œ Œ œ œ # œ œ œ œ œ œ œ œ œ# œ œ œ œ œ # n œ
+
+
+
+& # 3 - 9 œ œ œ œ œ œ # œ œ œ œ œ œ# n œ
+
+
+
+This simple step progression framework may not seem like enough for an interesting piece of music, but it is the basis for one of the most familiar melodies of the twentieth century. Judy Garland sang it in an early disaster film about tornadoes. Play the simple framework below while singing the complete melody. What devices were used to create this melody out of a simple descending scale?
+
+9.53
+
+
+
+& c ˙ w w w w w w ˙ w
+
+
+
+A step line is often suggested by any harmonic progression. Learning to hear progressions usually in-
+
+volves being able to hear the one voice that indicates the change. The root of the F chord may not at b first seem like the best choice to begin the step line below until examining the rest of the line. The E is b b n n the note that points to the B chord and resolves to the harmonically clear third of B , the D . The D b b must become the D to accommodate the E 7 chord. The C is the natural choice for the first inversion F b chord for two reasons: (1) it is the logical resolution of the D , and (2) is a third above the bass note.
+
+9.54
+
+
+
+F b b F7/A B E7 F/A D7 Gm7 C7 F ˙ b ˙ ˙ b ˙ ˙
+
+& b c ˙ ˙ b œ œ œ
+
+
+
+? b ˙ c ˙ ˙ b ˙ ˙ ˙ ˙ ˙ œ
+
+Ex. 9.55 is a embellished version of the simple framework in ex. 9.54. The notes on the downbeats of mm.2-3 are anticipated giving a rhythmic push to the line. There is more angularity created using arpeggios over the D7 and Gm7 chords.
+
+9.55
+
+
+
+& b c F b b F7/A B E7 F/A D7 Gm 7 C7 F 3 œ 3 b œ œ œ # œ œ œ œ œ b œ œn œ œ ‰ j œ œ œ œ œ b œ # œ œ œ œ œ œ b # œ œ œ œ œ œ
+
+
+
+OTHER VOICES as GUIDE TONES
+
+
+
+The third often proves to be the clearest note to begin a guide tone line. Beginning with the third insures the line will build dramatic intensity as it moves away from the consonant third. The third is often approached by the seventh of the previous chord which descends step wise from the dissonance to the consonance. Ninth chords are common in jazz, which makes it possible to have five separate voice leading lines occurring at once using the root, third, fifth, seventh and ninth of the chord as beginning pitches. All of these notes have linear harmonic implications. Lines may begin on chord tones other than the third. While these other pitches may be chord tones, and therefore harmonically specific, they may not be as clear as the third in establishing the quality of the chord.
+
+GUIDE TONE LINE BEGINNING on the THIRD
+
+Thirds resolve to sevenths when chords are separated by a fifth. Progression no. 13 suggests a harmonically specific guide tone step progression that begins on the third and eventually returns to the same pitch after sixteen measures. The guide tone line never moves more than a whole step. The octave dis-
+
+placement in mm.11-12 keeps the line in the staff. Because it is preceded by a backdoor dominant, the b b b n guide tone for the E maj7 chord is the fifth, B . The B resolves down a half step to the essential tone A , the third of the F7 chord.
+
+9.56 Guide Tone Line No. 1: Progression no. 13 with line beginning on the third
+
+E b b b b 9
+
+
+
+& b b c .. w b maj7 Dø7 G7 Cm7 F7 B m7 E 7 w w w w w b w w
+
+3 3 7 3 7 3 7
+
+
+
+& b b A b b b b maj7 D 9 E maj7 F9 Fm 7 B7 w b n w w b w w .. w b w w
+
+3 7 3 3 7
+
+
+
+This etude follows guide tone line no. 1. In the first few measures, the guide tone is elaborated by movement up and down the diatonic scale returning to the guide tone. Many other notes are used in addition to the guide tones, and some other guide tone linear implications may be found. 3-5-7-9 arpeggios are found in mm, 9, 15 and 16.
+
+9.57 ETUDE based on Guide Tone Line No. 1:
+
+
+
+& b b maj7 j E b b 9 Dø7 j G7 ‰ b c .. œ œ œ œ œ œ œ ˙ œ œ œ œ ‰ œ œ œ œ œ œ œ œ œ œ œ# œn
+
+
+
+& b b Cm 7 b b F7 B m 7 E7 j ‰ j œ . b œ ‰ œ œ œ œ œ œ œ œ œ œ œ œ ˙ œ œ œ # b œ œ J œ œ b œ
+
+
+
+& b b j A b b b maj7 D 9 Em aj7 Œ b n œ b œ œ œ ‰ œ œ œ b ‰ j œ œ œ œ œ œ œ œb œ ˙ . œ œ œ œ
+
+
+
+& b b F9 b Fm 7 B7 œ œ Ó ‰ j b n œ b œ .. n œ œ œ œ œ œ b œ œ œ œ# n œ œ œ œ œ œ œ œ œ œ# œ œ
+
+
+
+GUIDE TONE LINE BEGINNING on the SEVENTH
+
+The seventh is a dissonant tone and creates motion to the third of the next chord. The first guide tone line began with thirds that moved to sevenths. Thirds lead to sevenths and sevenths lead to thirds. This guide tone lines reverses the location of sevenths and thirds from the guide tone line shown in ex. 9.56. Beginning on the seventh creates an initial dissonance note which alternates with consonant notes as the previous line.
+
+9.58 Guide Tone Line No. 2: Progression no. 13 with line beginning on the seventh
+
+
+
+& b b maj7 Dø7 G7 Cm 7 F7 B m7 E 7 w w E b b 9 b b n w b w b c .. w n w b w w
+
+7 7 3 7 3 7 3
+
+
+
+& b b Ab b b b m aj7 D 9 E maj7 F9 w Fm7 w B7 w b .. w w w w w
+
+7 3 9 7 7 7 3
+
+
+
+The etude shown in ex. 9.59 follows the above guide tone line no. 2. The third of F7 is preceded by its b # upper neighbor, B , which is also the seventh of the Cm7 chord, and preceded by its lower neighbor, G . b b This idea is sequenced over B m7 - E 7. There are two lines suggested in mm.9-11: the top of the line fol-b b lows the G - G - F of the guide tone line above, the C - C - B suggests the parallel measures in guide tone line no. 1.
+
+
+
+9.59 ETUDE based on Guide Tone Line No. 2:
+
+
+
+& b b maj7 œ œ n œ œ œ œ b œ Dø7 G7 œ œ b ‰ . E b b 9 œ n œ b c .. œ œ œ œ œ œ œ œ ‰ œ œ œ Ó J
+
+
+
+& b b Cm 7 b b F7 B m 7 E7 j ‰ j Œ ‰ Œ b Œ n œ œ . . œ œ œ œ # ˙ œ Ó œ œ œ œ# œ J
+
+
+
+& b b Ab b b m aj7 j D 9 Em aj7 j b ‰ œ œ œ œ œ œ œ œ œ œ œ œ œb œ œ œ œ œ œ œ œ œ œ œ Ó œ .
+
+
+
+& b b F9 b Fm7 B7 . œ œ œ œ œ # ‰ j ‰ j Œ ‰ j œ Ó b .. œ œ œ œ œ œ œ œ œ œ œ œ J
+
+
+
+GUIDE TONE LINE BEGINNING on the FIFTH
+
+Playing the consonant fifth alone over the root in the bass reveals nothing of the chord quality. Both major and minor chords have a perfect fifth, and the quality will remain unconfirmed until a third has been sounded. The harmonic implications of a guide tone line beginning on the fifth will be vague. As
+
+thirds lead to sevenths and sevenths to thirds, the fifth resolves to a ninth. The fifth of the Dø7 becomes b the 9 of the G7 which resolves to the fifth of the Cm and so on. Creating lines using the fifths and ninths will require the use of thirds and sevenths elsewhere in the line or will depend on outside accompaniment to verify the quality of individual chords.
+
+Fifths must be perfect on major and minor chords. This does not prohibit using a chromatic leading tone to the fifth. Half diminished chords have diminished fifths. On dominant chord, fifths can be lowered or raised. The thirteenth or flatted thirteenth may substitute for the fifth in a dominant chord. When using a guide tone line of fifths and ninths, the loss of harmonic clarity by not using the fundamental thirds and sevenths is exchanged for the available color combinations of altered ninths fifths and thirteenths available on the dominant chords.
+
+9.60 Guide Tone Line No. 3: Progression no. 13 with line beginning on the fifth
+
+
+
+& b b maj7 Dø7 G7 Cm7 F7 B m7 E 7 w E b b9 b b b c .. w w w . w ˙ œ w ˙ . b œ
+
+5 5 9 5 9 5 9
+
+
+
+& b b Ab b b b m aj7 D 9 E maj7 F9 Fm7 B7 w w w w ˙ . b œ b .. w w w
+
+5 9 7 (13) 5 5 9
+
+
+
+This etude follows guide tone line no. 3. The first line begins with and leads up to a Bb guide tone, but emphasizes the third in the second measure which clarifies the major chord quality. In several measures, after sounding the guide tone fifth, the line will reach towards the third for harmonic clarity.
+
+9.61 ETUDE based on Guide Tone Line No. 3:
+
+
+
+& b b maj7 Dø7 G7 Œ ‰ j E b b 9 n b ˙ b c .. Œ ‰ j œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ # œ œ œ œ
+
+
+
+& b b Cm 7 b b j F7 B m7 E7 ‰ j ‰ j b œ œ œ œ œ ‰ œ ˙ œ œ b œ œ œ ˙ n œ b œ œ œ œn œ b œ n œ
+
+
+
+& b b Ab b b m aj7 D 9 Emaj7 ‰ j œ œ ‰ ∑ b œ n b œ œ ‰ j . œ œ œ œ œ œ ˙ œ œ œ
+
+
+
+& b b F9 b Fm7 B7 b n b œ œ œn œ œ œ Œ ‰ œ œ œ œ œ œ œ ˙ . Œ .. œ œ J œ œ œ œn œ œ
+
+
+
+GUIDE TONE LINE BEGINNING on the NINTH
+
+
+
+As fifths resolve to ninths, ninths resolve to fifths. Guide tone line no. 4 begins on the ninth, and the b ninths resolve to fifths when the chords are separated by fifths. The very dissonant ninth (E ) of the Dø7 n b b b chord could resolve to the fifth of G (D ) or remain as the 13 (E ) of the G7. The 13 can resolve down to the fifth of G7. The fifth of G7 then becomes the ninth of the Cm7 and so on. The ambiguous and
+
+colorful ninths and fifths may require the clarity of thirds and sevenths to be included in the line or in a b separate accompaniment. This guide tone line leads to the third for the E chord in m.11.
+
+9.62 Guide Tone Line No. 4: Progression no. 13 with line beginning on the seventh
+
+
+
+& b b w E b b9 b b maj7 w Dø7 w G7 ˙ Cm7 F7 B m7 E7 ˙ w ˙ b ˙ w ˙ b ˙ b c ..
+
+9 9 13 5 9 13 9 13
+
+
+
+& b b Ab b b b m aj7 D 9 E maj7 F9 w w Fm7 w B ˙7 b ˙ w ˙ b ˙ .. w w
+
+9 13 5 3 9 9 13
+
+
+
+This etude follows guide tone line no. 4. The melody line suggested a seventh to third resolution from the Dø7 to the G7, as relief from the obscure harmonic information provided by the ninths and fifths.
+
+
+
+9.63 ETUDE based on Guide Tone Line No. 4:
+
+
+
+& b b ˙ E b b9 maj7 œ œ œ Dø7 G7 œ œ œ œ œ œ œ œ œ œ ‰ œ œ n ˙ ‰ J b c .. Œ œ J
+
+
+
+& b b Cm 7 b b F7 B m 7 E7 œ œ œ œ b ˙ . Œ b œ œ œ œ œ œ ˙ ‰ Jœ œb œn b œ œ œ œ b
+
+
+
+& b b Ab b b m aj7 D 9 Emaj7 b ‰ j œ œ ∑ n œ œ œ œ œ œ b œ œ œ œ# œ œ œ n œ œ œ œ œ œ
+
+
+
+b 3 b j
+
+& b œ Ó œ œ œ œ b ˙ . # œ œ œ b F9 Fm 7 B 7 ‰ j ‰ j .. # œ œ œ œ œ œ œ œ œ œ œ
+
+
+
+FIVE GUIDE TONE LINES at ONE TIME
+
+If all four of the guide tone lines occur at once then five part harmony is the result. It is important, as an improviser or composer of melodic lines, to learn to think of the harmony as a consequence of the lines and not a separate unrelated vertical entity.
+
+9.64
+
+
+
+& bbb Eb b b b m aj7 w w 9 Dø7 w G7 ˙ Cm7 F7 B m 7 E7 w ˙ b ˙ b ˙ c .. ww ww ww ˙˙ ˙˙˙ w ˙ ww ˙˙ b ˙˙ b ww b ˙˙ b ˙˙
+
+
+
+? w w w n ww b w n ww b w w w ww c .. w w bbb w
+
+
+
+& bbb A b b b b m aj7 D 9 E m aj7 F9 Fm7 w ww B ˙7 b ˙ b w ˙ n w b ww ˙˙ ˙˙ .. ww ww b ˙˙ ˙˙˙ www www n w w w ww w ? w b ww w w w w .. bbb w w
+
+
+
+GUIDE TONE LINES with DECEPTIVE RESOLUTIONS
+
+The first four guide tone lines should have been easy to hear. The resolutions that occurred were what most would expect; there were no surprises. Since these lines and their voice leading are common and anticipated by most listeners, it is important to learn what they are and how they work before trying to do the unexpected. After mastering the expected, one has a better chance to understand and effectively use the unexpected resolution. Here are a few possible guide tone lines which move against expectations. Since most of the voice leading lines tend to fall (a seventh resolves down to a third; a ninth to a fifth; a suspended fourth resolves down to the third) then it is not surprising that the unexpected lines move upward. There is a great deal of tension created by the following ascending guide tone lines. The tension that the ascending guide tone lines create can be an effective tool in constructing a dramatic improvisation or composition.
+
+
+
+The line in ex. 9.65 begins on the fifth of Eb b . Instead of the B resolving down to the fifth of Dø7 and b then becoming the ninth of G7 as it did in guide tone line no. 3 (9.60), the B moves up to the C, the
+
+seventh of Dø7. The motion is still smooth, but contradictory to expectations. The C, as the seventh of n Dø7 points down the B , the third of G7. If it resolves up, the dissonance is compounded by the unex-# # pected ascension and the resolution to the very dissonant 11 of the G7. The C dissonance is appeased n somewhat by the resolution to the relatively less dissonant D , the ninth of Cm. The D moves up to the b b b b n E , a dissonant note to the B m7, but also the dominant of the new key of A . The E moves up to E , or b b b b F , the flat ninth of E , which begs to resolve back down to E , the fifth of the next chord, A . It defies b b gravity again moving to the F over the A , a relatively calm dissonance. The G and A are comparatively b b n relaxed over the D 7 and seem to point up to the B . Instead, the unexpected A occurs before resolving b b n to the B . The B had previously at this point in the progression moved down to the A , but here moves n # n n # # up to the B , the 11 of F7. The B moves up to the consonant fifth (C ) of Fm7 and then to the 9 (C ) of b B . A guide tone line like this generates tension partly because of the unexpected resolutions. That most step progressions and guide tone lines descend and the fact that this line ascends contributes to the sense of mounting urgency.
+
+9.65 Guide Tone Line No. 5: Progression no. 13 with ascending line
+
+Eb b9 b b
+
+& b b c .. b maj7 Dø7 G7 Cm7 F7 B m7 E 7
+
+w w w w n w w # w w
+
+
+
+& b b Ab b b b m aj7 D 9 E m aj7 F9 Fm7 B7 w # w w n w n w b ˙ n w .. ˙ w
+
+
+
+9.66 ETUDE based on Guide Tone Line No. 5:
+
+
+
+& b b maj7 Dø7 G7 j œ œ E b b9 œ . ˙ œ ‰ # œ ˙ . b c .. . œ œ # œ œ œ œ œ œ œn œ œ J
+
+
+
+& b b Cm 7 b b œ œ œ Ó 3 F7 B œ œ b œ m7 œ œ œ n E œ 7 Ó b œ b œn œ œ œ œ œ œ œ œ œ œ
+
+
+
+b œ œ œ n œ b œ Œ Ab b maj7 m aj7 Eb n b œ ˙ n . n ˙ œ œ œ œ D 9 œ œ œ b œ œ œ Œ ‰
+
+& b b ‰ J J J
+
+
+
+& b b œ F9 3 œ œ œ œ œ b Fm7 B7 œ œ ‰ œ œ 3 œ b n œ ‰ b .. œ Ó œ œ œ œ œ œ œ b œ œ œ J b œ
+
+
+
+The guide tone line in ex. 9.67 begins on F, the ninth of Eb. It resolves down to the ninth of Dø7, but to a n b b E rather than an E . An E would be the expected pitch in this context where Dø7 is either the viiø7 of b n n E major or the iiø7 of C minor. The E brightens the typically dark half-diminished chord. The E could b b easily resolve down to an E , the 13 of the G7 chord, but instead moves up to the F, the seventh. The F b # # could resolve as expected to the E , the third of Cm, but moves up to the very dissonant F . The F points b to and finally resolves as a leading tone to the G. The G moves smoothly up to the A , the seventh of b b n B m7, but does not resolve down to the expected third of E , resolving up instead to the dissonant A . n b b b b The A points to the B and finally moves to it over the A maj7. The C over the D 7 points back down b n b to the B , but in keeping with this example, moves up to the relatively consonant C over the E chord. n # n The D , the thirteenth of F7, is approached from a chromatic passing tone, C . The D moves up to the b b n seventh of Fm7, E . The unexpected resolutions continue as the E moves to E rather than the antici-n n pated D . The dissonant E points up to the F and brings the progression back to its starting point.
+
+9.67 Guide Tone Line No. 6: Progression no. 13 with ascending line
+
+E b b9 b b
+
+& b b c .. w b maj7 Dø7 G7 Cm 7 F7 B m7 E 7 ˙ ˙ w n w w w
+
+˙ n # ˙ w
+
+
+
+& b b Ab b b b m aj7 D 9 E maj7 F9 Fm7 w n B w 7 w w b w w ˙ . # œ w b ..
+
+
+
+9.68 ETUDE based on Guide Tone Line No. 6:
+
+
+
+& b b maj7 Dø7 G7 Ó E b b 9 b c .. Œ ‰ j œ œ œ œ n œ n œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ
+
+
+
+& b b Cm 7 b b F7 B m 7 E7 3 œ b ‰ j n ˙ œ # œ œ œ œ œ œ œ œ œ œ œ œb œ œ œ œ œ œ n œ œ n œ œ œ œ œ
+
+
+
+& b b Ab b b m aj7 D 9 Emaj7 b œ œ œ # ‰ j b œ ‰ j b œ œ œ œn # œ œ œ œ œ œ œ œ œ # œ œ œ œ œ œ œ œ œ n
+
+
+
+& b b F9 3 b Fm7 œ œ n B œ 7 . Ó b œ œn œ œ œ œ œ Ó œ œ .. œ œ œ œ œ œ 3 J œ œ œ œ œ
+
+
+
+MULTIPLE GUIDE TONE LINES: COMPOUND MELODIES
+
+Single lines may be created which suggest two or more individual lines. There are excellent examples from all style periods, with some of the best known found in Bach’s compositions for solo cello and solo violin. In order to distinguish two independent lines within a single line, the two lines should be separated by an interval larger than a third. Any smaller interval between them and it will be difficult to distinguish two independent lines.
+
+The following examples are single line melodies which imply more than one independent melody line. Often one of the implied lines will be more active and the other more passive. In this beautiful example, Bach suggested two melodies separated by the interval of a sixth. The reduction of the two lines is shown below. The line on the top is the more active; the one on the bottom more passive.
+
+9.69 J. S. Bach: IV. Choral, Cantata No. 140, Wachet Auf, Ruft Uns Die Stimme (1731)
+
+
+
+& bbb c Œ j œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ
+
+
+
+& bbb c w œ w œ œœ ˙˙
+
+
+
+Bach’s single line could have been easily adapted for two instruments as shown below.
+
+9.70
+
+
+
+& b b j Œ b c œ . œ œ œ œ œ œ œ œ œ œ œ œ œ ˙ . œ œ œ œ œ œ J
+
+
+
+Here is a familiar line from Gershwin. The voice leading suggests the progression: IV - iv - I - V7/V - V7 -I in the key of G. The bottom staff illustrates the two suggested step progression guide tone lines.
+
+9.71
+
+
+
+& # œ j œ c œ œ œ Œ Ó w œ œ b œ J œ œ œb œ œ# œb œn œ
+
+
+
+& # . ˙ œ œ c ˙ b œ Œ Ó œ w œ ˙ Œ ‰ Jœ ˙b # œ n œ w ( œ )
+
+
+
+Compound lines also have a home in folk music. The bottom staff in ex. 9.72 illustrates the two suggested guide tone lines. The range between the two contrary step lines begins as sixth apart and moves to a unison.
+
+9.72 Home on the Range
+
+
+
+& # j 6 œ œ œ œ œ . j 8 œ œ œ œ . œ œ œ .œ œ œ . œ œ ‰ œ œ œ œ
+
+
+
+& # Œ . Œ . 6 . œ . ‰ œ ˙ œ œ . 8 ˙ . ˙ . œ . ˙ ˙ . Œ .
+
+
+
+Keith Jarrett played this long passage that suggested two independent lines. The top line was the more active, but both were relatively simple as this was the beginning of an improvisation. The simplicity of the individual lines prevented the entire melodic line from being cluttered.
+
+
+
+9.73 B b Gm 7
+
+
+
+& b œ . ‰ j œ œ œ œ œ œ b c ˙ ‰ j Cm 7 F7 j b œ œ j
+
+‰ J b ˙ œ œ œ œ œ œ . œ œ œ œ œ œ ‰ J
+
+
+
+B b b /D Gm7 Cm 7 F7 B
+
+
+
+& b b œ œ œ œ œ œ œ œ œ œ œ # œ œ n œ œ œ
+
+
+
+Three lines may be suggested as shown in the following examples from Bach. The independent lines cannot be too complicated or the clarity of the whole may be lost. The lines in the Menuet example are
+
+separated by a sixth and a fifth which helps the listener discern the separate parts. The top line begin-b ning on B is the primary line, with the line beginning on D as a secondary line. The third line on the bottom suggests the bass movement.
+
+9.74 J. S. Bach: Suite No. 1 for Cello Solo, Menuet II
+
+
+
+? œ œ œ œ 3 œ œ œ œ # # œ œ œ œ bb 4 œ œ œ œ J œ œ œ œ
+
+
+
+? ˙ . . ˙ ˙ . 3 # ˙ . . ˙ ˙ bb 4 ˙ . ˙ . ˙ ˙ . ˙ ˙ .
+
+
+
+Each entrance of the compound melody from this Bourrée is separated by a large interval to ease the perception of the independent nature of the lines. Although played by the cello solo, the line could easily be orchestrated for three separate instruments grouped as shown.
+
+9.75 J. S. Bach: Suite No. 3 for Cello Solo, Bourrée I
+
+
+
+? 1. 3. 3. 1. œ œ œ œ œ œ 2 œ œ œ œ œ 2 œ œ œ œ œ œ œ œ œ œ œ œ
+
+2. 2.
+
+
+
+USING LINEAR IMPLICATIONS of HARMONIC VOICE LEADING to CREATE COMPOUND MELODIES
+
+
+
+Review the basic voice leading principles: thirds resolve to sevenths, sevenths to thirds, fifths to ninths, n b # and ninths resolve to fifths. The ninths of dominant chords may be 9, 9 or 9, but they still resolve to n b # b the fifths. The fifth of a dominant chord may be replaced by a 13, 13, 11 or 5. Any of these substitute pitches behave as a fifth and resolve to the ninth of the subsequent chord. Two voices usually remain stationary (3 & 5 become the 7 & 9 ) and two voices move down a step (9-5 and 7-3).
+
+9.76 Pairs of voices alternating motion
+
+Dm9 G9 Cm aj9
+
+
+
+& c ˙ 9 moves to 5 5 becomes 9 w ˙˙ ˙˙˙
+
+ww
+
+5 becomes 9 9 moves to 5
+
+
+
+˙ 3 becomes 7 7 moves to 3 ˙˙
+
+? 7 moves to 3 3 becomes 9 w
+
+c ˙ w
+
+
+
+A single melodic line can be a compound melody by following two distinct guide tone lines implied from the harmony. Guide tone lines that follow voice leading may begin on four possible notes (apart from the root played by the bass): the third, seventh, fifth, and ninth. Compound melodies can be created by following two of these implicit lines in one single melodic line. Referring to the example above, a voice pair may move parallel at the same time or in oblique motion where one voice is stationary and the other moves. Two lines that move obliquely are easier to manipulate since they are active at opposite times in the progression. There are six possible pairing combinations. The pair of guide tone lines could begin on the:
+
+• 3rd & 5th parallel motion
+
+• 3rd & 7th oblique motion
+
+• 3rd & 9th oblique motion
+
+• 5th & 7th oblique motion
+
+• 5th & 9th oblique motion
+
+• 7th & 9th parallel motion
+
+Melodic frameworks based on the guide tone pairs and short melodic examples are illustrated below using each of the six pairs over an excerpt from progression no. 25. The repetition of the ii7 - V7 - I progression down a whole step lends itself to the use of sequences as a developmental tool.
+
+The most harmonically specific pair of lines follows the third and seventh, and this may be why it is the most commonly used pair. The third is stable and provides the harmonic clarity of chord quality (major or minor). The seventh is the primary note of dissonance which moves one chord to the next: the seventh usually resolves down to the next third. The top line begins on the third and suggests the
+
+voice leading 3 - 7 - 3, while the second line suggests 7 - 3 - 7. The voices do not move at the same time b but alternate. The E is the third of Cm7, is the most consonant note and does not need to change for b the F7. The B , the seventh of Cm7 is the dissonant note that must change in order to arrive at the F7. b n The B - A is the first voice that moves the line to the next chord. The motion is then answered in the b n primary voice resolving the dissonant (over the F7) E to the D . A note that may be consonant over b one chord becomes dissonant over the next, as the E changed its classification from the Cm7 to the F7. The lines are sequenced in the final two measures.
+
+9.77 Guide tone line suggesting two independent lines beginning on the 3rd & 7th
+
+Cm7 b b b b F7 B B m 7 E 7 A
+
+
+
+b 3 7 3 3 7 3 Œ Œ ˙ œ b ˙ œ w b œ ˙ ww
+
+& c b œ ˙ w Œ Œ
+
+7 3 7 7 3 7
+
+9.78 Possible melodic line from guide tones
+
+
+
+& c b œ œ œ œ # œ œ œb œ# œ œb œ œ Cm7 b b b b F7 B B m7 E 7 A b œ œ œ œ b # œ w œ
+
+œ œ ‰ J
+
+
+
+The pair that follows the third and fifth is also harmonically clear because of the presence of the third. These two pitches should be separated by the interval of a sixth and not a third if the line is to be per-
+
+ceived as compound. If they are separated by only a third they will be too close to hear the separate b voice leading. This pair of voices wants to move at the same time. The E and the G are chord tones of b Cm7 and neither voice has to move anywhere for the F7, as G is the ninth of F7 and E is the 7th. Using b b b the G , the 9 of F7, suggests a chromatic line (G - G - F) and creates motion where there was none. The lines are sequenced in the final two measures.
+
+9.79 Guide tone line suggesting two independent lines beginning on the 3rd & 5th
+
+Cm7 b b b b F7 B B m 7 E 7 A
+
+
+
+b 3 7 3 3 7 3 Œ Œ ˙ œ w b ˙ œ w
+
+& c œ b ˙ w œ b ˙ b w Œ Œ
+
+5 b b 9 5 5 9 5
+
+9.80 Possible melodic line from guide tones
+
+
+
+& c œ œ œ w œ œ b J Cm7 b b b b F7 B B m 7 E 7 A b œ . œ œ j b œ ‰ j œ ‰
+
+œ ˙ œ œ b b œ
+
+
+
+The fifth of a chord by itself can be ambiguous. It does not reveal the chord quality. It can lead to a colorful line as it resolves to the ninth of the next chord. The voice pair in ex. 9.81 uses the ambiguous and colorful line beginning on the fifth and the harmonically clear line that begins on the seventh. A good
+
+compound line can be created using this pair of voices as they resolve at different rhythmic points in b the progression. The G as the fifth of Cm becomes the ninth of F7. As above, a G can be used to create b the chromatic line G - G - F. The independent lines are easier to hear when separated by the interval of a sixth rather than separated by a third. The lines are sequenced in the final two measures.
+
+9.81 Guide tone line suggesting two independent lines beginning on the 5th & 7th
+
+
+
+& c Cm7 b b b b F7 B B m7 E 7 A b b 5 Œ 9 5 Œ ˙ b œ 5 9 5 w ˙ b œ b w b œ ˙ w b œ ˙ w Œ Œ
+
+7 3 7 7 3 7
+
+
+
+9.82 Possible melodic line from guide tones
+
+
+
+& c b œ œ œ œb œ œ Cm 7 b b b b F7 œ œ b œ B . B m 7 E 7 A œ œ œ œ œ œ b w œ Œ ‰ Jœ ‰ J œ J b œ # œ
+
+
+
+The voice pair that follows the third and the ninth must be separated by the interval of a seventh. No sense of independence would be perceived if they were separated by only a step. These two voices alter-
+
+nate their motion. The line beginning on the third provides the stability and the line from the ninth b b provides color. Instead of the fifth over the dominant chords, a 13th was used. Using the 13th creates b b b b # the chromatic line: D - D - C over the Cm7 - F7 - B . The 13 of F7, D , is often erroneously labeled a 5. b In this case it must be a 13 following the rule that an altered note wants to continue in the direction in # # # which it has been altered. If it was a 5, a C , it would suggest the chromatic line C - C , - D, which it does not. To soften the harshness of the interval between the third and ninth, it may be filled in by an arpeggio, although the starkness of the large interval can be appealing.
+
+9.83 Guide tone line suggesting two independent lines beginning on the 3rd & 9th
+
+
+
+& c Cm7 b b b b F7 B B m 7 E 7 A # b # Œ b 9 13( 5) 9 Œ 9 13( 5) 9 œ b ˙ w œ b ˙ b w b ˙ œ w b ˙ œ Œ Œ w
+
+3 7 3 3 7 3
+
+
+
+9.84 Possible melodic line from guide tones
+
+
+
+& c œ b œ œ œ ‰ j œ œ œ Œ b œ œ œ œ b œ b œ œ œ œ Cm7 b b b b F7 B B m 7 3 E 7 A
+
+œ œ b œ b ˙ œ b œ œb œ
+
+b œ œ œ
+
+
+
+The pair of lines following the ninth and fifth assumes the fundamental chord tones, the thirds and sevenths, will be supplied elsewhere in the accompaniment or inferred by the listener. These two voices al-
+
+ternate their motion. Both levels of the compound line will be colorful especially when using the possi-b b ble alterations over the dominant chords. A 13 and a 9 are used over the dominant chords below, cre-b b b b b b ating two chromatic lines: D - D - C and G - G - F. The G ( 9) and D ( 13) notes over the F7 chord are b obviously borrowed from the parallel key of B minor. There are several familiar jazz standards which use this pairing in developing the melody.
+
+9.85 Guide tone line suggesting two independent lines beginning on the 9th & 5th
+
+
+
+& c Cm 7 b b b b F7 B B m7 E 7 A # b b # 9 Œ 13( 5) 9 9 Œ 13( 5) 9 ˙ b œ w ˙ b œ b w œ b ˙ w œ b ˙ b w Œ Œ
+
+5 b b 9 5 5 9 5
+
+9.86 Possible melodic line from guide tones
+
+Cm7 b b b b F7 B B m 7 3 E 7 A
+
+& c œ œ œ b j œ Ó œ ‰ n œ œ b b œ œ œ b ‰ œ œ œ . œ œ J J n œ œ œ œb ˙
+
+
+
+This pairing is rarely if ever used with much success, but is possible. The lines must be separated by a sixth and not a third to maintain their independence. This separation is part of why the pairing is weak,
+
+as it puts the colorful ninth below the fundamental seventh. The line may sound like it is in the wrong b key. These pitches, rather than suggesting Cm7 - F7 - B , seem to suggest a compound line using the third and seventh of Gm7 - C7 - F.
+
+9.87 Guide tone line suggesting two independent lines beginning on the 7th & 9th
+
+Cm7 b b b b F7 B B m 7 E 7 A
+
+
+
+& c ˙ b œ w b ˙ œ w œ 7 3 7 7 3 7 Œ Œ
+
+Œ b ˙ w Œ œ b ˙ b w
+
+9 b # b # 13( 5) 9 9 13(5) 9
+
+9.88 Possible melodic line from guide tones
+
+Cm7 b b b b F7 B B m7 E 7 A
+
+
+
+& c œ b Œ Œ œ b œ œ œ œ œ b œ œ . ˙ œ œ b b œ œ œ ˙ .
+
+
+
+GUIDE TONES in ARRANGING and COUNTERPOINT
+
+Guide tone lines are helpful to arrangers and to musicians on the job who are “faking” arrangements. The melodies to many popular jazz standards follow the harmonic guide lines previously discussed. The arranger must determine which line the primary melody follows and then determine the best path for the secondary line. If the primary line begins on the third, then the improvised or arranged secondary line could begin on the seventh. To prevent the secondary melody line from being active at the same time as the primary line choose a secondary guide line that is stationary when the primary line moves and moves when the primary line is stationary.
+
+The root cycle of progression no. 1 make it an excellent vehicle for this demonstration. Three guide tones lines are shown below. Without rhythmic context or melodic movement this example has no suggested style. By adding idiomatic melodic and rhythmic figures to the lines they can be transformed into any style setting: Baroque, classical, swing, or Latin. The guide tone lines establish the harmony; there is no pressing need for guitar or piano to play chords in order for the listener to discern the har-
+
+monic progression. Any three instruments could play the parts. The top and middle voice move in alb ternate measures. The top part moves C to B while the second voice remains on F in the first two mea-b sures. The second voice move F to E while the top voice remains on B in the second two measures. This alternation continues to the end of the phrase. The alternate motion will help keep the parts rhythmically independent.
+
+9.89 Three-part guide tone framework without “style”
+
+Dm7 b Gm 7 C7 Fm aj7 Bmaj7 Eø7 A7 Dm
+
+& b w w w w w w w w
+
+7 3 7 3 7 3 7 3
+
+
+
+& b w w w w w w w # w
+
+
+
+? 3 7 3 7 3 7 3 7 w w b c w w w
+
+w w
+
+
+
+Adding characteristic stylistic elements can make this framework swing. The bass line walks quarter notes making sure each new root is approached stepwise. The melodic rhythms anticipate downbeats, putting the guide tone notes on the upbeats. Only diatonic scale notes are used for elaboration. The lines are rhythmically independent: when one moves the other is stationary creating dialog between the upper voices. The two lines take turns moving the music forward.
+
+9.90 Three-part guide tone framework in light swing jazz style.
+
+includes rhythmic anticipation & diatonic embellishments
+
+
+
+& œ œ œ œ œ Œ b Ó ‰ œ œ œ Dm7 Gm7 C7 Fm aj7 j Ó ‰ j œ œ œ œ Ó œ œ œ
+
+
+
+b 7 3 7 3 j ‰ j ‰ j
+
+& œ œ œ œ ˙ ˙ œ ‰ œ œ œ œ œ ˙ ˙ œ œ œ
+
+
+
+? 3 3 7 3 3 7 3 œ œ œ b œ œ œ œ œ œ œ œ œ œ œ œ
+
+œ
+
+
+
+& b B b maj7 Eø7 j A7 Dm Ó œ œ œ œ œ . œ œ œ œ œ ˙ œ œ œ œ w
+
+7 3 7 3
+
+
+
+& b ‰ j œ œ œ œ ˙ ˙ œ œ œ w # œ œ œ œ œ œ # œ œ
+
+
+
+? 3 7 3 œ œ œ œ œ œ œ w œ
+
+b œ œ œ œ
+
+
+
+AVOID NOTES?
+
+The guide tones have all been shown with whole and half notes as if they must occur on a downbeat. This was just for illustration. The musical examples have shown that there is much flexibility about where the guide tones occur in actual melodic settings. The guide tones are often anticipated in a jazz swing style, as illustrated in ex. 9.90, and they may also be delayed. When they are delayed, the pitches that may occur on downbeats are often what some jazz educators have called “avoid” notes. Are there notes to avoid? This list of “avoid” notes usually includes the fourth degree over a major chord. A book could be filled with common examples of improvisations and compositions that prove this wrong. It would be better and more accurate with actual performance practice to explain that all twelve pitches work at any time, but not equally. Because of the pitch hierarchy, some are consonant (chord tones), some dissonant (related diatonic pitches) and others even more dissonant (the remaining chromatic pitches). It would not be desirable to leave arbitrary dissonances scattered around like dirty laundry on a dorm room floor. But the use of these dissonance, these “avoid” notes actually propel the music forward. The tensions they create are like the tension of a bow that propels the arrow, or how the gravitational force of a planet can be used to help catapult a spacecraft like a slingshot.
+
+So rather than “avoid” notes that are dissonant, think of them as paths pointing towards the consonant notes. This does not excuse the improviser or composer from any responsibility, rather it insists they must be able to identify consonant and dissonant notes, and realize that as the harmony progresses, the classification of a note may change. The third of a major chord must be recognized as the consonant goal note for harmonic clarity and that chromatic pitches a half step above (the “avoid” note fourth) and the chromatic note below (the leading tone) are dissonances that can be used as pointers.
+
+Visit a beginning improvisation class and you will hear many lines that stop on these “avoid” notes. The students know the notes are dissonant, they can hear the harmonic conflict, they are just too inexperienced to know which way to go to resolve them and so they stop. Given the opportunity, they usually can sing or play the correct resolution, but are not yet adept at finding the note in real time. Panic usually wins and the “wrong” note is left hanging in the air. This scenario was probably what led many educators to the term “avoid” notes.
+
+The dissonant tones are pointers that propel the music forward to the consonant tones. So rather than avoid those notes, they may be just the ones to aim for in order to achieve forward linear motion. First learn the tones that clarify the harmonic setting and then learn the notes which create tension and motion that point back to those consonant tones.
+
+Avoid notes are taken to the limit in this next setting based on the framework illustrated in ex. 9.89. The resolution to each guide tone note is delayed because the upper neighbor tones to the guide tones occur on the downbeat. This creates the ancient device known as a suspension. There is a 4-3 suspension in every measure. When the seventh of one chord is held into the next measure it becomes the dissonant fourth, the “avoid” note that pulls to the harmonically clear third. The dissonance on each downbeat propels the music forward. The bass pattern helps create a Bossa style. The rhythmic activity moves from one voice to the next and only in the last two measures are they active at the same time.
+
+
+
+9.91 Three-part guide tone framework in bossa style.
+
+includes rhythmic delays creating 4-3 suspensions
+
+
+
+b Dm7 Gm7 C7 Fm aj7 œ . Ó ‰ j œ ˙ ˙ œ ‰ j œ œ œ ˙
+
+& ∑ 3 œ œ œ œ
+
+œ J œ
+
+
+
+b Ó ‰ j ‰ j . j (7) 3 (4) 3 (7) (4) 3 ‰ j
+
+& œ œ ˙ ˙ œ œ œ œ ˙ ˙ œ œ œ œ œ œ œ œ œ
+
+
+
+? (4) 3 (7) (4) 3 (7) j j . ∑ œ œ b . œ œ œ . œ œ œ œ œ œ
+
+J œ J œ œ
+
+œ . œ
+
+
+
+& . ‰ j œ œ œ œ ˙ œ œ œ œ œ œ œ œ ˙ œ œ œ œ b j ˙ B bm aj7 Eø7 A7 Dm
+
+œ
+
+3 (7) (4) 3 (7) (4) 3
+
+
+
+& b ‰ j j œ œ œ œ ˙ ˙ œ œ œ œ . # œ ˙ œ œ œ ˙
+
+
+
+? (4) 3 (7) (4) 3 j jj œ . œ œ ˙ b . œ œ œ œ œ œ œ . œ œ . J œ œ
+
+
+
+Guide tone lines can be found when the chords move in ways other than cycles of fifths. This progres-
+
+sion includes several types of root motion and chord inversions. The top line follows the bass line at n b the interval of a third. The D over the B establishes the major triad. The logical resolution of the D is n to the C because of the smooth stepwise motion. The third of the F would not be a good choice in the second measure: it would necessitate a leap from the D, and it would be redundant to double the bass
+
+note. The step motion continues the for the entire top guide tone line. The middle voice can be deb duced by finding what notes remain after the top and bottom lines have been determined. A B triad b b includes the notes B - D - F. Since B is in the bass and D is in the top voice, F is the logical choice to begin the middle voice. The middle voice does not need to move between the first and second and
+
+third and fourth measures. The middle voice does finally arrive at the same pitch as the bass line at the n conclusion of the phrase. Singing the second line illustrates why it must end the way it does as the B points up to the C.
+
+9.92 Three-part guide tone framework without “style”
+
+
+
+bb w w w w B b b F/A Gm 7 Dm/F Emaj7 G7 Cm
+
+& w w w w
+
+
+
+& bb w w w w w w w n w
+
+
+
+? w w w w w ˙ ˙ w w bb c The framework in ex. 9.92 can be brought to life by adding musical stylistic elements as shown below. The bass line suggests a light two-beat swing that develops into a four beat swing. The guide tones are rhythmically anticipated as one would expect in a jazz style. The F is approached with its upper neigh-
+
+bor tone. The D is surrounded by its diatonic upper neighbor tone and chromatic lower neighbor tone. b The rhythmic activity of the two lines alternate. The G7, as V7/ii, requires the A from the key signature n of C minor and the leading tone B . Both of these important identifying pitches occur in the melodic
+
+material. The last two resolutions are delayed until the final measure. The F is held from the G7 measure n in the top voice creating a 4-3 suspension. The B is held over in the middle voice delaying its resolution to C. These lines will be musically effective with any combination of instruments.
+
+9.93 Three-part guide tone framework in light swing jazz style.
+
+
+
+& bb w Œ œ œ w Œ œ œ œ œ œ œ œ œ B b F/A Gm 7 Dm/F
+
+# œ œ
+
+
+
+& bb ‰ j ‰ j œ œ w ˙ œ œ œ w œ œ œ œ œ œ
+
+
+
+? œ . . œ . œ œ œ œ œ œ œ . œ J œ œ œ œ œ J bb c J J œ
+
+
+
+& bb Œ ‰ j œ œ œ œ œ Ebm aj7 G7 Cm
+
+œ œ œ ˙ œ œ œ œ b œ œ œ œ w
+
+
+
+& bb ‰ j w ˙ . n w n œ œ œ œ n œ œ œ œ
+
+
+
+? œ œ œ œ w bb œ œ œ œ œ œ œ œ
+
+
+
+SUGGESTED ACTIVITIES
+
+When writing out a guide tone lines the most basic line may be the best. Strive for step progression and harmonic clarity. Save the complicated ideas for the development of the guide tone lines. Defining the consonant notes will also help determine the dissonant notes.
+
+• Write out, sing and play guide tone lines over standard progressions like those in chapter 7.
+
+• Write out, sing and play guide tone lines over new tunes as part of practice.
+
+• Use the guide tone lines as vehicle for improvisation over selected progressions.
+
+• Using the guide tone lines write out elaborated versions over selected progressions.
+
+X. COMMON MELODIC OUTLINES
+
+
+
+
+
+LINEAR HARMONY
+
+Harmony is often explained as a vertical entity. Chords are spelled up from the bass or voiced down from the soprano. While it is valuable to understand chords in this way, we experience music as it happens over time as a linear phenomenon. Melodic lines can address the voice leading principles and (vertical) harmony will be experienced as a result of linear melodic motion. When melodic lines address the important chord tones (the tones that identify the chord qualities) and then move towards dissonant tones (the tones that move one chord to the next like sevenths and ninths) the result is linear harmony.
+
+In one of my first teaching experiences with an improvisation class, I asked students to bring in short jazz transcription examples. As a class, we would extract basic principles of music from the examples. Sometimes several students would bring in almost identical lines from musicians playing different instruments from different time style periods. After a very short time, all of the examples seem to fit into three categories or shapes based on the same three basic skeletal frameworks. All of them followed the principles of linear harmony: consonant notes (usually thirds) in rhythmically significant places leading to dissonances (sevenths) which resolved to consonant notes again, usually over the measure line.
+
+These three simple melodic frameworks that occur so often deserve their own section in this book. I call these skeletal frameworks outlines. Outlines are harmonically specific lines which connect chords through guide tones. The structural simplicity of the outlines allows the improviser/composer much room for developing them in their own personal way.
+
+Thousands of musical lines based on the same basic outlines can each sound completely unique because different types of musical devices can be used in their development. This is comparable to discovering that thousands of doors and windows are rectangular, but can be finished, trimmed and decorated in many styles from simple to ornate. Musicians can stamp the outlines with their unique personality. Many sentences share the same structure and parts of speech, and yet can express many diverse ideas. Hundreds of musical examples can have the same basic outlines and still retain their individual musical identity. The outlines are also part of the collective musical vocabulary that carries a sociological identification: being conversant with the outlines helps identify one as knowing the language.
+
+Examples of outlines can be found in any musical style period that uses traditional harmonic progressions. Outlines are plentiful in the be-bop jazz vocabulary. There are entire solos by Clifford Brown based on nothing but outline no. 1. Knowing the outlines should not in any way stifle creativity. On the contrary, knowing them should inspire creativity. The outlines are a given over any harmonic progression. They are the linear equivalent of knowing the chords to a piece. Knowing them gives a sense of harmonic direction to improvised or composed melodies. The outlines are obviously not the only valuable material available as building blocks for constructing musical lines. They are excellent tools for teaching beginning improvisers for several reasons:
+
+• students learn melodic patterns, not just scales and arpeggios • students learn the connections between the chords
+
+• students move away from thinking root to root approaches to harmony • students hear the harmony by isolating the tones that clearly define the chords and the tones that clearly define the motion from one chord to the next
+
+• students learn to think about where the lines are going rather than just where their lines are. Thinking about each individual chord and scale leads to the opposite: thinking about where they are and not where they are going.
+
+• gives students another vehicle to learn their instruments. Practicing scales and arpeggios is absolutely necessary for students to learn their instruments. Outlines enhance the learning process by adding the dimension of melodic direction
+
+• students can learn and apply all types of devices for melodic invention and embellishment using the outlines as a point of departure. This includes rhythmic displacement, adding notes, neighbor tones, passing tones, arpeggiated tones, octave displacement, chromatic approaches, sequencing, augmentation, diminution, fragmentation and other musical developmental techniques.
+
+This cartoon may help to visualize the concept of outlines. If the entrance and exit to the park represent the single guide tones, the large dotted-line (grandmother’s path) represents the basic unembellished outline that connects them, and Billy’s dotted line represents the improvised embellished jazz line that does not want to miss out on any of the best things. Billy’s line and his grandmother’s line intersect and the entrance and exit to the park and may intersect at places within the park. We can imagine as their walk continues, that there will be times that Billy reaches a rendezvous point ahead of his grandmother and at other times may be late and have to run to catch up. It is not hard to translate these scenarios into musical terms.
+
+
+
+
+
+(used by permission)
+
+This section will explain outlines, their construction, offer examples from many artists and style periods, and suggest ways to incorporate them into ear-training, composing and improvising. For those who want more on the subject, there are hundreds of examples, explanations and exercises in my book on outlines, Connecting Chords With Linear Harmony, and hundreds of exercises and applications in my book, Comprehensive Technique for Jazz Musicians.
+
+CONSTRUCTING the THREE BASIC OUTLINES
+
+Outline no. 1 begins on the third of a chord and moves down the scale to the seventh. The seventh, a dissonant tone, resolves to the third of the next chord. Outline no. 1 can be sequenced through a progression where chord roots continue to move down in fifths. Outline no. 1 is shown below connecting the ii7 to the V7 chord in C major and the iiø7 to the V7 chord in C minor.
+
+Outline no. 2 begins with the 1-3-5 arpeggio, consonant notes, and then adds the dissonant seventh. The seventh resolves as expected to the third of the chord that follows. Because the seventh resolves to the next third, outline no. 2 is often followed by outline no. 1 which begins on the third. Outline no. 2 is shown below connecting the ii7 to the V7 chord in C major and the iiø7 to the V7 chord in C minor.
+
+Outline no. 3 begins with the descending arpeggio 5-3-1, consonant notes, and then adds the dissonant seventh. The seventh resolves as expected to the third of the chord that follows. Because the seventh resolves to the next third, outline no. 3 is also often followed by outline no. 1 which begins on the third, or by a 3-5-7-9 arpeggio. Outline no. 3 is shown below connecting the ii7 to the V7 chord in C major and the iiø7 to the V7 chord in C minor.
+
+
+
+OUTLINES OVER ii7 - V7 in MAJOR
+
+
+
+Outline no. 1 Outline no. 2 Outline no. 3
+
+
+
+& c œ œ œ œ œ œ Dm 7 G7 Dm7 G7 Dm 7 G7 œ œ œ œ ˙ Ó ˙ Ó Ó œ œ
+
+˙
+
+
+
+OUTLINES OVER iiø7 - V7 in MINOR
+
+
+
+Outline no. 1 Outline no. 2 Outline no. 3
+
+
+
+& b b Dø7 œ œ œ œ G7 Dø7 G7 Dø7 G7 n ˙ Ó n ˙ Ó Ó b c œ œ œ œ œ œ œ œ n ˙
+
+
+
+Outlines may occur over any chords whose root movement follows the cycle of fifths.
+
+
+
+OUTLINES OVER V - I
+
+
+
+Outline no. 1 Outline no. 2 Outline no. 3
+
+
+
+& c œ œ œ œ œ œ œ œ œ œ G7 C G7 C G7 C ˙ œ œ Ó Ó Ó
+
+˙ ˙
+
+OUTLINES OVER I - IV
+
+Outline no. 1 Outline no. 2 Outline no. 3
+
+
+
+& c ˙ Ó Ó Ó ˙ ˙ œ œ œ œ Cmaj7 Fmaj7 Cm aj7 Fmaj7 Cm aj7 Fm aj7 œ œ œ œ œ œ œ œ
+
+
+
+OUTLINES OVER IV - viiø7 (IV - iiø7/vi)
+
+Outline no. 1 Outline no. 2 Outline no. 3
+
+Fmaj7 Bø7 Fmaj7 Bø7 Fm aj7 Bø7
+
+
+
+& c œ œ œ œ Ó œ œ ˙ Ó Ó œ œ œ œ œ œ ˙ ˙
+
+
+
+OUTLINES OVER iii7 - vi7
+
+Outline no. 1 Outline no. 2 Outline no. 3
+
+Em7 Am7 Em 7 Am 7 Em 7 Am 7
+
+
+
+& c œ œ œ œ Ó ˙ œ œ Ó œ œ œ œ œ œ Ó ˙ ˙
+
+
+
+OUTLINES OVER vi7 - ii7 or i - iv7
+
+Outline no. 1 Outline no. 2 Outline no. 3
+
+
+
+& c œ œ œ œ Ó Ó œ œ œ œ œ œ Am 7 Dm 7 Am 7 Dm 7 Am7 Dm7 ˙ œ œ ˙ Ó ˙
+
+
+
+Outlines work when connecting diatonic chords with secondary dominants.
+
+OUTLINES OVER iii7 - V7/ii
+
+
+
+Do not confuse this Em7 - A7 (iii7 - V7/ii) in C major with the ii7 - V7 in D major! They may look the n same, but will create completely different expectations. With Em7 as a iii7 chord in C major, F would be # the expected passing tone between G and E. In D major, an F would be expected. Not all minor seventh chords are ii7 chords even if followed by a dominant.
+
+Outline no. 1 Outline no. 2 Outline no. 3
+
+Em7 A7 Em 7 A7 Em 7 A7
+
+
+
+& c œ œ œ œ Ó # ˙ œ œ Ó Ó œ œ œ œ œ œ # ˙ # ˙
+
+The root progression from IV to the V7/iii is down a diminished fifth but still follows the cycle of fifths.
+
+OUTLINES OVER IV - V7/iii
+
+Outline no. 1 Outline no. 2 Outline no. 3
+
+Fmaj7 B7 Fmaj7 B7 Fm aj7 B7
+
+
+
+& c œ œ œ œ Ó œ œ # ˙ Ó œ œ œ œ œ œ Ó # ˙ # ˙
+
+
+
+OUTLINES OVER vi7 - V7/V
+
+Outline no. 1 Outline no. 2 Outline no. 3
+
+
+
+& c œ œ œ œ Ó Ó œ œ œ œ œ œ Am 7 D7 Am 7 D7 Am7 D7 # ˙ œ œ
+
+# Ó ˙ # ˙
+
+
+
+Will the outlines work if the chords do not follow the cycle of fifths? Often they work if a chord is imagined that would make the progression follow the cycle of fifths. F to G, a IV - V progression does not follow the cycle of fifths progression. Imagining a Dm7 (ii7) instead of the F (IV) allows the insertion of the outlines. Dm7 and F are clearly related and this substitution will sound good.
+
+OUTLINES OVER IV - V
+
+Outline no. 1 Outline no. 2 Outline no. 3
+
+F G7 F G7 F G7
+
+
+
+& c œ œ œ œ (Dm7) (Dm7) (Dm7) Ó ˙ Ó Ó œ œ œ œ œ œ
+
+˙ œ œ ˙
+
+
+
+When the progression moves down in thirds, the same principles can apply: imagine a chord that changes the root progression to descending fifths. C to Am7 could be Em7 to Am7 and then the outlines are easy to apply. Em7 is not that different than C major, in fact the notes of Em7 are the 3-5-7-9 of the C major seventh chord.
+
+OUTLINES OVER I - vi
+
+Outline no. 1 Outline no. 2 Outline no. 3
+
+Cmaj7 Am7 Cm aj7 Am 7 Cm aj7 Am 7
+
+
+
+& c œ œ œ œ (Em7) (Em7) (Em7) ˙ Ó œ œ Ó œ œ œ œ
+
+˙ œ œ Ó ˙
+
+
+
+Imagine the Am7 as a Cmaj7 to change the root progression to downward fifths and then apply the outlines. The notes of a Cmaj7 chord are the 3-5-7-9 notes of Am.
+
+OUTLINES OVER vi - IV or i - VI
+
+Outline no. 1 Outline no. 2 Outline no. 3
+
+
+
+Am 7 Fm aj7 Am7 Fm aj7 Am7 Fm aj7 œ œ œ œ (Cmaj7) (Cmaj7) (Cmaj7) Ó Ó œ œ œ œ
+
+& c ˙ Ó ˙ ˙ œ œ œ œ
+
+
+
+Alterations of chords including chains of secondary dominant chords do not change the principles of outlines construction. Make sure that all necessary accidentals are addressed in the basic structure and in any embellishment of the outline.
+
+OUTLINES OVER V7/V - V7
+
+Outline no. 1 Outline no. 2 Outline no. 3
+
+D7 G7 D7 G7 D7 G7
+
+
+
+& c œ Ó ˙ Ó Ó œ œ # # œ œ # œ œ œ œ œ œ œ ˙ ˙
+
+
+
+OUTLINE EXAMPLES
+
+Here are several examples of outlines extracted from the improvisations of great jazz musicians. The excerpts begin with simple and move to more complex examples. The following examples are models for linear melodic development techniques. There are hundreds of other outline examples shown in the book, Connecting Chords With Linear Harmony, including pages of exercises and applications. There is also a chapter devoted to outlines in the book, Comprehensive Technique for Jazz Musicians, with more exercises and applications.
+
+EXAMPLES of OUTLINE NO. 1
+
+Outline no. 1 begins on the third of a chord and moves down the scale to the seventh. The seventh, a dissonant tone, resolves to the third of the next chord.
+
+SIMPLE SETTINGS
+
+Tom Harrell used outline no. 1 to connect the ii7 to the V7 and the V7 to the I chord in the following
+
+example. The third of the Gm7 chord is chromatically approached from above through the chromatic n passing tone B . The half note harmonic rhythm leaves little time to embellish the bare outline by adding notes, but it remains a useful vehicle for connecting the chords.
+
+10.1 Simple outline no. 1 over ii7 - V7 - I in F major.
+
+
+
+œ œ n Gm7 œ C7 F b œ œ œ œ œ œ
+
+& b c œ œ
+
+
+
+The same simple outline is used in ex. 10.2, but this one from Charlie Parker, is in the parallel key of F b b minor. The notes necessary for establishing the key are all present: A and D from the key signature, n and the leading tone, E .
+
+10.2 Simple outline no. 1 over iiø7 - V7 - i in F minor.
+
+
+
+Gø7 C7 Fm b œ b œ œ œ œ œb œ œb
+
+j
+
+& c b œ
+
+
+
+The same simple outline occurred in this improvisation by Jeff Andrews. The progression is iiø7/ii -b # V7/ii - ii7 in the key of F major. The E and F are necessary in order to modulate to the key of G minor. Andrews anticipated the Aø7 and suggested a 3-5-7-9 arpeggio over the Gm7.
+
+10.3 Simple outline no. 1 over iiø7/ii - V7/ii - ii7 in the key of F major.
+
+Aø7 D7 Gm7
+
+
+
+& b c ‰ œ ‰ œ œ J J œ œ œ œ# œb œ œ œ œ œ
+
+
+
+Since the harmonic rhythm is whole notes in ex. 10.4, Errol Garner had more time to embellish the bare b # outline. The line is embellished with diatonic notes that lead to the E and back down the to F . The two b # notes necessary for modulation, E and F , were not hidden, but occurred at the top and bottom of the b line. After resolving the seventh of D7 to the third of Gm7 (C to B ), Garner played a 3-5-7-9 arpeggio.
+
+10.4 Diatonic scales embellish outline no. 1 over iiø7/ii - V7/ii - ii7 in the key of F major.
+
+
+
+& b c œ œ œ œ œ œ œ œ œ # J Aø7 D7 Gm7 œ œ b œ œ œ œ œ ‰ œ œ Jœ
+
+
+
+There was a sequence of outline no. 1 in ex. 10.5 from a tune named for four “brothers” of the tenor sax. Outline no. 1 connected the Dm7 to the G7 and is followed by a 3-5-7-9 arpeggio. Outline no. 1 con-
+
+nected the Em7 to the A7 and to the Dm7. There was a delayed resolution to the Dm caused by the ad-n dition of the arpeggiated E . The Em7 is NOT the ii7 or the iiø7 of D minor or D major: it is the iii7 of C n # b major and called for the F . The C and B are necessary in order to tonicize the key of D minor, and they signaled the modulation at the secondary dominant A7, the V7 of ii.
+
+10.5 Sequence of outline no. 1 over ii7 - V7 - iii7 - V7/ii - ii
+
+Dm7 G7 Em7 A7 Dm7
+
+
+
+& c œ œ œ œ œ œ œ œ b œ œ œ œ œ œ œ œ# œ œ Œ Ó
+
+
+
+Diatonic scale notes were used to embellish this outline no. 1 example from Harold Land. After con-b b necting to the G7 chord, Land arpeggiated 3-5-7-9, borrowing the 9 from the parallel key of C minor. b # The lowered note, A , propelled the line downward. The F is not the major seventh over a G7, but a n leading tone that points back to the G before finally descending to the third of C major through the F . b Outline no. 1 connected G7 to C. The bare descending outline (B - A - G - F - E) was embellished by the inverted 3-5-7-9 arpeggio and the chromatic leading tone.
+
+10.6 Embellished outline no. 1 over ii7 - V7 - I in the key of C major.
+
+
+
+& c œ # œ œ œ n œ œ Dm7 G7 C œ œ œ œ œ œ œ œ œ œ b ‰ j
+
+œ œ
+
+
+
+The Bb, the third of Gø7, was surrounded by its upper and lower neighbor tones in ex. 10.7 from Kenny b b b Dorham. After sounding the B , the A is octave displaced to a higher register using scale tones. The B
+
+over the C7 usually would resolve to the third of F major or F minor. In this instance, Dorham chose to b resolve to the C , the important identifying pitch of a Fø7.
+
+10.7 Outline no. 1 with octave displacement over iiø7/iii - V7/iii - iiø7/ii
+
+
+
+& b b œ b Gø7 C7 Fø7 n œ œ œ œ œ œ n œ œ œ œ
+
+bbb c œ œ n œ œ œ J
+
+
+
+OUTLINE NO. 1 over EXTENDED HARMONIC PROGRESSIONS
+
+The harmonic rhythm changed from half notes to whole notes and Clifford Brown used outline no. 1
+
+throughout the phrase in ex. 10.8. Over the half note harmonic rhythm, Brown used a turn to suggest an # n upper neighbor tone. The G and F over the E7 are the necessary tones that tonicize the ii7 chord Am.
+
+The C was octave displaced and Brown surrounded the A (bracket) with its upper and lower neighbor # # tones (B and G ) before connecting to the third of D7. Brown leapt away from the F and suggested a 3-n b n 5-7-9 inverted arpeggio over the D7 before continuing down the scale to the B . The E and F are bor-b # rowed tones from the parallel key of G minor and are the 9 and 9 of the D7. The line resolved to the consonant third of G.
+
+10.8 Outline no. 1 with different harmonic rhythms
+
+# Bm7 T E7 T Am7 D7 G T 3
+
+
+
+& œ œ c œ œ œ œ œ ‰ Œ Ó # œ œ # œ œ œ n j n œ œ œ b œ œ œ œ n œ œ œ œ œ œ œ
+
+
+
+This progression begins with the root moving down a third (Fmaj7 - D7). If an Am7 is imagined over the
+
+F, then it is easy to apply outline no. 1. Mike Stern played a very simple outline down to the third of D7. # He leapt away from the F and arpeggiated the D7 chord with the seventh resolving to the third of Gm7. b The outline from Gm7 to C7 to F is more elaborate. The B was surrounded by its upper and lower # neighbor tones (a.) before moving down the scale. The F over the C7 interrupted the downward motion. # The F and A are the upper and lower neighbor tones to the following G (b.). The outline continued uninterrupted down to the third of C7 (resolution delayed by the neighbor tone figures) and finally down to the third of F.
+
+
+
+10.9 Outline no. 1 over turnaround progression I - V7/ii - ii7 - V7 - I
+
+
+
+Fm aj7 D7 Gm7 C7 Fm aj7 œ œ
+
+& b c ˙ (Am7) ˙ œ œ œ œ œ œ œ œ œ œ œ # œ # œ œ œ œ n œ œ œ œ
+
+a. œ
+
+b.
+
+Red Garland used the simple step progression of outline no. 1 for the following extended progression. None of the chords below are diatonic to the home key of F major. The Aø7 and D7 pointed to the key
+
+of ii, G minor, but resolved instead to G7, the V7/V. Garland addressed all of necessary accidentals sug-# b n gested by the secondary chords. The F and E pointed to G minor. The B created the G7 that pointed
+
+to the key of V, C major. The D7 and the G7 have delayed resolutions. Garland played the upper and # n lower neighbor tone where the F was expected resolving to the D7 chord on beat two. The B arrives on beat three having been encircled from above and approached chromatically from below. The chro-
+
+matic tones should be labeled using linear, and not by vertical analysis. The chromatic tones will not be # heard as chord tones but as chromatic passing tones between diatonic pitches. The C over the D7 will # not sound like a major seventh; it sounds like the chromatic passing tone pointing up to the D. The A b over the G7 will not be mistaken for a B , the minor third; it sounds like a leading tone to the major n third B .
+
+10.10 Outline no. 1 over iiø7/ii - V7/ii - V7/V progression
+
+
+
+Aø7 D7 G7 œ œ œ œ œ b œ œ œ # b
+
+& b c Œ œ œ œ œ # œ œ n n œ œ œ #
+
+
+
+Clifford Brown used outline no. 1 to connect all the chords in the following progression. The Cm7 is not b b n a ii7 chord, but a iii7 chord in A major, with the D as evidence. The B is the leading tone to C. Brown played an inverted 3-5-7-9 arpeggio over the F7 both times. The rhythmic activity over the first F7 is eighth notes. The second time Brown used eighth note triplets over the F7 in order to add the extra neighbor tone embellishments. To cover more ground in the same amount of time requires more
+
+speed, and to play more notes in the same space requires moving faster with smaller rhythmic subdivi-n b b sions. The A and G that create the F7 9 chord are the necessary tones for modulating from the key of b b b b A to the key of B minor. Brown used octave displacement over the B m7 and the E 7, leaping from the third of the chord to the ninth. The octave displacement leap usually occurs from a strong beat to a weak beat and rarely over a measure line.
+
+10.11 Outline no. 1. with leading tones, inverted 3-5-7-9 arpeggio, octave displacement.
+
+
+
+& b b Cm7 b F7 Bm7 3 œ œ b n œ œ œ œ bb 43 Ó œ œn œ œ j œ n œ œ b œ œ œ œ œ œ œ œ
+
+
+
+& b b E b b 3 3 3 b 7 3 A F7 3 Bm7 3 j n œ œ œ b œ œ Œ bb œ Œ n œ œ œ œ b œ œn œ œ œ œ n œ œ œ œ œ ˙
+
+
+
+Outlines can be found in jazz improvisations used by traditional and modern musicians, but they were also used by some of the greatest improvisers and composers in history. Bach used outline no. 1 to modulate to all the closely related keys in Invention No. 11. Below, Bach used outline no. 1 in this passage over an extended diatonic progression. The F # b signals the change from B major to G minor. The b b b progression suggests Cm7 - F7 - B - E - Aø7 - D7 - Gm = ii7 - V7 - I - IV - iiø7/vi - V7/vi - vi or ii7/ III -b b V7/ III - I/ III - VI - iiø7 - V7 - i.
+
+10.12 J. S. Bach: English Suite No. III, Prelude
+
+
+
+& bb 3 œ œ j œ œ œ œ œ œ œ œ œ œ œ œ œ œœ œœ œ œ œ œ œ œ œ 8 œ œœ œœ œ œ œ œ œ œ œ œ # œ œœ œœ J J ‰ ‰ ‰ J J ‰ ‰ ‰ J ‰ ‰ J J ‰ J J J œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ ? 3 œ œ œ œ œ œ œ œ œ œ œ œ œ # œ n r bb 8 œ œ œ œ œ œ œ
+
+
+
+Bach used outline no. 1 in this passage with octave displacement. Notice the leap occurred from the downbeat to the upbeat. Play this with jazz articulations and it swings.
+
+
+
+& ## œ 2 œ œ œ œ R 4 10.13 J. S. Bach: Sinfonia No. 3 œ œ œ
+
+œ
+
+
+
+? œ œ œ ## 2 œ 4 œ J
+
+
+
+OUTLINE NO. 1 with CHROMATIC APPROACHES
+
+These next two examples contain double chromatic approaches to the third. Ex. 10.14 is from Clifford
+
+Brown and 10.15 is from Sonny Rollins. If melodic pitches were analyzed vertically, there could not be # n b more ambiguous or incorrect sounding “avoid” notes over Cm7 than the C and the E or the F and A b over the Em7. But these notes are not heard vertically: melodies are linear. These notes are not the 9 and the major third of a minor chord, but melodic chromatic approach tones that lead to the unambiguous minor third. Both of these excerpts followed the ambiguous chromatic portion with strictly dia-
+
+tonic lines. Brown began on beat two and Rollins on beat three. Brown used a inverted Cm7 3-5-7-9 b arpeggio that extended over the measure line and managed to land on the third of F7 and B on the downbeats.
+
+10.14 Outline no. 1 with double chromatic approach to the third of the ii7 chord
+
+Cm7 b F7 B
+
+
+
+& b j b c Œ œ# œ œ œn œb œ œ œ œ œ œ œ œ œ œ
+
+
+
+10.15 Outline no. 1 with double chromatic approach to the third of the ii7 chord
+
+
+
+## c Ó œn œ# Em7 A7 D œ œ b œ œ œ œ œ œ œ
+
+& œ œ Œ Ó
+
+The third of Dm7 was chromatically approached from a whole step above and the third of G7 was chromatically approached from a whole step below in this example from Sonny Stitt. Stitt played a 3-5-7-9 arpeggio over the G7.
+
+10.16 Outline no. 1 with chromatic approach to the third
+
+
+
+Dm7 G7 œ œ b œ œ œ œ
+
+œ œ œ œ Ó œ œ
+
+& c #
+
+
+
+A 3-5-7-9 arpeggio led to the high Bb which began outline no. 1 in this excerpt from Roger Pemberton. # n The G was preceded by its lower then upper neighbor tones, F and A. The E was approached and en-
+
+circled from above and below, landing on beat three. The outline in its simple form then led to the b b third of F. The D , the 9 of C7, is a borrowed note from the parallel key of F minor.
+
+10.17 b Outline no. 1 with 3-5-7-9 arpeggio, chromatic approach tones, and borrowed 9
+
+
+
+Gm7 C7 F j œ œ œ œ # œ œ œ œ œ# œ œb œ œ
+
+j
+
+& b c ‰ œ œ œ 3 œ
+
+
+
+Any diatonic tone may have a leading tone. The C# below is a leading tone that points to the D, and the # G a leading tone that points to the A. The leaps to the leading tones, which are both resolved to chord
+
+tones gave this line angularity. Sonny Rollins used two 3-5-7-9 arpeggios. The first arpeggio occurred # over the Dm7 was inverted and included the G leading tone to A; the second was clearly stated over the G7. Following voice leading principles, the A, the ninth of G7, resolved to the fifth of C.
+
+10.18
+
+
+
+Dm7 G7 C œ œ œ œ # œ œ n J œ œ œ œ œ œ œ
+
+& c ‰ Œ Ó # œ œ œ
+
+
+
+3-5-7-9 ARPEGGIOS APPLIED to OUTLINE NO. 1
+
+The simple outline no. 1 is often embellished by using a 3-5-7-9 arpeggio after arriving at the third of a chord. The 3-5-7-9 arpeggio may ascend in thirds (a.) or be inverted (b.) down a sixth before ascending.
+
+10.19
+
+
+
+& c œ œ œ œ œ œ œ œ œ ˙ œ œ Dm7 G7 Dm7 G7 œ œ ˙ œ œ œ œ œ œ œ œ œ
+
+a. a. b. b.
+
+
+
+In ex. 10.20, Red Garland used the inverted arpeggio over the V7/iii - iii7 progression. Notice that the # n b b b necessary accidentals (F & A ) to get from E (3 s) to the key of G minor (2 s) were unambiguously
+
+placed. Dexter Gordon, in ex. 10.21, used a triplet rhythmic figure when arpeggiating the Fm7, and fol-b lowed the outline down to the third of E using diatonic pitches.
+
+10.20 Simple versions of outline no. 1 using 3-5-7-9 arpeggio:
+
+D7 Gm 7
+
+
+
+& b b # œ b c n œ œ œ œ œ œ œ œ J
+
+
+
+10.21
+
+
+
+b c œ ‰ œ œ 3 œ Fm7 b b B 7 E
+
+& b œ œ . œ œ œ œ œb b œ œ
+
+J œ
+
+3
+
+
+
+Red Garland used 3-5-7-9 arpeggios to embellish each chord in ex. 10.22. Garland played an ascending 3-5-7-9 arpeggio over the Dm7, an inverted one over the G7, and an ascending one over the Cmaj7. Outline no. 1 is still evident and is shown with the circled notes. Garland’s arpeggio over the Dm7 mir-
+
+rors the one used by Roger Pemberton in ex. 10.17. The resolution to the G7 was delayed until beat two n by the suspended fourth degree. Is this fourth an “avoid” note? After arriving at the B , Garland played b n an inverted 3-5-7-9 arpeggio with the borrowed 9. The F on beat four of the G7 measure pointed down # # to the third of C, but the F changed the direction of the line: the F had to ascend to the G on the fol-n n lowing downbeat. The line descended from G through the F and resolved to the E on beat two. Garland then used a 3-5-7-9 arpeggio over the Cmaj7.
+
+10.22 Outline no. 1 using 3-5-7-9 arpeggios:
+
+
+
+& c ‰ j œ œ œ Œ œ œ œ œ œ œ œ œ œ œ Dm7 G7 C 3 3 3
+
+œ b œ œ # œ œ œ œ œ œ
+
+
+
+The basic structure of ex. 10.23 is similar to the 10.22 in its use of 3-5-7-9 arpeggios. Garland aimed for # the third of D7 by encircling the F with its upper and lower neighbor tones. After arriving at the third # (F ), the expected 3-5-7-9 arpeggio occurred, inverted this time. Notice in the previous example the arpeggio for the first measure was ascending and in the second measure was inverted. In this excerpt the
+
+directions were reversed: the first measure had the inverted and the second measure the ascending b b arpeggios. Garland used a 9 over the D7 borrowed from G minor and a 9 over the G7 borrowed from C minor.
+
+10.23 Outline no. 1 using 3-5-7-9 arpeggios
+
+
+
+& c œ œ œ œ œ œ 3 J D7 G7 3 C b œ œ œ œ œ # œ b œ œ œ# b œ œ œ œ œ œ œ# # œ
+
+
+
+The melodic shape Garland used to get from G7 to C in ex. 10.22 is identical to the shape he used to get from D7 to G7 in ex. 10.20 and 10.23 as shown below.
+
+
+
+10.24 Similar treatment using 3-5-7-9 arpeggios
+
+G7 C
+
+3
+
+
+
+& c n œ œ œ œ b œ œ œ # œ œ œ œ From ex. 10.22 œ œ
+
+
+
+c n œ œ 3 œ Jœb # D7 G7 œ b œ œ œ # œ œ
+
+& œ œ From ex. 10.20 and 10.23
+
+
+
+Several devices make this Red Garland outline no. 1 example interesting. The chromatic triplets between the root and third of the Am7 energized the line and generated forward motion. The leap created by the inverted 3-5-7-9 arpeggio on the D7 is a welcome change from the preceding tight chromatic movement. An interesting sawtooth shape was created on beats three and four of m.2 by pivoting between the stationary A pedal tone and the moving notes D to C.
+
+10.25 Outline no. 1 and 3-5-7-9 arpeggios
+
+
+
+Am7 D7 Gm7 n œ œ œ œ œ œ b œ œ b œ œ # œ œ œ œ œ œ œ œ œ b œ œ œ œ
+
+& b c 3
+
+3 3
+
+MORE COMPLEX EXAMPLES of OUTLINE NO. 1
+
+Complex melodic ideas are easier to create and hear when they are based on simple structures like the outlines. This very exciting and complex line in ex. 10.26a from Charlie Parker was based on outline no.
+
+1. Parker began as if to play the outline without elaboration and then repeated the first three notes. The n repetition set up a syncopation that continued throughout the excerpt. The A was approached by two n b # chromatic lines: one from above (C - B - B - A) and one from below (G - G - A). On the downbeat of
+
+the F7 measure, Parker played the upper and lower neighbor tones rather than the expected A, and the b b b resolution on beat two added to the rhythmic syncopation. The G , the 9 borrowed from B minor, n n pulled toward the F , but before resolving to F , Parker leapt below and approached the F chromatically b n n from E and E . Parker leapt away to the chord tone A after reaching the F . The final goal note was the n b b b # D , the third of B , and it was approached from above (F - E - D) and below (A - B - C - C - D). It is difficult to imagine that Parker was able to spontaneously invent this melodic line at 300 bpm with out having, at much slower tempos in the practice room, isolated individual elements.
+
+10.26a Outline no. 1 with multiple chromatic tones (simple outline shown on lower staff)
+
+
+
+& bb > > > > c b œ œ œ> œ œ œ> œ œ œn œ Œ # œ b œ œn œ œ œ œ # œ œ œ œ
+
+
+
+& bb œ œ œ c b œ œ œ b œ œ œ
+
+
+
+10.26b Polyrhythms implied by the melodic line
+
+œ . . . . œ œ œ ˙ œ œ ˙
+
+
+
+& b b c Œ œ œ œ œ œ œ œn œ œ œ # œ œ b œ œn œ # œ œ œ œ œ œ
+
+
+
+When a single pitch is approached from two directions it suggests a wedge. Three significant pitches are approached with these wedges in ex. 1026a.
+
+10.26c
+
+
+
+& b b œ ˙ œ œ n œ œ œ œ b c œ œn œ œb œ# ˙ ˙ # œ œ
+
+
+
+The simple descending step progression of outline no. 1 was disguised by John Scofield using octave
+
+displacement and melodic wedges in ex. 10.27. The simple outline is shown with the circled notes. The b b b b line began with D, the third of B 7, then the C was octave displaced. The C resolved step wise to the B . b b n n The step from B to A was interrupted by the chromatic E to F. The E is the lower neighbor tone to the b b b F, the fifth of the B 7 chord. These tones ultimate resolved up to the G , the target note of the E m 7 b b b b b chord. The G was approached stepwise from above (C - B - A - G ) and chromatically from below (E -b F - G ). The angularity of the line continued to the end when Scofield, after resolving the two lines to the b bb b b G , suddenly jumped to the B implying an E ø7 rather than an E m.
+
+
+
+10.27 Outline no. 1 with octave displacement and melodic wedges b b b
+
+
+
+& b œ œ ‰ j Œ œ bbbbb c œ œ œ œ ‰ n œ n B 9 7 E m7 j
+
+œ ∫ œ œ
+
+
+
+& (n œ b œ œ œ bbbbb c ) ˙ œ n œ n œ
+
+
+
+Red Garland used a complex embellished version of outline no. 1 in the double-time passage shown in ex. 10.28. Garland aimed for the third of each chord. Not all of the target notes arrived where the chord
+
+symbols indicate on the downbeats. He began on the third of Cm7 on the downbeat; he delayed the b resolution to F7 by an eighth note; delayed the resolution to B by a quarter note; arrived on the beat for G7, and finally anticipated the Cm7 by a sixteenth note.
+
+
+
+10.28a Double-time step-progression
+
+Cm7 b F7 B G7 Cm7
+
+
+
+& bb œ œ œ c œ œ œ # œ b œ œ œn œ# œ b œ œn œ b œ œ œ œ œ œ œ œ# œ œn œ œ# œn # œ œ œn œ
+
+
+
+& bb œ œ c œ œ œ b œ b œ œ œ œ œ œ œ œ n œ
+
+
+
+b After arriving at the third of F7, Garland played an inverted 3-5-7-9 arpeggio (in box) which included the b b n
+
+9, G . The G directed the momentum to the F , but Garland leapt past the F and approached it from be-n
+
+low. Garland used a recurring melodic figure that gave the line a sense of unity. The notes A, F, D, B and G were all approached by the same chromatic four note figure shown by the brackets.
+
+10.28b
+
+Cm7 3-5-7-9 b F7 B G7 Cm7
+
+
+
+& b b œ œ b c œ œ œ# œ œ œb œ œ œn œ# œ œ b œ œn œ œ œ œ œ œ œ# œ œn œ œ# œn # œ œ œn œ
+
+
+
+Red Garland began the line in ex. 10.29 with a chromatic approach to the third of the Dø7. The D, B n, G and E were all approached using the exact four note figure from ex. 10.28: an upper neighbor tone and chromatically from a whole step below (shown by upper brackets). Garland played the 3-5-7-9 arpeggio of G7 in the middle of the measure. The target thirds did not occur on the downbeats: the thirds of Dø7 and G7 occurred on beat two and the third of Cmaj7 was delayed until beat three. The displaced target thirds create an interesting contradiction to the meter. There are two ways of explaining the results: either the addition of the chromatic notes delayed the resolution to the thirds which created a sense of displaced meter; or in order to displace the meter Garland added additional chromatic notes.
+
+10.29 Outline no. 1: rhythmic displaced and chromatically approached thirds
+
+
+
+Dø7 G7 C œ œ b œ œ b œ œ # œ œ n œ œ
+
+& # œ œ b œ œ # œ œ œ œ n œ œ # œ œ
+
+
+
+The melodic line played by Red Garland from ex. 10.29 could be played with the target thirds arriving on the downbeats. The brackets show the four-note chromatic figure. The line would still interesting even without the metric contradiction due to the chromatic additions.
+
+10.30 Outline no. 1: 10.29 with out the rhythmic displacement
+
+
+
+œ œ Dø7 G7 C b œ œ b œ œ
+
+& c # œ œ n œ œ œ # b œ œ œ œ# œ œ œ œ œ
+
+
+
+Outlines are often used over modal tunes to suggest harmonic progressions where there are none. Randy # Brecker implied a Gm7 - C7 progression over this passage in G dorian. The F and A are neighbor tones that surround the G. There was a wedge that points to the En b from above (B - A - G - F - E) and below (D # b- D - E). The arpeggio, E - G - B - D, suggested the 3-5-7-9 of a C7 chord.
+
+10.31 Outline no. 1 suggested in modal setting
+
+G Dorian
+
+
+
+& b c œ œ œ œ œ # œ œ œ œn œ œ œ #
+
+
+
+EXAMPLES of OUTLINE NO. 2
+
+Outline no. 2 begins with the 1-3-5 arpeggio and then adds the dissonant seventh. The seventh resolves as expected to the third of the chord that follows.
+
+SIMPLE SETTINGS
+
+Outline no. 2 could be called the ‘Round Midnight outline as it occurs twice in the melody to the
+
+Thelonious Monk piece by that name. Here is one of the occurrences as it appears in the piece con-b trasted with an interpretation by Wes Montgomery. Montgomery used the fifth of the E m7 chord as a pick up note, played the arpeggio to the seventh and then used a chromatic approach to the C. The use of sixteenth note triplets adds rhythmic drive to the simple outline.
+
+10.32 Outline no. 2 simple form
+
+E b b b b m7 A 7 E m7 6 A7
+
+
+
+& b b œ ˙ ‰ . œ œ œ œ n ˙ bbb c Œ œ œ œ r œ œ œ
+
+
+
+Over a blues progression in F, Jeff Andrews used outline no. 2 to connect the Gm7 to the C7, and approached the E chromatically from below.
+
+10.33 Outline no. 2 with common chromatic approach
+
+Gm 7 C7
+
+
+
+& b c ‰ j œ œ œ œ # œ œ œ œ
+
+
+
+The end of the first phrase of progression no. 23 modulates from Ab to C major. Typically a iiø7 - V7 of
+
+C minor is used that would resolve to C major. Using the minor iiø7 - V7 makes a smoother transition b b b because C minor is a closely related key to A (4 s to 3 s, I to iii). Jimmy Heath played this simple ver-
+
+sion of outline no. 2 over that part of the progression shown in ex. 10.34. When arriving at the Cmaj7 b chord, he arpeggiated 3-5-7-9 which cleared the musical air of any feeling of A major and established C as the new (temporary) tonal center.
+
+
+
+10.34 Outline no. 2 over iiø7 - V7 resolving to major I
+
+Dø7 G7 C
+
+
+
+& c œ œ œb œ œ œ Œ b œ œ œ œ œ œ œ œ
+
+
+
+The first note of outline no. 2 is omitted in the next two examples from Mike Stern. These lines begin with a chromatic leading tone to the third of the first chord. The general shape and character of the outline is retained. Voice leading is adhered to in both examples. The seventh of Em7 resolves to the third of A in both cases. After playing a 3-5-7-9 arpeggio, the ninth of A7 resolves to the fifth of D in 10.35a. The seventh of A7 resolves to the third of D in 10.35b.
+
+10.35a Outline no. 2 variation 10.35b Outline no. 2 variation
+
+
+
+Em7 A7 D Em 7 A7 D n œ œ œ # # œ j J 3 œ œ # œ œ
+
+& b c œ n œ œ n œ œ J & b c ‰ œ œ # œ œ # œ
+
+
+
+It is a common practice to use melodic sequences over sequential harmonic passages. Outlines are ideal vehicles for sequential material. Red Garland used outline no. 2 over these chromatically sequenced ii7 -V7 chords in ex. 10.36.
+
+
+
+10.36 Outline no. 2 in sequence b b
+
+
+
+A m7 D 7 Gm 7 C7 F œ œ j b œ b œ b œ œ Œ ‰ j œ œ œ œ 3 3 œ
+
+& b c ‰ b ‰ J œ œ
+
+
+
+PASSING TONES
+
+Outline no. 2 begins with an arpeggio. The skips between the chord tones of an arpeggio lends itself to the use of passing tones. With the passing tones added to the arpeggio, why not call it a scale? It may be better to think of the chord tones being connected by passing tones to expedite the understanding of harmonic specificity. The main chord tones of the outline typically land on the strong beats with the passing tones on the weaker beats which allows the basic shape of the outline to be heard as an arpeggio with passing tones. The passing tone between the fifth and seventh is never used. Why? That passing tone is the pitch to which the line points: it is the third of the chord that follows. Sounding it ahead of time diminishes the impact of the final resolution. The third of the second chord has a stronger sense
+
+resolution when preceded by the seventh of the first chord. This is illustrated below over a ii7 - V7 in the n key of C. The E and G are available as passing tones, but the B between A and C is not used over the Dm7 in order to save it for the G7.
+
+10.37 Outline no. 2 with available passing tones
+
+Dm7 G7
+
+
+
+& c œ œ œ œ œ ¿ œ ˙
+
+These two excerpts from improvisations by Clifford Brown illustrate the use of passing tones and outline
+
+no. 2. In neither example was the third of the second chord prematurely played. In ex. 10.39, Brown den layed the start of the outline and did not get to the B , the identifying note of the G7 chord until beat two. He then descended using outline no. 1 and chromatically approached the third of C.
+
+10.38 Outline no. 2 with passing tones
+
+Gm7 C7
+
+& b c Œ œ œ œ œ œ œ œ Œ Ó
+
+
+
+10.39 Outline no. 2 with passing tones followed by outline no. 1
+
+Dm7 G7 C
+
+
+
+& c Ó Œ Ó œ œ œ œ œ œ œ œ œ œ œ b œ œ#
+
+
+
+LOWER NEIGHBOR TONE (LNT) or LEADING TONE (LT) CHROMATICISM
+
+
+
+Chromatic notes can add interest to any melodic line. Charlie Parker began this line with a leading tone # to the G. This F did not harmonically suggest a G minor chord with a major seventh; it functioned n melodically as a leading tone. Outline no. 2 followed with the Gm7 arpeggio, with an F on the top, and a
+
+chromatic approach to the anticipated third of the C7 chord. Parker continued sequencing the chro-b matic passing tone idea. At the second bracket, Parker suggested outline no. 1 for Gm7 - C7. The E-G-Bb D arpeggio in the final measure were unresolved notes of the C7 chord, the logical end of the outline b b no. 1 idea. It would be foolish to analyze the E-G-B-D as notes vertically related to the F chord. They belong to the C7 chord, and created a delayed resolution to F.
+
+10.40 Outline no. 2 with LTs followed by outline no. 1
+
+Gm7 C7 F
+
+
+
+& b c ‰ j 3 œ œ œ œ # œ œ œ # œ œ œ œ b œ œ Œ œ œ # œ n œ œ œ œ œ œ
+
+
+
+3-5-7-9 ARPEGGIOS
+
+
+
+A leading tone can become a lower neighbor tone when preceded and followed by the chord tone. n Clifford Brown embellished outline no. 2 using a lower neighbor tone and passing tones. Note that B
+
+was not used as a passing tone over the Dm7 between the A and C, but saved for the G7 chord. After ar-n b b riving at the B , Brown played an inverted 3-5-7-9 arpeggio borrowing the A and B from the parallel n b b b b key of C minor, and resolves to the E . The borrowed tones, A and B , the 9 and 9 of the G7 chord, as n lowered tones create a downward pull and help the line move back down to the E .
+
+10.41 Outline no. 2 with LNT inverted 3-5-7-9 arpeggio and borrowed tones
+
+Dm7 G7 3 C
+
+
+
+& c œ œ# œ œ œ œ œ œ œ Œ Ó b œ œ b œ œ œ œ œ œ œ
+
+Outline no. 1 is a natural choice to follow outline no. 2 since no. 2 leads to the starting note of outline
+
+no. 1. Garland illustrates this in the following example. Outline no. 2 is simply stated in the first measure. # n An A leading tone precedes the B , and the G7 chord is anticipated by one beat. The characteristic 3-5-n b 7-9 inverted arpeggio begins outline no. 1 from G7 to C. Outline no. 1 is the step line B - A - G - F - E. # # The inverted 3-5-7-9 arpeggio, the chromatic approach figures F - F - G and D - D - E all help the listener hear the simple outline by pointing out the step progression on the top of the line. Garland also used a 3-5-7-9 arpeggio on the Cmaj7 chord.
+
+There was an interesting contradiction in harmonic rhythm between what the chords indicated and what Garland played in ex. 10.42. The chord symbols implied a harmonic rhythm of whole notes: four beats per chord. Garland began Dm7 late on beat two, anticipated G7 by a beat and played the Cmaj7 on time. Garland implied the harmonic rhythm of two beats of Dm7, five beats of G7 and then back to four for Cmaj7.
+
+10.42 Outline no. 2 followed by outline no. 1 including 3-5-7-9 arpeggios
+
+Dm7 G7 C
+
+
+
+& c Œ 3 3 œ œ œ œ œ œ # œ œ œ b œ œ # œ œ œ œ œ n œ œ # œ œ œ
+
+
+
+Garland again used outline no. 2 followed by outline no. 1 in ex. 10.43. The outlines are indicated by the
+
+two brackets. The Am7 is not a ii7 of G, but a iii7 from the key of F. In F, the upper neighbor tone to A is b B , and that is where Garland began his line. The A was approached above and below through the # n # chromatic leading tone G . The A began outline no. 2, an E was added which allowed the F to land on b # the downbeat. The D7 is the V7 of G minor, not G major, as evidenced by the E . The C is not a major n seventh over a dominant chord, but a linear melodic chromatic tone leading to the D. The C is the dis-
+
+sonant seventh of D7 that points to the third of G, which instead of being a Gm7 chord, is made a G7, n the V7 of C, by the use of the B . It is important to understand that while this may look like a ii7 - V7 - I in G, it is not. The proof is in the chosen melodic notes. The progression is iii7 - V7/ii - V7/V.
+
+10.43 Outline no. 2 followed by outline no. 1 over iii7 - V7/ii - V7/V progression
+
+
+
+Am7 D7 G7 œ # œ œ œ œ œ b œ œ # œ œ n œ œ œ
+
+& b c œ œ œ œ 3 n œ # œ œ œ
+
+
+
+Garland again used outline no. 2 followed by outline no. 1 in the following examples. The G, E and Cn
+
+were approached from below through chromatic leading tones. The C7 and Fm7 were anticipated and Garland played a 3-5-7-9 arpeggio over both chords after landing on the third. Outline no. 2 connected Gm7 to C7 and outline no. 1 connected C7 to Fm7.
+
+10.44 Outline no. 2 followed by outline no. 1 including 3-5-7-9 arpeggios
+
+
+
+b œ b œ œ ‰ b œ 3 j b œ œ œ n œ œ # œ
+
+& œ œ œ œ œ œ b œ œn œ œ œb œb Gm 7 C7 Fm b œ œ œ œ b œ œ œ œ
+
+#
+
+
+
+The third of Dø7 was approached chromatically from above and then the line moved down to the root n to begin outline no. 2 in this Red Garland excerpt. The B was preceded by its leading tone and began the seemingly obligatory 3-5-7-9 arpeggio. Garland, in order to change the direction of the line, used the # n F to pull back up to the G before going down the F which pointed and resolved to the E.
+
+10.45 Outline no. 2 followed by outline no. 1 including a 3-5-7-9 arpeggio
+
+
+
+3 œ œ b œ œ œ œ
+
+& c œ œ œ # œ œ ‰ jœ œ œ Œ Dø7 G7 Cm aj7 b œ œ # œ œ n
+
+b œ œ b œ œ
+
+
+
+Two ideas were combined in ex. 1047 from Errol Garner. Garner suggested outline no. 2 to connect Gm7 to C7, and used outline no. 1 to clearly connect C7 to F. Within the outlines, Garner suggested a commonly used chromatic line to get from G to E. This chromatic line begins on the root of the ii7 chord and moves chromatically through the major and minor seventh resolving to the third of the V7 chord. Jerry Coker calls this movement a C.E.S.H. or chromatic elaboration of static harmony. This is the most common of many possible C.E.S.H. patterns. This kind of chromatic motion can be found on tunes ranging from My Funny Valentine to Led Zeppelin’s Stairway to Heaven.
+
+10.46 Outline no. 2 Common Chromatic line (C.E.S.H.)
+
+
+
+Gm 7 C7 Gm 7 C7 ˙ œ # œ n œ ˙ ˙ œ
+
+& œ b œ Ó Ó
+
+
+
+10.47 Combination of outlines and common chromatic line
+
+
+
+‰ j œ œ Gm 7 C7 F œ œ œ # œ œ n œ œ œ œ
+
+& b c œ œ œ œ # œ # œ n œ œ
+
+
+
+A similar chromatic line or C.E.S.H is in this Sonny Rollins line. Outline no. 2 was suggested even though the triad arpeggio descended rather than ascended. Regardless of the direction of the arpeggio, the dissonant notes over the Cm7 were resolved to the A, the third of F.
+
+10.48 Outline no. 2 and common chromatic line
+
+Cm7 F7
+
+
+
+& ‰ œ ‰ j œ œ n b œ œ œ # œ J œ ‰ J œ œ b œ
+
+
+
+EXAMPLES of OUTLINE NO. 3
+
+Outline no. 3 begins with the descending arpeggio 5-3-1 and then adds the dissonant seventh. The seventh resolves as expected to the third of the chord that follows.
+
+SIMPLE SETTINGS
+
+This line is ubiquitous, and could be credited to thousands of artists. Improvisers often rely on the basic outlines when the harmonic rhythm is half notes, because there is little time for embellishment.
+
+Coltrane played ex. 10.49a in his improvisation on progression no. 24. After reaching the third of D7, he used outline no. 1 to connect D7 to G. John Scofield played the same line over a vi7 - V7/V - V7 in a turnaround in the key shown in ex. 10.49b.
+
+
+
+10.49a 10.49b b
+
+Outline no. 3 followed by outline no. 1 in G Outline no. 3 & outline no. 1 in D
+
+
+
+# b œ œ œ b œ œ Am7 b b b D7 G B m7 E 7 A7 œ b œ œ œ œ œ
+
+& c œ œ œ œ œ œ & b bbb c œ J J
+
+
+
+The next four examples are identical except for the key. They all used 3-5-7-9 arpeggios after playing outline no. 3. Ex. 10.50a is from a composition by Jimmy Guiffre, 10.50b from a line by Tom Harrell. Ex. 10.50c and 10.50d are from Mike Stern.
+
+10.50a 10.50b
+
+Outline no. 3 followed by 3-5-7-9 arpeggio in B Outline no. 3 & 3-5-7-9 arpeggio in F
+
+
+
+& œ & b œ œ ##### œ C # # m7 F7 B Gm 7 C7 F œ œ œ œ œ œ œ œb
+
+œ œ œ œ œ œ œ œ
+
+
+
+10.50c 10.50d b
+
+Outline no. 3 & 3-5-7-9 arpeggio in G Outline no. 3 & 3-5-7-9 arpeggio in D
+
+
+
+& b A b b b Em 7 A7 m7 D 7 G œ œ b œ ∫ œ b œ n œ œ œ œ# œ œ œ b œ b œ b œ œ œ & b J
+
+
+
+The six above examples are in six different keys. Three of the keys are on the dark side of the circle of b b # b b # # fifths (D = 5 s, B = 5 s, & G = 6 s or F = 6 s). Dark because it is so rarely visited in many practice rooms, and dark because of the number of sharps and flats in the key signatures. To play this music well, students must play in all twelve keys. If not, which keys should be left out of practice routines?
+
+CHROMATIC APPROACHES
+
+
+
+Chromatic notes can be added to outline no. 3 when the harmonic rhythm allows time. Charlie Parker b managed to get extra notes in with half note harmonic rhythm which delayed the B resolution to beat b b b b two. The A and G are the altered ninths of F7 and are borrowed from B minor. The G pointed to the n b F, but Parker reached below and approached F with a chromatic passing tone E , then the F and E led to n b b the D , the target note for B . After the delayed resolution, Parker clarified the B chord by playing a 3-5-7-9 arpeggio, encircling the root and playing the triad arpeggio again.
+
+10.51 Outline no. 3 with chromatic approach, altered ninths, delayed resolution, & 3-5-7-9
+
+arpeggio
+
+
+
+& b Cm 7 b F7 Bmaj7 3 œ œ . Ó œ b c œ b œ œ œ œ œ œ b œ œn œ œ J œ œ œ œ œ œ
+
+C.E.S.H.
+
+The step motion between the root of the first chord to the third of the second chord in outline no. 3 lends itself to the C.E.S.H. One added chromatic note creates the C.E.S.H.
+
+10.52 Outline no. 3 with added chromatic note
+
+
+
+& b c Ó œ œ œ œ# Gm 7 C7
+
+( ) œ n ˙
+
+
+
+The fifth of the ii7 chord is often used as a pivot note below the chromatic motion to create an angular sawtooth motion. The lower note may altered to approach the third of the V7 chord creating a double chromatic approach. Sometimes the addition of the chromatic device will delay the resolution to the V7 chord.
+
+10.53 With pivot note Pivot note & chromatic approach
+
+
+
+& b c Ó œ œ œ Gm 7 C7 Gm7 C7 œ œ œ œ œ ˙ # œ œn # Ó ˙ n œ œ œ # œ
+
+
+
+10.54 A C.E.S.H. is evident in this typical figure.
+
+
+
+b c œœ Gm 7 C7 ‰ œœ ‰ j ‰ œœ ‰ j ‰ œœ ‰ j ..
+
+& œ # œ n œ # œ œ J J J
+
+
+
+? œ j œ . c œ œ œ œ .. b . œ œ J
+
+
+
+Outline no. 3 with a C.E.S.H., a lower pivot note and a chromatic approach are present in this line from Freddie Hubbard. Hubbard used outline no. 1 to connect the C7 to F with a 3-5-7-9 arpeggio and altered ninths.
+
+10.55 Outline no. 3 with C.E.S.H.
+
+
+
+& b c œ œ œ œ Gm7 C7 Fm aj7 3 j b œ œ œ œ b œ œ œ
+
+¿ œ œ œ # ¿ œn ¿#
+
+
+
+Cannonball Adderley was fond of the chromatic approaches applied to outline no. 3. Ex. 10.56a is from a piece with traditional changes. Cannonball implied a Dm7 - G7 progression over a modal G mixolydian setting in ex. 10.56b and 10.56c.
+
+
+
+10.56a Outline no. 3 with C.E.S.H.
+
+b B b b m 7 E7 3 3
+
+
+
+& b bb c œ œ œ ˙ œ œ œ œ œ n œ œ œ œ b œ # œ
+
+10.56b
+
+
+
+6 œ G Mixolydian 3 j
+
+& 4 œ œ œ œ œ # œ œn œ œ
+
+10.56c
+
+G Mixolydian
+
+
+
+& 4 . 6 œ œ j œ œ œ œ# œ œ œ œn œ œ œ œ
+
+
+
+There are two occurrences of outline no. 3 in ex. 10.57. Each is set in very different ways by Keith Jarrett. b The Fm7 is connected to the B 7 using outline no. 3, but the chromaticism caused a delayed resolution b b to the B 7. The second setting of outline no. 3 has no chromatic elaboration and connects the B 7 to the b E . Rhythm plays a key part in this example. The triplet speeds up the line in order to reach the goal b note over the B , and the sixteenths are a diminution of the outline that seems to push the line early to b b the E chord. The long note A followed by a rest relaxes the previous compression and the quarter note triplet changes the pace one more time. The changing pace of melodic lines is a stylistic trademark of Jarrett and his trio.
+
+10.57 Two different settings of outline no. 3
+
+
+
+& b b c Fm 7 b b B 7 E 3 b œ œ œ œ œ œ œ œ œ œ 3 œ n œ œ b œ œ œ œ ˙b œ œ Œ œ
+
+
+
+The rhythms below illustrate another way to get a stop and go feeling to a line. Roger Pemberton used b outline no. 3, encircled the B and the G, impled a C.E.S.H. before landing on the third of C7 and used a # b 3-5-7-9-9 arpeggio. The longer values occurring on the downbeats relaxed the forward motion.
+
+10.58 Stop & go rhythms with outline no. 3
+
+
+
+& b c œ Gm 7 C7 F 3 j b œ œ œ œ œ œ œ# œ œ ‰ œ œ b n
+
+œ œ œ
+
+
+
+A compound melody was suggested in the Sonny Stitt line shown in ex. 10.59. The top of the line sug-n b # gested a chromatic B - B - A. The bottom of the line suggested the common chromatic motion E - D -n # D - C . Stitt began with an ascending arpeggio but by the second measure Stitt played the unaltered out-b line no. 3 with the descending arpeggio followed by a 3-5-7-9 arpeggio over the A7.
+
+10.59 Outline no. 3, C.E.S.H. & compound melodic voice leading
+
+
+
+## c Em7 A7 Dm aj7
+
+& œ œ œ œ œ œ # œ œ n œ œ œ œ œ œ œ œ œ œb
+
+
+
+Outline no. 3 was suggested by John Scofield in the two excerpts shown below. The chromatic C.E.S.H. is # n suggested, however Scofield skipped over the root of the C m7 chord jumping to the leading tone C # (B ). The 5-3-maj7 created an augmented triad arpeggio. The arpeggio was repeated leaping to the m7 n # # (B ) which resolved to A , the third of F 7. Outline no. 1 followed with an octave displacement leap to b the 9 that descended to the third of B. The second example began as the first with the augmented arpeggio 5-3-maj7, encircled the root, and played just the guide tone notes (3-7-3) in the second measure, and ended encircling the third of A.
+
+
+
+10.60 Outline no. 3 with C.E.S.H. C # # m 7
+
+F 7 B Bm7 E7 A
+
+
+
+& ‰ j j Œ œ j # œ # œ œ œ# œ œ œ# œn œ#œ œ # œ œ œ œ # œ # œ œ # œ œ œ œ œ œ#
+
+
+
+COMBINATION of OUTLINES
+
+Outlines are often used sequentially and in combinations with other outlines.
+
+SIMPLE SETTINGS
+
+Hank Mobley squeezed three outlines into three measures. Outline no. 2 connected the Am7 to the D7 and was sequenced with diminution connecting the Dm7 to the G7. Outline no. 1 followed connecting the next Dm7 to G7.
+
+10.61 Outline no. 2 sequenced & outline no. 1
+
+
+
+b c Am 7 D7 Dm 7 G7 Dm7 G7 # œ 3 j œ œ n œ œ œ b n œ œ œ œ œ œ œ n œ œ
+
+& b œ œ n œ œ Œ Œ œ n œ J
+
+
+
+In the same improvisation, Mobley played a similar combination of outline no. 2 and outline no. 1.
+
+10.62 Outline no. 2 & outline no. 1
+
+
+
+b c Œ œ œ Dm7 G7 Dm7 G7 œ œ œ n œ œ œ b œ œn œ œ
+
+& b n œ J
+
+
+
+Outline no. 1 connected D7 to Gm7 in the Mike Stern line in ex. 10.63. After encircling the Bb and the G with upper and lower neighbor tones, Stern played outline no. 2 to connect Gm7 to C7. The resolution to C7 was delayed to beat three. An unembellished outline no. 1 connected the C7 to F.
+
+10.63 Outlines no. 1, no. 2 & no. 1
+
+
+
+& b c Ó Œ œ œ Am7 D7 Gm7 C7 F b ‰ œ œ ‰ œ œ œ œ œ œ b œ œ œ œ œ # œ œ J œ œ œ œ œ œ# œ œ
+
+J œ
+
+
+
+Outline no. 1 and outline no. 3 were used in this turnaround line from Charlie Parker. The chromatic motion over the dominant chords was sequenced.
+
+10.64 Outline no. 1 & outline no. 3
+
+
+
+& b b Cm7 b b b F7 b œ B m7 E 7 A n œ bb c œ œ œ œ œn œ œ œ œ œ œ œ œb œ œn
+
+
+
+Turnaround progressions, like those in the two previous examples, occur in hundreds of standard jazz progressions. The common turnaround progression is: I (or iii7) - V7/ii - ii7 - V7 - I. Good practice time should be spent learning various combinations of outlines to negotiate the harmonic turnaround progressions. There are nine possible combinations of outlines over the turnaround which are shown below in the key of C. Remember that practice is to prepare for an actual performance. In an actual performance, all of the outline combinations may be possible, but so are many other musical ideas including triadic generalization, and the very important concept: silent space.
+
+10.65 Turnaround with Nine Possible Outline Combinations
+
+Outline no. 1 & outline no. 1
+
+
+
+Em 7 A7 Dm 7 G7 C œ œ œ œ œ# œb œ œ œ œn œ œb œ œ
+
+& œ œ ˙
+
+Outline no. 1 & outline no. 2
+
+Em 7 A7 Dm 7 G7 C
+
+
+
+& œ œ œ œ œ# œ œ œ œ œ n œ œ b œ œ ˙ œ œ
+
+Outline no. 1 & outline no. 3
+
+Em 7 A7 Dm 7 G7 C
+
+
+
+& œ œ œ œ œ# b œ œ œ # œ œ œ œn œn œb œ œ# ˙
+
+Outline no. 2 & outline no. 1
+
+
+
+Em 7 A7 Dm 7 G7 C œ œ # œ b œ œ œ œ œn œn œb œ œ
+
+& œ œ œ œ ˙
+
+Outline no. 2 & outline no. 2
+
+
+
+Em 7 A7 Dm 7 G7 C œ œ # œ n œ b œ œ œ n œ b œ œ
+
+& œ œ œ œ œ œ ˙
+
+Outline no. 2 & outline no. 3
+
+
+
+& œ œ œ # œ œ œ œn œn œb œ œ Em 7 A7 Dm 7 G7 C œ œ # œ b œ œ
+
+˙
+
+Outline no. 3 & outline no. 1
+
+
+
+Em 7 A7 Dm 7 G7 C b œ œ œ œ œ œn œn b œ œ œ ˙
+
+& œ œ œ œ œ# œ
+
+Outline no. 3 & outline no. 2
+
+Em 7 A7 Dm 7 G7 C
+
+
+
+& œ œ œ œ œ# œ œ œ œ œ n œ n œ b œ œ ˙ œ œ
+
+Outline no. 3 & outline no. 3
+
+Em 7 A7 Dm 7 G7 C
+
+
+
+& œ œ œ œ œ# œ œ b œ ˙ œ œ œ œn œn œ œ œb
+
+
+
+MORE COMPLEX EXAMPLES of OUTLINE NO. 3
+
+This melodic line from Hank Jones is either outline no. 1 or no. 3 in two octaves. Adding passing tones
+
+to outline no. 3 makes it difficult to distinguish from outline no. 1. Either way, Jones accentuated the im-# portant pitches and resolved voices as expected. The C in the second measure was approached chro-# n # n # matically from above (E - D - D - C ) and below (B - C - C ).
+
+10.66 Outline no. 1 or no. 3
+
+
+
+& ## Em7 c œ œ œ œ œ œ œ# œ œn œ œ ≈œ œ A7 3 D 3 œ œ œ œ œ# œ œ b œ œ œ œ œ œ œ # œ œn œn œ œ . # œ œ
+
+
+
+& c b œ œ œ œ œ ## Outline No. 1 œ œ œ n œ œ
+
+n œ # œ
+
+
+
+## Outline No. 3 œ œ œ
+
+& c n œ œ œ œ b œ œ œ n œ # œ
+
+TRIAD GENERALIZATION REMINDER
+
+It is easy to get caught up in the details and challenges of harmonic specificity and forget that there are other approaches. Errol Garner approached this progression in two different ways in the same improvisation. In ex. 10.67, he was very specific about each chord, using two different outlines and an arpeggio of the Gm7 chord. In ex. 10.68, Garner primarily used the F triad flavored with the upper and lower neighbor tones to the A.
+
+10.67 Harmonic Specificity: Outline no. 2 with LT followed by outline no. 1
+
+
+
+& b c œ # œ œ Œ ‰ Jœ# Gm7 C7 Fj œ œ œ œ œ ‰ Jœ n œ œ
+
+œ
+
+
+
+10.68 Harmonic Generalization:
+
+
+
+b # œ œ œ œ œ c ‰ # œ œ œ œ Gm 7 C7 F # œ œ œ œ œ œ
+
+& # œ œ œ œ Œ J # œ œ œ
+
+
+
+& b œ œ œ œ œ œ c œ œ œ œ
+
+
+
+OUTLINE APPLICATIONS
+
+APPLICATIONS to STANDARD PROGRESSIONS
+
+Learning the outlines is an important part of the process of physically, mentally and aurally internalizing harmonic progressions. The outlines offer a linear way of dealing directly with the harmonic motion of the progression. Learning and applying them in the practice room over a progression gives an improviser a fighting chance to create intelligent lines in a musical setting in real time. Playing unembellished outlines over the progression helps train the ear to hear the linear connections between chords.
+
+Begin by writing down each outline separately through an entire progression. An improvisation may not follow one single outline for the entire form of a piece, but it is best to limit practice to one concept at a time. Make sure that all accidentals agree with the key signature and agree with any secondary chords that may occur.
+
+
+
+The first phrase of progression no. 1 is shown below using outline no. 1. All the notes are from the key # signature with the G is suggested by the secondary dominant E7, the V7 of vi. Practice singing and playing this phrase.
+
+10.69 Outline no. 1 applied to progression no. 1.
+
+Am7 Dm7 G7 Cmaj7 Fmaj7 Bø7 E7 Am
+
+
+
+& c œ œ œ œ œ œ œ œ œ œ œ œ œ Œ Ó œ œ œ œ œ œ œ œ œ œ œ œ # œ œ œ œ
+
+One popular tune used progression no. 1 and also used outline no. 1 in the melody to connect every other measure. There have been others who have used the same progression with outline no. 1 including. Mozart who used outline no. 1 to connect each chord in contrapuntal imitation below.
+
+
+
+œ œ œ œ œ œ œ œœœ 10.70 Mozart: Piano Sonata, K.545, Allegro œ œ œ œ œœœ œ œ œ œœœœ
+
+œ œ œ # œœœœ Œ
+
+& c ≈ Œ ≈ Œ ≈ Œ ≈œ
+
+
+
+? œ œ œ œœ œ œ œ œ œ œœ c Œ ≈ Œ ≈ Œ ? # œ ≈ Œ ≈ n œœ ˙ œ & œ œœœœœœ œ œ œ œœœ œ œ œ
+
+
+
+After playing and memorizing outline no. 1 through the entire progression, attempt to add some rhythmic, diatonic and chromatic elaboration to the basic line. The line below includes a chromatic encircling of the third of each chord.
+
+10.71 Possible embellishment using outline no. 1
+
+Am7 Dm7 G7 Cmaj7
+
+
+
+& c Ó ‰ b . j œ œ œ œ ‰ œ œ œ œ œ# Ó œ œ œ œ œb œ œ n œ ˙ J J œ œ œ œ#
+
+
+
+Having practiced outline no. 1, apply outline no. 2 to the entire progression.
+
+10.72 Outline no. 2 connecting all odd measures to even over progression no. 1
+
+
+
+& c œ œ Ó ˙ Ó Ó Ó œ œ # œ œ œ Am7 Dm7 G7 Cmaj7 Fmaj7 Bø7 E7 Am ˙ œ œ ˙ œ œ ˙ œ œ œ
+
+œ œ
+
+
+
+10.73 Outline no. 2 connecting all even measures to odd over progression no. 1
+
+Am7 Dm7 G7 Cmaj7 Fmaj7 Bø7 E7 Am
+
+
+
+& c ˙ Ó ˙ Ó Ó Ó œ œ ˙ œ œ œ œ œ œ œ # œ œ œ œ œ ˙ œ œ
+
+
+
+Apply embellishment devices to the basic outlines throughout the progression. Sequences are an excellent tool for developing single musical ideas. Outline no. 2 is in ex. 10.74 is embellished using diatonic scale notes and chromatically approaching the third of Dm7 and Cmaj7.
+
+10.74 Possible embellishment using outline no. 2
+
+
+
+Am7 Dm7 G7 Cmaj7 b œ ˙ œ œ œ ˙ Ó œ œ œ œ #
+
+& c œ œ œ œ œ œ Ó n œ œ
+
+Apply outline no. 3 to the entire progression. A 3-5-7-9 arpeggio often follows outline no. 3, so use this as an opportunity to practice them.
+
+10.75 Outline no. 3 in all odd measures/3-5-7-9 arpeggio in all even measures over
+
+progression no. 1
+
+Am7 Dm7 G7 Cmaj7 Fmaj7 Bø7 E7 Am
+
+
+
+& c œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ Ó œ œ # œ œ ˙
+
+
+
+10.76 3-5-7-9 arpeggio in all even measures/Outline no. 3 in all odd measures over
+
+progression no. 1
+
+Am7 Dm7 G7 Cmaj7 Fmaj7 Bø7 E7 Am
+
+
+
+& c Ó œ œ œ œ œ œ œ œ œ œ ˙ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ # œ œ
+
+
+
+10.77 Possible diatonic embellishment of outline no. 3
+
+Am7 Dm7 G7 Cmaj7
+
+
+
+& c œ œ œ Œ œ œ œ œ œ œ œ œ œ ‰ œ œ œ œ ‰ Jœ ‰ Jœ œ œ œ ‰ jœ œ œ J
+
+
+
+Progression no. 23 is similar to progression no. 1, but modulates from the key of Ab (I) to the key of C
+
+(III) at the end of the first phrase. The outlines are still very useful tools. The G7 suggests the progression b b n is moving to C minor, as the iii chord in A . To modulate to C minor (3 s) two notes are necessary: D nn from the key signature; and B , the leading tone. After suggesting the key of C minor, resolving to the E will clarify the surprise resolution to the major key.
+
+10.78 Outline no. 1 for the first phrase of progression no. 23
+
+
+
+b œ œ œ œ œ œ œ œ œ Fm7 b b b b B m7 E 7 A maj7 Dmaj7 G7 C œ œ œ
+
+& b bb c œ n n w œ œ œ œ œ œ œ œ œ œ œ
+
+
+
+10.79 Outlines over progression no. 23
+
+Outline no. 2 applied to last cadence Outline no. 3 applied to last cadence
+
+D b b maj7 G7 C Dmaj7 G7 C
+
+
+
+& b b b œ bb c œ œ b n œ œ œ œ & b n w œ œ bb c œ œ œ œ ˙ n ˙ n œ n œ œ
+
+
+
+Outlines useful for tunes that modulate to unorthodox key relationships like progression no. 24.
+
+10.80 Outline no. 1 applied to progression no. 24
+
+
+
+# . # œ œ œ B b b D7 G B 7 E Am7 D7 œ œ n œ . œ œ œ œ œ œ œ œ b œ
+
+& c b . J ˙ ‰ Jœ œ œ œ œ œ# J
+
+G b b # b B 7 E F 7 B Fm7 B7
+
+
+
+& . œ # œ # œ J œ # ˙ . J b œ œ œb œ œ œ œ œ œ j œ œ b œ b ‰ b œ . b œ # œ œ b œ
+
+
+
+E b # # Am7 D7 G C m7 F7 œ œ œ j # œ . # œ ˙
+
+& . ‰ œ œ # ˙ ‰ Jœ œ œ œ œ œ# # œ # œ # œ œ œ
+
+
+
+& B b b # # Fm7 B 7 E C m7 F7 # œ œ œ œ # œ b œ n œ œ # œ # œ ‰ b œ b œ b œ œ œb œ . œ œ # .. ˙ ‰ J # ˙ . J
+
+
+
+10.81 Outline no. 2 applied to beginning of progression no. 24
+
+
+
+B b b D7 G B 7 E Am7 D7 G œ œ œ œ # œ œ œ
+
+& c œ œ ‰ b œ œ b . œ œ ˙ # œ # œn œ œ œ œ œ œ œ œ J b œ
+
+10.82 Outline no. 2 applied to the ii7 - V7 I progressions in the three keys from progression
+
+no. 24
+
+
+
+& c œ œ b œ œ œ œ œ . Œ ˙ Œ Œ . œ œ ˙ # œ œ œ # œ œ # œ Fm7 b b # # B 7 E Am7 D7 G C m7 F7 B b œ œ œb œ # œ œ œ
+
+# œ # ˙ . œ
+
+
+
+10.83 Outline no. 3 applied to beginning of progression no. 24
+
+
+
+& c . œ ˙ ‰ Jœ # # œ œ B b b D7 G B 7 E G Am7 D7 œ œ œ œ # œ œ œn œ œ œ œb œb œ œ œ œ œ# œ œ œ
+
+
+
+10.84 Outline no. 3 applied to the ii7 - V7 I progressions in the three keys from progression
+
+no. 24
+
+
+
+& c œ œ ˙ Œ Œ œ œ œ œ œ# œ œ œ Œ b œ œb œ œ œ Fm7 b b # # B 7 E Am7 D7 G C m7 F7 B œ ˙ . œ . # ˙ . # œ œ# œ œ# œ œ œ
+
+Students often ask if real jazz musicians practice these things. These common lines were not labeled outlines until my book, Connecting Chords with Linear Harmony, but they occurred in improvisations and compositions by Bach and Mozart centuries ago, Charlie Parker and Clifford Brown from decades ago, and contemporary musicians such as Mike Stern and John Scofield. Usually, what gets practiced surfaces in performances, so it reasons that what shows up in performances was probably practiced. Outlines are one of the many tools practiced by jazz artists.
+
+Listen to the first line improvised by Coltrane on progression no. 24. Coltrane played a simple statement of outline no. 2.
+
+10.85 Outline no. 2 simple
+
+C # # m7 F7 B
+
+
+
+& c # œ j # œ # œ . œ œ # œ œ
+
+
+
+Tom Harrell used the same outline no. 2 in his solo over the same progression. Harrell adds passing # # tones (D and F ) but the effect is the same.
+
+10.86 Outline no. 2 with passing tones
+
+C # # m7 F7 B
+
+
+
+& c # œ œ # œ # œ # œ # œ œ # œ œ
+
+
+
+Coltrane probably practiced outline no. 3 in all keys.
+
+10.87 Outline no. 3 & outline no. 1
+
+
+
+& c ˙ Ó œ œ œ œ œ# œb œ œ Am7 D7 G
+
+
+
+OUTLINE EMBELLISHMENT & DEVELOPMENT IDEAS
+
+This is a list of melodic embellishment devices that have been applied to the previous outline examples. Review the list and examples and be able to recognize them in their aural and written forms. Try creating many other melodic lines with outlines using the devices listed below.
+
+• Rhythmic displacement
+
+• Passing tones
+
+• Neighbor tones
+
+— Upper diatonic
+
+— Lower chromatic leading tone or lower neighbor tone
+
+— Combinations that encircle or surround primary pitches
+
+— Chromatic approaches involving combinations of diatonic and chromatic tones
+
+above and or below target pitch
+
+• C.E.S.H. Patterns
+
+• Octave displacement
+
+• Arpeggios from the third (3-5-7-9) ascending or inverted
+
+• Anticipation
+
+• Delayed resolution
+
+• Arpeggiated tones
+
+— Pivot tone or pedal tone resulting in sawtooth shape
+
+• Iteration or repeated notes b b # • Borrowed tones from the minor key over dominant chords. Includes 13, 9 and 9 over dominant chords.
+
+• Sequencing
+
+Once a new progression has been practiced with simple, unadorned outlines, begin to apply some musical, developmental ideas to the outlines. Begin simply by using some rhythmic displacement ideas with some diatonic embellishments. Progress to the use of many chromatic tones including leading tones, chromatic passing, approach tones, and upper and lower neighbor tones. Be careful not to blur the clarity of the outlines with random, unresolved chromaticism.
+
+
+
+10.88 Outline No. 1 over a ii7 - V7 - I progression b b
+
+
+
+b c œ œ œ œ Cm7 F7 B maj7 Cm7 F7 B maj7 œ œ œ œ œ œ w œ
+
+& b œ œ œ œ œ w
+
+
+
+10.89 Outline No. 1 with simple rhythmic displacement b
+
+
+
+b c œ œ> œ. œ œ œ œ Cm7 F7 B maj7 > . > . ‰ j j Ó
+
+& b œ ∑ œ œ œ œ œ œ .
+
+
+
+10.90 Outline No. 1 with thirds surrounded by neighbor tones b
+
+
+
+& b œ œ ∑ b c ‰ Jœ Cm7 F7 B maj7 > . b> œ œ œ œ > œ œ> œ œ œ œ
+
+# œ œ œ œ ˙
+
+# œ
+
+10.91 b Outline No. 1 with more chromaticism. The E, C, A, and F are surrounded with neighbor
+
+
+
+tones. b > œ œ œ œn œ>
+
+& b œ œ œ> ˙ b œ œ Ó # œ b œ œ b c œ> œ œ Cm7 F7 B maj7 > >
+
+œ n œ œ œ œ œ œ b œ
+
+
+
+10.92 Outline No. 2 over a ii7 - V7 - I progression b b
+
+b c Cm7 F7 B maj7 Cm7 F7 B maj7 w
+
+& b œ œ œ œ œ œ œ œ œ œ w œ œ
+
+œ œ œ œ
+
+
+
+10.93 Outline No. 2 with simple rhythmic displacement b
+
+b c Cm7 F7 B maj7 ^ > > . j > . ‰ j j j œ
+
+& b ‰ Ó ∑ œ œ . œ œ œ œ œ œ ‰ j œ œ . œ
+
+
+
+10.94 Outline No. 2 with simple diatonic embellishment b
+
+
+
+& b œ ˙ Ó œ œ ‰ œ œ œ œ œ b c Cm7 F7 B maj7 j
+
+œ œ œ œ ˙ œ œ œ œ œ œ œ
+
+
+
+10.95 Outline No. 2 with chromatic leading tones, borrowed tones and chromatic approaches b
+
+
+
+& b œ ∑ b c ‰ j Cm7 F7 B maj7 > > > > >
+
+n œ œ œ œ œ œ # b œ œ œ n œ œ œ œ œ œ œ # ˙ œ œ
+
+
+
+10.96 Outline No. 3 over a ii7 - V7 - I progression b b
+
+
+
+b c œ œ œ œ Cm7 F7 B maj7 Cm7 F7 B maj7 w œ œ œ œ œ œ œ œ œ œ œ w
+
+& b œ
+
+
+
+10.97 Outline No. 3 with diatonic and rhythmic embellishment b
+
+
+
+b c Cm7 F7 B maj7 > > œ œ. œ œ œ œ > œ œ œ> œ œ œ œ œ œ . œ œ œ œ> Ó
+
+& b œ œ ∑ J ‰ J
+
+
+
+10.98 Outline No. 3 with chromatic leading tones, borrowed tones and rhythmic embellish-
+
+ment b
+
+
+
+& b ‰ J J œ œ œ# œ œ œ ∑ J b c # Cm7 F7 B maj7 œ . b œ . œ œ œ œ œ> œ œ> œ. Ó
+
+
+
+10.99 Outline no. 3 with highly chromatic treatment. Thirds surrounded by neighbor tones b
+
+
+
+b c Cm7 F7 maj7 B > . > œ œ œ # œ> œ œ œ> œ œ œn œ> > œ œ œb ‰ J œ œ> œ# œ œ œ œb
+
+& b Œ ∑ # œ œ œ
+
+
+
+Three neighbor tone combination patterns and their inversions were illustrated in Chapter 4. These same patterns can be applied to the three outlines. The three basic patterns are:
+
+Combination Inverse
+
+UNT–LNT–CT LNT–UNT–CT CT–UNT–LNT–CT CT–LNT–UNT–CT UNT–CT–LNT–CT LNT–CT–UNT–CT
+
+10.100 Outline no. 1: UNT-LNT-CT pattern over Gm and F triads, common chromatic approach
+
+to E, 3rd of C7
+
+
+
+& b c œ œ . œ œ œ œ œ# œ œn Gm7 C7 F j œ œn œ œ œ œ# œ œ œn œ
+
+œ œ œ ∑
+
+#
+
+
+
+10.101 Outline no. 1: CT-LNT-UNT-CT pattern
+
+
+
+& b œ œ œ œ œ œ œ ∑ Gm7 C7 F ˙ œ œ œ œ # œ œ œ # œ œ n œ œ
+
+# œ œ
+
+
+
+10.102 Outline no. 2: UNT-CT-LNT-CT pattern
+
+
+
+& b œ œ œ œ œ œ # œ # œ Gm7 C7 F œ œ œ œ # œ œ n œ œ œ œ œ œ ˙ ∑
+
+
+
+10.103 Outline no. 2: CT-UNT-LNT-CT pattern
+
+
+
+& b œ œ œ œ Œ Ó Gm7 C7 F œ œ œ œ œ # b œ œ œ œ ˙ . œ œ # œ œ œ œ #
+
+10.104 Outline no. 2: UNT-LNT-CT pattern
+
+
+
+& b Œ œ œ Œ Ó Gm7 C7 F œ œ œ œ # œ œ œ b œn œ œ œ œ œ œ œ# œ œ œn œ # œ œ
+
+
+
+10.105 Outline no. 3: LNT-UNT-CT pattern
+
+
+
+& b ∑ Gm7 C7 F b œ œ œ œ œ œ œ œ# œ œ œ œ œ œ# œ œ œn œ
+
+n œ œ # œ
+
+
+
+10.106 Outline no. 3: LT & LNT-UNT-CT pattern
+
+
+
+& b œ œ œ Gm7 C7 F b # œ œ œn œ œ# œ œ œ œ n œ œ œ ∑ # œ b œ œ œn œ
+
+n œ œ # œ œ
+
+
+
+After practicing specific embellishment techniques, apply them to standard progressions. Apply them over specific points in the piece. Entire “improvisations” can be written out and practiced as etudes. Practicing constructing an improvisation will help prepare for spontaneous construction on the band stand.
+
+
+
+OUTLINE ETUDE
+
+Here is a sample etude using outlines. Each outline is labeled. Since the form is AABA and has three occurrences of the A section, a different combination of the outlines was used each time. Gø7 is connected to C7 using outline no. 1 in the first A section, no. 2 in the second, and no. 3 in the last. The basic outlines are elaborated using several of the approaches previously discussed in this chapter. Examine each outline and try to identify the development devices that were used. The exact line connecting m.1 to m.2 occurs again transposed to the key of C minor in mm.13-14. Use this approach to create exercises that will develop improvisation and melodic development skills.
+
+10.107 Outline Etude based on progression no. 19
+
+
+
+& ‰ b œ œ œ œ œ b œ œ ∑ b œ œ œ œ Gø7 C7 no. 1 Fm b œ œ ‰ j
+
+J œ œ b ˙ n œ œ œ
+
+1 no. 1
+
+
+
+& ‰ j b œ œ Œ Œ ‰ œ œ œ œ Ó Dø7 G7 no. 1 C n œ œ œ œ œ œ J b œ œ œ œ b œ œ œ œ œ#
+
+5 no. 3
+
+
+
+& ‰ j b œ b œ œ œ b œ b œ œ ∑ œ œ # œ œ œ œ œ œ œ œ Gø7 no. 1 C7 Fm œ b œ œ # œ b œ
+
+9 no. 2
+
+
+
+& œ Ó œ œ œ œ n œ œ œ b œ œ œ œ# Dø7 G7 no. 1 C j ‰ j ∑ no. 1 b œ œ . œ n œ œ
+
+13
+
+
+
+&Cm 7 b F7 no. 1 œ b œ B no. 2 b œ n œ œ b œ œ # œ œ # Œ œ œ œ œ b œ œ # œ b œ ˙ b œ œ œ œ œ œ œ œ
+
+
+
+17 b œ œ b œ œ œ . b œ n ˙ Œ b A 7 no. 1 G7
+
+& œ . b œ ˙ ˙ œ ˙
+
+21
+
+
+
+& ‰ j b œ œ œ Gø7 no. 3 C7 Fm Œ œ b œ œ b œ œ œ œ b œ ∑ œ b œ œ œ œn œ œ œ œ
+
+25 no. 1
+
+
+
+Dø7 no. 1 G7 C b œ œ œ œ œ # œ œ œ œ b œ œ œ n œ œ œ œ ˙
+
+& b œ Ó œ œn œ œ œ œ
+
+no. 1
+
+29
+
+EAR TRAINING
+
+The outlines are excellent tools for ear training. The outlines address all of the important guide tones, identify the harmonic motion, and resolve the dissonant to the consonant notes. All accidentals necessary for modulating from a key to its closely related keys are addressed by the outlines. Sing the outlines for ear training practice over all modulations to closely related keys.
+
+The following chart reviews the closely related keys to the key of C major, their secondary supertonic and dominant chords, and lists the necessary accidentals needed for modulation.
+
+NEW KEY AREA TO TONICIZE SECONDARY SUPERTONIC & NECESSARY ACCIDENTALS
+
+DOMINANT b #
+
+ii: D minor Eø7 - A7 B and C # ## iii: E minor F ø7 - B7 F and D b IV: F major Gm7 - C7 B # V: G major Am7 - D7 F # vi: A minor Bø7 - E7 G
+
+Practice singing these modulations from the tonic key of C to closely related keys and then returning to the key of C using outline no. 1. Learn to hear them without your instrument. Daily practice is required to master any skill like this. Utilize driving time or walking time as ear training time. A pitch pipe can confirm if the modulations have brought the lines back to the tonic key. Certain modulations will be easier than others. Practice the ones that are more difficult more often and they will not be as difficult.
+
+OUTLINE No. 1
+
+Modulate from C major (I) to the key of D minor (ii)
+
+C Eø7 A7 Dm Dm7 G7 C
+
+
+
+& c ˙ œ œ œ b œ œ œ œ œ œ œ œ œ œ œ# œ œ ˙ œ œ œ œn œn œ œ ˙
+
+
+
+Modulate from C major (I) to the key of E minor (iii)
+
+C # Fø7 B7 Em Dm7 G7 C
+
+
+
+& c ˙ œ œ œ œ œ œ œ œ œ œ œ # œ œ # œ œ œ œ ˙ # n œ œn œ œ œ œ ˙
+
+
+
+Modulate from C major (I) to the key of F major (IV)
+
+C Gm7 C7 F Dm7 G7 C
+
+
+
+& c ˙ œ œ œ b œ œ œ œ œ œ œ œ œ œ ˙ œ œ œ œ œ œ œ œn œ œ ˙
+
+
+
+Modulate from C major (I) to the key of G major (V)
+
+C Am7 D7 G Dm7 G7 C
+
+
+
+& c ˙ œ œ œ œ œ œ œ œ œ œ œ œ# œ œ ˙ œ œ œ n œ œ œ œ œ œ œ ˙
+
+Modulate from C major (I) to the key of A minor (vi)
+
+C Bø7 E7 Am Dm7 G7 C
+
+
+
+& c ˙ œ ‰ j ˙ œ œ œ œ œ œ# œ œ œ œ œ n œ œ œ œ œ œ œ œ œ œ ˙
+
+
+
+Practice singing these modulations from the tonic key of C to closely related keys and then returning to the key of C using outline no. 2.
+
+OUTLINE No. 2
+
+Modulate from C major (I) to the key of D minor (ii)
+
+C Eø7 A7 Dm Dm7 G7 C
+
+
+
+& c ˙ œ œ œ b œ œ œ # œ œ œ n œ œ œ n œ œ œ œ œ œ œ œ œ œ œ œ œ œ ˙
+
+
+
+Modulate from C major (I) to the key of E minor (iii)
+
+C # Fø7 B7 Em Dm7 G7 C
+
+
+
+& c ˙ œ œ œ œ œ œ # œ œ œ # œ œ œ œ # n œ œ œ œ œ œ ˙ n œ œ œ œ ˙
+
+
+
+Modulate from C major (I) to the key of F major (IV)
+
+
+
+& c ˙ œ œ œ b œ œ œ ˙ œ œ œ œ œ n œ œ œ C Gm7 C7 F Dm7 G7 C œ œ œ œ œ œ œ œ œ ˙
+
+
+
+Modulate from C major (I) to the key of G major (V)
+
+C Am7 D7 G Dm7 G7 C
+
+
+
+& c ˙ œ œ œ ˙ œ œ œ # œ œ œ n œ œ œ œ œ œ œ œ œ œ ˙ œ œ œ œ
+
+Modulate from C major (I) to the key of A minor (vi)
+
+C Bø7 E7 Am Dm7 G7 C
+
+
+
+& c ˙ œ œ œ ˙ œ œ œ œ œ œ œ œ # œ œ œ n œ œ œ œ œ œ œ ˙ œ œ
+
+
+
+Practice singing these modulations from the tonic key of C to closely related keys and then returning to the key of C using outline no. 3.
+
+OUTLINE No. 3
+
+Modulate from C major (I) to the key of D minor (ii)
+
+C Eø7 A7 Dm Dm7 G7 C
+
+
+
+& c ˙ Œ œ œ b œ œ œ œ# œ œ œ œ œ œ ˙ œ œ œ œn œn œ œ œ œ œ ˙
+
+
+
+Modulate from C major (I) to the key of E minor (iii)
+
+C # Fø7 B7 Em Dm7 G7 C
+
+
+
+& c ˙ ‰ œ œ œ œ œ œ# œ œ# œ œ œ j œ œ ˙ œ œn œn œ œ œ œ œ œ œ ˙
+
+
+
+Modulate from C major (I) to the key of F major (IV)
+
+C Gm7 C7 F Dm7 G7 C
+
+
+
+& c ˙ œ ‰ J œ œ œ œ œ œ ˙ b œ œ œ œ œ œ œ œ œ œn œ œ œ œ œ ˙
+
+
+
+Modulate from C major (I) to the key of G major (V)
+
+C Am7 D7 G Dm7 G7 C
+
+
+
+& c ˙ œ œ œ œ œ ˙ œ œ œ œ œ# œ œ œ œ œn œ œ œ œ œ œ œ œ ˙
+
+
+
+Modulate from C major (I) to the key of A minor (vi)
+
+C Bø7 E7 Am Dm7 G7 C
+
+
+
+& c ˙ œ œ œ œ œ œ œ œ œ œ œ œ œ ˙ œ œ œ œ œ# œ œ œ œ œ ˙
+
+
+
+SUGGESTED ACTIVITIES
+
+• Practice singing and playing all three outlines over ii7 - V7 - I in all major keys • Practice singing and playing all three outlines over iiø7 - V7 - i in all minor keys • Write out the outlines for progression on which to improvise • Locate and identify other outline examples in improvisations. Identify the techniques used to embellish the basic outlines.
+
+• Create new lines over typical ii - V7 - I and iiø7 - V7 - i progressions using the outlines.
+
+• Apply newly created lines over specific points in standard progressions. • Write out solo etudes over standard progressions using outline embellishment ideas. • Practice standard progressions using agendas suggesting the use of specific outlines for different phrases. Example for any 32 measure form.
+
+mm.1-4 outline no. 1
+
+mm.5-8 outline no. 3
+
+mm.9-12 outline no. 2
+
+mm.13-16 outline no. 3
+
+mm.17-20 outline no. 2
+
+mm.21-24 outline no. 1
+
+mm.25-28 outline no. 3
+
+mm.29-32 outline no. 1
+
+• Add other musical approaches to agendas including blues material and other triadic generalization ideas, melodic paraphrasing, etc.
+
+
+
+XI. HARMONY: OVERVIEW of VOICINGS
+
+Two or more melodic voices can suggest all of the harmonic framework over standard harmonic progressions by their juxtaposition and adherence to fundamental voice leading principles. When four or five melodic voices occur at once, harmony is created. It is useful to think of the harmonic voicings as vertical alignments of notes sounding simultaneously, but important to realize that each voice is a result of a linear melodic activity. All voice leading principles from Chapter 9 apply to the interaction between adjacent chords. The basics of four and five part harmony will be discussed and illustrated followed by a piano overview, and a brief look at arranging voicings for big band, vocal and string groups.
+
+Review the fundamental voice leading principles when chords have downward fifth root progressions.
+
+Thirds resolve to sevenths, sevenths resolve to thirds, fifths resolve to ninths and ninths resolve to fifths. n b # The ninths and fifths may be modified on dominant chords. A 9, 9 or 9 (usually shown as the enhar-b monic equivalent 10) may be used. Any ninths would still resolve to the fifth of the subsequent chord. b # The 9 and 9 pitches are associated with minor keys though they are freely used in major keys to create n b # b more tension. The fifth of a dominant chord may be replaced by a 13 or a 13, the 11 or 5. Any of
+
+these pitches that substitute for a fifth behave as a fifth and resolve to the ninth of the subsequent chord. n b n b The 13 is associated with a V7 in major and the 13 is associated with a V7 in minor because the 13 or
+
+13 of a dominant chord is the third of the tonic chord and therefore the pitch which identifies major
+
+or minor.
+
+FOUR PART VOICE LEADING
+
+Three voices added to a root line creates four voice harmony. Voicings are shown below in ex. 11.1a-d for the most common progressions: ii7 - V7 - I in major and iiø7/vi - V7/vi - vi to the relative minor. The voicing in ex. 11.1a was created by placing the next available chord tones below the A. The voice below A, the fifth is the third, F. The E, the ninth, or the root could have been used, but the Dm7 would have been without the essential seventh, so the third pitch must be C. Following basic voice leading principles, the C moves down to the B while the A and F remain. The upper part of the D chord is constructed from the top: 5-3-7. This chord resolves to a G chord constructed from the top: 9-7-3. Both of these chord types has one of the two essential tones on the bottom, either the third or the seventh. The chord type with the seventh on the bottom will be labeled a type I chord, with a third on the bottom a type II chord. Type I chords resolve to type II chords. Since the G9 chord is a type II, it resolves to a Cmaj7 type I chord. The line suggested by the third voice of these two chord types is often called the “thumb-line,” as it would be the line played by the thumb when playing these chords on piano. Ex. 11.1b illustrates the progression to the relative minor. If a type II leads to a type I, then the same progressions can be inverted to begin with a type II resolving to a type I and back to a type II as illustrated in ex. 11.1c-d.
+
+The limitations of four voices necessitates omission of one voice. The essential tones that identify the chords are the third and seventh. Either a fifth or a ninth must be omitted. The fifth is often redundant as it is heard as a result of the physics of the overtone series. The ninth may add color, but must concede to the third and seventh when the fifth of the chord is called for by voice leading.
+
+11.1 a b. c. d.
+
+I - II - I I - II - I II - I - I I II - I - I I
+
+Major Minor Major Minor
+
+
+
+& c œœ c œœ ˙˙ œœ œœ œœ ˙˙ & # œœ n ˙˙ œœ œœ œ œ ˙ œ œ œ Dm7 b b 99 G9 Cm aj7 Bø7 E7 Am7 Dm 7 G9 Cmaj7 Bø7 E7 Am 7
+
+œ ˙˙ ˙ ˙ œ # œ n ˙
+
+
+
+? ? c œ c œ ˙ ˙ œ œ ˙ ˙ œ œ œ œ
+
+
+
+VOICE LEADING with FOUR VOICES
+
+I – I I – I I I – I – I I 5 – – – – 9 5 9 5 9 3 – – – – 7 3 7 3 7 7 – – – – 3 7 3 7 3
+
+FIVE PART VOICE LEADING
+
+The chords from ex. 11.1 can be transformed to five voice harmony with the addition of the previously omitted tones. The ninth (E) can be added to the Dm7 chord from ex. 11.1a. The ninth (E) would resolve to the fifth of G9 (D) and finally to the ninth of Cmaj9 (D) as shown in ex. 11.2a.
+
+In ex. 11.2b, the ninth of Bø7 is not used. The ninth, in this case over the ø7, blurs the distinction of the chord quality. Instead of the ninth, the third or the root may be doubled. In ex. 11.2d, the ninth is used over the Bø7 chord. The ninth is still quite dissonant, but voicing it in a higher register lessens the negative effect.
+
+The addition of tones does not change the chord types since the new tones do not effect the lower voice. The additional tones are illustrated in the inverted progression in ex. 11.2c-d.
+
+11.2 a b. c. d.
+
+I - II - I I - II - I II - I - I I II - I - I I
+
+Major Minor Major Minor
+
+Dm7 b b 99 G9 Cmaj7 Bø7 E7 Am 7 Dm 7 G9 Cmaj7 Bø7 E7 Am 7
+
+
+
+& c c œœœ œœœœ ˙˙˙˙ œœœœ œœœœ œœœœ ˙˙˙˙ & œœœ # n œœœœ œœœœ# ˙˙˙˙n œ ˙˙˙ œ ˙
+
+
+
+? ? c œ c œ ˙ ˙ œ œ ˙ ˙ œ œ œ œ
+
+
+
+
+
+VOICE LEADING with FIVE VOICES
+
+
+I – I I – I I I – I – I I 5 – – – – 9 5 9 5 9 3 – – – – 7 3 7 3 7 9 – – – – 5 9 5 9 5 7 – – – – 3 7 3 7 3
+
+
+
+CLOSE VOICING
+
+The upper voices of the previous examples were examples of close voicing. Close voicings have all the upper voices within the range of an octave.
+
+OPEN VOICINGS
+
+When the upper voices are not within the range of an octave they are called open voicings. The open voicings help the listener hear the individual inner voices. A common method to change a close voicing into an open voicing is to drop the second voice from the top down an octave. This open voicing is commonly called a “drop 2” voicing. The “2” only refers to the second voice from the top and not to a part of the chord. Ex. 11.3 illustrates the conversion of close voicings to open voicings by dropping the second voice from the top.
+
+The chord type changes when converting a close chord to an open chord. The second voice from the top becomes the lowest voice above the root in the bass. The Dm9 close type II (with the third as the lowest voice) chord in Ex. 11.3a becomes a type I (with the seventh as the lowest voice) open chord.
+
+11.3 “Drop 2” Voicings
+
+a. b.
+
+I I I I I I
+
+
+
+Dm 9 Dm9 Dm 9 Dm 9 ˙ ˙˙˙
+
+& c ˙ ˙˙ ˙˙˙˙ ˙˙˙
+
+
+
+? c ˙ ˙ ˙ ˙ ˙˙
+
+
+
+Harmonic passages using open position voicings should continue in open positions in order for the voices to lead properly. The close position voicings of ex. 11.2 are shown in open “drop 2” position in
+
+ex. 11.4. Play through the examples and sing the individual lines to internalize the sound of each voice. b The voices do not need to be static. The 13 (C) of the E7 resolves to the fifth (B) before resolving to the ninth of Am9 (B) in ex. 114d.
+
+11.4 a b. c. d.
+
+II - I - I I II - I - I I I - II - I I - II - I
+
+Major Minor Major Minor b b
+
+
+
+c œœ œœ ˙ œ œ ˙ œ œ œ ˙ Dm9 b 9 b 9 1313 G13 Cm aj9 Bø7 E7 Am 9 Dm 9 G13 Cmaj9 Bø7 E7 Am9
+
+& œ œ œœ œœ œ ˙˙ # œ n ˙˙ ˙ œ œ ˙ œœ œœ œ ˙˙ œ ˙
+
+
+
+? œœ œ ˙˙ œ œ ˙ œ # œ n ˙ œ c œœ œ ˙˙ œ ˙ œ ˙ œ œ œ
+
+
+
+ALTERATIONS th th & SUBSTITUTIONS for 5 & 9
+
+Many colorful substitutions are available for dominant chords. The fifth is often omitted. The fifth may be heard even when absent due to the physics of the overtone series. Using the fifth may be redundant if it can already be heard. The fifth may be omitted to lighten the sound of a voicing. A perfect fifth can make a dominant chord seem heavy. This is a phenomenon is known to all rock musicians who call the two note chord made of the root and fifth chord the “powerchord.” The third and seventh, the tritone, must be present in order for the chord to sound like a dominant leaving the fifths and ninths available for alterations or substitutions.
+
+
+
+Other notes that may substitute for the fifth in a dominant chord include the b5, or its enharmonic # b # n n equivalent the 11, the 13 or its enharmonic equivalent the 5, and the 13. A ninth can occur as a 9 b # # (major ninth above the root), a 9 (minor ninth above the root), and a 9. The 9 is often spelled en-b b # b # harmonically as a 3 or 10. A G7 9 will probably be spelled with a B rather than an A . (It is rare, but a b # chord may be encountered that is labeled G7 10, meaning what would commonly be called a G7 9). Alterations may be encountered that are arbitrary or due to linear concerns.
+
+Substitutions or alterations to the ninth or fifth do not change basic voice leading tendencies. Any fifth, its substitute or alteration wants to resolve to any ninth, its substitute or alteration which in turn will resolve back to any fifth, its substitute or alteration.
+
+9 (n b # 9, 9, 9) – 5
+
+b 7 – 3 # n b # b
+
+5 ( 5/ 11, 5, 13/ 5, 13) – 9
+
+3 – 7
+
+
+
+The primary dominants are those derived from the major scale and the minor scale (harmonic). A G7 n n n derived from C major yields a 5, 13, and a 9. Add three flats to yield the C minor key signature and n b b # the G7 would yield the 5, 13, 9 and 9. Knowing this helps determine the appropriate sound. A G9, or b b b G13 suggests a resolution to C major; a G7 9 or G7 9/ 13 suggests a resolution to C minor, but does not rule out a resolution to major. (See ex 6.1, p.111). Some of the other alterations may suggest scales discussed in chapter 14.
+
+There are four pitches that may stand in for the fifth and three different possible ninths, which yields twelve possible different dominants (4 × 3). Each of these dominants below is shown in “drop 2” open position; each has a combination of one of the four possible notes for the fifth and one of the three ninths.
+
+11.5 Twelve possible dominant chords
+
+
+
+& c w w w b w b w b w b ww ww ww w w w w G9 b # 99 G7 G7
+
+w w w w w
+
+
+
+? w w w c w w w w w w
+
+
+
+G139 b # 99 G13 G13 ww w w n w b w b
+
+& b b ww ww ww ww n w w w w w w w
+
+
+
+? w w w
+
+w w w w w w
+
+
+
+& G9b b # 9 b9 13 13 13 G7 G7 b w b w b w b w b n n b b ww ww b ww ww b ww b w w w w w w w
+
+
+
+? w w w
+
+w w w w w w
+
+
+
+& G9# b # 9 b9 11 5 G7 G7 b w b w # w b w b w b w b ww ww ww b w b w # w w w w w w w
+
+
+
+? w w w
+
+w w w w w w
+
+
+
+Any of the above dominants will work between the Dm9 and the Cmaj7 and several will work between a Dø7 and a Cm9. Sing the individual lines to hear the resolutions of the colorful ninths and fifths.
+
+
+
+11.6 Colorful Dominants added to Common Cadence # # #
+
+
+
+& w b b w b w b ww b ww w w b w b w w Dm 9 b 9 b 9 b 9 13 1313 G7 Cm aj7 Dø7 G7 Cm 9 Dm9 G7 Cmaj7
+
+w w w w w w b w ww b w n ww w w w
+
+
+
+? w w w n b w ww ww w w w ww w w ww w
+
+
+
+Voice leading principles remain uniform when using secondary dominants and whether the voicings are in open or close positions.
+
+11.7 Different secondary dominants replace ii7.
+
+Voice leading remains constant with these close position chords.
+
+
+
+D9 n n n n n n b b n 5 — 9 — 5 13 — 9 — 5 13 — 9 — 5 n n n n n n b b n 9 — 5 — 9 9 — 13 — 9 9 — 13 — 9 b b b 9 b 9 G9 Cmaj9 D13 G13 Cmaj9 D7 13 G7 13 Cmaj9
+
+
+
+& c b # # œœœ œœœœ n œœœ n œœœ # b œœœ b b œœœ œ ˙˙˙˙ œ œ ˙˙˙˙ n n œ n œ ˙˙˙˙
+
+
+
+? c œ œ œ ˙ ˙ ˙ œ œ œ
+
+
+
+11.8 Different secondary dominants replace ii7.
+
+Voice leading remains constant with these open position chords
+
+
+
+D9 n n n n n n b b n 5 — 9 — 5 13 — 9 — 5 13 — 9 — 5 n n n n n n b b n 9 — 5 — 9 9 — 13 — 9 9 — 13 — 9 b b b 9 b 9 G9 Cmaj9 D13 G13 Cmaj9 D7 13 G7 13 Cmaj9
+
+
+
+& c œ b œ œœœ œ œœ b œœ ˙˙˙ œœ œ ˙˙˙ b œœ œœ b n œ ˙˙˙
+
+
+
+? # œ c œœ n # œœ n œ # œœ n œ ˙˙ ˙˙ ˙˙ œ œ œ
+
+
+
+EXERCISES
+
+Writing, singing and playing the following exercises will aid the understanding and retention of the voice leading principles. The first voicing is given. If the voice leading principles are obeyed, the chords will alternate from type I to type II and each voice should move smoothly by step to the next.
+
+In these exercises, choose appropriate ninths and fifths or fifth substitutes based on the key signatures and whether the dominants point to major or minor. Learn the basics first and later you may wish to season the dominants creatively.
+
+11.9 b ii7 - V7 - I in B major
+
+
+
+& bb c œœœ œ œ œœ œœœœ œœœ
+
+
+
+? Cm9 œ œ c œ œ œ œœ
+
+bb ˙ ˙ ˙ ˙ œ œ œ
+
+
+
+Specific dominant colors are requested in this exercise.
+
+11.10 b iiø7/vi - V7/vi - vi in E major or iiø7 - V7 - i in C minor.
+
+
+
+& bbb c œœœ œ œ œœ œœœœ œ œ b b 9 Dø7 G7 13 Cm9 œ œ œ œ ? c œ œ œ œœ ˙ ˙ ˙ ˙ bbb œ
+
+
+
+A b substitutes for D7 and moves parallel to the G7. Since they are parallel chords, thirds resolve to b thirds, fifths and their substitutes to fifths, sevenths to sevenths, and ninths to ninths. The A 7 chord has n n a 9 and used the 13 as a substitute for the fifth. Be careful with accidentals when the G7 chord resolves to a Cmaj7 and not Cm9.
+
+
+
+11.11
+
+
+
+& c b b b œ b œœœ œœ œ b œœ œ b b œœœ b
+
+A b b 13 G713 Cmaj9 b œœ b 9 œ
+
+? œ œ c ˙ ˙ ˙ ˙ b œ b œ b œ œ œ œ
+
+
+
+11.12 b Close position key center cycle in Emajor
+
+
+
+& bbb ˙˙˙ c ˙
+
+
+
+? Fm 9 b b 9 b b b B ˙ 13 E maj9 A ˙ maj9 Dø7 G7 ˙ 13 Cm 9 ˙ ˙ c ˙ w bbb
+
+
+
+11.13 b Open position key center cycle in Emajor
+
+
+
+bbb c ˙˙ ˙
+
+&
+
+
+
+? Fm9 b b 9 b b b ˙ B 13 E maj9 A maj9 Dø7 G7 ˙ 13 Cm 9 ˙ ˙ ˙ ˙ c ˙ w bbb
+
+
+
+11.14 b Close position key center cycle in Emajor
+
+
+
+& bbb c ˙˙˙˙
+
+
+
+? Fm 9 b b 9 b b b B ˙ 13 E maj9 A ˙ maj9 Dø7 G7 ˙ 13 Cm 9 ˙ ˙ c ˙ w bbb
+
+
+
+11.15 b Open position key center cycle in Emajor
+
+
+
+& bbb c ˙˙˙
+
+
+
+? Fm 9 b b 9 b b b B E maj9 A Dø7 G7 13 ˙˙ 13 maj9 Cm 9 ˙ c ˙ w bbb ˙ ˙ ˙
+
+
+
+The next three exercises use secondary keys. Follow the RNA and be careful with accidentals suggested by the key signature of the secondary keys.
+
+11.16 Four voice exercise with secondary keys
+
+
+
+& b c ww w ww w
+
+
+
+? I iiø7/vi V7/vi vi7 V7/v ii7/IV V7/IV IV w ˙ c ˙ ˙ b w ˙
+
+˙ ˙
+
+
+
+11.17 Five voice exercise with secondary keys
+
+
+
+& c www w
+
+
+
+? I iiø7/vi V7/vi vi7 V7/v ii7/IV V7/IV IV ˙ c ˙ w ˙ ˙ ˙
+
+˙ w
+
+
+
+11.18 Five voice exercise with secondary keys
+
+
+
+& c # www
+
+
+
+? w I iiø7/vi V7/vi vi7 V7/v ii7/IV V7/IV IV # ˙ ˙ c ˙ w ˙ ˙ ˙
+
+EXERCISES 11.9-11.18 SOLVED
+
+11.9 Solved
+
+
+
+& bb œ ˙ c œœœ œ œ œœœœ ˙˙˙˙ œœ œœ ˙˙
+
+
+
+? œ Cm9 b F9 Bmaj9 c œœ ˙ œ
+
+bb œ ˙ ˙ œ
+
+
+
+11.10 Solved
+
+
+
+& bbb c œœœ œœœ œ œ n b ˙˙˙ ˙ œ œ œœ œœ ˙ ˙˙ b b 9 Dø7 G7 13 Cm9 œ b ˙ œ œœn ? c œ œ ˙ ˙ bbb
+
+
+
+11.11 Solved
+
+A b b9 b 13 G7 13 Cmaj9
+
+
+
+& c b b b œœœ b œœœ n œœ b b n b œœ œ n œ ˙˙˙˙ œ n œ ˙˙˙
+
+
+
+? b œ œ c ˙ ˙˙ b œ b œ œ œ
+
+
+
+11.12 Solved
+
+
+
+& bbb ˙˙˙ ˙˙˙ c ˙˙˙ ˙ ˙ ˙ ˙˙˙˙
+
+
+
+? Fm 9 b b b B ˙ 13 E maj9 A ˙maj9 ˙ ˙ c bbb
+
+œœœœ œœœœ ˙˙˙˙ œœœ œœœ ˙˙˙
+
+
+
+œ œœ œ ˙ ˙˙ œ œ
+
+
+
+œœœœ œœœœn ˙˙˙˙ œ œœ œ œ b n œ ˙˙˙b
+
+
+
+œ œ œœ œ ˙ ˙˙ œ
+
+
+
+b b b b b œ b œ ˙ œœ b œœ ˙˙n œœœ n b œœœ œ n ˙˙˙ œ ˙ œœ b œœ ˙ ˙ ˙ b œ œ
+
+
+
+˙˙˙ ˙˙˙ www ˙ n ˙ w
+
+
+
+˙ Dø7 b b 9 G7 Cm 9 ˙ 13 w
+
+
+
+11.13 Solved b
+
+
+
+& bbb ˙ ˙ w c ˙˙ ˙˙ ˙˙ ˙˙˙ Fm9 b b b b 9 B 13 E maj9 A maj9 Dø7 G7 Cm 9 13 ˙ ˙ ˙
+
+˙˙ ˙˙ ww
+
+
+
+? ˙ ˙˙ ˙ ˙˙ ˙ ˙˙n b w ˙ ˙ c ˙ w bbb
+
+
+
+11.14 Solved b
+
+Fm 9 b b b b 9 B 13 E maj9 A maj9 Dø7 G7 13 Cm 9
+
+
+
+& bbb c ˙˙˙˙ ˙˙˙ ww ˙ ˙˙˙˙ ˙˙˙ ˙˙˙ ˙ ˙˙˙˙ n ˙ b ww
+
+
+
+? ˙ ˙ ˙ ˙ ˙ c ˙ w bbb
+
+
+
+11.15 Solved
+
+
+
+& bbb c ˙˙˙ ˙˙ ˙ ˙˙˙ ˙ ˙˙ ˙˙ ˙˙ ˙ n ˙ wwwb b b b b b 9 Fm 9 ˙ ? ˙˙ B 13 E maj9 A maj9 Dø7 G7 ˙˙ ˙ 13 Cm 9 ˙ c ˙˙ ww bbb ˙ ˙ ˙
+
+
+
+11.16 Solved
+
+
+
+& b c ww ˙˙ ˙˙ ˙˙ b ˙˙ n w b ˙˙ ˙˙ ˙ ww # ˙ n ˙ n ˙ b ˙ ˙ w
+
+
+
+? I iiø7/vi V7/vi vi7 V7/v ii7/IVV7/IV IV w ˙ c ˙ ˙ b w ˙
+
+˙ ˙
+
+
+
+11.17 Solved
+
+
+
+& c b www ˙˙˙ # ˙˙˙ w ˙˙˙ # n b ˙˙˙ ˙ ˙ ˙˙˙ ˙˙˙ ˙ ˙ www b ˙ ˙ w
+
+
+
+? I iiø7/vi V7/vi vi7 V7/v ii7/IV V7/IV IV ˙ c ˙ w ˙ ˙ ˙
+
+˙ w
+
+
+
+11.18 Solved
+
+
+
+& # c ˙˙ www ˙˙ n b ˙˙ ˙ ˙˙ # ˙ # ˙ ˙˙˙n ˙˙˙ www ˙
+
+
+
+? ww I iiø7/vi V7/vi vi7 V7/v ˙ ii7/IV V7/IV # ˙˙ ˙ ˙˙ IV ˙ c ˙˙n ww ˙ ˙ ˙
+
+
+
+PIANO OVERVIEW
+
+There are several books on voicings for piano and arranging which take the time to go into great detail. This chapter would not be complete without an overview some of the basic principles for piano and arranging voicings. Use these examples as a point of departure and add to this base information gathered from other books and transcriptions.
+
+Playing key signature cycles in close positions helps visualization of the basic step motion of each line. Every ii7 - V7 - I and iiø7 - V7 - i cadence will be played if this exercise is played in all twelve keys.
+
+Guitarists cannot play these close position chords, but they work well on vibraphone and piano.
+
+
+
+11.19 Key center cycle, close position voicings b b b b Dm9 b 9 b 9 9 9 G9
+
+
+
+& ˙ ˙˙˙˙ c .. ˙˙˙ Cmaj9 Fmaj9 Bø7 E7 13 E7 Am9 A7 13 A7 ˙˙˙ ˙˙˙ œœœ ˙ n ˙˙˙˙ # b ˙˙˙ ˙ œœœ œ œœœœ œœœ
+
+˙ # œ œ
+
+
+
+? ˙ ˙ ˙ c .. ˙ ˙ ˙ ˙ ˙
+
+
+
+& b # œœœ .. œœœœ ˙˙˙ Dm9 b b b 9 b9 b 9 G9 Cmaj9 Fmaj9 Bø7 E7 13 Am 9 A7 13 A7
+
+n œœœ ˙˙˙˙ ˙˙˙ œ ˙ ˙˙˙˙ œœœ ˙ ˙˙˙˙ # œ œ n ˙˙˙˙
+
+
+
+? ˙ ˙ .. ˙ ˙ ˙ ˙ ˙ ˙
+
+
+
+11.20 Key center cycle, close position voicings b b b Gm 9 b b 9 b 9 9 C9
+
+
+
+& b c .. n ˙˙˙˙ Fmaj9 B maj9 Eø7 A7 13 Dm9 D7 13 D7 ˙˙˙ ˙˙˙ ˙ ˙ ˙˙˙˙ ˙˙˙˙ œœœ œœœ œœœ # œ œ n # ˙˙˙˙ b œ œœœœ
+
+
+
+? ˙ ˙ ˙ c .. ˙ ˙ ˙ b ˙ ˙
+
+
+
+& b Gm 9 b b b b b 9 b b 9 99 C9 Fmaj9 B maj9 Eø7 A7 13 A7 Dm 9 D7 13 D7 b œœœ œœœ .. ˙˙˙ ˙˙˙ # œ œ n ˙ ˙˙˙˙ ˙˙˙ # ˙ ˙˙˙˙ œœœ ˙ œ œœœœ ˙˙˙ ˙
+
+
+
+? ˙ ˙ ˙ .. b ˙ ˙ ˙ ˙ ˙ The top four voices of these open position voicings are excellent guitar and vibraphone voicings.
+
+
+
+11.21 Key center cycle, open position voicings b b 9 b b b 9 b
+
+
+
+& ˙ œ ˙ b ˙˙ c .. Dm 9 9 9 G9 Cmaj9 Fmaj9 Bø7 E7 13 E7 Am9 A7 13 A7 ˙ ˙ ˙˙˙ ˙˙ œœ œ ˙˙˙ ˙˙ œœ œœœ
+
+˙˙ # œ œœ
+
+
+
+? ˙ ˙˙ ˙ ˙ # ˙˙ ˙˙ n ˙ ˙ c .. ˙ ˙ ˙ ˙ ˙
+
+
+
+& Dm9 b b b 9 b b 9 9 G9 Cmaj9 Fmaj9 Bø7 E7 13 Am9 A7 13 A7 œ b ˙ .. œœ œœœ ˙˙˙n œ ˙˙ ˙˙˙ ˙ ˙ œœ ˙˙ ˙ ˙ # œ œœ ˙˙˙n
+
+
+
+? # ˙˙ ˙˙ ˙ ˙˙ ˙ .. ˙˙ ˙ ˙˙ ˙ ˙ ˙
+
+
+
+Spice up the cycle with some altered dominants. A C7 with a # b b 9, 9 and 13 points to F minor, but is interesting when used to resolve to F major.
+
+
+
+11.22 Key center cycle, open position voicings # b b 9 9 b 9 b 9 b b b
+
+
+
+& .. ˙˙˙n b b œ b c Gm 9 b b 9 C7 13 C7 13 Fmaj9 B maj9 Eø7 A7 13 Dm9 D7 13 D7 b œœ œœ œ ˙˙ ˙˙˙ ˙ ˙ œœ œ œ ˙ ˙ # œ œœ ˙˙˙n b œœ œœœ
+
+
+
+? ˙˙ ˙ ˙˙ ˙ ˙˙ ˙ c ˙˙ # ˙˙ .. ˙ b ˙ ˙
+
+
+
+& b Gm 9 b# b b b 9 b 9 b b 9 b9 b 9 b9 C7 13 C7 13 Fmaj9 B maj9 Eø7 A7 13 A7 Dm9 D7 13 D7 b œœ œ ˙ b œ .. ˙ ˙ œ # œ œœ b œœ ˙˙ b œ œœ ˙˙ ˙˙˙ ˙˙ œœ œœœ ˙ ˙˙ ˙ ? n ˙ ˙˙ ˙ .. ˙˙ ˙ ˙ # ˙˙ ˙ b ˙ ˙ ˙ ˙
+
+
+
+LEFT HAND VOICINGS
+
+There are many different kinds of left hand voicings used by a pianist. If the pianist is playing unaccompanied, the left hand may play large and small chords that would often include the root. If playing in a trio setting with a bass player, the root is often omitted and only the inner voices may be played. Many useful left hand voicings can be derived from the voicings shown earlier in this chapter.
+
+The notes in the bass clef of example 11.4.a are effective left hand chords that include roots. The left hand plays the root and third which resolves to the root and seventh of the subsequent chord.
+
+11.23 Left hand chords with roots
+
+Dm9 G13 Cmaj9 Dm 9 G13 Cmaj9
+
+
+
+& c ˙˙˙ ˙˙ ˙ ˙˙˙ ’ ’ ’ ’ ’ ’ ’ ’
+
+
+
+? c ˙˙ ˙ ˙˙ ˙ ˙˙ ww ˙ ˙
+
+
+
+The notes in the bass clef of example 11.4.c are also useful left hand chords that include roots. These are the opposite of those in ex. 11.23. The left hand plays the root and seventh which resolves to the root and third of the subsequent chord.
+
+11.24 Left hand chords with roots
+
+
+
+& cDm9 G13 Cmaj9 Dm 9 G13 Cmaj9 ˙ ˙ ˙
+
+˙˙ ˙˙ ˙˙ ’ ’ ’ ’ ’ ’ ’ ’
+
+
+
+? ˙ ˙ ˙˙ ˙ ˙˙ w c ˙ ˙ ˙ w
+
+
+
+Pianist tend to leave off the root when playing with a bass player. These rootless voicings assume the listener hears or can imagine the roots of the chords. A basic left hand shell can be derived from ex. 11.4a. The dark notes in the first measure below are extracted for the left hand. The bass player is free to play a bass line and the right hand is available to solo or add more to the voicings. These voicings were introduced an octave up and in the right hand in ex. 11.1c. The chord pattern is type II - I - II.
+
+11.25 Left hand chords without roots: II - I - II pattern
+
+
+
+& ˙œ cDm9 G13 Cmaj9 Dm 9 G13 Cmaj9 ˙œœ ˙œœ
+
+’ ’ ’ ’ ’ ’ ’ ’
+
+œ
+
+
+
+? ˙˙ ˙˙ ˙˙ c œ˙ œ ˙ ˙ œ˙ ˙ ˙
+
+
+
+Transposing to other keys will not always mean using the same II - I - II pattern. If the II - I - II pattern were transposed up an octave for the key of F, the top notes might enter the right hand range. If it were
+
+transposed an octave lower, it would be muddy sounding and difficult to distinguish the chord roots. b The solution is to keep the voicings centered between E in the bass clef and G above the staff. This is not a hard and fast rule, but a good rule of thumb for thumb-lines. Ex. 11.26 illustrates how changing the chord pattern to a I - II - I keeps the left hand in the ideal range. These three note chords make excellent voicings on the inner strings of the guitar.
+
+11.26 Left hand chords without roots: I - II - I pattern
+
+Gm9 C13 Fmaj9 Gm 9 C13 Fmaj9
+
+
+
+& b c ˙ ˙ ˙ ’ ’ ’ ’ ’ ’ ’ ’ œœ œœ œœ
+
+
+
+? ˙˙ ˙˙ ww œ ˙ c œ˙ œ ˙ w b ˙ ˙
+
+
+
+The right hand may play a single note over the top of the three note piano shells. The top line may be an independent line or may be a voice not played by the lower voices as shown below. There is very little motion from one chord to the next. The interesting motion may be in the improvised line above
+
+these chords. The voice leading is smooth even between the Cmaj7 and the Gm9 chords: the D is re-n b tained, the E moves a half step up to F, the B down a half step to B . Ex. 11.27 illustrates the voicings from ex. 11.25-26 in a typical swing setting.
+
+11.27 Right hand added to left hand rootless chords
+
+
+
+& c ‰ b ‰ œ œ œ b œ . œ . œ b œ œ Dm9 G13 Cm aj7 Gm9 C13 Fm aj7 j j œ Ó œ w
+
+
+
+? œœ œœ ˙˙ œœ .. œœ œ œ ˙ œ . ...œœœ œœœ œœ ww œ w c œ Ó ‰ J ‰ ‰ b J J
+
+
+
+The right hand may play octaves over the left hand shell. The piano can sound like a big band by emphatically playing these voicings. Extra notes may be added to the three note shell to make them four notes shells.
+
+11.28 Four note left hand rootless chords
+
+
+
+& c ‰ b ‰ œ œ œ b œ . œ . œ b œ œ œ Ó œ w J J Dm9 G13 Cmaj7 Gm 9 C13 Fm aj7 œ œ œ b œ . œ œ b œ œ . œ œ w
+
+
+
+? œœœ œœœ œœœ œœœ ... œœœ œ œ œ œœœœ ... œœœ ww œ . c œ Ó . œ œœœœ ww ‰ J Œ ‰ ‰ b J J
+
+
+
+Two or more notes can be added to the three note left hand shell creating a richer foundation. Notes may also be omitted to create a more stark or sparse accompaniment.
+
+11.29 Thick clusters and sparse left hand rootless chords
+
+
+
+& c ‰ b œ œ b ‰ œ b œ . œ . œ b œ œ Dm 9 G13 Cmaj7 Gm 9 C13 Fm aj7 j
+
+J œ Ó œ w
+
+
+
+? œœœœ œ ...œœ œœœ œœœ ww w œœœœœ b b b b ˙˙˙˙ œœœœ ... œœœœ œ ˙ œ c ‰ .. œ Ó ‰ b ‰ J J J
+
+
+
+Rich clusters of notes from may be added to both right hand and left hand chords as shown in ex. 11.30. At the heart of the chords below can be found the basic shapes and voice leading principles from earlier examples. In mm.3-4, triads are played by the right had over left hand shells. The triads are con-
+
+structed of upper structures and color tones. The notes of the F triad are the 7, 9 and 11 of the Gm9. The b b b notes of the A major triad are the 13, 9 and 3 of the C7 chord. The notes of the A major triad are the # b
+
+13, root and 9 of the C7 chord. The notes of the C triad are the 5, 7 and 9 of the F major chord. The B b #
+
+triad supplies the 13, root and 9 over the D7
+
+
+
+11.30 Clusters and triads in the right hand over left hand chords # # # # Dm9 b b 9 b 9 9 9 b b 9 G7 13 j
+
+& b œ .. œ œ ˙ œ ‰ ... œœ Œ œ c n . œœœ ˙˙˙ .. œœœœ Œ œœœœ Cm aj7 A7 13 Gm 9 C13 C7 Fmaj7 D7 13 13 . œœ œœœ ... b # œœœ n b b œœœ b .. b .. ‰ œ b œœœ nn œœœœ Ó ‰ b œ œœœ
+
+
+
+? œœœ b œœœ ... b œœœ # œœœ œœœ œœœ b œ . œœœœ b œœ œœ ... . c œ Œ œ œ ‰ # .. œ .. .. œ œ œœœœ Ó ‰ Œ ˙˙˙˙ ‰ œ .. b J
+
+
+
+Ex. 11.31 illustrates a blues progression with right hand octaves over basic three note left hand voicings.
+
+
+
+11.31 Blues chorus # b
+
+
+
+& ‰ b ˙ b œ . œ . œ Ó œ . œ Ó œ Œ œ . œ ‰ J J J J b ˙˙ œœ .. œœ .. b œœ œœ œœ œœ .. œœ b œœ .. ? b œ . b . ˙ b œ . . œ œ œ œ œ œ c F13 b b 9 b 9 B 9 F13 C7 13 F13 F7 13
+
+
+
+& b c b œ . . b œ n ˙ œ Ó b œ . œ ‰ œ . œ œ Ó ‰ Œ J J J J b b b 9 b b 9 b b D7 13 B 9 F7 9 ˙ b œ 13 B 13 F9 E œ . b œ . œ w œ œ . # œ œ œ . b œ ˙ b œ œ w b Œ ‰ œ Œ Œ œ J # œ œ J J
+
+
+
+? b b b œœ .. œœ ww b œœ b œœ .. œœ ˙˙ œœ œœ œœ . n œ b œ w œ œ . b œ ˙ b œ œ œ Œ J ‰ J Œ Œ b J # # # 9 b 9 b b 9 Gm 9 Gm 9 C7 13 F13 D7 5 G7 13 C7sus C7 F13 œ œ . . œ ˙ œ œ b œ b œ b œ # œ œ œ œ œ b Œ ‰ Œ ‰ Œ ‰ œ Œ ‰ ˙ . œ œ . b œ b œ b œ & # œ œ œ J J J J J œœ b œœ b œœ b ...˙˙˙ œœ œœ œœ n œœ œœ œœ œœ b œ b œ ? œ ...œœœ œ œ œ œ b œ œ b œ Œ ‰ Œ b ‰ J Œ ‰ J Œ ‰ J J J
+
+
+
+ACCOMPANIMENT CLASSIFICATIONS
+
+The right hand and the left hand were shown in the examples above to always be acting in concert as one unit. The two hands can behave separately like two sections in a band or orchestra, with the left hand accompanying the right hand. All accompaniment patterns can be classified into one of three categories: dialog, independent, and simultaneous. It might seem there should be more than three, but the melody and accompaniment can either be playing at different times, playing at the same time but independently, or playing at the same time. A bop line in ex. 11.32-34 shows examples of the three categories of accompaniment patterns.
+
+D I A L O G
+
+A dialog is created between the primary and secondary material when the melody is played alone and the accompaniment answers filling in the spaces between the phrases. The answers can be in the form of lines or rhythmic jabs punctuating the previous phrase or anticipating the next.
+
+INDEPENDENT
+
+The melody and accompaniment may be independent from each other, both pursuing musical goals that may or may not always rhythmically and harmonically agree. Independent accompaniment patterns include the Alberti bass patterns, ostinato figures, and repeated rhythmic patterns that establish a groove including the “Charleston Rhythm,” clave beats or montunos.
+
+SIMULTANEOUS
+
+The melody and the accompaniment may act in concert, simultaneously playing exactly the same rhythms or accenting the significant points of the melody. This accompaniment category can be very emphatic and useful for climactic phrases and sections of a piece.
+
+11.32 illustrates a type of dialog. The left hand plays primarily in rhythmic places where the melody rests. The chords jab and sharply punctuate the bop line propelling it forward. Any of these examples could easily be orchestrated for an ensemble as it is written for the piano. The top line could be played by one group of instruments (trumpet and alto saxophone) while the accompaniment could be played by another group (trombones).
+
+11.32 Bop line with Dialog accompaniment pattern
+
+
+
+& b c ‰ j œ # œ œ œ œ œ œ œ œ œœ œ œ Gm 7 C7 Gm 7 C7 j œ j
+
+n œ œ œ ‰ œ ‰ œ ‰ 3 j
+
+œ œ Œ ‰ Jœ ‰ b œ œ J
+
+
+
+? œœœ œœœœ b œœ œœœœ c ∑ Œ ‰ œ Ó œ ‰ J Œ Ó ‰ Œ Ó b ‰ J J J
+
+
+
+b œ j œ œ œ ‰ œ ‰ œ œ n ‰ œ œ œ F b # B 7 G 7 3 3 ° Am7 D7
+
+& œ œ œ œ Ó œ œ œ œ ‰ J J œ œ œ œ # œ J
+
+
+
+? œœ b n b œœ œœœœ œœœ # œœœœ # n œœœœ Ó ‰ œ Œ ‰ œ ‰ Ó ‰ J Œ Ó Ó œ ‰ b J ‰ J J J
+
+
+
+There are times when the accompaniment is used to set up a groove or rhythmic bed for the primary material. An ostinato bass line, specific Latin grooves based on the clave beat, or a montuno are examples. In a jazz style, the rhythmic pattern may be the Charleston beat or a variation where the chords anticipate each downbeat. The European conception of where these chords occur would be on the downbeat of beats one and three. In Ex. 11.33, each chord is anticipated, arriving on the upbeats of beats four and two, coming right after the backbeats. Practice playing the left hand groove with the metronome on two and four. Imagine the metronome is a swinging hi-hat playing the backbeats. The chords should sound right after the backbeats. When this groove is established, try adding the melody and playing other independent lines while keeping the upbeat groove constant. There are great examples of this groove in passages by Wynton Kelly, Red Garland and others. A pianist who learns this pattern develops rhythmic independence.
+
+
+
+11.33 Bop line with Independent accompaniment pattern
+
+
+
+Gm 7 C7 Gm 7 C7 j œ j œ œ œœ œ œ
+
+& œ ‰ œ # œ œ œ œ œ œ n œ b c ‰ j œ ‰ œ ‰ œ 3 j
+
+œ œ Œ ‰ Jœ ‰ b œ œ J
+
+
+
+? œ œ œ œœœœ œœœœ œœœœ œœœ b œœœ œœœœ œœœœ œœœ b œœœ c Œ ‰ b ‰ J Œ ‰ J Œ ‰ œ Œ ‰ J Œ ‰ J Œ ‰ Œ ‰ Œ ‰ J J J J
+
+
+
+b œ j œ œ œ F b # 3 3 B 7 G ° 7 Am 7 D7
+
+& n ‰ œ œ œ œ ‰ J œ ‰ Jœ ‰ Jœ œ œ œ œ œ œ œ Ó œ œ œ œ # œ
+
+
+
+? b œœœ œœœœ n œœœœ œ n œœœœ Œ ‰ œœœœ Œ ‰ œœœ n b # œœœœ œœœœ œ Œ ‰ Œ Œ Œ # Œ ‰ b ‰ J ‰ J ‰ J Œ J ‰ J J J
+
+
+
+The emphatic quality of the simultaneous accompaniment pattern lends itself to climactic phrases. It can be overbearing if used to often, and seeks the release of its unrelenting energy. Excellent examples of this accompaniment concept can be heard in improvisations by Bill Evans and others.
+
+11.34 Bop line with Simultaneous accompaniment pattern
+
+
+
+Gm 7 C7 Gm7 C7 j œ j j œ œ œ œ œ œ
+
+& # œ œ œ œ œ b 3 c ‰ j œ ‰ œ ‰ œ œ ‰ œ œ n œ œ œ Œ ‰ Jœ ‰ b œ œ J
+
+
+
+? œ œ œœœœ œœœœ œœœœ œœœœ œœœ œœœ œœœ œœœœ b œœœœ œœœœ œœ œœ œœ œœ c œ Œ ‰ œ Œ œ ‰ œ œ ‰ œ ‰ b ‰ J ‰ J ‰ J Œ J J J
+
+F b # B°7 3 3 7 G Am7 D7
+
+& œ ‰ j œ œ œ œ Ó œ œ œ œ b œ œ œ œ œ œ n œ œ œ œ ‰ J œ ‰ Jœ ‰ Jœ # œ
+
+
+
+? œœœœ œœœœ ‰ œœœœ ˙˙˙˙ 3 œœœ n œœœ œœœ œœœ b œ # œ œœœœ œœœœ œœœœ œ Œ # œ Œ Ó b ‰ J ‰ J Œ ‰ J ‰ J
+
+
+
+Using a variety of different accompaniment patterns can help generate the excitement and drama of an improvisation or arrangement. During his improvisation on Freddie Freeloader, Wynton Kelly employs each of the accompaniment pattern. (Kelly’s entire improvisation is shown in chapter 18). In the first chorus he employed the dialog approach, answering phrases with almost inaudible two or three note rootless shells. As the solo buily, he began playing his left hand chords independently on the upbeats of four and two. At the climatic point, he played the authoritative passage shown in Ex. 11.35. The left hand chords supported almost every note played by the right hand. The right hand line was strengthened by the octave doubling of several notes. He did not continue playing this style for long, changing back to the independent Charleston rhythm in the last measure. It is easy to imagine this powerful passage being played by a big band as orchestrated.
+
+A 11 9 3 œ b b 11.35 Climactic section of blues improvisation # œ n œ b œ œ b œ
+
+& œ œ> œ> œ œ Œ ‰ œ œ œ œ ‰ J œ J J bb n œ œ œ b œ b œ b œ c > œ œ œ œ 3 B 7 b œ œ œ b
+
+
+
+? b œœ œœ .. œœ œœ œœ œœ œœ œœ œœ œœ b œ œ n œ b œ œ œ œ œ . œ b œ œ œ œ œ œ œ c ‰ Œ bb œœ œœ b œœ œœ œœ œœ J
+
+J J ‰ J
+
+
+
+& bb n œ b œ œ b œ 3 ‰ J œ œ ‰ œ Œ b œ J n œ œ œ œb œ œ œ œn œ ¿ n œ œ œ 3 b œ œ œ 3 3 n œ b œ b œ œ œ œ b œn œb
+
+
+
+? b œœ œœ œœ œœ œœ œ n œ œ œ œ b œ œœb œœ Œ b ¿ œœ ¿
+
+bb ∑ ‰ Ó J
+
+
+
+ARRANGING VOICINGS in BRIEF
+
+When students begin an arrangement for big band, their first concern is usually big voicings. Students will sit and search for the ultimate chord for each individual note of a piece. The flaw in this conception is that instead of thinking horizontally, they are thinking vertically. The music will eventually be heard horizontally. One student, after hearing his arrangement played, and asked why it seemed so heavy and sluggish. The sluggishness was not because of a tempo beyond the reach of the band. The sluggishness was a result of too much emphasis on voicing and not enough on linear development. Each melody note of the piece was thickly voiced from the top to the bottom. On the bottom of each voicing was a bass trombone, a baritone saxophone and the bass playing roots. It is no wonder that the piece felt sluggish carrying all that weight. This section will discuss big band voicings for the individual sections and combinations of sections, with a warning to remember that melodic lines propel the piece, not voicings. One of the best voicings for any section is unison. Listen to eighteen first violins playing a melody in unison, or five saxes, or two trumpets and two altos saxophones, or a guitar, alto saxophone and flute playing in three octaves and decide if voicings are needed at all.
+
+SAX SOLI VOICINGS
+
+A common device for a saxophone section is to have them play a harmonized soli. Voice leading principles are not always relevant in this case. All the voices should move parallel in order to focus on the melodic contour. Identify the chord tones of the line first, then deal with the non-harmonic tones. Voicing is done from the top down from the melody note.
+
+FIVE PART BLOCK
+
+Five note block voicings are usually conceived within an octave finding chord tones from the top melodic note down. The top voice is usually doubled in the bottom voice an octave lower. These chords are agile and can move swiftly and lightly with saxophone sections. The five note block may be opened up using “drop 2” voicings where the second voice from the top is transposed down and octave. “Drop 2” voicings are usually chosen for range considerations when a line may get too high for the baritone saxophone to blend well. The melody note will still be doubled by the tenor 2 instead of the baritone. 11.36 shows a Gm7 chord with a Bb b melodic note. The chord tones for a Gm7 are G, B, D, and F. The b ninth, A, would not be a good choice in this case as it may distract from the B melody note. Begin with
+
+the melody note and find the next chord tones below. In m.2, a close position chord is shown where the b b alto 1 will play the B , the alto 2 the G, tenor 1 the F, tenor 2 the D and the B melody note will be doubled an octave lower by the baritone. A “drop 2” voicing is shown where the tenor 2 has the melodic doubling at the octave. These block voicings are common in traditional arrangements.
+
+
+
+A voicing that incorporates extra color tones is shown in m.3 of Ex. 11.36. Instead of just the Gm7 chord n tones, a C has been added for color. The chord is comprised of the G minor pentatonic scale. It is shown in close and open positions. This type of voicing may produce a more modern sound and was often used by Thad Jones and others. These colorful voicings work beautifully, but they can detract from the melody for two reasons: the extra note eliminates the melodic doubling at the octave and the extra color tones may struggle with the melody for attention.
+
+11.36 Saxophone voicings
+
+Traditional With extra color note
+
+Close Open Close Open
+
+Gm7 Gm7 Gm 7 Gm7 Gm 7
+
+
+
+& b c w ww www ww wwww www ww w ww w
+
+
+
+The Fmaj7 chord in ex. 11.37 is shown with C in the melody. The chord tones of a Fma7 are F, A, C, E and possibly G as the ninth. Close and open position voicings are shown in m.2 using just the 1-3-5-7 of the Fmaj7 chord. The root is usually covered by the bass, so it may be redundant in the saxophone section. Not having to use the root allows for a more colorful voicing to be used utilizing the upper 3-5-7-9 structure of the chord. The root can be replaced by the ninth (G). The ninth in no way conflicts with the melody note, and in fact may provide enhanced support at the interval of a fifth. Close and open position voicings without the root are shown in m.3.
+
+The melody is not doubled at the octave in m.4, instead opting for the extra color tone D. The voicing includes all the pitches of a C major pentatonic scale used as a voicing over the Fmaj7. This is a more colorful chord, but comes with the same warning as the one shown in ex. 11.36: it does not have the doubled melody and the color tones may compete with the melody for attention.
+
+11.37 Saxophone voicings
+
+Traditional with root Traditional without root With extra color note
+
+Close Open Close Open Close Open
+
+Fm aj7 Fmaj7 Fm aj7 Fm aj7
+
+
+
+& b c w ˙ ˙˙˙˙ ˙˙˙˙ ˙˙˙ ˙˙˙˙˙ ˙˙˙˙ ˙ ˙˙˙ ˙ ˙˙ ˙
+
+
+
+Here are a number of different voicings for the Gm7 and Fmaj7 chord tones. The chords marked with an ‘*’ have no root in the chord using only the upper structure. The ninth was not used in the voicing if the melody note was the root or the third as the ninth may detract from the melodic clarity.
+
+11.38 Saxophone voicings for Gm7 chord tones
+
+
+
+& b Gm 7 Gm 7 Gm7 * Gm 7 * * * œ œ œ œ œ œ œ œ œ œ * œ œ * œœ œœ œœ œœ œœ œœ œ œ œ œ œœ œ œœœ œœ œ œ œœ œœ œ œœ œœœ œ œ œœ œœœ œœ œ œ œ œ
+
+
+
+? œœ œœ œœ œœ œœ œœ œœ œœ œœ œ œ œ œœ œœ œœ œœ œœ œœ œœ œœ b
+
+
+
+11.39 Saxophone voicings for Fmaj7 chord tones
+
+
+
+b œ œ * * * * * * œ œœœ œœœ œœœ œœœ œœœ
+
+& œ œ œœœ Fm aj7 Fmaj7 Fm aj7 Fm aj7 œ œ œ œ œœœ œœœ œœœ œœœ œœœ * * * œ œ œ œœ œ
+
+œ
+
+
+
+? œœ œœ œœ œœ œœ œœ œœ œœ œ œœ œœ œœ œœ œœ œœ œ b
+
+
+
+There are more voicings available for a dominant chord due to the numerous combinations of alterations and substitutions for the ninths and fifths of a dominant chord. Ex. 11.40 is not exhaustive, but lists several possible voicings for C dominant seventh chords. The voicings are shown in close position. Dropping the second voice from the top would create open position voicings.
+
+11.40 Saxophone section voicings for C7 chord tones
+
+C9 b b b9 9 C7 C7 13
+
+
+
+& b b œ b œœœ b œœœ œœ œœœb œœ œ œœœ œœœ œ œ œœœ œœœ œ œ œœb œœ b œœ b b œœœ b œœ œ œœ b
+
+
+
+? œœ œœ œœ œ œ b œœ b œ b œœ b b œ œœ œ b œœ œœ œœ œœ œœ œœb b œ b
+
+
+
+NON-HARMONIC TONES
+
+Identify the chord tones to begin harmonizing a melody. Determine the best voicing for the chord tones before attempting to harmonize the non-harmonic tones. Non-harmonic tones may be harmonized in three ways: diatonic parallel motion, chromatic parallel motion, or tonicization by inserting a dominant or leading tone chord or a string of dominant chords before the resolution to a chord tone.
+
+DIATONIC PARALLEL
+
+The C is not a chord member of the Gm7 but occurs between the two chord tones Bb and D. The first and third chords in ex. 11.41 are voiced as Gm7 or Gm9, the chord in between moves parallel using diatonic tones. The second chord is an Am7, but is heard on the weaker beat between two Gm7 chords and does nothing to confuse the harmonic passage. The chords are shown in close and open positions.
+
+11.41 Diatonic parallel passing chords
+
+Gm 7 X Gm 7
+
+
+
+& b c œ œ ˙ œœœ œœœ ˙˙˙ ˙˙˙ œœœ œœœ
+
+
+
+? œœ œœ ˙˙ œœ œœ ˙˙ c ∑ b
+
+
+
+The Bb is not a chord tone of Fmaj7 but occurs between the chord tones A and F. The chords in ex. 11.42 move parallel using diatonic tones. The passing chord is a Gm7 between two Fmaj7 voicings. The chords are shown in close and open positions.
+
+11.42 Diatonic parallel passing chords
+
+Fmaj7 X Fmaj7
+
+
+
+& b c œ œ ˙ œœœ œœœ ˙˙˙ ˙˙˙ œœœ œœœ
+
+
+
+? œœ œœ ˙˙ œœ œœ ˙˙ c ∑ b
+
+
+
+CHROMATIC PARALLEL
+
+The notes marked with an “¿ ” are not chord tones, but chromatically lead to chord tones of Gm7. Determine the type of voicing desired for the Gm7 chord tones and approach each voice of the chord # from a half step below. Every Gm7 chord is preceded by an F m7 chord. The chords are shown in traditional close position voicings and open position voicings with an added tone.
+
+11.43 Parallel chromatic chords
+
+
+
+& b œ c ‰ # œ œ œ œ# œ Gm7 Gm 7 Gm7 j j œœœ œœœ œœ # œœ œœœ œœ X X X # ‰ œœœ œ # œœœ ‰ # n # œœœ n œœœ # n J œ # œ œœn # # œœœ
+
+
+
+? # œœ œœ œœ œœ œ œœn œœ œ œœ œœ # œ # œ œœ œœb n n œ
+
+b c n ∑ ‰ J ‰ J
+
+
+
+The line in ex. 11.44 is a sequence of ex. 11.43 for Fmaj7. Voicings should be first determined for the Fmaj9 chords and approached chromatically. Every Fmaj9 chord is preceded by an Emaj9 chord. The chords are shown in traditional close position voicings and open position voicings with an added tone.
+
+
+
+11.44 Parallel chromatic chords
+
+
+
+Fm aj7 Fmaj7 F j j œœœ œœœ œœœn œœœ œœ
+
+& b X X X c ‰ œ ‰ n n œ œ # ‰ # œ œ œ # n # # n œœœ J # # œœœ œœœ # n n n œœœ nn œœœ n œœœ # # œ n œœœ
+
+
+
+? n # œœ œœ œœ# œœ œ œ # œœ# œœ œœ œœn œœn œœ n œ # œ c ∑ ‰ J ‰ b J
+
+
+
+DOMINANT or LEADING TONE
+
+
+
+Non-harmonic tones often belong to the dominant of the primary chord. In ex. 11.45, all of the non-b # harmonic tones could belong to a D7 9 (V7 of Gm), or a F °7 (vii°7 of Gm). Pitches marked with “ ↓” are
+
+chord tones of Gm7 and anticipate the downbeats of one and three. All other voicings use the 3-5-7-9 of b # # b the D7 9, or the 1-3-5-7 of the F °7: F - A - C - E . The Gm7 voicing on the upbeat of beat four includes the root. The ninth might have been a more colorful choice, but the alto 2 would repeat the A. Having the alto move to the G retains the contour of the line which is more important than individual chords.
+
+11.45 Functional dominant & leading tone chords
+
+
+
+& b œ œ b œ Gm 7 Gm7 ↓ ↓ j ↓ b œ œ ↓ ↓ œ ↓ œ œ c Ó ‰ œ œ œ œ ‰ œ œ# œ œ Ó # œ œœ œ œ n œ # J b œ œ œœœb œ œ œœœn œœœ œœ # œœœ œœœ œ b œœ œœ œœ ? œœ œœ# œœ œœ œœ œœ œœ œœ n b c ∑ ∑ Ó ‰ J b
+
+
+
+In ex. 11.46 all of the non-harmonic tones are chord tones of a C7b9 (V7 of F minor), or a E°7 (vii°7 of F minor). The F chord tones marked “↓” are preceded by E°7 chords.
+
+11.46 Functional dominant & leading tone chords
+
+
+
+& b b œ Fmaj7 ↓ Fm aj7 ↓ ↓ j ↓ ↓ ↓ œ c Ó ‰ œ œ œ œ œ œ Ó ‰ œ b œœ œ œ œ œ œ œ œœ œ œ J b œ œœœ œœ b œ œœœ œ œœœ œœ œœœ œœœ œ b œœ œœ œœ ? c ∑ ∑ Ó œœ œœ œœ œœ œœ œœ œœ œœn b ‰ J b
+
+
+
+Functional diminished chords may have tones added that are usually a whole step above one of the chord tones These tones are derived from a symmetrical diminished and not the harmonic minor
+
+scale. Ex. 11.47 uses several diminished chords to voice non-harmonic tones. The passing tone between b # b B and G is voiced as an F °7 without added tones. The F is voiced as a B°7 with an added D and moves b chromatically down to a C7 9. All of the melody notes spell out the E°7 chord and are voiced with extra b # notes a whole step above one of the chord tones. The extra notes include a C, E , F , and A.
+
+11.47 Diminished chords with added tones
+
+Gm 7 b b 99 C7 Fmaj7 Gm7 C7 Fmaj7
+
+
+
+& b b œ b ˙ c œœœ œ œ œ œ œ œ œ Ó ˙˙˙ Ó œœœ œœœb œœœ œœ # n b n œœœ b œœœ n œ b œœœ
+
+
+
+? œœ œœ# œœn œ b œ œœ b ˙˙n œ œœb œœ œ c ∑ ∑ Ó b
+
+
+
+Not all lines need to or should be voiced. Some lines are stronger in unison or octaves. A line may move from unison or octaves to being voiced at the top or ends of phrases.
+
+11.48 Unison lines ending with harmony
+
+Bb7
+
+
+
+& bb c ‰ j œ œ b œ œœn œ œ b œœ œœ œ œ # # œ œ œ # œ # œœ nn œœ
+
+
+
+? j n œ œ b œ œœœ n œœœ œœœ œ œb œ œ œ n b œ c ‰ œ œ œ # n # œ bb n œœ b œœ
+
+
+
+Some lines lend themselves for the treatment illustrated in ex. 11.49. The line begins in unison, splits in contrary motion. The top line rises while the lower line descends creating an expanding wedge which produces a sense of growth to the passage. The widest spread between the outer voices occurs at the climax of the line.
+
+11.49 Unison lines spread in contrary motion to voicings at high point
+
+
+
+& c œ Ó œ w ‰ j œœ # œ œ œœ œœœ # n œ œœ œœ ww œ œ œ
+
+
+
+? œ œ œ # œ œ # œ n œ b œ œ œ b œ w c Ó ‰ J b œ œ w
+
+
+
+Many non-harmonic tones lend themselves to several harmonization choices. The melody note at (a.) # # in ex. 11.50 could be voiced using a functional F °7 or a parallel chromatic F m7 chord. The F (b.) is a b chord tone of Gm7 or the secondary dominant G7 and its tritone substitute D . In the first setting, an # # F °7 is used at (a.) and a Gm7 at (b.). The second setting uses the chromatic F m7 at point (a.). At (b.) a b D 7 chord is used which is both a chromatic parallel voicing and a functional tritone substitute dominant.
+
+
+
+11.50 # # Functional F °7 Parallel chromatic Fm7
+
+
+
+& b œœ œœœ œœœ Gm7 a. b. a. b. C7 Gm7 C7 j j œœ œœœ œœœ
+
+œœ ‰ ∑ ∑ œœb œœœ œ œœ ‰ œœ# œœœ œ
+
+
+
+? œ œœ œœ b b œœ œœ œœ œœ œœ œœ œ œ œ œ œ
+
+b # œœ œ œ # œœ ∑ ‰ J ‰ J ∑
+
+
+
+MELODIC LINE SHOWN with OPTIONS
+
+Since there many harmonization possibilities, it would be useful to examine a number of options for a common line.
+
+11.51a Basic line
+
+
+
+Gm 7 C7 F œ œ œ
+
+‰ a. 3 b. c. j œ œ œ # b œ œ
+
+& b Ó œ œ # œ
+
+
+
+This melody could be harmonized with four voice blocked with the melody doubled at the octave or five voices with added color tones in the style of Thad Jones. The three non-harmonic tones (a., b., and c.) could be treated in the following methods:
+
+
+
+a. # (1) Parallel chromatic: Fm7 moving up to Gm7. b # (2) Functional dominant or leading tone: Gm7 preceded by a D7 9 or F°7.
+
+b. (1) Parallel chromatic: B7 moving up to C7. b (2) Secondary dominant: G7 or tritone substitute dominant, D 7, resolving to C. b
+
+c. (1) Parallel chromatic: G maj7 moving down to Fmaj7. b (2) Secondary dominant: C7 or tritone substitute dominant G 7, resolving to Fmaj7.
+
+
+
+11.51b illustrates all parallel motion using “drop 2” four part voicings with the melody doubled an oc-# tave lower by the tenor 2. Non-harmonic tone treatment: (a.) parallel chromatic motion: F m7 up to b Gm7; (b.) parallel chromatic motion: B7 up to C7; and (c.) parallel chromatic motion: G maj7 down to
+
+Fmaj7. 11.51c illustrates all dominant functions using “drop 2” four part voicings with the melody dou-# bled an octave lower by the tenor 2. Non-harmonic tone treatment: (a.) functional vii°7/ii: F °7 to Gm7; b (b.) secondary dominant: D 9 as a tritone substitute for G7 resolving to C13; and (c.) secondary domi-b nant: G 9 as a tritone substitute dominant for C7 resolving to Fmaj9.
+
+
+
+11.51b “Drop 2” four voice 11.51c “Drop 2” four voice using °7
+
+using parallel chromatic motion & dominant substitutes
+
+
+
+& c Ó ‰ œ œ œœœ b j # œ b 3 Gm7 C7 F 3 Gm7 C7 F œ œ œ œ b œ n œ œ œœœn œ œœœ b # œœœb œœœ œœ œœ œœœn Ó ‰ j œ œœœ b n œœ n œœ œœ œœ b œ œœœ # œœ œœœn
+
+# œœœ œœœ œœœ# œœœ#
+
+
+
+? a. 3 c. b. c. œœ œœ œœb œœ œœ œœ# œœ œœ œœb œœn 3 œ œœ œœ b. a. b œœ œœ œœ b œœn œ œœ œœ # œ n œ # œ n œ œ b œ c Ó ‰ Ó ‰ b J J
+
+
+
+There is a slight difference between ex. 11.51b and 11.51.d. Ex. 11.51b uses four distinct voices with the
+
+melody doubled at the octave; e. 11.51d uses five distinct voices. Non-harmonic tone treatment: (a.) par-# allel chromatic motion: F m7 up to Gm7; (b.) parallel chromatic motion: B7 up to C7; and (c.) parallel b chromatic motion: G maj7 down to Fmaj7. 11.51e harmonizes the passage using the same principles as
+
+shown in ex. 11.51c but eliminates the melodic doubling in favor of a fifth voice. Non-harmonic tone # b treatment: (a.) functional vii°7/ii: F °7 to Gm7, (b.) secondary dominant: D 9 as a tritone substitute for b G7 resolving to C13; and (c.) secondary dominant: G 9 as a tritone substitute dominant for C7 resolving to Fmaj9.
+
+11.51d “Drop 2” four voice 11.51e “Drop 2” five voice using °7
+
+using parallel chromatic motion & dominant substitutes
+
+
+
+& Ó ‰ j b œœœ b œœ n œœ œœ b j 3 Gm7 C7 F 3 Gm 7 C7 F œ œ b œ n œ œ Ó ‰ # œœœ œœ œœœ œœ œœœ œ b # œ œœœb œœœn œœ œœœn # œ œœ b œ œœœ œœœn
+
+# # œœœ # œœ œœ n œœœ n œœœ œœœ
+
+
+
+? œœ œœ œœ œœ œœ œ # œœ œœ œœ 3 b. œ b œœ c. a. œœ œœ 3 œœ œœ œœ œœb b. b œœ œœ œœ b œœ c. œœ a. œœb Ó ‰ Ó ‰ b J J
+
+
+
+In the search for the best setting for a line, do not rule out simplicity for the sake of dense harmony. The setting in ex. 11.51f is quite useful. The melody is set as a single line over four voices providing a harmonic foundation.
+
+
+
+11.51f Single line with harmonic accompaniment
+
+
+
+G m7 C7 F œ œ œ b œ
+
+& œ œ # b 3 œ # œ œ œ Ó ‰ j
+
+œ
+
+
+
+? œœ b œœ œœ œœ œ œ ∑ ‰ œœ œœ ‰ b œ œ J
+
+
+
+Is there much difference in the previous settings that the listener will be able to discern? Maybe not. The listener may only remember the top line rather than some dense, incredibly “hip” voicing on the upbeat of two screaming by at 288 on the metronome. If the listener only comprehends the top melody line, then they have perceived the most important part of the piece. That is the important thing to remember: place the melody in the best setting and only do things that enhance and nothing that detracts from the melody. To make a decision about the best setting for a line, the following things may be considered:
+
+• The forward flow and melodic integrity: Does the setting enhance the primary lines? Does it help or hinder the forward flow?
+
+• Where does it occur in the arrangement: Nearer the beginning may need to be simpler and towards the end may want to gradually become more complex.
+
+• Context: How will a particular setting blend or contrast with what came before and what comes next?
+
+• Inner parts: Which settings lend themselves to the smoothest voice leading. Inner parts that are too awkward may detract from the melody and the forward flow.
+
+Some harmonization concepts may be applied to several notes in the passage. The line from ex. 11.51
+
+below is extended by a measure and uses extended chromatic parallel motion and dominant cycles. The # b Gm7 is chromatically preceded by the F m7 chord. The C7 is twice preceded by a D 7 chord, which is
+
+both parallel chromatic motion and a functional dominant substitute. The C7 in m.3 is preceded chro-b matically by a B 7 and a B7. The last six chords all point to the F7 through a series of dominants. Begin a harmonization like this from the destination chord and work backwards to the beginning point. The last chord is F so the preceding dominant must be C7. The dominant of C is G7, so it must be preceded by a D7. The dominant of D is A whose dominant is E7. All of the inner voices move smoothly, and while they may be a bit difficult to sing, the can be easily played by a saxophone section. The chromatic tones are shown below according to vertical chord spellings. If this passage was copied out for individ-
+
+ual instruments, enharmonic spellings should adhere to linear considerations. In beat two of the second b n b measure below, an E is in the melody resolving up to the E . The E was chosen to help visualize its rela-b # n tionship as the ninth of D 9. It should be written as a concert D leading to E in the individual part. In order to avoid awkward repeated tones, some inner voices may cross as indicated by the lines in m.2.
+
+11.51g Extended chromatic and dominant devices
+
+
+
+& œœ n œœ œœœ œœœn œœ n œœ b œ œœœ œœ # œ # œœ n œœ b n œ œ œ œ œœ b œœ œ # œ n œ b n œœ # œœœ œœœ# b j œ b c Ó ‰ œ b œœ n œœ œ b œœ F # b b b m 7 Gm 7 3 D 7 C7 D 7 C7 B7 B7 C7 E7 A7 D7 G7 C7 F7 œ # œ n œ n œ b œœ œ
+
+
+
+? # œ n œ # œœb œ b œœ œœ 3 œœ œœ œœb b œœ œ œœ œœ œœn b # œœ œœ œœn # n œœn œ n œœ œ œœn œœn
+
+b c b Ó ‰ J
+
+
+
+BRASS VOICINGS
+
+Brass voicings are constructed from the top melodic pitch down as were saxophone voicings. There are two basic styles for combining the trumpets and the trombones. A more traditional approach is for the trombones to play an octave lower exactly the same thing as the trumpets. A more contemporary sound may have them playing independent parts of the chord. Some of the simpler combinations are shown in Ex. 11.52. The chord at (a.) would sound bland for a jazz chart. It can be improved by opening the chord up and adding a thirteenth as at (b.). The chords c., d., and e. illustrate matching voicings played by both sections. The root may be used in the lowest trombone as at f., g., and h., but is best suited for the end of a phrase. Using roots voiced low can be powerful during emphatic jabs, but can make the line feel sluggish if used too often.
+
+11.52 Brass voicings for C7
+
+a. b. c. d. e. f. g. h. i. j.
+
+
+
+TRUMPETS: ww w ww w w www b ww ww www & w www www ww www www www ww w w w
+
+
+
+TROMBONES: w ww w ww www www ww ww ww ww ww www ? ww www b w ww ww ww ww w
+
+
+
+One method for creating more interesting combinations and colorful chords is to voice the trumpets in various triads over the traditional chords in the trombones. Triads resonate well because of the physics
+
+laws of the overtone series, and this is true even when the superimposed triad does not agree with the b b underlying structure. An A major triad (a. and e.) over a C7 chord creates a C13 9. The A major triad # b # b # (b. and f.) yields the 9 and 13 over a C7 chord. An F major triad (c. and g.) creates a C7 with a 5 or b #
+
+11 and a 9. A D major triad (d. and h.) creates a C9 11. Notice that the fifth is often not used in the # # b
+
+trombones so as not to disagree with the 5, 11, 13 or 13.
+
+11.53 Brass voicings for C7 using triad superimposition
+
+a. b. c. d. e. f. g. h.
+
+TRUMPETS:
+
+
+
+& b # # www b b n www www # # # www b b n www w b w # www # # www # w w b w # www w # w # w
+
+
+
+TROMBONES: b b b ww ww b ww n ww b ww www b ww ww b ww ? b ww b ww ww ww w ww ww
+
+
+
+Tighter, close position voicings are more agile. Voicings with large spreads do not move briskly, but are quite effective as punctuation during and at the end of phrases or sections. The first three voicings would be useful during more rapidly moving lines; the last two for the culmination of a phrase. The first three illustrate again the idea of the trombones mimicking the trumpets at the octave. The root is not included in the first three voicings, since it would appear in the bass part. These chords are Fmaj9 constructed of the 3-5-7-9 of the chord.
+
+11.54 Brass voicings for Fmaj7
+
+TRUMPETS:
+
+
+
+& b www www ww www w www ww w w w
+
+
+
+TROMBONES: www ww www
+
+? w w w w w ww w w
+
+b w w w Several voicings are shown below for Gm7. Chords a.-f. are suitable for moving lines and assertive statements. Chords g. and h. are better for the conclusion of lines or bold jabs, due to the wide range of the voicings and the root on the bottom. Chords b. and c. are almost the same, except c. has the ninth, a more colorful note, instead of doubling the root. Chords d., e., f., and h. illustrate the use of a triad voiced in the trumpets over the fundamental chord in the trombones. The F triad creates a Gm11 chord.
+
+11.55 Brass voicings for Gm7
+
+a. b. c. d. e. f. g. h.
+
+
+
+TRUMPETS: www www ww b w ww www www & w ww ww www
+
+ww www ww w w w w
+
+
+
+TROMBONES: www ww www www ww www ww ? w w ww ww w ww w w w w w w
+
+b w w w
+
+
+
+11.54 shows the triadic superimposition formulas over a turnaround in the style of Thad Jones. The first
+
+Dm7 chord is voiced identically in the trumpets and trombones. The next four chords all feature paral-# b lel triads over the fundamental voicings in the trombones. The A over a G7 creates a G9 11. The A over b b # b b b the C becomes a C7 ( 9/ 13). The two chords are sequenced creating an F9 11 and a B 7 ( 9/ 13). The bass and fifth trombone are playing the roots. The next two lowest notes on the four dominant chords were the third and seventh. Stacking triads and color tones over a dominant chord works best when the tritone is on the bottom helping identify the basic dominant chord quality.
+
+
+
+11.56 # # # 11 b 9 # 11
+
+
+
+TRUMPETS: b b 9 Dm 7 G9 C7 13 F9 B 7 13 n # ˙˙ b ˙˙ n œœ ... b b œœ # & bb ˙˙ b ˙˙ b n œœ . c b œœ œœœœ Œ J j
+
+
+
+TROMBONES: b n ˙˙ ˙˙ œœ œœœœ n # n ˙ ... b œœœ ? ˙˙ n ˙ b œœ . c Œ œ bb œ . œ ˙ BASS: œ ˙
+
+
+
+The chords moved parallel up a half step to harmonize the upper neighbor tone in ex. 11.57 from Thad Jones. He managed to keep the trumpet triads moving in half-steps when the chord moved to the domi-
+
+nant. The basic progression was Dm7 - G7 - Cm7 - F7. The F triad over the Dm7 yielded the primary b chord tones 3-5-7. When the F triad moved down a half-step to E over the G7 it created a colorful G13 9 chord. This was sequenced for Cm7 - F7 in the second measure. The widest spread voicings with the lowest notes were the ones at the end of the eighth note lines.
+
+
+
+11.57 b b
+
+
+
+Dm 7 9 9 G13 Cm 7 F13 œœ œœ œœ œœ œœ œœ œœ œœ b œœ
+
+TRUMPETS: b # # # n n b n # b bb œœ nn Œ ‰ œœ œœ b nn & # œœ n # œœ n œœ # œœ b Ó n œœ # J œœ
+
+
+
+TROMBONES: œœ œ b œ b n b œœ œ œœ œ # œ n œ nn œœ n n œœ b b œœ nn œœ b b œœ œœ ? œ œ œ œ œ œ Œ ‰ Ó œ # œ n œ bb œ œ œ J
+
+
+
+Triads are used in this turnaround leading to F. An F triad is imposed over an A7 to create an A7b b 9/13; b b b # b b b b B triad over the A 7 creates an A 9 11; E triad over the G7 creates a G7 9/ 13; A over the C7 creates a b b # C7 9/ 13; and the G over the F7 creates an F9 11.
+
+11.58
+
+
+
+TRUMPETS: A7 b# # b # # 9 b 9 9 11 b b11 13 A 9 G7 13 C7 13 F9 b ˙˙ ˙˙˙ b ˙˙ ˙˙˙ b ˙˙ ˙ n www b ˙ & ˙˙ w
+
+
+
+TROMBONES: b ˙˙ ˙˙ b n ˙˙ b ˙˙ ww ˙ b ˙ ? ˙ ˙ b w b ˙ b ˙ ˙ w ˙
+
+
+
+The chord shown in ex. 11.59 is composed of two fully diminished seventh chords; one for the trumpets b b # b n and one for the trombones. The result is a B 7 with a 9, 9, 5, and a 13. This chord is sometimes called b the “Duke” chord [and jokingly referred to as B “fully demolished.”] It is often used at the end of big sections or the end of the piece.
+
+11.59
+
+
+
+TRUMPETS: B b 7 ^ œœœ
+
+& bb # n œ œ Œ Ó
+
+
+
+TROMBONES: b b œœœœ
+
+? Œ Ó bb
+
+œ
+
+
+
+The concept of using dominants and dominant cycles of can be illustrate beginning with this simple b line. The original harmony might call for a basic ii7 - V7 progression leading to the B 7.
+
+
+
+
+

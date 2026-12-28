@@ -1,0 +1,4596 @@
+Contents i
+
+
+
+
+
+CONTENTS
+
+
+INTRODUCTION ........................................................................... vi
+
+I. REVIEW of BASIC THEORY MATERIALS............................................... 1
+
+II. RHYTHM ..................................................................................... 14
+
+III. BASIC TONALITY .......................................................................... 60
+
+IV. TRIADIC GENERALIZATION............................................................ 77
+
+V. DIATONIC HARMONY................................................................. 103
+
+VI. HARMONIC PROGRESSION.......................................................... 116
+
+VII. HARMONIC ANALYSIS ................................................................. 147
+
+VIII. HARMONIC SUBSTITUTIONS & TURNAROUNDS............................ 167
+
+IX. HARMONIC SPECIFICITY.............................................................. 195
+
+X . COMMON MELODIC OUTLINES.................................................... 240
+
+XI. HARMONY: OVERVIEW of VOICINGS ............................................ 280
+
+XII. MODES & MODAL FRAMEWORKS ................................................. 319
+
+XIII. QUARTAL HARMONY.................................................................. 341
+
+XIV. OTHER SCALES & COLORS ........................................................... 349
+
+XV. EXTENDED TERTIAN STRUCTURES & TRIADIC SUPERIMPOSITION... 389
+
+
+
+XVI. PENTATONIC APPLICATIONS ....................................................... 407
+
+XVII. COLORING “OUTSIDE” the LINES & BEYOND................................ 413
+
+XVIII. ANALYSIS: the BIG PICTURE.......................................................... 424
+
+XIX. EXPANDING HARMONIC VOCABULARY ........................................ 460
+
+XX. CODA........................................................................................ 474
+
+Appendix I: Reference for Chord/Scale Relationships ........................................ 475
+
+Appendix II: Elaborations of Static Harmony ................................................... 486
+
+Appendix III: Endings.................................................................................. 492
+
+Appendix IV: Composing Tips ...................................................................... 500
+
+Appendix V: Theory Applications.................................................................. 503
+
+
+
+Introduction vii
+
+
+
+INTRODUCTION
+
+PURPOSE
+
+Jazz is an aural tradition. The music is passed from one teacher to a student, from one generation to the next, not from written books, but from the tradition of personal interaction, listening and imitation. The success of this method is proven world wide. There are no etude books for Indian classical music; a student of African drumming does not run to the store to buy a copy of the well-tempered drum book. Most of the great jazz artists we listen to learned from the aural traditions and not from written textbooks. Why write one? This book is meant to be a supplement to and not a substitute for the aural musical education. This book is a resource to augment the learning experience of listening, transcribing classic jazz performances, and performing the music with peers.
+
+The book has been developed over the last ten years of teaching. I want to extend thanks to the hundreds of students who helped me determine areas that needed clarification and allowed me to formulate answers. Thanks also to Reed Kotler whose internet discussion group offered me the opportunity to offer my answers to many common questions. I appreciated the opportunity to try out parts of chapters in those electronic chats, honing my opinions in some productive (and sometimes heated) discussions.
+
+ORGANIZATION
+
+It is my contention that jazz music theory should not be separated from traditional tonal music theory. C major is C major. Music of many different styles still share fundamental building blocks. Jazz shares tonal principles, harmonic frameworks, forms, and melodic construction with tonal music from the Baroque, Classical, and Romantic periods, and with ancient folk and contemporary popular music.
+
+The book is divided into two volumes that correspond with two levels of jazz theory classes at the university level. Volume I deals with the relationship of jazz improvisation to the traditional major/minor system (Chapters 1-11). This section includes a lengthy chapter on rhythms in jazz performance. Volume II examines additions to and extensions beyond the major/minor systems (Chapters 12-17). Many of the concepts in the second section are best understood in relation to the foundation of the major/minor system. After study of the component parts of jazz, a student should be prepared to recognize how pieces fit into the whole of a jazz improvisation and be able to transcribe and analyze complete jazz improvisations. Chapter 18 provides analyses models of five well-known improvisations. Chapter 18 could be used as a graduate level jazz theory class using the transcriptions included here as a beginning. There are five appendices included at the end of Volume II which should be valuable resources for students of jazz: Reference for Chord/Scale Relationships, Elaborations of Static Harmony, Endings, Composing Tips, and Theory Applications. Students are encouraged to supplement this book by consulting the many available sources for the history of jazz, lists of representative musicians and recordings, and lists of standard jazz tunes for performance.
+
+Good music theory should describe how the music sounds. And music theory has only two rules: (1) does it sound good? and (2) does it sound good? All else is a discussion of principles: “if I do this, it sounds good; if I do that, it doesn’t.” I have tried to keep all discussions relative to the aural experience. viii Introduction
+
+
+
+There are no mathematical charts that are irrelevant to practical applications. The book’s concepts were based on personal research of jazz improvisation by outstanding jazz artists and the study of great musicians from all eras. The book includes musical examples from a wide range of sources including Bach, Mozart, Charlie Parker, Duke Ellington, Tom Harrell and Mike Stern. It is these artists who are the ultimate authority and who have determined the fundamental laws of music theory. I have never liked the distinction between an “ear player” and a “theory player.” It implies that one who knows theory is separated from the aural, and implies that one who plays by ear knows nothing of what he plays. A good player (“ear” or “theory”) knows what it is that he hears, plays by ear, and understands the concepts of what he plays. Whether he is able to articulate what it is that he does is another matter. A “theory player” who does not sound good has not used music theory well. I based this book on music theory that describes how the music sounds never loosing sight of the two rules.
+
+What about those students who define jazz as “playing what you feel” and often shun theory discussions? Art can express feelings. Without some knowledge these students wander about musically and consequently express very little. There are many skills to be mastered. I am reminded of something said by the great baseball philosopher, Yogi Berra, “If you don’t know where you are going, you might wind up someplace else.” Learning theory can give these students some direction and goals so they wind up playing what they feel instead of winding up someplace else. As a writer studies grammar and vocabulary, an improviser and composer studies music theory: to find and master the tools necessary for the goal of personal expression. Any young improviser who wants to “play what he hears” or “play what he feels” has an idea about some notes that sound good in a context. That idea is music theory.
+
+Those who do not improvise often wonder what it is that we do. This is the simplest answer to the question, “on what do we improvise?”—We improvise on the melody (paraphrasing), or improvise on the harmony (being either specific or general). A dictionary defines improvisation as “inventing with little or no preparation.” Few improvise on the melody or harmony without a great deal of preparation. Preparation for jazz improvisation can occupy a lifetime. The study of music is a never ending puzzle. One piece may be solved, but in doing so one finds it connects to a larger piece of the puzzle. When we are done with the Sunday crossword puzzle we tossed it aside; but, thankfully, music is a puzzle that can entertain and fascinate an artist for a lifetime.
+
+When I began to play, improvise and compose music, I was confronted with twelve pitches and no patterns or preconceived notions about structure. I spent years practicing and studying patterns of scales, arpeggios, melodic shapes, embellishment figurations, harmonic possibilities, and rhythms. I find I get closer to completing a circle and returning to the point where I am confronted with twelve pitches and no patterns or preconceived notions about structure.
+
+LANGUAGE & MUSIC
+
+There are numerous analogies between the musical and verbal languages. Some similarities are relevant to the music learning process. Anyone who has tried to learn a spoken language as an adult can only marvel at the ease at which extremely young children learn a language. Children begin learning language in the womb. Studies in music education have also found the best time to develop the musical language is at an early age, and that the chances for developing complete musical skills diminish with each passing year.
+
+Babies only four days old can distinguish one language from another by noticing the general rhythms and melodies. This confirms the relationship between musical perceptions and language. A child will imitate distinctive sounds, words and phrases before linking them to any meaning. Around age one, meanings are associated with words and single words appear in their speech. By age three they are analyzing grammar and recognize that sentences are constructed from noun phrases (“The big bad wolf”) and verb phrases (“ate the grandmother”). As they advance and mature, they construct sentences using this common grammar to express independent and individual thoughts. At the point when the child be-
+
+Introduction ix
+
+
+
+gins reading, the reading material is much more elementary than the child’s aural languages skills, and they work to balance the two skills.
+
+This is the opposite of the musical learning experience for so many children. The first day with an instrument is often spent looking at whole notes on a page. By the time many students attempt to understand the aural significance (the real musical language!) they are past their prime learning period. While their reading skills may be quite advanced, many of these students attach little actual musical meaning to what they have been trained to reproduce. At the age when training the ear is finally stressed, it is often more difficult to ever achieve any balance.
+
+Children can distinguish noun and verb phrases and individual words even though language is not spoken one . . . word . . . at . . . a . . . time. Language, like a musical line, is often a nonstopstreamofsound. So often a musical student will attempt melodic dictation trying to hear each individual note of a phrase rather than trying to hear groups of notes analogous to noun and verb phrases. A child can perceive the basic meaning of “The big bad wolf ate the grandmother,” to be “wolf ate grandmother.” A music student should learn to distinguish groups of pitches in a phrase as pointing to a single pitch that is more important than the surrounded pitches. The phrase below includes all twelve chromatic pitches, yet the bracketed groups of pitches point to the three notes of the C major triad. The line is not heard as random chromaticism, but as an embellished tonal idea in the key of C major. We can hear the bracketed groups of pitches in the same way we hear noun and verb phrases.
+
+
+
+C ↓ j
+
+& c Ó œ b œ # œ œ œ n œ œ ‰ œ œ # n œ 3 ↓ b œ ↓
+
+œ œ #
+
+
+
+Identifying each pitch by its vertical alignment with the given chord provides no insight and serves no real purpose. We do not hear separate words or letters in a sentence, nor would we analyze a sentence in this way.
+
+
+
+C ↓ j
+
+& c Ó œ b œ # œ œ ‰ œ œ # n œ 3 ↓ b œ ↓
+
+œ n œ œ œ œ #
+
+#6 M7 M9 m9 1 #4 M6 m6 P5 P4 M2 A2 M3
+
+
+
+One of the characteristics of music and jazz music in particular is that the musical ideas may not be contained within the measure lines. The measure lines do not exist in music; they exist only in music notation. If melodies are highly polyrhythmic, as they are in many jazz compositions and improvisations, the melodies will often overlap the measure lines, and the notes will not align vertically with the written chord symbols. It is extremely important when listening or analyzing to realize that music is linear and not vertical. If we analyze music vertically confining the notes to neat groups of four eighth notes it makes as much sense as trying to read the sentence “The big bad wolf ate the grandmother,” as “Theb igba dwol fate theg rand moth er.”
+
+A valuable tool for teaching language is the use of memorization of common phrases. All language courses teach basic conversational, useful phrases: “how are you?” “which way to the [train station] [bathroom] [theater]?” “will you accept my credit card?” At the more advanced level, a student of language may memorize portions of great literature or important documents. (“Shall I compare thee to a summer’s day? . . ,” “We hold these truths to be self-evident . . .”) The value of this exercise is obvious: the student learns to appreciate the sound, structure and finer use of the language. The musical analogy x Introduction
+
+
+
+is also obvious: students wishing to learn the jazz language should memorize short and long phrases from important jazz improvisations in order to appreciate the sound, structure and finer use of the musical language.
+
+We diagram and analyze sentences to determine the noun and verb phrases and identify the modifiers. We diagram sentences to learn to use the basic structures to construct our own sentences. Different modifiers can be used, the sentences reordered and the potential for expression is infinite. Musical analysis can parallel this grammar exercise. Analyzing well constructed musical lines can teach us how to play our own individual lines. We can borrow the fundamental principles and shapes of a well constructed line, add or subtract decorative chromaticism and embellishments (modifiers), change the rhythmic character and create infinite lines of individual expression.
+
+Pat Metheny responded to a question about jazz improvisation and echoed the language analogy:
+
+Improvising on chord changes is a lot like giving a speech about a fairly complex subject using fairly complex grammar—there is no way you can just wing it, you have to have done a lot of research into the subject and have a pretty wide ranging vocabulary that makes the language in all its potential available to you. much in the same way that all of us are capable of kind of “improvising” our sentences without really thinking too much about verbs, adjectives, pronouns, etc. A really good improviser who has studied harmony and its implications for years can sort of just “play.” There is no getting around it, if you are serious about playing on a tune like Giant Steps or even Phase Dance for that matter, you will have to know everything there is to know about particular chords, series of chords, key changes, etc. The only way to get past the problems . . . is to practice a lot for many years and to learn all you can about music. There are no short cuts or quick fixes. (3.24.99)
+
+CONCLUSION
+
+I have written three books with the goal of making it easier for students to learn all they can about jazz music. The books are certainly not short cuts or quick fixes, but companions for many years of practice and study. This theory book was to have been the first that I published, but I spent so much time on Chapter 10 on common melodic outlines that it became a book itself, Connecting Chords with Linear Harmony. Comprehensive Technique for Jazz Musicians is meant to be the practice room companion to this theory book, though published first. Jazz Theory Resources can provide theoretical explanations and suggestions that may be pursued in the practice room and provide insight into the organization of jazz improvisation and composition. Music is more than the sum of the parts. This book is just about “some” of the parts.
+
+
+
+I. REVIEW of BASIC THEORY MATERIALS
+
+
+
+This book assumes the student is more than familiar with the basics of music theory: the notes of the staves, intervals and inversions, tertian chord construction, notation principles, key signatures and the order of accidentals. There are a number of good books which were designed to teach these basics. This chapter reviews a few of the fundamentals in the interest of clarity.
+
+
+
+CHROMATIC SCALE
+
+
+
+The one scale that all jazz musicians use is the chromatic scale. It is shown below written ascending and descending. Altered notes want to continue in the direction in which they have been altered. Sharps in-
+
+dicate a raised note and the direction it wants to resolve. Flats indicate a lowered note and the direction n it wants to resolve. Accidentals, when written correctly, make lines easier to read. The note above C is # b not always a C . It may be a D under certain circumstances. If a line moves up from C to D through a # chromatic note, that note is C , indicating the alteration and the direction of the resolution. If a line b moves down from D to C through a chromatic note, that note would be D , indicating the alteration and the direction of the resolution.
+
+
+
+& œ # ˙ œ b œ œ ˙
+
+
+
+Chromatic Scale: Difference in ascending and descending
+
+
+
+& ˙ ˙ ˙ ˙ ˙ ˙ ˙ b # ˙ ˙ b ˙ ˙ # ˙ ˙ b # ˙ ˙ ˙ ˙ ˙ ˙ b ˙ ˙ # ˙ ˙ b ˙ ˙ # ˙
+
+
+
+? ˙ ˙ ˙ ˙ ˙ ˙ ˙ ˙ ˙ b # ˙ ˙ b # ˙ ˙ b # ˙ ˙ ˙ ˙ ˙ ˙ b ˙ ˙ # ˙ ˙ b ˙ ˙ # ˙
+
+
+
+INTERVALS & INVERSIONS
+
+Intervals, the distance between two pitches in a melody line or in a chord, are primary musical building blocks. It is important to understand their construction and their individual sounds. Intervals are easier to understand and hear in the context of actual music, but a review of the principles here will expedite understanding material presented in this book.
+
+To find the intervals between two pitches count the first as one and continue to the second pitch. For example, the interval from D up to F is a third: D (1) - E (2) - F (3). If the interval is inverted, D down to F or F up to D, the interval is a sixth: D (1) - E (2) - F (3) - D (4) - E (5) - F (6), or F (1) - G (2) - A (3) - B (4) - C (5) - D (6).
+
+
+
+The presence of accidentals does not change the numeric value of intervals. Db n to F and D to F are b n both separated by the interval of a third: D to F is made of four half steps and is a major third; and D to F is made of three half steps and is a minor third.
+
+Intervals will have different qualities depending on the number of half steps. Seconds can be minor, major or augmented. Thirds are usually either minor or major. Octaves, fourths and fifths are diminished, perfect or augmented. Sixths can be minor, major, and sometimes augmented. Sevenths are usually minor or major.
+
+All intervals can be inverted as shown below. Inverted intervals added together equal 9:
+
+Unison (1) Octave (8)
+
+Second (2) Seventh (7)
+
+Third (3) Sixth (6)
+
+Fourth (4) Fifth (5)
+
+Interval qualities are inverted as shown below:
+
+Major Minor
+
+Perfect Perfect
+
+Augmented Diminished
+
+An inverted third becomes a sixth and a major becomes a minor, so a major third inverts to a minor sixth. Spelling makes an considerable difference in analyzing intervals. The pair of intervals and their inversions below will sound the same, but are spelled and should be analyzed distinctly. An augmented second has the same number of half steps as a minor third, but the letter names of the pitches decide the numerical interval. Any C to any D is the interval of a second and therefore inverts to a seventh; any C to any E is a third and therefore inverts to a sixth.
+
+
+
+& b ˙ b ˙ # ˙ # ˙ ˙ A2 d7 m3 M6 ˙ ˙
+
+˙
+
+
+
+Intervals and spelling will be easier to understand with discussion of scales. Scales are made of intervals, and intervals come from scales.
+
+MAJOR SCALE CONSTRUCTION
+
+There are two ways of understanding the construction of a major scale. The major scale can be defined as intervals relating to tonic or intervals relating to adjacent pitches.
+
+C major scale shown with intervals relating to tonic pitch:
+
+P8
+
+M7
+
+M6
+
+P5
+
+P4
+
+M3
+
+
+
+& M2 ˙ ˙ ˙ ˙ ˙ ˙
+
+˙ ˙
+
+
+
+? ˙ ˙ ˙ ˙ ˙ ˙ ˙ ˙
+
+
+
+C major scale shown with intervals relating to adjacent pitches:
+
+W W H W W W H
+
+
+
+& M2 M2 m2 M2 M2 M2 m2 ˙ ˙ ˙ ˙ ˙ ˙
+
+˙ ˙
+
+
+
+? ˙ ˙ ˙ ˙ ˙ ˙ ˙ ˙
+
+
+
+In order to create the same order of intervals starting on F, it is necessary to lower the Bn b to B.
+
+
+
+Most scales have one pitch for each letter, so there are only seven pitches in the scale. It is for this rea-b # son that B is used instead of A in the F major scale regardless of ascending or descending. This avoids n # having an A and an A in the same scale. Any additional chromatic pitches that might occur it the key of F would follow the principle that altered notes want to continue in the direction in which they have been altered.
+
+W W H W W W H
+
+
+
+M2 M2 m2 M2 M2 M2 m2 ˙ ˙ ˙ ˙ ˙ b ˙
+
+& ˙ ˙
+
+
+
+? ˙ ˙ ˙ ˙ b ˙ ˙ ˙ ˙
+
+In order to create the same scale starting on G,. it is necessary to raise the Fn # to F.
+
+W W H W W W H
+
+
+
+M2 M2 m2 M2 M2 M2 m2 ˙ # ˙ ˙ ˙ ˙ ˙
+
+& ˙ ˙
+
+
+
+? ˙ # ˙ ˙ ˙ ˙ ˙ ˙ ˙
+
+
+
+MINOR SCALE CONSTRUCTION
+
+
+
+Natural or pure minor is found on the sixth degree of a major scale. A natural minor scale is related n to a major scale in the sense that they share the same pitches and therefore the same key signature. A minor is the relative minor of C major . A natural minor scale can be parallel to a major key if they share the same tonic. C minor is the parallel minor to C major. Parallel minor can be created by lowering the third, sixth and seventh degrees of the major scale.
+
+C Natural Minor - Parallel Minor to C major A Natural Minor - Relative Minor to C major
+
+
+
+& b b ˙ ˙ ˙ ˙ ˙ & ˙ ˙ ˙ b ˙ ˙ ˙ ˙ ˙ ˙ ˙ ˙ ˙ b ˙ b ˙ ˙ ˙ ˙ ? ˙ ? ˙ b ˙ ˙ ˙ ˙ ˙ ˙ ˙ ˙
+
+
+
+The natural minor scale does not have a leading tone. In order to create a dominant chord and harmonize minor keys, the seventh degree must be raised. This creates the leading tone and the interval of an augmented second between the sixth and seventh degrees. The augmented second has the same number of half steps as a minor third, but will not sound like a minor third in the scales below. The altered leading tone is added in order to create harmony with a dominant chord, and the scale is therefore called harmonic minor.
+
+C Harmonic Minor: A Harmonic Minor:
+
+
+
+& ˙ ˙ ˙ & # ˙ ˙ ˙ b b ˙ A2 A2 ˙
+
+˙ ˙ ˙ ˙ ˙ ˙ ˙ ˙
+
+
+
+? ˙ ? ˙ b ˙ b A2 A2 ˙ ˙ ˙ ˙ # ˙ ˙ ˙ ˙ ˙ ˙ ˙ ˙
+
+˙
+
+
+
+It is a natural tendency to raise the sixth and seventh degrees when ascending from the dominant to the tonic and lower them when descending. This principle was addressed concerning chromatic scales: raised pitches want to ascend, lowered pitches want to descend.
+
+A Melodic Minor:
+
+
+
+& ˙ ˙ # ˙ n ˙ # ˙ n ˙ ˙ ˙ ˙ ˙ ˙ ˙ ˙ ˙ ˙ ˙
+
+
+
+? # ˙ ˙ ˙ n ˙ # ˙ n ˙ ˙ ˙ ˙ ˙ ˙ ˙ ˙ ˙ ˙ ˙
+
+
+
+C Melodic Minor:
+
+
+
+& n n ˙ ˙ ˙ b ˙ ˙ b ˙ ˙ ˙ ˙ ˙ b ˙ b ˙ ˙ ˙ ˙ ˙
+
+
+
+? ˙ n n ˙ ˙ ˙ b ˙ ˙ b ˙ ˙ ˙ ˙ b ˙ b ˙ ˙ ˙ ˙ ˙
+
+
+
+CIRCLE of FIFTHS
+
+
+
+Review of the circle of fifths with key signatures. There are other possible keys. Continuing around the # b circle would yield the keys of C major with seven sharps and C major with seven flats. Using the paral-b b # # # b b lel keys is advisable whenever possible. Most would prefer D (5 s) to C (7 s) and B (5 s) to C (7 s).
+
+C major/A minor
+
+F major/D minor G major/E minor b
+
+0 #
+
+b 0 #
+
+1 1
+
+B major/G minor b D major/B minor
+
+2 b # 2
+
+
+
+E major/C minor b # b # A major/F minor 3 3
+
+
+
+4 b # 4
+
+A major/F minor b # Emajor/C minor
+
+5b # 5
+
+b #
+
+6 6
+
+b b #
+
+D major/B minor B major/G minor
+
+G major/E minor b # # b F major/D minor
+
+SCALE DEGREE NAMES
+
+Commonly used names for the steps of any scale:
+
+
+
+& Tonic Supertonic Mediant Subdominant Dominant Submediant Subtonic Leading Tone b ˙ n ˙ ˙ ˙ ˙ ˙
+
+˙ ˙
+
+
+
+? ˙ ˙ b ˙ n ˙ ˙ ˙ ˙ ˙
+
+
+
+The names were derived from their relationship to tonic. This is important to understand as it shows the importance of learning pitches as they relate to the home pitch, and not as they relate to adjacent pitches. This principle will have great significance regarding hearing tonal music. A subdominant is not named for being the pitch below the dominant, rather it is named for because it is the pitch a fifth below the tonic.
+
+
+
+Dominant Mediant Supertonic
+
+
+
+& ˙ ˙ ˙ œ œ˙œ œ
+
+? ˙ Tonic œ œ œ b ˙ n ˙ ˙ œ˙œ
+
+
+
+Subdominant Submediant Subtonic Leading Tone
+
+
+
+KEY SIGNATURES & ORDER of ACCIDENTALS
+
+Key signatures and the order of accidentals should be memorized.
+
+
+
+C major/A minor # b No s/Nos b b F major/D minor 1 B b b b b B major/G minor 2 B , E b b b b b E major/C minor 3 B , E , A b b b b b b A major/F minor 4 B , E , A , D b b b b b b b b D major/B minor 5 B , E , A , D , G b b b b b b b b G major/E minor 6 B , E , A , D , G , C # # # # # # # # # F major/D minor 6 F , C , G , D , A , E # # # # # # # B major/G minor 5 F , C , G , D , A # # # # # # E major/C minor 4 F , C , G , D # # # # # A major/F minor 3 F , C , G # # # D major/B minor 2 F , C # # G major/E minor 1 F
+
+
+
+COMMON NOTATION ERRORS
+
+The principles and rules of notation are designed to make the music easier to read. Here are a few common errors. Correcting them will make homework assignments, solo transcriptions, arrangements and compositions easier to read.
+
+STEMS
+
+Notes above the middle line of any clef have stems down, below middle line have stems up.
+
+Correct stems: Incorrect stems:
+
+
+
+& c œ œ œ œ œ œ œ œ
+
+
+
+? œ œ c œ œ œ œ œ œ
+
+
+
+NOTE ALIGNMENT
+
+Check the vertical alignment of notes. If two notes occur at the same rhythmic place, it should be visually reflected on the page. The notes in the second measure below are not aligned vertically as they are in the first measure, making it difficult to tell which notes are to be played together.
+
+Correct vertical alignment: Incorrect vertical alignment:
+
+
+
+& c œ œ œ œ œ œ œ œ
+
+
+
+? œ œ c œ œ œ œ œ œ
+
+
+
+ACCIDENTALS
+
+Accidentals should precede the notes in the corresponding space or on the line as in the first measure.
+
+If they are placed arbitrarily before the note, as in the second measure, it makes reading difficult. The b accidental should never follow the note: in a paragraph we may write “B ,” but in the staff it should be b written “ B.”
+
+
+
+Alignment of Accidentals:
+
+
+
+& œ b b œ œ œb œ œ œ œ b Accidentals should follow the logic of the chromatic scale. For raised notes: use sharps, for lowered notes: use flats. Accidentals that indicate modulations should be used when appropriate rather than their enharmonic equivalents.
+
+The first two measures of the example below are drawn from a published transcription of a Charlie
+
+Parker improvisation. The second two measures is a preferable version. The change in the first measure n b # b # from D to D might seem correct since the flat lowers D. However, the C is preferable to the D . The C
+
+is a tone that indicates the modulation from the key of F to the key of D minor, is the leading tone to D b minor, and is the third of the indicated A7 chord. A D is meaningless in this context. Would it be the b diminished fourth of the A7 chord and the lowered tonic of D minor? The A , as a lowered note, wants b n b to move down. It slows down reading when the A is followed by an A : the A indicated downward mo-n n tion which was contradicted by the A . The A should have had a courtesy accidental in the first two # n # measures. The courtesy accidental is unnecessary with the use of G . A G followed by a G indicates up-n # # ward resolution, and allows anticipation of the A . Using the C and G also avoids having repeated n b b n pitches of the same letter name: D to D and A to A .
+
+Ambiguous Accidentals: Preferred Notation:
+
+
+
+& b œ œ œ œ œb œ œ œb Eø7 A7 Dm7 Eø7 A7 Dm 7 œ œ œ œ œ œ œ œ œ œ # œ œ
+
+#
+
+
+
+BEAMING
+
+For instrumental writing in common time, beam eighth notes in groups of two or four, and beam sixteenth notes in groups of four.
+
+
+
+c Û Û Û Û Û Û Û Û or: Û Û Û Û Û Û Û Û Û Û Û Û Û Û Û Û
+
+
+
+Beam eighth notes in groups of two, and sixteenth notes in groups of four, when writing for instruments in triple meter.
+
+
+
+3 Û Û Û Û Û Û Û Û Û Û Û Û Û Û Û Û Û Û 4
+
+
+
+The time signature 6 3 has the same number of eighth notes as , but the subdivisions should be grouped
+
+8 4
+
+differently to indicate the pulse difference. 6 indicates two beats per measure so eighth notes should be
+
+8
+
+grouped in threes and sixteenth notes in groups of six.
+
+
+
+6 Û Û Û Û Û Û Û Û Û Û Û Û Û Û Û Û Û Û 8
+
+IMAGINARY MEASURE LINE
+
+Observe an imaginary measure line between beats two and three in common time when subdivided by eighth notes, between every beat when subdivided by sixteenth notes.
+
+The top line notation is preferred to that on the bottom in the following examples. The notation on the bottom line while mathematically correct is more difficult to read because the imaginary measure line principle is not observed, making it difficult to see the separate beats in the measure. Make the notation as easy to read as possible. If musicians have to stop a rehearsal and to count out the notes in the measure, then there was probably a more logical way to notate the rhythms.
+
+Top line preferred to the bottom line:
+
+
+
+Û . . Û Û Û Û Û Û Û Û Û Œ Û Û Û
+
+J J
+
+
+
+Û . . . . Û Û Û Û Û Û Û Œ Û Û
+
+J J
+
+
+
+Top line preferred to the bottom line:
+
+
+
+Û . . Û Û Û Û Û Û Û Û Û ‰ Û Û Û
+
+J
+
+
+
+Û . . . . Û Û Û Û Û Û Û ‰ Û Û
+
+
+
+II. RHYTHM in JAZZ PERFORMANCE
+
+The rhythmic language is the main element that distinguishes jazz from the European musical traditions. Jazz music borrowed many things from European musical traditions (major/minor harmonic systems, scales and pitch sets, instruments) but jazz has drawn much of its rhythmic heritage from the African culture.
+
+A single chapter could never begin to cover all the aspects of rhythm in musical performance. This chapter will touch on rhythmic concepts that are unique and prevalent in improvised and composed jazz performances. A basic understanding of rhythmic notation, relationships of note values, ability to accurately read and write simple rhythms is assumed. For more background, there are many other sources for basic rhythmic concepts and notation.
+
+POLYRHYTHMS
+
+No attempt will be made here to thoroughly explain the inner workings of an African drum ensemble, but some generalizations will be helpful for understanding certain aspects of jazz rhythm. In an African drum ensemble there are many different pulses occurring at once, making the music polyrhythmic. One role in the band may be to play a primary pulse on a cowbell, something we could write in Western notation as quarter notes. These quarter notes can be subdivided into two eighth notes. Another role is to suggest a second pulse which could be notated as a dotted quarter, which can be divided into three eighth notes. The two pulses will continue throughout the piece. There will probably be other pulses introduced including half note triplets, and their subdivisions of quarter note and eighth note triplets.
+
+2.1 Polyrhythms
+
+
+
+c œ œ . œ œ . œ . œ œ . œ . œ . œ œ> œ œ> œ œ œ> œ œ> œ œ œ> œ œ œ> œ œ> œ œ œ> œ œ œ> œ œ œ> Œ Ó
+
+Soloist
+
+
+
+Pulse #3 c ˙ ˙ 3 ˙ ˙ ˙ 3 ˙ ˙ ˙ 3 ˙ œ> Œ Ó
+
+
+
+Pulse #2 c . . . . œ> œ> œ œ> œ . œ> œ> œ> œ œ> œ> œ>> Œ Ó
+
+J J J
+
+Pulse #1 c œ œ œ œ œ œ œ œ œ œ œ œ œ> Œ Ó
+
+
+
+As a piece progresses, individuals may improvise rhythms suggesting combinations of the pulse; for awhile suggesting the quarter note pulse, and other times suggesting the dotted quarter pulse. The emphasis of one or the other pulse is suggested by the use of accents. These polyrhythms are probably recognized now as being a part of more than just jazz, as they have permeated the American and World pop music.
+
+SWING EIGHTH NOTE
+
+Defining a swing eighth note is to define the indefinable. As with all the material written about jazz, the real meaning is in the playing, listening and the experience. Nowhere is this more true than understanding the eighth note feel.
+
+In the European tradition, the pulse can be divided into two or into three. Quarter notes are usually divided into two even eighth notes, or three eighth notes as in a triplet. When dividing a quarter note in a swing feel into a subdivision of two, the two notes are rarely of equal value. The first eighth note in a swing feel typically has a longer duration than the second eighth note. Even eighth notes have the ratio 1:1. A dotted eighth note followed by a sixteenth note has a ratio of 3:1 and this is too much of a difference to create a convincing pair of swinging eighth notes. The jazz eighth note ratio is more commonly explained as a ratio of 2:1, as in a triplet figure with the first two eighths tied.
+
+2.2 Different ratios of subdivision:
+
+1:1 3:1 2:1
+
+œ œ . œ œ œ œ œ
+
+3
+
+Some research has been done using a computer system to time the relationship between the first and second notes in the improvisations of artists like Oscar Peterson, Sonny Stitt, John Coltrane, Miles Davis and many others. The results were tabulated and the average ratio was in the neighborhood of 58:42. This ratio can be rounded to 60:40 and then reduced to 3:2. 3:2 can be conventionally notated:
+
+2.3 Subdivision with 3:2 ratio:
+
+3:2 3:2
+
+œ œ œ œ œ . œ œ
+
+5 5
+
+This study was fascinating but it offered little help for the aspiring young jazz musician. The 3:2 ratio is difficult to read and even more difficult to teach. The best way to understand the jazz swing feel is to listen to hours of great musicians playing jazz. A close examination reveals many different concepts from one player to the next and even from one player within a single performance. There will be times when the eighths notes are perfectly even, others where they will be more like the dotted rhythms, others may fall in that indefinable area between the 3:2 and 2:1 ratios. What makes the music swing is not just the ratio of eighth notes, but the combination of forward drive, swing eighth notes, well placed accents and articulations.
+
+
+
+The best way to understand the jazz swing feel is to listen to hours of great musicians playing jazz. What makes the music swing is not
+
+just the ratio of eighth notes, but the combination of forward drive,
+
+swing eighth notes, well placed accents and articulations.
+
+ACCENTS & ARTICULATIONS
+
+Anyone who has practiced European art music has at one time practiced scales, being careful not to accent any notes, making long, smooth legato lines up and down their instruments. Classical music performance demands the refined, lyrical, legato line be performed with no accents so musicians must practice in order to perform it correctly. Part of the African music tradition is the use of irregular and sometimes unpredictable accents. The accents are a way of bringing out the polyrhythmic character of the music. The irregular accents should not be mistaken for haphazard. The music may be in march time, while the accents played by the improviser may suggest a meter or combinations of meters that actually extend over the measure line. If a line of eighth notes is played with no accents, the polyrhythmic character is lost. I heard a pianist complimenting another pianist saying he could play all the Oscar Peterson lines, but without the accents, and this, to him made him the better player. I think they both missed the point. Heavy irregular accents are part of the tapestry of jazz music. In order to play Mozart, the objective is to play smooth lines without accents. To play jazz convincingly, you must learn to control accents, not randomly, but as a part of suggesting the polyrhythmic nature of jazz.
+
+In the European model of a common time measure, beats one and three are the strong beats with beat one being the stronger of the two. Beats three and four are the weaker beats. From the influence of African rhythmic traditions, in some music, the opposite is true: beats two and four get more of an emphasis. A traditional jazz band will play four quarter notes in a row and beats two and four will get slightly more of an accent than beats one and three. Quarter notes will usually be played short regardless of their location in the measure.
+
+2.4 Short quarter notes:
+
+
+
+c œ. œ^ œ. œ^ ‰ œ^ œ œ œ^ œ^
+
+J J J
+
+
+
+Watch a jazz musician count off a tune. Usually he will snap his fingers on beats two and four to establish the tempo and then count, “One - (snap) - two - (snap) - one - TWO - three - FOUR.” This emphasizes the back beat rather than the traditional strong downbeats one and three. Many jazz musicians set their metronome to click on two and four to simulate this accent. Try this rhythmic test. Sing the tune Hit the Road Jack while clapping your hands. You are probably clapping on beats two and four, and not on beats one and three. “Hit the Road (clap) Jack (clap)...”
+
+The accented upbeats are not limited to the pulse but also effect the subdivisions of the pulse. Eighth notes will get a slight accent on the upbeat rather than the downbeat. Players will achieve this by slurring the upbeat to the downbeat. Horn players will tongue the upbeats and slur to the downbeats. Guitarists may pick the upbeat and hammer the finger or slide to the downbeat. String players must change the bow on an upbeat rather than the downbeat as they may have been accustomed.
+
+
+
+2.5 Accented upbeats: > > > > ˙
+
+& c œ œ Ó œ œ œ œ œ œ
+
+
+
+Many jazz lines end on an upbeat and these notes should be accented. Remember, that to accent a note it must be louder than the surrounding notes. Often this means playing the surrounding notes softer. It is hard to play a line with all loud notes and then play a note with an accent. Making the surrounding notes softer will help the accented note stand out.
+
+Lines that end on short notes on the upbeat should are usually played short and accented and will often ^ be notated with a “ ” symbol.
+
+2.6 End on short accent:
+
+^ ^ ^
+
+c œ œ œ œ Œ œ œ œ œ Œ œ œ œ œ
+
+do ba do DAHT do ba do DAHT do ba do DAHT
+
+
+
+Long notes on the upbeat at the end of lines should also be played with an accent.
+
+2.7 End on long accent:
+
+> > >
+
+c œ œ œ œ œ œ œ œ œ œ œ œ œ œ ˙ Ó
+
+do ba do DAH do ba do DAH do ba do DAH
+
+
+
+Upbeat dotted quarter notes lead to a downbeat and should be accented.
+
+2.8 Accented upbeat:
+
+
+
+& c ‰ . œ> . . . b> œ . œ œ. œ œ œ^ Œ Ó œ J
+
+DAH dot dot dot dot do DAH DAHT
+
+
+
+The upbeats of a jazz line generally get accented, but the shape of the line is the most important thing to consider when determining accents. The top notes of a line and any changes of direction call for an accent. The resulting accents will often suggest another pulse and help create the polyrhythms inherent in jazz. In the following example (which is closely related to a favorite line of Charlie Parker) the top notes of the line should receive an accent. These accents create a counter-rhythm to the four quarter notes per measure. The resulting rhythm is a series of dotted quarter notes. This kind of accenting is often called “bopping the top” of the lines.
+
+The shape of the line is the most important thing to
+
+consider when determining accents.
+
+2.9 “Bopping the top:”
+
+
+
+‰ j > > ^ 3 œ . j . . . . . œ œ œ œ œ œ
+
+& c b œ # œ> œ œ > œ> œ œ # œ n> œ b œ œ b œ œ # œ œ œ # œ œ œ œ
+
+
+
+Many of the tunes used for jazz improvisations are show tunes, and are often written with very simple melodic rhythms. Jazz improvisers will almost never play the melody the way it is written in sheet music. Often, the first “improvements” made by a jazz improviser are to the melodic rhythms. Important notes which typically land on the downbeat will be moved ahead to the upbeat. The anticipation pushes the melody forward, and calls attention to the more common upbeat accents. While some notes are played earlier, others are delayed, and others may be hurried along to make up for differences.
+
+Here is a five-note melodic idea as it may appear on sheet music.
+
+2.10a “Square melody”
+
+
+
+& c œ œ œ œ ˙ Ó
+
+And here are a number of ways a jazz musician may alter the rhythms to “jazz them up.”
+
+2.10b Delaying the first note, 2.10c Anticipating beats three and one.
+
+anticipating the final note.
+
+
+
+& c ‰ Ó Ó œ œ & c œ œ œ œ œ œ j . . . > > > ˙ œ œ œ ˙
+
+
+
+2.10d More anticipation. 2.10e Downbeat followed by upbeats.
+
+
+
+& c œ œ ‰ j > . > > Ó ‰ j Ó & c œ œ œ œ ‰ j œ œ œ œ ˙ œ ˙
+
+
+
+2.10f 3 down, 2 up. 2.10g Starting with upbeat.
+
+
+
+& c œ . . . > > - ^ Ó ‰ j Œ ‰ j & c Ó œ œ ‰ .œ œ œ œ œ ˙ œ œ
+
+
+
+2.10h Using a repeated note (iteration). 2.10c Delayed by a beat and the rest
+
+hurried along.
+
+
+
+& c ‰ > ^ > > ^ ^ j ∑ ∑ œ & c Œ œ œ œ œ œ œ œ œ œ œ œ
+
+
+
+2.10j Ending on a downbeat preceded by an accented dotted quarter.
+
+
+
+& c œ . . > ^ j Œ Ó œ œ . œ œ
+
+
+
+Long notes, any value from a dotted quarter note and above, are usually played forte-piano ( Í). There may be a slight crescendo at the end of the note into either the cut-off or the next melodic pitch. This is more prevalent in ensemble work than in improvisation and will vary in intensity depending on the ensemble.
+
+In early baroque music, articulations and phrase markings were not included. The player was expected to know how to phrase and articulate in the style. The same is true for much of the music written for jazz bands. The jazz musicians were expected to see the notes and interpret them in a jazz style. Probably few of the earlier jazz musicians thought a great deal of exactly what things went in to making the music sound like jazz, relying on their ears to imitate and govern their decisions. In a rehearsal recently, a seasoned professional was reluctant to provide verbal details on how to articulate certain unmarked passages. He then played the passages for the younger players. He expressed surprise at playing quarter notes short and playing all the long notes forte-piano. For him this was just part of how to make it sound like jazz. Historically, this and many other aspects of jazz have been learned and passed on aurally: learning by imitating the master. This underscores another major difference in the European and African cultures. The European tradition of learning involves the written page. The African oral tradition depends on the master/apprentice approach. There are no African drumming etude books in the African drum tradition.
+
+Most contemporary music published for jazz ensembles includes all articulation markings, in part due to the large education market. While this might insure a more accurate performance of the composer’s ideas, there is still no substitute for listening to the style and imitating. One disadvantage to reading charts with all articulations written in is the students never develop the critical skills to make the appropriate articulations and phrasing decisions themselves. There is no substitute for the aural experience.
+
+
+
+There is no substitute for the aural experience.
+
+
+
+RHYTHMIC ROLES
+
+
+
+For a basketball, baseball or soccer team to be successful, each member must understand their role and its relationship to the rest of the team. This is also true in the African drum ensemble and the jazz rhythm section. What follows is some general guidelines for the roles and responsibilities within the jazz rhythm section. With any jazz performance, depending on the players, the historical period and the time of night, these lines of demarcation may be clear or deliberately obscured. Determining the basic roles will help in understanding the foundation and help to understand the deviations from the norm.
+
+The pulse is generated from two parts of the rhythm section: the ride cymbal and the bass. The ride cymbal pattern can be many variations of quarter and eighth note combinations, but fundamentally has to supply the quarter note pulse. Without the solid pulse as a foundation there can be no subdivision of that pulse. The bass player locks in to that quarter note pulse and “walks” a quarter note accompaniment. The backbeat is emphasized by the drummer’s hi-hat closing on beats two and four. The bass player may slightly emphasize the backbeat by accenting two and four with the hi-hat. Once these roles are established, the subdivisions can be easily felt.
+
+The drummer may add a pair of eighth notes on the back beats creating what is generally considered the jazz “ride” pattern. This may be only a point of departure for many great jazz drummers. The pair of eighth notes may shift and in doing so imply time signatures other than 4. Within an eight measure
+
+4
+
+phrase you may hear:
+
+2.11 Ride cymbal pattern implying multiple mixed meters:
+
+
+
+c œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ
+
+
+
+œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ
+
+
+
+The bass player adds to this by playing subdivisions between his quarter notes. Often these notes are muffled or ghosted. These little spit notes have more importance as rhythm than pitch.
+
+2.12 Bass line with ghosted “spit” notes:
+
+
+
+? 3 b ¿ œn œ œ ¿ œ œ b b œ œ œ ¿ œn œb Œ Ó
+
+b c œ œ ¿ œ œn ¿ œ œ ¿ œ ¿
+
+
+
+In a rock beat, the bass drum has the role of providing the pulse while the snare has the backbeat. In a swing feel, the pulse is played by the ride cymbal while the hi-hat plays the backbeat. That leaves the snare drum to accent other rhythmic figures. Some possible snare drum combinations include:
+
+2.13 “Charleston” rhythm:
+
+
+
+c . œ œ Ó
+
+J
+
+
+
+Anticipation of beats one and three:
+
+2.14 Anticipated accompaniment rhythm:
+
+
+
+c Œ ‰ œ Œ ‰ œ
+
+J J
+
+
+
+A combination of “Charleston” rhythm displaced and on the beat:
+
+2.15 Combination accompaniment rhythm:
+
+
+
+c ‰ œ Œ œ Œ œ ‰ œ Ó
+
+J J
+
+
+
+The guitarist and pianist can reinforce the snare drum rhythms shown in 2.13-2.15. The use of combinations of quarter note and dotted quarter rhythms add to the polyrhythmic character. Listen to some of the great jazz rhythm sections and how they develop the rhythmic interplay while accompanying (“comping” for) a soloist. The rhythm sections of the Miles Davis Quintet from the 1950’s with Philly Joe Jones on drums, Paul Chambers on bass, and either Red Garland or Wynton Kelly on piano provide excellent listening models. Ex. 2.16 represents possible accompaniment figures which could be played by the guitarist or pianist and maybe also the snare drum using rhythms from ex. 2.13-2.15. It is unlikely that all would decide to play the same figures without prior planning. The structural places in a piece will usually be anticipated with an upbeat of four accent. In the blues, this may occur at the end of four measure phrases as shown below.
+
+2.16 Possible “comping” patterns for Blues:
+
+
+
+& c F7 b b B 7 F7 Cm 7 F7 B7 . . . Û Û Ó Û Û Ó ‰ Û Œ Û Œ Û Û ‰ Û ‰ Û
+
+J J J J J J
+
+1 b #
+
+Û . B 7 G °7/B F7 Aø7 D7 Gm 7 . Û Ó ‰ Û Œ Û Û Œ ‰ Û Œ ‰ Û Œ ‰ Û ‰ Û ‰ Û
+
+&
+
+J J J J J J J J
+
+5
+
+& | Û | Û . Gm7 C7 F7 D7 Gm7 C7 . . Û Ó ‰ Û Œ Û Û ‰ Û ‰ Û Û
+
+J J J J
+
+9
+
+There are times when long streams of dotted quarter notes may be superimposed over the common time groove. Listen particularly to the rhythm sections of the John Coltrane Quartet where Elvin Jones on drums and McCoy Tyner on piano play streams of dotted quarter rhythms over the steady common time bass lines. Ex. 2.17 illustrates the dotted quarter rhythm over the last four measure of the blues.
+
+2.17 Last four measures of Blues:
+
+
+
+& b Gm9 b # 9 b b b j D 13 C9sus4 C13 G 13 Fm aj7 D7 13 Gm9 C13 G13 F13 j . c œœœ ‰ j Œ œœœœ œ j ‰ Œ Ó œ œ œ b œ b œ b œœ œœ ... b œœœ œ b n b b œœœ œœ ... b œ ... œ . œ œœ œ œ œœœ Œ ... b œœœ œœœ œœœ œ œœ œœ œ . œ œ . # œ n œ œ œ b œ ? œ b œ c œ œb Œ Ó œ œ b n œ œ œ œ œ œ œ b œ œ
+
+
+
+The Miles Davis Quintet rhythm sections of the early 1960’s with Ron Carter on bass, Tony Williams on drums and Herbie Hancock on piano stretched the boundaries of polyrhythms more than ever before, creating great waves of rhythmic dissonance between the drums and piano and the steady pulse from the bass. This group has recorded some trio and quintet material together in the 1970’s and 1980’s. When listening to them stretch rhythmic boundaries, note how often the eight measure phrase served as a guidepost for resolving rhythmic dissonances.
+
+The bass drum in contemporary jazz is usually used to accent major structural points or strong accents in the music. It is rare in modern playing to hear the bass drum play the “four on the floor” four beats per measure on a swing feel.
+
+The jazz improviser, as the improviser in the African drum ensemble, plays a variety of rhythms over the top of the rhythm section. The basic rhythmic currency for swing improvisation is the swing eighth, but rhythmic variety is created in a number of ways. Accent groupings of two eighth notes correspond to the quarter pulse while accent groupings of three eighth notes refers to the secondary dotted quarter pulse. A jazz improviser, having established the eighth note, will use any combination of other subdivisions and rhythmic units.
+
+I often ask, when standing in front of a student band, “Who keeps the time in the band.” Almost everyone in the band will point at the drummer. It is everyone’s job to keep the time. A drummer cannot fix the bad time played by one, much less sixteen other musicians. When I was a young novice player, I sat in with an outstanding bass player and drummer. They did not swing nearly as well when I played with them. It was clearly not them, but me. It was a valuable learning experience. A saxophone student in an improvisation class once complained that the rhythm section was not keeping good time and would occasionally play wrong chords. The next time through the tune I stopped the rhythm section and allowed the saxophone to play an unaccompanied chorus. He could not keep the time or the changes by himself. It pointed out something to all of the class: keeping time and the chords was everyone’s responsibility. We practiced a drill for a few rehearsals to gain control of these elements. Every one played one chorus with accompaniment and one without until we all could make it through the form keeping the time and playing the chord changes convincingly. Drummers learned to play the tune and keep the form on their solos.
+
+HARMONIC RHYTHM in JAZZ PERFORMANCE
+
+Harmonic rhythm is the rhythm of the harmonic changes. If chords change every two beats, the harmonic rhythm is half-notes. If chords change every four beats, the harmonic rhythm is whole notes. There is a variety of harmonic rhythm in jazz performances and not all of it corresponds to the meter or to where it is written on the page.
+
+If there is one chord per measure in 4, we expect the bass to play the root of the chord on beat one,
+
+4
+
+corresponding to where the chord symbol is notated on the page. The pianist or guitarist may anticipate each chord symbol playing the changes on the upbeat of four. This is part of the polyrhythmic energy of a jazz rhythm section. The melody or improvised solo may play with the bass, with the accompaniment instruments, anticipate the changes even more, or delay the resolution into the next measure. It is important to remember this when analyzing written solos. We confine the written notes of a line to measures for reading ease, but the harmonic implications are not always confined to those measures. The vertical alignment of notes may often seem senseless, but when viewed in the larger harmonic scheme the soloists may have anticipated or suspended the melodic material of one chord over another chord. This is not unique to jazz; church hymnals and music from all style periods are full of suspensions and anticipations. Jazz suspensions may involve several notes. Do not fall into the trap of labeling everything by its vertical arrangement. Music is heard and conceived in a linear manner and should be studied in the same way.
+
+Music is heard and conceived in a linear manner and
+
+should be studied in the same way.
+
+Below is an example of how different harmonic rhythms may be suggested in a jazz performance. The discrepancy created by the different players making the chord changes occur at different times is a large part of what makes the jazz performance interesting. The rhythmic and melodic pieces sometimes agree and sometimes clash, creating waves of consonance and dissonance.
+
+A chord chart may show the harmonic rhythm as whole notes: Dm7 for four beats, G7 for four beats and C major 7 for eight beats. The bass player may directly follow the chord chart playing the roots of the chords on the downbeats as shown. The pianist or guitarist may anticipate or delay the changes. In the example below, the pianist anticipates the Dm7, delays the G7, and anticipates the C major 7. A soloist has more freedom and may anticipate or delay a great deal when creating his lines. The trumpet line
+
+begins the Dm7 on the upbeat, and the 3-5-7-9 arpeggio of the Dm7 begins on the fourth beat and spills b over into the G7 measure. G7 is clearly heard on the third beat with a 3-5-7-9 arpeggio and again the line spills into the next measure before coming to rest on the C major, a half note later than the chord chart suggests. Being aware that all music is experienced in linear time will help in understanding the necessity of linear and not strictly vertical analysis of music.
+
+2.18 Harmonic rhythm discrepancies in jazz performance:
+
+
+
+c ‰ J œ œ œ œ œ œ Dm7 G7 Cm aj7 œ œ œ œ œb œ
+
+Trumpet b œ & œ œ œ œ œ œ# ˙
+
+
+
+c Dm 7 G7 Cm aj7 . . Û Û ‰ ‰ Û Œ Û Û Û Û Ó Û |
+
+Piano &
+
+J J J J J
+
+
+
+Bass ? œ Dm 7 œ # œ œ G7 c œ œ b œ Cmaj7 œ ˙ œ œ
+
+
+
+THE LARGER VIEW: FORM as RHYTHMIC STRUCTURE
+
+Many music theory books include a rhythmic subdivision chart showing the whole note subdivided into two halves, the halves into quarters, and so on down to sixteenths or maybe thirty-second notes. It is better to begin with something larger than the whole note for an overview of rhythmic subdivision. A whole note is a small unit of time in relationship to the entire piece, so a better place to begin may be with the entire piece.
+
+The first line (1.) of the graph below, represents entire piece from beginning to end, Imagine that the entire piece represents one unit of time, which will be five minutes for the sake of this discussion. The second line (2.) shows the piece divided into five choruses or repetitions of an AABA form. Each chorus represents a subdivision of the original time unit. Most of the jazz standard tunes used as vehicles for improvisation fall into one of the following forms:
+
+BLUES: usually 12 measures, sometimes 16 or 24 measures.
+
+AABA: all usually 8 measures in length. The second and last A section may be slightly different
+
+than the first. The second A may lead to the B, and the last A provides some closing material. (Example AABA tune: I Got Rhythm)
+
+ABAB 1 : all usually 8 measures in length. The second B may be slightly different than the first.
+
+The first B leads back down to the second A, where the second B provides some closing material. (Example ABAB tune: Just Friends)
+
+(More will be discussed regarding form and its relationship to
+
+harmonic analysis in a later chapter.)
+
+By zooming in on one chorus (3.), a subdivision of the original unit, its own subdivision is revealed. Each chorus is further subdivided into four eight measure phrases labeled AABA. Zooming in another power at (4.) reveals the A section further subdivided into eight different measures. This eight measure phrase can be heard as four two measure phrases or two four measure phrases. It is important to be able to hear and respond musically within these larger units of time, not just the smaller units of note values within a measure.
+
+2.19 Large form rhythmic subdivision:
+
+
+
+1. ENTIRE PIECE
+
+
+
+2.
+
+CHORUS I CHORUS II CHORUS III CHORUS IV CHORUS V
+
+(AABA form) (AABA form) (AABA form) (AABA form) (AABA form)
+
+
+
+3.
+
+A A B A
+
+8 measure phrase 8 measure phrase 8 measure phrase 8 measure phrase
+
+
+
+4.
+
+2 measure phrase 2 measure phrase 4 measure phrase
+
+
+
+The eight measure fragment (4.) from the previous graph can be divided into one-measure segments. The single measure is represented by the whole note in the graph below. This single measure in 2.20 must be viewed in the larger scope as a subdivision of an eight measure phrase (4.) which is a part of a thirty-two measure AABA form (3.) which may repeat several times to create the entire piece (1. & 2.) With this larger perspective, the discussion of the whole note chart showing the note values and relationships is appropriate.
+
+2.20 Single measure rhythmic subdivision
+
+
+
+w
+
+
+
+˙ ˙
+
+
+
+œ œ œ œ
+
+
+
+œ œ œ œ œ œ œ œ
+
+
+
+œ œ œ 3 3 3 3 œ œ œ œ œ œ œ œ œ
+
+
+
+œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ
+
+Seasoned improvisers and composers sense and feel larger units of time. An improviser learns to feel an entire thirty two measure form. Sometimes a musician will improvise several times through the form, sensing one hundred and twenty eight measures, building his ideas to a logical conclusion. A improviser may learn to feel a thirty-two measure form as one unit of a four-chorus improvisation. Within each form, the eight measure phrase is shaped by all members of the band. In fact, just as a beginning musician can tell the difference between beats one and four, an experienced jazz musician senses the difference between the first A and the last A of an AABA form. With this perspective knowing where beat three is in a measure is analogous to knowing where the B section is in an AABA form. The B is the third beat of the form, the form being an augmentation of the measure. This takes some time to master, as any beginning improviser who has lost the form will attest.
+
+To continue this example, say the jazz performance of this piece lasts for five minutes (the Entire Piece). The band plays the melody of the song for the first minute (Chorus I: AABA). The alto sax improvises over the form for a minute (Chorus II), followed by the trumpet (Chorus III), and the piano (Chorus IV). The band plays the melody again at the end (Chorus V). The entire piece being subdivided into five parts makes the jazz performance very much like the five paragraph paper form as shown below:
+
+Jazz Performance Five Paragraph Paper Statement of the melody: Introduces the form and Introductory paragraph: Tell them what you are themes on which the band will improvise. going to tell them. Alto solo: The alto player expresses his version of Paragraph One: Discuss one aspect of the subject. the melody and harmony.
+
+Trumpet solo: The trumpet player expresses his Paragraph Two: Discuss another aspect of the subversion of the melody and harmony. ject.
+
+Piano solo: The piano player expresses his ver-Paragraph Three: Discuss another aspect of the sion of the melody and harmony. subject.
+
+Restatement of the melody: Reminds the listener Closing paragraph: Tell them what you told them. of original themes.
+
+
+
+PLACEMENT of the NOTES
+
+One deficiency of the standard notation system is its inability to show minute variances in placement of individual notes. A simple line composed of eighth notes can be played in different ways depending on the placement of those notes in relationship to the pulse. Different players will, in varied musical settings, play slightly ahead of, right on top of, or slightly behind the actual pulse. These variances in the hands of mature players give life to the performance. In younger players it may be an underdeveloped sense of time, and they actually may be rushing or dragging the pulse.
+
+There are some players who consistently play slightly ahead of the beat which can give the music a forward drive. They are not necessarily rushing the beat, but just pushing it ahead by playing “on top” of the beat. There are other players who, no matter how the rhythm section is playing around them seem to play their notes squarely in the middle of the pulse. Others can artfully play just behind the band, creating at once a laid-back feeling and a tension from the pull created by the rhythmic discrepancy between the soloist and the rest of the band. Anyone who has heard music created on computers and quantized to “perfect” rhythmic units knows how inhuman perfection sounds. The push-pull inaccuracies are part of the life-blood of the music. But do not throw your metronomes away quite yet. Mature players gain a great sense of where the pulse is and adapt to musical situations. They can shift from playing ahead to playing behind, always knowing where the actual pulse is. To be able to play around the pulse effectively and convincingly, one has to know where that pulse is. A beginning improviser should practice playing with a metronome and develop a strong sense of pulse before attempting to play around that pulse.
+
+
+
+
+
+A beginning improviser should practice playing with a
+
+
+metronome and develop a strong sense of pulse before
+
+attempting to play around that pulse.
+
+
+
+SYNCOPATION STUDIES
+
+The eighth note is the basic unit of currency for jazz, but it is the groupings of the eighth notes that create the rhythmic business. Syncopation is created by a shift of the accent in a musical passage, where beats that were normally weak may now be accented. Typically in the European model, within a quarter note pulse, every other eighth note is on an accented down beat. By accenting every third eighth note, a shift will occur contradicting the basic pulse. This is the most fundamental type of syncopation used in jazz: the dotted quarter pulse (grouping of three eighth notes) against the quarter note pulse (grouping of two eighth notes). This is one of the many rhythmic characteristics borrowed from African culture. In jazz performances, the polyrhythms usually fit into the eight bar phrases defined by the forms of many show and pop tunes which are the basis for so much of the jazz literature. Much of the syncopated dissonance with the primary pulse is resolved after four or eight measures. There are thirty-two eighth notes in a four measure phrase which divides into sixteen even quarter note beats. Thirty-two is not divisible by three (the dotted quarter pulse) without a remainder of two. The jazz improviser/composer uses mixtures of threes (dotted quarter pulse) and twos (quarter pulse) to create the cross-rhythms associated with jazz.
+
+The dotted quarter note imposition can occur anywhere in the measure and can be articulated in many ways. In the following example, the dotted quarter rhythm occurs on beat one. It is shown with four different articulations: long-long, long-short, short-long, and short-short. This rhythm is typically called the “Charleston Rhythm.”
+
+2.21 Different articulations of the “Charleston Rhythm”
+
+
+
+c . . œ œ ˙ œ œ Ó œ ‰ œ ˙ œ ‰ œ Ó
+
+J J J J
+
+
+
+A dotted quarter note is equal to three eighth notes, and three can be expressed as 3, 2 + 1, 1 + 2 and 1 + 1 + 1. In musical notation that would be a dotted quarter (3), a quarter and an eighth (2 + 1), and eighth and a quarter (1 + 2), and three individual eighth notes (1 + 1 + 1). In many musical passages where the dotted quarter pulse “Charleston Rhythm” is implied, it may be divided into any of these combinations:
+
+2.22 Variations of the “Charleston Rhythm”
+
+
+
+c (3) (2 + 1) (1 + 2) (1 + 1 + 1) . œ œ ˙ œ œ œ ˙ œ œ ‰ œ ˙ œ œ œ œ ˙
+
+J J
+
+
+
+Negative space is implied space created by a positive image. Below are four black boxes (positive space). The negative space, a white cross, is also clearly visible and important to the image.
+
+2.23 Negative space
+
+
+
+Visual artists depend on the recognition of negative space. The concept of negative space is also important in music. Any pitches that are played (positive space) may imply other pitches that are not played. A certain pitch may be stressed by playing a number of pitches around that pitch that point to that pitch, while never actually playing the pitch. This type of manipulation is one thing that creates dramatic interest in the music. As with pitches, any rhythm that is played (positive space) may imply a rhythm not played (negative space).
+
+The dotted quarter “Charleston Rhythm” is shown on the top line repeated over a four measure phrase, creating a constant dotted quarter pulse against the quarter note pulse. The bottom line in the following examples shows the rhythm of the notes that are not being played by the top line. The bottom line is then the negative space of the top line.
+
+Try dividing the class into two sections. Have one section tap the top lines and the other tap the bottom lines on this and following examples. Switch every four measures.
+
+2.24 Dotted quarter “Charleston Rhythm” extended over four measure phrase shown with
+
+implied negative space rhythms:
+
+
+
+c . . . œ œ œ œ œ . œ œ œ œ œ œ . œ œ œ œ œ œ Œ Ó
+
+J J J J J
+
+
+
+c ‰ œ œ œ œ ‰ œ œ œ œ ‰ œ œ œ œ ‰ œ œ œ œ ‰ œ œ œ œ ‰ œ œ Œ Ó
+
+J J J J J J
+
+
+
+This may sound like a mathematical game, and it can be, but here are some musical examples that occur frequently and naturally. Dexter Gordon, in a blues improvisation, and Dave Brubeck both used the negative space rhythm from ex. 2.24.
+
+2.25
+
+œ . . . . . . . . œ œ œ ˙ œ œ œ œ ˙
+
+
+
+& b b c . . b œ ‰ j œ ‰ j b ‰ j b Ó b Œ X œ œ œ œ œ œ œ œ œ œ œ œ œ Ó
+
+2.26
+
+
+
+œ . . . . œ œ œ ˙ œ œ œ œ
+
+& c ‰ J ‰ Jœ œ œ œ Ó
+
+
+
+The dotted quarter rhythm from ex. 2.24 can be displaced by an eighth note creating the following line shown with positive and negative rhythms.
+
+2.27 Dotted quarter rhythm displaced and extended over four measure phrase shown with
+
+implied negative space rhythms:
+
+
+
+c . . . ‰ . œ œ œ œ œ œ . œ œ œ œ œ ‰ . œ œ œ œ Œ Ó
+
+J J J J
+
+
+
+c œ œ œ ‰ œ œ œ œ ‰ œ œ œ œ ‰ œ œ œ œ ‰ œ œ œ œ ‰ œ œ œ Œ Ó
+
+J J J J J
+
+
+
+Duke used the negative rhythm from ex. 2.27 in the piece It Don’t Mean a Thing if it Ain’t Got That Swing .
+
+2.28
+
+
+
+‰ . j j j . . . œ œ œ œ œ œ œ œ œ œ œ ∑
+
+
+
+& b b c Œ œ œ ‰ œ œ œ œ ‰ œ œ œ œ ‰ œ œ œ œ ‰ œ œ Œ Ó J J J J
+
+
+
+It appears at this point that if you use these syncopated
+
+rhythms, you will be playing either The Charleston, or It Don’t
+
+Mean a Thing if it Ain’t Got That Swing!
+
+
+
+The dotted quarter rhythm from ex. 2.24 can be displaced by a quarter note creating the following line shown with positive and negative rhythms.
+
+2.29 Dotted quarter rhythm displaced and extended over four measure phrase shown with
+
+implied negative space rhythms:
+
+
+
+c . . Œ œ œ . œ œ œ œ œ ‰ . œ œ œ œ œ œ . œ œ Œ Ó
+
+J J J J
+
+
+
+c œ œ ‰ œ œ œ œ ‰ œ œ œ œ ‰ œ œ œ œ ‰ œ œ œ œ ‰ œ œ œ œ œ Œ Ó
+
+J J J J J
+
+
+
+You can see the negative rhythm from ex. 2.29 in the following melody composed by Sonny Rollins.
+
+2.30
+
+
+
+& c ‰ j œ j œ œ ‰ œ œ b œ œn ‰ œ œ b œ œn ‰ œ ˙ . b œ œ # œ œ œ J J J œ œ œ
+
+
+
+The next stage in developing a sense for these rhythms involves understanding the subdivision of the dotted quarter notes. As discussed previously and shown below, the dotted quarter note equals three eighth notes which can be expressed as 3, 2 + 1, 1 + 2 and 1 + 1 + 1.
+
+2.31 Variations of the dotted eighth note “Charleston Rhythm”
+
+
+
+c (3) (2 + 1) (1 + 2) (1 + 1 + 1) . œ œ ˙ œ œ œ ˙ œ œ ‰ œ ˙ œ œ œ œ ˙
+
+J J
+
+
+
+More musical rhythmic material can be created by substituting combinations of the variations to the dotted quarters in ex. 2.24, 2.27, 2.29. In the following several examples, every other dotted quarter value is substituted with another combination of a quarter and an eighth (2 + 1), and eighth and a quarter (1 + 2), or three individual eighth notes (1 + 1 + 1). Changing the rhythm will also change the implied negative space rhythm.
+
+2.32 Ex. 2.24 with the pattern: (2 + 1), 3, (2 + 1), 3, etc.
+
+
+
+c œ œ œ œ œ œ . œ œ œ œ œ œ œ . œ œ œ œ œ œ œ Œ Ó
+
+J J
+
+
+
+c ‰ œ Œ œ œ ‰ œ Œ œ œ ‰ œ Œ œ œ ‰ œ Œ œ œ ‰ œ Œ œ œ ‰ œ œ Œ Ó
+
+J J J J J J
+
+2.33 Ex. 2.27 with the pattern: (2 + 1), 3, (2 + 1), 3, etc.
+
+
+
+c . ‰ œ ‰ œ . œ œ ‰ œ œ ‰ œ ‰ œ œ œ ‰ œ œ ‰ œ ‰ œ . œ œ œ Œ Ó
+
+J J J J J J J J J J J
+
+
+
+c œ œ ‰ œ œ œ ‰ œ œ œ ‰ œ œ œ ‰ œ œ œ ‰ œ œ œ Œ Ó
+
+J J J J J
+
+
+
+2.34 Ex. 2.29 with the pattern: (2 + 1), 3, (2 + 1), 3, etc.
+
+
+
+c Œ œ œ . œ œ œ œ œ œ œ . œ œ œ œ œ œ œ . œ œ Œ Ó
+
+J J J
+
+
+
+c œ œ ‰ œ Œ œ œ ‰ œ Œ œ œ ‰ œ Œ œ œ ‰ œ Œ œ œ ‰ œ Œ œ œ œ Œ Ó
+
+J J J J J
+
+
+
+2.35 Ex. 2.24 with the pattern: (1 + 2), 3, (1 + 2), 3, etc.
+
+
+
+c œ œ ‰ œ œ œ œ ‰ . œ œ œ ‰ œ œ œ œ ‰ . œ œ œ ‰ œ œ œ œ œ Œ Ó
+
+J J J
+
+
+
+c Œ œ œ œ Œ œ œ œ Œ œ œ œ Œ œ œ œ Œ œ œ œ Œ œ Œ Ó
+
+
+
+If you are singing along, you probably noticed that the negative
+
+space to ex 2.35 resembles the Dizzy Gillespie tune Salt Peanuts.
+
+2.36
+
+
+
+œ . j œ . œ .
+
+œ
+
+
+
+& c Œ b œ Œ b œ Ó
+
+b œ œ b œ œ
+
+Salt Pea nuts Salt Pea nuts
+
+
+
+2.37 Ex. 2.27 with the pattern: (1 + 2), 3, (1 + 2), 3, etc.
+
+
+
+c . . . ‰ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ Œ Ó
+
+J J J J
+
+
+
+c œ ‰ œ ‰ œ œ ‰ œ ‰ œ œ ‰ œ ‰ œ œ ‰ œ ‰ œ œ ‰ œ ‰ œ œ œ Œ Ó
+
+J J J J J J J J J J
+
+
+
+2.38 Ex. 2.29 with the pattern: (1 + 2), 3, (1 + 2), 3, etc.
+
+
+
+c Œ œ œ ‰ . œ œ œ ‰ œ œ œ œ ‰ . œ œ œ ‰ œ œ œ œ ‰ . œ œ Œ Ó
+
+J J
+
+
+
+c œ œ Œ œ œ œ Œ œ œ œ Œ œ œ œ Œ œ œ œ Œ œ œ œ œ Œ Ó
+
+
+
+2.39 Ex. 2.24 with the pattern: (1 + 1 + 1), 3, (1 + 1 + 1), 3, etc.
+
+
+
+c œ œ œ œ œ œ œ œ . œ œ œ œ œ œ œ œ œ . œ œ œ œ œ œ œ œ œ Œ Ó
+
+J J
+
+
+
+c Ó œ œ Œ Œ œ œ Ó œ œ Œ Œ œ œ Ó œ œ Œ œ Œ Ó
+
+
+
+2.40 Ex. 2.27 with the pattern: (1 + 1 + 1), 3, (1 + 1 + 1), 3, etc.
+
+
+
+c . ‰ œ œ œ . œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ . œ œ œ Œ Ó
+
+J J J J
+
+
+
+c œ Œ ‰ œ œ Œ ‰ œ œ Œ ‰ œ œ Œ ‰ œ œ Œ ‰ œ œ œ Œ Ó
+
+J J J J J
+
+
+
+2.41 Ex. 2.29 with the pattern: (1 + 1 + 1), 3, (1 + 1 + 1), 3, etc.
+
+
+
+c Œ œ œ œ . œ œ œ œ œ œ œ œ œ . œ œ œ œ œ œ œ œ œ . œ œ Œ Ó
+
+J J J
+
+
+
+c œ œ Œ Œ œ œ Ó œ œ Œ Œ œ œ Ó œ œ Œ Œ œ œ œ Œ Ó
+
+
+
+A musician involved in the creation of music needs several rhythmic skills including:
+
+• a strong sense of pulse and its subdivision
+
+• a strong sense of any secondary polyrhythmic pulses and their subdivisions • the ability to aurally recognize and create music using rhythmic material • the ability to visually recognize and interpret rhythmic material in written music
+
+Singing and tapping the rhythmic examples in this chapter will help develop the rhythmic independence, the aural and visual recognition needed to read, invent and interpret rhythmic musical material.
+
+SYNCOPATION in the JAZZ WALTZ
+
+The majority of the music played by jazz musicians is in common time, four beats to the measure. Jazz musicians do have a version of the waltz that goes beyond “oom-pah-pah.” The syncopation principle is the same. If the primary pulse is a quarter note, the secondary pulse is a dotted quarter. Three quarter notes per measure defines the waltz. A superimposition of two dotted quarters creates the feeling of 6
+
+8
+
+meter with the first dotted quarter on beat one, the second on the upbeat of two. Displacing the two dotted quarters by and eighth note puts a dotted quarter on the upbeat of beat one and another on beat three. All three rhythms are shown in ex. 2.42. It may help to hear the combination of dotted quarter rhythms by singing “Who parked the car?” as shown.
+
+
+
+2.42 Jazz Waltz
+
+
+
+& 3 ‰ œ ‰ œ ... œ .. 4 œ œ œ œœœ œœœ œ . œ ... œ . œ
+
+
+
+? parked car? parked car? 3 . œ œ . œ . ..
+
+4 . œ
+
+
+
+3 Who œ œ the œ Who œ œ the œ .. 4
+
+
+
+POLYRHYTHMS in PERFORMANCE
+
+All of the discussion of possible rhythmic variations and superimpositions are meaningless and merely mathematical games without understanding and recognizing their place in musical performance. Many ask, after studying the previous material, how to get these ideas into their own playing. It is beneficial to study several examples from jazz performances to see how great jazz artists incorporate polyrhythms in their improvisations and compositions. Several examples have already been shown from Dexter Gordon (ex. 2.25), Dave Brubeck (ex. 2.26), Duke Ellington (ex. 2.28) and Sonny Rollins (ex. 2.30).
+
+To learn language or a craft of any kind, the proven method is to study the masters. To develop individual vocabulary within that craft one must borrow from the vocabulary of those masters. This may seem contradictory to develop individual vocabulary by borrowing from others. What one does with the borrowed material is what separates mimicking and parroting from true personal development.
+
+I composed a blues that used nothing but Parker lines, stolen to show students ways to develop ideas from borrowed material. I called the piece Ornithelestes which means literally “Bird-stealer.” Anyone who plays jazz is just that, whether they intended to or not, as Parker, the “Bird,” has influenced so many jazz improvisers.
+
+The following example is created with a line borrowed from Parker that has a different conclusion added. Beginning with the pick-up notes, the melodic accents are based on the dotted quarter pulse shown creating a secondary pulse to the primary quarter note pulse of the bass line.
+
+2.43 Line similar to Charlie Parker line:
+
+
+
+œ . . . . . . j
+
+> œ œ œ œ œ œ œ> œ œ > > ^
+
+& c # œ> œ œ # œ ‰ j b œ 3 n> œ b œ œ b œ œ # œ œ œ # œ œ œ œ
+
+
+
+? Gm 7 C7 F b œ n œ œ c ∑ œ œ b n œ œ œ œ
+
+
+
+The superimposed dotted quarter note pulse need not be constant. Shifting between combinations of quarter and dotted quarter groupings makes this improvised line by Miles Davis interesting. The implied divisions are shown above the line for reference.
+
+2.44
+
+
+
+˙ . . . . . . œ œ œ œ œ œ œ œ> . œ> œ œ.
+
+& b c ‰ œ œ> œ œ. ‰ œ œ œ œ œ œ œ œ œ Œ J J
+
+
+
+Clifford Brown used the dotted quarter note pulse to break up an otherwise straight forward eighth note line. The idea began in the second complete measure and for the two measures Brown implied 3, (2 + 1), 3, (2 + 1), 3, and 2 before continuing the line with eighth notes. This idea recurred in many forms throughout this solo.
+
+2.45
+
+
+
+& b c Ó œ . œ œ b œ . b œ œ Œ œ b œ œ œ 3 b œ œ œ j b œ œ j œ œ œ œ
+
+J œ J
+
+
+
+& b œ œ œ b œ œ n œ œ œ b œ b œ Œ Ó
+
+
+
+Displaced accents are created by odd combinations of twos and threes and give the music the excitement and unpredictability that makes listening challenging and interesting. Parker, in the melody to Au Privave began with suggested dotted quarter groupings and slipped in a pair of displaced quarter notes in the ex 2.46 below. Parker continued the play on the dotted quarter note in mm.5-6 of the same piece, shown in ex. 2.47.
+
+2.46
+
+œ . . . . œ œ œ œ œ
+
+
+
+& b c ‰ j ‰ j Œ œ œ œ # œ œ œ œ œ œ œ œ œ
+
+
+
+2.47
+
+œ . . . . œ œ œ œ œ
+
+
+
+& b c n . œ œ ‰ œ œ b ˙ J b œ œ œ œ J
+
+
+
+A pair of superimposed dotted quarter rhythms are sequenced in this improvised example from Charlie Parker.
+
+2.48
+
+‰ . . . . . . œ œ œ œ Ó ‰ œ œ œ œ Ó
+
+
+
+& b b c ‰ j œ œ 3 œ œ ‰ j œ œ 3 œ œ Ó ‰ j œ œ 3 œ œ ‰ j œ œ 3 œ œ Ó œ œ b œ œ
+
+
+
+In the first two measures of this improvisation, Parker emphasized the downbeats one and three by coming to rest on chord tones and using notes with longer values. The second two measures had no melodic motion as Parker just drew attention to the rhythmic superimposition of dotted quarter values.
+
+2.49
+
+˙ . . . . ˙ ˙ ˙ œ œ œ œ ˙
+
+
+
+& b c n j j # œ œ œ œ œ œ œ œ œ œ œ œ œ œ . œ œ œ œ œ . ˙ œ œ
+
+
+
+Parker achieved a balance between on the beat and off the
+
+beat material, with a sense of when to give the listener the
+
+expected and when to give the unexpected.
+
+
+
+In the melody to the blues tune Billie’s Bounce, Parker imposed a long passage of dotted quarter displaced accents. Ex. 2.50 shows the first three measures of the melody. Ex. 2.51 shows the accents implied by the entire melody. Parker was inventive and dramatic in the development of his rhythmic ideas. Parker achieved a balance between on the beat and off the beat material, with a sense of when to give the listener the expected and when to give the unexpected. Reducing the melody of Billie’s Bounce to rhythmic notation alone helps to focus on the rhythmic development. Parker used strings of dotted quarter note superimpositions beginning on beat three of m.1, labeled (a). It occurred in the exposition of this idea in mm.1-3, (a) overlapped itself several times. After so many dotted quarter notes, one would expect the first note of m.6 to be on beat two, but instead, Parker played it earlier on the upbeat of beat one creating a second motive (b) which is really a variation of motive (a). Parker then returned to the first rhythmic motive beginning on the third beat of m.6. Motive (a) returned beginning on the upbeat of beat three in m.8. Motive (b) returned on the downbeat of m.10 followed by the overlapping motive (a) in mm.11-12. The chart in ex. 2.51 does not show all the notes of the melody, simply the accents suggested by the melody.
+
+2.50
+
+œ . . . . . . œ œ œ œ œ œ
+
+
+
+& b c Ó Œ ‰ j j œ œ # œ œ œ œ œ œ ‰ . œ œ ‰ œ œ œ œ n œ œ
+
+
+
+2.51 Rhythmic outline of implied melodic accents:
+
+
+
+a. a. a. . . .
+
+c œ Œ œ œ œ œ ‰ œ œ ‰ œ œ œ œ Œ œ œ
+
+J J J
+
+
+
+1 2 3 4 a. a. b. . . . .
+
+Ó œ œ ‰ œ œ œ Œ œ Œ ‰ œ œ Œ ‰ œ
+
+J J J
+
+
+
+5 6 7 8 a. b. a. . .
+
+œ ‰ œ ˙ œ ‰ œ œ œ œ ‰ œ œ œ ‰ œ œ Œ
+
+J J J J
+
+9 10 11 12
+
+A sense of mixed meter is created in ex. 2.52 by the assortment of irregular accents. These three measures could have been notated as one measure of 6 4 6 followed by a measure of , another measure of ,
+
+8 4 8
+
+and finally a measure of 2. Of course, Parker was not thinking of notational questions when he conceived
+
+4
+
+of this line.
+
+
+
+2.52
+
+œ . . . . œ œ œ ˙ œ œ ˙
+
+
+
+& b b c œ œ œ œ œ œ œn œ œ œ Œ # œ œ b œ œn œ # œ œ œ œ œ œ
+
+
+
+Wes Montgomery’s live recording of Impression is a lesson in creating rhythmic expectations, developing them, and adding surprising twists and turns. On the recording you can hear members of the band laugh at the way Montgomery set up a rhythmic idea only to turn it upside down or sideways just when they had it figured out. Ex. 2.53 is essentially a 3 4 idea played over the measures. The idea was com-
+
+4 4
+
+pleted and reset at the end of the eight measure phrase, where he began again.
+
+
+
+2.53 Dotted half-note accents:
+
+
+
+fast swing œ> œ> œ> œ> œ> œ>
+
+& c œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ
+
+
+
+& œ œ œ œ> œ> œ> œ> œ> œ œ œ etc. ‰ . œ œ œ œ œ œ œ œ œ
+
+
+
+Montgomery used the dotted quarter note implying 3 4 over . Again the conflict of the two pulses was
+
+8 4
+
+resolved at the end of the eight measure phrase.
+
+2.54 Dotted quarter-note accents:
+
+
+
+& c j . J œ œ œ jœ .œ œ œ œ œ fast swing œ . j j œ . œ . Ó œ ‰ œ œ œ œ .
+
+
+
+& j j j œ . œ œ ˙ . œ œ œ œ œ œ . J . œ œ œ œ J œ œ .
+
+
+
+The repeated notes of ex. 2.55 make the focus of this idea clearly rhythmic. It is related to the rhythm in ex. 2.53 but resolved the conflict at the end of every four rather than eight measure phrase. In the solo, Montgomery developed this idea over an AABA form and eventually developed the four quarter note measure and elicited a surprised response from the band.
+
+2.55
+
+
+
+fast swing k k k > k > k > k > k k
+
+& c œ b œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ
+
+> k > k > k > k k k k k > ketc.
+
+& œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ # œ œ
+
+
+
+Groupings of notes implying other pulses do not have to last for several measures to be interesting. There are countless examples of steady eighth note lines interrupted briefly with groupings like the ones from this Carl Fontana improvisation.
+
+
+
+2.56 Dotted quarter-note accents:
+
+œ . j . . . . œ œ œ œ œ œ œ
+
+
+
+& c œ œ ‰ j j b ‰ œ œ b œ œ # œ œ œ œ œ œ # œ œ œ œ
+
+
+
+Subdivision of a quarter note is not limited to a pair of eighth notes. Any number of combinations occur. Dividing the pulse into three or triplets provides another opportunity for cross rhythms. Any combination of triplets divided evenly or unevenly in relationship to the pulse may be found in jazz improvisations.
+
+
+
+2.57 Groupings of triplet subdivision
+
+
+
+c œ œ œ œ œ 3 œ œ œ œ 3 œ œ œ œ 3 œ œ œ œ œ 3
+
+
+
+c œ œ œ 3 œ œ œ 3 œ œ œ 3 œ œ œ 3 œ œ œ 3 œ œ œ 3 œ œ œ 3 œ œ œ 3
+
+
+
+c œ œ œ œ œ œ œ œ
+
+
+
+This is a common blues idea played by thousands of guitarists in blues bars. It may be wickedly difficult to try to read figures like this but once heard, they are easily recognized.
+
+2.58 Blues triplet cliché
+
+F7
+
+& c b œ 3 3 3 œ œ b œ œ œ œ œ œ œ b œ Ó b œ œ œ œ œ œ œ n œ œ œ b
+
+3
+
+
+
+In 4, the metrical division is typically pairs or groups of four eighth notes. Ordering those eighth notes
+
+4
+
+into groups of three can create the cross rhythms and syncopated polyrhythms. When the pulse is subdivided into triplets, notes are grouped into threes. In order to create the rhythmic dissonance and cross rhythms with triplets, then the notes must be grouped into pairs or fours.
+
+Herbie Hancock’s groupings of triplets into sets of four in ex. 2.59 suggested half-note triplets or a 3
+
+2
+
+measure imposed in the space of a 4 measure. Freddie Hubbard, on the same recording used similar
+
+4
+
+rhythmic ideas at this point in Dolphin Dance.
+
+2.59 Polyrhythms
+
+
+
+b 3 3 3
+
+
+
+B pedal ˙ ˙ ˙ ˙ ˙ ˙ b œ ˙ œ œ œ œ œ œ œ œ b œ b œ b œ œ œ œ œ œ œ œ œ œ œ œ œ œ & c œ œ œ œ œ b œ œn œb b œ œ
+
+œ ˙ ˙
+
+#
+
+
+
+& ˙ 3 3 3 3 3 3 3 3 3 3 3 3 3 ˙ ˙ Cm G7 œ œ b œ œ œb œ Œ Ó œ œ œ b œ œ n œ œ œ œ 3 3 3 3 3
+
+
+
+Grouping eighths into three note sets in 3 6 3 time may suggest an imposition of over the meter as shown
+
+4 8 4
+
+on the top line of ex. 2.60. Grouping the eighths into four note groupings takes the syncopation over the measure line into the next measure, and may suggest 3 3 meter over the This is traditionally called
+
+2 4.
+
+“hemiola” and is shown on the second line of ex. 2.60. A common misconception is that all syncopation is hemiola, but traditionally it is the implication of a 3 3 measure over two measures, particu-
+
+2 4
+
+larly at cadential points. This idea was used frequently in Baroque music. Ex. 2.61 is an example of hemiola at a cadential point from a piano sonata from the classical period composed by Mozart.
+
+2.60 6 3 3 Metric equivalents: over over
+
+4 œ œ œ œ 3 8 2 4 . . . .
+
+
+
+3 ˙ œ œ ˙ 4
+
+
+
+3 œ œ œ œ œ œ 4
+
+
+
+2.61 Mozart: Piano Sonata in G major, K.283
+
+
+
+& # œ œ œ œ œ œ œ œ 3 œ œ œ œ œ œ œ œ œ œ œ 4 œ œ œ œ œ œ Ò Ò
+
+
+
+? œœ œ Ò Ò œ œ # 3 œœ Œ Œ ˙ 4 Ò Ò
+
+
+
+Three different divisions of 3 3 time are suggested in the melodic excerpt below, In mm.1-2, time is sug-
+
+4 4
+
+gested, mm.3-4 suggests 3 6 time and mm.5-6 suggests time.
+
+2 8
+
+2.62 Bert Ligon: View From the Bridge
+
+Fø7 b b 9 b B 13 Emaj7
+
+
+
+& 4 3 j j b ˙ œ . b œ ‰ b œ b œ b œ œ œ œ J œ œ œ . b
+
+1 b
+
+Dø7 9 G13 Cmaj7
+
+
+
+& b n . œ Œ œ . ˙ . n œ œ œ œ
+
+5
+
+
+
+Bill Evans was an artist who could play a waltz, make it swing and yet never suggest 3 time. In ex. 2.63,
+
+4
+
+Evans used hemiola, the half note implied over the 3 6 meter. Later in the same solo, Evans suggested
+
+4 8
+
+meter as in ex. 2.64.
+
+2.63 Hemiola:
+
+˙ ˙ ˙ ˙ ˙
+
+
+
+& 4 3 j Gm 7 A7 Dm 7 œ œ œ œ # œ œ œ œ œ # œ œ œ œ # œ œ œ œ œ œ œ œ #
+
+2.64 Dotted Quarter Superimposition
+
+
+
+b œ . . . . œ œ œ
+
+
+
+& 4 œ 3 B maj7 E7 Am 7 œ œ œ œ œ œ œ œ œ œ œ œ œ # œ œ œ
+
+J
+
+
+
+Many jazz waltzes are played fast; much faster than the dancers would want at a wedding party. A fast waltz can transform itself into a slower medium swing by something called metric modulation. In ex. 2.65 the relationships are shown between the two meters. In 3 meter, the rhythm section may begin to play
+
+4
+
+series of dotted quarters and the rhythmic pattern shown on the top line. At the beginning of a new section or new eight bar phrase, they may switch to 4 meter where the dotted quarter becomes the new
+
+4
+
+quarter note, the top line rhythm becomes the typical ride pattern. Two measures of the 3 becomes one
+
+4
+
+measure of the 4 3 . In order to get back to , the band may suggest quarter note triplets which, at the mod-
+
+4 4
+
+ulation point, become the quarter note of the original 3 meter.
+
+4
+
+2.65 3 4 Metric modulations between and
+
+4 4
+
+
+
+3 q.»q . . œ œ œ œ œ œ c œ œ œ œ œ œ 4 J J
+
+3 . . . . œ œ œ œ c œ œ œ œ 4
+
+
+
+3 œ œ œ œ œ œ c œ œ œ 4 3 œ œ œ 3
+
+
+
+Michael Brecker used another modulation idea on his piece Escher Sketch, a Tale of Two Rhythms. The ride pattern (shown in 12 ) began the piece and remained constant. What changed was the other
+
+8
+
+rhythmic parts which alternately suggested 12 4 or the meter. When the snare entered it played on two
+
+8 4
+
+and four of the 4 4 meter, making the original ride pattern the syncopated figure shown in the measures.
+
+4 4
+
+The syncopated figure was created by groupings of 3, (2 + 1) repeated, and began again every three measures.
+
+2.66 Metric Modulation
+
+
+
+12 . . œ œ œ . œ œ œ . œ œ œ . œ œx»x œ c œ œ œ œ œ œ œ œ . œ œ œ œ œ œ œ œ . œ œ œ œ œ œ œ œ . œ œ œ œ œ œ œ œ 16 J J J J
+
+
+
+Herbie Hancock is an artist with an amazing command of cross rhythms and over the bar-line phrasing. In ex. 2.67, Hancock began with the rhythm shown in ex. 2.27 (in sixteenths rather than eight notes), emphasizing dotted eighth notes over the quarter note pulse. In mm.4-8, the emphasis changed to quarter notes with groupings of four sixteenth notes. In mm.9-11, every fourth sixteenth was accented, but the accent was displaced, making the quarter note accent displaced by one sixteenth note. In mm.11-12, Hancock accented two then three sixteenth notes and managed to come out, resolving the rhythmic conflict on the downbeat of m.13. The accents (shown above mm.11-12) created the 3:2 type rhythm discussed in ex. 2.3, expanded and played over the measure line.
+
+2.67 Extensive Cross-rhythms
+
+œj j j j j j j j j j j j j . . . . . . . . . . . . . œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ
+
+
+
+& c r œ œ œ œœ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ
+
+1
+
+
+
+>
+
+
+
+& œœœœ œ œ œ œœ # œœ≈ œœœœ œœœœ œœœœ œœœœ œœœœ œœœœœ œ œ # œœ œœœ œ œœœ œœ œ œ œœ œ œ œœ œ œ œœ œ œ 5 ` ` ` ` ` ` ` j j j j j j j . . . œ œ œ œ œ œ œ > √ > > œ œ> œ œœ œ œ œ > œ> œ b œ œ b œ œb œ# n œ œ œ>œœ œn œb b œ> œ œ> œ œ œ> œ# œ>œœ œ>œœ>œœœ> œœ œ # œ n & œ œ> œœœ œ#
+
+9
+
+
+
+œ . . . j j j j j j
+
+√ œ œ œ œ œ
+
+
+
+& œ œ œ œ Œ Ó #> œ œ œ> œ œ> œ œ œ> œ œ> œ œ œ >
+
+12
+
+
+
+Not all cross rhythms are created by groupings of three eighth notes over the 4 measures. Combinations
+
+4
+
+of two and three note groupings create interesting cross rhythms. Hancock divided two 4 measure into 2
+
+4
+
++ 3 + (3 + 3) + 3 + 2 in the rhythmic ostinato foundation for Maiden Voyage.
+
+2.68
+
+œ . . . . œ œ œ œ œ
+
+
+
+? c D9sus4 . . œ œ œ œ œ œ œ œ œ œ
+
+J J
+
+
+
+What is the drummer doing with his ride cymbal while the soloists are playing so many polyrhythms? Other polyrhythms may be implied that correspond or contradict the metric implications of the tune and the soloist. If played with sensitivity, while never losing sight of the actual pulse and meter, it can create a swirling, intense forward drive while actually involving fewer notes. Less can be more. Jack DeJohnnette never played the textbook ride pattern over the first chorus of Keith Jarrett’s solo on the standard from which this was transcribed. He did play four quarters in a row later in the first chorus, but not until m.18. Here is the first eight measure phrase with some of the polyrhythmic implications indicated by the smaller notes above the staff. These patterns can be found in ex. 2.27, 2.33 and 2.37.
+
+2.69 Polyrhythmic Ride Pattern:
+
+
+
+‰ . . . . . . . . . œ œ œ œ œ œ œ ˙ ˙
+
+÷ c ‰ œ ‰ œ œ ‰ œ Œ œ ‰ œ Œ œ ‰ œ Œ œ ‰ œ œ œ ‰ œ
+
+J J J J J J J
+
+1 2 3 4
+
+
+
+˙ . . . . ˙ ˙ ˙ ˙ ˙
+
+÷ œ œ ‰ œ œ œ ‰ œ œ œ œ Œ œ ‰ œ œ œ œ œ ‰ œ œ
+
+J J J J
+
+5 6 7 8 9
+
+
+
+CLAVE BEAT
+
+The Clave beat is a rhythm which uses combinations of two and three eighth note groupings to create a syncopated pattern. The clave beat and its variations are extremely significant to the structure of some Latin music. The clave may not be as structurally significant as it is in some Latin music, but occurs frequently in jazz, pop, and funk styles.
+
+There are two basic clave beats (3-2 clave and a 2-3 clave) and then several variations. The 3 and 2 do not refer to groupings of eighth notes, but to the number of notes played in a measure. The 3-2 clave has three notes played in the first measure and two in the second. The 2-3 clave is the reverse of the 3-2.
+
+2.70 3-2 Clave: 2-3 Clave:
+
+
+
+c .. . . œ œ œ œ Œ œ œ Œ Œ œ œ Œ œ œ œ œ .. .. .. J J
+
+
+
+A good way to get the feel of the clave beat is to play the clave beat with one hand, the negative space rhythms in the other. Try reversing the hands and alternating four measure phrases after a few times. Playing in the holes, or the negative space helps to space the notes correctly.
+
+2.71 3-2 Clave with two hands: 2-3 Clave with two hands:
+
+
+
+RH j j Œ Œ Œ Œ . . œ œ œ œ œ œ œ œ œ œ œ œ c .. .. .. .. ‰ œ œ œ œ ‰ œ œ œ ‰ œ ‰ œ œ œ œ œ ‰ œ ‰ œ œ œ œ ‰ œ œ œ œ ‰ J J J J J J J J LH
+
+
+
+Another good way to practice the clave beat (or any of the rhythms discussed) is to alternate the right and left hand playing the clave beat with accents. Again, playing all the notes in the measure helps reinforce the steady subdivision and helps sense the correct spacing.
+
+2.72 3-2 Clave with two alternating hands: 2-3 Clave with two alternating hands:
+
+
+
+RH œ> œ œ œ> œ œ> œ> œ œ œ> œ> œ œ> œ œ œ> c .. .. .. ..
+
+œ œ> œ œ œ œ œ œ œ œ œ œ œ œ> œ œ
+
+LH
+
+
+
+There are several variations of the basic 3-2 and 2-3 clave beats. One or more of the notes may be shifted forward or backward by an eighth note. As with the original version, practicing playing with two hands will help integration and precision in playing these rhythms. In ex. 2.73, the second of the notes on the “2” side is shifted by an eighth note. The subdivisions of the two measures is 3 + 3 + 2 + 2 + 3 + 3 for the 3-2 clave and 2 + 3 + 3 + 3 + 3 + 2 for the 2-3 clave.
+
+2.73 3-2 Clave variation a: 2-3 Clave variation a:
+
+
+
+c .. . . . . œ œ œ œ Œ œ œ œ Œ œ œ œ œ œ œ œ .. .. .. J J J J
+
+
+
+Ex. 2.74 shifts the first of the notes on the two side forward by on eighth note. The subdivision of the two measures is 3 + 3 + 3 + 3 + 2 + 2 for the 3-2 clave, and 1 + 3 + 2 + 2 + 3 + 3 + 2 for the 2-3 clave.
+
+2.74 3-2 Clave variation b: 2-3 Clave variation b:
+
+
+
+c .. . . . . œ œ œ œ ‰ œ œ Œ ‰ œ œ Œ œ œ œ œ .. .. .. J J
+
+The following variations are created by delaying the last note on the “3” side combined with all three versions of the “2” side.
+
+2.75 3-2 Clave variations c, d, & e: 2-3 Clave variations c, d, & e:
+
+
+
+c .. . . . . œ œ œ œ Œ œ œ Œ Œ œ œ Œ œ œ œ œ .. .. .. J J J J
+
+
+
+.. œ . . . . . . œ œ œ Œ œ œ œ Œ œ œ œ œ œ œ œ .. .. .. J J J J J J
+
+
+
+.. œ . . . . . . œ œ œ ‰ œ œ Œ ‰ œ œ Œ œ œ œ œ .. .. .. J J J J
+
+
+
+The clave is a structural building block of many Latin styles of music, and while not structurally as significant, does occur frequently in swing and jazz styles. Charlie Parker used the 3-2 variation b several times on Moose the Mooch. Ex. 2.76 shows the opening two measures establishing the clave. Ex. 2.77 shows mm.15-16, the two measures preceding the bridge, and ex. 2.78 show the last two measures of the piece.
+
+2.76 3-2 Clave
+
+œ . . . . œ œ œ ˙
+
+
+
+& b b c œ œ 3 # œ œ œ œ œ œ ‰ J ‰ Jœ ‰ J œ œ œ
+
+
+
+2.77 3-2 Clave
+
+œ . . . . œ œ œ ˙
+
+
+
+& b ‰ j ‰ j ‰ b c j œ œ œ œ ‰ Jœ œ œ œ# œn
+
+œ
+
+
+
+2.78 3-2 Clave
+
+œ . . . . œ œ œ œ Œ
+
+
+
+& b b c b œ œ œ œ œ œ ‰ œ œ œ œ œ œ Œ œ ‰ J J
+
+3 3
+
+
+
+The 2-3 clave with the same variation b can be heard in the next two quite different examples. Ex. 2.79 is the pre-Jay Leno theme for the Tonight Show, Here’s Johnny, written by Paul Anka and Johnny Carson. The second is the bass ostinato from Herbie Hancock’s Chameleon. Chameleon may not look like the same rhythm as it is written with sixteenths and eighths rather than eighths and quarters.
+
+2.79 TV theme:
+
+‰ . . j
+
+œ œ Œ œ œ œ œ
+
+
+
+& c ‰ œ j . b œ Œ b œ . œ œ œ
+
+
+
+2.80 Classic Funk Bass line:
+
+
+
+? c > > b . œ . . b . œ b . œ . . œ b . j . . > . j .. b . œ . ‰ J n . ≈ . b œ œ ‰ J œ .. b œ . b œ n œ ≈ .j b œ n œ œ œ
+
+
+
+ODD METERS
+
+Odd meters have occasionally become fashionable, but the majority of the music played when jazz musicians get together is still in 4 3 and . Hank Levy, Herbie Hancock, John McLaughlin, and others have
+
+4 4
+
+come up with music in a variety of meters including 5 7 7 1 1 1 5 21 , and , and even . As odd as these me-
+
+4 4 8, 8 , 16 8
+
+ters seem, they are all created by different combinations of twos and threes in a measure. One of the more famous odd time signature jazz compositions is Paul Desmond’s Take Five, played by the Dave Brubeck Quartet. The 5 measure is much like a jazz waltz with an extra two beat answer. If you sing “who
+
+4
+
+parked the car?” for a jazz waltz, add the answer “I did” to hear a 5 groove like Take Five.
+
+4
+
+2.81 Ostinato
+
+
+
+& 5 .. ‰ j ‰ j .. bbbbbb 4 œœœ Œ œœœ Œ œœ œœœ Œ œœœ Œ œœ œ œ œ œ œ œ b b b b E m 7 B m7 E m 7 B m7
+
+
+
+? 5 .. œ œ ‰ ‰ œ œ œ œ .. bbbbbb 4 œ œ œ œ J J
+
+
+
+MIXED METERS
+
+Some jazz compositions are created using a variety of meters within phrases, and others where the meters may shift at different structural points in the form. Few of these compositions work their way into the mainstream of jazz literature and are rarely called casually at jam sessions. This is more a reflection of their complexity and intricacy rather than any lack of musical merit. The following is an example of a mixed meter piece. The piece floats on an ostinato moving from 3 4 2 to to . The ostinato could have
+
+4 4 4
+
+been written in 9 but the mixed meter notation assists visualizing the metric subdivision. The piece shifts
+
+4
+
+from this ostinato to other meters including: 3 4 3 6 and , and .
+
+4 4 8 8
+
+2.82 Bert Ligon: River Journey
+
+
+
+& 3 j 4 2 .. Œ ‰ .. 4 4 œœœ ˙˙˙ ˙˙˙ œœœ ... œœœ ... 4 # ˙ œ ˙ œ œ . .
+
+
+
+? œ 3 4 2 # œ .. œ œ œ ‰ œ .. 4 4 œ ‰ J 4 œ œ œ œ J œ œ
+
+
+
+What has endured more than the practice of improvising in mixed meters is the practice of playing in 3
+
+4
+
+and 4 which allows the soloist and the rhythm section the freedom to imply all combinations of mixed
+
+4
+
+meters over the top. Syncopation is not confined to a predetermined grouping or mixed meter.
+
+
+
+RHYTHMIC READING & DICTATION EXERCISES
+
+Most of the rhythms discussed in this chapter probably sound familiar. They occur naturally in the improvisation of most students. The beginning student, however, will not be in control of the development of these rhythms or possibly even recognize their possibilities upon hearing them. I have heard several young rhythm sections experiment with polyrhythms intuitively and fail. Possibly a drummer will suggest the dotted quarter pulse over the quarter note, another may go with him and before they know it, the have lost the fundamental pulse and cannot get back. They should continue to experiment, but sometimes a little understanding, knowledge and practice can greatly help the intuition. Many beginning students have trouble notating and reading the notation of these complicated rhythms. Practicing singing, tapping and correctly writing these rhythms will help insure success when confronted with complicated rhythms appearing on the page or in improvisations. Practicing and understanding the rhythms will help with visual and aural recognition, and help the musician reach the true meaning of the performance of the music.
+
+The following exercises look at a simple polyrhythms and their variations. They should be practiced in several ways:
+
+• Read them in time with a metronome either tapping or singing “do” or “dot” with the figures.
+
+• Tap the lines with one hand and tap the negative space with another
+
+• Tap your hands alternating RLRL and use accents to play the rhythm exercises
+
+• Compose one-part rhythm pieces using excerpts from the rhythm exercises and have class perform
+
+• Compose two-part rhythm pieces using excerpts from the rhythm exercises and have class perform
+
+• Sing or tap the rhythms and have individuals improvise in the two measure rests
+
+• Use the rhythm exercises for class dictation
+
+• For understanding and recognizing sixteenth note rhythms, transpose selected or all exercises to sixteenths and practice as before
+
+
+
+Exercise 2.1 begins with a dotted quarter pulse imposed over two measures of 4. The first and alternating
+
+4
+
+dotted quarter notes are replaced with a quarter and eighth note creating a (2 + 1) + 3 rhythm in the second line. The first and alternating dotted quarter notes are replaced with an eighth and a quarter creating a (1 + 2) + 3 rhythm in the third line. The first and alternating dotted quarter notes are replaced with three eighth notes creating a (1 + 1 + 1) + 3 rhythm in the fourth line.
+
+
+
+Exercise 2.1
+
+
+
+÷ c . . œ œ œ œ œ . œ œ œ œ œ œ œ œ œ . œ œ œ œ
+
+J J J J
+
+
+
+÷ œ œ ‰ œ œ œ œ ‰ . œ œ œ ‰ œ œ œ œ œ œ œ œ œ . œ œ œ œ œ
+
+J J J
+
+
+
+Exercise 2.2: Exercise 2.1 displaced by one eighth note.
+
+
+
+÷ ‰ . . œ œ œ œ œ œ . œ œ Œ Ó ‰ œ ‰ œ . œ œ ‰ œ œ œ œ ‰ œ œ Œ Ó
+
+J J J J J J J
+
+
+
+÷ ‰ . œ œ œ œ œ œ œ œ œ œ Œ Ó ‰ œ œ œ œ ‰ œ œ . œ ‰ œ œ œ
+
+J J J J J J
+
+
+
+Exercise 2.3: Exercise 2.1 displaced by two eighth notes.
+
+
+
+÷ c Œ œ . œ . œ œ œ œ œ œ Œ Ó Œ œ œ . œ œ œ œ œ œ œ Œ Ó
+
+J J J
+
+
+
+÷ Œ œ œ ‰ . œ œ œ ‰ œ œ œ œ Œ œ œ œ . œ œ œ œ œ œ œ œ ∑ J J
+
+
+
+Exercise 2.4: Exercise 2.1 displaced by a half note.
+
+
+
+÷ Ó . œ œ œ œ œ . œ œ Œ Ó Ó œ œ œ œ œ œ . œ œ Œ Ó
+
+J J J
+
+
+
+÷ Ó œ œ ‰ œ œ œ œ ‰ . œ œ Œ Ó Ó œ œ œ œ œ œ œ œ . œ œ Œ Ó
+
+J J
+
+Exercise 2.1 was based on replacing the first and every other dotted quarter by another combination equal to three. Exercise 2.5 replaces the second dotted quarter value and every other one with another combination. The first line begins 3 + (2 + 1), the second 3 + (1 + 2), and the third, 3 + (1 + 1+ 1).
+
+Exercise 2.5
+
+
+
+c . . œ œ ‰ œ œ ‰ œ ‰ œ œ œ ∑ ∑ J J J J J
+
+
+
+œ . . œ œ œ ‰ œ œ œ œ ∑ ∑ J J J
+
+
+
+œ . . œ œ œ œ ‰ œ œ œ œ œ ∑ ∑ J J J
+
+
+
+Exercise 2.6: Exercise 2.5 displaced by one eighth note.
+
+
+
+c ‰ . . œ œ œ œ œ œ œ œ œ Œ Ó ∑ J
+
+
+
+‰ . . œ œ œ ‰ œ œ œ œ ‰ œ œ Œ Ó ∑ J
+
+
+
+‰ . . œ œ œ œ œ œ œ œ œ œ œ Œ Ó ∑ J
+
+
+
+Exercise 2.7: Exercise 2.5 displaced by two eighth notes.
+
+
+
+c Œ . œ ‰ œ ‰ œ œ œ ‰ œ œ œ Œ Ó ∑ J J J J
+
+
+
+Œ . œ œ œ œ œ œ œ œ œ ∑ ∑ J
+
+
+
+Exercise 2.8 is based on exercise 2.1. In this exercise every dotted quarter note is replaced by a combination of 2 + 1. The second line is displaced by an eighth note and the third by a quarter note.
+
+Exercise 2.8
+
+
+
+c œ œ œ ‰ œ œ œ œ ‰ œ œ œ œ ∑ ∑ J J
+
+
+
+‰ œ ‰ œ œ œ œ ‰ œ œ œ œ ‰ œ ∑ ∑ J J J J
+
+
+
+Œ œ œ œ ‰ œ œ œ œ ‰ œ œ œ Œ Ó ∑ J J
+
+
+
+Exercise 2.9 is also based on exercise 2.1. In this exercise every dotted quarter note is replaced by a combination of 1 + 2. The second line is displaced by an eighth note and the third by a quarter note.
+
+Exercise 2.9
+
+
+
+c œ œ ‰ œ œ œ œ ‰ œ œ œ œ ‰ œ ∑ ∑ J J J
+
+
+
+‰ œ œ œ œ ‰ œ œ œ œ ‰ œ œ œ Œ Ó ∑ J J J
+
+
+
+Œ œ œ ‰ œ œ œ œ ‰ œ œ œ œ ∑ ∑ J J
+
+
+
+The possible combinations of 3 for a dotted quarter note (2 +1, 1 + 2, and 1 + 1 + 1), the possible displacements on any beat or upbeat in the measure, and combinations with quarter note values create a nearly infinite number of rhythms. Familiarization with these exercises will help create rhythmic confidence and inspire more experimentation.
+
+These rhythms in exercise 2.10 are found in many funk, pop, Latin and jazz tunes. The eighth note pairs are placed every three beats. The three beat rhythm shown above the eighth note line is the augmentation of the dotted quarter notes in exercise 2.1.
+
+
+
+Exercise 2.10
+
+
+
+˙ . œ ˙ ˙ œ ˙ . ˙ . œ
+
+c œ œ Œ Œ œ œ Ó œ œ Œ Œ œ œ Ó œ œ Œ Œ œ œ
+
+
+
+˙ . ˙ . œ
+
+Œ œ œ Ó œ œ Œ Œ œ œ ∑ ∑
+
+
+
+Much of the music written in pop, funk and Latin styles is written with sixteenth note subdivision. Well rounded musicians need to be adept at reading and writing these rhythms. The dotted quarter superimposition becomes a dotted sixteenth in the following exercise. Exercise 2.11 is the rhythmic diminution of exercise 2.1. It is recommended that all of the previous rhythmic reading and dictation exercises be rewritten in their diminished form to facilitate the reading of sixteenth note subdivisions.
+
+
+
+Exercise 2.11
+
+
+
+c . . œ œ œ œ œ . œ œ œ œ œ œ œ œ œ . œ œ œ œ ∑ ∑
+
+
+
+œ œ œ œ œ œ ≈ . œ œ œ œ œ œ œ œ œ œ œ œ . œ œ œ œ œ ∑ ∑ J
+
+
+
+The first set of exercises was based on the superimposition of dotted quarter notes over 4 time. The
+
+4
+
+clave beat is another rhythm pattern to which combinations of 2 + 1, 1 + 2, and 1 + 1 + 1 can be substituted for the dotted quarter notes. Some variations are shown below.
+
+Exercise 2.12: Variations of the 3-2 & 2-3 clave.
+
+
+
+÷ c œ . . œ œ œ œ Œ œ œ œ œ œ ‰ œ œ œ œ Œ œ œ ‰ œ
+
+J J
+
+
+
+÷ œ œ œ œ œ œ œ Œ œ œ . œ œ œ œ œ ‰ œ œ Œ œ œ œ ‰ œ
+
+J J J
+
+
+
+÷ Œ . . œ œ œ œ œ œ œ œ Œ œ œ ‰ œ œ œ ‰ œ œ œ œ
+
+J J
+
+
+
+÷ Œ œ œ . œ œ œ œ œ œ œ œ œ Œ œ œ œ ‰ œ œ œ œ ‰ œ œ
+
+J J J
+
+
+
+OTHER SUGGESTED EXERCISES
+
+
+
+• Transcribe rhythms from jazz performances, Latin and pop music. Analyze the combinations of twos and threes. Experiment with displacement by eighth notes and quarter notes.
+
+• Take simple rhythms from speech patterns and notate. Experiment with displacement by eighth notes and quarter notes.
+
+• Take simple rhythms created with quarter and eighth notes and rewrite using eighth and sixteenth notes. Practice reading and recognizing the same rhythms written in any form.
+
+• Take the previous exercises and rewrite using sixteenths and eighth notes.
+
+• Take the previous exercises and notate and practice reading the negative space rhythms.
+
+
+
+READING EXERCISES
+
+Here are several exercises using a mixture of rhythms. Try singing or tapping these rhythms while tapping a steady beat with your other hand or foot. Be sure to practice with the metronome and practice a variety of tempos.
+
+Reading Exercise 2.1
+
+
+
+c Œ . . œ œ œ Œ œ œ œ œ œ ‰ œ ˙ ‰ œ œ œ
+
+J J
+
+
+
+œ œ œ œ ˙ . ‰ œ ‰ œ œ œ œ ˙ Œ ‰ œ œ œ œ ‰ œ
+
+J J J J
+
+
+
+˙ . . Œ Œ œ œ œ œ ˙ œ œ ‰ œ ˙ Œ
+
+J
+
+
+
+‰ . œ Œ œ œ œ œ œ œ œ œ w ∑ J J
+
+
+
+Reading Exercise 2.2
+
+
+
+c Œ . ˙ œ ˙ œ œ œ œ œ œ œ Œ œ Œ œ ‰ œ ˙
+
+J J
+
+
+
+‰ . . œ œ œ œ œ œ ‰ œ œ ˙ œ œ ∑ J J
+
+
+
+Œ . ˙ œ œ œ œ œ ‰ œ ˙ œ œ ‰ œ ˙ Œ
+
+J J
+
+
+
+Œ œ œ ‰ œ œ œ œ ‰ œ œ Œ Œ œ œ ‰ œ œ œ ‰ œ ˙
+
+J J J J
+
+Reading Exercise 2.3
+
+
+
+
+
+c Œ . œ œ œ Œ œ œ œ Œ œ ˙ œ œ œ ˙ Œ
+
+
+
+‰ . . . œ Œ œ œ Œ œ œ œ Œ œ œ Œ œ ˙ Œ
+
+J J J
+
+
+
+œ . . œ Ó Œ œ œ œ Œ œ œ Ó ∑ J J
+
+
+
+‰ . . . œ Œ œ Œ œ œ Ó ‰ œ œ œ œ œ Ó
+
+J J J
+
+
+
+Reading Exercise 2.4
+
+
+
+c ‰ . . œ œ œ œ ‰ œ ˙ Œ Œ œ œ ‰ œ œ œ œ ˙
+
+J J J J
+
+
+
+œ œ ‰ . œ œ œ œ ˙ œ œ œ ˙ ‰ œ Œ œ œ Ó
+
+J J J
+
+
+
+‰ . . . œ œ œ ‰ œ ˙ Œ Œ œ œ ‰ œ œ œ ‰ œ ˙
+
+J J
+
+
+
+œ œ Œ . . Œ œ œ Ó œ œ Œ Œ œ œ ‰ œ œ œ Ó
+
+J
+
+Reading Exercise 2.5
+
+
+
+c ‰ . . . . . œ œ œ Œ œ ‰ œ œ œ Ó Œ œ œ œ
+
+J J J
+
+
+
+œ . . Œ ‰ œ œ ‰ œ œ œ œ œ œ ˙ Ó ‰ œ
+
+J
+
+
+
+œ . Œ Œ œ ˙ œ Œ œ œ œ ˙ ‰ œ œ œ
+
+
+
+œ œ ‰ œ œ œ œ œ œ œ œ œ œ œ ∑ ∑ J
+
+
+
+Reading Exercise 2.6
+
+
+
+÷ c ‰ . . œ œ . œ œ œ œ œ œ œ œ ≈ . œ œ œ œ œ œ œ œ ≈ œ. œ œ œ œ ˙ ≈ œ œ œ œ. œ
+
+J J
+
+
+
+÷ ˙ . ‰ œ œ œ œ œ œ œ. œ ˙ ≈ . œ œ œ œ œ œ œ œ œ ˙ Ó
+
+J J
+
+
+
+Reading Exercise 2.7
+
+
+
+÷ c Ó . ‰ œ œ œ œ œ . œ œ œ œ œ œ œ œ Œ ≈ . œ œ œ œ œ œ ≈ œ œ
+
+J J
+
+
+
+÷ œ . œ œ Ó ‰ œ œ œ œ œ œ œ œ œ œ œ ˙ ‰ œ œ ≈ œ œ œ œ œ œ ‰ œ œ ≈ œ œ œ ≈ œ œ
+
+J
+
+Reading Exercise 2.8
+
+
+
+÷ c ‰ . . œ œ œ ‰ œ œ œ ‰ œ œ œ œ œ ˙ ≈ . œ œ œ ‰ œ œ . œ œ œ ‰ œ ˙
+
+J J J J J
+
+
+
+÷ . . . . œ œ Œ ‰ œ œ . œ œ œ Œ Ó ≈ . œ œ œ œ Œ ≈ . œ œ œ œ œ Œ
+
+J J J
+
+
+
+Reading Exercise 2.9
+
+
+
+÷ c ≈ œ œ œ œ œ ˙ . ‰ œ œ ≈ œ œ . œ œ œ œ œ œ œ œ œ œ œ œ œ œ ≈ . œ œ œ œ
+
+J
+
+
+
+÷ ≈ . . œ œ œ œ ˙ ‰ œ œ ≈ . œ œ œ œ œ œ œ ‰ ‰ œ œ Œ œ œ ‰ ‰ œ œ ≈ . œ œ œ Œ
+
+J J J
+
+
+
+Reading Exercise 2.10
+
+
+
+÷ c ≈ . . . œ œ œ ‰ œ ≈ . œ œ œ Œ ‰ œ œ . œ œ ≈ . œ œ ≈ œ œ œ œ œ œ œ Œ ≈ . œ
+
+J J J J J J
+
+
+
+÷ œ ‰ œ œ œ œ œ œ œ ≈ . œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ ∑ J J
+
+
+
+III. BASIC TONAL MATERIALS
+
+
+
+TONALITY
+
+What is and what creates tonality? How can C major and A minor share the same pitches and what makes one hear C as the tonic of C major and A as the tonic of A minor? Tonality is created when one pitch sounds more important and more stable than all the surrounding pitches. This pitch is called tonic. It is the center of the musical organization and the other pitches often seem to progress towards this pitch. The tonic is not always the first pitch sounded in the musical setting, but is often the last. It may not be the pitch that occurs with the most frequency, but it will occur at significant rhythmic and structural points, which not only establishes its importance, but also facilitates the establishment of meter.
+
+A second pitch, a perfect fifth above or perfect fourth below the tonic pitch is often used to establish the tonic as the primary center. This pitch, called the dominant, may occur more often in the piece than the tonic, but often occurs in a rhythmic position which points to the tonic pitch. This dominant pitch is the second overtone or the third note of the harmonic series, and its relationship to acoustics may be why the dominant–tonic relationship is universal and not limited to the European major/minor system. The dominant is the third pitch of the harmonic series and the first pitch of the series that is not the fundamental pitch, and within the series, is bordered above and below by the fundamental pitch.
+
+
+
+& b ˙ ˙ œ ˙ ˙ 3.1 Harmonic series ˙ b œ n ˙ œ ˙ ˙ # œ
+
+˙
+
+
+
+? ˙ 4 5 6 7 8 9 10 11 12 13 14 15 16
+
+˙
+
+˙ œ = approximate pitch 1 2 3
+
+
+
+The tonic is established in the example below, by the repeated B rising and falling to the E. The rhythmic placement suggests a three beat meter. The B, the dominant pitch, occurs more often than the E, but the E has a sense of finality and stability. The meter is not determined by what is written on the staff, but rather, how we experience the placement of the important notes determines how it is written on the staff. Here the two important notes occur every three beats, and the music—the aural experience, not just the notation, suggests the meter.
+
+3.2 Tonic established using Dominant pitch
+
+
+
+œ œ œ œ œ œ œ 3 3 3 ˙ . œ œ œ œ œ œ œ œ œ œ .˙
+
+& œ
+
+Ex. 3.2 established E as tonic, but is it E major or E minor? Most people tend to identify it as being in E major even though no pitch that would determine either major or minor has been sounded. The reason may be related to the overtone series in that the fifth note of the series is a major third and is often heard even when absent. This example needs a third pitch to definitively establish the modality as either major or minor. The pitch that determines the modality is the mediant, the middle note between dominant and tonic.
+
+Tonality, by definition, indicates a hierarchy of pitches, where one pitch is more stable than all the others. This means that not all pitches have the same importance in a tonal musical setting. What are the three most important pitches? Students with some training in European harmonic theory are quick to inaccurately respond I, IV, and V, referring to the triads on the first, fourth and fifth degrees of a major scale. Some wrongly list a leading tone pitch, but a leading tone pitch is not present in all modes. Tonal music existed long before any system of harmonic progression was developed. The three most important pitches are the tonic (the home pitch), the dominant (a perfect fifth above the tonic), and the mediant (which determines modality, either major or minor). A piece may be tonal and not necessarily in the major/minor system. There are pieces that may be in other major and minor modes or highly chromatic implying major or minor, but still imply one pitch as the center of the musical structure.
+
+Tonality is established in the selection below by the initial dominant to tonic statement. E sounds like the home pitch because it is preceded by its dominant and it is held for a longer duration. The E occurs two more times in the first full measure and begins the second measure. B, the dominant pitch, occurs three times in the second measure and begins the third. The mediant is heard for the first time in the third measure establishing the modality as minor and not major. The line ends tonic-dominant-tonic, reinforcing E as the primary pitch. The meter (not shown) is clearly audible due to the placement of the tonic and dominant and their relative durations. A glance at this melody with no sharps or flats might suggest C major or its relative minor A. The melody itself suggests E as the tonal center. No chords needed to hear E as the tonic. This melody is in the key of E phrygian, one of the minor modes that will be discussed in chapter 12.
+
+3.3 E as Tonic of a phrygian melody
+
+
+
+& œ ˙ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ . ˙ R œ
+
+D T T D D M T T D T
+
+C would not be heard as tonic in the first phrase of Amazing Grace, shown below, even though it begins and ends with C. The first C sounds like a pickup note to the F. C to F is the dominant to tonic relationship and makes the F sound like the home pitch. The establishment of F as tonic is reinforced by holding the F for two counts. The A in the second measure indicates this melody is in a major mode. The four half notes in the example are the tonic, dominant and mediant. The G and D occur on weaker beats and for shorter durations. This melody is in an F major mode, not because of key signatures or harmonic progressions, but because of placement of the three important pitches.
+
+3.4 Amazing Grace: first phrase
+
+
+
+& ˙ ˙ œ œ œ ˙ œ œ ˙
+
+D T M M T D
+
+The three important pitches were placed in rhythmically significant places in these two examples from Charlie Parker. In both, the underlying structure implied T-M-D-M-T, 1-3-5-3-1, or Do-Mi-So-Mi-Do. In the first example, a G major tonality was clearly indicated using strictly melodic principles. G was established without depending on a harmonic progression, chordal instrument, or a written key signature. The first one used only diatonic notes the second included some chromatic passing tones. Below each melody are letters indicating the tonic, dominant and mediant pitches.
+
+3.5 Diatonic notes
+
+
+
+& j œ œ œ œ œ œ œ œ œ œ œ
+
+D T M D M D M T
+
+
+
+& j œ œ œ œ w œ
+
+3.6 Diatonic and Chromatic tones
+
+3
+
+
+
+& b œ n œ œ # œ œ œ œ œ b œ œ œ œ œ œ œ 3 œ œ œ œ œ b œ ˙
+
+T M D M M D T T
+
+& c ˙ ˙ ˙ ˙ w
+
+
+
+Here are two examples from Bach and one from Mozart to further illustrate how the rhythmic placement of the tonic, dominant and mediant pitches aid the establishment of tonality and meter.
+
+3.7 J. S. Bach: Sonata VI, Preludio, for solo violin
+
+
+
+& #### œ T œ œ T D œ œ M œ T T D D D D D œ T M M T œ œ œ œ 3 ‰ M T œ D œ œ T œ œ œ œ œ œ œ œ 4 œ œ œ œ œ œ œ œ œ œ œ D T œ œ œ r œ œ œ
+
+
+
+3.8 J. S. Bach: Suite No. 1 in G major, for solo cello
+
+
+
+? # c M M œ œ œ œ r
+
+T D T D œ œ œ œ œ
+
+œ œ œ œ œ
+
+œ œ œ
+
+
+
+3.9 Mozart: Eine Kleine Nachtmusik, K.525, First Movement
+
+
+
+& c œ ‰ j #
+
+‰ j œ œ Œ
+
+œ œ œ œ œ œ
+
+
+
+PITCH HIERARCHY
+
+There are twelve pitches available within the European tuning system. Tonality, by definition, indicates that all twelve pitches are not of equal importance. Here is a hierarchical list of the twelve pitches.
+
+Primary Level
+
+1. TONIC: the home pitch. In tonal music, all other pitches ultimately point back to tonic.
+
+2. DOMINANT: This pitch a perfect fifth above the tonic is the primary pointer to the tonic.
+
+3. MEDIANT: If it is a major third above the tonic determines a major mode; a minor third above the tonic determines minor.
+
+Secondary Level
+
+4. All other diatonic pitches. The four remaining pitches in a typical seven note scale. These would be the second, fourth, sixth and seventh degrees. They are defined by their relationship to the three pitches above.
+
+SUPERTONIC: The second note of the seven tone scale is above the tonic. It points back down to the tonic and may occur in passing between the tonic and mediant.
+
+SUBDOMINANT: The fourth note of a seven tone scale is a fifth below the tonic. It is not always a perfect fifth below. It often occurs connecting the mediant and the dominant in ascending and descending patterns.
+
+The sixth and seventh are the connectors between the dominant and the tonic.
+
+SUBMEDIANT: The sixth degree is the middle note between the tonic and the subdominant.
+
+The seventh degree may be a half step or a whole step below the tonic.
+
+SUBTONIC: Seventh scale tone, a whole step below the tonic.
+
+LEADING TONE: Seventh scale tone, a half step below the tonic.
+
+Tertiary Level
+
+5. The five remaining chromatic tones. These tones point to the seven tones above. The remaining chromatic tones depend on the original diatonic mode. There are five, but with enharmonic spelling there appears to be more. For example: in the key of C major, the five remaining
+
+chromatic tones are easily visualized by imagining the five black keys on the piano. Careful use # of enharmonics may suggest ten chromatic tones. The pitch between C and D may be a C when # b b ascending (C-C-D) or a D when descending (D-D-C).
+
+The most important reason to understand the pitch hierarchy is that it will aid in aural training and recognition. Trying to hear and understand tonal melodies will be easier knowing that the pitches are arranged naturally in a classifiable order. Learn the pitches in order of their importance and in relationship to tonic. The primary pitches will be the most prominent pitches in a line in both frequency of occurrence and rhythmic placement. The secondary and tertiary pitches point back to the primary pitches and will often occur on weaker beats and with lesser durations.
+
+EAR TRAINING
+
+Ear training can be accomplished with three tasks: singing, writing, and reading. Sing in order to learn the pitches and their relationships; write melodies by listening to an outside source or memory, identifying and writing the pitches on paper; and read and reproduce written music. Writing the pitches down without the “hunting and pecking” at notes on your instrument requires that one really knows and recognizes the pitches. Systematically singing of the pitches prepares one for melodic dictation. Writing simple melodies will help make the associations between the notation and the written that will aid with accurate reading in musical performance. These are the three areas that all musicians strive to master. Practice making the connections between all three skills. When looking at written music, imagine how it sounds and how it physically feels to play it; when hearing music imagine what it looks like on the page and how it would physically feel; and when playing, listen intently and imagine what it looks like on the page.
+
+There is always some discussion as to what syllables to sing. Some advocate the use of solfége with a movable “DO” which for a major scale would be: Do Re Mi Fa So La Ti Do; and for a minor scale: La Ti Do Re Mi Fa So La. This solfége system keeps the half steps between Mi and Fa and Ti and Do for all circumstances.
+
+Others prefer singing numbers. Advocates of using numbers make a good point that in all other discussions of music theory we refer to numbers. Scale degrees and diatonic scale chords are number in relationship to tonic which is labeled “one.” All intervals are described by numbers. The argument is, if so much of theory discussion is based on numbers then it should be reinforced during ear training. The major drawback is that getting the syllables out can be cumbersome, especially with the two syllable word “seven.”
+
+I advocate using something simple to sing and while singing imagine the numerical relationships. So instead of a movable “DO,” I advocate the use of a movable “Doo,” using “Doo” for all pitches, and for faster passages “Doo-be doo-be doo,” of course. The important thing is to be able to hear the pitches correctly not whether you sing the proper syllable. If syllables or numbers are used to strengthen the comprehension of pitches, then I support the process. If too much emphasis gets put on the learning of syllables and not the learning of pitch relations, then it is a waste of time. I once visited an ear training class where a student was asked to sight sing a particular passage. The student actually sang the correct pitches, but stumbled trying to remember the solfége syllables. He was told by his teacher that he performed incorrectly and the next student was called on. The instructor lost the focus of the exercise by correcting the solfége syllables and not praising the accurately sung pitches. The solfége system is a tool to aid in the learning of the pitches.
+
+BEGINNING SINGING EXERCISES:
+
+Sound the pitches on an instrument or pitch pipe, then try to sing the exercises keeping the tonic pitch in memory and finding the others as they relate back to the tonic. Occasionally in the beginning the notes should be checked until a reasonable amount of independent pitch retention is confirmed.
+
+MAJOR KEYS
+
+Tonal ear training begins by identifying the tonic pitch. Begin to establish the C (or any tone) as tonic by singing the tonic and the dominant, 1 & 5.
+
+
+
+& c œ œ œ œ œ ˙ œ ˙ œ ˙ œ
+
+Sing the 3rd (major) along with 1 & 5. Sing scale passages from the tonic to the dominant and return.
+
+
+
+& œ œ ˙ œ œ œ œ ˙ ˙ œ œ œ ˙ œ œ œ œ ˙ œ œ œ
+
+
+
+Be able to hear and sing the 5 & 3 above or below the tonic pitch.
+
+
+
+& ˙ œ œ œ ˙ œ ˙ œ œ ˙ ˙ œ œ œ œ ˙ œ œ œ ˙ ˙ œ œ œ
+
+
+
+Find the supertonic (2) above the tonic: between the 1 & 3, and below 3.
+
+
+
+& ˙ ˙ œ œ ˙ ˙ ˙ œ ˙ œ ˙ ˙ œ ˙ œ ˙
+
+
+
+Find the subdominant (4) above the 3: between the 3 & 5. Hear the 2 and 4 in the scale between 1 & 5.
+
+
+
+& ˙ œ ˙ ˙ œ ˙ œ ˙ ˙ œ ˙ œ ˙ œ ˙ œ ˙ œ ˙ œ ˙
+
+
+
+Find the submediant (6) as it relates to the 5th.
+
+
+
+& ˙ œ ˙ ˙ œ ˙ ˙ œ ˙ œ œ œ ˙ ˙ ˙ ˙ œ œ œ
+
+
+
+Hear the 6 & 7 passing between the tonic and dominant.
+
+
+
+& ˙ ˙ ˙ œ œ ˙ ˙ œ œ ˙ œ œ ˙
+
+
+
+MINOR KEYS
+
+Begin to establish the C (or any tone) as tonic by singing the tonic and the dominant, 1 & 5.
+
+
+
+& c œ œ œ œ œ ˙ œ ˙ œ ˙ œ
+
+Sing the 3rd (minor) along with 1 & 5. Sing scale passages from the tonic to the dominant and return.
+
+
+
+& b b œ ˙ œ œ œ œ œ œ ˙ b œ œ œ œb œ œ ˙ ˙ œ œ b œ ˙
+
+
+
+Be able to hear and sing the 5 & 3 above or below the tonic pitch.
+
+
+
+& ˙ œ œ b œ b œ œ ˙ ˙ œ b ˙ œ œ ˙ œ ˙ b ˙ œ œb œ œ ˙ œ œ œb
+
+
+
+Find the supertonic (2) above the tonic: between the 1 & 3, and below 3.
+
+
+
+& b b ˙ b ˙ b ˙ b œ œ ˙ ˙ ˙ œ ˙ œ ˙ œ ˙ œ ˙
+
+
+
+Find the subdominant (4) above the 3: between the 3 & 5. Hear the 2 and 4 in the scale between 1 & 5.
+
+
+
+& ˙ b œ ˙ b b œ ˙ œ ˙ ˙ b ˙ œ ˙ b œ ˙ œ ˙ b œ ˙ œ ˙ b œ ˙
+
+
+
+Find the submediant (b6) above the 5.
+
+
+
+& b ˙ œ b ˙ b ˙ œ œb œ ˙ œ ˙ œ ˙ b œ ˙ ˙ ˙ ˙ œ œ
+
+
+
+Hear the 6 & 7 passing between the tonic and dominant. What are your initial instincts? Do you hear a different version when ascending and descending? Sing the way you hear it first and learn other patterns based on what you normally hear.
+
+
+
+& ˙ ˙ ˙ ˙ n œ ˙ œ b n œ n b œ n ˙ œ ˙ œ
+
+
+
+BEGINNING WRITING EXERCISES:
+
+As a complete musician you will be expected to be competent in three areas: to physical be able to play your instrument; to be able to recognize the written symbols and understand the musical meaning behind them; and to hear music and be able to write the appropriate symbols or be able to physically play your instrument recreating the music you hear. All of these skills interact. When you are physically playing you should be connected to the aural recognition of what you play and be able to visually recognize or notate what you play. When you see music in the written form, you should be able to imagine the music for which the symbols stand. When listening to music you should be able to imagine what it feels like physically to play it and have the skills to accurately notate what you hear. These are lifelong goals of musicians. These skills can be developed separately, but at the same time the connections between these skills should be developed. Integrate these skills in your practice schedule.
+
+These beginning writing exercises will address the fundamental skills of recognizing the primary pitches (tonic, dominant and mediant), the basic meter, and rhythmic vocabulary. Develop a routine of writing melodies from memory or taking dictation from someone or a recording. What is difficult in the beginning will become easier with honest, diligent practice.
+
+Use your ears, but do not forget to use your intellect. Some think that hearing and thinking about the music are separate activities. Some notes may come to you with ease and with little thought. Another note or set of notes may cause you trouble. Stop and think about the possibilities. Use some deductive reasoning. Process of elimination will reveal some pitches that are at first difficult to aurally identify.
+
+For example:
+
+• If a note sounds stable, chances are it belongs to the primary level of pitches. That narrows the choice to one of three notes.
+
+• If the note sounds a little less stable or transient, is probably is from the secondary level of pitches. The choices are narrowed to four pitches. This pitch probably moves to a pitch from the primary level, so listen ahead and then work back. If the note resolves down a step to the dominant, then the note in question must have been the sixth degree.
+
+The deductive reasoning will lead to familiarity. With practice, longer lines of transient and stable pitches will be easier to hear and notate.
+
+Here is a list of tunes for transcription practice. The list is comprised of folk, childhood, holiday, and patriotic songs. The list is from my middle America background. You may want to amplify the list with tunes from your own region, nation, holidays and childhood if they differ greatly from this list. Consult the National Endowment for the Arts “Songs of the Century” list for additional melodies. These are tunes memorized from childhood so musical dictation from an outside source is not necessary. Work can be done anywhere without electrical devices or computers. You will need a pencil, paper, and until your skills get better, an eraser. This is an activity you could do with colleagues or alone. Your work can be easily checked after writing by playing them on your instruments.
+
+Since the most important pitch in tonal music is the tonic, aurally identify the tonic first. Without the tonic, the other notes are meaningless. Not all tunes begin on tonic. These beginning level writing tunes usually begin on one of the three primary pitches and usually gravitate towards the tonic very soon. Sing the melody until you can identify the tonic pitch. Return to the beginning of the piece and determine if the first pitch is the tonic or another pitch. You may have to sing with numbers up or down the scale until you identify the first pitch. Does the first note begin on the downbeat or does it begin with a pickup? Is the meter in two, three or four? Finish the melody listening to the intervals related to the tonic pitch in the piece.
+
+These exercises may seem simple, but you may be surprised at how much practice is needed to write these tunes quickly and accurately. It requires the command of all fundamental music skills, the most important being recognition of tonic and basic meter. If any skill area is weak, these exercises provide some necessary drilling and training.
+
+Practice writing and sight singing every day. Make yourself work quickly and accurately when writing melodies. Find weaknesses and work out the problems. If these tunes are too easy, there is plenty of recorded music to transcribe for ear training. These tunes are a much easier place to start than a five minute blistering improvisation by John Coltrane, Clifford Brown or Michael Brecker.
+
+BEGINNING TUNES for EAR TRAINING:
+
+
+
+1 . Folk Songs (any) 6 1 . God Rest Ye Merry Gentlemen 116. Oh, Susanna 2 . Holiday Music (any) 6 2 . Good King Wenceslas 117. Oh, Where, Oh Where Has My 3 . Patriotic Songs (any) 6 3 . Good Night Ladies Little Dog Gone? 4 . Religious Music (any) 6 4 . G r e e n s l e e v e s 118. Old MacDonald Had a Farm 5 . TV/Movie theme songs (any) 6 5 . Happy Birthday 119. Old Rugged Cross 6 . A l o u e t t e 6 6 . Hark The Sound 120. On Top of Old Smokey 7 . Alphabet Song 6 7 . Hark! The Herald Angels Sing! 121. Onward Christian Soldiers 8 . Amazing Grace 6 8 . H a v a n a g i l a 122. Polly Wolly Doodle 9 . America (My Country ‘tis of 6 9 . Have Yourself a Merry Little 123. Pop! Goes the Weasel!
+
+Thee...) Christmas 124. Puff The Magic Dragon
+
+1 0 . America the Beautiful 7 0 . Holly & Ivy 125. Rain Barrel 1 1 . Angels We Have Heard on 7 1 . Home on the Range 126. Rakes of Mallow
+
+High 7 2 . Hush Little Baby 127. Red River Valley
+
+1 2 . Are You Sleeping? 7 3 . I Ain’t Gonna Study War No 128. Rock My Soul (In The Bosom 1 3 . Auld Lang Syne M o r e of Abraham) 1 4 . Aura Lee 7 4 . I Dream of Jeanie with the 129. Rock-A-Bye Baby 1 5 . Away in A Manger Light Brown Hair 130. Row, Row, Row, Your Boat 1 6 . Baa! Baa! Black Sheep 7 5 . I Love Lucy Theme Song 131. Rudolf The Red-Nosed 1 7 . Battle Hymn of The Republic 7 6 . I Saw Three Ships R e i n d e e r 1 8 . Bicycle Built For Two 7 7 . I’ll be Home for Christmas 132. Sail Navy 1 9 . Billy Boy 7 8 . I’m Popeye Sailor Man 133. Santa Claus is Coming to Town 2 0 . Blue Bells of Scotland 7 9 . I’ve Been Working On The 134. Scarborough Fair 2 1 . Brahm’s Lullaby Railroad 135. Scotland’s Burning 2 2 . Bring a Torch 8 0 . In Southern Port of France 136. Sentimental Journey 2 3 . Caissons 8 1 . It Came Upon a Midnight Clear 137. Shall We Gather At The River 2 4 . Camptown Races 8 2 . Jesus Loves Me 138. She’ll Be Comin’ Round The 2 5 . Can Can 8 3 . Jimmie Crack Corn M o u n t a i n 2 6 . Carry Me Back To Old Virginny 8 4 . Jingle Bells 139. Shoo Fly 2 7 . Christmas Song 8 5 . Jolly Old St. Nicholas 140. Shortnin’ Bread 2 8 . Circus Song 8 6 . Joshua Fit the Battle of 141. Silent Night 2 9 . C l e m e n t i n e Jericho 142. Skip To My Lou 3 0 . Columbia, The Gem of the 8 7 . Joy to the World 143. Sleigh Ride
+
+Ocean 8 8 . Joyful, Joyful 144. Star Spangled Banner
+
+3 1 . Come Ye Thankful People 8 9 . K u m b a y a 145. Stars And Stripes Forever 3 2 . Crusaders Hymn 9 0 . Let It Snow 146. Streets of Laredo 3 3 . Daisy 9 1 . Let Me Call You Sweetheart 147. Swanee River 3 4 . Danny Boy 9 2 . Lightly Row 148. Sweet Betsy From Pike. 3 5 . Dark Eyes 9 3 . Little Pierrot 149. Swing Low, Sweet Chariot 3 6 . Deck the Halls 9 4 . Lo How a Rose 150. Take Me Out to the Ballgame 3 7 . Deep in the Heart of Texas 9 5 . Loch Lomond 151. This Old Man 3 8 . Dixie 9 6 . London Bridge is Falling 152. Three Blind Mice 3 9 . Do You Know the Muffin Man? Down 153. Twinkle, Twinkle Little Star 4 0 . Doe, A Deer (Sound of Music) 9 7 . Long Long Ago 154. V o l u n t a r y 4 1 . Don’t Sit Under the Apple 9 8 . Man on the Flying Trapeze, 155. Wayfaring Stranger
+
+Tree The 156. We Three Kings
+
+4 2 . Down by Mill Stream 9 9 . Marine’s Hymn 157. We Wish You a Merry 4 3 . Down in The Valley 100. Mary Had a Little Lamb Christmas 4 4 . Doxology 101. Merrily We Roll Along 158. What a Friend We Have in 4 5 . Dradle Song (Hanukah) 102. Mulberry Bush Jesus 4 6 . E d e l w e i s s 103. My Bonnie 159. What Child Is This? 4 7 . Eeensy Weensy Spider 104. My Old Kentucky Home 160. When Irish Eyes are Smiling 4 8 . Eyes of Texas are Upon You 105. Nobody Knows the Trouble 161. When Johnny Comes Marching 4 9 . Fairest Lord Jesus I’ve Seen Home 5 0 . Faith of Our Fathers 106. O Christmas Tree 162. When The Saints Go Marching 5 1 . Farmer in the Dell 107. O Come, All Ye Faithful I n 5 2 . First Noel 108. O Come, O Come Emmanuel 163. Where Has My Little Dog 5 3 . First Noel, The 109. O Dear, What Can The Matter G o n e ? 5 4 . For He’s a Jolly Good Fellow B e ? 164. While Strolling Through The 5 5 . Frere Jacques (Are You 110. O Hanukah Park One Day
+
+Sleeping, Brother John?) 111. O Holy Night 165. White Christmas
+
+5 6 . Frog Went-a-Courtin’ 112. O Little Town of Bethlehem 166. Winter Wonderland 5 7 . Funiculi, Funicula 113. O My Darlin’ Clementine 167. Yankee Doodle 5 8 . Go Down Moses 114. O What Beautiful Morning 168. You Are My Sunshine 5 9 . Go Tell Aunt Rhodie 115. Ode To Joy (Theme From 169. Zip-A-Di-Doo-Dah 6 0 . Go Tell it on the Mountain Beethoven’s Ninth)
+
+Every semester I begin the first jazz theory class asking students to write a simple melody such as the one that is sung on birthdays or “O Tannenbaum.” Looks around the class suggest they wonder how this connects to the study of jazz. A surprising number of music majors have trouble with these basic skills. If the student is unable to hear and notate simple melodies they have sung all their lives, it suggests they will have trouble hearing more complicated jazz lines from the literature and from their own imagina-
+
+tions. If it takes five minutes to pick out one of these simple tunes, how long will it take to imagine four b chorus of blues in B ? How well equipped are they to transcribe from memory if the quarter note was around 240+?
+
+Here is an example of how the exercise might work if we picked “O Tannenbaum” as the first tune to transcribe and notate in the key of F major. Sing the phrase through and identify the pitch that sounds like the stable home pitch. The last pitch in this phrase feels like the tonic. Sing the opening again. Is it the same pitch? No, it sounds lower. The first guess is that the pickup note should be either the dominant or the mediant because they are the most common remaining primary pitches. If you have trouble immediately identifying the opening pitch as the dominant, then try starting at the tonic and sing down until you find the correct pitch: 1-7-6-5-6-7-1, 1-5-1.
+
+Does the melody begin on the beat? How many beats in each measure? It begins with a quarter note pickup and the meter is three beats per measure. Learn to hear the rest of the melody as intervals related to the tonic. Do not concentrate on hearing the intervals between adjacent pitches. The A in m.2 should be heard as a major 3rd above the tonic, not a second above the preceding note. The last four notes should be heard as 4-7-2-1, all notes related to the tonic; not as the intervals diminished fifth, minor third, major second.
+
+3.10 Correct
+
+
+
+& b 4 3 j œ . œ . œ œ œ . œ œ œ œ œ œ œ œ œ œ
+
+
+
+Here are some common mistakes when getting started.
+
+This version sounds correct if played, but the rhythm is incorrectly notated. Do not assume that all melodies start on the downbeat and have four beats per measure.
+
+3.11 Incorrect
+
+
+
+& b c . œ œ œ œ . œ œ œ œ œ œ œ œ œ œ œ œ
+
+
+
+This melody also sounds correct, but it is notated in the key of Bb major, regardless of what the key signature suggests. Do not assume that all tunes begin on tonic.
+
+3.12 Incorrect
+
+
+
+& b 4 3 . b œ œ . œ . œ œ œ œ œ œ œ œ œ œ œ œ J
+
+
+
+There are two ways to analyze melodic intervals.
+
+Intervals related to tonic.
+
+Intervals related to adjacent pitches.
+
+There are those who advocate learning intervals independently first, then trying to hear melodies listening to the intervals related to adjacent pitches. This is not the way tonal music works and trying to learn to hear this way will only cause frustration and waste time.
+
+Tonal music is based on the premise that all pitches relate to tonic. It reasons that we should learn to hear melodies based on the same principle. Hearing a melody as intervals related to adjacent pitches calls for ignoring the tonic relationship, dividing the melody into unrelated pairs of pitches. This is not the way one usually experiences a melody. It is unmusical, and anything unmusical should not be practiced. Composers expect a listener to remember a tonic center and play off of those expectations to tell their story or paint their picture. They use the stability of the primary pitches and the instability of the remaining pitches, and play off those expectations. As you will learn with many of these simple melodies, the tonic pitch status is established early before the melody moves away only to return at the end of the piece. In large works, such as sonata allegro forms, composers expected the audiences to remember the tonic key area, recognize its return after remote modulations, and recognize the second theme returning to the tonic key in the recapitulation.
+
+Some educators have put together lists of tunes to expedite the learning of intervals. These lists may help learn intervals by themselves but will not help with learning intervals in musical contexts. Some common tunes that are suggested to learn the perfect fourth interval are: “Here Comes the Bride” and “O Tannenbaum.” Within the major scale there are six different perfect fourth intervals. Which of these six perfect fourth intervals begin those tunes? Both of the tunes begin with the perfect fourth interval between the dominant and tonic. How then are the other perfect fourth intervals learned? They are learned by hearing them as intervals related to the tonic.
+
+Perfect Fourth Intervals in C Major Scale:
+
+
+
+& ˙ ˙ P4 P4 P4 P4 P4 P4 ˙ ˙ ˙ ˙ ˙ ˙ ˙ ˙ ˙
+
+˙
+
+
+
+Everyone seems to remember the major sixth interval with “NBC,” “My Bonnie,” or “Take the ‘A’ Train.” There are four major sixth intervals within the major scale. Which ones correspond to these tunes? These melodies use the major sixth interval from the dominant to the mediant, 5 up to 3. Those tunes do not help anyone to hear the other major sixth intervals found in the major scale.
+
+Major Sixth Intervals in C Major Scale:
+
+
+
+& ˙ M6 M6 M6 M6 ˙ ˙ ˙
+
+˙ ˙ ˙ ˙
+
+
+
+In another visit to an ear training class, I witnessed a teacher who played a C and asked a student to sing a major sixth interval. The teacher wanted the student to sing C then a major sixth above, A. The student sang a G and then an E. Clearly the student heard the C as tonic, remembered tunes for recalling a major sixth, and promptly and correctly sang the dominant and the mediant in the key of C. The teacher told him he was wrong with no explanation, and went on to the next student. The student learned nothing. He had actually sung the correct interval according to the way he was taught and should have been rewarded.
+
+Examine the intervals in the familiar melody below. The numbers below each note represent the intervallic relationship to the tonic note C. Great confusion can arise from trying to imagine the intervals between adjacent pitches independent of the tonic key.
+
+The melody begins with a major sixth interval (a.) from 5 to 1, and since this is one of the tunes used to illustrate that interval, it should be easy to hear.
+
+Two tunes are commonly used to learn the descending minor third: “America the Beautiful,” and “The Star Spangled Banner.” Both of these tunes begin with the minor third interval between 5 and 3. The descending minor third interval at (b.) is between the tonic and the submediant. In order to imagine either of the helper tunes, one would have to imagine F as the tonic in the middle of this passage in C major.
+
+The perfect fifth is often remembered from “Twinkle, Twinkle, Little Star.” At (c.), one would have to hear G as tonic in order to sing “Twinkle, Twinkle, Little Star” to find the perfect fifth.
+
+All of the tunes used to remember a perfect fourth use the perfect fourth between tonic and dominant (5-1). At (d.), the perfect fourth interval is from submediant to supertonic (6-2). One would have to hear D major as the tonic key to find the perfect fourth interval at (d.).
+
+The B section begins with a perfect fourth followed by a minor third and another perfect fourth. Using the tunes as reference, one would have to imagine C major, F major and D major in order to find the correct intervals if one is thinking only intervals between adjacent pitches.
+
+To hear intervals between adjacent pitches in this very short and simple piece requires thinking not only in the actual key of C major, but also in F major. D major and in G major. It is no wonder that students have trouble with melodic dictation when trying to use this method. It defies the logic of tonal music, the very music they are trying to master by the exercise.
+
+3.13
+
+
+
+& 8 . . j œ œ œ 6 . j œ œ œ œ œ œ j a. c. b. j œ œ œ œ œ œ œ œ œ œ œ
+
+
+
+œ 5 3 2 1 2 1 6 6 5 5 3 2 1 1 7 1 2 5 d. j . j œ œ œ œ œ œ œ œ œ œ œ ˙ .
+
+& œ œ œ œ
+
+
+
+3 2 1 2 1 6 6 5 5 6 2 1 7 6 7 1 œ . œ œ œ . œ œ œ œ œ œ œ œ
+
+& . e. g. œ . œ J J
+
+f.
+
+
+
+5 1 6 2 1 7 7 7 7 6 7 1 2 3 œ œ . œ œ . œ . œ œ œ œ œ œ
+
+& . œ J
+
+5 1 6 2 1 7 7 7 7 6 7 1
+
+
+
+There are endless examples proving how ineffective trying to hear melodies by relating intervals between adjacent pitches. It may be fun to make up a mnemonic list of tunes to remember the individual intervals, but it would be more useful to remember how those intervals relate to the tonic.
+
+Here is a simple folk song that could have been included on the list. The simple structure is shown on the bottom line. It might be easier to hear just the downbeats and then fill in the other pitches that lead to the downbeats. Learn to hear the melody as intervals (as shown) related to the tonic pitch.
+
+3.14 Basic framework and melody to Wildwood
+
+
+
+& c œ Ó œ ˙ œ œ œ œ ˙ œ œ œ ˙ œ ˙
+
+
+
+& w w c M3 P4 P5 M6 T M3 P4 M3 M2 M3 M2 T M3 P4 ∑
+
+w w
+
+
+
+& œ œ ˙ œ œ ˙ œ œ œ ˙ œ ˙
+
+P5 M6 T M3 P4 M3 M2 M3 M2 T M3 P5
+
+
+
+& w w w w
+
+
+
+& ˙ œ œ ˙ œ ˙ œ œ œ ˙ œ œ
+
+
+
+& w M3 M3 M2 T P5 P5 M6 T M6 P5 T T w w w
+
+0
+
+
+
+& ˙ œ ˙ œ œ œ œ ˙ œ ˙
+
+M3 M3 M3 P5 P5 M3 M2 M3 M2 T
+
+& w w w w
+
+4
+
+
+
+APPLICATION
+
+It is important to learn to apply the principles of tonal melodies to improvisations and composing. Before attempting to address the intricacies of melodic writing involving harmonic implications, it would be beneficial to gain some expertise and confidence with simple melodies based on the tonic, dominant and mediant pitches.
+
+Have you seen an artist draw a portrait of someone? They do not begin with the intricate details of the eyelashes. A series of decisions are made before beginning. The first decision is how big the canvas will be and how much space the face will cover on the canvas. They plan the space first so that later they do not wish for a larger canvas or find they have 80% blank space left. The most general shapes are sketched out lightly; an oval for the face and simple lines for neck and shoulders. From this basic framework, the artist begins to fine tune and pay closer attention to the details and unique features.
+
+Inventing a melody can be a similar process to the portrait painting example. How long should the melody be? What are its high and low points and do they fit on the canvas (instrument)? What is the simplest framework for the line? How can the simple framework be elaborated to create an interesting melody.
+
+“Amazing Grace” is a simply constructed melody that can be used as a model for this discussion. The melody is shown on the top line in ex. 3.15 and a simple framework is shown on the bottom line. All of the important notes have long rhythmic values, occur on strong beats, and consist of the three primary pitches: tonic, dominant and mediant. This melody immediately makes F sound like tonic with the dominant note used as a pickup and the long rhythmic value given to F. The question of major or minor is settled by the third beat of the first measure. The line is sixteen measures long. At the halfway point, the resting note is the dominant, creating a sense that while relatively stable, there is more to come. The melody winds down to the lower dominant before resolving back to the tonic. The general shape shown on the bottom line creates an interesting palindrome*. It rises from the tonic to the dominant and returns in the same way in reverse:
+
+1-3-1-5-1-3-5 then 5-3-1-5-1-3-1.
+
+The notes that make up the framework for this tune, and so many others on the list above, are adjacent pitches (3, 4, 5 & 6) in the harmonic series.
+
+*Palindrome: A word, phrase, verse, or sentence that reads the same backward or forward. For example: Ada, Civic, Deified, Mum, Otto, Radar, Rotator, Live Devil, Ergo ogre, Madam I’m Adam, Able was ere I saw Elba, Poor Dan is in a droop, A man a plan a canal: Panama, Lewd did I live & evil did I dwel, Lid off a Daffodil
+
+3.15
+
+
+
+& b 3 ˙ 4 ˙ œ œ œ ˙ ˙ œ œ œ œ ˙ œ
+
+
+
+& b 3 ∑ ˙ . 4 ˙ . ˙ . ˙ . . ˙
+
+
+
+& b ˙ . ˙ ˙ ˙ œ œ ˙ œ œ œ œ œ ˙ œ
+
+
+
+& b ˙ . ˙ . ˙ . ˙ . ˙ . ˙ .
+
+
+
+& b ˙ œ œ ˙ œ ˙ . ˙ ˙ œ
+
+
+
+& b ˙ . ˙ . ˙ . ˙ . ˙
+
+
+
+If the fundamental structure is strong then the results of melodically connecting the principal tones has a strong chance for musical success. In addition to the three primary pitches, only two other pitches are used to create Amazing Grace. G (2, or supertonic) is used in passing between tonic and the mediant; D (6, or submediant) is used between the tonic and dominant. There is no leading tone or fourth degree of the scale. These five tones make up one of the pentatonic scales.
+
+Try composing your own melody based on the “Amazing Grace” three note structure. Use the other four diatonic pitches from the F major scale. Compose lines that have rhythmic character. Be aware of phrasing: do not write sixteen measures of notes with no points of repose. In the beginning, try composing smooth motion throughout. With more experience, try some leaps and listen carefully to where the leaps want to resolve. You may find that the leaps should happen after the main notes and that the main notes should be approached by steps from above or below.
+
+3.16
+
+
+
+& b 3 4
+
+
+
+& b 3 ˙ . ˙ . ˙ . ˙ . 4 ˙ . ˙ . ˙ . . ˙
+
+
+
+& b
+
+
+
+& b . ˙ ˙ . ˙ . ˙ . ˙ . ˙ . ˙ . . ˙
+
+
+
+Compose a completely new version in a different meter:
+
+3.17
+
+
+
+& b c
+
+
+
+& b w w w w c w w w w
+
+
+
+& b
+
+
+
+& b w w w w w w w w
+
+
+
+A simple structure like this would work if transposed to minor. Compose versions in F minor in three
+
+and in four beats per measure. When you compose in minor you have to decide the character of the b b fifth and sixth degrees of the scale. It is perfectly musical to use the D and E from the key signature. Do you hear other pitches? Do they change depending on the direction of the melodic lines? Often the fifth and sixth degrees of the minor scale are raised when ascending between the dominant and the tonic and lowered when descending.
+
+3.18 Framework in F minor:
+
+
+
+& bbbb 3 4
+
+
+
+& bbbb 3 ˙ . ˙ . ˙ . ˙ . 4 ˙ . ˙ . ˙ . . ˙
+
+
+
+& bbbb
+
+
+
+& bbbb . ˙ ˙ . ˙ . ˙ . ˙ . ˙ . ˙ . . ˙
+
+
+
+3.19 Framework in F minor:
+
+
+
+& bbbb c
+
+
+
+& bbbb w w w c w w w w w
+
+
+
+& bbbb
+
+
+
+& bbbb w w w w w w w w
+
+
+
+Compose several simple frameworks for melodies using only the three primary pitches as shown below. These pitches are the 3-6 and 8th pitches in the harmonic series in the first measure. The second set has been transposed to the parallel minor. The primary melodic area should be within the perfect fifth between tonic and dominant. The higher tonic and the lower dominant then can be used for climactic or dramatic reaches above and below the bracketed areas.
+
+
+
+& b c ˙ ˙ ˙ ˙ ˙ bbbb ˙ ˙ ˙ ˙ ˙
+
+
+
+Limit your lines to four or eight measures in length. Within the short phrase try to achieve a rise and fall with a logical conclusion. Work on the framework until the simple shape is as pleasing as it can be without the aid of any elaborations. Many times when having difficulty composing melodies, composers try more notes and more exciting elaborate rhythms in attempting to make the pieces more interesting. Often times the flaw is not with the embellishments, it is with a weak underlying structure that no amount of decoration can disguise. This is why the previous composing exercise was based on a proven framework from an existing melody.
+
+Using the simple frameworks, compose several short melodies four to eight measures in length. In the beginning, use only the diatonic pitches shown below. There are ten remaining chromatic pitches that can be added to the assignments as skills progress.
+
+
+
+& b c œ œ ˙ œ œ ˙ bbbb œ ˙ œ ˙ œ ˙ œ ˙ ˙ œ œ ˙ ˙ œ œ ˙
+
+
+
+IV. TRIADIC GENERALIZATION
+
+This chapter will examine and analyze the use of the triad notes as linear melodic material that may be used over harmonic progressions in a way that generalizes the harmony rather than specifically addressing each chord.
+
+TERTIAN TRIAD
+
+A triad is often defined as three pitches sounding simultaneously (a chord) with the adjacent intervals being separated by the interval of a major or minor third. This definition works well for a great deal of music created in the nineteenth century and before, but does not explain many kinds of triads available to composers from the twentieth century and beyond. A triad would be better defined as three simultaneously sounding pitches constructed using any variety of intervals. The most common would be the triad whose adjacent intervals are separated by thirds called tertian triads. In chapter 13, there is a discussion of quartal triads constructed using intervals of fourths.
+
+There are four types of tertian triads: major, minor, augmented and diminished. The diminished triad has a diminished fifth, the augmented triad an augmented fifth. Only the major and minor triads have perfect fifths and are therefore the only two triads considered stable in the tonal system. The notes of these two triads are the primary pitches that create tonality and define modality: the tonic, dominant and mediant. In the last chapter these notes were used to create melodies that defined the tonal center and modality (major or minor) without consideration for harmonic conditions. These same notes are the primary melodic pitches in most traditional harmonic settings.
+
+TRIADIC GENERALIZATION
+
+Jazz improvisers use these fundamental pitches to create melodies over the harmonic progressions even when many of the notes contradict the vertical alignment of the chords and melodies. These vertical contradictions are rarely heard as intolerable dissonances because music is performed and heard in a linear form. Any vertical dissonances and contradictions tend to resolve through linear aspects of the melodic lines.
+
+The essence of a harmonic progression creates the stability of a tonal center, moves away forming varying degrees of tension, and then returns and re-establishes the primacy of the original tonic key area. This is not very different from the function of a simple tonal melody. In a tonal melody the tonic is established by placement on strong structural beats and relationship to the dominant pitch. The melody then moves away to less stable tones and ultimately returns to the tonic. Many jazz improvisers use similar concepts basing improvisations on the primary triadic tones and sometimes ignore the exact harmonic implications. Why does it work? The melodies and the harmonies function in similar manners by creating, moving away and returning to the stable tonic area. Any vertical contradiction will just be a part of the instability that ultimately is, in a linear fashion, resolved by the end of the phrase.
+
+There is a tendency with many jazz improvisation students and some jazz educators to overemphasize the vertical relationships of each melodic pitch to the specific chords. Playing melodies that specifically address each chord in a harmonic progression is certainly a great part of jazz improvisation. Harmonic specificity or harmonic generalization should not be chosen at the exclusion of the other. Both approaches are found throughout the history of jazz performance. Both approaches may be found in a single improvisation, or within a single phrase.
+
+Melodies can be harmonically specific or general. The primary pitches of the tertian triad are commonly used for linear melodic material in a way that generalizes the harmony. The intricacies of harmonic progressions and the relationships to harmonically specific lines will be covered in detail in subsequent chapters.
+
+ELABORATION DEVICES
+
+Triadic generalization does not mean that only three notes are being used, just that these three notes are more important than the other diatonic and chromatic pitches. The same hierarchy of pitches discussed in the previous chapter is relevant to this discussion. If a triadic melody is to include more than just the three triadic tones, some discussion of elaborating the basic three pitches is necessary.
+
+There are many terms for auxiliary tones. Tones which elaborate the basic triadic tones are often called non-essential tones to distinguish them from the essential triadic tones. This is an unfortunate designation as these tones are essential to the creation of an interesting melody. They are also known as auxiliary tones or non-harmonic tones. In traditional music, some auxiliary tones may be labeled as accented or unaccented depending on their rhythmic placement on or off the downbeat. In the polyrhythmic settings common to jazz, this distinction is unnecessary and may prove confusing. Auxiliary tones embellish the basic triadic tones and will be revisited in following chapters as they apply to embellishing harmonically specific lines.
+
+PASSING TONES
+
+Passing tones (PT) are the diatonic and chromatic steps between the essential tones. In a chord, passing tones are the diatonic notes between the chord members: C major triad = C (d) E (f) G (a b) C. In a scale, the chromatic tones between the adjacent scale steps may be chromatic passing tones. A chro-
+
+matic passing tone can be placed between adjacent diatonic tones a whole step apart. Any diatonic tone # can have a chromatic leading tone. C is the chromatic leading tone to D and the chromatic passing n b n n # tone between C and D. D is the chromatic passing tone between D and C . The difference between C b and D is the direction implied by the accidental. Chromatically altered tones tend to continue in the direction in which they have been altered. Flatted notes are lowered and therefore tend to resolve downward, sharped notes are raised and tend to resolve upward.. The chromatic scale is written two different ways to indicate the direction of the accidentals. Sharps are used when ascending and flats when descending. Keep this principal in mind when writing music and the lines will be easier to read.
+
+After identifying the primary triad pitches, a scale may be viewed as a triad with passing tones between the primary pitches and a chromatic scale may be viewed as a diatonic scale with chromatic passing tones.
+
+
+
+C
+
+
+
+& ˙ ˙ ˙ ˙ ˙ ˙ b œ ˙ ˙ œ œ ˙ # œ b œ # œ ˙ b œ ˙ œ ˙ ˙ # œ ˙ ˙ ˙ b œ ˙ œ ˙ ˙ # œ b œ # œ ˙
+
+
+
+Passing tones between Tonic (1) and Mediant (3) of a C major triad:
+
+1 - 3 Diatonic PT Diatonic and Chromatic PTs
+
+C C C
+
+
+
+& ˙ ˙ œ ˙ œ # ˙ œ œ œ œ
+
+1 3 1 PT 3 1 PT PT 3
+
+
+
+Passing tones between Mediant (3) and Dominant (5) of a C major triad:
+
+3 - 5 Diatonic PT Diatonic and Chromatic PTs
+
+C C C
+
+
+
+& ˙ ˙ ˙ œ ˙ œ # œ œ œ œ
+
+3 5 3 PT 5 3 PT PT 5
+
+
+
+Passing tones between Dominant (5) and Tonic (1) of a C major triad:
+
+5 - 1 Diatonic PTs
+
+C C
+
+& ˙ ˙ œ œ ˙ œ
+
+5 1 5 PT PT 1
+
+
+
+Passing tones between Tonic (1) and Mediant (3) of a C Minor triad:
+
+1 - 3 Diatonic PT Diatonic and Chromatic PTs
+
+Cm Cm Cm
+
+
+
+& b ˙ b ˙ b ˙ œ œ œ ˙ œ œ œ #
+
+1 3 1 PT 3 1 PT PT 3
+
+
+
+Passing tones between Mediant (3) and Dominant (5) of a C Minor triad:
+
+3 - 5 Diatonic PT Diatonic and Chromatic PTs
+
+Cm Cm Cm
+
+
+
+& ˙ ˙ ˙ œ ˙ œ œ œ # b b œ b œ
+
+3 5 3 PT 5 3 PT PT 5
+
+
+
+Passing tones between Dominant (5) and Tonic (1) of a C Minor triad:
+
+5 - 1 Diatonic PTs Diatonic PTs
+
+Cm Cm Cm
+
+& ˙ ˙ ˙ ˙ b œ n œ b œ n œ œ œ
+
+5 1 5 PT PT 1 5 PT PT 1
+
+Diatonic passing tones can be illustrated in this excerpt from a Charlie Parker line. The notes of the G triad are clearly delineated as they occur on the strong beats of the measure. The passing tones on the up beats move the line to the next chord tones.
+
+4.1 Diatonic passing tones
+
+
+
+& œ œ œ œ œ œ # c j œ œ œ œ
+
+œ
+
+CT PT CT PT CT CT PT CT
+
+
+
+This excerpt from a Charlie Parker blues improvisation illustrates the combinations of diatonic and n chromatic passing tones between adjacent chord tones. The G is a diatonic passing tone between F and # # n A, followed by the chromatic passing tone G . The chromatic G creates more pull to the chord tone A . # b The G is not heard as a minor third of F (A ), but as a raised pitch which wants to continue in the direc-b n tion in which it has been altered. The B is a diatonic passing tone between A and C. The addition of n b the B reverses the tendency of the B to point down as an upper neighbor tone to the A, and propels the line up to the C.
+
+4.2 Chromatic passing tones
+
+
+
+& b c œ œ œ œ œ œ n œ # J
+
+CT PT PT CT PT PT CT
+
+NEIGHBOR TONES
+
+Tones on either side of a primary pitch are called neighbor tones (NT). The common practice in most music from the Baroque period to the present is to use the diatonic (from the scale or mode) upper neighbor tone (UNT) and the chromatic lower neighbor tone (LNT). In some situations, the LNT may be labeled a chromatic leading tone (LT). A diatonic instead of chromatic LNT may be found in some folk and ethnic music which is often due to chromatic limitations of the instruments and not musical preferences.
+
+
+
+It is easy to determine the LNT since it is chromatic. It will always be a half step below the tone to which # it points. It should be written with a different letter name and with either a sharp or a natural sign. F , not b n # b n G is the LNT to G . A , not B , is the LNT to B .
+
+The UNT may be harder to determine and will change depending on the key signature, mode or scale. A simple C major triad (C-E-G) will have different UNTs depending on the key signature and context. A C major triad can be found as the tonic (I) in the key or C major, as the subdominant (IV) in the key of G major, and as the dominant (V) in the key of F major or F minor.
+
+
+
+A C major triad will have the same UNTs and LNTs in the key of C major or F major.
+
+C as I in C C as V in F
+
+UNTs LNTs UNTs LNTs
+
+C C C C
+
+
+
+& œ ˙ œ ˙ œ ˙ ˙ ˙ # # ˙ œ ˙ œ # ˙ œ & b œ ˙ œ ˙ œ ˙ # ˙ œ n œ n œ
+
+
+
+The LNTs for the C major triad remain chromatic in the key of G major, but the UNT to E is an F# from the key signature.
+
+C as IV in G
+
+UNTs LNTs
+
+
+
+# C C
+
+& ˙ # ˙ œ ˙ # ˙ œ œ ˙ œ # ˙ œ n œ
+
+
+
+If the C major triad is in the key of F minor, all of the diatonic UNTs are also chromatic.
+
+C as V in F minor
+
+C C
+
+& b bb b b ˙
+
+b ˙ œ ˙ n œ # ˙ n œ œ # ˙ n ˙ œ œ
+
+
+
+The distinction is evident in Chopin’s choice of UNTs in this excerpt. The C7 chord is the dominant of b b n F minor and yields the D , F and A as UNTs to the C, E and G. Note how the B , a chromatic LT, points n b b up to the C . The use of a B would have made the line want to move down to the A . Listen to how the b b penultimate B points down to and finally resolves to the A .
+
+
+
+4.3 b Chopin: Nocturne in E major, Op. 9, No. 2 œ œ b œ œ .œ œ n œ œ
+
+& bbb 12 b œ œ œ n œ œ œ 8
+
+
+
+n œ œœ œ œ œœ b œ œ œ œ œœ œœœ
+
+? œ œ 12 œ œ œ œ bbb 8 œ œ
+
+
+
+A C minor triad can be found as the supertonic chord (ii) in B b b major, the mediant (iii) in the key of A b major, and as the submediant (vi) of E major or the tonic of C minor (i). Notice how the UNTs change according to the context. The UNT to the tonic is a whole step above when C minor is a ii, vi or i chord, but as a iii chord the UNT is a half step above tonic. When C minor is a ii chord, the UNT to the G is An, b a whole step above, but when C minor is a vi, i or iii chord, the UNT is A .
+
+Cm as ii in Bb b Cm as vi in E or i in C minor
+
+Cm Cm Cm Cm
+
+& b b b b n ˙ & b b ˙
+
+œ ˙ œ ˙ b œ # ˙ œ # ˙ œ b œ œ ˙ œ ˙ n ˙ œ ˙ œ n ˙ œ ˙ œ
+
+
+
+Cm as iii in A b
+
+Cm Cm
+
+& b bb b b ˙
+
+b ˙ œ ˙ b œ # ˙ œ n ˙ œ n ˙ œ œ
+
+
+
+NEIGHBOR TONE COMBINATIONS
+
+Neighbor tones are often found in combinations. These combination neighbor tone patterns have been called double neighbor tones, changing tones, encircling, or enclosing tones. There are a limited number of possible patterns that involve the basic chord tone (CT) and both the upper neighbor tones (UNT) and lower neighbor tones (LNT). The possible combinations are:
+
+Combination Inverse
+
+UNT–LNT–CT LNT–UNT–CT CT–UNT–LNT–CT CT–LNT–UNT–CT UNT–CT–LNT–CT LNT–CT–UNT–CT
+
+UNT–LNT–CT LNT–UNT–CT
+
+C C
+
+
+
+& œ œ ˙ œ œ# ˙ œ œ# ˙ # œ ˙ œ n œ ˙ # œ n ˙ œ œ
+
+UNT–LNT–CT LNT–UNT–CT
+
+Cm Cm
+
+
+
+& œ œn ˙ œn œ ˙b œb œ# ˙ # b œ ˙ œ n ˙ œ œ œ ˙ n œ
+
+CT–UNT–LNT–CT CT–LNT–UNT–CT
+
+C C
+
+
+
+& ˙ # œ œ # ˙ œ œ œ # œ œ œ ˙ œ œ œ œ ˙ œ œ# œn ˙ œ œ œn ˙ CT–UNT–LNT–CT CT–LNT–UNT–CT
+
+Cm Cm
+
+
+
+& b b œ œ œ ˙ n œ # œ œ œ # n b b ˙ œ b b ˙ œ ˙ œ œ œ ˙ œ œ œ ˙ œ n œ œ n
+
+UNT–CT–LNT–CT LNT–CT–UNT–CT
+
+C C
+
+
+
+& œ œ œ ˙ œ œ œ# ˙ œ œ œ# ˙ # œ œ œ ˙ œ# œ œn ˙ œ œ œn ˙
+
+UNT–CT–LNT–CT LNT–CT–UNT–CT
+
+Cm Cm
+
+
+
+& œ œ œn ˙ œn œb œ ˙b œb œ œ# ˙ œ œ b # œ ˙ œ œb œn ˙b œn œ œ ˙
+
+
+
+Charlie Parker and Oscar Peterson ignored the individual harmonic details and generalized the tonic triad in the following examples. The four note neighbor tone pattern follows the arpeggio. The first note of the pattern is the UNT followed by the chord tone (CT), the LNT and the CT again, then a jump is made to the next chord tone’s UNT.
+
+4.4 Tonic triad encircled with UNT-CT-LNT-CT pattern
+
+
+
+C A7 Dm7 G7 C œ # œ œ œ œ œ
+
+& c ‰ j œ œ œ # œ œ œ œ œ œ œ œ œ œ # œ # œ
+
+œ œ œ
+
+
+
+& b b c œ œ œn œ œ œ œ œ œ œ # œ œ œ œ œn œ œ œ œ œ 4.5 Tonic triad encircled with UNT-CT-LNT-CT pattern √ œ
+
+# œ œ œ œn œ œ œ œ œ
+
+
+
+As you can see from the following Beethoven example, this encircling idea is not new or unique to jazz. The pattern is the same one used by Parker and Peterson: UNT-CT-LNT-CT.
+
+4.6 Beethoven: Symphony no. 9, third movement
+
+
+
+& b b c œ œ œ œ œ œ œ œ œ # œ œ œ œ œ œ œ œ n Œ œ œ œn œ œ œ œ œ b œ œ œn œ œ œ œ # œ
+
+
+
+Chopin’s Etude No. 2, Op. 25 is an excellent study in the use of neighbor tones over simple triads. b Shown below are two short excerpts illustrating the simple F minor and A major triads embellished identically in parallel phrases. The circled notes indicate the pitches of the triad. The chord tones, even though surrounded by chromatic and diatonic neighbors are stressed due to their location on the strong beats, and because all surrounding notes point back directly to the chord tones. If all the neighbor tones were removed, what remains is a quarter note triplet melody of the chord tones: 5-5-5-3-3-3-1.
+
+4.7 Chopin: Etude No. 2, Op. 25 (F minor)
+
+
+
+& b b œ j œ œ œ œ bb c n œ œ œ œ J b œ œ œ œn œ
+
+
+
+4.8 b Chopin: Etude No. 2, Op. 25 (A relative major to the F Minor)
+
+
+
+& b b œ j œ œ œ œ n œ œn œ œ bb c J b œ œ œ œ œ
+
+
+
+Mozart used the pattern found in the Beethoven, Parker and Peterson examples, but added a leap away to a chord tone and back to the original chord tone before continuing the sequence in the following two examples. Leaping away to another chord tone is called an arpeggiated tone.
+
+
+
+& b 8 6 ≈ œ œ œ œ œ œ œ œn œ œ œ œ œ œ# œ œ œ j œ 4.9 Mozart: Piano Sonata in F major, K.332, Allegro Assai œ œ n œ œ œ œb œ œ# œ œ œ œ
+
+
+
+4.10 Mozart: Sonata in F major, K.547a, Allegro
+
+
+
+& b 4 3 . œ œ œ œ œ œ œ .œ œ œ œn œ œ œ .œ œ œ œ# œ œ œ œ
+
+
+
+Lee Morgan made this line interesting with the use of chromatic encircling of an F minor triad. Like the Chopin example, the chord tones 5-3-1 occur on the downbeats so that not only do the chromatic notes resolve to the chord tones, but do so at significant rhythmic locations.
+
+4.11 F minor triad with NTs
+
+
+
+& c œ œ Fm j b œ # œ œ b œ œ œ
+
+n œ
+
+
+
+Tete Montoliu displaced the rhythmic accent in this syncopated example. He used a three note pattern of UNT-LNT-CT.
+
+
+
+4.12 Triad with NTs on the Blues œ œ œ œ œ œ œ œ
+
+F œ œ œ œ
+
+& b c œ œ œ n œ Ó œ œ œ # œ
+
+3 3 3
+
+3
+
+Tom Harrell makes a case for practicing in all twelve keys in the next two examples. These are from different tunes, different tempos and a half-step apart. The melodic material is identical with the exception of rhythmic displacement. These examples should inspire trying rhythmic displacement as a developmental tool in improvisation and practice. The encircling pattern is LNT-UNT-CT. Harrell encircled the third and root of the chords in two octaves, but played the fifth of the chords without any embellishment.
+
+4.13 E minor triad with NT elaboration
+
+
+
+& c # œ œ œ Em 9 # œ œ # œ œ 3 J # œ œ œ œ# œ ˙
+
+
+
+& c J b œ œ b œb œ 3 Ó b œ b œ œ œ œ œ ˙b 4.14 b E minor triad with NT elaboration E bm 9 b œ œ œ
+
+
+
+Joe Pass often used encircling patterns. In the following excerpt, Pass began a scale in the first measure, but relied on the encircling pattern CT-LNT-UNT-CT for the rest of the passage.
+
+4.15 Encircling patterns
+
+Dm7 G7 C C7 F
+
+
+
+& œ œ œ œ œ œ œ œ Ó œ œ œ# œ œ œ œ# œn œ œ œ œ œ œb œ# œ
+
+
+
+If the folk-ethnic sound is desired, then a combination of all diatonic neighbor tones may be called for as in this modal melody.
+
+4.16 Diatonic upper and lower neighbor tones
+
+
+
+& 12 j j Ó . Œ œ œ œ j 8 b Jœ j œ œ j œ œ œ J œ œ œ j œ . œ œ ˙ b
+
+
+
+? r r r r r r ˙ . 12 ˙ . ˙ . ˙ . ˙ . ˙ . 8 # œ ˙ . œ ˙ . # œ ˙ . œ ˙ . # œ ˙ . œ ˙ .
+
+
+
+The same neighbor tone pattern (CT-LNT-UNT-CT) used in the previous melody is used by Gluck in this example using the notes from a major scale.
+
+4.17 Gluck: Orfeo
+
+
+
+& c œ œ œ œ œ œ œ j œ œ œ œ œ œ œ œ œ œ œ œ œ
+
+ARPEGGIATED TONES
+
+A simple stepwise line may be elaborated by leaping to other chord tones. The leap disrupts the calm of the stepwise line providing angularity and dramatic interest. Arpeggiated tones can replace the upper or lower neighbor tones as shown below.
+
+4.18
+
+Simple melody: with PTs: with UNTs & PTs Arpeggiated tones replace UNTs:
+
+
+
+& ˙ Ó Ó Ó Ó ˙ ˙ œ œ œ œ ˙ œ œ œ œ œ œ œ œ ˙ œ œ œ œ œ œ œ œ ˙
+
+
+
+CHROMATIC APPROACHES
+
+Chromatic approaches involve a diatonic note and a chromatically altered note leading to an essential tone. It may begin with the diatonic tone followed by the chromatic tone as a passing tone into the essential tone, or it may begin with the chromatic tone then a diatonic neighbor tone leading to the essential tone. The chromaticism adds color to the lines and the additional pitches often add rhythmic interest. The essential chord tones often occur on strong beats in the measure and may be chromatically approached from above or below.
+
+4.19 Notes of the C major Triad approached chromatically:
+
+
+
+& œ œ b ˙ ˙ n œ # œ ˙ œ œ b œ œ # ˙
+
+
+
+4.20 Notes of the C minor Triad approached chromatically:
+
+
+
+& ˙ b œ œ œ œ # n b ˙ œ œ b œ ˙ ˙ ˙ # œ b œ n œ
+
+
+
+A chromatic approach may be used in conjunction with other devices. In the example below, the simple # melodic fragment (G–E) can be elaborated with the F as a passing tone. The D can be added after the # passing tone to create a combination neighbor tone pattern. The chromatic approach (D–D ) can be added following the passing tone F to create one of the most common chromatic approaches.
+
+4.21 Elaborated simple fragment
+
+C
+
+& ˙ œ œ œ ˙ ˙ œ œ ˙ # œ œ œ œ# ˙
+
+
+
+OCTAVE DISPLACEMENT & LEAPS
+
+One or more tones of a simple line can be transposed to another octave. The leaps disrupt the smooth line and can add a dramatic element. Sometimes octave displacement may be a result of the range limitations of an instrument. An improviser may leap to a lower or higher register as the melodic lines reach the extremities of the instrument. The example below shows how a descending line from chord
+
+tones changes when the target tone is transposed to the upper octave. The octave displacement involves ¿ skipping over a chord tone (shown with the “ ”). Leaps usually occur from a strong beat to a weak beat and rarely occur over a measure line or from a weak to a strong beat.
+
+4.22
+
+
+
+& ˙ ˙ ˙ ˙ ¿ ˙ ˙ ˙ ˙ ˙ ¿ ˙ ˙ ˙ ¿
+
+3 1 3 1 5 3 5 3 1 5 1 5
+
+The simple triadic line shown in the first three measures may be transformed with octave displacement shown in the last three measures. The octave displacement adds range to the original idea and the leaps allow for more dramatic expression.
+
+4.23
+
+
+
+& c ˙ ˙ ˙ ˙ ˙ ˙ ˙ ˙ ˙ ˙
+
+3 1 5 3 1 3 1 5 3 1
+
+Leaps and octave displacement may be accompanied by other devices. The line below was created using the triadic line from above with the octave displaced notes. The first chord tone is chromatically approached from below. The line jumps up to the upper octave for the second chord tone, leaps past it and is chromatically approached . The next chord tones, the fifth and the third, are approached using an identical pair of upper and lower neighbor tones. The octave displacement of basic pitches and the addition of several chromatic approaches and neighbor tones has created a much more elaborate line, but at the same time, the line retains an uncomplicated understructure. The reduction of the line shown below illustrates the pure diatonic step construction of the elaborate line.
+
+4.24
+
+
+
+& c œ œ œ œ # œ œ n œ œ b œ œ œ œ# œ œ œ œ œ #
+
+
+
+c œ œ 3 1 5 3 1 œ ( ) œ œ ( ) œ œ œ
+
+& œ œ
+
+
+
+PEDAL POINT & PIVOT TONES
+
+Pedal point is traditionally the term for a sustained note in the lowest register (as in the pedals of an organ), usually the dominant setting up a return to the tonic. The motion against the pedal point is oblique as one part remains stationary and the other moves. Pedal point may occur internally with the structure of the music and may be termed a pivot note. The pivot note remains stationary while other notes move. A simple descending step line can take on a sawtooth appearance when interrupted by a pivot note. In the first example, the descending 5-4-3-2-1 line is made more angular by the pivot note C and the chromatic leading tone to the A.. The second example shows an ascending 3-4-5 line made angular and interesting using the tonic pitch as a pivot tone and using the B as chromatic passing tone leading to the C.
+
+4.25 Simple line enhanced using pivot tones
+
+F
+
+
+
+& b c œ œ œ œ Ó œ œ œ # œ œ ˙ n œ œ œ
+
+
+
+4.26 Simple line enhanced using pivot tones
+
+
+
+F F œ œ œ ˙ œ ˙ Œ œ œ n œ œ œ
+
+& b c ˙ œ
+
+3 3 3
+
+
+
+TRIADIC MUSICAL EXAMPLES
+
+
+
+Jazz improvisers do not limit themselves to one elaboration approach within their melodic lines. Here are some excerpts from selected jazz improvisations to illustrate some of the devices described above.
+
+Clifford Brown used passing tones and chord tones in the first two measures below. In the last complete
+
+measure, Brown used a combination of neighbor tones (UNT-LNT) to approach the root, and chromatic b approaches to arrive at the third and finally the fifth of the B triad.
+
+4.27 Chord tones and passing tones
+
+
+
+& b b c n ˙ # ˙ œ œ ‰ j ˙ œ œ ˙ œ œ ˙ œ œ ˙ ˙ ˙ œ ˙ œ œ
+
+
+
+Brown chromatically approached the third (D), encircled the fifth (F) and root (Bb) with upper and b lower neighbor tones in this excerpt. The melodic fragment is based on the B major triad as Brown
+
+seemed to ignore the specifics of the harmony. It would be misleading to analyze these tones according # to their vertical positions relating to the chords. The C should not be analyzed as the raised root of n Cm, and the E as the major seventh of the F7 chord. They are better described as two chromatic lead-b ing tones to the third and fifth of the B triad.
+
+4.28 Chromatic approaches to triad
+
+
+
+& b b c Œ ‰ Cm 7 F7 Dm 7 G7 œ œ œ Œ œ œn œ œ œ # œ
+
+
+
+It is doubtful that Clifford Brown conceived of the notes in this line as pitches related vertically to the n # n shown chords. Analyzing the tones vertically, the B and G over a Gm, or a B over a C7 are senseless. It is more likely that Brown used the tones from an F major triad as a generalization of the harmony and approached each F major chord tone with its lower neighbor or leading tone.
+
+
+
+4.29 Leading tones
+
+
+
+& b c œ n œ œ Gm 7 C7 F # œ œ œ n œ
+
+œ œ
+
+
+
+Here are two more examples of Bb triad generalization. In the first, Charlie Parker used leading tones similarly to Brown’s previous example. In the second, Brown elaborated the triad with a few grace notes.
+
+
+
+& b b c Œ œn œ œ# B G m 7 C m 7 œ F7 œ œ œ œ œ œ 4.30 Triadic generalization with leading tones b
+
+
+
+& b b c Ó Cm7 F7 B œ Œ j œ # œ œ Œ œ œ œ 4.31 Triadic generalization b
+
+œ ˙
+
+
+
+Charlie Parker used a number of elaborative devices on an F major triad in the following excerpt. At a.,
+
+Parker used a lower neighbor tone which is mirrored at b. with the use of an upper neighbor tone. The n primary pitches at c. and d. are the leap from C up to A. At c., the C was approached from its leading n b # tone B . The leap took the line past the target A, and sounded the B and G , encircled the A with its upper and lower neighbor tones. Passing tones were played at e. between the descending chord tones.
+
+
+
+4.32 Triadic generalization with several elaborative devices
+
+
+
+& b c œ j œ œ œ ‰ j œ œ œn œ œ a. c. d. e. b.
+
+œ œ # œ œ œ œ œ œ œ œ œ n œ n œ œ
+
+
+
+Kenny Dorham began this phrase using the Bb triad pitches to generalize the harmony. In a subsequent phrase, Dorham began with the identical pitches, but as the line continued, addressed more of the specific chord tones from the progression. It is important to note that there is rarely one single approach used by any individual throughout an improvisation.
+
+4.33 Harmonic Generalization
+
+
+
+& b b c Ó Bb G7 Cm7 F7 Dm 7 G7 Cm 7 F7 3 n œ # œ œ œ œ œ œ# œ . ˙ œ œ œ œ œ j œ Ó œ œ œ œ
+
+
+
+b c Ó B G7 Cm7 # œ n œ œ F7 Dm7 G7 b œ œ 4.34 Harmonic Specificity b œ œ œ œ œ œ œ œ n œ œ Cm7 F7 # œ œ œ b œ œ œ œn œ œ
+
+& b œ œ œ œ
+
+
+
+& b b 7 E E°7 B 3 Cm 7 F7 œ œ œ B b b b b œ b œ œ œ œ œ œ œ œ œ Œ # œ œ œ œ n œ œ œ œ# œ œ
+
+
+
+At the core of this line from a blues improvisation by Tete Montoliu is a simple line shown in the staff below the excerpt. Montoliu used F as a pivot tone in the first measure. The D is an upper neighbor to
+
+the C which was octave displacement in the second measure. The A in m.3 was preceded by its upper # and lower neighbor tone. The A in m.4 was approached from above and below finally through the G .
+
+
+
+4.35 F triadic Generalization
+
+
+
+C7 F œ . œ œ œ œ œ œ œ œn œ œ œ # b œ œ
+
+& b œ c ‰ œ œ œ œ œ œ œ# œ œ J
+
+6 3
+
+˙ ˙ ˙ ˙ ˙ ˙
+
+& b œ c œ ˙
+
+
+
+Tete Montoliu encircled the primary pitches of the F triad in ex. 4.36 from a blues improvisation. In ex. 4.37 Montoliu ignored the specific implications of the C7 chord and concentrated on chord tones from the F triad. The A was chromatically approached from below, and after a descending F arpeggio, the A was preceded by its upper and lower neighbor tone, followed by the chromatic encircling of the C.
+
+
+
+4.36 F triadic Generalization œ œ œ œ œ œ œ œ
+
+F œ œ œ œ
+
+& b c œ œ œ n œ Ó œ œ œ # œ
+
+3 3 3
+
+3
+
+4.37 F triadic Generalization
+
+C7 3 F
+
+
+
+& b c œ œ # œ œ j œ œ œ# œ œ œb œn œ .œ
+
+
+
+Examining this next example may lead one to conclude that anything goes since all twelve pitches are present in the line. All twelve pitches are used, but the chromaticism is not random. Each group of chromatic tones points to a chord tone of the C triad. Each chord tone of the C triad occurs in strong metric positions. The chromatic clusters create tension on the weaker beats which is resolved before moving to the next chromatic cluster. Clarity exists from the metric placement of the triad pitches and from the symmetry of the bracketed notes. The first two bracketed groups have identical intervals and the third is an exact inversion.
+
+
+
+4.38 C Triad with chromatic embellishment
+
+
+
+C ↓ j
+
+& c Ó œ b œ # œ œ ‰ œ œ # n œ 3 ↓ b œ ↓
+
+œ n œ œ œ œ #
+
+
+
+TRIAD MOTIVE DEVELOPED
+
+
+
+The triad shape by itself may produce interesting melodic lines, but imaginative manipulation of the triad may make the melodic lines more interesting.
+
+The simple arpeggio below is hardly enough to make an interesting theme. With the addition of simple developmental devices, Bach used this basic structure to create a memorable and workable theme for the Two-part Invention No. 8. The ascending arpeggio is transformed into a broken chord with the addition of the F as a pivot or pedal tone giving the first measure interesting angularity. The descending arpeggio is transformed into a smoother line with the use of passing and upper neighbor tones. The angular and smooth parts of the theme provide a contrast of musical ideas for development.
+
+4.39 Simple arpeggio idea Transformed to a theme by J. S. Bach
+
+
+
+& b 4 3 œ œ œ œ œ ‰ j Ó œ œ œ œœœœœœœœ œ œ ˙ . œ œ œ œ œ
+
+
+
+The last nine pitches of the Bach theme can be changed to eighth note values and would be useful to any jazz improviser:
+
+4.40
+
+
+
+& b c œ œ œ œ œ œ œ œ ˙
+
+
+
+Listen to what happens when the direction is changed. Upper neighbor tones are changed to lower neighbor tones. The line is still clear and musical, and works in major or when transposed to the parallel minor.
+
+4.41 Opposite motion with LNTs In minor
+
+
+
+& c œ œ œ œ œ œ œ œb ˙ ˙ b b œ œ œ œ œ œ œ œ
+
+
+
+Arpeggio tones could be inserted in place of the UNT tones, and the motive remains musical. This idea is found in a John Coltrane improvisation.
+
+4.42
+
+Bach theme with arpeggio tones: line with arpeggiated tones:
+
+
+
+& b 4 Ó 3 œ œ œ œ œ œ œ œ œ œ œ œ Ó & c œ œ œ œ œ œ œ œ ˙
+
+
+
+If the idea works in major will it work in minor? Below are three more variations of the idea: the Coltrane line in minor, inverted in minor and in major. Listen to the Coltrane/Bach idea inverted and in a major key: it begins to sound like the Shaker tune Simple Gifts.
+
+4.43
+
+in minor inverted in minor inverted in major
+
+
+
+& c œ œ œ œ œb œ œ œ ˙ Ó b ˙ œ Ó b ˙ œ Ó œ œ œ œ œb œ œ œ œ œ œ œ œ œ
+
+
+
+Parker (a.) used chromatic passing tones to outline the F major triad in this excerpt from a blues improvisation. The F major triad pitches occurred on the strong beats. Lou Donaldson (b.) used almost the exact Parker line, adding only arpeggio tones. With the arpeggiated tones added to the Donaldson idea, the result is a jazzy version of Simple Gifts.
+
+4.44 a. b.
+
+
+
+& c œ œ œ b œ n œ œ œ œ œ œ # œ œ b œ œ œ œ œ œ œ œ œ œ# œ œ œb œn b œ œ œ œ œ œ
+
+
+
+Shapes related to the Bach theme can be found in these Cannonball Adderley improvisation excerpts:
+
+4.45 Descending using UNTs and PTs
+
+D7 G
+
+
+
+& c Œ œ œ œ j # œ œ œ œ œ œ œ œ œ œ œ œ
+
+4.46 Ascending idea using LNTs
+
+
+
+& b c œ œ Gm 7 œ œ œ
+
+# œ œ œ œ œ
+
+
+
+The previous line echoes this familiar melody:
+
+4.47 Joshua Fought the Battle of Jerico
+
+
+
+& b œ œ b c œ œ# œ œ œ œ œ œ Jœ œ Jœ ˙ œ ˙ œ œ œ œ Œ J J J J
+
+
+
+The following pages illustrate several of the many possible elaborations of the basic triad pitches referenced to the C major and C minor tonic triads.
+
+
+
+TRIADIC EMBELLISHMENT of C MAJOR TRIAD:
+
+Tonic Mediant Dominant
+
+
+
+& w w w
+
+Leading tones (LT) and Lower Neighbor Tones (LNT) & Chord Tone (CT)
+
+
+
+& j j j ˙ œ ˙ # œ œ # œ ˙ œ œ ˙ ˙ œ ˙ œ œ
+
+Upper Neighbor tones (UNT)
+
+
+
+& j j j œ œ ˙ œ ˙ œ œ œ œ ˙ œ ˙ ˙ œ ˙
+
+Encircled with UNT-LNT-CT patterns
+
+
+
+& œ œ ˙ ˙ œ œ # œ œ œ œ # œ ˙ œ ˙ ˙ ˙ œ œ
+
+Encircled with UNT-CT-LNT-CT & LNT-CT-UNT-CT patterns
+
+
+
+& œ œ œ ˙ œ œ ˙ œ œ œ # # œ ˙ œ œ œ ˙ # # œ œ œ ˙ œ œ œ ˙
+
+Encircled with CT-UNT-LNT-CT & CT-LNT-UNT-CT patterns
+
+
+
+& œ œ œ ˙ œ ˙ œ ˙ # œ œ # œ œ œ # ˙ œ œ # œ œ œ ˙ œ œ œ ˙
+
+Chromatic Approach from UNT or LNT through a Chromatic Passing Tone (PT)
+
+
+
+& œ b œ ˙ ˙ n œ # œ œ b œ œ # œ ˙ ˙
+
+Encircled with combinations of UNTs, LNTs & Chromatic PTs
+
+
+
+& œ œ b ˙ n œ b œ ˙ # œ œ b n b ˙ œ œ œ œ œ # # ˙ œ œ œ n # ˙ œ ˙ œ œ œ œ œ œ
+
+Approached with arpeggio leaping from other chord tones above or below
+
+
+
+& ˙ ˙ œ œ œ œ œ œ œ œ ˙ ˙ œ œ ˙ œ ˙ œ
+
+Using PTs to pass between two chord tones
+
+
+
+& œ ˙ œ œ œ ˙ ˙ ˙ œ œ œ ˙ œ ˙ ˙ ˙ ˙
+
+Leaping from one chord tone to a note above or below another, resolving in opposite direction of leap.
+
+
+
+& œ œ ˙ œ œ ˙ œ œ ˙ ˙ œ œ œ ˙ # œ œ # œ ˙ TRIADIC EMBELLISHMENT of C MINOR TRIAD:
+
+Tonic Mediant Dominant
+
+
+
+& w b w w
+
+Leading tones (LT) and Lower Neighbor Tones (LNT) & Chord Tone (CT)
+
+
+
+& j j j ˙ œ ˙ # œ œ œ b ˙ œ œ ˙ ˙ œ ˙ n œ n œ
+
+Upper Neighbor tones (UNT)
+
+
+
+& j j j b œ œ ˙ œ ˙ œ œ œ œ b ˙ œ ˙ ˙ œ ˙
+
+Encircled with UNT-LNT-CT patterns
+
+
+
+& b œ œ ˙ ˙ œ œ # œ œ œ œ œ b ˙ œ ˙ ˙ ˙ n œ n œ
+
+Encircled with UNT-CT-LNT-CT & LNT-CT-UNT-CT patterns
+
+
+
+& b œ œ œ ˙ œ œ ˙ œ œ # # œ b b b œ œ œn ˙ œ ˙ n œ œ œ ˙ œ œ ˙ n œ
+
+Encircled with CT-UNT-LNT-CT & CT-LNT-UNT-CT patterns
+
+
+
+& b œ œ ˙ œ ˙ # œ œ œ # b œ œ œ ˙ b b œ œ ˙ n œ b œ œ œ ˙ œ ˙ n œ œ n
+
+Chromatic Approach from UNT or LNT through a Chromatic Passing Tone (PT)
+
+
+
+& ˙ œ œ # œ œ b œ œ b ˙ n œ b ˙ ˙ ˙ # œ b œ n œ
+
+Encircled with combinations of UNTs, LNTs & Chromatic PTs
+
+
+
+& bœ ˙ œ œ œ œ # b œn œ # ˙ œ œ b n œ ˙ b ˙ œ œ œ n b ˙ n œ n ˙ b # œ œ œ n œ b œ œ n œ
+
+Approached with arpeggio leaping from other chord tones above or below
+
+
+
+& ˙ b˙ b œ œ œ œ œ œ œ œ ˙ ˙ b œ œ b ˙ b œ ˙ œ
+
+Using PTs to pass between two chord tones
+
+
+
+& n ˙ œ n œ b œ b œ ˙ ˙ ˙ œ œ œ b ˙ œ b ˙ ˙ ˙ ˙
+
+Leaping from one chord tone to a note above or below another, resolving in opposite direction of leap.
+
+
+
+& œ b œ ˙ œ œ b ˙ œ b œ ˙ ˙ œ n œ œ ˙ # œ b œ œ b ˙ PENTATONIC SCALE
+
+One of the most common groups of notes or scales in universal music is the pentatonic scale. As the name implies, a pentatonic scale is a five tone scale. The most typical pentatonic scale is really nothing more than a major triad with two auxiliary tones. Pentatonic melodies are often merely triadic melodies using only the two additional pitches for elaboration. Amazing Grace contains only these five pitches: the tonic triad (primary pitches) and two additional tones (the second and sixth degrees). The major pentatonic scale is two notes shy of the major scale; the missing notes being the fourth and seventh degrees. With the absence of those two most dissonant notes of the major scale, the tritone, the remaining five notes are quite consonant. The relative consonance of the pentatonic scale may help to explain its ubiquitous melodic use.
+
+In the same way that major scales are related to minor scales, the major and minor pentatonic scales are related. An F major pentatonic shares the pitches with D minor pentatonic.
+
+4.48 F Major Pentatonic D Minor Pentatonic
+
+
+
+& b c ˙ ˙ ˙ œ ˙ ˙ œ ˙ œ œ ˙ ˙
+
+
+
+There are many modes and applications of pentatonic scales that go beyond triadic generalization that are discussed in chapter 16.
+
+
+
+BLUES SCALES
+
+Is there really a blues scale? They, like many aspects of music theory may be the result of academic labeling and codification. There is a certain grain of truth to the existence of blues scales. A blues improvisation by Parker, Clifford Brown or Wynton Kelly may contain elements of what could be labeled a blues scale, but the improvisations also draw on many other elements in the course of the improvisations. Also, many phrases that we would without a doubt call a blues lick may not be constructed strictly using notes from the labeled blues scale. These blues licks would probably have elements found in blues scales and triadic generalization. Blues scales are another form of triadic generalization.
+
+What is commonly called the blues scale would be better labeled the minor blues scale. The example below shows that an F minor blues scale is constructed from an F minor pentatonic scale with one added chromatic tone. This means the minor blues scale is just as useful as the minor pentatonic for use as triadic generalization material.
+
+4.49 F Minor Pentatonic F Minor Blues Scale
+
+
+
+& b b ˙ ˙ œ œ ˙ ˙ b œ œ n œ ˙ ˙ bb c ˙ ˙
+
+
+
+Every high school jazz band member seems to know the minor blues scale. This may be because many of their band directors know little else to teach them about jazz improvisation. Students are usually instructed to use this scale to improvise over Blues in F major. Up to a point, students will have fun playing this over a major blues, but after a while, the students intuitively begin to realize there is more to jazz than just the minor blues scale. They also begin to sense the missing major third. After playing the minor third and fourth over and over they are ready to hear it resolve to the major third, but alas, it is not in the scale given to them by their teacher. Knowing a major blues scale would help them play over F major blues.
+
+The major blues scale is nothing more than a major pentatonic with a chromatic tone added. The chromatic tone will sound like a chromatic approach tone to the major third, or in another context, will sound like a minor third. The two blues scales are related in the same way major and minor are related.
+
+An F major blues scale has the same notes as an D minor blues scale. An F minor blues scale is related b to an A major blues scale. F major and F minor are parallel.
+
+4.50 F Major Pentatonic F Major Blues Scale
+
+
+
+& b c ˙ ˙ ˙ œ ˙ ˙ œ ˙ ˙ œ œ # œ ˙
+
+
+
+4.51 D Minor Pentatonic D Minor Blues Scale
+
+
+
+& b c ˙ ˙ œ ˙ ˙ œ ˙ œ œ # œ ˙ ˙ ˙
+
+4.52 F Minor Pentatonic F Minor Blues Scale
+
+
+
+& b b ˙ ˙ œ œ ˙ ˙ b œ œ n œ bb c ˙ ˙ ˙ ˙
+
+
+
+4.53 b b A Major Pentatonic A Major Blues Scale
+
+
+
+& b b œ ˙ ˙ œ ˙ ˙ ˙ ˙ œ œ n œ bb c ˙ ˙
+
+
+
+Jazz artists will use the major and minor blues scales as colors but will mix them in with other concepts and sounds.
+
+Aside from the obvious application (minor blues for minor tunes, major blues for major tunes) a minor blues scale can often be used in a major key, but it would be hard to find an example of major blues played in a minor key setting. In a major context both blues scales are often called upon, so that in an F major tune, F major or F minor blues scale may be heard. The imposition of the flatted third, flatted fifth and flatted seventh from the minor blues scale, notes often labeled “blue notes,” creates a nice tension over the major harmony, which is often resolved to the major triad notes. One can tell quite a good story just going back and forth between the woeful, gritty minor blues scale and the major blues scale with the “pretty notes,” and still be relying on the basic triads for the underlying structure of the improvisation.
+
+BLUE NOTES
+
+Blue notes can be more than just chromatic altered tones; they may be bent tones finding the in-between pitches not available in European equal tempered twelve tone chromatic scales. The easiest and most common definition for blue notes includes the flatted third, seventh and fifth tones of a major scale. You must listen to singers to understand the elastic quality of these pitches. Singers, guitarist, string players, and many horn players can find the blue notes more easily than a pianist who is stuck with the twelve keys on the piano. A blue note will not necessarily be a constant pitch: it may be approached and departed by a slide and when held, the intonation may vary by a few cents for expression. There are some outstanding R&B recordings that, depending on your perspective, are in either major or minor keys. One guitarist may have played a dominant seventh chord with a major third in the left channel; in the right channel another guitarist played a C minor seventh chord with a minor third; and the singer
+
+sang a blue note third that was in between the major and minor third. Limited by the notation system, b b # b the blue notes in the following examples will be labeled as 3, 7, and 4 or 5.
+
+A blue third may occur in place of a major third. The occurrence of a blue flatted third over the major chord creates a conflict with the major third that allows the expression of things not available with equal tempered scales.
+
+4.54 3 - 1 Blue note replacement 3 - 2 - 1 Blue note replacement
+
+F F F F
+
+& b c ˙ b œ X j . n œ b œ X œ ˙ œ ˙ ˙ œ œ œ ˙
+
+
+
+These same pitches occur in D minor, the relative minor to F major. The Ab is now the flatted fifth.
+
+4.55 5 - 3 Blue note replacement 5 - 4 - 3 Blue note replacement
+
+Dm Dm Dm Dm
+
+
+
+& b c ˙ b œ X j . n œ b œ X œ ˙ œ ˙ ˙ œ œ œ ˙
+
+
+
+The above example shown in the parallel key of F minor
+
+4.56 5 - 3 Blue note replacement 5 - 4 - 3 Blue note replacement
+
+
+
+b Fm Fm Fm Fm j bb c ˙ b œ . œ ˙ X n œ ˙ œ b œ ˙
+
+& b X œ œ œ ˙
+
+
+
+The flat seventh may be used over a major chord. It often mirrors the kinds of motion of the blue third. The blue seventh and the blue third often point to the primary pitches tonic and dominant.
+
+4.57 Lowered third and seventh Blue Notes
+
+
+
+F F F F b œ . œ j œ ˙ b œ œ œ ˙
+
+& b c b œ . b œ œ ˙ œ œ œ œ œ œ J
+
+The flatted fifth can point down the third or as a raised fourth up to the fifth. In this way they behave as chromatic passing or leading tones, but in performance with vocal inflections may be appropriately detuned.
+
+4.58 Flatted fifth and raised fourth Blue Notes
+
+
+
+& b c J b > X œ X > X . œ> . b œ . œ n œ b œ Ó b œ b œ b œ œ œ œ œ œ œ œ œ n œ œ œ œ J J 3 3
+
+
+
+Pianist may use grace notes to compensate for the inability of the piano to bend notes.
+
+4.59 Blue Grace notes
+
+
+
+& b c b œ œ n œ œ œ œ b œ œœ J œ œ œœn œ
+
+j
+
+# œ
+
+
+
+BLUES SCALE MUSICAL EXAMPLES
+
+Here is a brief collection of major and minor blues scale ideas and a few examples with combinations of the two scales. Add to this list from your own search and create some of your own triadic generalization lines based on these blues scales.
+
+MAJOR BLUES SCALE
+
+Below are several straight forward and familiar examples of the major blues scale used in compositions and improvisations. The third note of the major blues scale can sound like a raised second or a lowered third depending on the context. In ex. 4.60, it sounds like a flatted third. In ex. 4.61 and 4.62, the note is a
+
+raised second leading into the major third. In ex. 4.63 the same pitch is used twice in two different ways: # b the first as a leading tone (G ) to the third, the second time as the minor third (A ).
+
+4.60 Major Blues Scale
+
+
+
+& b b j œ Œ œ Œ ‰ œ ‰ j b c œ œ Œ œ Œ ‰ Jœ ‰ b œ œ œ œ œ œ b œ œ œ œ œ J
+
+
+
+4.61 Major Blues Scale
+
+
+
+& b b c Ó Œ œ œ # œ Ó œ œ ‰ J œ œ # œ œ œ œ œ
+
+
+
+4.62 Major Blues Scale
+
+
+
+& b c œ œ œ F œ œ ˙ œ œ œ œ œ
+
+#
+
+4.63 Major Blues Scale
+
+F œ œ œ œ b œ œ
+
+& b c ‰ j œ œ œ 3 Œ Œ # œ Œ ‰ Jœ
+
+
+
+MINOR BLUES SCALE
+
+Wynton Kelly used the minor blues scale in this emphatic climax to this Bb major blues improvisation.
+
+
+
+4.64 Minor Blues Scale œ n œ b œ œ b œ œ 3 b
+
+& b œ n œ b œ b œ b œ œ œ œ ‰ J œ ‰ J œ œ b œ J b c ‰ œ œ œ œ œ œ œ œ œ œ œ b B 7 b œ œ œ œ b œ
+
+
+
+& b b n œ 3b œ b œ œ b œ 3 n œ b œ n œ b œ b œ ‰ œ J
+
+
+
+Adderley also made the minor blues scale work over the Bb major blues progression.
+
+4.65 Minor Blues Scale
+
+
+
+& c ‰ Jœb œ œ 3 3 3 j b œ b œ œ n œ b œ œ b œ b œ œ œ œ
+
+b b ˙
+
+
+
+Carl Fontana ignored the indicated chord progression and drove this minor blues scale through to an exciting conclusion in this improvisation. Notice that at the end, the minor third is finally resolved to a major third. It would be foolish to analyze each note in relationship to the chords above them. It would be better to recognize the strength of the melodic line through the use of the minor blues scale as a generalization, and the use of a repeated sequential idea that led to a logical conclusion.
+
+4.66 Minor Blues Scale
+
+
+
+b D9 C Dm7 A7 G7 Cmaj7 œ œ b œ œ œ œ œ œ b œ œ œ œ œ œ œ œ b œ œ œ œ œ œb œ b œ œ œ œ œ œ œn
+
+? c œ
+
+
+
+COMBINATIONS of MAJOR & MINOR BLUES SCALES
+
+These Charlie Parker and Wynton Kelly examples show how the two scales, although different in character, can be used side by side for a expressive blues line. Both are from a blues in C, both begin with a major and end with a minor blues scale idea.
+
+4.67 Major & Minor Blues Scales
+
+
+
+& c œ Œ ‰ j C 3 F 3 C j œ œ Œ œb œ
+
+œ œ œ œ b œ œn œ œ
+
+& c œ œ œ œ œ œ œ # 3 œ b œ # œ œ œ œ b œ œ œ b 4.68 Major & Minor Blues Scales œ œ √ œ # œ œ b œ œ
+
+œ œ
+
+
+
+GENERALIZATION EXAMPLES APPLIED
+
+An improviser may approach any given harmonic context using harmonic specificity or harmonic generalization (or may choose to ignore the implications entirely). These next examples illustrate how a simple triad, embellished with only upper and lower neighbor tones can be used to create melodies over traditional harmonic progressions.
+
+Cm7 - F7 - Bb b (ii7 - V7 - I) is the most common progression in the key of B major. The circled notes il-
+
+lustrate the primary target triad notes to which all of the other notes point. All of the secondary pitches b should be analyzed by their linear relationship to the B triad and not their vertical relationship to the # b actual chords. The C is not the raised root of Cm7, but the leading tone pointing to D, the third of B . n The E is not the major third of Cm7, but a lower neighbor tone to the F. Any vertical dissonances are resolved by logical linear conclusions. There are those who analyze melodic lines like this where each note is shown with a number below it representing its relationship to each chord symbol. There are times when analysis of direct chord-tone relationships is useful, but it is important to recognize the difference between harmonically specific and general melodic lines and one should always be aware of the linear nature of music.
+
+
+
+4.69 Triadic generalization over ii7 - V7 - I progression b
+
+Cm7 F7 B
+
+
+
+& b b c œ# œ œ œn œ œ œ œ n œ œ œ œ# œ œ œn œ
+
+1. 2. 3. 4. 5.
+
+The primary pitches in this line are the root, third and fifth of the Bb b triad: B- D - F.
+
+
+
+1. # D is approached through its leading tone C b n 2. B is preceded by its lower and upper neighbor tones (A & C)
+
+3. F is sounded, then its upper and lower neighbor tones (G & E), then F returns b 4. D is approached by its upper neighbor tone (E ) and chromatically from below through # the chromatic passing tone C b n
+
+5. B is preceded by its lower and upper neighbor tones (A & C )
+
+
+
+The same triadic generalization principles are can be effectivly applied when the progression is in a b minor key. The line below corresponds directly to the B major line above transposed to its relative minor. The progression in G minor is Aø7 - D7 - Gm (iiø7 - V7 - i). The line is created generalizing the G minor triad. As before, any vertical dissonances should be analyzed and by their linear relationships to the basic G minor triad pitches.
+
+
+
+4.70 Triadic generalization over iiø7 - V7 - i progression
+
+
+
+b c Aø7 D7 Gm œ œ œ # œ œ œ œ œ# œ œ œ œn œb œ# œ œ
+
+& b
+
+1. 2. 3. 4. 5.
+
+The primary pitches in this line are the root, third and fifth of the G minor triad: G - Bb - D.
+
+
+
+1. b B is approached through its leading tone A # 2. G is preceded by its lower and upper neighbor tones (F & A) b # 3. D is sounded, then its upper and lower neighbor tones (E & C), then D returns b 4. B is approached by its lower neighbor tone (A) and from above through the chromatic n passing tone B . The chromatic approach is different here than in the preceding
+
+example. (This approach is to a minor third, the previous was to a major third, so the
+
+shapes must be inverted.) #
+
+5. G is preceded by its lower and upper neighbor tones (F & A)
+
+
+
+Sometimes the linear and vertical analysis will agree. Most of the notes in the second measure above n b could be labeled as chord tones of the D7 chord: Root - 5th - 7th - PT or 13 - 13 - 3rd - 5th. But when examining the melodic line as a whole, the analysis as tones related to the G minor triad proves more significant.
+
+It seems an impossible task to improvise melodic lines at any tempo by thinking of each individual pitch. Successful lines would be difficult to achieve. This would be analogous to conceiving of a sentence thinking of individual syllables. It would probably lead to incomprehensible results. A better strategy would be to conceive melodic shapes of single pitches with larger rhythmic units (basic triad pitches) and the tones that surround and point to those pitches (neighbor tones). This would mirror the creation of sentences out of noun and verb groups and their modifiers. In your analysis of melodic material, be prepared to encounter many types of melodic lines. Be careful not to lose sight of the larger picture: if one looks too closely at the vertical structures, the larger linear dimensions may be missed.
+
+Triadic generalization as a tool for melodic invention requires the ability to recognize larger key areas aurally and by written chord symbols. Many tunes used for improvisation by jazz musicians stay close enough to the tonic key area that very large sections may be generalized. Other tunes shift and modulate rapidly to remote keys areas before returning to the original key thus making generalization with a single triad impossible, but may be possible to generalize within each of the remote keys. A study of harmonic progressions is necessary to understand its impact on harmonically specific melodic develop ment.
+
+SUGGESTED ACTIVITIES
+
+
+
+• Return the simple triadic forms in Chapter 3 and create new melodies incorporating non-harmonic tones as illustrated in this chapter.
+
+• Transcribe examples of triadic generalization. Analyze specific devices used to elaborate the simple triadic shapes. Apply to improvisation.
+
+• Practice exercises and study examples found in Comprehensive Technique for Jazz Musicians, Chapter 3, Triads & Generalization.
+
+V. DIATONIC HARMONY
+
+
+
+DIATONIC HARMONY: MAJOR
+
+There are only seven basic spellings for all tertian triads. The seven pitches may be altered chromatically depending on the key signature. The basic triad spellings are created using every other letter in the seven letter musical alphabet. It is important to memorize them to correctly identify and notate the triads. In jazz and modern music, the chord is usually extended beyond the triad by adding intervals of a third. A tertian triad is spelled 1-3-5; a seventh chord adds a third beyond the fifth and is spelled 1-3-5-7; a ninth chord is spelled 1-3-5-7-9; extended to the limit using seven diatonic pitches: 1-3-5-7-9-11-13. All of these chords can theoretically be built on any degree of any scale, although some, as will be discovered, will be impractical.
+
+ALL TERTIAN CHORD SPELLINGS
+
+TRIAD SEVENTH CHORD EXTENDED TERTIAN
+
+1 3 5 1 3 5 7 1 3 5 7 9 11 13
+
+A C E A C E G A C E G B D F B D F B D F A B D F A C E G C E G C E G B C E G B D F A D F A D F A C D F A C E G B E G B E G B D E G B D F A C F A C F A C E F A C E G B D G B D G B D F G B D F A C E
+
+INVERSIONS
+
+To determine the root of a tertian triad, the notes should be arranged as shown above. If the pitches C, A and F are found, rearrange them in the order of thirds to produce FAC, an F triad. Often the triads will not have the root as the lowest tone. When arranged with the third or fifth in the bass, the triads are said to be inverted. With the third in the bass, the triad is in first inversion; with the fifth in the bass, the triad is in second inversion.
+
+5.1 Triads and inversions
+
+
+
+& ˙˙˙ ˙ ˙ b ˙ ˙˙ ˙ ˙ C Cm ˙ ˙ ˙˙ ˙˙˙ ˙ ˙ ˙ ˙˙˙b ˙ ˙˙˙b b ˙ b ˙ ˙
+
+Root 1st 2nd 1st 2nd Root 1st 2nd 1st 2nd
+
+
+
+
+

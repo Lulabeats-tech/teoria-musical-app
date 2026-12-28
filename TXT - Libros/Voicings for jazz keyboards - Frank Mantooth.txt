@@ -1,0 +1,3408 @@
+R B | B / v S O POICINGS VU FOR JAZZ KEYBOARD Gy RANKMANTOOTH R [ VW N , A comprehensive approach to contemporary Gy keyboard voicings for the | /O PERFORMER ARRANGER TEACHER et JAZZ THEORIST et
+
+
+
+-
+
+
+
+Wt
+
+
+
+HAL*L EONARD®
+
+MICORPORATION
+
+wikes, Wi 53213
+
+A | i O S R V TABLE OF CONTENTS 2 ABOUL The - AUEHOT & & i 5500 5 s+ cxws 3 oo S 5 Go 5 one © soi % be & 4w @ oo & 5 v 4 Objective and Dedication . .. ...t ACKNOWISABETACNTE » s v v v g s 5 298 0 o & waws s o S0 ¥ 806 W G063 SENG @ 35055 31 4 0 4 FOTEWOTA 5 srus ¢ s + smms © gmon 9 o @ o © dums & ot § S99 & oo % ST § B S B G Gnes @ St € 5 Chapter 1. An Overview of Traditional Jazz Theory ......................... 6 Chapter 2. Generic Voicings (and the “Rule of Thumb™) ..................... 8 13 Chapter 3. Generic Voicings Workout . ................. ..o 15 Chapter 4. Miracle VOICINgS . ... ...ovviii i Chapter 5. Workout with Generic and Miracle Voicings . :.................... 17 Chapter 6. Voicing Suspended and Altered Dominant Chords as Polychord Fractions . .. ....... ... ... 19 Chapter 7. Application of Polychord Fractions in the ii7-V7-I Progression. . . . ........ouuinnieennonnniinn .. 25 Chapter 8. Voicings for the Blues and Other Common Progressions. .. .......... 31 Chapter 9. Voicings for Diminished and Half Diminished Chords .............. 37 Chapter 10. Tritone Substitutions and Half Step Preparation ................... 40 Chapter 11. The Melodic Soprano Voice (Melodic Comping) ................... 43 Chapter 12. Sample Progression for Further Study ........................... 45 Chapier 13: IGIOSSATY, s o sioe 5 suvee v v & smomn v shose o wioga sioie s winks 3 suels % pisne s9ans 2 sasss . 2 51 Chapter 14. Suggested Listening ... .................. ... i 52 Chapter 15. A Semester’s Syllabus for é Jazz Keyboard Lab.................... 54 ENdOTSEMENTS . .. ..ottt e e e e e e 62 10 The generic minor voicing serves the following minor family harmonies: minor triads, minor
+
+sixth, minor seventh, minor ninth, minor eleventh, and minor thirteenth chords. To construct the generic minor voicing, place the right hand fifth finger on the minor third and, following the format for generic major voicings, use descending intervals of the perfect fourth to construct the five-note chord.
+
+For an EMi9, we would start with the minor third and proceed as follows.
+
+
+
+Ex. 28 GEVERIC MINOK
+
+THrERVAL PR gty
+
+_'# 7 - i - R A TRIME 77
+
+
+
+#l_
+
+u<E Lh 2 fege
+
+
+
+Resucr: Em”
+
+
+
+The chord produced is really an EMil11, a rough approximation of an EMi9, because the 9th is absent. Again, however, there are no offending chord tones, the “Rule of Thumb” is intact, and the resulting sound is tastier than the usual tertial (see Glossary) rendition of EMi9. -
+
+
+
+Ex.2,9 {6 OLDE'THRD Crv’ RENDEw of AW Em]
+
+
+
+fi — 2
+
+T
+
+
+
+Let’s now look at the progression, GMa7, EMi7, CMa7, or analyzed in terms of diatonic scale steps, IMa?7, vi7, IVMa7. If we use generic voicings as follows, we can use the same 5-note construction for all three harmonies. The sound of each will be different as the bassist supplies the different tonics.
+
+
+
+Ex. 210 GEnERIC Voiewbs FoR Gma"y Em’y Cmp’
+
+wirk: G Towie € ome ¢ Tonie
+
+
+
+Resun @ Em Cmi
+
+
+
+1f we were playing the organ, we could sustain the same voicing and let the bassist “walk” across the different tonics. On piano, we would probably be obliged to play the same voicing with a thythm stylistically appropriate to the nature of the tune, yet our goal of minimal motion be-~ tween adjacent harmonies is achieved while at the same time avoiding “third city”.
+
+Generic Dominant Family Chords
+
+Generic Dominant voicings function for sevenths, ninths, and thirteenth chords.
+
+Building this category of chords requires a little more thought. The right hand begins as with generic major construction: Perfect fourths descending from the tonic or fifth of the given tonality. However, the left hand doesn’t continue in fourths; but rather, plays the third and seventh of the dominant chord. The third and seventh are the most crucial tonal indicators of all the diatonic steps.
+
+For example, to play a F9 (or seventh or thirteenth), place the right hand fifth finger on the tonic and proceed as follows:
+
+
+
+Ex. 2,11 GENERIC DOMINANT VOILINGS
+
+
+
+r.1 IvEQVAL FINGEAWE ,‘,flf% £H 5 hd
+
+; i — =
+
+mig, 3 <
+
+
+
+S S i ;b$ L 2 9 T TH = =
+
+
+
+{ W Reswr: #9 kead Similarly, the dominants, like the majors, can be constructed from the fifth descending, Ex. 2, 12 Gl
+
+, il Freedwe ko
+
+
+
+) < [ X v | — 4 [ <
+
+
+
+[ 2 . i
+
+Resucr: F13
+
+
+
+Note that the tritone between 3rd and 7th signals solely the dominant tonality. The interval between the third and the seventh of major and minor family chords is a perfect fifth.
+
+
+
+Ex. 2,13
+
+Fina Fm’
+
+
+
+constructions; when construct-
+
+12 The tritone is reversed with the two different generic dominant from
+
+ed from the tonic descending, the third is on the bottom. Conversely, when constructed the fifth descending, the seventh is the lowest voice.
+
+can construct the
+
+When we approach cyclical dominants, for example F7—Bb7 or 17—IV7, we motion
+
+F7 from the tonic descending and the Bb7 from the fifth descending to obtain minimal between the two voicings.
+
+
+
+Ex. 2,14 £ Gb"
+
+
+
+e 2 ==
+
+
+
+S T S
+
+7
+
+
+
+hand voices re-
+
+When voiced in this fashion, only the tritone indicators move while the right sonority
+
+main stationary. Again, tertiality has been avoided, the right thumb insures optimal the adja- and minimal motion has been achieved between by observing the “Rule of Thumb,” cent harmonies.
+
+
+
+
+
+Chapter 2 In A Nutshell:
+
+
+
+
+Objectives:
+
+1. Good sounding voicings that minimize voice leading between two harmonies. 2. “Detertialization” or restructuring of text book tertial harmonies.
+
+
+
+Points to Remember
+
+A. All Generic Voicings are 5-note constructions.
+
+or
+
+B. Generic Majors have two constructions. They may be constructed from either the tonic
+
+the fifth descending in perfect fourths.
+
+C. Generic Minors have one construction: all fourths descending from the minor third.
+
+either the
+
+D. Generic Dominants have two constructions. They may be constructed from Dominant voices are quartal with the 3rd and tonic down or the fifth down. The top three
+
+seventh in the left hand.
+
+played be-
+
+E. Observe the “Rule of Thumb” (R.H. Thumb on the middle of the five tones C, be cer- requires the R.H, thumb to dip below Middle tween middle C and C1). If context
+
+tain that the tonic replaces the lowest voice of the generic construction. This will be explained later in more detail.
+
+
+
+
+
+Chapter 3: GENERIC VOICINGS WORKOUT 1
+
+
+The most frequently employed progression in jazz and commercial sion. Let’s use Generic Voicings to construct a i-V7-I progression music is the ii-V7-I progres- in Bb.
+
+Ex.31 Geverie Joieés of Abil-!’-::
+
+" LCMI F 8 49
+
+=4 = —— 46
+
+
+
+b
+
+
+
+Reswt: Cmi 7 Fl &bma?
+
+
+
+tle as possible to the Generic voicing of the F7 from the tonic down. Resolution to the I chord, From the generic construction of C minor (from the minor third descending), I've moved as lit-
+
+to move only one voice a half step. (BbMaQ), is obviously easiest when BbMa9 is voiced from the 5th descending. We thereby have
+
+
+
+Write and play the other sample voicings to yourself to the concepts of Generic Voicings and minimal motion between harmonies, acclimate Remember: move as little as possible and observe the “Rule of Thumb”. Answers on following page.
+
+
+
+Bx32 , , Ex. 34 , Ami D Gma , E d‘rm b’ € Ama
+
+
+
+A= 3
+
+
+
+Ex. 3,3 ’ g p 3 Ex. 3,5
+
+6’ l Am D Gma Dmi Em 4 o)
+
+J
+
+J
+
+
+
+14
+
+
+
+
+
+Chapter 4: MIRACLE VOICINGS
+
+
+
+
+each accommodate five different harmonic iunctions {depending on which tone is used as the tonic), and they hely You'll find the designation “Miracle Voicing” only in this book. The “miracle” aspect of these voicings is that they us in our goal of avoiding tertial voicings. Like Generic Voicings, Miracle Voicings are five-note chord constructions.
+
+i Miracle Voicing I (M.V.I) Ex. 4,1 IvriRviLie
+
+To construct M.V. 1, start from any given tone (I've Lsriulrion FINGERWG arbitrarily chosen an “E”) and descend using the fol- a
+
+# lowing intervals: Major third, P4th, P4th, P4th, ‘El g . am— e
+
+
+
+el
+
+
+
+As mentioned, we can use this construction to accommodate five different harmonic functions: F+= & # el
+
+meudy wabe Ster 1
+
+Harmonic functions of Ex. 4,1. (M.V.I) Tonic Strong Major (3rd and 7th present) F mal ? Weak Major (7th not present) C B
+
+Minor A 5™
+
+Suspended Dominant (11th chord) D Tador (T8 Lydian Bb 2 Y
+
+
+
+Ex. 4,2 f/MMMIM« Fuveton
+
+T T T
+
+——s iy
+
+- 7 x 4 7 7
+
+
+
+S S WS S X
+
+
+
+CHamowY): Towie m’) G(a"r) Alm" D ms) 3"5" )
+
+e sk, muoa sif. Lt
+
+
+
+To locate the tonic to be used for the various harmonic functions, use the following method:
+
+1. The tonic of the strong major function, is ¥ step above the top voice. In the case of Ex. 4,1: “F”.
+
+2. To find the tonic of the weak major function, use the second voice from the top of the construction as the tonic
+
+(root). In this case, “C”.
+
+3. The lowest voice in the construction serves as the tonic of the minor function. For Ex. 4,1; “A”,
+
+4. Tofind the tonic of the suspended dominant, or 1 1th chord function, use the second voice from the bottom.
+
+sl 5. The mni.;: of the Lydian function is either a tritone from the top voice, or % step above the bottom voice. In this
+
+- case, “Bpo”.
+
+
+
+k- In Lydian harmonies, the #4, or $11 is the most poignant tone as it is the only scale step which differentiates Major from Lydian,
+
+wli
+
+16 Miracle Voicing II (M.V.II)
+
+5-note con-
+
+Miracle Voicing II is identical to our old friends, Generic Major and Minor. It is a struction, built entirely from perfect fourths. Like M.V.I, M.V I serves five different harmonic functions: 2 Major, 1 Minor, 1 Suspended Dominant, and 1 Lydian.
+
+Let’s arbitrarily start from a “G” and descend in fourths as follows.
+
+
+
+Ex 43 rveevauie
+
+LonSTRULTION FINGERNG
+
+
+
+Let’s now find the tonics {roots) of the five different harmonic functions.
+
+
+
+Ex. 4,4 HARMWE Eunetion
+
+p o Ly ¥ 1 a3 ¢
+
+y = T 77 T T
+
+
+
+$ 2 5 5 % |
+
+
+
+TNIC ) GG E AR L (ma®en) LYo
+
+(HaRmoMY): MATOR. STewG i MASIR m:m;l $us. ‘('5“:‘ 00,
+
+
+
+Harmonic functions of M.V. IL. Tonic
+
+Strong Major (3rd and 7th present) C
+
+Weak Major (7th not present) G
+
+E
+
+Minor
+
+Suspended Dominant (11th chord) A
+
+Lydian F
+
+To locate the tonic of the 5 various harmonic functions, proceed as follows:
+
+the
+
+1. The top voice is the root of the weak major function. (Identical to Generic Major from
+
+tonic descending). In this case “G”.
+
+IL, the tonic
+
+2. Since the Generic Major voicing from the 5th descending is also identical to M. V. will be a P.4th above the top voice. In this example, “C”. This is the strong major function
+
+since both the 3rd and 7th are present.
+
+This con-
+
+3. The 2nd voice from the bottom is the tonic of the minor function. In this case, “E”.
+
+struction is also identical to the Generic Minor with the minor third scale step as the top voice.
+
+In this ex-
+
+4. The middle voice is the tonic of the 11th chord or suspended dominant function.
+
+ample, “A”.
+
+5. The root of the Lydian function is a tri-tone from the bottom voice. In this case, “F”.
+
+Conversely,
+
+Note that for M.V. I the tonic of the Lydian function is a tritone from the top voice. for M.V. 11, the tonic of the Lydian function is a tritone from the bottom voice.
+
+
+
+
+
+Chapter 4 in a Nutshell:
+
+
+A. There are two miracle voicings designated as M.V, I and M.V. IL. both are five-voice
+
+constructions,
+
+B. Miracle Voicing I has a major third between the top two voices. Otherwise it is a quartal
+
+construction.
+
+. MLV. 11 is constructed entirely of perfect fourths.
+
+oo . Each Miracle Voicing serves five different harmonic functions depending on which tone is
+
+employed as the tonic.
+
+
+
+
+
+Chapter 5: “WORKOUT” WITH GENERIC AND
+
+
+MIRACLE VOICINGS
+
+Using only Generic Majors, Minors, Dominants, and M.V. I and M.V. I, lets voice some sample progressions bearing in mind the “Rule of Thumb” and minimal motion between adjacent harmonies. Remember that approximations of chord qualities {e.g. CMil1 for a desired CMi7) are permissible as long as there are no chord tones present which are not members of the parent scale/mode of the given harmony.
+
+
+
+Ex. 5,1 Ex. 54 ) Fma’ Am” B’ s
+
+) pb? gb’ Bem, Eb7 fibm/
+
+
+
+£ E2
+
+
+
+GF o
+
+
+
+Ex. 52 Ex. 5,5
+
+, 6 Aw 0 Gmd Am w7 Fmd
+
+
+
+£ &
+
+
+
+Ex. 53 Ex. 56 , ; b7
+
+Eb/m’ A’ om” @7 Cma Fm 5brm Eb Ama
+
+
+
+5 A%
+
+
+
+o i 18 ANSWERS each preceding progres-Analyze the step-wise or intervallic motion of the root movements of
+
+sion and then transpose the progressions to other keys.
+
+
+
+51 F4 mt (s sa o gh € ph ! BW q I 1 ) ; o - P e )
+
+H —— = — r ] Vo 22
+
+J
+
+
+
+:pfl':_& — 2 2 2 ba-=-l z
+
+"1‘,’5.1 My T M.n\{ifl_ MY T GEa oM. GENOOM. MY Ged.0om. MY T
+
+GeEN. ToME § HEn. Sthe fomcd St aehom. ToMCY
+
+
+
+s2 & ¢ 55 " An" o G Gm" o fwd
+
+
+
+5# 3 ¢ bo f—"_——5 % = g— 7 2 =———o V3 L ==
+
+2 2 - & 2 > —————— e
+
+
+
+Gevpom . GEN.DOM. MV.T Ged.0s. mMET Tomnc Sthi omcd GeS M. Shl LU firg}caflm ’ fii"fl“f
+
+
+
+7 53 g% g’ D' 6% o 38 P gh' £ — RS === .ia =-¥ [4 ofs [4-5
+
+
+
+o r—" s z e P2 = s 2 = 24— :gl:_—_h% 43;
+
+
+
+My 1L My, I MV, T GEN. DOM. GEN. MAT, MV I GEN. M1, GEN. Dom. av. IL
+
+Geimsd Gl . W gy mva Tomc el mar.
+
+%) Note THE LeAP Berweed THE Dm - 6% 4o
+
+THums.
+
+0BSERVE THE RuLe of
+
+
+
+
+
+Chapter 6: VOICING SUSPENDED AND ALTERED
+
+
+DOMINANT CHORDS AS POLYCHORD FRACTIONS
+
+Don’t be intimidated by the title of this chapter. The concept here is as easy to assimilate as Ge-
+
+neric and Miracle Voicings were in the previous chapters. Let’s begin by redefining the terms
+
+used:
+
+1. Dominant family chords: 7ths, 9ths, and 13ths. (11th chords are unique because in applica-
+
+tion the third is replaced by the 4th or 11th scale tone).
+
+2. Alterations are diatonic scale tones which are chromatically raised or lowered (altered) to cre-
+
+ate new sounds or “tensions”. Alterations to be covered: b5, or §11, #5 or b13, b9, #9, and possible combinations of altered tones, for ex. (K955).
+
+3. To voice these altered dominants we’re going to think of two harmonies stacked one on top
+
+of the other like a fraction:
+
+
+
+numerator o = 17 k[ denominator
+
+
+
+General information and explanation of symbols used
+
+1. “x” is any given tonality, e.g., F, B, Eb, etc.
+
+2. The Roman numerals in the fraction refer to the major scale steps of the “x™ tonality.
+
+3. Tritone indicators for dominant family chords are Ma 3rd and dominant seventh (the inter-
+
+val between these two tones is a tritone) with the exception of 11th chords (suspended dominant chords) where the third is absent. The Ma3rd and dominant 7th are the only mandatory chord tones for the denominator, or bottom half of the polychord fraction.
+
+4. The “numerator” triad on top is always a major triad, and any inversion, i.e. root position,
+
+first inversion, or second inversion is equally functional as the “numerator” or top half of the polychord fraction.
+
+5. Only in rare instances may we not take the liberty to consider 7th, 9ths, and 13ths as inter-
+
+changeable. In other words, when we see a chord symbol designation of a 7th, the ninth or sixth (13th) may be added in performance thereby enhancing, not detracting, from the chord quality.
+
+
+
+Let’s start with the one exception, the 11th chord (or suspended dominant).
+
+Desired harmony Fraction Example Implementation
+
+1. x11 or x7sus vt cu B
+
+
+
+This harmony is the one exception for two reasons:
+
+1. It is not an altered harmony. All chord tones are in the Mixolydian diatonic system.
+
+2. The third is not used in application, hence the tritone indicators for the denominator are not
+
+applicable.
+
+20 "VI“ instantly gives us the best voicing. In the case numerator triad, is already present 1n the However, conceptualizing the 11th chord as seventh and the of C11, because the third is deleted tonic and fifth. of denominator are the the obvious choices for the two representative tones
+
+
+
+Ex. 6,1 0" @ c“m( "._.?)
+
+
+
+.}
+
+
+
+eosmmb "" I VERSE T nveRsion
+
+
+
+o N S TR I
+
+
+
+Note in Ex. VL1. that all inversions of the as major compact as possible, it is triad based on the bVl scale step necessary sometimes 10 re-of Ex. inversion spellings (Bb) are equal-1y functional. In order to keep all voices Note that in the st and 2nd verse the tonic and fifth in the left hand. “gaps” between the two hand. Wide intervallic
+
+6,1, the tonic is now above the fifth in the of left sonority. hands should be avoided in the interest
+
+dominant chords.
+
+Example 6,2 lists the polychord fractions to be used for other altered
+
+
+
+DOMNANTS !
+
+Ex. 6,2 POLYCHORD FRALTIONS FOR ALTERED
+
+
+
+IMPLEMENTATION
+
+DESIRED HARMONY FRALTIN EXAMPLE
+
+RIC T- L
+
+
+
+g g b_%'_ o' _%b_
+
+
+
+e v l) % o) &
+
+
+
+., x,;(b‘fi .%-513(”) ‘AT ¢
+
+
+
+e X (#5) L &4 b b A- o
+
+
+
+first learned the C scale and therefore
+
+«( has arbitrarily chosen as thex tonality since most of us
+
+feel at home in “C”.
+
+fir ‘|, : pigs 2 Vg 3
+
+
+
+. o) vE T g f_Tnmc
+
+
+
+o = IRI0—4bre an <ol r-u_az'nY-( . i 2 i 'E =z !EM bL
+
+LST INVERS(0N Zuo InvERsIBA ]
+
+
+
+o b# 2 3 3 — b? 2 LbL z
+
+5
+
+-&
+
++TowiC
+
+d enin. %— B fr
+
+Y. -1
+
+E;H:fl:tmn:{#gfi e a— Z
+
+Root Posrrion i . SA{ 1:‘:—215)"'»{;5- Tuo TvekSIoR © 5
+
+
+
+L:fi B2 3 bo v 38 bo 4
+
+—
+
+T
+
+r—%
+
+mm:
+
+
+
+E RoaT Posrion 151 vERSION Luo 1aveRS0A !
+
+
+
+o _ 7 Lo_2 % g z 22 1. Note in the examples 6,3a-¢, all possible inversions of the numerator (R.H.) triad are useable.
+
+2. In examples 6,3b and ¢, the denominator triad does not include the 7th designation since the
+
+7th scale tone is already present in the numerator triad.
+
+
+
+Ex. 6,4 #E s VR s
+
+r
+
+7
+
+
+
+H=
+
+
+
+3. In all examples the denominator (L.H.) triad is represented by the two strongest tonal indica-
+
+tors, the third and the dominant seventh. When the third and seventh are already present in the numerator triad, we may substitute the tonic for the doubled note in the Left Hand.
+
+
+
+Ex. 6,5
+
+
+
+<R[q LATHER THAN DoubLints ThE
+
+Tth, ALREADY PRESENT 18
+
+THE. NUMERADR TRIAD.
+
+iy
+
+
+
+f
+
+L2
+
+= ma Y BE VDILED: ; w & LanEdson) > T A0iI0 DouBLinG THE . Z
+
+20 ALREADY PRESENT 1N
+
+bd 7 THE. NumERATOR TR1AD.
+
+B
+
+Let’s now attempt to voice random altered dominant chords and 11th chords as polychord frac- 23
+
+tions bearing three factors in mind:
+
+1. The “Rule of Thumb”.
+
+2. Minimal motion between adjacent harmonies.
+
+3. The right hand plays the numerator triad, the left hand plays the denominator.
+
+Random altered dominants and suspended dominant chords.
+
+F11, Bb+7d9), G709b5), D7¢9), Ab13(#11), C7(9/b5), Fi9sus, F7(5), Db7(#9), E13(29), A1, Bb13(11).
+
+
+
+1ix. 6,6F i 57(@ ) Hbl!(bfl) Bt!(#/r)
+
+
+
+Nume .avnel fi#% -.fi - — . iy gHF] 5 7 = 3 4% 9
+
+
+
+oeommeed, P—2—F — = & s b_L 7 o ? ) 3 a2 *’_57—“@. : fi z
+
+
+
+FRACTION E F; ];'-7 EEW i 2 b L b b b £ 3 _F I I%
+
+D 7 A7 17 87
+
+
+
+) s p0 ob® W g g
+
+. ™
+
+. e e === : b9 7 [ q 1z} 7 5,7,
+
+
+
+pesin T g'—r— S a3 la 3 27 | 4 a7 % = e s
+
+
+
+ey L& vr e T 6 PLE woFYLE T L
+
+: T cC T F¥ 1T7F7 L ¥ T e’ I A 17 BV
+
+
+
+For the Db7(#9) above, I've used E Major triad for the bIII numerator triad rather than the theoretically correct Fb Major to avoid double flats.
+
+
+
+Notice the minimal movement between the numerator triads. For example, in the first harmony, F11, the root position Eb triad moves to the Cb Major triad in the first inversion by simply moving the top two tones a Y2 step in opposite directions. The “Eb” is common to both harmonies.
+
+Ex. 6,7 .
+
+A i srep up
+
+
+
+Mation hatween the TY7 (0) and the Ab14(b9) is neeated as hoth D and Ab use enharmonicallv 24 Why Polychord Fractions?
+
+Two Answers:
+
+
+
+1. By using this method of voicing, we instantly have a guaranteed state of the art sounding 5-note construction for the desired harmony.
+
+2. Expendable chord tones are hereby deleted.
+
+Memorize the 6 polychord fractions and review them until the association between the fraction and the desired harmony are automatic. For example, the (F11) alteration should ultimately trigger a mental response of fI.
+
+In recapitulation, remember:
+
+1. Suspended dominant chords are not altered dominants; however, the polychord fraction concept of "‘{“
+
+not only works, but offers a palatable solution. Root and fifth serve for the L.H. denominator.
+
+2. Tritone indicators (3rd and 7th) may function for all altered dominants as the
+
+left hand (denominator). However, should the third or seventh be present in the representative tones for the numerator triad, the tonic may replace the doubled tone in the left hand (denominator).
+
+Paying heed to the “Rule of Thumb” and the concept of “minimal motion™, voice Because root position, first inversion, and second inversion triads could feasibly the following progressions.
+
+within the confines of middle C to C1, only one answer will be offered. If you’ve place the right hand thumb moved as little as possible and adhered to the “Rule of Thumb”, your voicings are equally correct.
+
+Random suspended and altered dominants.
+
+6,8a. A7(#9), C7+($9), B13(b98, E9sus, D7(b9/b5), Dbo(#11), F11, Bb13(f11), Ab7(9/b5) 6,8b. D13(k11), G7(b9), G+ 7(}#9), F7(fi9), Bbosus, A7(69/bs), Eb7(b5), Db7(H 9), E7(9/b5)
+
+Ex. 6,8a.
+
+' g
+
+
+
+DENDM i v - . Ffi'_;__uv o 2 s 7 |pge 5 ¢ s 3 3 T 0—3 90—
+
+
+
+Macrog: "IT T A VI DO T® T p WAV VWL E VL @ T £ ML L £ W o I b T O TF L’ 8 T ar
+
+
+
+Ex. 6,8b.
+
+pbisd) o (59 Ic;iw) ¥ ghl #(th) b gty ¢(t)
+
+Nilm., ra 3 f
+
+
+
+b W ) s o ~ =2
+
+Hk R HE i Y 3
+
+
+
+‘When the “Rule of Thumb’” has been broken by placing the R: H. thumb lower than tone ic danhlad in tha laf (00 adoioatio oo -Middle C, or whena R.H.
+
+
+
+
+
+Chapter 7: APPLICATION OF POLYCHORD 25
+
+
+FRACTIONS IN THE ii7-V7-1
+
+PROGRESSION
+
+With the addition of Polychord Fractions as altered/suspended Dominants to our harmonic vocabulary, we are now capable of voicing familiar progressions with some degree of sophistication.
+
+With voicings we've learned in this book, let’s now play II-V-I’s using various alterations for the dominant V7.
+
+As before, the voicings will be 5-note constructions, which adhere to the “Rule of Thumb® and the principle of minimal motion.
+
+
+
+Ex. 7,1 i"-xz’-z w 8b
+
+R
+
+
+
+@ Efn 4 i TH i
+
+
+
+He P 2. v g, = =
+
+Actusc WikaonY: " [ Bbma?
+
+fRweIPle USED: My T GEN, Dom. mag, 5thi
+
+Tomic & m;‘ T
+
+
+
+Ex. 7,1 shows generic and miracle voicings employed for a ii7-V7-1 in Bb. Let's alter the dominant V7 to include the alteration (b9). The fraction is Y}, or in this case F13(9).
+
+
+
+Ex. 7,2
+
+b? s 5
+
+s -t =
+
+/
+
+
+
+v %: % 2- 30
+
+s
+
+r
+
+Berunt Hagmot: € " Fe 9 [
+
+Princiee. used: My, 3. i GEN.AAT.E‘)&&
+
+7 v, LT
+
+
+
+By playing Ex. 7,2, we notice a couple of new favorable tonal bonuses:
+
+1. The voice leading of the soprano voice has more sense of motion and resolution than in Ex.
+
+7,1 due to the descending chromaticism of the line. (This topic of the melodic soprano voice leading will be addressed later in Chapter 11.)
+
+2. The descending parallel triads in second inversion in the right hand create a smooth aural ef-
+
+fect, and resolution from the altered V7 to the I sounds more convincing than in Ex. 7,1 be-
+
+ranca thara ic mnra tan. o tha aléncass a 26 To practice this progression in all keys, the root of the I Major triad becomes the root of the
+
+minor ii7 chord, For ex., CMil1 - F13(b9) - BoMa7; ByMil1 - Eb13(h9)- AbMa9; Abmill etc. Note that as this sequential progression descends, it will be advisable to supply roots for the dominant V7 and major I in the bottom voice as the right hand thumb dips below middle C.
+
+Ex. 7,3
+
+On' 460 Bhg? gt EOD At A DPOD Gt
+
+
+
+; £ gtz T — 2 = i %
+
+
+
+$'% e B e ghe by
+
+-174
+
+
+
+F“:"’j” 5?(”) Em’ Em' A‘fm)*DmAq Om" G"{b’) Cma?
+
+
+
+%
+
+
+
+%:fi fi; fi—fi; 5 5
+
+
+
+% BEGINWING wiTd THIS BAR WHEN THE RULE OF THiMB IS M
+
+LONGER W EFFELT ToNiCS SWbuco BE FPLAYED IV THE LEFT HAND RS THE LOWEST voilE.
+
+
+
+Practice the other six keys in similar fashion.
+
+
+
+Ex. 74
+
+
+
+I R A T R P
+
+y'
+
+
+
+SEay Wt gy L, | ri L T
+
+
+
+'Gqf”fi”‘"’ Fma! Pl P00 ghp? byt [EC ™
+
+] |
+
+
+
+P —— e s
+
+v T 1
+
+® WHEN voienGS DESEwp wvro THE LowER REGISTER IT's
+
+ex., practice iil1 - V13(b9) - Lin the following sequence: C, E, Ab, B, D, F, A, Db, Eb, F?f Bb, Practice these ii-V7-I's shown in Ex. 7,3 and 7,4 in other randomly selected key sequences, For G. This insures that the theoretical principles behind the voicings are memorized and that the hands are not reliant on mechanical motor memory.
+
+
+
+Ex. 7,5 offers the same progression (ii-V7-I) with the same dominant alteration b9), but with a different soprano voice leading.
+
+
+
+Het P ST Y ¥
+
+[~
+
+ActuAc. Haeav. Ami ¥ D >(w) [C]
+
+PRavciplE: MY T . GE“];KM“ (T4)
+
+17 my. I (ioead)
+
+
+
+Practice 7,5 in all 12 keys following both a cyclical and random key sequence.
+
+
+
+Ex.7,6 (17,& OuEk A oYeLitd KEY SERUENQE)
+
+s LI G L1I0D gy Full PR g%
+
+
+
+= 2 |
+
+L2 z \
+
+LS . <
+
+b
+
+
+
+'k |2 g | & 34 |8 | ¢
+
+r
+
+
+
+Ex. 71 (7,4 ok A Rwoom KEY SEQUENCE)
+
+An DO Y Gt cfid okl A sbn(fi) EM7
+
+
+
+g Igg | IR DRD
+
+
+
+s |3 % s war n 28 Let’s try a ii-V7-I with another dominant alteration (§9/85). Our polychord fraction for this alter-
+
+ation is B,
+
+
+
+Ex. 7,8
+
+i 2 ts:,:;.__g_s_-—
+
+‘
+
+c
+
+
+
+e i’ I " hb;* H § b
+
+;
+
+Acruac warm. Comi? F+70) Bbmat
+
+PrneirE: MV T il 6. 7Ad. Sthé
+
+7 myv. IL
+
+
+
+Practice this progression until it is “ingrained”. Utilize both a cyclical key sequence (Ex. 7,9) for motor memory, and a random key sequence (Ex. 7,10) for the theoretical assimilation.
+
+
+
+Ex.79 penorce 12l -1 w 8APGEED C} 8,4,6,4E% DP.
+
+AN VU N R U
+
+
+
+Rk En 4 R e gk i
+
+
+
+VPRALTICE THE PRECEDWG PROGRESSIn 0VER THE Rawoom KEY SEQuEwCE :
+
+C,L,Ab 8,0,F,4, Db Cb, F#, B, G.
+
+Ex. 7,10
+
+Dw' G om? RS 8HD gy
+
+
+
+=
+
+en.
+
+
+
+T
+
+——
+
+
+
+as functional in a ii7-V7-T progression. The dominant alteration ( %9/b5) which is accommodated by the polychord fraction b is equally
+
+
+
+Ex a2 9 W' ot Ex. 7,11b
+
+
+
+2. o= 9 3 .K_ L " 2 pfi 5L = M“#—
+
+
+
+Act. wAka. Am," D(8Y) Gma? C Am o’ Gmal Pemciee: My T YL GEN. Mz, Sth b D GEam ' GEN. mas 5thd T m mv.aL I my. T
+
+
+
+Practice Examples 7,1 lva and b like the previous examples in this chapter; both over a cyclical and random key sequence,
+
+
+
+Cyclical: ii7 - V7(b9/b5) - I in the following keys: G, F, Eb, Db, B, A, Ab, Gb, E, D, C, Bb
+
+Random: Invent your own sequence, or use that of Ex. 7,10.
+
+
+
+and 7,13 demonstrate, The dominant alterations (39) and (#1 1) could be used in a ii7-V7-I progression as examples 7,12
+
+
+
+Ex. 7,12 i-T'®.z ot " W v Ex. 703 ' -e F)
+
+
+
+: z ——= B> 5= e 48—
+
+
+
+| [ 7 i3 i_fi E 7 s 3 Vi = ce
+
+
+
+fer. wrm: Am" D7 (#4) Gma® o Am” b Gma? Prnciee : My X ot GEN, MAT Sth § MV, T o GEN. MAT_ 5Th I MV, T 17 LEAS:4
+
+
+
+and dominant (§11) are (to borrow a baseball analogy) as much as theiy tonal properties do not 1) require The dominant alterations of (#9) and (#1 are, however, different from the other alterations in resolution. In other words, the dominant @9)
+
+
+
+is the tonic Eb7 with the alteration (§9). ty, they do not require resolution to a tonic, but rather, free are agents. By the nature of their sonori-self-sufficient harmonies that may function in a tonic capacity themselves, For example, the first chord in Coltrane’s Blue Trane
+
+
+
+tonal properties (tensions) do not require a resolution. The negation Similarly, the suspended dominant or 11th chord is also harmonically independent, and its of this V-I dominant-tonic relationship is evident in the jazz standard Maiden Voyage by Herbie Hancock.
+
+30
+
+
+
+In the A section, 4 bars of D9sus are followed by four bars of F9sus. The root movement is obviously not cyclical (V - T), but rather, I - bIIL The B section begins with a harmony of Ebsus followed by Dbmill. Again, we don’t have a cyclical V - I root relationship, and the “free agent” status of the suspended dominant (11th) chord has been validated. Another point of interest concerning the suspended dominant chord: the voicing will be identical to that of ii7 voicing in a 1i-V7-I progression.
+
+
+
+Ex.7,04a i“-Qas-2 w 4" o 1 i Ex. 7,14b
+
+2 IDENT1CAL o e TDEAMICAL = .
+
+" o7 o1 =
+
+i T
+
+
+
+[ £ T
+
+T 5 2 =z
+
+
+
+fer. wagm: Am " p" Gma? Am " p" Gma? Proutrots MY L MVIL GEN.mAT. Sth ) nV.I Mv.I GEN. MAT. Sth ¥
+
+GEN. m1 Mm.v. I mv. I
+
+
+
+If the principle of minimal motion between adjacent harmonies is observed as in the above ex~ amples, the same chord spelling serves two functions, the minor ii, and the suspended dominant V. The bass player would supply the different tonics.
+
+
+
+In Summation:
+
+
+
+1. Acquaint yourself with the various polychord fractions for the altered and suspended domi-
+
+nants. Devise a method to drill yourself on these fractions until they are automatic.
+
+
+
+2. Practice repeatedly the ii7-V7-I progressions shown in this chapter. You will cross paths with ii-V7-I's every day of your musical lives unless you choose to pursue a career of atonal or serial performance. If this be the case, good luck.
+
+
+
+3. Remember because of the “tensions” which aurally suggest a resolution, the best alterations for the dominant in the ii7-V7-I progression are:
+
+
+
+a. b9 Polychord fractions ¥J
+
+b. b9/b5 Polychord fraction &Y
+
+c. Borks Polychord fraction b}'}
+
+
+
+The other alterations, §9 10 and $11 (%) as well as the suspended dominant (V1) may be used. However, the aural sense of tension/resolution between the dominant and the tonic is not as apparent as in the cases of the aforementioned.
+
+
+
+
+
+Chapter 8: VOICINGS FOR THE BLUES
+
+
+AND OTHER COMMON
+
+PROGRESSIONS
+
+
+
+Let’s now use combinations of Generic Voicings, Miracle Voicings, and Polychord Fractions to voice various blues progressions, We can play the basic blues in “A b (three chord progression) with only generic dominants.
+
+
+
+Please note that some rhythmic ingenuity must be employed by the jazz pianist with the suggested voicings, rather than simply playing each voicing religiously in each bar on beat one. Comping repeatedly on beat one is one of those unwritten cardinal sins and is guaranteed to annoy your colleagues on the band stand. Listen to the respected masters of the art of comping, e.g. Wynton Kelly, Red Garland, Kenny Drew, Herbie Hancock, to mention a few, in order to familiarize yourself with styllistically correct comping.
+
+
+
+Ex. 8,1
+
+
+
+¢ B L -
+
+£k 7z Z
+
+
+
+Aer.uanm: APE I Dbtz * Av9 ! % 1w T A= (2 L ¥ pb# ¢ )
+
+PRNvCIPLE: tg.reu Dom. GEN. Dom. Sthi
+
+ome ¥ / g
+
+
+
+"% 2 |vé |'%
+
+7z 7
+
+% o 9 7 ] i 1%
+
+4] ebPap.ami DY3 Ab?
+
+Practice Ex. 8,1 and all subsequent exercises in all twelve keys.
+
+
+
+32 Ex. 8,2 is a blues progression in Eb with more variety than the basic three chord version shown
+
+in Ex. 8,1.
+
+Ex. 8,2
+
+
+
+fi b b L
+
+3 -L i B Z 4 v s 1%
+
+
+
+b b < |L
+
+ra 7 i/- | L7 P 55~) |,b ¥
+
+-7
+
+
+
+Ade.unem, €99 ¥ pbi3 2 ehd 7} § gbi3 0 by Principee: G T 6.0 5thé MV, I
+
+
+
+g N { ) Sy =
+
+- 3 L'A"A ng
+
+
+
+b b 2 2 Mg Z b= ba
+
+y 1-v 4
+
+
+
+7w beoae Ty Pga, om0 vy vy vur
+
+17 1 T
+
+Note that beginning in bar 7 we have the cyclical changes, I - VI-II - V - I - « with bars 8-10 using altered or suspended dominants. More importantly, notice that the soprano voice remains unchanged (glued) throughout the entire progression,
+
+
+
+Ex. 8,3 alters the blues progression even more with alternate II-V’s and the “Coltrane turnaround” (I - bIII - bVI - bII) in the last two bars.
+
+
+
+Ex. 8,3 7 0.7 21 7 b 7 gb? 6% Bm E ’fR’d 7 Em’ AT Dm’ #"" Cw F
+
+f% ? =i 2 fi‘
+
+2 — , £ :
+
+
+
+=t * 2 : g ; b 2% ] £ 't =
+
+Acrpem: F4a Z2 Em" H’(?"s) 3Dm:" fifimau [ 1 f"l:}) § 65,"‘? o /
+
+
+
+Rnciece: 6.MAL T4 bom BX . bomi bomi G ¥ G.mas Sthi b b i Am? g’ = G’ %’ £ o7 Gl
+
+
+
+£ o bo b bo b
+
+> T f 1
+
+? & _ua 0 L " . 1. -Notice that the voicings of the chords in progression 8,3 move with minimal adjacent harmonies and that the “Rule of Thumb” is in effect. Observe another motion between 33 successful comping: the logical melodic contour of the soprano voice. By tying prerequisite for all identical ad-Jjacent soprano notes, we derive the following;
+
+
+
+Ex. 8,4
+
+
+
+A-~ b N z A L . — =
+
+
+
+?1 o [ = T . F:\r —
+
+
+
+There are numerous other blues progressions. A Dan Haerle handout with the footnote “Portions of these progressions could be combined lists 16 Blues progressions with each hundreds of slight variations of the above.” However, aslong as we’re aware other to combine “Rule of Thumb”, and the new concept of melodic soprano voice leading, of minimal motion, anxiety even if there were one million possible blues progressions, We would there’s no ground for ically use our harmonic vocabulary (Generic Voicings, Miracle Voicings, just simply and log- and Polychord Fractions) to accomodate the desired harmonies.
+
+
+
+Let’s now tackle the project of comping for a tune which doesn’t use a blues progression, Tad Dameron’s Ladybyrd.
+
+
+
+Ex. 85 “iApYBYRD . By Tad Dameron
+
+g Cma? . e Fon” ~ 8,"1
+
+
+
+i 3
+
+/ 3 = 3 « vy 5
+
+
+
+am | T t . W — em’ l-’_,' Eb oy 1 9 b 1 p
+
+L L - T I T I S | ‘7 g | 7 1 7 . > n + T
+
+; b > ] ] T_‘-jifi ¥
+
+
+
+A;M/: 1 e B 1 fqm'7, ; .D7. r~
+
+
+
+q : I 172 v %
+
+
+
+On G 7 O’ E4 by Db
+
+
+
+I Niog F=a \,;;t \__{L
+
+34 Ex. 8,6 offers a successful way of voicing the chord symbols to Ladybyrd.
+
+
+
+Bear in mind that songs in lead sheet form, i.e. a single line melody with accompanying chord symbols, generally employ the simplest harmonic possibility for the chord symbol. It is therefore the pianist’s option, if not responsibility, to embellish or sophisticate the given harmony. Of course, consideration must be given to the melody. The pianist may add extensions or altered tones only to the extent that they do not clash with the melody.
+
+
+
+Ex.8,6. fossige W0iCINGS FoR "LADYBYRD" By Tad Dameron
+
+
+
+G Cod” ‘ o 7 £ b7 ! B Cnd i ’ B ;%—g L m——"r =} Z
+
+[4 [4 .
+
+
+
+b b |2 % ;
+
+= —— = =t =
+
+
+
+AMTUAL Rm: Cmal [0 Fm" (422 AL Blm " kS / 2 3 4 § [ ?
+
+PrincipLe: MV. T MV. T Zz_ MV T ok 6.maT. G.m
+
+I 7 g7 [ Efiu’ flfm’ Pka"
+
+L D7 7 Am’
+
+
+
+e == 5t r A == e
+
+
+
+1 APma? z —& 7 2 #e 7 = == [} 3 e i [} Am* b4 i & Ysus G0N lma® £hnd AYY D) amesd et L 6.mAT. Sthi Wv.I 6oemTs I g z7 1) 7
+
+Capyright ® 1647 (Rsnewec) by Consoidated Music Publshing, A Diiton of Muslo Sales Corporation, New Yor. NY
+
+B o & opyrigh 1586 by Congoldated Music P Kisring e noe
+
+Intomations] CopyPat Secured Al Rights Resorved
+
+
+
+T SEALTRER. WY e
+
+
+
+Bar 1: M.V.lin the stmngmajorfunctionwiththeMahhastlnsoptmovoic& Generic major
+
+constructions either from the tonic or the fifth descending would have functioned equally as well for the first bar.
+
+Bar 2: 7/
+
+
+
+Bar 3: The M.V.I Fmill was obtained by simply moving all § voices of the preceding harmony up Y2 step.
+
+
+
+Bar 4: Referring to bar 4 of Ex. 8,5, we sce that the melody lands on the non-diatonic “E”,
+
+which can either be analyzed asb5 or$11. Since the chord symbol for this bar (Bb7) is a dominant
+
+construction, we can employ the polychord fraction B toaccomodate both melody and harmo-
+
+ny. II Major triad in the key of Bb is C Major. Tritone indicators D (3rd) and Ab (7th) represent
+
+the denominator 17.
+
+
+
+Bar 5: Simply for variance with bar 1, Generic Major (M.V.II) from the tonic descending sup-
+
+plies a C6/9 in approximation of the desired CMa?7.
+
+Bar 6: /-
+
+
+
+proximation of Bbmi?7, Bbmil1. Bar 7: Moving all § voices of the Generic Major C6/9 in bar 5-6 up % step gives us a close ap-
+
+
+
+Bar 8: Refer to Ex. 8,5 to check the melodic symmetry between bars 4 and 8. Again, in bar
+
+8, the melody lights on the #11 while the basic harmony is dominant. The fraction here is B oor
+
+E";7. Tritone indicators (3rd and 7th) suffice for the denominator, Eb7, while the right hands
+
+moves as little as possible from the preceeding construction in bar 7 to the nearest F Major triad.
+
+Bar 9: Here’s the Generic Major construction for the Ab from the 5th descending. M.V.I (weak
+
+major) would have been closer to the previous harmony, but the ever-so-slight jump to M.V.I1 is justified by the stronger sonority,
+
+Bar 10: /-
+
+
+
+Bar 11: The closest minor voicing from the previous is M.V.I (Amill).
+
+Bar 12: D7 is voiced as a Generic Dominant from the tonic descending (D9).
+
+
+
+Bar 13: The G9sus (F/G) is the first radical deviation from the harmony, Rather than
+
+have the soprano voice leap from the “D” in the previous bar to original an “F” above (Generic Minor construction for Dmi) or to an “A” below (M.V.I minor function), Pve opted for the nearest G9Ysus (F/G) since the ingredients (D, F, A, C, G) of a Dmill and a G9sus are identical.
+
+Bar 14: Once again, I've taken the liberty to alter the lead sheet harmony, behind selecting the alteration (b9) was twofold: A. The parallel descending G7. The main motive hand triad from the previous bar, i.e. F triad to E triad offers a nice motion of the Right tonal effect. B. The polychord fraction {7 is a high tension dominant alteration which makes the resolution in the next bar aurally gratifying,
+
+
+
+Bar 15: M.V.I as the resolution to the I (C Major, strong function) the least move-
+
+is constructed in a lower (but allowable) register of the keyboard, I've substituted the root for the ment. For the EbMa7, I've moved to the nearby Generic Major, 5th necessitates descending. As this chord Major seventh as the lowest voice. This avoids a potential “tonic clash™ with the bassist.
+
+Bar 16: M.V.I (weak major function) accommodates the AbMa7 while adhering to the “Rule of Thumb”. The Polychord & for the altered dominant Db13 @11) offers more tonal tension than 2 major voicing. However, it would also be possible to keep the M.V.I voicing for the duration of the bar since it functions for both Ab and Major.
+
+36 Obviously, in performance the preceeding bar by bar analysis and execution must happen spon-
+
+taneously, with no time for deliberation, However, we now have covered all the voicings used in Ex. 8,6 and understand the logic involved in moving from one harmony to the next. Ex. 8,7 supplies the only missing ingredient to make our comping rendition of Ladybyrd sound like that of a master: rhythm,
+
+
+
+By Tad Dameron
+
+Ex. 8,7 LAY BYRD " bis &)
+
+, {mat A
+
+
+
+4% Db/![#//)
+
+| {
+
+
+
+=== 57 T -
+
+3
+
+Gapyrign © 1847 Fanews) by Consolated s Pubsing, A Dision of Music Slee Corporaton. New York, KY 01688 by nsokdated Cor Music Pu bisning
+
+T ora
+
+(ntamatonas WSecured Al Rights Resarved
+
+
+
+Practice Ex. 8,7 until it feels natural, or like “you wrote it”. Using the same voicings quoted in Ex. 8,6, comp, but with your own rhythms.
+
+
+
+
+
+Chapter 9: VOICINGS FOR DIMINISHED AND 37
+
+
+HALF-DIMINISHED SEVENTH CHORDS
+
+The principles of quartal chord construction are obviously impossible to implement with harmonies whose basic intervallic building block is the minor third.
+
+
+
+Ex. 9,1a b.
+
+
+
+..Dfl( Dimi IS0 ) o e Dm’(m; DINWISHED ) bs)
+
+
+
+mi, 3
+
+
+
+Therefore, a return to third city (tertial construction) is necessary to voice diminished and balf-diminished seventh chords. There are, however, ways to restructure these harmonies so that when voiced, the sound is palatable and avoids the strict succession of stacked thirds.
+
+For fully diminished sevenths, an alternative voicing is constructed as follows:
+
+With the tonic note on top, form a major triad in second inversion. Add the tone a tritone lower than bottom voice of the inverted triad to supply a fourth voice. This is a 4-voice construction.
+
+
+
+Ex. 9,2
+
+j :»mmz; - "fl'mffl'f
+
+' = ot
+
+T T
+
+T.T. b
+
+
+
+If we consider the top voice of Ex. 9,2 as the tonic, the second voice is indeed a non-chordal tone, having nothing to do with the parent scale, C diminished. It is rather the construction of this chord, i.e., the second inversion major triad over the tritone, plus the presence of both the A and AE which gives it a distinctive sonority.
+
+Coincidentally, if analyzed with the tone “F” as the tonic, we have the altered dominant, F7(89), or bll1 This construction also serves “B” or “Cb” as a 13(b9), or ML
+
+
+
+Ex. 9,3 SAME Condrouation with F"as mwic.
+
+v bm ab
+
+Qfii—“—, = T F
+
+3
+
+Wik "C0" ag Towie "
+
+
+
+. S '" [ANE "
+
+F-3
+
+38 How you choose to perceive this chord mathematically or intellectually is, however, not the
+
+issue. Simply stated, it sounds good in a diminished context. Let’s use this construction in context of a standard tune, Jobim’s “Wave™.
+
+5 # 4 By Antonio Carlos Jobim
+
+
+
+MELDR| 1 T 5 < N
+
+
+
+A"s'w Dma?
+
+
+
+L
+
+
+
+i g . ,
+
+PRinvee: My, T 4%0te. mwisneéo MV T MY, I LONSTRULTIO
+
+1967 n 1058y Antorko Cerios Joblm and Coronvado Music Gorparation
+
+This amrangement opy TR T8 b5 Amini e Jo ind Gareoesan Ml Corporaion
+
+intomationa) Copyright Secured e Al Pights Reserved
+
+
+
+In example 9,4, I've constructed our diminished voicing (Ex. 9,4) from the “G” descending in the second complete bar, and sequenced this voicing at the interval of a minor third to move parallel with the melody. If tempo should make execution of this bar hazardous or impossible, a simpler solution would be:
+
+
+
+Ex. 9,5 bo? nm)l
+
+
+
+] v ¢
+
+
+
+Gom(G") K
+
+
+
+4~ NOTE DimWISHED M
+
+LonstTrucTion
+
+
+
+As in the case of strict tertial diminished seventh chords (Ex. 9,1a), our diminished construction can be inverted at the interval of a minor third. In other words, the following diminished constructions patterned after Ex. 9,2 are interchangeable.
+
+Go7 = B! = ChT — E7
+
+Flo7 = A07 = (o7 = Ebo?
+
+The sonority of half diminished seventh chords can also be improved by avoiding a strict succes-
+
+sion of the thirds. An alternative voicing:
+
+
+
+Mi3
+
+7
+
+b5
+
+Tonic
+
+
+
+Ex. 9,6 G170 Gm (08
+
+
+
+V; M3
+
+J 7
+
+
+
+b_q_ by
+
+man o s
+
+
+
+This construction extracts the third from the triad and puts it in the soprano. This spreads out
+
+the sonority and avoids stacked thirds.
+
+Another alternative is to voice the G#7 as an Eb13 with the tonic omitted, The mathematical rela-
+
+tionship is as follows: The tonic of the half diminished chord becomes the third of the dominant
+
+13th.
+
+
+
+For example:
+
+A¥7 could be voiced as a F13 from the 5th descending, generic construction.
+
+
+
+Ex.97 Coud BE VOIEo AS Aw F " GEVERIC Domwawr Flom
+
+THE $th DESCEND NG,
+
+-fio—éL ”’i;.*‘ 3 T
+
+] %
+
+
+
+g T-3
+
+Pl e e 7
+
+
+
+> ImPLIED RooT J S IMED RosT ) A
+
+
+
+1] Chapter 10: TRITONE SUBSTITUTIONS
+
+AND ¥ STEP PREPARATION
+
+As mentioned earlier, the most frequently encountered progression in Western jazz and commercial music is the ii-V-I. As a means of harmonic variance, the V, or dominant harmony, is sometimes replaced or substituted by a harmony constructed on thel)II scale step. This is known as a tritone substitution since the interval between the root of the V and bII harmonies is a tritone.
+
+
+
+Ex. 10,1 e W7 (omd- TGN - T
+
+ii’ (omT) - ”.1:" (ob7) - 1 (c,)
+
+
+
+When the root movement between two adjacent harmonies is not cyclical (roots ascending in perfect fourths), a similar technique of prefacing a desired harmony from a % step above is known as “Half step preparation”. For example, in the progression:
+
+4 l FMa7 Ami7 Ab7 Gmi
+
+L N A N I | Y A B Y B A A )
+
+we may take the liberty to split the first bar and “‘prepare” the Ami7 with a dominant harmony based on the root Y% step above. In other words:
+
+Fma7 Bb13 Ami7 Ab7 Gmi is an option. A B R N Y R Y L B A Y Y |
+
+In instances where tritone substitutions and half step preparation are appropriate, four rules must be held in consideration:
+
+1. Dominants work best as the substituted harmony.
+
+2. The melody (if applicable) will influence the harmony and possible alterations of the substituted
+
+chord.
+
+3. The substituted harmony will always resolve to a harmony % step lower.
+
+4. If the root movement is cyclical, tritone subs and Y step preparation are synonymous terms.
+
+
+
+Let’s take the first 8 bars of “All The Things You Are” for a laboratory experiment with tri-tone substitutions and % step preparation.
+
+First, the melody and changes in fake book form:
+
+
+
+Words by Oscar Hammerstein I
+
+Ex. 10,2 YALL THE THINGS Y0U ARE" Music by Jerome Kern
+
+
+
+%" FM“’ ‘r 5‘;"7 5[’7 Abm07 { PR PR— A | T T e : 3 L4 i 3
+
+
+
+Db""? 977 Cm’
+
+Let’s now split each bar with the given harmony for the first two beats, and the substituted harmony for 41
+
+example. N the last two beats. A bar by bar explanation of the theoretical procedures used will be offered after the
+
+ALL THE THINGS ¥0U ARE" Worde "’»fi’f;:'h*;m;s“fz:,fi
+
+9 J
+
+
+
+= 2
+
+! (3 === 4 = !
+
+
+
+Dk«fl Ah;(#n\ Ggfs Db ) CM7
+
+ry
+
+
+
+= T P — A Z T
+
+Gopyiah © 133 1985 T.8. Harms Company (6/0 Tho Welk Music Company, Serma Monis, CA 90401)
+
+opynanit Ranawe
+
+Inermalonal Copyright Socured Made in US.A. AN Rights Reservag
+
+Since our options for the substituted harmony are multiple, we’ll denote our choice with an asterisk (*)
+
+Bar 1: Root movement between barg 1 and 2 is cyclical. Therefore, the *B13 is a tritone substitute. The melody “Ab” is the enharmonic “G#” which is the 13th in relation to the tonic of the substitute, B.
+
+Other possibilities: LBy =2 =g
+
+2. BI3p9) = ¥ = §
+
+The answer to which of the possibilities is preferable is subjective. Context and your ear are the sole judge and jury of which harmony is appropriate.
+
+Bar 2: Cyclical root movement between bars 2 and 3. *1. EBfp9) =W =¢ Root of tri-tone sub is “E”. Chord quality options are:
+
+2. E13 (unaltered)
+
+3 EB¢y -3 =2
+
+Bar 3: Cyclical root movement. Root of tri-tone sub is 1. A9sus = Pl = § A. The chosen possibility for the chord quality, 2 A7(#9) =i o € *A7(b9/b5) creates maximum tension and makes reso- . =g i)‘:);i;i)l;li]jttioest'he AbMa7 tonally gratifying. Other 3. A7(b5) (tertially constructed)
+
+) 4. A7(9) (tertially constructed)
+
+
+
+Bar 4: Cyclical root movement. Root of tritone subis ~ *1. D7(9b5) = 5 - 4 “D”. Possibilities are: 2
+
+. D9sus = VI = €
+
+. D7(9) = 1 = F
+
+. D7 (tertially constructed)
+
+
+
+Bar 5: Root movement from “Db” to the following 1. Ab13 “G™ is a tritone, not cyclical. Therefore half step prepa-
+
+ration is in order. Abis obviously the tonic of the substi- 2, Ab1309) = V1 = B tuted harmony while the “F melody note implies a *3. Az = £ = B 13th. Options are:
+
+
+
+Bar 6: Tritone sub on “Db”. “B” on 1. Db7 with all optional alterations (5, #5, b9, $9)
+
+beat 3 allows many chord quality possibilities: *2, Do709bS) = BY = §
+
+3. Dbrdde) = 1 = &
+
+a mbra. VI __ %
+
+
+
+
+
+Chapter 11: THE MELODIC SOPRANO VOICE
+
+
+(Melodic Comping)
+
+As previously mentioned, if the top voice of each chord construction progresses to the next top voice in some logical sequence, preferably diatonically or chromatically, your comping will have a sense of fluidity and continuity. “Melodic comping” emphasizes the logic and musicality of your chord choices by devoting attention to the voice leading of the soprano or top voice of the adjacent harmonies in the progression.
+
+
+
+Sample progression #1 Gmi7 | C7(9) | FMa7 | CTsus
+
+This progression is the frequently encountered ii - V - I in “F” with a return to the V7sus. It could be voiced in the following fashion:
+
+
+
+Ex. 11,1 (o9 7 ’ 7 ! Fmfi7 9 Sus
+
+z 78
+
+2 2 B
+
+
+
+bo &-
+
+— y - 1
+
+Aet. Hogm: Gm," 21300 Fma? 2% PRweine: M. L fl_} mv. I My.x
+
+
+
+
+
+I
+
+
+
+
+Analyzing Ex. 11,1, we must consent to chord quality approximations like the Gmil 1 for the desired Gmi7. The harmony is, in effect, enhanced by the addition of the 11th.
+
+The voicing for the C7(b9) is the polychord fraction Vzl using tritone indicators for the denominator. In bar 3, the FMa7 is voiced as a generic major FMa9 descending from the 5th scale tone.
+
+Although implying a different root, the voicing for the C7sus in bar 4 is Miracle Voicing I and
+
+-identical to the Gmill in bar 1.
+
+The voice leading of the soprano voice follows a simple logic.
+
+
+
+Ex, 11,2
+
+g i wt
+
+[
+
+
+
+So, now we have three criterion to successful voicing:
+
+1. The “Rule of Thumb”
+
+2. Minimal motion between adjacent harmonies, and
+
+3. Melodic soprano voice leading
+
+
+
+A critic wonld he anick ta naint aut that tha criterinn #7 “minimal mntine? eeanbl aneosne aa
+
+it
+
+44 To demonstrate, let’s take sample progression #2 and voice
+
+
+
+Sample progression #2: EbMa7 | Abo(§11) | Fmi7 | Bb7 | EbMa7
+
+
+
+Ex. 11,3 (Voicing of sample progression #2) b 7 1 Em fib
+
+
+
+He PR Elm’ AH(M —p Fn? % vl 4 % 5 s 2 oz
+
+
+
+Ffi 1 |- - - b . b8 =z ¥ %
+
+
+
+fer. darm: EDY b3 () [ pbe (09 €0 ma?
+
+Privciee: mV, IL T p my. I AV T
+
+17 17
+
+
+
+harmony to a dominant (b9) in order to
+
+In bar 4, Pve taken the liberty to alter the given Bb7 In this instance, the “minimal motion™ create a stronger melodic line in the soprano voice. concept has been sacrificed to allow a smooth melodic line.
+
+
+
+p s Ex. 114 Il i i) wl z 5 ; =2 == &
+
+
+
+Ex. 11,5
+
+
+
+= i wé Wi A += —& z
+
+
+
+The soprano voice leading in example 11,4 has both more sense of motion and resolution than voice remains stationary between bars 4 and does the voice leading Ex. 11,5 where the soprano
+
+5.
+
+leading con-
+
+Simply stated, the voiceleading in example 11,4 favors the melodic soprano voice
+
+priority.
+
+cept, whereas Ex. 11,5 places the “minimal motion” concept in higher
+
+Al
+
+
+
+
+
+Chapter 12: SAMPLE PROGRESSIONS FOR ?
+
+
+FURTHER STUDY
+
+
+
+Excerpts of two standard tunes in lead sheet form (melody and chord symbols) are printed below for harmonization (voicing). Voice these excerpts using the given harmonies and the techniques you've learned in the previous chapters:
+
+a. Generic Voicings
+
+b. Miracle Voicings
+
+c. Polychord Fractions
+
+
+
+While harmonizing each lead sheet example, consider employing the various methods of alteration previously discussed:
+
+a. Tri-tone substitutions
+
+b. Half step preparation
+
+¢. Altered dominants via Polychords
+
+
+
+Following each excerpt, the author will present and discuss a possible voicing solution. Bear in mind, there is simply no one single definitive approach to correct vmcmgs ‘Ways to voice chords are as diverse as the pianists who voice them. To illustrate, imagine the renditions of the same chord progression by two pianists, Oscar Peterson and Chick Corea. Both would be correct although stylistically different.
+
+
+
+Words by John Burke
+
+Ex. 12,1 "PEUNIES FRom HEAVEN " p , Music by Arthur Johnston
+
+
+
+Pl T
+
+==z e
+
+/ j P ! 3 7]
+
+
+
+¢ Em d”’,’ 6 7 d D 7 e
+
+rrFrr— —F P =z G, —
+
+
+
+SRR rerone et Saprei T, rarsong s, eustonr 8 i O e e e Rt o M N L R —
+
+
+
+With respect for the melody and the basic harmonic motion, Ex. 12,1 (“Pennies From Heaven”) could be voiced in the following manner. Three staves are used; the top is Ex. 12,1 and the bottom two are the “realization” in basic rhythmic values:
+
+46 Ex. 12’2 "pgm tgs flom WEAVEN i Words by John Burke 6 [} M“SITQA:I:; JoGhr:,s!m Em_ —g mq D7 ) m1 DG : &b t =1 P '1 r — i — ]
+
+: T
+
+
+
+5;" " ou’ P
+
+
+
+=3 £
+
+
+
+My I Gu).wm,s»?i my.L mm.amus'rl.ucg VA 4 ¥ T
+
+
+
+b Em cflzq D1 Fp—r—ll—! M G1 =-
+
+
+
+L2 y-s by ——
+
+
+
+§ % Mz Crmue lameraL | MV.I fitr__ vy ! = > } & ! :
+
+ML w g3 7 e
+
+LHANGED Sof.
+
+@ 1538 by Sact sl P o
+
+PSS ST e e ol it o S R e
+
+S e A R s S
+
+SRR e e R T L a—, oo
+
+
+
+Bar by Bar Analysis:
+
+Bar 1; With C6 belonging to the Major family and the first melody note being “C” the obvious choice came to mind, C6/9 voiced as a Generic Major T+ (or M.V. 1L).
+
+The F13 on the second half of the bar is an obvious deviation from the Emi in the original.
+
+However, the melody is acknowledged and the F13 sets up a nice chromatically descending line in the bass from IV (F13) to ii (Dmill) in bar 3. ’
+
+
+
+bar 1. éto accomodates ahe melody, harmonic motion, and chromatically descending bass line. Bar 2: Emill voiced as a M.V.I is the obvious choice to follow the F13 which preceeded in
+
+The D§°7 or B7 (h9)/Dfi chromatically sets up the Dmill in bar 3, one of the focal harmonies.
+
+
+
+Bar 3: Minimal motion to M.V. I as a D minor function is the obvious choice.
+
+Bar 4: The movement of the F Major triad in 2nd inversion (R.H. bar 3) to the Emi triad and 2nd inversion (R.H. bar 4) gives a nice parallel aural effect, In the left hand, the tenor voice moves parallel with the R.H. triads while the bass covers the tonics.
+
+|
+
+Bar 5: Surprise! Here’s a tritone substitution of F§*7 [F§Mi7(bs) ] to continue a chromatically descending bass line beginning with the “G* in bar 4. The half diminished tritone as a substitute for the tonic Major was a harmonic device favored by Bill Evans and others of his era.
+
+Minimal motion to the nearest M.V. I for Fmill heeds both the melody and the motion of the chromatic bass line.
+
+
+
+Bar 6: If we moved all voices down a half step from the Fmill in bar 5 we have M.V. I as an Emi function. I've moved the top voice from “B” to “D” simply to reinforce the melody.
+
+The A13 acknowledges the melody and cyclically sets up the ii7 (Dmil1) that’s to come in bar 7. The cyclical progression iii7 (Emil 1) — VI7 (A13) — ii (Dmil1). The voicing of the A13 is similar to the Generic Dominant 5{. However, the soprano voice “E” has been deleted and the tonic has been added on the bottom. This construction supports the stated melody, is basically quartal, and the soprano offers a nice melodic line from the previous harmony and to the following harmony.
+
+
+
+Bar 7: Minimal motion takes us to the nearest Dmi, M.V.L The top three voices (F triad in 2nd inversion) are now going to conveniently contribute to the two subsequent harmonies as polychords: ] onan Ab root offers a tritone sub for the Dmi resolving to a G9sus voiced as a I in bar 8.
+
+Before we take a look at another sample progression, keep in mind that in a real life comping situation, it may be the soloist’s preference that you not comp with the melody note in the soprano of your chord constructions. Professional singers have a particular aversion to this practice. If the pianist’s voicings do not favor the melody constantly, the singer (or other soloist) has considerably more melodic freedom and flexibility. Also, intonation becomes a more critical issue if the pianist voices all chords with the melody note in the soprano.
+
+
+
+Let’slook now at Ex. 12,3, a lead sheet version of the first eight bars of Rodger’s and Hart’s “The Lady Is A Tramp.”
+
+
+
+Ex 123 "TE oy 15 4 mAmP" PR s et
+
+CJnl’ Dm , 6
+
+
+
+—— 2 f 3 1 P
+
+
+
+¢ cm, D,”“7 41
+
+
+
+! | [A T ] T ] %
+
+T gomart Copp i 1908 by Ao, San Jomem o] Corcoue M Corpraton Gopyright © 1907 by Ghappel & Co. Inc. _ Cogright Renawed
+
+Intaraaional Gopyight Secured ~ ALL FIGHTS AESEFYED - e g0 s A
+
+Uniuhorze a2yih, arangin, adspn, ecordng of DUl puroas i Kirngamant of copygnt.
+
+Inffingers are. Hable Ghdor 4 o
+
+
+
+tonic descending. Bar 5: Minimal motion takes us to the nearest C Major construction, Generic Major, from the 45
+
+
+
+Bar 6: Here I've used the same numerator as in bar 2, Gb Major in 2nd inversion. This time, however, over the VI scale step with a triad resultant harmony of A13 (b9).
+
+
+
+to M.V.I for the Dmill. Bar 7: Descending numerator triads from Gb inbar 5 to F in bar 6 enables a smooth transition
+
+
+
+Bar 8: Moving the numerator triad again down a half to E, we set up the dominant polychord, }'77 for a compact G13(9). “B” was added on step top as a melody reinforcement.
+
+
+
+the top voice of each chord. Ex. 12,5 is an equally valid “realization”, but with no emphasis on having the melody note as
+
+
+
+Ex. 125 "THE LADY 15 A TRAMP"
+
+Words by Lorenz Hart
+
+I fim( Music by Richard Rodgers D"“7
+
+N
+
+
+
+Ebq D /’ @.7/5‘}) ¢t
+
+
+
+g
+
+
+
+GEW. MAT. S1h{ MV. ITC % Gev. Dom. ot § D9
+
+
+
+%-5 ; ! e £ T T T T
+
+
+
+A EVflI” A [} (M) Do 0 gy 'mi
+
+
+
+-1 g N
+
+&v =
+
+
+
+”E&?’ ¥ — T ,% = —a \." {‘ ™ r —;F
+
+
+
+S 4lupee @ %A '/)’ My 3T Y- voice. o 17 m.v, 17
+
+B e O e e e o e d k l FOREWORD [ This is not a jazz theory book. The subject of jazz theory has already been thoroughly examined, analyzed, and ex-[ pounded upon by various redoubtable authorities, e.g. George Russell, David Baker, and Jerry Coker. This is, rather, a “how t0” book. The book covers how to move between adjacent harmonies with minimal motion using good sounding state of the art voicings. The key words here are “good sounding”. Ex. A,1 2 0m’” 67 ('
+
+
+
+o b e a t ed The voicings offered in Ex. A,1 are, yes, theoretically correct, and the voice leading is smooth; however, Herbie Hancock or McCoy Tyner would probably not voice this pro- gression in this manner. Although correct, they leave much to be desired in terms of sophistication. Other texts offer various possible voicings for a given harmony.
+
+
+
+[ S T | NS Ex. A.2 offers three credible voicings for an F13. However, these texts fall short by not
+
+J explaining which voicing should be used in a particular progression. For example, the
+
+way one would voice a F13 in the progression C9 - F13 might be-completely different from the F13 voicing used in the progression F13 - D+7($9). The variable here is context, In other words, consideration must be given to 1, where you’re coming from (i.e. the preceding harmony), and 2, where you’re going to (i.e. the following harmony).
+
+
+
+It is my honest aim to provide the aspiring pianist, arranger, or jazz scholar with a logical approach to the objective of smooth contextual voice leading with good sounding voicings. Regrettably, as with all worthwhile endeavors, study and practice will be necessary to achieve this objective. However, the material will be presented with the intent of casy systematic intellectual assimilation in hopes that undue drudgery can be avoided and that 50
+
+
+
+Bar by Bar Analysis of Ex. 12,5:
+
+
+
+Bar 1: C Major voiced generically from the 5th descending is as good an opener as any.
+
+
+
+Bar 2: The Eb9, voiced as a Generic Dominant (T¥), prepares the upcoming Dmi harmony and doesn’t clash with the melody.
+
+
+
+Bar 3: Another surprise! A tertial spelling of a Dmi9. Why?
+
+a. Voice leading from the preceeding harmony was optimally smooth, and,
+
+b. The tertial voicing of the DMi9 offers a pleasant aural contrast to the previous voicings
+
+which were predominantly quartal.
+
+
+
+Note, however, that the chord is not voiced as a strict succession of thirds.
+
+
+
+Bar 4; Tied over from bar 3 is G7(09/b5) ® which was quite accessible to our Dmi9. Both the G7(b9/b5) and the following unaltered G9 do not aggravate the melody note “B”.
+
+
+
+Bars 5-8 exemplify the concept of melodic comping. Note that the soprano voice has enough motion to even be considered a counter melody. However, the altered harmonies and counter melody function totally as an accompanying duet to the original melody.
+
+
+
+Bar 5: The bottom voice of the Generic Minor construction for Emi has simply been lobbed off leaving us a 4-voice quartal construction, still sufficient for Emill.
+
+
+
+Bar 6: The melodic soprano sets up the polychord fraction }’71 on “A” or Al3 (b9).
+
+
+
+Bar 7: The active soprano voice returns to a 4-voice quartal construction for Dmill.
+
+
+
+Bar 8: Bars 7 and 8 are a transposed version of bars 5 and 6. The soprano sets up another 13(b9), this time constructed on “G”.
+
+
+
+Obviously, there are many possible solutions to the voicing of any lead sheet melody. May I suggest on first reading that you pay homage to the composers original harmonic intentions before you investigate possibilities for alteration.
+
+
+
+ample, in the case of a CMa7(§l 1), the parenthetical (‘1 1) implies a chromatic alteration or deviation from Alteration — The individual ngtes which chromatically deviate from an established diatonic system. For ex-the C Major scale.
+
+
+
+Altered — A harmony containing chromatically raised or lowered tones which deviate from an established diatonic system.
+
+
+
+Comp - Originally, an abbreviation of the verb complement (Merriam-Webster: to supply a lack). To “complement” in a musical performance by providing harmonic support (chords) preferably in a tasteful, appropriate manner. For ex., “Tommy comped nicely behind the trombone solo.”
+
+Comping - to comp.
+
+
+
+Diatonic - Adhering to the scale or mode applicable to a given harmony. For ex., Mixolydian is the relevant diatonic system for dominant family chords.
+
+
+
+Generic Voicings — Easy to construct 5-note chord constructions which accommodate the three basic families: Major, minor, and dominant. (see Chapter 2)
+
+
+
+Miracle Voicings - S-note chord constructions each with five different harmonic functions, (see Chapter 4)
+
+M.V. — Abbreviation for “Miracle Voicing.”
+
+R.H. - Abbreviation for “right hand.”
+
+L.H. - Abbreviation for “left hand.”
+
+
+
+Tertial - Constructed of thirds. A harmonic construction where the major or minor third is the basic intervallic building block. The Harvard Dictionary of Music defines this means of construction as tertially, adv., constructed of thirds *“tertian.”
+
+
+
+Tertiality — Harmonies (chords) constructed essentially of major or minor thirds. In contrast to quartal harmony which is predominantly constructed of perfect fourths,
+
+Quartal - Constructed of fourths. A harmonic construction where the perfect fourth is the basic intervallic building block.
+
+Root - Tonic. Beginning tone of any diatonic system.,
+
+Tonic — Root. Beginning tone of any diatonic system.
+
+T{- From the tonic descending.
+
+5+ - From the fifth descending.
+
+“Third City” - Reference to tertially constructed harmonies.
+
+Tritone Indicators — The third and dominant 7th scale tones of a given dominant tonality. These two tones are the strongest tonal indicators of dominant family harmonies. The interval between these two tones is a tritone.
+
+
+
+Voicings - a combination of two or more tones sounded simultancously to accommodate a specified harmony.
+
+52 Chapter 14: SUGGESTED LISTENING
+
+
+
+One of the more memorable quotes I've heard was passed on to me by friend and piano teacher nonpareil, Don Walker of Dekalb, Illinois:
+
+“We all rest on the shoulders of those who precede us.”
+
+1t would be blatant naivete to assume otherwise. The “current” accomplishments and innovations in music, as well as those in any academic discipline, are only possible as a result of a series of previous milestones achieved by the innovators of previous generations. As Galileo’s accomplishments paved the way for those of Einstein, we must correlate that Bach influenced Beethoven; Chopin, Debussy; Art Tatum, Keith Jarrett. Perhaps scientific achievements are more tangibly linked to the past than artistic achievements; however, the dependence is equal-Iy undeniable, although the influence is perhaps more subtle and indirect.
+
+
+
+Listed below are thirty-five keyboardists whose comping style and chord voicings have influenced this book. These artists have served and will serve as stylistic role models for subsequent generations of jazz keyboardists. Following the name of each “comper,” a single recording is listed which exemplifies that individual’s comping style. In the interest of brevity, only one recording per artist has been listed. Those below have been listed for their reputations as “compers,” not for excellence in other areas such as solo playing, or for their contribution to the heritage of jazz pianism.
+
+
+
+The leader’s name will be underlined if the keyboardist was not the leader on that particular recording date.
+
+
+
+Respected “Compers” (alphabetical listing)
+
+
+
+1. Richie Beirach, “Forgotten Fantasies”, A & M Records, (SP-709) w. David Liebman (sax)
+
+2. Paul Bley, “Sonny Meets Hawk”, RCA 741074/075 w. Sonny Rollins (sax), Coleman Hawkins (sax) Roy McCurdy (dr), Henry Grimes or Bob Cranshaw (b)
+
+3. Joanne Brackeen, “Prism”, Choice Records 1024 w. Eddie Gomez (b)
+
+4. Jaki Byard, “Outward Bound”, Prestige 7311 w. Eric Dolphy (sax), Freddie Hubbard (tpt), George Tucker (b), Roy Haynes (dr)
+
+5. George Cables, “Cable’s Vision”, Contemporary 14001, w. Ernie Watts (sax), Freddie Hubbard (tpt), Bobby Hutcherson (vibes), Tony Dumas (b), Peter Erskine (dr)
+
+6. Chick Corea, “Friends”, Polydor 1-6160 w. Joe Farrell (ww), Eddie Gomez (b), Steve Gadd (dr)
+
+7. Kenny Drew, “Jackie’s Bag”, Blue Note 84051 w. Jackie McLean (sax), Blue Mitchell (tpt), Tina Brooks (sax), Paul Chambers (b), Art Taylor (dr)
+
+8. Bill Evans, “Kind Of Blue”, Columbia CS 8163 w. Miles Davis (tpt), Cannonball Adderley (sax), John Coltrane (sax), Paul Chambers (b), Jimmy Cobb (dr)
+
+9. Tommy Flanagan; “Kenny Burrell with John Coltrane”, Prestige P-24059 w. John Coltrane (sax), Kenny Burrell (g), Paul Chambers (b), Jimmy Cobb (dr)
+
+10. Hal Galper, “Speak With A Single Voice”, Century w. Michael Brecker (sax), Randy Brecker (tpt), Wayne Dockery (b), Bob Moses (dr)
+
+11. Red Garland, “Relaxin’ With The Miles Davis Quintet”, Prestige 7129 w. Miles Davis (ipt), John Coltrane (sax), Paul Chambers (b), Jimmy Cobb (dr)
+
+13. Herbie Hancock, “Maiden Voyage”, Blue Note 84195 w. George Coleman (sax), Freddie
+
+Hubbard (tpt), Ron Carter (b), Tony Williams (dr)
+
+14. Roland Hanna, “Dear John C.”, Impulse A-88 w. Elvin Jones (dr), Richard Davis (b), Charlie Mariano {(sax)
+
+15. Barry Harris, “Tune-Up!” Cobblestone 9013 w/ Sonny Stitt (sax), Sam Jones (b), Alan Dawson (dr)
+
+16. Hampton Hawes, “The Seance” Contemporary 7621 w. Red Mitchell (b), Donald Bailey (dr)
+
+17. John Hicks, “Now It’s My Turn”, Roulette SR-5005 w. Betty Carter (voc), Walter Booker (b), Chip Lyles (dr)
+
+18. Ahmad Jamal, “Ahmad Jamal’s Alhambra™ Argo 685 w. Israel Crosby (b), Vernell Fournier (dr)
+
+19. Keith Jarrett, “The Survivor’s Suite” ECM-1-1085 w. Dewey Redman (sax), Charlie Haden {b), Paul Motian (dr)
+
+20. Hank Jones, “New Wine In Old Bottles” Inner City 6029 w. Jackie McLean {sax) Ron Carter (b), Tony Williams {dr)
+
+21. Wynton Kelly, “Miles Davis In Person Friday Night At The Blackhawk” (Vol. 1) Columbia LE 10018 w. Miles Davis (tpt), Hank Mobley (sax), Paul Chambers (b), Philly Joe Jones (dr)
+
+22, Kenny Kirkland, “Think Of One”, Columbia 38641 w. Wynton Marsalis (tpt), Branford Marsalis (sax), Jeffrey Watts (dr), Phil Bowler or Ray Drummond (b)
+
+23. John Lewis, “M.J.Q./Blues At Carnegie Hall”, Atlantic SD 1468 w. Milt Jackson (vibes), Percy Heath (b), Connie Kay (dr)
+
+24. Lyle Mays, “Pat Metheny Group” ECM1-1114 w. Pat Metheny (g), Mark Egan (b), Danny Gottlieb (dr)
+
+25. Jim McNeely, “The Plot Thickens”, Gatemouth 1001 w. John Scofield (g), Billy Hart (dr), John Burr or Mike Richmond (b)
+
+26. Thelonius Monk, “Thelonius Monk At The Five Spot” Milestone M 47043 w. J ohnny Griffin (sax), Ahmed Abdul-Malik (b), Roy Haynes (dr)
+
+27. Oscar Peterson, “Ella & Louis” Verve V6-4003 w. Ella Fitzgerald (voc), Louis Armstrong (tpt & voc), Herb Eliis (g), Ray Brown (b), Louis Bellson or Buddy Rich (dr)
+
+28. Bud Powell, “Charlie Parker’s All-Stars 1950”, Alamac QSR-2430 w. Charlie Parker (sax), Fats Navarro (tpt), Curley Russell (b), Art Blakey (dr)
+
+29. Horace Silver, “Blowin’ The Blues Away”, Blue Note 4017 w. Blue Mitchell (tpt), Junior Cook (sax), Euggne Taylor (b), Louis Hayes (dr)
+
+30. Lennie Tristano, ““Subconscious-Lee”, Prestige 7250 w. Lee Konitz. Other personnel not listed.
+
+31. McCoy Tyner, “Coltrane Live At Birdland”, MCA/Impulse 29015 w. John Coltrane (sax), Jimmy Garrison (b), Elvin Jones (dr)
+
+32, Cedar Walton, “Eastern Rebellion 2”. Timeless SJP-106 w. Bob Berg (sax), Sam Jones (b), Billy Higgins (dr)
+
+33. James Williams, “Everything I Love”, Concord CJ-104 w. Bill Pierce (ww), Dennis Irwin (b), Billy Hart (dr)
+
+34. Joe Zawinul, “Mercy, Mercy, Mercy”, Capitol ST 2663 w. Cannonball Adderley (sax), Nat Adderley (tpt), Vic Gatsky (b), Roy McCurdy (dr)
+
+35 Dennv Zaitlin “Tidalaave?” Daln Alta @044 AT wvr Tl Alomcmbio 403 /M2 wro a2 54 Chapter 15: A SEMESTER’S SYLLABUS
+
+For those interested in incorporating the preceding material into a semester’s Jazz Keyboard Lab, the following 17-week syllabus has been designed. Each week’s material covers four crucial areas:
+
+
+
+1. The Theoretical. Explanation of the theories and principles of each concept. (e.g. Explaining the theories behind Miracle Voicings)
+
+
+
+2. Application of the Theoretical. The playing at the keyboard of the previously discussed concepts.
+
+
+
+3. Sight reading. (A must for any novice pianist or doubler). Sight reading benefits eye to hand coordination, technical independence of the hands, and heightens harmonic and contrapuntal awareness. Sight reading materials will depend on the general capability level of the class. To be recommended for independence of the hands and introduction to various modes, Bartok’s Microcosmos Vol. 1-6 are excellent. These are progressive pieces with Volume 1 being the easiest, Volume 6, the most difficult. Four-handed duets for two pianos are always fun for students to play. Duets are beneficial as an introduction to ensemble playing (playing with others) and for developing an internal pulse or sense of time. Again, the teacher should select duet material difficult enough to challenge but not discourage the class. There are numerous 4-hand duets written for all technical levels and available from your print music dealer.
+
+
+
+4. Listening. Never underestimate the constructive value of listening to the masters. Chapter
+
+14 offers a suggested listening list should the teacher need ideas.
+
+
+
+Week 1
+
+A. Theoretical. Read and explain the Foreword and Chapter 1, An Overview Of Traditional Jazz harmony.
+
+
+
+B. Application. Play all examples in Chapter 1 to review scales and tertial harmony.
+
+
+
+C. Sight Reading and Listening
+
+
+
+D. Assignment: Read Chapter 2, Generic Voicings.
+
+
+
+Week 2
+
+A. Theoretical. Explain Chapter 2, Generic Voicings (Major, Minor, and Dominant),
+
+
+
+B. Application. Play all examples in Chapter 2.
+
+
+
+C. Sight Reading and Listening
+
+
+
+D. Assignment. Require students to write two simple one-measure patterns in 4/4 using the notes of the C Major scale and starting on the tonic. For example,
+
+
+
+Ex. 15,1 Ex. 15,2
+
+A 4
+
+
+
+e=—==—=cIF:- .l A ViN| L\ Week 3 55
+
+A. Theoretical.
+
+1. Write on blackboard sample patterns brought in by the students. Four or five should suffice.
+
+
+
+2. Show students how to alter these patterns by lowering the third scale step in order to accommodate minor harmonies.
+
+
+
+Ex. 153
+
+Y.
+
+g —¢
+
+%
+
+T 7z W &
+
+
+
+Ex. 15,3 is 15,2 altered to accommodate minor harmonies.
+
+
+
+B. Application
+
+1. Have class play all the selected sample patterns, both Major and Minor.
+
+2. Play major patterns as dominant patterns by lowering the seventh (if the seventh is present).
+
+3. Divide the class into two groups (A & B).
+
+4. Have group A comp generic cyclical dominants as in Ex.2,14 with a stylistically suitable thythm. For example,
+
+
+
+Ex. 154 F’ 557
+
+
+
+Ll g L g NI
+
+
+
+Simultaneously, group B should play patterns (both hands, please!) over these cyclical dominants. For example, while A group plays 15,4, B group could be playing 15,5.
+
+
+
+Ex. 155
+
+i — b
+
+56 The teacher at the same time could supply a simple bass line connecting the two
+
+harmonies.
+
+
+
+5. Transpose these patterns to other keys.
+
+
+
+6. Swap. Same procedure, except now group B comps while group A plays the patterns. Teacher continues to hold it together by “walking” bass lines.
+
+
+
+C. Sight Reading and Listening
+
+
+
+D. Assignment
+
+
+
+1. Request that the students start a “Patterns Notebook” by adding those on the board to their own.,
+
+
+
+2. Bring in two more one-measure major patterns in starting on the third. For example,
+
+Ex. 15,7
+
+.
+
+
+
+fi fi 4 o
+
+3 4 2
+
+
+
+Ex. 158
+
+oy
+
+F 7 '.
+
+
+
+5 1T 2 3
+
+
+
+3. Read Chapter 3, Generic Voicings Workout,
+
+
+
+Week 4 57
+
+A. Theoretical.
+
+1. Dissect Chapter 3 stressing “minimal motion.”
+
+2. Put a few random new patterns on the board.
+
+
+
+B. Application.
+
+1. Students: Play Ex. 3,1 in all twelve keys.
+
+2. Teacher: Add a walking bass line to perform Ex. 3,1 in time. The following would suffice:
+
+
+
+Ex. 159 4 B3 LIk FIR A X1 | ROGRESSIO
+
+Cm 4 b
+
+—— e S
+
+= z i
+
+
+
+3. Transpose to other keys.
+
+4. Class: Play through randomly selected new patterns beginning on the third. Practice both Major and minor by lowering thirds and sevenths as necessary.
+
+5. Group A: patterns over the ii-V7-I progression; Group B: comp. Teacher: Bass lines.
+
+6. Groups A and B: Swap.
+
+
+
+C. Sight Reading and Listening.
+
+
+
+D. Assignment.
+
+1. Practice examples 3,2-6. Students should concentrate on “minimal motion™ and the “Rule of Thumb.” Check voicings with those printed on p.16.
+
+2. Add new patterns to notebook.
+
+
+
+Week 5
+
+A. Theoretical. Answer questions pertaining to any previous material.
+
+
+
+B. Application.
+
+1. Class: Play 3,2-3,6.
+
+2. Transpose each exercise 3,2-3,6 to a closely related key.
+
+3. Group A, comp to 3,2-3,6, Group B, patterns. Teacher: Walk bass lines.
+
+4. Groups A and B, Swap.
+
+
+
+C. Sight Reading and Listening.
+
+58 Week 6
+
+A. Theoretical. Discuss and demonstrate the five Assignment harmonic functions of each
+
+Miracle Voicing (See Chapter 4).
+
+
+
+B. Application.
+
+1. Play Examples 4,2 and 4,4 to acquaint students with Miracle Voicings and their various
+
+functions.
+
+2. Review Chapter 3, Generic Voicings by transposing 3,2-3,6 to new keys.
+
+3. In these keys: Group A, Patterns; Group B, Comp; Teacher, bass lines.
+
+4, Groups A and B, Swap.
+
+
+
+C. Sight Reading and Listening.
+
+D. Assignment. Look over Chapter 5, Workout With Generic and Miracle Voicings.
+
+
+
+Week 7
+
+A. Theoretical. Using example 5,1, show how Generic and Miracle Voicings can accommo-
+
+date the chord progression and adhere to the “Rule of Thumb.”
+
+
+
+B. Application.
+
+1. Practice Examples 5,1-5 slowly. Stress the minimal voice leading between harmonies.
+
+
+
+C. Sight Reading and Listening
+
+
+
+D. Assignment. Write out voicings on a grand staff to Examples 5,1-5,6.
+
+
+
+Week 8
+
+A. Theoretical. Check voicings assignment from previous week with the supplied voicings to
+
+5,1-5,6. Discuss, if any questions.
+
+
+
+B. Application
+
+1. Group A, Comp to Examples 5,1-5,6; Group B, Patterns; Teacher, bass lines.
+
+2. Groups A and B, Swap.
+
+
+
+C. Sight Reading and Listening
+
+
+
+D. Assignment: Write out two one-measure patterns in 4/4 time (C Major) which begin on
+
+the fifth scale step. For example,
+
+
+
+Ex. 15,10 Ex. 15,11
+
+
+
+1A B
+
+Week 9 59
+
+A. Theoretical.
+
+1. Answer any questions pertaining to previous material.
+
+2. Put a few random patterns (beginning on the fifth) on the board.
+
+
+
+B. Application
+
+1. Play the new patterns as one would over Major, Minor and Dominant harmonies by altering the third and seventh accordingly.
+
+2. Transpose 5,1-5,6 to closely related keys.
+
+3. In new keys, Group A comps while Group B plays the new patterns with both hands.
+
+4. Swap.
+
+
+
+C. Sight Reading and Listening
+
+
+
+D. Assignment
+
+1. Read and comprehend Chapters 6 and 7.
+
+2. Put new patterns in notebook.
+
+
+
+Week 10
+
+A. Theoretical. Today’s class time may be predominantly absorbed by theoretical discussion and explanation of Polychord Fractions and their applications. However, it is imperative that these are thoroughly explained and understood.
+
+
+
+B. Application.
+
+1. Play through all examples in Chapter 6, Voicing Suspended and Altered Dominants as
+
+Polychord Fractions. Practice the Polychord Fractions in other keys.
+
+2. Play through the exercise in Chapter 7, Application of Polychord Fractions In The ii7-V7-I Progression.
+
+
+
+C. Sight Reading and Listening.
+
+
+
+D. Assignment.
+
+1. Practice ii7-V7-I with the following alterations for the dominant: b9, §9/#5 and b9/5 in a cyclical key sequence (See 7,3).
+
+2. Practice same over a random key sequence. Invent your own or use that of Ex. 7,10,
+
+3. Read Chapter 8, Voicings For The Blues And Other Common Progressions.
+
+
+
+6 Chapter 1: AN OVERVIEW OF TRADITIONAL
+
+JAZZ HARMONY
+
+
+
+Jazz harmony, as all harmonic systems that we've come to designate as “Western,” is based upon an equally tempered scale which uses the interval of a half step as its smallest unit. Albeit beyond the scope and intent of this book to chronicle the evolution of the Pythagorean scale to our currently used equally tempered scale, I'm still fascinated by the existence of other scales currently used in other civilizations. If we had been born three hundred years earlier, or if we had been raised today in an Eastern culture, say in China, this western notion of dividing an octave into twelve equal divisions would strike our ears as dissonant and unnatural.
+
+The interval of the third is the basic building block of chord structures. Starting on an arbitrary tonic, we stack thirds (every other scale step) above the tonic to create the desired harmony. Incumbent upon the result of our third stacking is, of course, the parent scale or mode. In other words, different harmonies will be initiated depending upon the diatonic parameters of the scale or mode employed.
+
+For example, let’s pick an arbitrary tonic of “F” and construct 2 major scale.
+
+Ex. 1,1
+
+
+
+Wwhwww i/
+
+Diarome STEPWISE LonSTRUCTION:
+
+
+
+Now, let’s stack thirds and construct major family harmonies.
+
+Ex. 1,2
+
+6w s (F)_ Emase seours (Fan') F sia o (Fat). q
+
+x—%
+
+
+
+
+
+v
+
+
+
+
+Since the 11th and 13th are dominant family constructions, the major ninth is the largest major family construction possible without chromatically altering the steps of the major scale.
+
+From an “F”, let’s construct a Dorian mode, the parent scale for minor family harmonies.
+
+Ex. 1,3
+
+
+
+Diammie STEPWISE ConSTRUCTION w W wwitw
+
+
+
+The resultant harmonies from stacking thirds within this diatonic system are:
+
+
+
+Ex 14 ¢ g geno () | € st stitarn(F’) o F sk inth (Fm )
+
+2§ 2 ;
+
+
+
+bg Fmumee eLeventd (Fm') b= F mwow THRTEENTH (Fmfi) 60 Week 11
+
+A. Theoretical. Thoroughly discuss and answer questions pertinent to Chapter 8.
+
+B. Application.
+
+1. Play all examples in Chapter 8.
+
+2. Write three sample patterns on the board (one beginning on the tonic; one, on the third; and, one, on the fifth). Play these Major and minor.
+
+3. Group A, comp to 8,2; Group B, Patterns; Teacher, bass lines.
+
+4. Same procedure for Ex. 8,3.
+
+5. Swap and repeat 3 and 4.
+
+C. Sight Reading and Listening.
+
+D. Assignment. Read Chapter 9, Voicings For Diminished and Half Diminished Chords.
+
+
+
+Week 12
+
+A. Theoretical. Discuss and answer pertinent to Chapter IX.
+
+B. Application.
+
+1. Play through all examples in Chapter 9.
+
+2. Put random patterns on board. Group A, comp to 8,6, Ladybyrd. Group B, play patterns over the chord progression to 8,6.
+
+3. Swap.
+
+C. Sight Reading and Listening.
+
+D. Read Chapter 10, Tritone Substitutions and Half Step Preparation.
+
+
+
+Week 13
+
+A. Theoretical. Discuss and answer questions pertinent to Chapter 10. This may monopolize the time allotted to the class period.
+
+B. Application.
+
+1. Play through all examples in Chapter 10.
+
+2. Put random patterns on the board. Group A, comp to 10,5, All The Things You Are. Group B, play patterns to same.
+
+3. Swap.
+
+4. Put Blues progression on board with some altered dominants.
+
+5. Class: comp to progression while individuals improvise with or without regard to patterns previously learned; Teacher, bass lines.
+
+C. Sight Reading and Listening.
+
+D. Assignment.
+
+Week 14
+
+A. Theoretical. Discuss and answer questions pertinent to Chapter 11.
+
+B. Application.
+
+1. Play through the sample progressions I and II in Chapter 11.
+
+2. Put a “G” Blues on the board with altered dominants. Class comps while individuals im-
+
+provise using patterns or their own ideas.
+
+3. Discuss with the individuals who played solos how their improvisation could be improved,
+
+€.g. remark on (a) phrasing, (b) time, (c) use of space, etc.
+
+C. Sight Reading and Listening.
+
+D. Assignment.
+
+1. Have students analyze and write out voicings using alterations to any tune of their choice.
+
+2. Read Chapter 2, Sample Progessions for Further Study.
+
+
+
+Week 15
+
+A. Theoretical. Discuss and answer questions pertinent to Chapter 12.
+
+B. Application.
+
+1. Play sample progressions offered in Chapter 12.
+
+2. Painstakingly proceed through the bar by bar analysis of each sample realization to Pennies From Heaven and The Lady Is A Tramp.
+
+3. Allow time for individual practice oflast week’s assignment, comping to the tune of choice.
+
+C. Sight Reading and Listening.
+
+D. Assignment.
+
+1. Review
+
+2. Practice tune of choice.
+
+
+
+Week 16
+
+A. Theoretical.
+
+Review:
+
+
+
+N PO AU . Generic Voicings . Miracle Voicings . Polychord Fractions — AW . Diminished Voicings . Half Step Preparation . Tritone Substitutions . Melodic Comping . Sample Progressions
+
+B. Application.
+
+1. Allow time for individual practice of “tune of choice.”
+
+D. Assignment.
+
+1. Study and
+
+2. Practice
+
+
+
+Week 17
+
+Starting with an “F”, let’s construct a Mixolydian mode, the parent scale for all dominant family harmonies.
+
+Ex. 1,5 F MixocYoisw mook
+
+Vil
+
+of
+
+B
+
+DIAMNIC STEPWMSE OWSTRICTI) ¥ WW TR wwh v
+
+| - When we stack thirds within this mode, the resultant harmonies are:
+
+
+
+2 Emmerean (F) . u_(£1)
+
+
+
+S | — & G Bu Kl Ex. 1,6 :
+
+. 0% Fecvann () ,}{g £ tuereewrs (¢")
+
+
+
+—J For diminished family chords, let’s construct an F diminished scale and see the results of stacking thirds.
+
+Ex. 1,7
+
+F DiniNISHED SCALE
+
+2
+
+
+
+DiaTowe STEPwiSE ConsthucTion:” WHW To W Tl
+
+
+
+Ex. 1,8(%) 1 EnHARMoNiCALY F omiwisden o) F ommiseo sevguni (F) 68 i
+
+T
+
+
+
+If we are to perceive augmented chords as alterations of major or dominant family constructions (depending on which diatonic system is used for the larger extensions), we have now covered four basic diatonic systems (i.e. Major, Dorian, Mixolydian and Diminished) which govern jazz harmonies.
+
+One frequently heard and encountered exception (aren’t there always exceptions) to tertially (see Glossary) constructed (stacked thirds) harmonies is the sixth chord.
+
+
+
+Ex. 1,9 Ex. 1,10 2 F suems (F¥) £ muen Sixr (Fni®)
+
+
+
+Our task is now to inspect alternative ways of voicing these harmonies. A favored means to contemporary sounding voicings is to “detertialize”, or rearrange our stacked thirds so that the desired harmony is achieved, but the strict succession of thirds is avoided.
+
+
+
+*When possible I've tried to adopt the chord constructions and respective designations as espoused by Carl Brandt and Clinton Roemer in their book, “Standardized Chord Symbol Notation”, However, with diminished chords, I must take issue with the claim that the ® symbol indicates a 4-voice construction. Granted, in practice, the seventh step of the diminished scale may be played with no adverse tonal repercussions. But, how do we designate a simple diminished triad? The Brandt-Roemer solution of Minor
+
+PR PEPOR S s -
+
+
+
+
+
+Chapter 2: GENERIC VOICINGS
+
+
+(and the “Rule of Thumb”)
+
+Generic Voicings are five-note chord constructions which function for three basic chord families:
+
+major, minor, and dominant. They are simple to assimilate, easy to play, and avoid tertiality (see
+
+Glossary) while still accommodating the desired harmony.
+
+
+
+x. 2,1
+
+The Rule of Thumb P PROBABLE FueERING!
+
+Generally, with 5-voice chord constructions, the top
+
+three voices are played by the right hand, the lower two
+
+voices by the left. See Ex. 2,1,
+
+o Lt 1
+
+
+
+Ex. 2,2
+
+A muOoY SonioR (1Y;
+
+In order to produce the strongest, most resonant so-
+
+norities, it’s advisable to follow the “Rule of Thumb™:
+
+Keep the right hand thumb in the octave between mid-
+
+die C and C1 {(one octave higher). This rule helps play- R.H. THUME
+
+ers avoid muddy sonorities that can result when the
+
+right hand thumb moves below middle C.
+
+e
+
+{2
+
+
+
+Ex. 2’% THIV Sonokery'
+
+Similarly, when the right hand thumb is above C1, the 1'9
+
+resulting sonority is generally too thin for comping, F
+
+
+
+Naturally, certain musical situations may specifically require a higher or lower sonority, but most
+
+frequently (particularly when comping), the optimal sonority will be obtained when the “Rule of
+
+Thumb” is intact.
+
+Generic voicings relegate all major family chords into the category, “Generic Major”. Major family
+
+chords include Major triads, Major Sixths, Major Sevenths, Major Ninths, and 6/9 chords.
+
+
+
+Application: After determining that a chord does indeed belong to the major family, proceed as fol-
+
+lows: First, place, the right hand fifth finger on the root of the chord and the second (or third) finger
+
+a perfect fourth lower, Then place the right hand thumb a perfect fourth lower, With the left hand,
+
+place the second finger a perfect fourth lower than the right hand thumb and the left hand fifth finger
+
+a perfect fourth below that. The result is a five-voice construction built entirely of perfect fourths.
+
+
+
+Ex. 2,4
+
+Iwriaiie FINGER fifi%“#b‘
+
+As an example, let’s say we see an FMa9 on a chart with
+
+no suggested voicing offered. The FMa$ obviously be-
+
+longs to the major family, so we put our right hand fifth
+
+finger on the tonic and proceed as follows:
+
+Due to the absence of the Major Seventh, the resulting chord is actually an F6/9. Theoretically, we do not have an exact FMa9; however, there are no offensive chord tones, tertiality has been avoided (in this case, restructured), and the right thumb is between middle C and C1. The chord is in the best position on the keyboard for sonority, and most important, the system works.
+
+Generic Major voicings can also be constructed from the fifth scale tone of a given harmony descending in perfect fourths in a similar fashion as those constructed from the tonic down. For example, our FMa9 can be voiced in two ways:
+
+
+
+Ex.25 Gewekie uoiewds of i/ Foa’ FEMS ‘ (fmf [
+
+
+
+EES = e
+
+P4
+
+
+
+v a 7
+
+Résur: % Fma®
+
+
+
+With the generic construction descending from the fifth scale degree, we achieve an exact FMa9, but the point to be stressed is that either voicing is sufficient and context determines which we would use.
+
+Let’s observe the cyclical progression IMa - IVMa in the key of G: GMa7 - CMa7.
+
+If we generically construct the G Major voicing from the tonic descending, and the C Major voicing from the fifth descending we derive the identical voicing.
+
+
+
+_,_'mm,_% et g
+
+HE——=a
+
+
+
+ey £ &
+
+
+
+Resudi 6% Cm
+
+
+
+Obviously these constructions would similarly function for any two major harmonies whose respective tonics are a fourth apart (e.g. EMa7 - AMa7, DbMa9 - GbMa9). Since the voicings are identical, voice leading has been minimized (in fact, eliminated), the “Rule of Thumb” has been observed for the sake of sonority, and the resultant voicings sound seemingly more sophisticated than the “third city” (see Glossary) rendition of the same progression.
+
+
+
+EX.27 fE 0L0E THRO-Cafy REUDION 0F 6 9= Ema”
+
+
+
+6% Cot!
+
+
+
+— 19 o (¢ Ml i
+
+
+
+Ho; Z NG i3 s Week 3 55
+
+A. Theoretical.
+
+1. Write on blackboard sample patterns brought in by the students. Four or five should suffice.
+
+
+
+2. Show students how to alter these patterns by lowering the third scale step in order to accommodate minor harmonies.
+
+
+
+Ex. 153
+
+Y.
+
+g —¢
+
+%
+
+T 7z W &
+
+
+
+Ex. 15,3 is 15,2 altered to accommodate minor harmonies.
+
+
+
+B. Application
+
+1. Have class play all the selected sample patterns, both Major and Minor.
+
+2. Play major patterns as dominant patterns by lowering the seventh (if the seventh is present).
+
+3. Divide the class into two groups (A & B).
+
+4. Have group A comp generic cyclical dominants as in Ex.2,14 with a stylistically suitable thythm. For example,
+
+
+
+Ex. 154 F’ 557
+
+
+
+Ll g L g NI
+
+
+
+Simultaneously, group B should play patterns (both hands, please!) over these cyclical dominants. For example, while A group plays 15,4, B group could be playing 15,5.
+
+
+
+Ex. 155
+
+i — b
+
+
+
+
+

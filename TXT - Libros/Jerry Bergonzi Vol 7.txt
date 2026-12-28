@@ -1,0 +1,9731 @@
+vol.7
+
+
+
+IZNO£H:l39 A1H:l3r
+
+
+
+L ·lOA S31~3S NOIIVSIAO~dWI 3alSNI
+
+
+
+S:JJU011JXJH
+
+
+
+.. .
+
+! :,,-·X...1t~)r:1L-:'
+
+"~::,1pter 1 D C
+
+C::,1 pter': 13·- C
+
+C::a ;'ter 3 13 C
+
+,,~:;a pter -+ 13- C+.. . ................ . :! 1 ,,:h.1 pter :J F: C ...................... . . 1 1 ;­,,~hapter 6 D- C­ ......................................... . .1-+ 1 ,,~hapter 7 13, C­ 167 ~:hapt<:'r X B-C­ · .. 193 Chapter 9 DiC- · .. 219 ,,~ha pter 10 F~-/C- .............................. ... . .... . · .. 2-t!
+
+~:hapter 11 Other Hexatonics ................ . ..................... 271
+
+D+/C+ ..... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ......... .271
+
+DO/CO . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 273
+
+13-/C+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .. . .273
+
+B~+/C . . . . . . . . . . . . . . . . . . . . . . . . . . . . .. . . . . . . . . . . . . . .277
+
+BO/C- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .. . .279
+
+E,-/C ..... .................. ................... .2X 1
+
+.\~k!1()\\·ledgments .................................................289
+
+
+
+CD CONTENTS
+
+TRACK TITLE
+
+01 Tuning Note A
+
+02 Tuning Note B,
+
+03 Tune 1 (medium)
+
+04 Tune 1 (fast)
+
+05 Tune 2 (medium)
+
+06 Tune 2 (fast)
+
+07 Tune 3 (Latin)
+
+08 Tune 4
+
+09 Tune 5 (medium)
+
+10 Tune 5 (fast)
+
+11 Tune 6
+
+12 Tune 7
+
+13 Tune 8
+
+14 Tune 9
+
+15 Tune 10
+
+16 Tune 11
+
+17 Tune 12
+
+18 Tune 13
+
+19 Tune 14
+
+DEMONSTRATION TRACKS
+
+20 Hexatonic 1 on tune 3 (chapter 1)
+
+21 Hexatonic 3 on tune 6 (chapter 3)
+
+22 Hexatonic 4 on tune 8 (chapter 4)
+
+22 Hexatonic 6 on tune 9 (chapter 6)
+
+24 Hexatonic 8 on tune 6 (chapter 8)
+
+
+
+r,ztroduction
+
+
+
+HEXATONICS
+
+llexatonic scales are six note scales. One way to create a hexatonic scale is to combine the notes of two triads that don't have any common tones. These six note scales are a \-aluable and effective tool for improvising, for creating voicings, and for composing.
+
+Triads are incredibly strong sounding melodic devices. They are easy to think of and combining them is an accessible task for the soloist. Practicing hexatonics is great way to improve technique and it's also great for ear training.
+
+Hearing these different combinations of triads against different chords is a must for expanding your tonal pallet. Figuring out which triads lend particular colors to different chords adds detail to your playing. Some hexatonics are consonant sounding against a chord type. For example, a DIC hexatonic (combining a D triad with a C triad) has a very consonant sound when played over a CA7:;!1 chord because all of the notes are in the chord. On the other hand, a B/C hexatonic will be more dissonant and create a rub on that harmony because the D~ of the B triad is the ~9 of the CA7 chord. Some of the hexatonics presented in this book sound quite exotic and require attention to get in your ear.
+
+B/C
+
+
+
+\i~~~~~~L~-~~····~r~~f~
+
+
+
+l~ ~-f­
+
+
+
+l\1any modern piano players use hexatonic voicings by stacking the triads to create a particular harmony. It is useful to note that chord symbols can leave a lot to be desired and may not completely capture what the composer had in mind. We improvise "in" the sound of the voicing and using hexatonic voicings and lines can lend a very contemporary sound.
+
+There are numerous hexatonic scales. This book will focus on the ones that are practical for the improviser and composer. As with the other books in this series, there is a play along CD to tryout all of these diflerent sounds.
+
+If you liked checking out Pentatonics/ you'll have fun with Hexatonics. Good Luck!
+
+
+
+As already stated, a hexatonic scale can be derived by combining the notes of two triads that do not share any common tones. For example, take a e triad and a D triad and combine the notes e-E-G and D-F~-A to create a hexatonic scale. To write it down or to give it a name, we will call it D triad over C triad.
+
+
+
+Die (D triad over C triad)
+
+
+
+The reason the D triad is over the e triad is because it is more consonant sounding than e triad over the D triad. When the e triad is voiced on top it creates minor ninth intervals which are dissonant.
+
+D triad over e triad can be written and played in any inversion, for example:
+
+.u
+
+
+
+or it can be organized into scale format:
+
+EXAMPLE
+
+D triad
+
+C triad
+
+
+
+, r 11 . ~J .. ~ J
+
+
+
+Due to the nature of this book and to economize space, the word triad will be omitted after the pitch name. It should be assumed, from this point on, that Die means: D triad over e triad. (Ordinarily, that symbol would mean a D triad over a e bass note.)
+
+
+
+Note: In most ofthe following examples and etudes accidentals only apply to the note they are attached to. In some cases additional naturals are given. Some of the hexatonics in this book create a high level of tonal ambiguity. Therefore, choosing key signatures, accidentals or even names jar the triads involved was not always an easy task. So, when the same hexatonic in one place is referred to as "G:-/H-" and in another as 'i'b-/G;'-" it is because ofthe context in luhich they occur.
+
+
+
+111 traduction
+
+What follows are 16 different kinds of hexatonic scales:
+
+1. D/C
+
+major over major a whole step apart
+
+2. B-/C
+
+minor over major a half step apart
+
+3. B/C
+
+major over major a half step apart
+
+4. B+/C+
+
+augmented over augmented a half step apart
+
+5. F~/C
+
+major over major a tritone apart
+
+6. D-/C­
+
+minor over minor a whole step apart
+
+7. Bb/C­
+
+major over minor a whole step apart
+
+8. B-/C­
+
+minor over minor a half step apart
+
+9. D/C­
+
+major over minor a whole step apart
+
+10. F~-/C-
+
+minor over minor a tritone apart
+
+11. D+/C+
+
+augmented over augmented a whole step apart
+
+12. DO/CO
+
+diminished over diminished a whole step apart
+
+13. B-/C+
+
+minor over augmented a half step apart
+
+14. Bl>+/C
+
+augmented over major a whole step apart
+
+15. BO/C­
+
+diminished over minor a half step apart
+
+16. Eb-/C
+
+minor over major a minor third apart
+
+(Hexatonics 11-16 are covered in Chapter 11)
+
+
+
+
+
+CHAPTER 1
+
+
+We will consider the hexatonic "major over major a whole step apart," for example DIe. This hexatonic can be played over many different chords. It fits over C1'17, C7, B,1'17~5, D7sus, A-7, H7 altered, F~o, EO natural 9, GI'1 sus4 and G-1'17.
+
+What follows is a list of different melodies derived from this hexatonic scale. Rather than practice all of them, select a few, and play them in all keys in order to gain flexibility with these hexatonics.
+
+There are 12 melodies selected from the list and transposed to all keys. Choosing just a few of these melodies and playing them in all keys is more beneficial than trying play too many and not really getting them down.
+
+
+
+: I
+
+
+
+
+
+DC
+
+
+
+
+~ . .. -
+
+
+
+~. E ~ ~ -~ r r r ~-=FJ J JJ# ~J J . . J-r-­ ~
+
+• t f Eft-=!- c # Pr=r f (;1' r F I' ~ ~j-L L: J • F
+
+
+
+• 7 • J ±; J J r [ r L #[ L t ~';U-~~
+
+-%. : J J J #J tJ # L J:d ~ J J
+
+r? #
+
+
+
+~.; .8. ~ : E E;d. f. . #F _ r f r j # E r J r f L r ! ~~
+
+~ ~ .• ~..~~~~~§ ... J
+
+
+
+~. '0 r f F #r E #[ E f r r #r r j P r r [ t r F ~
+
+
+
+~
+
+WlU­- .... .... - - -
+
+- __ ....- .....
+
+Q
+
+
+
+r [! f r J · J . J J J ~ J J n 3 J J J 3;2 Jnd J J J J J.,?
+
+
+
+s, - J J I n J J J
+
+
+
+?- =1'# [ r k-~ ~ J:l
+
+
+
+r IT j r1-t[U-Cc r#[f~~~~~ G_
+
+61.
+
+
+
+
+
+Die
+
+
+
+
+1\27~ _ _ """"1 ­
+
+I"'"
+
+
+
+• I 1.......J-
+
+.. ­
+
+
+
+3 1
+
+
+
+6£
+
+
+
+n· [ L r f~ J J J J J," J J J [: . E rll'C ! E IT t t:~ i T )
+
+ov" n r [ E L
+
+
+
+, IT e ~
+
+- j J W J j J J J [# t'-[ T r
+
+
+
+cV , J ~JJ jJ J J J } J, ~ J ~ f r [# r ,. r­ j-~ C± ,. ErE·
+
+
+
+mmm # J J# J-g
+
+
+
+r J j j 3 .r; J J ] £ J J J J J J I n J J J lv'
+
+
+
+, ~.. Oc
+
+. . ~" .:
+
+Die
+
+
+
+=i
+
+=i ~
+
+
+
+
+
+I
+
+
+
+
+
+I
+
+
+
+
+57
+
+
+
+C-~ J J J 3 J #3 J J J J J J J J J ~ J J J' 2J
+
+
+
+• I I I I
+
+
+
+E E . r r f E[ .t -;
+
+
+
+£9
+
+
+
+. r F [} J j J J E b t r~E.IY~ [ E [J' E: fir f E# t r4f
+
+V9
+
+
+
+•. ;;=fEU c r~r=pj--';;g J J=&1iJj~~
+
+5'9
+
+
+
+~~-wdl~~L:-Sj~ji&:rg~~~
+
+
+
+~rfflJ .J4li=t=11ff~P* 99
+
+
+
+~j#~LTf¥L~H1=fI~ L9
+
+89
+
+
+
+· L-;iJ1 J ¥lJ.fJjl&iij:=l~~#;m.
+
+69
+
+
+
+~ ~.~~ .~..=-h ~ ..... . J l ] J~~~-~~~7t-.. cvnr r . [r F~~1=W4=@J:t i-11' J[ L oJ c=-=":
+
+oL
+
+
+
+· ~'¥clrr [ r~FJ t f r r J J j j j J ~ ] d J ] J.J JJjFg § j
+
+LL
+
+
+
+er ~ El J · FJ ~j J J j ] d bJCW-tltr E r t~F t g~f f
+
+zL
+
+
+
+4i}f . " '. ~ ~~-J ~. f:~ = J/-------+-WE ~p [i r Err ~ I $~ ;]J l ~- :cc~~.
+
+
+
+I '
+
+
+
+
+
+Die
+
+
+
+
+~ til­
+
+
+
+8
+
+
+
+* t r dFfi [ LJ E rj F ~r r f J J ~J J J J j 3 J J #l3 ]
+
+9
+
+
+
+~--±,. .. T_lr ..
+
+_- ; r J J ]d= J J : J; J ~I; r ~ ~ i' : .:.... •
+
+
+
+J h j ~ J J~~ i ~ J ~~ J J I J J J J J 1 J i '-: -'7 .! =?=
+
+s
+
+
+
+g j J q J J jp LJ J n J J J I J J EI g r; f:PF~
+
+
+
+-d J dd ~ 57 . ~- IE-
+
+L
+
+
+
+W 4 JILL] J-fffF:fff~W~ l- r lJ q
+
+9 *
+
+
+
+fiff ET€Jl G J fj-j~J~J tf~n15i GElD
+
+6
+
+
+
+~ JQ rj"j~§ j j ~J=JnJJdlE r F f!t.£{tcc t r~
+
+
+
+rd f4 FiE r (1 J-3 1 3 Ul) 0 :l J J q 3 jlJ 9 JqJ J ~ :,'
+
+kk
+
+
+
+f j E;I E r ~ r ., WI J J
+
+- n ~ J J 9 J~ J J 3i J J i J 3 Ji J J
+
+n
+
+
+
+r r [ [ [I r =j Jd J J 3d B J 3 J J=i] * J J J qJ ~ g ~ , j g: D ~
+
+i .b.
+
+
+
+, : .; ; .. ~.:. ~ -­
+
+CIB"
+
+
+
+.-.
+
+t 4 ••• .
+
+ifJ=. E I f' r IT Gqc c r 8; q~ [~E. -I c
+
+
+
+7
+
+
+
+~.' fJ j ll\B J-r1 ii J J1;£J.J ~ Pr! C r fj ~ f [E q t··C " 8 ]
+
+
+
+:a. 71 • =
+
+
+
+. "J;." . . ., = "
+
+
+
+~~~~~.~~~~~~~~~~~~~~~~ .. ,. ...
+
+. . _mmmm . . 1/1
+
+,
+
+
+
+f 7~;~ E f Et lei r r r ; [it e; [ r r f IJ ~ J 3 r ..
+
+
+
+s
+
+
+
+~ •
+
+9
+
+
+
+•
+
+
+
+:l
+
+
+
+a ;p :l j J J J JqJJq:l J J J J?J J J J J g J;%~?
+
+
+
+m~~~···~~ fI
+
+
+
+. •
+
+-Zr- z~
+
+',1:. . _ ..
+
+
+
+1
+
+
+
+~;;:~···""'--~~··········~II-E.m.~.~~ -~~~...~.m f§c r~r~J~t!~1F g[ !~L~r!r fl; g~L~rI'¥1J~r~~m.~ . . . .
+
+
+
+~~~~\¥7J~.~·4d§EE~·.~Lr~f~L~rr§l~I"~r=~r !~~~r~rf~[~~F~~ ~~.r~····~~.-2 ~ t. ~ ~f!:. t
+
+
+
+-~~~~~~~
+
+
+
+~~~. c f Lgi=H4#H±r1rt R F:rtf trT ­
+
+
+
+=t~~j8TItjf[tfEf-E!t#ffF&1-~=:
+
+
+
+i~~&~1tr Lyt=€=fti J J ~Jtt r=r - fif$3 r
+
+
+
+:V&p J fJ J J r r r [ PH r f r Err f~ (r fJ tf J q[ --=
+
+
+
+~':~&~~& ~ 3 J J n JJ JiJ J J dE nr dr rj [ r r ff € L rtf q
+
+
+
+~':a&~~~ f IT r ~ t t f ~ [ r r J i r gr; [ ---I....-:t 'I f ~E • r - r bE ~ • ~ jJ J J f1 ~
+
+
+
+#,##, , L [ fJ J J J J~j J j J ~J 3d J J J ~ J E r~rl
+
+f
+
+
+
+a [3d 3~j ] 3 J Jd J3 J J I ~ #I##ff oJ ffjp f~ J
+
+~
+
+
+
+~-~ · • •·_····-1 t j J4=J=WU JiM tr:~ Lef f--r #,##, t
+
+
+
+~ d J J#J J~ ff%R7- : - . --=-+-f:F*~ s ~~~i§7 c1 E~._ p=?=- _- .
+
+L
+
+
+
+.-. ~Ll J.§;#Ff·[!rBFS· Qg [_~
+
+8
+
+
+
+EMMtL[ F rj4ff=riJ J#JEf fJ J-J J2: J J Jl11~;f
+
+
+
+t1 J j£J#ijJ j J ad J J Jd] c r Hr c F fJ~F€h, #_, 6 ~
+
+OL
+
+
+
+. gr r r E! E! r IT: E r f; i 3# 3 l J J J J# oJ Jj j n J 9 #'##I?
+
+lL
+
+
+
+J$ifJ J 3#J J £3#3 J fJ~J J r r r f dE r; L'F r ~ #I#~s?
+
+
+
+tT~---'· .~s" .. p~tjj42 3d J J 3~J 13 & ~ JJ#3~ #I;~~~ ­ill ..
+
+
+
+I .
+
+
+
+
+
+FUE
+
+
+
+
+r [ F fry J J J 3 j W, J 3 1 J J J a 1; J J a J j J J ##~
+
+
+
+J J#J Jtd a J J J a,u J jjli] H r rt ef r ~#I<'
+
+
+
+Er=tu-tu ~1lrnn r U 1] n-=tr#lJ ~ __. _f
+
+
+
+'ad 3 E EfJt-@!4~ . =21 JiJOWJllJ43 r r f r
+
+
+
+F:fM it J J ] J J j J JfJJj J 9#3 fill ~ #\' J [IE
+
+
+
+r:a E f ## E 1 ~~rg#iJ J JciJ J ildp J J JfJ r j [ Fer
+
+
+
+.~J#[ [ EJ" E § E J ~J n H J,3 J J J J J lfJ#J J J g ##t'
+
+if ~ -,
+
+u ~ ~ _~~ -
+
+
+
+or r F U#f r b' ..'1 ~-i g3 J S J ill J WiJ fJ 3iQ J Jj,J
+
+
+
+i , #I~, r "II E~~~·.---dtj=- j J J Fj=:j=JJ=JJ#JJ ~ ~ Fd Ji~ jia "r~ E=--=-----...f:~.
+
+
+
+I..
+
+
+
+
+
+ED
+
+
+
+
+~. -~ 2 JL • ~ #~ ~. ~ jiB r F f [ rEf [ t 'e f r #
+
+fi E f § = ; E :~ L F
+
+3
+
+
+
+.~ :: .i ] J ~ ,f ] ,3 J EI J J E'e ~ r [ t tJ ErE if F I
+
+
+
+74,~gr ~#~ i#~-~ ~ ~ H~ . . ._. E ry=€EtP=-==gj ~ - T :a=bi F:;J:: G~fu
+
+
+
+,~# ~-J O,l-mIO-] [rTfL=t=clf4I£; f rt:fi- -----=j 5
+
+
+
+,\ € € 2ff lC~r F etf_~-t--fJ,J JT~-~
+
+7
+
+
+
+,·#fJi1M~1.~Itt F rJtftrfF J
+
+
+
+¥Z~~f:!~· • 'g(:!tf::j!tf=tfEt! Fr=€tJ JJEltMj. aw d 8~
+
+9
+
+PJ J ~iO 1%P tJ J J [ [ EJ r r~[ r c IT f;#c r ff lc E
+
+
+
+l~~ t f (1 [ [ E;#F i PI C r#fl E r [f J J m fJ J 3 m
+
+11 . #
+
+
+
+r~£J JJ] J UP r f [1 c rtf E r~j; E er f t f (1 U oJ
+
+
+
+i;~~ -. II ~ f: t [Pt r f r#[ r ~ f#E ~ t: ~ CE ~J . t:: E - J JJ ~ j J ~ ?[J ~ l:i 11 := L r u J ..J ~ 71
+
+
+
+c!E r.JL J 3 J ] C!E r ; J fA 1 ~J ll-n#J 3 ; Jj J ~ . oJ
+
+
+
+fJdJ J 3 fll J JJ#J J J fJ Ja E G [ ; [cffEE §-f #6'
+
+
+
+DESCENDING GRID: D IC
+
+
+
+, Try playing 8 notes of any hexatonic melody using the notes of the grid as starting notes. J C E/D F~/E G IF A~/G~ A/G B~/Ab B/A e/B;' C#/B • -!t'.J I I ! i
+
+I I
+
+
+
+
+
+i
+
+
+i­ I i .-4c+
+
+.. ~.
+
+I -It .....
+
+
+
+
+
+I
+
+
+I
+
+
+!
+
+
+
+~- .. ..~
+
+~ -e.­ 1'T
+
+I i
+
+Il.
+
+'W­ ..----6
+
+f) i
+
+
+
+t
+
+~ ..­
+
+..­
+
+f)
+
+!
+
+Il. i i
+
+=W. .. ­
+
+"
+
+EXAMPLE using the same melodic phrase from each starting note of the grid.
+
+Die Eb/D~ E/D F/E~
+
+
+
+~ [F rf E F fJ Ig&E:t E~ I ~J J J [IE [~ I iJ J )~[ E FjJJ
+
+
+
+EXAMPLE using different melodic phrases from each starting note of the grid.
+
+Die Eb/D~ E/D FjEb
+
+
+
+F~jE GjF AbjGb AjG
+
+
+
+, #c£ fu8*efr!t I i jJ Jr r Lc I b UPU '[ fe, I J-"'I'-q ~ ~ ~ j] II #"""-'d
+
+Also, try improvising using any rhythm but starting your phrase on the notes of the grid. Have each hexatonic be 1 bar, 2 bars or 4 bars each.
+
+
+
+. ASCENDING GRID: DIC
+
+Try playing 8 notes of any hexatonic melody using the notes of the grid as starting notes.
+
+D/C q/B C/B~ BjA BojAo A/G A:>jG, GjF F jE, EjD EbjD~
+
+
+
+U -e- "-" ft-e­ -It"-"
+
+,...
+
+U
+
+
+
+1'1
+
+ttl "-" "
+
+
+
+,...
+
+u
+
+,...
+
+U ~-e­
+
+
+
+1'1
+
+
+
+EXAMPLE using the same melodic phrase from each starting note of the grid.
+
+DjC qjB CjBf, BjA
+
+
+
+EXAMPLE using different melodic phrases from each starting note of the grid.
+
+DjC qjB CjB~ BjA
+
+
+
+, J] J#J iJ J J I ~jJ #J.J f JIJ iJ I Pc rr J J J J I #M J J ~iJ J J I
+
+
+
+B;,jA~ AjG AbjGb GjF
+
+
+
+, ~iJ OJ jjd J I Pc f; J J n 1':~rtr~r~Cff I [ r u EE EO; II
+
+Also, try improvising using any rhythm but starting your phrase on the notes of the grid. Have each hexatonic be 1 bar,2 bars or 4 bars each.
+
+
+
+~ ~ I
+
+
+
+
+
+APPLI CATIONS
+
+
+c Try using this hexatonic on tunes 1, 2 and 3.
+
+The hexatonic to play is written above the bar with the chord symbol below. Note that sometimes the hexatonic includes an avoid note. For example, when playing D/C hexatonic on a D7 chord, the fifth ofthe C triad, which is "G", is the natural 11 ofthe chord. Natural 11 on a dominant chord is an avoid note but it sounds fine when used in passing. The motion defines the context.
+
+TUNE 1 (CD TRACKS 3 e>" 4) I C
+
+
+
+c FIE,
+
+
+
+t
+
+~~. ,Y"C F7 sus
+
+
+
+B,/A, F/H
+
+
+
+L B,7 sus F7 sus
+
+
+
+B71 A, F/H
+
+
+
+(7 sus B~7 sus F7 sus
+
+
+
+TUNE 2 (CD TRACKS 5 e>" 6) I C
+
+
+
+B~7 sus
+
+
+
+B,7 sus
+
+
+
+D/( G/F (/B, F/H
+
+
+
+t~ D7 G7 (7 sus F7 sus
+
+
+
+B'/A,
+
+
+
+.~ B,7 sus
+
+
+
+TUNE 3 (CD TRACK 7) I C
+
+"
+
+C
+
+
+
+5 D/C BD/A~
+
+
+
+A-7 D7 a lt,
+
+
+
+TUNE 1 (CD TRACKS 3 er 4) I B,
+
+~'Bb
+
+
+
+t...
+
+Chord G 7 sus
+
+
+
+G
+
+
+
+t. C7 sus G 7 sus
+
+
+
+D/C C/B~ G/F
+
+~. 7 7 7 7 7 7 7 7
+
+t.
+
+D 7 sus C7 sus G7 sus
+
+
+
+:'I
+
+
+
+~ TUNE 2 (CD TRACKS 5 er 6) I B~
+
+~~ c/B~
+
+rTTZ rTTZ Z 7 TT rTTZ rTZL 7 7 7 7 //LZ
+
+¥=zzzzi C7 SUS
+
+
+
+9 C/Bt>
+
+///z 7 Z Z 7 /z// ,7 Z 7 IZ Z Z //z/ /7// ///:Z
+
+~ C7 sus
+
+
+
+17 E/D A/G D/C G/F
+
+/ / / / 1 //~77/d / / / / 1777 7[?Z 77 [ 7 7 7~
+
+E7 A7 D 7 sus G7 sus
+
+
+
+TUNE 3 (CD TRACK 7) I B~
+
+D
+
+
+
+C
+
+
+
+,. TUNE 1 (CD TRACKS 3 eT 4) I H
+
+Hexatonic Die
+
+-::z -::z -::z 2 -::z -::z -::z z -::z -:::z L. L L ~ 2 L ~ L. ~ L ~ 2 L. L ~
+
+~ Chord D 7 sus
+
+
+
+5 G/F Die
+
+7 z 7' 7' Z 7 ,1 Z z 7' 7 / 7' 7 Z ,7 2 7 2 I 7 7 / 2 7 2 / 7 ~ G7 sus D7 sus
+
+
+
+A/G G/F Die
+
+
+
+A7 sus G 7 sus D7 sus
+
+
+
+TUNE 2 (CD TRACKS 5 eT 6) I Eb
+
+G/F
+
+~ Z 7 Z 21 Z L. , L. L.
+
+G 7 sus
+
+
+
+G 7 sus
+
+
+
+B7 E7 A 7 sus D7 sus
+
+
+
+G/F
+
+L Z 2' Z 7 Z rTLL rz 2 L 2 L Z L 7' 7 L 7 7 7 Z 7 Z 7 7 L 7 z Z Z 7 Z 7 Z 7 z z Z Z Z Z 7 7 7 I' Z r 7 T Z 7 Z 7 z II
+
+~ //// It
+
+G 7 sus
+
+
+
+
+
+Chapter 1
+
+
+
+
+I TUNE 3 (CD TRACK?) I E~
+
+~E~
+
+G~/F~ A/G
+
+
+
+0-6 9 q7 alt.
+
+
+
+B/A G/F
+
+
+
+B 7 alt.
+
+
+
+
+
+CHAPTER 2
+
+
+"
+
+next hexatonic to consider is the commonly used "minor over major a half
+
+step apart." When the minor triad is stacked on top of the major triad, the minor chord becomes the 7, 9 and :n 1.
+
+EXAMPLE: B-jC
+
+B-je
+
+
+
+~ ~ r ~ ~ ~ Ef
+
+*
+
+can be played over the following chords:
+
+F~o, D7, D7sus4, Gb.7Slls4 and B-7 Phrygian.
+
+Again, there are 72 different melodies written out. Select a few to practice and play in all keys keeping in mind what chords they may fit over.
+
+
+
+B-/C
+
+
+
+" j J J J g;J J E j J a J #i J J J c f f1 c r If r r
+
+
+
+*1 p~7i3W#---=ftl-l_~t-j~#-@*~,,=:~~
+
+
+
+~J4=A:#FH~m:f=-:ftjt-%~~=---==­
+
+
+
+~IW4--t--± J {tfi=!;~i ~~~£Et=;~~=~_~-­
+
+
+
+'!~I~~~-=-rd~~=~-~C:=
+
+
+
+~¥U:aiif ij~Tr Y-f£f- r r_~-=-----=:=:=--­
+
+
+
+~o j §t1r= t #E~ it ft]! IT Ffq r r a --­
+
+
+
+11 . . _ i ~=*~3 FJ0J . ... ~
+
+t j ~=t J #j'Ej 3 J j #ih'i" t 7 r c=t F F
+
+
+
+Em
+
+
+
+"- ':.i :":.: t' ­-
+
+B-/C - ..~ --
+
+
+
+4 =:1 2 5 .II.. J ;J If r ~rj F J J J #0 J [ r r [ E r r C I
+
+26
+
+
+
+; Er Ott [ r r :~ j J J #J ~ J l~ # I IT ~. J r j f
+
+
+
+, J 27 ~ raj jJ J~J.. •--f/I fir ~ J j ~ J J~J 1 t FE E r j § ilE fi L I
+
+28 ~
+
+I >=- • ~-!It • T- I . ~-
+
+--fIi.--.J-­
+
+i l I I I ... •
+
+29
+
+
+
+J ~mj~J ~ If r-~ H~ .. g EE J #J L r r J
+
+
+
+3°E JjJ3 r I[ f [ E r ~r~ J¥fiW=T
+
+= 4!;f!i j .. ~ . . '-.- ..
+
+
+
+3 1 ._] ctr r IF L r ie f f
+
+pad
+
+•. .. - ..
+
+J J J #l J J ~J ~ f] r r - .
+
+
+
+3JJJ#J~=r; r=r r fJdi4 =:j
+
+
+
+33 g~ 3 J r Elf ~
+
+I I
+
+ji J J l#J L r r J ('f [ r j II.
+
+
+
+34~ r
+
+; =lE F r j r If ] • [ r ~ J] 1 ~ 3 J J ~~ J J ,+ I j
+
+
+
+; J J 35 i ~J J ~ ~ J #J
+
+J j J ~ J #E E F:r L_ j f r p[ F E~ I
+
+
+
+; [ f J • [ er f § ~ r #c r r fr J ~ ~ ] iJ J r " 36~ ~ I J ~ _
+
+
+
+t 3 a J ij J J : J J J a J 3d J J ; J ].,? J J; J J ] J J J ]
+
+6£
+
+
+
+r E r F f
+
+~# J J J ] J a JJ J J J an-a J J J -L? • 11
+
+
+
+J; J J J t JJ J = <. ? ~ # ,.~ r J J J ,. ~ ,.
+
+
+
+E~n-~ 3 • f.
+
+:t J a J J ill a J 3 J J ~ a 3 J E [I I r J .. 2
+
+
+
+1-;- -
+
+
+
+B-/C
+
+
+
+,,49 r-- r I I I I I I <'I ~ • • '" ­
+
+tJ I I J . • -I - I
+
+
+
+~51 {= J ~J ] f J. J J iiJ J J #i j J j C F r Fer r ~ j
+
+
+
+]
+
+
+
+tt=-w-c- t Hr 5' E=f-#fg -[~r r r =t=tO=Ef=r-:f--·· 54 ~~ E: ~ f!:-f' ~ ~ . =:J
+
+--=-3
+
+
+
+-f JJJ;3 fJ J g i J J¥i if J #J ] J-j J 0 . f Fi:f#fH"*@
+
+
+
+56 ~ f- ~ ~ fL ~ ~ ~ ~~ # r- 10=.
+
+tEL UP h r [oF IT dr t f :F J E Eet FEr J C [ r::t L
+
+
+
+~57 fJ ] J J #J J J J j J 3 j j J J #J ] J #J [ r l j
+
+
+
+f J J J ] ~c: r [J ~i J J J *[ r r ~ c r f ~ t c r;
+
+
+
+~60 r r [! E [ r 1 t IT r!f E r f i If [ r 1 *r f. r J
+
+
+
+1.9
+
+
+
+£9 :T r t r f J -C
+
+
+
+ritB £J J ~#J J J cE [J Ct U c E f1 U#t~1 r M~L9? oj
+
+,. .,.
+
+
+
+69
+
+
+
+oL -cUrE un F
+
+
+
+B-/C
+
+
+
+~. • 9 ~~? a oj J J J J J J J L Err crt; r '" .
+
+
+
+# [ ~ tfgr F ~ 2 r r i ~[ r r f [ r [t fJ ~J J r
+
+
+
+tLlLttf [ C ~-m r jC [jr; E [L{ef=t; r ==d
+
+
+
+taJ$iE£-m-fn~tt [- Er-;H=--R~-=-=-===J u · U F---=----:::===1
+
+
+
+~Ffttf£~~
+
+
+
+. ·-lf3=gjr ~ gti gjr~ -----2J
+
+
+
+J J J 3 J i- J! J J [! r IT FEE r E • ~, j
+
+
+
+-1­ r p J ~ J J J -tJI ~ J t E r Fit E J Err J:
+
+
+
+q [ IT -~ •
+
+F JI [ f r · £ J 1 J J i ] a 3 J J J 3 J J J g ~J J 3:,' (0 ~ ~ <J .~
+
+
+
+" ~~ J J J J J IJ J Pi] J j Ii J J J J J J J L F ~r ~ r
+
+
+
+~f [1 t k E9~ E E b #Ef-Jr3":! [F; E 9r Fj=F - j
+
+
+
+• iq~}-ifi3=E [ Ei t m i rtr E .qj
+
+
+
+,\b t-fft-j 8prtltr-=r1=§4SaSJ JIJ-}J~-~1
+
+
+
+• fJ14fJtW~ J Jd J j fPc r E r rJi£~c5 F:=-~
+
+
+
+.11 F j ElF r r J J JJ jlil fJ\3 3 J irIa Jl'} J q
+
+
+
+,9~~ J J J.3 J ] J ~J J <l E F E f [ r ~c; c F fi ~j rEf LJ t
+
+
+
+,'~~ fE [lEE [1 3 0J F r Er 3 Ef iJ J J ~ ~ aP J J j JJfJd
+
+
+
+11 - ~~ ~ t ~ ~q~
+
+'~b J J 3 \J J J J \3 t J oj J E E ~f; r r 9r 1 ( [9CY [ t C J= U
+
+
+
+"~b C E t! qj r P; q§ E r f 3[ F G' [3 J J J J J iJ ) J J \3 f="J II
+
+
+
+
+
+E
+
+
+
+
+d J 1~ 3 3 l J 3 J i J UTI t: r i r-; C 9 j r F ~ F v,?
+
+
+
+r r Err [ [g r tJ~ J j J J j J 3 J Ja 3 ~ g J ~ \'9?
+
+L
+
+
+
+6
+
+
+
+:i f [ flgj [ [J L F~r; iJ J J J J J~J J J J J lP J J '<)
+
+LL .." .." :;
+
+
+
+- ~ 3: z.. Jp J J £]J J i J P! F t r f E [ C l~ b r r r ",-* g
+
+ZL ..". '7Ii
+
+
+
+JJiJ J J JiJJ ~ '.''1 g:Jj ~ gJj t JJ -:. 1= .-L-F-F;rt J'mm .! r J l ~ ~: •-fa d ~
+
+
+
+G-/A.1
+
+
+
+[ r f:!= [: r r~ [ r FF v ~
+
+
+
+6 " J........-~=~-~~ ·iJ -.. . . . . FCE't~ . . . . . . . . . . . . . : . . . . . . . . • : .. j n ~ ?~f:::~
+
+it
+
+
+
+...... ­ -
+
+
+
+u
+
+
+
+:t~~h' e € sS' q[ B E i E W [ [~EJ t t E r PE rJ F p'
+
+
+
+
+
+II
+
+
+
+
+9
+
+
+
+' J r s r g r# r [g c~ c! f J~ 3~ 3, J Jd~ J. a Jd~J~ a J~g~g J IIIb
+
+
+
+
+
+I
+
+
+
+
+JIJDd31i~JiJ~J~3~ J air! [#[g r~cr F!f#[jiCF~~= F[1 #1#\' re f'-
+
+
+
+o #.TH 4 - 4 + H L o Y 8 9 2™
+
+17 —
+
+
+
+paty 3 ik E= .t 5—‘#5!‘“‘5} 14 'Y e :“n. m [, N 9 T ihkw 3 K . O 4 f
+
+gy by
+
+[ &40 b
+
+ANIY4
+
+
+
+N7 A . BTN .4 gl._.
+
+g =
+
+L ol U
+
+
+
+W N SR flw =3 3 R B N ) lfi ILHAIJ 1a XD . B A ua \ 12 .WHT K= Ny R XN} 1. - L YR E 0 N 4 e i ) BEN A [.‘ fiqu e o N X N | fi i Ll Qe M..r e T .j! # N unfl < o T e o _ | |n L Y81 )7 A AT “® g= 1bgb ob, otptf h1A E= S K.Y . i . 1 | “-\dl o-7w -B
+
+=
+
+
+
+I R i o x:u— H E N o LB h d N B E . N == LB 3 » e & l ‘ iy 7 LN N N . _ M . T
+
+=13 E R Ffi L : ] < Axg j b= BN ~ & L AN X
+
+. __
+
+Al e | TV [
+
+A Bz
+
+ol
+
+L Bl ™ |
+
+b
+
+
+
+r f\r:F t f r f RiJ 3 hJ J J j JJ 1 J Jd g ~\~
+
+L
+
+
+
+I.
+
+
+
+~ .. <.i!-:c J'_ ­
+
+C:-/D
+
+
+
+~'#~ J 2 J J jJJ J ~ ~ J J J Ie L r J t rOE F #f r r
+
+
+
+7
+
+
+
+9
+
+
+
+# [
+
+D % 5 -m—
+
+L |
+
+
+
+Z» U L. 1 18
+
+ol »
+
+ANB Y4
+
+
+
+\
+
+1N
+
+ie
+
+
+
+“~Ngr. MG w < y & o == S o . 4 = | | k= = o # ’. ] ey 6 2 # o o \ . l | [ L » Y| it . j E=2 N 2 ll I £L N Y oy o — i
+
+l-“% f
+
+
+
+| |
+
+? 158 | W 18
+
+|
+
+
+
+=3
+
+
+
+L
+
+1
+
+& >
+
+» e
+
+
+
+L XY 4 EYS L ¥ o A
+
+L BN
+
+
+
+-o ¥
+
+”
+
+
+
+DESCENDING GRID: B-jC
+
+Try playing 8 notes of any hexatonic melody using the notes of the grid as starting notes.
+
+B C-/C~ C~-/D D-/b Eb-/E E F-/F~ G-/A~ Ab-/A A-/B, Bb-/B
+
+J ..
+
+~
+
+
+
+f'I
+
+Km·· fi
+
+tJ 1+'U
+
+
+
+
+
+i
+
+
+.... f'I
+
+. ~
+
+
+
+f'I .1
+
+... ­
+
+.tJ fl" "
+
+f'I
+
+~ .....
+
+~
+
+
+
+,., I
+
+tJ
+
+EXAMPLE using the same melodic phrase from each starting note of the grid.
+
+B-/C C-/C~ C~-/D D-/Eb
+
+
+
+EXAMPLE using different melodic phrases from each starting note of the grid.
+
+B C-/C~ C~-/D D-/b
+
+
+
+~ j r t r j J J1!J I Jd J J~J ~JwJ J IE t#[ Pc IT t IrE [idr fif II r
+
+
+
+Also, try improvising using any rhythm but starting your phrase on the notes of the grid. Have each hexatonic be 1 bar, 2 bars or 4 bars each.
+
+
+
+, ASCENDING GRID: B-jC
+
+Try playing 8 notes of any hexatonic melody using the notes of the grid as starting notes.
+
+B B,-/B A-/B~ G~-/A G-/Ap F::-/G F-/G~ E-/F D~-/E D q-/D C D'
+
+
+
+t..
+
+
+
+t..
+
+
+
+t..
+
+
+
+to
+
+EXAMPLE using the same melodic phrase from each starting note of the grid.
+
+B-/C B,-/B A-/Bb G#-/A
+
+
+
+f jJ J J~]]J I J:=~!JJJ~M I Dd J J J j] I ~~"""~J~Jj]#Ij • ~ :1
+
+
+
+EXAMPLE using different melodic phrases from each starting note of the grid.
+
+3-/C B~-/B A-/B, G~-/A
+
+
+
+~ ~ §f r ~J J J I ~r 't F ~r~; Ii #J die [ f rE r' L ~ I 'E E~[::f ~~I
+
+
+
+:\150, try improvising any rhythm but starting your phrase on the notes of the grid. Have each hexatonic 1 bar,2 bars or 4 bars each.
+
+
+
+
+
+APPLICATIONS
+
+
+c Try llsing this hexatonic on tunes I, 2 and 4 as follows.
+
+
+
+TUNE 1 (CD TRACKS 3 e; 4) I C
+
+
+
+o
+
+
+
+G-jAl> D-jEo
+
+
+
+BPsus F7 sus
+
+
+
+TUNE 2 (CD TRACKS 5 e; 6) I C
+
+
+
+9 G-jAb
+
+7 I " f L 7 7 77 L z 7777177771 z z r 7 TTZ ////1////1///4 7 Z
+
+BPsus
+
+
+
+17 B-jC E-jF D-jEl>
+
+
+
+07 G7 C 7sus F7 sus
+
+
+
+G-jAb
+
+rTLZ 77 7 7 7 77,7 ,Z 7 rz 771 7 77 'I r ' T Z 7 ,Z Z //// 2 727 rTLL BPsus
+
+
+
+TUNE 4 (CD TRACK 8) I C
+
+Hexatonic B-j( D-jb
+
+, r T , 7 , 7 , 7 L e , L , LZ L , z , z , z , z r 7 r 7 r 7 z L 7 L , L Z 7 7 Z rrTL L L L , //// f , , Z 7 Z Z 7 7 7 7 7_~: , , , z , z , z , z ,
+
+~ Chord A - jD (-jF
+
+
+
+B-j( D-jE~
+
+
+
+A-jD (-jF
+
+
+
+'7 (-jDI>
+
+
+
+~ , 7 , Z , Z , Z z Z Z 7 Z 7 7 7.1 Z 7 7 7 z z z Z , 7 , 7 , Z , 7 //// Z z Z z 7 z Z z , _7 , 7 , 7 , Z " " "" B~-jE~ DtI-
+
+
+
+D
+
+
+
+TUNE 1 (CD TRACKS 3 er 4) I Bo
+
+
+
+I Chord G 7 sus
+
+E
+
+
+
+'-­ (7 sus G 7 sus
+
+
+
+'­ ~
+
+D 7 sus (7 sus G 7 sus
+
+
+
+TUNE 2 (CD TRACKS 5 er 6) I BJ
+
+
+
+(7 sus
+
+
+
+'7 q-/D B-/( E-/F
+
+r 7 r 7 ,z 771//// 77J717777 7 .z Z 7 f , 7 "I rz- r z Z 2 L r rrTZ TI 7 7 T T L...·' zrr. 771M
+
+E7 A7 D7 sus G 7sus
+
+
+
+TUNE 4 (CD TRACK 8) I BJ
+
+E
+
+
+
+17 D-/b F-/F~
+
+//// 7 7 7 , 777 7 7 7 Z " //// rT" rz IT rTTZ r r,z //// rrZ7
+
+(-/F
+
+
+
+25 (~-/D E-/F
+
+r2 777 7 rz rTTZ II ,7 r, rr
+
+7 TTL 2 rTZ , " 7 7 Z Z 7 7 TrTL
+
+B-/E D-jG
+
+
+
+" TUNE 1 (CDTRACKS3eT4) I ED ~
+
+--1exatonic B-1 C 1:
+
+~e rTTZ-7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 rTTT rTTZ-rTTZ
+
+Chord D 7 sus
+
+
+
+E-/F B-/C
+
+~ 7 7 r 7 r 7 r 7 r 7 r 7 r 7 r 7 r 7 r 7 2 r 7 r 7 r 7 r 7 r 7 2
+
+G 7 sus D 7 sus
+
+
+
+£ F~-/G E-/F B-/C r 7 7 r 7 7 r 7 7 r 7 7 7 Z-77 r 7 r 7 r r 7 r 7 r r 7 r 7 r r
+
+U
+
+A 7 sus G 7 sus D 7 sus
+
+
+
+TUNE 2 (CD TRACKS 5 eT 6) I H
+
+E-/F
+
+
+
+~ f.- Z Z 7 Z 7 Z , z , z , z L z 7 Z 7 Z_ L L L L L L L L L z L z L z L z L z L Z L Z L 7 L z L z L z L z L z L z L z L z , Z , Z , ,
+
+G 7 sus
+
+
+
+E-/F
+
+z z 7 Z 7 Z Z 7 7 Z 7 Z Z Z Z Z 7 Z Z 7 Z Z 7 7 7 7­L L L L L z L Z L Z L 7 L L L L 7 Z Z 7 L L L L L L L L rrrr-
+
+~ , z , z , , f.-
+
+G 7 sus
+
+
+
+G:-/A q-/D F~-/G B-/C
+
+
+
+£ 7 7 7 7 , , , 7 7 , , , 7 , , 7 , 7 7 7 7 7 7 7 2 7 7 7 7 7 7 , 7 , 7 , r , T , 7 , 7 71 7 , 7 , 7 , 7 7 7 7 7 7 7 7 7 7 7 7 7 7 ­f.­B7 E7 A 7 sus D 7 sus
+
+
+
+E-/F
+
+
+
+£ 7 7 7 7 , , , 7 7 7 7 7 , , , 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7=) 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 Z 7 7 7 7 7 7 7 7 TrrT-f.-
+
+G 7 sus
+
+
+
+
+
+Chapter 2
+
+
+TUNE 4 (CD TRACK 8) I E~
+
+B
+
+
+
+B
+
+
+
+c
+
+
+
+B
+
+
+
+
+
+CHAPTER 3 -
+
+
+The third hexatonic we will investigate is major over major a half step apart. When the B triad is voiced over the C triad, major 7 th intervals are sounded. If you invert these triads and voice the C triad on top of the B triad, minor 9 th intervals are sounded. In some instances you might want the more dissonant sound of minor 9 th s.
+
+EXAMPLE
+
+B/C
+
+1'1
+
+
+
+)1 ~ r It· [n J
+
+) e-
+
+
+
+B/C creates major 7 th intervals between the C and B, the G and F~ and the E and D~.
+
+C/B
+
+1'1
+
+
+
+l~ \~ [ • Itr J
+
+
+
+C/B creates minor 9 th intervals between the D~ and E, the F:! and G and the Band C. This major over major hexatonic can fit over many chords. For example, it can be played on C~7, A-7, D7, F0, B7:,9, Ep7 or E-7.
+
+
+
+:' I
+
+
+
+-. .' '-'." . .. . ......
+
+~
+
+BIC
+
+
+
+3
+
+
+
+mYl
+
+
+
+6L
+
+
+
+..
+
+
+
+E
+
+
+
+sa E [ n; Err t d r r -j t J Wi WI J 3 j J
+
+
+
+" ~,,~ '. # 'r 'fw" c . ... ~
+
+BIC
+
+
+
+2 - , . j. · § mj~ ~ ~
+
+=i9J ~ ] ~j~a j c [ fJ J~J d C E n~ E ~ E1 == == 2-== il
+
+
+
+fr f+;lc#r4J[ r et ter B 0;J JIJ J ] ~lJ~J J4 ggj
+
+
+
+t~tJ #J ; J~c r If f E f F r r ~- ..._.__ . . 29 r il"l "g C 'r4- . _J
+
+
+
+tt--r~-:f4ll !~ f.-E r.r=~j J #Jffd~=,==-~ggj
+
+
+
+'*1#J #J i 3J J [T Fir [ Ff¥#~[ r '[1 f --.- -~-==i
+
+
+
+t 1J #E t·( t Em rr=trX1E[lr f J:J1J r ~
+
+
+
+!t = 1= "It 'r FEe 'E IT t 7J ~ j;J #J ~ ~ ~ J ;~ J J ': ti.-t_;;J $ ) 1..-( t.
+
+
+
+ff Ir E t f 'r #(:r [ r It J e§j] J j 2 is #3 J J -I
+
+
+
+
+
+I
+
+
+
+
+
+I
+
+
+
+
+6£
+
+
+
+•
+
+
+
+, ~ e r [# ~ wi J J J J# W, J J i W, J W,! ..
+
+
+
+. ·
+
+
+
+St­
+
+
+
+. ..
+
+~~~1 ;; J J # J --i-i~ J •• t? E r rf: f • J I J ; • J! J I J i •
+
+
+
+­ l..J I 11
+
+
+
+-- ---- -~-
+
+
+
+
+
+BIC
+
+
+
+
+~
+
+
+
+fr E Ie J [~r r r [ r F r 't IE r ~ OW J IJ J j #J
+
+
+
+t2@f lu:tn ~ [IPC~E F%J. E If t J ~rlJj_··.-~=-=3
+
+
+
+~~~-~ =~=~=~---et-53 . ~A~£bij~JiJ -. - i'if ~ If t- . -~
+
+
+
+t:~t Nt-dE; IF ~--t r E J¥Ur;; IEffJ gFt !r-. ~.~
+
+
+
+,5 J wittl'4PJJ JidWiJ Jfij}==fi-UPtr-.• §l
+
+
+
+ftE-ml'i F UItE'drfl'b-c E r~ E E _t]-:R:-~
+
+
+
+57 ~« ~J"~J~~~~~f4t •
+
+
+
+
+
+I
+
+
+
+
+
+I
+
+
+
+
+f ,J J J #hc F [} J: J 3 J IE [ eyE E [~ r r [; I
+
+
+
+
+
+I
+
+
+
+
+d J J J -J J ] J"=i J 2 ] J J J 3, ~J J"Jd J J 3 ~ 11
+
+
+
+- J j J]-J;j J1J#-W J J J lJP J,Jj jdiJ 1#2 J;4b J L~ •
+
+
+
+... •
+
+
+
+
+
+BlC
+
+
+
+
+tap j ~~U #J j j J. J 2 t;1 J IJ -R-f-~- _-c~
+
+
+
+~~tlF.r rle!f t *f5rnFtf [#t2t~- . ~
+
+
+
+. . ~ 5=rL'h+Itlk= ~~!~==EiWif+J.f-·f---:-=-~_~-~ =!=~-=-n~~ ~···-T-=r=a =t.-t;;;;;;~.-~
+
+
+
+=ttll tJ [4 !f=J4~t:r~digi§gii~t-$1 . •. ~
+
+
+
+W~-WJ~ftfPf~-V=~{~c=--~
+
+
+
+~Jr=fit§ E eP'r [ ; 4fd#J jlJ J d J ~Jl§ =:3
+
+
+
+i £9 2J ! J J34~j J ,fir = tJ · EfinE r r!jlmJ~fi:==J ~. ~ ~ ~#~ ~ ~ ~ ~ ill
+
+
+
+,'Of IT r r~E f r rlt: P1£t l r*r r[ r r'f ij Jjj ~ J a J~w
+
+
+
+TI ~e ;e#~
+
+l J J~j#~ J J am Elf [1 E:'etg·=tH#r p~ r IT E r u 1
+
+
+
+,"[we f'c j f Dpc r f ICE E! [IE E T J ~ ~ ~J~f£ j Q #1'J II
+
+
+
+J i J# J 3d J J 3 ~ J iii J, L F U~ [! r;1 r~ E r ~ § ~ ,? .
+
+q
+
+
+
+.. , ., ,. ....
+
+
+
+2 JL
+
+
+
+7
+
+
+
+8 -
+
+I'. I ...... _ L .",. _ II T . . . L
+
+
+
+11
+
+
+
+V,, . J i ~J J J J 3d 9 j J J J ~ J Jd q j J J j
+
+
+
+q J ;$J J#J fJ
+
+J] J Jd~3#J J j J Jag 3 2 J:O v.: •
+
+
+
+•
+
+
+
+• ~ . -"
+
+
+
+I~~t .
+
+
+
+o) BEN I e - . L it 4 Y 'h‘ s L} i 12l e Li
+
+: !
+
+
+
+£ L 17 L N Y Xy \ BEN i &~ |
+
+N £ W)
+
+N3V, 0y}
+
+.‘L
+
+
+
+. . . L) fi - o 2 | c h x ]V y 1 } L YL i ' iy T " $ o ) [A— — | | « : TN Y | ¥ | il 1 1N JHX
+
+- o N vl
+
+Y T L ] oo
+
+A TV
+
+
+
+by o T b » g e 1Y L Bl ™| = e L i H'
+
+]
+
+—
+
+
+
+—H il LY - ekl o
+
+74 i o 2 |
+
+Ly [V gy W
+
+L oo w®
+
+
+
+y ST f an WA —»- | o
+
+
+
+E o e e & N o - & 7Y | o . ‘. ) ih=: . . I el W bt o e LY L o b, il KT \
+
+
+
+o | I 1Y e !
+
+e
+
+
+
+~--
+
+
+
+~jdq Ji j J J J Jd q J Oq j J J J J= J J~ J J J g g ~~q9~~ W
+
+q
+
+d J J J 9 J 3 J ~ 3 J J ~ = = C [I f J [I 0= f C ~Ns' W q " q
+
+fl i ~ Fj 3
+
+
+
+3d J Jdqj J JqJ J J JJqg ~ ~~~<t' r c;.......
+
+
+
+~ -
+
+'1] I • I..
+
+
+
+. ~....... .~ r T 1
+
+
+
+6
+
+
+
+LL ~ *: .
+
+
+
+~_111=-J ~ f3 q J J fJ~3P ; JEJ~J J J JqJ Of U [!flf ~ ~~5!?
+
+
+
+Ic~ ::'E>-,r-: .:.:j j ~ JiJ JD ~J Jdqj J JdqiJ J JqJ Jd ~ v<,?
+
+
+
+I -
+
+
+
+FG,
+
+
+
+oJ! 4 J~ J! J~ [ r' F1# L r! PP E r! crt [g r~ f$~ [ r r r \::~." •
+
+
+
+oJ! E~ [g PJI E [ FyI Jj Jda~ j J Jd~ JPda~ J J J J ~~~\~
+
+
+
+r f~ r q r# f [q c~ c l [ oJ~ Jd, wd~ J~ J jd~3~ J J~J~ J J #I#I\~ W
+
+
+
+m), M~ Jd~ j W, c l [# [~ F~ ~ r Fry# e f fl~ c f fi #'##s ,? g w, JiJd~3
+
+
+
+fr [ [# c~ f~ [J 3;J~ J C [ r~#;;3 J~ J J J ###~s ~ 8 I......J_ ~ j WI oJ I ____ J 1& FYIg F# ~ r
+
+
+
+J"J~fJ~ M~~3 JPI<ld~ j w,JiJ~M rl f#fg r~c f#ftr~ c j r r #I#\? g
+
+
+
+er~( f f!f~O f f;! c i rtF ijJ~ J! W J JdP~ J J J~J~J~J j J ##~~~,~
+
+
+
+~~~J~JdqJ~jp~ WIJ~£J~ J!J ~J~ P rr! rif~jg [#c#r jg r~rf #I:\~
+
+
+
+t;:c~rijfTd~MIMBd~J~J;Jda~JqMd~J;9AJdd~3 ~ ~I~~~~ II
+
+
+
+L­
+
+
+
+E,E
+
+
+
+zi*b L [fJ"L"["fX~r~r [ rqrPfbpgf[ [#G4&f' . 1
+
+
+
+4~~~ -f$j-m41iJ~E~~F~ ~p~.fwj4:~-=---=~~
+
+
+
+~-041 fSc F~f qf~FM# ~@3fj- =--·_·-41 6 f!:. ~f!:. D q D . ., • .
+
+
+
+*-~i-~rpWji#r$t~r~dEr1r tf~~~~
+
+
+
+fl&fwlf"mn8 r r~(mJ f]iJd'£J,J J fl]Wa,]~~
+
+
+
+*~b fJ J@d;M J~JiMi~ B'MSt f~PtS~!C g£WrJb- d
+
+
+
+10 'D II­~ ~ ~~ q
+
+'*#~I =: f t f E f Ft qt I ~F t EbE q[!E t F 'E j i;l J J IE dj] J J~m
+
+
+
+,'*b fad iJdjJ ~J P~(Fit!f~Ebb bft icbj qfr~[ ~b ~f"r"fqf#r~"U
+
+
+
+t#~1 L [ [ I & II !e#Cr T'Pt!t~S m~ }3gtp jll Jj 1;JJ J -12 .fL f!:. ~f!:. ~.L b~ ~ t ~-­-~ q ~_~-I q ~)n:- - - ~ === r :~ =::: r!t I
+
+
+
+#'1. !
+
+•
+
+
+
+r g J; J q Dg J J J q 3 t ;l Jd~ 3~ J j J q J~ J~J~Jq 1~ E J J J :=:.t
+
+
+
+[9q~Jq J~ Q# {d?q J\ ~~ 5. Jm q t Jq~g J# ~PBg (: e tP~
+
+
+
+E22~-~gg~g J q J q 3 -lfJ~F~JJ:ilq ~~~ 1 ~~t
+
+
+
+~mmfi~(1#~.~~f}~iif~t L I
+
+
+
+:::1 8 '1 .
+
+F2". J#c:rgr:r==~ JdeJb3~V-4i;J #~ J:aJ¥i]J ~
+
+
+
+F2" J;l~1#J~)~J~J JPqJdfriSqifJQJ J#~qJq~IT3E}1Lift~t
+
+
+
+F2 C!1( E EJijP[ EJWbllJ ~J~J~~ J JqJbJ~J J J#J~~ J 9 /~,1
+
+
+
+O~J~J~J#j~JqJ~Jd~~J~Jrl!~J~J~Jq ~ M~Jg [Sri L!f~ E g ef ~ :\1
+
+
+
+a eng E E Silg 1/# ~ ~ilb ~~J~ 4~g Jd~3q J q Jd~~JA)d~~~~ ~ ~f! ..... I .....~ I · · (j 1*l~ ~ ~ q ~ J 1 J J r~ 3 j t J
+
+
+
+:. :. :. ~ "
+
+
+
+
+
+I
+
+
+
+
+- ~
+
+
+
+
+
+I
+
+
+
+
+j
+
+
+
+.=1
+
+
+
+; ~J J11J11iJ ~ J J e'rllEfJ r. r F ~ [ r#F ;#2 r rt~
+
+?:
+
+
+
+~~~~~~~~~.~J:~
+
+
+
+L
+
+
+
+4J JJtJ J -;~J#] J J ([ r r~£J J. ~ f e1-}#CF riw j E
+
+
+
+6
+
+
+
+mdJ J J £) J J J#] J J j JII~a r r r i~C F ti#c r r ~ 1 ' F
+
+
+
+t' ern f rt~E t f; :~r~1' r iJ J~J :J J]) :J J J J#l#J J J
+
+LL
+
+
+
+
+
+Chapter 3
+
+
+
+
+DESCENDING GRID: B/C
+
+Try playing 8 notes of any hexatonic melody using the notes of the grid as starting notes.
+
+B/C C/Q CVD D E/F F /F~ F~/G G/A~ A/B~ B~/B
+
+
+
+EXAMPLE using the same melodic phrase from each starting note of the
+
+B/C C/O C~/D D
+
+
+
+EXAMPLE using different melodic phrases from each starting note of the
+
+B/C C/q q/D D/Et>
+
+
+
+Also, try improvising using any rhythm but starting your phrase on the notes of the grid. Have each hexatonic be 1 bar, 2 bars or 4 bars each.
+
+
+
+playing 8 notes of any hexatonic melody using the notes of the glid as starting notes.
+
+B/C B~/B A/BiJ A~/A G/Ab n/G F/G~ ElF Ep/E o D~/D C/D~
+
+
+
+t- e­
+
+
+
+7
+
+f4=. ,~ .... ­ :..... ... ­~
+
+t.
+
+:
+
+,. i I-r I --+-- ­.•.. ~
+
+t.
+
+!
+
+
+
+I---­ I -
+
+: ~- .....•.•.. ~ ... ..­
+
+t. I I
+
+
+
+
+
+I
+
+
+
+
+" , ,. ! j i---"' .~- t. 1- "TY ....""0 r-~ I '-"-= I
+
+I I !
+
+
+
+:&==. .~ .. i i i ~ Ji.. ' t - ­± O:~-0
+
+EXAMPLE using the same melodic phrase from each starting note of the grid.
+
+B/C B'/B A/B~ ASIA
+
+
+
+t-
+
+
+
+EXAMPLE using different melodic phrases from each starting note of the glid.
+
+B/C B~/B AlB:> A~/A
+
+
+
+9 t- ~ ~ ~ ~ # ~~ I ~ ~ ~ # ~ ~ i~ ~ ~~ I J ~~~ J#g - tf· I ~ ...
+
+
+
+Also, try improvising using any rhythm but starting your phrase on the notes of the grid. Have each hexatonic be 1 bar, 2 bars or 4 bars each.
+
+
+
+;. I
+
+
+
+
+
+Chapter 3
+
+
+APPLICATIONS
+
+
+
+TUNE 5 (CD TRACKS 9 eT 10) I C
+
+
+
+5
+
+
+
+9
+
+
+
+13
+
+
+
+17 Djb DjE~ AjB~
+
+
+
+(-7 F7
+
+
+
+29
+
+
+
+(7~9
+
+
+
+This hexatonic when played over a minor 7,5 chord (0) sounds a ,9 and a n 3 which mayor may not be what you want. Try it, you might like it! On a minor 7 th chord, the upper triad sounds the 9, :11 and 13. On a dominant chord, the two triads include the :9 and the ,9 as well as the: 11 and the . Like a blues scale, in the wrong hands this
+
+
+
+TUNE 6 (PROGRESSION 1) (CD TRACK 11) I C
+
+o
+
+
+
+B~-7 EP A~-7 OP
+
+
+
+F~-7 B7 E-7 A7
+
+
+
+TUNE 7 (PROGRESSION 2) (CD TRACK 12) I C
+
+FjG~ /. HjE /.
+
+
+
+" E~-7 A~7 q-7 F#l
+
+
+
+" B-7 E7 A-7 07
+
+
+
+/. GjA~ /.
+
+
+
+" G-7 (7 F-7 BP
+
+
+
+Of course, improvising and using only one particular hexatonic sounds very onedimensional. Nevertheless, it is a good way to practice in order to make it your own. Try integrating this approach with other melodic material.
+
+
+
+~ I
+
+
+
+
+
+Chapter 3
+
+
+Try progressions 1 and 2 with this hexatonic, too.
+
+TUNE 6 (CD TRACK 11) I C
+
+
+
+5 B
+
+
+
+TUNE 7 (CD TRACK 12) I C
+
+D
+
+
+
+5
+
+
+
+9
+
+
+
+When played on a dominant chord, this hexatonic sounds the n3 and 113, as well as the ,9 and :9. Try anticipating the dominant chord by playing the hexatonic on the preceding minor 7 chord. This is meant to be a particular sound and, of course, overusing it would be comparable to over-spiced food.
+
+For the minor 7 th chords you may either use the hexatonics given on the previous page or play any "regular" scale.
+
+
+
+~ TUNE 5 (CD TRACKS 9 co 10) I B~
+
+
+
+All! D7,9 All! D
+
+
+
+All! D7~9 All! D7l19
+
+
+
+B
+
+
+
+'­ D G7 Ct-.
+
+
+
+G
+
+
+
+'­ F-7 Bi:t7 E-7 A7
+
+
+
+,. D
+
+
+
+• All! D7t>9 All! D7~9
+
+
+
+All! D7l19 All! D7~9
+
+
+
+This hexatonic when played over a minor 7,5 chord (0) sounds a 1>9 and a : 13 which
+
+not what you want. Try it, you might like it! On a minor 7 th chord, the
+
+upper Wad sounds the 9, n 1 and 13. On a dominant chord, the two triads include the :9 and the ,9 as well as the: 11 and the yd, Like a blues scale, in the wrong hands this L'ould be devastating!
+
+
+
+.. " I
+
+
+
+
+
+Chapter 3
+
+
+
+
+TUNE 6 (PROGRESSION 1) (CD TRACK 11) I 60
+
+
+
+CjOt>
+
+
+
+B~-7 EP
+
+
+
+A~jA
+
+
+
+Ob7 B7
+
+
+
+TUNE 7 (PROGRESSION 2) (CD TRACK 12) I 6~
+
+
+
+FjG~
+
+
+
+Er 7 A~7
+
+
+
+B-7 E7
+
+
+
+9 BjC AjB~
+
+~_~L z 7 , z E 1£2 7?Z 7 z 7 7 r~_z z 7 z 7 II
+
+A-7 07 G-7 C7
+
+
+
+Of course, improvising and using only one particular hexatonic sounds very onedimensional. Nevertheless, it is a good way to practice in order to make it your own. Try integrating this approach with other melodic material.
+
+
+
+:~b
+
+TUNE 6 (CD TRACK 11) I BD
+
+F jF# E~jE
+
+ie ~
+
+/ / -zz -zz -zz -zz -zz 7 -zz -zz -zz -zz 7 7 -zz -zz -zz I 7
+
+• E 7 A7 D-7 G7
+
+
+
+DbjD BjC
+
+~ -zz -zz -zz -zz -zz -zz 7 -zz -zz -zz -zz -zz 7 7 I 7 Z-zz Z
+
+i • / F7 Bb-7 ED7
+
+
+
+AjBf> GjAb
+
+~
+
+~ -zz -zz -zz -zz -zz 7 -zz 7 r 7-zz 7-zz-zz-zz 7 -zz -zz -zz ~ II
+
+• -, 7 Db? F# 7 B7
+
+
+
+TUNE 7 (CD TRACK 12) I Bb
+
+
+
+F#jG EjF
+
+7 7 7 7 7 7 7 7 7 7 7 7 7 7 Z 7
+
+tE' _ ........ 7 2 7 2 7 7 7 7 7 7 7 7 7 7 I 7 I 7
+
+• F-7 Bb? ED-7 AD7
+
+
+
+D jEb Cjq
+
+7 7 7 7 7 7 7 7 7 7 7 7 7 7 Z 7
+
+~ ...... - 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 I 7
+
+• C:-7 B-7 F#7 E7
+
+
+
+,. BbjB Al)jA
+
+7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 z II
+
+~ _ ....... 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7
+
+• A. -7 D7 G-7 C7
+
+
+
+When played on a dominant chord, this hexatonic sounds the: 13 and, 13, as well as the ~9 and ~9. Try anticipating the dominant chord by playing the hexatonic on the preceding minor 7 chord. This is meant to be a particular sound and, of course, overusing it would be comparable to over-spiced food.
+
+For the minor 7 th chords you may either use the hexatonics given on the previous page or play any "regular" scale.
+
+
+
+HEXATO.~~Zs I
+
+
+
+TUNE 5 (CD TRACKS 9 enol I E?
+
+... : A B,
+
+
+
+13
+
+
+
+A7~9
+
+
+
+F~/G
+
+
+
+Gl\
+
+
+
+D
+
+
+
+29
+
+
+
+This hexatonic when played over a minor 7,5 chord (0) sounds a ,9 and a q 13 which mayor may not be what you want. Try it, you might like it! On a minor 7 th chord, the upper triad sounds the 9, n 1 and 13. On a dominant chord, the two triads include the :9 and the ~9 as well as the: 11 and the 3 rd . Like a blues scale, in the wrong hands this could be devastating!
+
+
+
+,. TUNE 6 (PROGRESSION 1) (CD TRACK 11) I E~
+
+,. (j:/D :/. B/( :/.
+
+
+
+- 'If • 7 7 7 7 7 Z 7 2 2 2 Z / 2 7 2 I 7 4 B-7 E7 A-7 D7
+
+
+
+,. A /B, :/. G/A, :/.
+
+~ __ - 4
+
+• G-7 (7 F-7 Bt>7
+
+
+
+,. :;: 'G, :/. Eb/E :/.
+
+
+
+-- ~ • b-7 A,7 (~-7 F~7
+
+
+
+TUNE 7 (PROGRESSION 2) (CD TRACK 12) I Eb
+
+
+
+D/Eb :/. (1 m :/.
+
+~ (f . . 74
+
+• (-7 F7 BD-7 EP
+
+
+
+:/. A~/A :/.
+
+
+
+41
+
+A,-7 Dt>7 F~-7 B7
+
+
+
+r F=IG :/. ElF :/.
+
+
+
+~ . E-7 A7 D-7 G7
+
+
+
+Of course, improvising and using only one particular hexatonic sounds very onedimensionaL Nevertheless, it is a good way to practice in order to make it your own. Try integrating this approach with other melodic materiaL
+
+
+
+:: I
+
+
+
+Try progressions 1 and 2 with this hexatonic, too.
+
+TUNE 6 (CD TRACK 11) I E,
+
+
+
+5
+
+
+
+9 D
+
+
+
+TUNE 7 (CD TRACK 12) I E,
+
+
+
+BJC
+
+
+
+EP
+
+
+
+5 GJAt>
+
+
+
+A~-7 D07 B7
+
+9
+
+
+
+When played on a dominant chord, this hexatonic sounds the ~ 13 and b 13, as well as the ,9 and :9. Try antiCipating the dominant chord by playing the hexatonic on the preceding minor 7 chord. This is meant to be a particular sound and, of course, overusing it would be comparable to over-spiced food.
+
+For the minor 7 th chords you may either use the hexatonics given on the previous page or play any "regular" scale.
+
+
+
+
+
+CHAPTER 4
+
+
+The fourth hexatonic to consider is augmented over augmented, a half step apart.
+
+EXAMPLE: B+/C+
+
+B+jC+
+
+
+
+~ I L #J r 1 3 'j ]
+
+
+
+This hexatonic is a symmetric one, so there are actually only four of them. B+/C+ is the same as E~+/E+ and G+! A~+. The built on these two augmented triads follows a pattern of minor third, half step, minor third, half step, etc.
+
+
+
+-3 1/2
+
+-3 1/2
+
+
+
+I) ... /C+ fits over the following chords: C/I,,7, £/1,,7, Ap/l,,7, C/I" augmented, E/I" augmented, :h~ augmented, A-7, D7, 0-7, F~7, B,,7, HO, B7,9, B,o, £>7,9, DO, G7?9.
+
+Here are 72 difIerent melodies based on the hexatonic B+/C+, £'+1£+, G+/A>+.
+
+
+
+-' I
+
+
+
+3
+
+
+
+r
+
+
+
+11
+
+
+
+ia-~~~~~~~~ - •
+
+
+
+.! r r: L~ [ ;1 [I r [I. J J J l ~ J J
+
+
+
+J ~ ~q J#; oJ; J J# J ~ J j~ Jff-] J )11 Jll)1 f.q~ t r L.
+
+
+
++7 f J la J J IJ #J J Ie F L? j.; IJ ~ L #f ~f ~r E E F J IT f qr!f r
+
+
+
+~28r#[ f tIE t f~ Eric f'E!f E fli: J IW Uti Jft] ~J 1 3 J :
+
+29
+
+
+
+2J]
+
+
+
+g
+
+
+
+35 _......,
+
+
+
+1\ 36 ~ ~. h. ~. I I I I I- I "Ii:.
+
+tJ -.. ;r. I I I I .L....J ~-
+
+
+
+~~ 7i-Lf ~ ;-:: _
+
+S· • • # .•:. .;:1 J : ~ £'" J == · 3 ~ • ~. d r ~!. ~:.: r; - -.
+
+
+
+817•
+
+.'f! -,J .~ ~
+
+(t ! I .+1 11- II.
+
+
+
+53
+
+
+
+55
+
+
+
+58 t!. r.. • #~ ~ ~ . E t: # ~ ~ ~ # ~ b ~
+
+, E Pc £ b ~r i = E HEr t E F t: =J P It: P P Ie r r !
+
+
+
+60
+
+
+
+B 4 - "l.. | L.l X - 0 | H ! | Jsiwr e EL Y [ L 3 A L | -1 'Y - -.- i ] — \ |1 Ay . 4 - [ ,. , ) | iy AXONT "Te & ] B | EA | Bi | ) N - H [ oyl E Y = ] d I . n.H\ = A il k ™ Aoy 1 0 8 L .| A Aln u i T |
+
+
+
+. . ~. ~ . "
+
+, "'." ~
+
+
+
+3
+
+
+
+,
+
+
+
+=tP] ffJ 12 f i J I) J= fie r+= [ r 'F q[ 1e::clr f IT rt~ {rtf t
+
+
+
+. '=c[ j '( pgJjJ LJ#;] J
+
+
+
+~, J-SJt~~~ J iJ$J,c F PJ- J1];1*[#[ gf!r fE rr L GqOr ~
+
+8
+
+
+
+ttL [J rc fff t'-[ 'e f frJ[ [ F ,i JiJ J f~ JfJ ] ~iJ IJ J ~ g [
+
+
+
+~9 j j,:l IE #t J ,J J J JJDd J mr [J [rtCPr rrtr t Pc ~r F ftr
+
+
+
+ft [rtc (rtf [ttL r ~r PL e[ gr f [IC [Ir tiJ J a Jj3 J J#fil E
+
+11 # q
+
+
+
+... ­, ---­
+
+
+
+t
+
+
+
+tt
+
+
+
+JP fitr;J J#cijF1f ~ elF F~7 "J s Etm __· g {JqJ J~~J#J J
+
+
+
+~~iJ~J3J~
+
+L
+
+
+
+~=m~WllaJ MJ r# r[' r q ~ J ME T [!J'~fk~
+
+
+
+[-'-- r Eft.t=fJddE~rl~d' ~~ J#lnqJ#YJJrJ ~~ '.~
+
+
+
+wt ,~ 6 E fj iWJ~J#J j J ~d liABrr4¥c!jff
+
+
+
+J j J # J q J J# ~ ' 7 • . . g 1­. Ol .q ~
+
+F fij r [ F f; J:lq \} J~] =t j ffi ~ . f . F;j J ~ gr @~
+
+LL q q # q #
+
+
+
+11
+
+
+
+a0
+
++
+
+
+
+I gl
+
+
+
+he L@y
+
+£ | T ull|
+
+
+
+po be le L1 L 1
+
+K 4 R
+
+
+
+n |
+
+
+
+| olRte,
+
+P
+
+Lh g
+
+
+
+
+
+i
+
+
++1
+
+
+
+. 8o
+
+s
+
+
+
+10 o te b i® pir ]
+
+4
+
+b #® ™
+
+#t .t
+
+
+
+" 2 ug e ug i@
+
+14 Ll
+
+v °
+
+
+
+e 3 = o — ey, | #*
+
+14
+
+
+
+3
+
+
+
+5
+
+#.
+
+
+
+9
+
+
+
+11
+
+
+
+ate r f-@; ., 9 E J JdA3 ij J 3d J;J J1Pr Fry [!r
+
+t .."
+
+
+
+J J Jd JQJ 3d J ,3 Jd~J J j J~J#Jd#d J J JqJ~·t "
+
+
+
+J J# J~ J % f J. 3~ J J J. ] r pI r P r F' [2m! r &1' 'b; £
+
+. .." ,
+
+_._. . ~~J~J~.%ij~j~~Jti1~.·~.···J~bJ~J~~J~~J~J~~;j~qiJ~J~fJ;~J~~~~J~R~Jd~g@£i~'7-_7
+
+f
+
+
+
+;;=~---TlJ J~J j J~J JbAJ J4jJ-J 9 J t Wgr~; "
+
+
+
+~j{JP~=f~-ij_t-'b·-.t · - ..-~ ... .. f ~=fA[;;-~-g-f~ ~ -
+
+
+
+--lQJW)=~ JWJ;Jt¥f~Jld1Jg~ EI[y: cf 9f i Ii,,?
+
+
+
+:·~f!~TJ~LJ J;J@t1£r1tW~J 3\J "'/:~ .
+
+
+
+--'- -iJdfiJ~iPF~¥1fJ j 3 J&tJJd r fij[fltwr F&i:,,~
+
+
+
+~cc-=--$![ ffj m E3 ~J 3d n~a~J J 3~J O~fjij~41~J 3~~
+
+
+
+-=-=0 J?1Id iia#r~tfJ#25J t J~J{J ~J J~j m m E'g~b ~ "?~ ..
+
+
+
+Jd~i§ ~~2#J 1 ] 9 ~/(''f: t. ~q ~ ~= ~ . ~ ~ . . :.::.:~ ;-:";J -Void j ~£J J (dP
+
+
+
+I .
+
+
+
+-'
+
+~~:y/ ;jbPd jqJ#J L r r!PLiF#~g7i[ [lEi [#r [1 c
+
+
+
+•
+
+
+
+
+
+II
+
+
+
+
+e rf r [a of r [1 crt [ [I r £ #: .. :5~ . J! ~ J, J! Ol1[: J, J! J I r!
+
+
+
+;sf= ~q;t #;t~4 ~q .... -J![1f#F¥!J Jdd,£3dd,J 3 Jd J 3d 1 f3 J]
+
+~- ~ r
+
+
+
+fie [I f r f .. . ::':57­w, £ JI :J 1 J I £ J ~dl [! F1 fJ1 [I 01 [JI [1 f#
+
+
+
+J I ~ Jd, 31 J J J q 3, ~ Jd~ J~ a Jd q J q JiJd q J~ Jd J J \\7­
+
+
+
+.. s ­ q q q q
+
+J#J J~ J J jP, :Jd £J! Ol~ J, ~-J--~J~! J I(1 C# [#;! E# r f-~ #~,:s 7­q
+
+
+
+q ril~ ilq dd# @q J >:\!' ~-'~
+
+C f! r# r~ [ [# r1 r!;dd! J, 3 Wdd 3 \J J J
+
+
+
+- ;aUn3~ J XJ, :JIJdd, J q Ol, rl r l[# r14J JIJI[# [! f!f1 ( 01f i #$. .. :S ~ ­
+
+~
+
+~q~ ':.=s! ~~~ #
+
+"I ~f#fJ [ [I FyI [1f#[JilUd,31 ~Jd J,13 J Ol l J J J 1 # ~
+
+6
+
+fI ., ~
+
+.,7:: J3 q JqJ,~J JqOl, a l J, J qJ, lf3 1 JI J rl r l [II r1( 01 rft C [I [ £ #$}-~
+
+
+
+d d #, : : ~: "" J ] J J
+
+
+
+.. " . ;g:[ f f11E#[ r~1 £J1~a JiJAg a J q J ~ J,a J qitq~qi~ q
+
+
+
+-. ;:;:.",:J d q jP, Ol,3 q (J, Jig iJ, Jigi AJ I J I 3 1 a f# r~ r# r r J #,.:;~ q
+
+
+
+I: . 8~ ..,..:. ~.~ "'~ljIJdgJd,JqJjJdn3~JqJqOld~~9AJdd#~q 9 1I',:~,t
+
+
+
+
+
+I
+
+
+
+
+7
+
+t. ....
+
+~.. :: . .
+
+•
+
+
+
+l ,
+
+
+
+•
+
+
+
+s
+
+
+
+•
+
+
+
+E J# Jn~JqJ ~ J#30dd~J j~j#J~ J 9 J g ~;#J:!Jrr#b E~~ t=j ($ ~~
+
+
+
+• # q q ~ J#L~ r q FffJd#J~ ~ Jij 3~==
+
+
+
+fjd#J#JeJ~~J Ji~Jd~J J hU! ~qj#j#3q J'I J q t Eq~J! me r~ t\f
+
+q # ~
+
+
+
+Ll
+
+. ,
+
+
+
+....
+
+
+
+L:.
+
+
+
+5
+
+
+
+- I ......
+
+: 'I I
+
+
+
+
+
+i
+
+
+
+
+L] L ' - ; seaw '\ ol 3 . A L l ] 3 B Ql & L iE L) B -4 X - = E S HEL RN ) L 1 1 3 (Y M » | \ || | “nn r x t x l I x } = I N E¥S . N r E 2 Jxfwt e ] [ | 1RE Ayo | ] " - XS . H \ 4 I L) o]
+
+M ’
+
+
+
+3
+
+
+
+DESCENDING GRID: B+/C+
+
+Try playing 8 notes of any hexatonic melody using the notes of the grid as starting notes.
+
+c- c - C+ C+ jD+ D+ jE,+ E,+ jE+ E+ jF+ G+jA,+ A~+jA+ A+jB,+ B,+jB+
+
+1".
+
+,
+
+
+
+
+
+i
+
+
+
+
+~ . . I
+
+•.••.
+
+II +t ......
+
+
+
+~
+
+7­/
+
+---+i
+
+"
+
+
+
+tho 7 I
+
+•
+
+
+
+
+
+I
+
+
+
+
+1". .
+
+. .. ­
+
+~_.f'_.
+
+"­
+
+
+
+~ I
+
+0
+
+
+
+EXAMPLE using the same melodic phrase from each starting note of the grid.
+
+C~+jD+
+
+
+
+EXAMPLE using different melodic phrases from each starting note of the grid.
+
+C+jC~+ C~+ jD+ D+ jE,+
+
+
+
+Also, try improvising using any rhythm but starting your phrase on the notes of the grid. Have each hexatonic be 1 bar,2 bars or 4 bars each.
+
+
+
+ASCENDING GRID: B+jC+
+
+Try playing 8 notes of any hexatonic melody using the notes of the grid as starting notes.
+
+,. B+/C+ BI>+/B+ A+/B>+ A>+/A+ G+/A>+ F:+/G+ F+/F:+ E+/F+ E>+/E+ O+/E>+ 0>+/0+ C+/o,­
+
+~
+
+• -e­ ~ ~ ~ ~ l'
+
+
+
+:7:­ -. - -
+
+•
+
+,.
+
+L
+
+•
+
+,.
+
+L
+
+• v v ~,
+
+,.
+
+
+
+• '", '",
+
+
+
+~.
+
+
+
+EXAMPLE using the same melodic phrase from each starting note of the grid.
+
+B+/C+ B>+/B+ A+ /B>+ A>+/ A+
+
+
+
+~ E f f.!J' rlr LJ I rr nr iefr L~ J I e nr E Ir FJ E ~r H#[ [ F.. j [ I
+
+
+
+EXAMPLE using different melodic phrases from each starting note of the grid.
+
+B+ /C+ B,+/B+ A+ /B>+ A>+ / A+
+
+
+
+, SJ j J N#J J I er LJ JiJd#J I jJd J#J JqJJ I jJ ] jqf],,,:
+
+
+
+Also, try improvising using any rhythm but starting your phrase on the notes of the grid. Have each hexatonic be 1 bar, 2 bars or 4 bars each.
+
+
+
+. ·1
+
+
+
+
+
+-I APPLICATIONS
+
+
+J(:
+
+TUNE 8 (CD TRACK 13) I C
+
+,. G- A,- C+ /D1+ (E1+jE+) G+/ A~+ Gr+ /G+ (A~+/A+) ~(' 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 / 7 7 7 7 7 7 7 7 7 7 7 7 I 7 7
+
+
+
+, • A, \ B~-7 E17 A~f\.. E~-7 AP C- D,- G+/ A~+ D+ /E1+ /. (F+ /F#+) 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7
+
+/ / 7 / 7 7 / / 7 / / Z 7 / / 7
+
+• ::), \ D0 G719113 C-7 F7~9
+
+
+
+,. C- D,+ /. (E~+ jE+) D+ /E~+ /. (F+ /F#+)
+
+~ 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 / / 7 7 7 7 7 7 7 7 7 7 7 7 7 7
+
+• B,-7 E17 C-7 F7
+
+
+
+E-jF+ /. (G+ / A1+) D+ /E1+ (F+/F#+) C+/Db+ (E~+jE+)
+
+
+
+~ ~ 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 2 7 / / 2 7 7 7 7 7 / / Z 7 7
+
+D-7 G7 C-7 F7 B~-7 EP
+
+G- / A1+ C+/Db+ (E1+ jE+) G+/ Ab+ G~+/G+ (A~+/A+)
+
+
+
+~ • 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 Z / 7 7 7 7 7 7 7 7 7 7 7 A, \ B~-7 E~7 A~f\.. Eb-7 AP
+
+
+
+C+ /D1+ G+/AiJ+ D+/E1+ /. (F+ /F#+)
+
+
+
+is 7 7 7 7 7 7 7 / 7 7 7 7 7 7 7 7 / 7 7 7 7 7 / / / 7 7 7 / / Z ~ G719r13 D,-" D0 C-7 F7~9
+
+C+ /D1+ /. (E1+ jE+) F+ /F#+ /.
+
+
+
+& 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 / 7 7 7 7 7 7 7 / / 7 7 7 7 7 7 ~
+
+B,-7 E,7 C0 F7 alt.
+
+
+
+C+ /D,+ /. (E~+ jE+) G+/ Ab+ C+ /D~+ E~+ jE+
+
+
+
+& 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 / 7 7 7 7 7 7 2 7 2 2 7 7 2 2 7 ~
+
+B,-7 EP Abf\.. B~-7 EP
+
+
+
+The chords in parenthesis are optional as they create more of an altered sound.
+
+
+
+c
+
+TUNE 12 (CD TRACK 17) I C
+
+- E,+/E+ B+jC+
+
+
+
+. E.'.~5 C~#5
+
+
+
+::; - / A,+ E+jF+
+
+
+
+-\~\:5 F~~5
+
+
+
+, -­C- /D,+ A~+jA+ ,. • D,~~5 A~~5
+
+
+
+F- /G,+ O+jD+
+
+It
+
+
+
+~ ~ .... • G':'i~5
+
+D~~5
+
+
+
+A+ jB~+ F~+/G+
+
+
+
+• B,~#5 G~~5
+
+
+
+• E,~#5 B/,,::5
+
+
+
+.. : I
+
+
+
+"" . . ..
+
+~
+
+
+
+./ TUNE 8 (CD TRACK 13) I B~
+
+''Sb
+
+Hexaton Ie A+ /B~+ D+/E~+ (F+ jGD+) A+ /BD+ Ab+/A+ (B~+/B+)
+
+, ,7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 {! 7 7 7 2 2 7 2 2 2 7 7 7 7 7 7
+
+Chord B,ll (-7 F7 B,ll F-7 Bb7
+
+
+
+, 5 D+/Eb+ A+ /Bb+ E+/F+ Yo (G+/Ab+) 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 2 7 7 7 7 7 7 2 2 2 2 7 2 A7,9!>n Ebll EO D-7 G71>9
+
+
+
+, 9 D+ /Eb+ Yo (F+ jGb+) E+/F+ Yo (G+/Ab+) 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 2 7 7 7 7 7 7 7 2 7 7 7 7 7 7 7 (-7 F7 D-7 G7
+
+
+
+, 13 F~+/G+ Yo (A+ /BD+) E+/F+ (G+/Ab+) D+ /Eb+ (F+ jGb+) 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 2 7 2 2 7 7 7 7 2 7 7 2 7 2 2 2 E-7 A7 D-7 G7 (-7 F7
+
+
+
+, 17 A+ /Bb+ D+/E~+ (F+ jG~+) A+ /Bb+ Ab+/ A+ (Bb+ /B+) 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 2 7 2 2 2 2 2 7 7 7 7 7 7 7 Bbll (-7 F7 Bbll F-7 Bb7
+
+
+
+, 21 D+/Eb+ A+ /Bb+ E+/F+ Yo (G+/AD+) 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 2 2 2 2 2 7 7 A7,9,n Ebll EO D-7 G7 b9
+
+
+
+, 25 D+ /Eb+ Yo (F+jGb+) G+/A?+ Yo 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 2 7 7 2 7 2 7 7 7 7 7 7 7 7 7 7 (-7 F7 DO G7 a lt.
+
+
+
+, 29 D+/Eb+ Yo (F+ jGD+) A+/Bb+ D+/E~+ F+jGb+ 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 2 2 7 7 7 7 7 7 2 2 2 7 7 7 2 (-7 F7 Bbll (-7 F7
+
+
+
+The chords in parenthesis are optional as they create more of an altered sound.
+
+
+
+~ TUNE 12 (CD TRACK 17) I B, /I"
+
+--S'
+
+-' . . : F+/Gb+ O+/D+
+
+
+
+.: G~A~5 DA~5
+
+
+
+;- /B,+ F~+ /G+
+
+
+
+3",\::5 GAtS
+
+
+
+:,)- /E,+ B,+ /B+
+
+If
+
+
+
+l. . -- . E~.\:5 BA~5
+
+
+
+-::::-/A,+ Eb+/E+
+
+If
+
+
+
+~ ..;;..~ .. ;~'l.:5 EA~5
+
+
+
+3- /C+ Ab+/A+
+
+If
+
+4,.
+
+.~-
+
+t C'l.:5 AA~5
+
+
+
+E-/F+ C+/DD+
+
+If
+
+
+
+-- & • F.\:5 DDA~5
+
+
+
+
+
+Chapter 4
+
+
+
+
+TUNE 8 (CD TRACK 13) I E~
+
+Hexatonic
+
+
+
+Chord F II -7 7 -7
+
+
+
+5 A+ jBb+ E+jF+ B+jC+ Yo (D+jE~+)
+
+
+
+A-7 D7~9
+
+
+
+D7
+
+
+
+(F+ jG7t)
+
+
+
+F7
+
+
+
+D
+
+
+
+alt.
+
+
+
+The chords in parenthesis are optional as they create more of an altered sound.
+
+
+
+TUNE 12 (CD TRACK 17) I E~ ,-t
+
+C+ jDb+ Ab+jA+ 1:b
+
+
+
+D,~;5 A!:J.~5
+
+• - F+ Cl+jD+
+
+L :z -:::z. -:::z. -:::z. -:::z. -:::z. -:::z. -:::z. -:::z. r. 2 z z z z z L L L L r. L L L L r.
+
+= \:5 D",~5
+
+:.- /B,+ F+ jG~+
+
+
+
+3~~::5 G~",#5
+
+J - / E,+ B~+jB+
+
+
+
+:.:' \::5 B",~5
+
+=:-/G+ Eb+ jE+
+
+,.­
+
+G \::5 E!:J.~5
+
+
+
+~ .. 3- , /C+ 7 7 Z 7 7 7 7 7 7 7 Z ~~+ / G+jA~+ ., 7 Z 7 7 I
+
+C\::5 A7",~5
+
+
+
+
+
+CHAPTER 5
+
+
+The fifth hexatonic is two major triads a tritone apart.
+
+FVC
+
+
+
+~ ~ r #1 : ~J f ~
+
+This hexatonic creates part of a diminished scale and could be used over C7, H7
+
+or A7. Played on a C dominant 7, the hexatonic spells out the root, ~9, 3rcl, n I, and
+
+7'h of the chord.
+
+on a C7 on an E?7 on an F~7 on an A 7
+
+
+
+t.. ... ~ ... ~ ~ ... ... ... ...
+
+root ,9 3 ~11 5 7 13 7 ,9 :9 3 5 :11 5 7 root ,9 3 ~9 3 5 13 7 -9
+
+
+
+Again here are 72 melodies based on hexatonic.
+
+.. -I
+
+
+
+11
+
+
+
+, j J 3#3 #; #3 j J J # J # 3 # J J J J # J # [ # F F i F
+
+
+
+-~====--
+
+
+
+Ch apter 5
+
+Hie
+
+
+
+25 #[ ~
+
+Ji #3 J #J I ~J J J l~J lli;~J W 1 #E liF *r j • [ ~r #[ I
+
+
+
+26~ .­ I
+
+r #f![ #E_ r F !~ J ~F #~ E F #­ ~J ~J ~ j #J #J nJ ~ j
+
+r""
+
+
+
+~ J J J#JiJ~J J [ r r~#~J f ar!t ~r r r t-EPrW F 27 ) ~~ J J
+
+
+
+*==trpc t 28 * #~ • i.t~k . r r 1 t:r r!:Ft -g--~1!ii .#
+
+. - ..
+
+
+
+t4 WJU·J r=r!f #r r 29 if;,Jji #[ #r=t J f # ... J]J .­11
+
+0
+
+~.--~.--
+
+
+
+I ~ .
+
+
+
+q
+
+n--!­
+
+
+
+60
+
+
+
+•
+
+
+
+. .. z:"':
+
+
+
+· ~., ~ ::
+
+
+
+5
+
+
+
+7
+
+
+
+•
+
+
+
+~ ~~~~? ,.. ..
+
+
+
+~~~~~~,: ....... - .......-e q
+
+
+
+.~ . r [# [~c P [I r:f fj.j a WJ Jd J\ wideJ ] Odd. ... ,
+
+
+
+DB,
+
+
+
+~ , i 4 l~._ ...... ~.~ . . . . ...."'1 . ~-- .. --------~--- ..
+
+3
+
+
+
+~ ~
+
+
+
+,4. C f r:£ #E ~e #[ ~r ELF:r q[ ~Pr! c [ r;; if gPer r 1 ,
+
+5
+
+
+
+7
+
+
+
+11
+
+
+
+I -.
+
+
+
+5
+
+
+
+~...
+
+
+
+11
+
+
+
+C d: J J J Ji J! J! J! Fc F f [! r! [~q E r FE" a ~ ~ J qJ! W
+
+
+
+'/'~:"a hJdd! J J J ] AWdd q J J J ] $JdqJq J J J g
+
+
+
+£ J I :ldd J J 1 ~ J I Jd l C f L J c! o! [if! E F E ~ ',~c • · a
+
+
+
+~ ~ J J J JddqJqJ J9 9 '/~'" • a JQ I ~ CJ! J a ; ~ ~ ; ~ ~ tlqJ
+
+
+
+dd q J q 1 J J qJq W J ~ j!:l J J J! a J F! [! r; c! f q E; ',r~" , ij
+
+
+
+JdiJd J JdqJ J Jdd 9 ""<'" f f!r f lad F Et ~ r~ ~q q • q
+
+
+
+fJ J J JiJd J c F rlf d;] J J 0 [q L!f! c F [J \\'1 q a iJdqQ
+
+s
+
+
+
+i J ] j3 q J qWI J J ] Q \'".'1 F r! 0 !F~ f r [I! r! [! f1 j J J qW! ia
+
+6
+
+
+
+J7Jd J J Jq:J\J)J iad J j Md c f Cr!c f [PrE F f 11S,'~
+
+
+
+rJf [ r EJ![![ f; 1 J!J!a J iJqJ!W j J JqJqJ J J~gqJql J a 11S, } " .q
+
+
+
+· ::T #q q q ,~ r! f~ f r 1 H lJ Jql J ~ 9 q jq J qW J ftJ qJ!J iJ qJ!J! J J 1 J! J! (! r r--"!
+
+n q
+
+
+
+~tr EC'f1f1c f ddd j Mad J Wdq~J J Jdd 9 9 1N? ~ . ~.
+
+
+
+...... , . .. ~ ~.. ...,
+
+Go
+
+
+
+3
+
+
+
+-
+
+- -
+
+
+
+•
+
+
+
+eraE r Rig R! [ [; c q r q[ r iJ~ Up j j J~J~ iJ J Jq~] J 9 ~I#~~,~
+
+q q
+
+
+
+B,.E
+
+
+
+. , ,. .. . ­
+
+, .,
+
+
+
+3 .. " .
+
+
+
+11 ,. ~
+
+
+
+I .
+
+
+
+A.,/D
+
+
+
+........ .. "
+
+
+
+~'~I~~r~~~~!mr~f~e~~f*~flr~f!~r~'·~ . . ~ Imr~'r~r~r¥r~~f~brm~j~J~oJ:~J~J~~~­
+
+
+
+~~~~~~~~i~~-~fqr~rbE F
+
+
+
+,8 Ei rlfrqr f [ F rfrt r F j Ja~bE r fJ £Jd ij3:j: 1 #
+
+9 ~ .
+
+
+
+,'#~ e f ES~[ f r r ~f~f (1 Ctr'F: r r 9 c i 'F J J jbJ qJ J J JaW ~
+
+
+
+i-# -i J.JbJ~J J JJqrbr Fi:·r~rT [lEi E [~rr~f f f!~U ...." :
+
+
+
+| i I HEN | ]| 'Y | I | i N — N e il | A . irN 1 Lfiv h.w.\ Jen B | AT i N 19 | ( i |y 1 | A B ‘—rl Q| ] r _leN - | _xix] N Y L i ]| BE @ ! l HE.N HE.N L} HE.N N — N
+
+DESCENDING GRID: F;jC
+
+
+
+Try playing ::5 notes of any hexatonic melody using the notes of the grid as starting notes.
+
+G/D~ A/E:> B/F E~/A F/B
+
+
+
+
+
+I
+
+
+f) v "
+
+
+
+~
+
+fI'U'
+
+If)
+
+
+
+I _ .. _ .. -­=i-­
+
+f) ...........
+
+
+
+1'1
+
+.­
+
+f) v
+
+
+
+
+
+i
+
+
+9­
+
+f)
+
+
+
+1'1
+
+f) -,
+
+EXAMPLE using the same melodic phrase from each starting note of the grid.
+
+G~/C G/D~ A/E~
+
+
+
+EXAMPLE using different melodic phrases from each starting note of the grid.
+
+G~/C A~/D A/E~
+
+
+
+Also, try improvising using any rhythm but starting your phrase on the notes of the grid. Have each hexatonic be 1 bar, 2 bars or 4 bars each.
+
+
+
+ASCENDING GRID: F; IC
+
+Try playing 8 notes of any hexatonic melody using the notes of the grid as starting notes. ;=/C FIB E/B~ E~/A D/A~ D~/G C/F~ B/F BolE Alb A~/D G. D'
+
+
+
+~~~~~~~~~~~~~~ ~
+
+
+
+~
+
+
+
+~ I l+ ,... I I I
+
+
+
+~e- .. ,
+
+
+
+~~~~~~~~~~~~~~~ ... ~=;=
+
+EXAMPLE using the same melodic phrase from each starting note of the grid.
+
+=: C FIB E/B, E~/A
+
+
+
+~~ lJ#J11J ~ I J 3 J J#£J JJ I iJP J iJ1J J I ~iJd JJJr- ~- •
+
+
+
+EXAMPLE using different melodic phrases from each starting note of the grid.
+
+=: C FIB E/B~ E~/A
+
+
+
+~ It
+
+
+
+:\1so, try improvising using any rhythm but starting your phrase on the notes of the grid. Have each hexatonic be 1 bar, 2 bars or 4 bars each.
+
+
+
+. : -I
+
+
+
+· ,.. '" :::
+
+
+
+APPLICATIONS
+
+c Try using major triads a tritone apart on tune 8 over the dominant chords.
+
+TUNE 8 (CD TRACK 13) I C
+
+
+
+Hexatonic AjE~ (F~jC) DjA~ (BjF)
+
+
+
+Chord
+
+5 BjF (A~jD)
+
+
+
+9 (A~jD) AjEb (F~jC) BjF
+
+
+
+13 BjF (A!7jD) AjEb (njC)
+
+
+
+G7 C-7 F7 B[1-7 Eb7
+
+17 Ajb (F~jC) DjA~ (BjF'
+
+
+
+21 DbjG (B~jE) BjF (AbjD)
+
+
+
+D (-7
+
+AjEb (njC) BjF
+
+
+
+alt.
+
+29 AjH (F~jC
+
+
+
+Hexatonics in parenthesis create a higher non'""", of tension.
+
+
+
+B~
+
+TUNE 8 (CD TRACK 13) I B~
+
+
+
+B/F (A,/D) E/Bb (m/G)
+
+e·~~~~~~~~~~~~~~
+
+3,\ (-7 F7 B~1'l F-7 B~7
+
+Eb/ A ((/F:) Dt>/G (Bb/E)
+
+
+
+~.\ A7'o9'D13 EO D-7 G779
+
+B/F (Ary/D) Dp/G (B~/E)
+
+
+
+(-7 F7 D-7 G7
+
+Eb/A ((/F~) miG (B~/E) B/F (Ab/D)
+
+~
+
+
+
+-- • ~
+
+E-7 A7 D-7 G7 (-7 F7
+
+B/F (Ab/D) E/B~ (m/G)
+
+
+
+• B7~ (-7 F7 Bb~ F-7 B~7
+
+
+
+E,/A ((/F~) Dr/G (Bb/E)
+
+
+
+It A7~9b13 b~ EO D-7 G7r9
+
+B/F (Ar/D) Dr/G
+
+
+
+t.. (-7 F7 DO G 7 alt.
+
+B/F (A~/D) B/F (Ar/D)
+
+
+
+(-7 F7 (-7 B711 F7
+
+
+
+Hexatonics in parenthesis create a higher degree of tension.
+
+139
+
+1
+
+
+
+
+
+Chapter 5
+
+
+--------,
+
+TUNE 8 (CD TRACK 13) I H
+
+
+
+, Hexatonic G~j( (EDjA) BjF (A~jD) e 7 Z 7 7 7 7 Z 7 Z Z 7 7 7 7 7 7 2 7 2 2 2 2 7 7 7 7 2 7 7 7 2 2 G-7 Chord FL'. (7 (-7 FL'. F7
+
+
+
+, B~jE (Gjm) A~jD 5 (F jB) 7 7 Z 7 7 7 7 7 Z 7 7 7 7 7 7 7 2 2 7 2 2 Z 2 2 7 2 7 2 7 7 2 I 2 E7~9~13 A-7 D7~9 B~L'. B0
+
+
+
+, G~j( 9 (E~j A) ArjD (F jB) 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 Z 7 2 2 2 2 7 2 2 2 7 7 7 2 7 7 G-7 (7 A-7 D7
+
+
+
+, 13 B~jE (Gjm) A~jD (FjB) G~j( (Et>jA , 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 2 2 2 2 2 2 2 2 7 2 2 2 2 2 7 B-7 E7 A-7 D7 G-7 (7
+
+
+
+, 17 Gl>j( (E~j A) BjF (A~/D 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 2 7 2 2 2 2 2 7 Z 2 7 2 7 2 7 FL'. G-7 (7 (-7 FL'. F7
+
+21 B~jE (Gjm) A~jD (F jB)
+
+
+
+~ 7 7 7 7 7 7 7 7 7 Z 7 z 7 7 7 2 2 7 / 2 2 2 2 2 2 7 2 2 2 2 I 7 E7~9~13 B0 A-7 D7~9 B~L'.
+
+25 G~j( (E~j A) A~jD
+
+
+
+~ 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 2 2 2 7 2 2 2 2 2 2 2 2 2 2 7 I 7 G-7 (7 A0 D7 a lt.
+
+29 G~j( (E~j A) G~j( (E, :.
+
+
+
+~ 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 2 Z 2 2 2 2 2 2 2 2 2 2 2 7 7 7 4 G-7 (7 (7 FL'. G-7
+
+
+
+Hexatonics in parenthesis create a higher degree of tension.
+
+
+
+The sixth hexatonic is two minor triads a whole step apart.
+
+EXAMPLE: D-/C­
+
+D-jC­
+
+
+
+~ =teE -r:: ~ J r­
+
+
+
+This is a very common hexatonic and can be used over many chords. For example, D-/C- fits over C-7, F7, A0, bl'l7 and B7 altered.
+
+
+
+: • • , .... 'r .... .. "...
+
+'" ,
+
+D-/C­
+
+
+
+,'., i j - J j J J J J J J J f J J J c r f J j ~ r J r
+
+
+
+,3 ~~ iJ j J i J J '3 i J J J i J J ; [ r E ~ [ E t ~ F
+
+
+
+7f • . . . P " ' . . . l IJ ITI.
+
+
+
+=4 ~6 J J J J J J J r = r r ? r .~
+
+
+
+~,8~~b~g ~r ~rf~r§ . . ···rgfjf~E~l~r~! ~p ~r· ef J p 7 j~.~~J~J~J~~~~. . . .
+
+
+
+*" .-~ OJ i -: ; " s. .• ~ - ~ J j tt ~ J J J . J J J J J
+
+
+
+~... • · J oJ J r L F r J ~ _ ~ 5 J J J J /' ~
+
+
+
+mm •
+
+~ ... ~ ..
+
+
+
+tt
+
+
+
+
+
+Chapter 6
+
+
+D-/C­
+
+
+
+¥4 J LJ J J J J r r r j E: F t J
+
+
+
+f2;~ E Err L r r 1 rEf f J J J 3 d J J J J :
+
+
+
+f2;~ jJ Jk] J J E F Sf iJ j J C{-f r c: r [fHJI-it ~
+
+
+
+-h. r=f:=.-~H¥#tt-R JJ J J J ) J~ . - ­ : - Jjil>£tEJ ~ . C F ~ f9Ycr-=---:=H=-= _.. ~m=
+
+
+
+~ ] 1 j 3Ef Err! fl-@FtL r r_.=...::::-~._.m . ~
+
+
+
+~#W=t r f j r f ~lll=1=J=~==~ ~-- . ­
+
+
+
+3'. . .. .- ~ r ~ r f f ..._._.
+
+
+
+f~' J ¥:B1£ifiFcr r::e#H~=} 2 :: - --==-.c._. [ !
+
+'~f f; r IT r r jUPFf-w J J J._.mm . ­ :
+
+
+
+f~~ f J J J i J J 3 erE j E r L f r f d F
+
+
+
+~
+
+
+
+t! 53 J 2 J J J ] iJ J : [ r r J c F[} r r r r F ;
+
+
+
+6'
+
+
+
+~~~OO'm~f r [ r c r f; [ r F r t~ 0> II if : J ] .r J J J
+
+
+
+I ­
+
+
+
+D- c­
+
+
+
+49 -F-­
+
+
+
+",' I fll­ a 1 ! • 50 I I 1 ! - I
+
+.) I T I I •
+
+
+
+,~. i 3=i:j 1 J J = ~ ! F~~~ j j ~ ± j; err 1 • C t (' = J 53 rS~~
+
+
+
+i I I I I I
+
+55
+
+
+
+I I -
+
+
+
+" ..." • - II 1
+
+
+
+,5:. [ IT L f ~ E E r : r f F r f [ E [ ret f f r [
+
+
+
+,5;~ J .. J J c r [j i J ] J [ [ r J r r [i [ c E J
+
+
+
+
+
+D- c­
+
+
+
+f2~" E E r i ( r E ; f r r J r r r J f r r J • J ~ 3 F
+
+3
+
+
+
+5
+
+
+
+i~" E f AI rEg r f r r E • £==J J J J J J J J- J ~
+
+
+
+~*8~~ IT E r -J E F F f E !' r r:r r r r j J J J fJ j ] j J J J j
+
+
+
+f9~~ iH 3 fJ J J iJ J J [ F (j r r r ref f &L-~ PI f;
+
+
+
+f'~" f f r r f fEr E fEr err! [ ~ r f J j J J J 3 J ) J1
+
+11
+
+
+
+f':~ E E f; E E f; tEE f [ r t:J ~ [ r~' J J J J_ i J J J 1) I
+
+
+
+F t; E E r f F r r f J J j ] " J J J j J J 1 J J J 3 J J ~ J 44~,'
+
+
+
+I:)~~~'=~
+
+
+
+'- 111
+
+
+
+t ~"&~ -fJ J J1 J3 J i ] rE r r[ r rJ ( f E J F ~ J= J j J j J
+
+
+
+L
+
+, -~ 6 , ~ ..
+
+11
+
+l"
+
+~ p-
+
+-W.I.
+
+1_
+
+11
+
+t
+
+
+
+, .~
+
+t
+
+
+
+..... J J J J J J J J J J J ~
+
+J 3 J ~ J J j J J 3 J J J J -~ ~, , 6?-. s
+
+L......J-E
+
+~~- f-J J J J J 3 3j J-J ~ F_lr E F { r E f_f r ~;54~-.
+
+
+
+,. ~f¥~ ~=+r r rlE E ff J J jJ Dill J J J33 J J go ~ 49
+
+
+
+
+
+I
+
+
+zt "I
+
+•
+
+
+
+~
+
+
+
+B~-/A.,-
+
+
+
+~~~~;b~t-*r€Pg~-~~~~--=--= 2 .. __ r i . . t
+
+
+
+~,,~gJfi~fJ j-J~gEfc !lPfd._~ _
+
+
+
+~~¥=4{f-EF~~--==-c:~~ •
+
+
+
+'-~*.==~g€4=~~~~~=.:c.~ ..­• . t]= ~~---+-=-=--Lrli =~--'------ ....... --­
+
+
+
+~;r,-u=t--~~~£J¥--M-j"-'E-- .•-- -.::;=~ . ~ i ~J=-----=J::--7J= j=-----­. J:==E ~ F
+
+
+
+_fll~lf~~=rr-ftu~~~.-~~
+
+
+
+~£~fr:j~~lI~c:· 8 ~
+
+
+
+'=~. flJ.lftJ3.·Fff3t~~:dJn~¥~
+
+
+
+.~t¥W=tFf=Ett-f¥=£4 J] EtE;1"'E=~
+
+
+
+~~---~ ~~ 3 E fE.;i~Ef¥E;r --..J - -­ f raE e Eta==,
+
+
+
+0?~T=--=--=~E-t;=+==! iLLtEJ 2 .-. - · - -· -·- -----------6 - - - _...: ~. r f r· fir < _~12 E!-t--~~ f .---- : § --. -----.--~.----~ ~~ J :r=~;::3 J ]-----===tl _____ . .
+
+r F-_e±j - J ~~
+
+
+
+L n c1
+
+r lC r gf [r EttL:_~ , , - sd ; ! ! ."""".... . -~!;4] ~f C I'
+
+
+
+J r [ r j J J J j J J j j J J J J J J J j J J J #I~\~ J
+
+f
+
+
+
+L
+
+
+
+=~i"¥}itffn J 3 tfit£J Mg fttrtg #Ib ~
+
+8
+
+
+
+=- I c IT [ _ 1 E E~ifti J Ju] J IJ Jli #'b'
+
+
+
+-$I --~.. i iJ~] ~ 6 t: fJ F~ E: E2:t #I##J r c j J .,L!L WW J-4ffJ --
+
+
+
+~. s r r E!- [ r L.i JJ ~ J g J J S W n i W JTfJJ11 #'##~,i
+
+
+
+r r #'##~,i j J J j 3J f:; F f ~ n J J J J il J j J f J J ~ J J r r
+
+
+
+~-=-- '3 E E r 1= Err r ~:= OJ J ill J ~ j i~ J a iJ d J. ~I##~,t ~-. J J ~ hrJ J ~ .~r- • •
+
+
+
+L:­
+
+
+
+
+
+Chapter 6
+
+
+G#-/H­
+
+
+
+,\#1 ; J j lj J j J[r [ ~ [ · §fE E r r~~=m-p~r~A~f~~
+
+
+
+,6#b f fer r t FE r r [1 r r F 1 J 3lJ j J ~ ~ J
+
+
+
+J ~ J J ~ .</ J J J J J J J J J J J J J J 3 J J J J ~#~ti
+
+
+
+11
+
+
+
+f49- c-f) J J J J ill J J J J J ~ J J j JCL-fJ L E fi E j C
+
+
+
+2:: r [i - j J fJ J ] d ; J J J J J JJ J J ) J d ~ ##~,' @ J ~.-II
+
+
+
+I .
+
+
+
+5
+
+
+
+~J il J J fJ JJ j==J J [ r==t JEt rn r FEn f
+
+
+
+L
+
+." . .
+
+-
+
+
+
+-r r r[ r t r j J J Q J j J J 4H J J§ J g :9~ l _ ~-r[ ~
+
+
+
+~ ~? i . g, Ii J J J J J t J U J £ J J Q t r f ~ i~ 3 ffi b j J L r r Y
+
+-,j
+
+
+
+
+
+D-
+
+
+
+
+t J J 3 i J J J J J [c F; F(-; c F [j J :J J L F
+
+
+
+-l ~ J ' J. . . . ~ , J 3 ~ d ].. ~ r C F C ~ r r E sm j j [ . . . . ~ . . . . : r r . . . @ in r f
+
+
+
+~6 f f; r G r r [ r r F E[ r; J J J J J ~ ~ J¥ [
+
+
+
+I 7 rJ.l - I - CI r:i _ -- . . . . . if#­ ~ ~ •
+
+tJ .,
+
+
+
+9
+
+
+
+~" ; J J :J J J J J E[ r FeE [i C E E! E c E e f f f n E1
+
+
+
+f f f f; f r r · c r 8 E [J [ r (1 J J J J} J J J fJ C f II
+
+
+
+J j E J J J J J 3 1 t j E f b~ ~J J J J J J ] j J J
+
+f
+
+
+
+JJ J J JJ J J J jJ J J : r j r j r ErE [~
+
+
+
+r nr r f 8 E r f~ J J J J J~::J j J J il J 3-=0/
+
+L
+
+
+
+fi .~ J J J J JjJ J ~ J J J J r [ r . :5 . J [ [ [H ~
+
+
+
+6
+
+
+
+:J f f rJ [ f [1 Err r fJ J J n ] E j J JJ J J j J:,'
+
+n ~
+
+
+
+-+1 J J JJ J a J] 11 a J i J J J erE F [ f c,t E n r i': 1?
+
+
+
+!, =-. : : :3" [ e rJ [ FEr J J J ] J ] J J i j J J J J J J
+
+
+
+DESCENDING GRID: D-jC-
+
+Try playing 8 notes of any hexatonic melody using the notes of the grid as starting notes.
+
+F~-jE- Bl,-jA,- B-jA- C-jB~- O-jB­
+
+1
+
+~ ......
+
+tJ v~ '-J
+
+
+
+~ ...
+
+tJ '-,
+
+
+
+,
+
+----t­
+
+tJ v " :fI"
+
+! ,
+
+
+
+,
+
+tJ
+
+
+
+'"
+
+tJ "
+
+
+
+1\
+
+tJ
+
+EXAMPLE using the same melodic phrase from each starting note of the grid.
+
+D-jC-
+
+
+
+EXAMPLE using different melodic phrases from each starting note of the grid.
+
+E-jD- F- jb-
+
+
+
+Also, try improvising using any rhythm but starting your phrase on the notes of the grid. Have each hexatonic 1 bar, 2 bars or 4 bars each.
+
+
+
+ASCENDING GRID: D- jC-
+
+Try playing 8 notes of any hexatonic melody using the notes of the grid as starting notes.
+
+D-jC- C-jBb- B-jA- B,-jA,- A-jG- A>-jG,- G-jF- E-jD- D~-C=­
+
+,..,
+
+· -
+
+· -,
+
+f) V 'OJ' e­~e- 'OJ'
+
+•
+
+_ fl
+
+· u
+
+,..,
+
+- --­ _.
+
+D
+
+4t­ 'OJ'
+
+
+
+
+
+I
+
+
+t)
+
+
+
+· ,..,
+
+.'
+
+.,
+
+· -' u "'.
+
+e­ 1+ "'.
+
+
+
+,..,
+
+-
+
+u
+
+EXAMPLE using same melodic phrase from each starting note of the grid.
+
+D-jC- G-jB- C-jBr
+
+
+
+EXAMPLE using different melodic phrases from each starting note of the grid.
+
+D-jC- C-jB,­
+
+!""
+
+
+
+Also, try improvising using any rhythm but starting your phrase on the notes of the grid. Have each hexatonic be 1 bar, 2 bars or 4 bars each.
+
+
+
+. I
+
+
+
+
+
+APPLICATIONS
+
+
+c Try using this heaxatonic on tunes I, 2, 3, 9 and 10. Please note though, that any of
+
+the hexatonics can be applied to any of the tunes and progressions in the book.
+
+
+
+TUNE 1 (CD TRACKS 3 f27 4) I C
+
+
+
+9 A-jG- G-jF- D-jC­
+
+~'~~/~~Z~Z~~/~~7~z~~/~~r~=--~z~Z~~/~~z~Z~~/~~z~z~~/~~I~~/~~z~Z~~/~~z~z~~1 . . .
+
+C 7 sus B,7 sus F 7 sus
+
+
+
+TUNE 2 (CD TRACKS 5 f27 6) I C
+
+G-jF­
+
+~~:;: ~t~l.~7J~Z~Z I ~/I~Z f f f f : _ ~ ~ +. . ~ . . . = / -7 ?~Z ?z~/ : ~z~z ~z = . . ··. . · . z.· J J L · •. •. •. .. •. •. •. •. l.·.·. . . . .•. f~ ~ ~ f f , , J~Z~Z~ZJ~ZL]Z : ' f f 'z..::~~ , I L Z f J f f I ,-'///
+
+B:>7sus
+
+
+
+sus
+
+
+
+25 G-jF­
+
+TTLL TZ TZ TTTZ ,2 , Z rrL2 7 7 7 7 7-' .7 Z 7 7~ 7 rrrz Z TTZ L ,7 2
+
+B~7sus
+
+
+
+TUNE 3 (CD TRACK 7) I C
+
+F#- jE- G-jF- 'Hiili(
+
+
+
+~Il :7 :7 :7 :7 :7 :7 :7 :7 :7 :7 Z :7 :7 :7 :7 :7 2 7 7 7 7 7 7 7 2 7 2 2 7 7 7 7 E-6 9 E 7 alt.
+
+B-jA- F- jE~-
+
+
+
+~ :7 :7 :7 :7 :7 :7 :7 :7 :7 :7 :7 :7 :7 :7 Z :7 7 7 7 7 2 7 7 2 2 7 7 7 7 7 7 7 A-7 D 7 alt.
+
+A-jG- D-jC-
+
+
+
+~ :7 :7 :7 :7 :7 :7 :7 :7 :7 Z Z :7 :7 :7 :7 :7 7 7 7 7 7 7 7 7 2 7 2 2 7 7 7 2 II G-7 B 7 alt.
+
+
+
+TUNE 9 (CD TRACK 14) I C
+
+G-jF- B~- j AD- F-jE~- A~-jG~-
+
+
+
+&e :7 :7 :7 :7 :7 :7 :7 :7 :7 :7 :7 :7 :7 :7 :7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 / tJ F7~9 DO G7D9 CO
+
+E~-jm- F#- jE- C#-jB- E-jD­
+
+
+
+£ tJ :7 :7 :7 :7 :7 :7 :7 :7 :7 :7 :7 :7 :7 :7 :7 :7 7 7 7 7 7 7 7 7 2 7 7 7 7 7 7 7 E~7~9 B~0 A~0 m7~9
+
+B-jA- D-jC- A-jG- C-jB~-
+
+
+
+& :7 :7 :7 :7 :7 :7 :7 :7 :7 :7 :7 :7 :7 :7 :7 7 7 7 7 7 2 7 / 7 7 7 7 7 7 7 7 II tJ A7~9 B 7~9 F#0 EO
+
+
+
+TUNE 10 (CD TRACK 1S) I C
+
+A~-jG~- B-jA- F#- jE- A-jG­
+
+
+
+~Il :7 :7 :7 :7 :7 :7 :7 :7 :7 :7 :7 :7 :7 :7 :7 :7 7 7 7 2 7 7 7 7 7 7 7 7 7 7 7 7 AP~9 E~0 q0 F#7~9
+
+E-jD- G-jF- D-jC- F-jE~-
+
+
+
+~ :7 :7 :7 :7 :7 :7 :7 :7 Z :7 :7 :7 :7 :7 :7 :7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 B0 E 7~9 A0 D7~9
+
+
+
+, C-jB~- E~- jDD- B~-j A~- G-jB­:7 :7 :7 :7 :7 :7 :7 :7 :7 :7 :7 :7 :7 :7 :7 :7 2 7 7 7 7 2 7 7 2 2 2 7 7 7 7 7 II GO C7~9 F0 B~7~9
+
+
+
+, - 'I .
+
+
+
+
+
+Chapter 6
+
+
+TUN E 1 (CD TRACKS 3 er 4) I B~
+
+
+
+TUNE 2 (CD TRACKS 5 er 6) I B~
+
+
+
+17 O-/B- n-/E- B-/A- E-/D­
+
+TT 7 7 7 7/ Z 71 T 7 T T Z 71 r T T Z 7 7 TZL rz TTLZ T 7 T 7 Z 7 7 .t'l 7 ,7 7L7~ ..
+
+E7 A7 D7 sus G7 sus
+
+
+
+25 A-/G­
+
+
+
+(7 sus
+
+
+
+TUNE 3 (CD TRACK 7) I B~ 4
+
+
+
+F~7 alt.
+
+
+
+B-7 E7 alt.
+
+
+
+'-­ A-7 C::7 alt.
+
+
+
+TUNE 9 (CD TRACK 14) I Bb
+
+
+
+EO A7~9 DO G7~9
+
+A~-jGb- b-jD,­
+
+
+
+'-­ CO p D9 B,0 Epb9
+
+E-jD- B-jA- D-jC­
+
+
+
+'-­ G~0 q7~9 F#0 B7 b9
+
+
+
+TUNE 10 (CD TRACK 15) I B~
+
+
+
+F0 B~7'9 E;:I0 A,7~9
+
+
+
+C~0 F~7~9 B0 E7~9
+
+D-jC- F-jEI>- C-jB,- b-jD,­
+
+
+
+A0 DT,9 GO C7,9
+
+
+
+.-, I
+
+
+
+TUNE 1 (CDTRACKS3eT4) I E~
+
+
+
+TUNE 2 (CD TRACKS 5 eT 6) I El>
+
+
+
+O-jB- F~- jE- B-jA­
+
+
+
+E7 A 7 sus D 7 sus
+
+25 E-jD-
+
+
+
+G 7 sus
+
+TUNE 3 (CD TRACK 7) I E~
+
+D­
+
+
+
+E­
+
+
+
+TUNE 9 (CD TRACK 14) I E~
+
+E,
+
+
+
+,­ B0 E7~9 A0 D7~9
+
+
+
+'­ GO C7,9 F0 B~7b9
+
+
+
+'­ Eb0 Ab7~9 C:!0 F~7~9
+
+
+
+TUNE 10 (CD TRACK 15) I E~
+
+
+
+CO F7~9 B,0 Eb7~9
+
+
+
+AbO D?7 b9 F~0 B 7 b9
+
+
+
+EO A7~9 DO G7~9
+
+
+
+
+
+CHAPTER 7
+
+
+The next hexatonic is major over minor a whole step apa11,
+
+EXAMPLE: B~jC-
+
+BbjC-
+
+
+
+You can see how this hexatonic is commonly used because the B, triad starts on the 7 th of C minor and spells out the 7 tll , 9 1h and 11111 of the C minor chord. B,/C- can be used over F7sus, E,~7, A,t;.7, F-7, B,7sus and AO.
+
+
+
+'I
+
+
+
+~ 1
+
+.'-. i ~i1 j J J i J J Jf J J : c r Ff ( F Pi F
+
+2
+
+
+
+~.~~~~~~ ....... '
+
+
+
+'0 [ r r f r § r F F
+
+
+
+$"ECEr[rc- tEcfrCcErf "J OJ
+
+
+
+Uy
+
+
+
+15
+
+
+
+17 ol o o 4/
+
+
+
+20
+
+) 7. WY
+
+
+
+QN 21
+
+
+
+23
+
+
+
+~ ~
+
+~" i J J J J J J j [ r L f : r r; E ~ ~ ~ ~
+
+
+
+27
+
+
+
+29
+
+
+
+./I..
+
+
+
+,35 • .II.. _ I 1 I I I I J e, .
+
+
+
+U l J I I l ...J • I . 1\ I ('!:. • ~ I I I J
+
+u i I • I 1 I I I
+
+
+
+Lf.
+
+
+
+; n J J J J fJ J J fJ J J i j J J J J J J ~ J J J J J J J 4:£'
+
+6f.
+
+
+
+OV
+
+
+
+r [ F r f J J J ] j J J J J J J J J J J J ~,
+
+LV
+
+
+
+FJ J J J J J4J j J ] J J f-r f r [ r~
+
+mmmmm • mmmmmmmm
+
+G-C f r rEf iF} ~ i J J~. J J J J J J c' 1c:v , r
+
+
+
+r [ r f E [ ffi r J J J ] j J J ] J J J J ~j
+
+
+
+I..
+
+
+
+B,
+
+
+
+. - I I r
+
+l J I I l I I I •
+
+51
+
+
+
+53
+
+
+
+~ '" i-~ j iF L I • I I 1_ I
+
+
+
+~) k f [ C-f E r :rf=r=tff [ E J t [ [;-f~"-r~r~f~···~~-
+
+
+
+~5:~ j 113 OJ-B J 1 J=1 J J fif~~ J Jfc r rl-i] JJ- 0'_"
+
+
+
+~5:~ e E (1 L E ..; r r r: r G r; (-[ f J L t b J [~r; n
+
+
+
+~5;~ ~l J J J J J J f J J ill f J J l j J J J [ r l f
+
+
+
+~6;~ L rEf r f r; r E r 1 L r f f [ [ l i r f r 1
+
+
+
+.. -
+
+.--------------------- ..
+
+............~----
+
+,.-------------------- ...
+
+
+
+,,",
+
+
+
+99 Cmmmmmm .-_. J 3 J J ] ] f J :i:l:jJ G . . . [ E} . 8:
+
+J J i J J J J J .. J J ~~,
+
+
+
+. . 89 \I II ., •-..
+
+................
+
+
+
+.......... ~ ---­r I I - I r-r- I
+
+
+
+. n i; ~ J f j J J j J J J r ru' r r r E C FfiE r M: ~~ . , l'
+
+L
+
+
+
+' I~ ::g 8 [ r f [ E [1 r r r ~ fJ J J J J J J fJ J) d J ~ J 9:
+
+
+
+1-.
+
+
+
+B;>/C­
+
+
+
+=t:, i J ] J i J ~ ] j J J J f J J J C E r -J Err -; r
+
+
+
+t~h jJ J J fJ J J iJ J ) : j J J [ r pi E r [1 F
+
+
+
++h f err € f if r j E [ E F; f c! ( [ F; F IT IT E
+
+5
+
+
+
++= i3 ] J fJ j-~ J J J Err; E [ ; r r o~ C tf e; j E IT E
+
+
+
+"~h E i c r f IT [1 E r L r E E E J r err i j J j J JJ ] £1
+
+
+
+'~h j J 3 J f J J J L [ [1 C F [ tee dt t r ;;j "- • ~J'-~ EJ'-fEc;el
+
+
+
+"~h E IT r r C E fj E E r f [ r E:i [ [ r J J J 3 J ~~ J J J A I
+
+
+
+£
+
+
+
+J j J J J J J i E J J-,; : H J J J J J j il d g \? J ~
+
+
+
+4'.' CCj J J j J J J j D :J J f j J J f J J J C E r! F ?
+
+
+
+7
+
+
+
+11
+
+
+
+| , 1 T - Mla f ji 2 i ol i . | @ N AL e a1 | f. im,L NG N L G - ) 73 o B "l o I . i i i 10 r | —% *H YER L iy Vil | [ ol q ' N L el J ji ML N 0N rv ol n b . o L_MD 1e] BEN il has HEL ] » ) '1%4 » o ' 4 l | l Bl | ) H|\ el . L L] || | | S N v S N & — a . . 10N | | e . il ' LY [ . T ) 'y ) E E. LY H i l fi . N L J T Te N A » ] 8 . | o \U L ‘ 0 [t | - D|D K T N K. it [ J M ] i _ T S 8 Y 4 I N 4 « | | | e | N ol L] BEL — S e i | | q Y N ] ' y BB ] H I A ,-j L | 10 » o i ol || gl
+
+B * c IDID ey BE. R N L I.N L e Y o t x l L I Y . N 1) ol Y i | NIl [l e A N e N | 158 ] — [ B ] EL TN | N ) ol [ Wl N S o L'l e L . R e LI . ul | “ ( M ! R
+
+
+
+3
+
+
+
+t~~~~~~ f B f 7 E r Lt [ f r t [ r r J J J JjJ J J J
+
+7
+
+
+
+~~~~ jJ J 3 J J ~=~~~~~~~~~~
+
+8
+
+
+
+'~~~~~b IT lIT..! E r Pi [ r FJ r f U i ] J J J J J ] [J J~~;J.~
+
+9
+
+'~b&~~& J J 3 J iJ JJ J JJ J E [ r-j' t [ ftC; r IT; L f rf ff
+
+
+
+,._ .................- -­
+
+
+
+-j~#~1 f] n ruler fit; j J J F fO U ri I f-U f!:./L l
+
+
+
+it b r [-(oJ r ~ fj ( F G E} tt J~J Jl E [ FJ fJ J QJ
+
+
+
+I .....
+
+
+
+J Err T [ r r f F F r F [ F E f #1:, ,?= j J] J 3 L r L
+
+
+
+if! ~-EEEr[~ rf - ~ j ~ J J J JJJJJ1JJJ J ~ ~ r ~
+
+
+
+LL
+
+
+
+# J j J J . . . . . . . . .
+
+
+
+,~# J J J J J ] J J i ~~~~ (F ric [1 ~"F E E~fft~U 11
+
+
+
+,'#11 C t f f C j r ; L ~ E f [ r rJ [ E r J j J J J i J J J tJ II
+
+
+
+J ~J J ] J J J J J a J J j J a J J J ; J J J J J #r'
+
+
+
+fa J a fJ J 1 J J J ~ ~.~ F J J ] J ~J a j J J 3
+
+
+
+ri-; t J fJ J 5 ~JJ J J ; j J r E [ r JJ J 3 ( b[; c E
+
+
+
+a' J [ J C r [J J j J 1 J J J J j J Jd J a ] J J J J J l] J #
+
+
+
+fJ 14 J) iill J) J j ] J:fl J J ~ r[; ErtlE r Ei #6'
+
+
+
+n J ~ ~,' I :... E r F j [ r r f J J j J j J J J J J J J j 4 J J
+
+
+
+I .
+
+
+
+D­
+
+
+
+~' j J J J iJ J J f j J J E r f J Err J : E r F r
+
+
+
+3
+
+
+
+•
+
+
+
+~9 J J J J ~ J J J f L r r r E ri r [ E m EIT f& rEf f U
+
+
+
+~'0 E f f f f f F r r IT r r ErE; E F r f J J J J J J j J fj
+
+11
+
+
+
+J J i J J J J J J ~ ~, oJ == J J J J fj J 3 J J J J j J
+
+
+
+6
+
+
+
+LL
+
+
+
+DESCENDING GRID: B~/C-
+
+Try playing 8 notes of any hexatonic melody using the notes of the grid as starting notes.
+
+B/C=­ E/F=­ A>/B~- A/B­
+
+
+
+EXAMPLE using the same melodic phrase from each starting note of the grid.
+
+B~/C-
+
+
+
+EXAMPLE using different melodic phrases from each starting note of the grid.
+
+Bb/C­ C/D-
+
+
+
+Also, try improvising using any rhythm but starting your phrase on the notes of the grid. Have each hexatonic be 1 bar, 2 bars or 4 bars each.
+
+
+
+ASCENDING GRID: B~/C-
+
+Try playing 8 notes of any hex atonic melody using the notes of the grid as starting notes.
+
+B~/C- A/B- A,/B~- G,/A,- E?/F- D~/E,-C/D­
+
+.1<:
+
+T~
+
+:J7
+
+tJ [TO '-.~ elfe­
+
+
+
+1'1
+
+U
+
+
+
+,..
+
+IT
+
+7':
+
+~
+
+U
+
+
+
+I'J.
+
+
+
+
+
+II
+
+
+........
+
+U 'll
+
+,..
+
+n ...... _.
+
+U 17~ ....J ... '-~
+
+
+
+,
+
+7(
+
+-T ­
+
+~ "
+
+tJ <:. ....
+
+EXAMPLE using the same melodic phrase from each starting note of the grid.
+
+B~/C- A/B- A,/B,- G/A­
+
+
+
+, fiDJ J ij~J I d J JD jtJ] I ,jJd ]~!~ J] I f3 J]m~
+
+
+
+EXAMPLE using different melodic phrases from each stalting note of the
+
+BI>/C- A/B- A,/B,- G/A-
+
+
+
+Also, try improvising using any rhythm but starting your phrase on notes of the grid. Have each hexatonic be 1 bar, 2 bars or 4 bars each.
+
+
+
+. --,
+
+
+
+
+
+Chapter 7
+
+
+APPLICATIONS
+
+Apply this hexatonic to any of the preceding tunes as well as tunes 13 and 14.
+
+
+
+TUNE 13 (CD TRACK 18) I C
+
+Hexatonic BbjC- (FjG-)
+
+
+
+~{l Z 'T. ? TrTZ rTL7 77 7 71 Z Z Z 2 , 7 7 , 7 7 2 'I Z TTL rZLL , , , 'I r "' T 7 7 Z 7 7
+
+Chord C - 7 Dorian
+
+
+
+*,- , 9 Ai1jB~- (E~jF-) ' Z , 7 T 'I r '7 T , 7 ' 71 rTTZ 7 rTZ //// rTZL B~-7 Dorian
+
+
+
+r 1 z 7 T 7 7 TTTZ 'I
+
+A~-7 Dorian
+
+25 Ejn­ (BjO-)
+
+
+
+F~-7 Dorian
+
+33 0 jE­ (AjB-)
+
+
+
+41 (GjA-) CjD­
+
+
+
+D-7 Dorian
+
+
+
+~. :liiIi
+
+
+
+TUNE 14 (CD TRACKS 19) I C
+
+rlexatonic B/O- (F~/G~-)
+
+
+
+~ Z 7 Z 7 z z z z ~ 7 Z Z 7 z 1 Z / Z / 7 / 77/ / I / / ZZtt 77 J / Chord C#-7 Dorian
+
+9 A/B- (E/F~-)
+
+
+
+Dorian
+
+<] G/A- (D/E-)
+
+
+
+A-7 Dorian
+
+25 F/G- (C/D-)
+
+
+
+G -7 Dorian
+
+
+
+=z=.L..~ =z..:z.~ " J 7' 7' 7' , , '--L 77 e L " F " , [ . . . L . . . . ' E... , r 7 r 7 TL -7 L FT---Z-~ m t
+
+~ 33 Et>/F- (B~/C-) "r ,. ~ , , ,--.L r z l
+
+F-7 Dorian
+
+
+
+4 Db/b- (Ab/B~-) ,--Z~ 7 7 T 7 T 7 T 7 L T T , L L . ' Z , Z , Z/-T ... z z-7~ z z z z=7:T7 7 7 / / 77" , r L J.;=~ ,7 ...
+
+Eo-7 Dorian
+
+
+
+. " -I
+
+
+
+
+
+Chapter 7
+
+
+
+
+TUNE 13 (CD TRACK 18) I Bo
+
+Hexatonic CjD- (GjA-)
+
+
+
+Chord Dorian
+
+9 B~jC- (FjG-)
+
+
+
+C-7 Dorian
+
+
+
+Dorian
+
+25 G~jA~- (mjE,,-)
+
+
+
+Dorian
+
+33 EjF~ (BjG )
+
+//<?J • . / /// I ,T'. 7=::= _ , T 7 7 ·~····77771 77 2 TTZ
+
+
+
+DjE (AjB)
+
+rT22 TTr2 rrr7 7 7 7 7 77 J1'
+
+rT7
+
+E -7 Dorian
+
+
+
+TUNE 14 (CD TRACKS 19) I B~
+
+Hexatonic D~/H- (A~/Bl>-)
+
+
+
+Dorian
+
+
+
+A-7 Dorian
+
+
+
+E~/F- (B~/C-)
+
+
+
+F-7 Dorian
+
+
+
+, ~ 'I
+
+
+
+
+
+Chapter 7
+
+
+
+
+(;~; ~. TUNE 13 (CD TRACK 18) I E~
+
+,~~ Hexatonic Gj A- (D jE-)
+
+
+
+Chord Dorian
+
+9 FjG­ (CjD-)
+
+
+
+G-7 Dorian
+
+17 (B~jC- )
+
+
+
+Dorian
+
+25 mjE~- (A~jBo-)
+
+
+
+E:>-7 Dorian
+
+33 BjO­ (F~jG~-)
+
+
+
+41 AjB­ (EjF#-)
+
+
+
+Dorian
+
+
+
+-...~ Ao/ B,- E~
+
+
+
+te~7~ =""" ~~~~~~~~ ..
+
+~ B,-7 Dorian
+
+G,/A,- (D,/E~-)
+
+II>
+
+
+
+-­~ //2
+
+• A~-7 Dorian
+
+E/F::- (B/O-)
+
+
+
+~~ • F::-7 Dorian
+
+D/E- (A/B-)
+
+
+
+.~
+
+E-7 Dorian
+
+C/D-(G/A-)
+
+
+
+~
+
+D-7 Dorian
+
+BD/C-(F/G-)
+
+
+
+t­
+
+C-7 Dorian
+
+
+
+CHAPTEH 8
+
+The next hexatonic is one of the most unusual ones~ It is two minor triads a half step apart and can be used over many chords.
+
+EXAMPLE: B-/C­
+
+B-/C­
+
+
+
+~ ~
+
+f
+
+
+
+B-/C- can be played over A-7, A0, F~0, F7, A77, B7, D7 and E?ll.7. Of course, context is everything! On some of these chords we are allowing much leeway. For example, when playing the over a A,7 chord, it sounds the major 7 as well as the ,7, which will work in certain circumstances. On an F7 chord, it sounds the :9 and the 79. Played over it sounds the :13, :5 and :9. On F:0, this hexatonic includes the ,13, q 13 and the ,9. See also Chapter 9.
+
+
+
+ChapterS
+
+B-/C­
+
+
+
+,4.. E f-t r 'E ~P(;-=-cE f [J e~Lf E f f] ,L~ IJ #J j
+
+
+
+s _ . L j Ad J f r [ r!~!r ~ j~ r­
+
+
+
+.. ­ ,
+
+
+
+~.6 C = E ~r IE E t r ~ f ~ E 2 ErE r]
+
+
+
+,.' J J J J #J J j J ; S ~ ~ #= ~ = f J ~ AJ ~ A r ~ ~ f f r ~ ~~ ............•........... ­" ! =====.==. A
+
+
+
+,'~, .. , [ E IT t,~ tEE f ur "l IT r F r qr -r r rOr
+
+
+
+it
+
+
+
+?G---<" ~ ~ r":-n ~=m. I" [1' ~ i\i;. erA r-f4+ Lt(;Ffj=E L -- \l j J ij ~ J ~ d j~<I ~ ~ d ~ 1 ;J .~.
+
+
+
+¥~~r=::r-m~c~rq~t~j~~q.~rJ~~~J~iiJ~a~Jg~;J~=:£j~.~iJ~i~J#~J~J#~JJnJ~J~9~~< .• . =-~-== . . . ~
+
+
+
+I."C: ::r m ~ c #
+
+
+
+. . . . . . . .. -
+
+
+
+I .
+
+
+
+25
+
+
+
+,2;~ -f j ~ 3 i&J J 5 erE pIa ~ 3 r r *r Pc E r f 9p *(; r t
+
+
+
+i f F; [1Ft; [F rj' (r C jJ~JiJJJ ~J 11JO: IT F
+
+
+
+'~b 11 ~J J J J!J ~j c F r! F 5 r r r LE- ~ F 29 • ~ ~ ~t!:ltl' ,. m •• •••
+
+
+
+1\ 35 !""" 1 i -I i .~!iIt~_- l~_
+
+.I ~ .. I ..
+
+tJ I • L 1 i ' I I-
+
+
+
+L£
+
+
+
+6£
+
+
+
+LV · . . . . . . . . . it q $ 11m
+
+
+
+B-/C­
+
+
+
+49
+
+
+
+53
+
+
+
+t9
+
+
+
+J J ~ J ~~, 99 # 1< ~ . . . . +J U # [c F W '1fJ~ In .. 3 ] £1 ~ . £3, ,iii · J ·!ij J
+
+~".. 3 1 D :; Bro
+
+
+
+miD iii J ~Ji;~j J1J J c r r~ ~[/r~F c rlff E [#r;IC r [j~ I
+
+
+
+~IJhJIJ1~i~~J~;~~i'~~~~~~~~
+
+69
+
+
+
+mmmmJJ #m ~I . [c r }
+
+
+
+L
+
+'....d
+
+
+
+£
+
+
+
+d(J J rJ 3 J J JJ 3 l £ 3J J [I IT r ~ [ F~ r; ~. q q q
+
+
+
+~~-= r [! r r4 r fW JI d q ] 3 J q J J J J J q il J ~ J~ ~ f'lJ:t
+
+L
+
+
+
+• I
+
+
+
+. I I I . ~".
+
+
+
+~1ld j J 3 td J J-Jd J J JJrJq] c [ E-r~c E Efft: r [ qq~~
+
+
+
+q
+
+a~[ [criEr [1 lJIJ J H j 3 j jj 3 fJJJqJqJJl~q:,' q
+
+
+
+•
+
+.- . .
+
+
+
+5
+
+
+
+11
+
+
+
+RJ J!3 j 3 JEri Fry r r [} [ r~ E f~ E r[; iN i OJ j q
+
+c:
+
+
+
+L
+
+
+
+J 43 J~J iJ J )Ud Jar 0 E:I'~t J J [ [Qr;!E [ rJ~~\4i
+
+
+
+I·­
+
+
+
+.. .
+
+
+
+3
+
+II I - 1""'--"""'1
+
+I I J.......I Ii.-i-_
+
+
+
+11
+
+
+
+
+
+E
+
+
+
+
+JriPA3.£J Jd £J~Jd~c r r~IC!rlrtIE rr-r #Ib'
+
+q ~ q
+
+
+
+9 q 4 4 4 q r t~ [I [I r e r r r Jd J J J J J# J Jdd*J d~d J #1##1
+
+'
+
+q
+
+
+
+Jq~JGJ~~··········~~~~~~~~~~
+
+
+
+;}r[ E [!f~ E! r [j! ~jb J lJdb JqJ J Jd~;b J J J JA J J ]#I#II~,'
+
+II ~ ~~ ~ *: *~ *c
+
+
+
+#1#11, , -- ....- .J. J~U-=t J a~ J~ J#~ J J? J~ J~ J4J~ Mig J 4 J q r e F!fq @ r~E;
+
+q ~
+
+[; ~'.:.z·:ti*~'i-~~~~~~~~~~~~~~~~~
+
+
+
+I :
+
+
+
+. .
+
+
+
+-
+
+
+
+r [qcqc [ [qr f f jd~J J Jd~J j jd) J Jd~9 J #\i 1
+
+
+
+cf bLi J JUdi jJ j j1J~Jd j L [ [~r~cr pi [ nipc f
+
+8 ~ -J ----I...-IJ
+
+
+
+r C~ r cr B [ r-~ [1 C U j J J~ J~ E [ r- i J J~ j~ j J ] J i ##n q q
+
+
+
+JTJi J j j~J]g J J J~M J j Jd~J f f f! f~C r fiqE~ r r r i ###6
+
+
+
+• J J~J~J J 9 ##!l ~ L L hpC F hI t:~r~PJ • .~~~ ~ oJ JP~· kl • + l ~ J ~ ' i l ~~L ~. ~g r •
+
+
+
+Jp iJ~ JP~ E r rU"~ r~ r r r C rqf f ##n i ~~ J ~ :;t~ ~ .~:;tLl ~ g ;--1 J j J 1 iJ~ J J fJ~
+
+
+
+:r:r [Iild1~ J AJ M J Jdd~J j Jd~~g J 3d~g~g J ##t i 1 I'
+
+
+
+L.
+
+
+
+F i !-,>
+
+
+
+7
+
+
+
+9
+
+
+
+11
+
+
+
+
+
+L
+
+
+
+
+J;£3 ~-J J J J 3#JP J 1m J/J#J Jill F~ J ~B ~~ J L
+
+
+
+l~n#tgJ JdJ)] lIJd 3 J J 3;3 ~ E [~c E rf!t~r Ei ~J
+
+
+
+t' E ~rE f IT; rr [1 II] J J J J#Ji3 J j J 3#J J il J#J <i J J
+
+
+
+J j,] J L
+
+t@#J J g#J J#J J J J#J,J i J~J,] J E'f r; E,eF! t'
+
+
+
+C:-/D­
+
+
+
+,7 i ] J J J ,J J J E: r r p[ 'f F F r [# c P ( r ~~ ef f E ~ # IT #
+
+
+
+~8 L ( F; E#f #f; ErE ~ r #f [1 J J,; J [ r E J £ ~ ,J #3 J
+
+
+
+,9 J J J ,3 iJ J J #[ 'f F r [ r #rJ r Pc r L ELS#E f FE cr ­
+
+
+
+f t f fS [ L E; #r #( E r L #[; r t #r r J J j J #J J J J m E
+
+
+
+~" i J J,J#J J J,JI'E [ fiE r#f T L r#[± E er!f f f f~ U
+
+
+
+~""- f f#f#E e f #[ ef Prj [ f #r!! [IIF If J J J ,3 i#J f E IT E -=1
+
+
+
+J \ J# 3 J# f J J J en L [1 c E t ; L Ell [!p EF £1 ~,
+
+#
+
+
+
+DESCENDING GRID: B-jC-
+
+Try playing 8 notes of any hexatonic melody using the notes of the grid as starting notes.
+
+3­ C­ C-jC- C-jD- D-jE,­ E,-jE- E-jF- F-jF~- F~-jG- G-jA,­ A,-jA­ A-jm- B,-/B­
+
+
+
+7 - - ---'--­ .­
+
+
+
+I' - -
+
+"_l' - - -
+
+'-.
+
+
+
+t. --
+
+-
+
+'-. - -
+
+
+
+1'. I
+
+- - -
+
+'-. - -
+
+
+
+1\
+
+- -
+
+fJ
+
+
+
+,.,
+
+-
+
+
+
+EXAMPLE using the same melodic phrase from each starting note of the grid.
+
+B-jC- C-jC- C-jD- D-jE,­
+
+
+
+~ E r rtr IT r rT IE r rT~E#r rj I Jj J J~E#r ri I J] J J~er rI
+
+
+
+EXAMPLE using different melodic phrases from each starting note of the grid.
+
+B-jC- C-jC- C-jD- D-jE,­
+
+
+
+~ E~E f; J J J#J I Jd J J,:J#Ja J I c~ U~cr rf If r f/c'r"U
+
+
+
+Also, try improvising using any rhythm but starting your phrase on the notes of the grid. Have each hexatonic be 1 bar, 2 bars or 4 bars each.
+
+
+
+ASCENDING GRID: B- jC-
+
+Try playing 8 notes of any hexatonic melody using the notes of the grid as starting note".
+
+B-/C- B~-/B- A-/B,- A,-/A- G-/A,- F=-/G- ~ F-/F=-E-/F-E,-/E­C ' , -
+
+.-. . -~-~-_u
+
+
+
+:=::z:n::
+
+
+
+---e---~
+
+..."
+
+I I I I I I
+
+,., -.. ~.. ..~~ .. .. ~'r--- .. . . . =hn= I ! i
+
+U I i
+
+
+
+
+
+i
+
+
+
+
+-. ...... ----- .--- ... ..a--­ .... ~~ I I ...
+
+"0­ ... ! .­
+
+
+
+.1'1
+
+
+
+EXAMPLE using the same melodic phrase from each starting note of the grid,
+
+B-/C- B,-/B- A-/B,- A~-/A-
+
+
+
+~ , ~ '~1 ~ ~.. :.. TLrJtt=~-=====jwJtt~tlB=t-@ .
+
+
+
+EXAMPLE using diflerent melodic phrases from each starting note of the grid,
+
+B-/C- B,- /B- A- /B,- A,- / A­
+
+
+
+t ~ J ill ~ J J Aft] *~ I, D; g J }FJ. ;~ ~q g;J tiJd J J J J 3 I k~~ ~ =t==;=' ____ ..
+
+
+
+Also, try improvising using any rhythm but starting your phrase on the notes of the grid, Have each hexatonic be 1 bar, 2 bars or 4 bars each,
+
+
+
+
+
+I
+
+
+
+
+
+APPLICATIONS
+
+
+'C Try using this hexatonic on tunes 6, 7,9 and 10.
+
+
+
+TUNE 6 (CD TRACK 11) I C
+
+(G-/A,-) (F- /F~-)
+
+C:-jD- O-jD- (E-/F-) B-jC- B-jC- (D- /E~-)
+
+£e ,7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 Z 7 7 7 7 7 7 7 7 7 7 2 7 7 I I
+
+~
+
+D-7 G7 C-7 F7
+
+(E,-/E-) (O-/D-)
+
+A- jB,- A-jB,- (C-/C-) G-jA,- G-jA,- (m-/B-)
+
+
+
+& ,7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 2 7 I I ~
+
+Br 7 EP A7- 7 DP
+
+(B-/C-) (A-/B~-)
+
+F- jF~- F-jF:!- (A,-/A-) E,- jE- E~- jE- (F~-/G-)
+
+
+
+£ 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 2 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 ~
+
+F:-7 B7 E-7 A7
+
+
+
+TUNE 7 (CD TRACK 12) I C
+
+
+
+, e (A,-/A-) (F~- /G-) D-jE>-D-jED-(F- /F:!-) C-jC:-C-jO-(E~-/E-) 7 7 7 7 7 Z 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 I I I tJ E~-7 AP C~-7 F#7
+
+(E-/F-) (D- /E~-)
+
+B,- jB- B~- jB- (C-/D-) A,-jA- A,-jA- (B-/C-)
+
+
+
+~ 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 B-7 E7 A-7 D7
+
+
+
+, (C-/O-) (BI1- /B-) F:-jG-F:-jG-(A-/BD-) E-jF-E-jF-(G-/A''J-) 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 I :1 tJ
+
+G-7 C7 F-7 BP
+
+
+
+TRACK 14) I L
+
+0-. E,- ( f:- ~:-
+
+
+
+/0-'
+
+
+
+~I
+
+B E
+
+
+
+TUNE 10 (CD TRACK 15) I C
+
+F-jFt- F- jF~- (A,-jA-) Eo-jE- Eo- jE- (F:- jG- \
+
+
+
+E~O A,7',9 C~O F~7~9 ~
+
+C~- jD- (E- jF-) B-jC- B-jC- (D-jE~-\
+
+
+
+E7~9 AO 07~9
+
+
+
+B7- (C-jO-) G-jA,- G-jA>- (B~- jB- i
+
+=1
+
+GO C7v~ FO B~7t>9
+
+
+
+TUNE 6 (CD TRACK 11) I B,
+
+(G- j A~-)
+
+
+
+(F-jF:-)
+
+B-jC- B-jC­ (D-jE1-) A-jBb­ (C-jC-)
+
+
+
+C-7 E,7
+
+(C~-jD-) (B-jC-)
+
+
+
+TUNE 7 (CD TRACK 12) I Bb
+
+(B1-jB-) (Ab-jA-)
+
+(G-jA,-) O-jE,­ O-jE~- (F- jF~-)
+
+
+
+B[,7 Eb-7 A~7
+
+(FIt-jG-) (E- jF-)
+
+
+
+(D-jE>-) (C-jC-)
+
+(B-jC- ) F~-jG- F~-jG- (A-jBb-)
+
+
+
+07 G-7 C7
+
+
+
+TUNE 9 (CD TRACK 14) I B~ ~
+
+
+
+'"' E0 Ar 9 D0 G7~9
+
+
+
+'"' C0 Fl,9 B~0 E,71>9
+
+B,- /B- B,,- /B- (C-/D-) A,-/A- A,-/A- (B- /C-)
+
+~j
+
+'"' G#0 C~7~9 F~0 B 7,9
+
+
+
+TUNE 10 (CD TRACK 15) I B~
+
+
+
+F0 B,7~9 H0 AP~9
+
+
+
+Q0 B0 E7
+
+
+
+D G C7
+
+
+
+
+
+Chapter 8
+
+
+TUNE 6 (CD TRACK 11) I Eb
+
+(E-jF-) (D-jE~-)
+
+
+
+(C-jC-) (B;,-jB-)
+
+5 F#-jG- F~-jG- (A-jB,-) E-jF- E-jF- (G-jA,-)
+
+
+
+G-7 (7 F-7 Bb7
+
+(H-jG-)
+
+
+
+TUNE 7 (CD TRACK 12) I El>
+
+(F- jF#-) (E,- jE-)
+
+A-jB,- A-jBo- (C- jD,-)
+
+
+
+B~-7 Eb7
+
+(C-jD-) (B-jC-)
+
+
+
+(A-jB,-) (G- j A,­
+
+
+
+'Il TUNE 9 (CD TRACK 14) I H ..,
+
+O-/D- O-/D- (E-/F-) B-/C- B-/C- (D-/E?-) 'E=
+
+r 7 7 7 7 7 7 7 T 7 T 7 T r T 7 T 7 T r T 7 T 7 T r T 7 T 7 Z 7
+
+B0 E7~9 A0 D7~9
+
+
+
+A- /B>­ A- /B>­ (C- /m-) G- / A>­ G-/ AD­ (Bo- /B-)
+
+, 7 r 7 r 7 r 7 r 7 r 7 r 7 r 7 r 7 r 7 r 7 r 7 r 7 r 7 r 7 r 7 7
+
+G0 C7~9 F0 BP~9
+
+
+
+F-/G~- F-/G>­ (A~-/A-) E>-/E­ E>-/E­ (F#-/G-)
+
+, 7 r 7 r 7 r 7 r 7 r 7 r 7 r 7 r 7 r 7 r 7 r r 7 r 7 r 7 r 7 7 7
+
+E~0 AP~9 C~0 F#7~9
+
+
+
+'Il TUNE 10 (CD TRACK 15) I E~ D-/E~- D-/E>­ (F-/G~-) C-/D>­ C-/D~- (E~-/E-) rT 7 L 7 7 r 7 7 7 7 7 7 7 7 7 7 7 7 7 I TTTr I TTTr I rTTZ C0 Fl o9 Bl>0 E?7~9
+
+
+
+B~-/B- B,-/B­ (O-/D-) Al>-/A­ Al>-/A­ (B-/C-)
+
+, 7 7 7 7 1 7 7 7 7 77 77 r r r r r r r r r 7 r 7 r r r 7 r 7 r 7
+
+A~0 Dp?9 F~0 B7~9
+
+
+
+9 F#-/G­ F~-/G- (A-/Bl>-) E-/F­ E-/F­ (G-/A?-)
+
+, 7 7 7 r 7 r 7 r 7 7 r 7 7 r 7 r 7 r r 7 r 7 r 7 r 7 I r r 7 r 7 7
+
+E0 A7~9 D0 G7~9
+
+
+
+
+
+CHAPTER 9
+
+
+The next hexatonic is a major triad over a minor triad a whole step apart.
+
+EXAMPLE: D /C­
+
+D/C­
+
+
+
+~ r i ~r #0 J :
+
+
+
+This hexatonic fits over all of the same chords, that work for B-/C-. It can be played over C-7, A-7, A0, F~0, F7, A>7, B7, D7 and E?1l7. See also Chapter 8.
+
+~ .: I
+
+
+
+D C­
+
+
+
+~~J J J~J J J Z Diu W,] J 3 J J [ r r r r ." ~~~~~-.... -­
+
+
+
+........... . -
+
+.............. ._............ _
+
+~
+
+
+
+E J J ]. J 3
+
+
+
+" ~ ~. .
+
+. · ". .~.. ,..­ -
+
+DIC­
+
+
+
+25
+
+
+
+29
+
+
+
+····u
+
+
+
+1 ~ ~ ~ r ~r f ~ jE r g-.­
+
+3 . j ..
+
+
+
+33
+
+
+
+35
+
+
+
+6£
+
+
+
+Jmmm .
+
+
+
+DIC­
+
+
+
++' j j .. 3 £J J J j ] J J#r r r j c r ~[f E t f f
+
+
+
+• I 1 I I- .
+
+J ~ I I l 11 J
+
+
+
+r-J I- I
+
+.." -#11- .. • J 1 1
+
+
+
+60
+
+
+
+19
+
+
+
+£9
+
+
+
+fJ J 3 1 J ]J] fJ J J#J ] J J [ r Ej" C![ [fr r G PI ~!9' fJl
+
+
+
+U#E rtfJ J ~ J J J j JIJ J J J J J 3 ~ fiJ wiJ J j il 3 ~:9'
+
+L9 --
+
+
+
+.. II I ~r_ .. til mmm. #1 L I 1- :::J 1 I 1 . ~ii J =# ...... l~ "~B ]
+
+• - .~ J
+
+
+
+69
+
+
+
+oL
+
+
+
+L • r r r#r E er! E#r Ed ~~, J ] iJ ] J J J ] J Ct -:t =-:1'] lL til . til _. ~-r =
+
+
+
+j I j .:or..~: f I:
+
+r r [J E E 8# F j J J J J J J [J J 3 i J J~:L'
+
+
+
+D/C­
+
+
+
+3
+
+
+
+,5 ~~ J ) J;l j J ~J J [ l ~ [ L C tp [ L tc fEE r f r
+
+
+
+~ ~ . . . . . ~ . . . . h E f f ::t ~ - t - t.f. -± t ~ : t r E r~ T ., 'J d-3-J #~ ~ 3d ;:- 1 ~J . .. . . . · . •.•. .J • r E = t iF". 1*. .
+
+
+
+~~~ ~J j 3 gJ J J: f§? 4]J J 3 r r 'F fEE [t =fi'E f F
+
+
+
+f [ FEr 4~~ jJ i J j WI i J J J 4 j J J [ E F j r c l r
+
+
+
+8 q -J ~- -___
+
+[i Err ~ c l F F r J J J j ~ J J ] fJ J J J J J J 94~ jF c l E
+
+
+
+JWJ j J J J J;ill il J j J ] J j JI J J E [ r rl c F f f E FEr 94~6t
+
+
+
+d [ r UI [ f [1 i J I J J i J J ) j il J~ J j il il 9ap il J ~~!,j
+
+
+
+~1 J~ 1il 9 J\ J J J ~ J J ) j J j J I J J j J I ErE; I r r g -t- ~~ ~,j
+
+
+
+!,' :: : F E f r fiE f J J I ] ] j J I J J j J J J iq J J 3 J~ J d J ~~
+
+
+
+3
+
+
+
+- <
+
+
+
+7
+
+
+
+~ J J J J J J ~ J ] j J J J j J J J~ J J J J ~ ~ ~ 4 ~z, J
+
+
+
+L J 1
+
+
+
+7
+
+
+
+9
+
+
+
+11
+
+
+
+~~«~~~~If--t-~_~ L
+
+
+
+·-~~~~w~~ 8 .-~
+
+
+
+···v:tR~44~j~Tfft~M~#.' 6 .
+
+
+
+.···~~Efrj~~~.~~fi~~if\#rt= ~1- ~--#-____
+
+
+
+~)-~VJq_J~ J~3~f~~I~#.' n
+
+
+
+1:;~~~JS~j Maq~p;;~iF}=~~~,'
+
+
+
+
+
+I
+
+
+t>
+
+
+
+'~;~I ? f/r" Ed [: rfrT (y Jfjd~~[#r~r JlJd~3qJ r 8 ~ ~~~ ,
+
+..
+
+
+
+,9j~# . I ] J m~iJ qJ J ~FI'r gr#f f~E ~L§" r f~PE dE E:~r\r#EftI
+
+
+
+,'*##1 tErl~[#Erl(qE\(l dG~[; [rgrT~fJ Ja~?jJ J]dQ
+
+
+
+11
+
+
+
+..~­~~ ~-~-=----­.
+
+­ ~"". -
+
+
+
+F j J J# J J ErE f [ t r
+
+r[ E 1 gEM r [ r r r b ,t­
+
+
+
+6
+
+
+
+i1 J J J 3d"J J J J M J fJ J il E r [1 E E f i [*e oJ b t
+
+
+
+OL r I . :T :_mm~;;;
+
+
+
+.~~.: E~ r'f r~ E r f" £J~J J ~ j J J~fJ Jill J J ~ J ~#~t LL-+ -",*
+
+
+
+t,,---c-=-Lr= : -Z- J d J Ij ~n j J JIIJ J J 3d i J J J J Jd 9 ~~tt
+
+
+
+I. . ~
+
+
+
+or _
+
+".... ~ ~ , . • '. -'!'''_ .
+
+
+
+5
+
+
+
+~.. L F f ~r L t¥ 1: E f r! r E!r j J #3 12 2 3 J J !'
+
+
+
+,\ fJ JJ#J 3d J cF f;#J J JJr [[!#E F f* f~[ [J r
+
+8
+
+
+
+, ## [i F; c F #[ r[ r :!F r r [ r j J J i3 • J.. J i ] J # 3 j
+
+
+
+9 , r jIll~ r r F E!r
+
+,## iJ ] J i ] J J #i JJ J [ Pr; r [ r J E * to i oj i
+
+
+
+
+
+I
+
+
+
+
+n.' 1 J r L F}I J J J ] J; J ~I J j J a @ J 3 1 J 3 J J @
+
+
+
+J LIFr~ J J J Jh 3 J J-J J J J ij3-lj iJ~J J J-) @ g #s'
+
+6
+
+'
+
+n~fJ j J Sill J E Jd J 3 J J Jig E E f r-c F [tc r § r n
+
+
+
+t' OJ I aT r IT; E r EJ J 3 J J ~ J ~p J J J J J @ Bl1 J Q
+
+
+
+E!D­
+
+
+
+-
+
+
+
+
+
+L
+
+
+
+
+F8rEf=[ r Ef=Win!---:;'-:.~~~:.~+:-:-~~~J'~! # ~ #
+
+"l:
+
+
+
+~~';-i~~-~~.~.~---:="=l~r~--B+~ fJ. RfJ# J ~Lrr-* 711 - ... ... r , - _'
+
+
+
+·~-li [t[ WI' t~F Et¥¥3fF4p=i¥JP¥FJ=~=~' OL .. If
+
+~
+
+LL ~ ~ ~
+
+
+
+J t= "--,--l#T~lf#P=-I-U-=:=~~ ~~f-~::;~ :;.fcf.7.J-E W~ J""'"+-J_~--------~---:t=-JL~~ . . . .
+
+
+
+~~~~ft£t-f-€¥gf¥-¥~}j~§ j ]J~~J J#@ f~ I
+
+
+
+L
+
+
+
+• t . j :: 0' : :~ f J ·· ·· · · · ·· ·· ·· · ··~· ·· ·· ·· · · c·
+
+
+
+DESCENDING GRID: D /C-
+
+Try playing 8 notes of any hexatonic melody using the notes of the grid as starting notes.
+
+F~/E- C/B~- G/B­
+
+I'l
+
+U *'-'
+
+1'1
+
+iU '-~
+
+!
+
+
+
+, i I
+
+-----!..
+
+~
+
+
+
+
+
+I
+
+
+fl
+
+,) l' l'
+
+
+
+,
+
+~.~ ~
+
+U
+
+
+
+r-fl
+
+U
+
+EXAMPLE using the same melodic phrase from each starting note of the grid.
+
+D/C­ F/E~-
+
+
+
+EXAMPLE using different melodic phrases from each starting note of the grid.
+
+
+
+Also, try improvising using any rhythm but starting your phrase on the notes of the grid. Have each hexatonic be I bar, 2 bars or 4 bars each.
+
+
+
+ASCENDING GRID: D jC-
+
+Try playing 8 notes of any hexatonic melody using the notes of the grid as starting notes.
+
+DjC- OjB- CjB~- BjA- B,jA,- AjG- A,jG,- GjF- FtjE- Fjb- EjD- L'" C:­
+
+I'l
+
+::K+--­
+
+tJ pu-e­~-e- "u
+
+1
+
+tJ ..
+
+
+
+~
+
+tJ '-:J
+
+
+
+~.....
+
+i)V o
+
+
+
+11
+
+tJ -<R- 'LJ'
+
+
+
+EXAMPLE using the same melodic phrase from each starting note of the grid.
+
+DjC- CjB~ BjA­
+
+
+
+kJd Jl.m J J l_iB.~ J lila] I J].J aJJ 311 JiJ Jd J~ . ~ ..
+
+
+
+EXAMPLE using different melodic phrases from each starting note of the grid.
+
+DjC- CjB- BjA-
+
+
+
+Also, try improvising using any rhythm but starting your phrase on the notes of the grid. Have each hexatonic be 1 bar, 2 bars or 4 bars
+
+
+
+'I
+
+
+
+
+
+APPLICATIONS
+
+
+Again, try using this hexatonic on tunes 6, 7, 9 and] O.
+
+
+
+TUNE 6 (CD TRACK 11) I C
+
+(A,jF:!-)
+
+E/D- E/D­ D/C- D/C- (FjEb-)
+
+
+
+• D-7 G7 C-7
+
+(F= jE-) (EjD-)
+
+(E,jC=- ) (C=jB-)
+
+
+
+•
+
+(DjC-) (CjBb- )
+
+F=­
+
+
+
+• F:-7 B7 E-7 A7
+
+
+
+TUNE 7 (CD TRACK 12) I C
+
+(BjA-) (AjG-)
+
+(A,jF=-) El>/C:­ E~/O- (HjE-)
+
+
+
+, E,-7 A77 C~-7 F~7
+
+(GjF-) (FjEb-)
+
+C:/B­ C:/B­ (EjD- ) B/A­ B/A­ CD jC-)
+
+
+
+,
+
+B-7 E7 A-7 D7
+
+(E,jC=- ) (C:tjB-)
+
+
+
+TUNE 9 (CD TRACK 14) I C
+
+c
+
+
+
+G F
+
+
+
+9 B/A- B/A- (o/C-) A/G- A/G- (C/Bb-)
+
+
+
+F#0 B7~9 EO A7~9
+
+
+
+TUNE 10 (CD TRACK 15) I C
+
+A,/F~- (B/A-) F~/E- F~/E- (A/G-)
+
+
+
+A~7,9 C~0 F~7~9
+
+
+
+5 o/C- (F /Eb-)
+
+
+
+E A 07
+
+
+
+9 C/B,,- (b/O-) Bi>/A,- Bb/ A>- (O/B-)
+
+
+
+GO C7~9 F0 Bl]T,9
+
+
+
+, I
+
+
+
+
+
+Chapter 9
+
+
+
+
+,if' Try using this hexatonic on tune 11 as it sounds the ~9, ,5 and 13 of the chords.
+
+~c
+
+TUNE 11 (CD TRACK 16) I C
+
+
+
+D
+
+
+
+The hexatonic from Chapter 8, "minor over minor a half apart," can also be played in this context over a major 7,5 chord.
+
+EXAMPLE: C-/O- PLAYED ON B7~5
+
+
+
+(-jO­
+
+B 3 !J.7
+
+
+
+TUNE 6 (CD TRACK 11) I B~ J
+
+(CjB,- ) (B,jA,-' .t3
+
+
+
+fe F#jE- F~jE- (AjG- ) EjD- EjD- (GjF-) 7 7 7 7 Z 7 Z 7 7 7 7 7 7 7 7 7 I 7
+
+7 7 7 7 7 Z 7 7 7 7 7 7 Z 7 2
+
+E-7 A7 D-7 G7
+
+(A,-jF'-) (EjD- )
+
+DjC- DjC- (F jE,-) CjB,- CjBr- (E,jC-)
+
+
+
+f 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 2 7 7 7 7 2 2 C-7 F7 B,-7 EP
+
+(EjD- ) (DjC- )
+
+
+
+f 9 B~j A~- B~j A,- (DbjB-) A,jF~- A,jF~- (BjA-) Z 7 7 7 7 7 7 7 7 7 7 7 7 7 r 7 2 7 7 2 2 2 2 7 I 2 2 2 2 2 2 2 2
+
+A~-7 D~7 F~-7 B7
+
+
+
+TUNE 7 (CD TRACK 12) I B~
+
+(CjB-) (BjA-)
+
+
+
+fe GjF- GjF- (B,jA,-) FjE,- FjE,- (A,jG,-) 7 7 7 Zr 7 r 7 r 7 r 7 r 7 r 7 r 7 I r r 7 r 7 r 7 I r r 7 r 7 7 7
+
+F-7 B~7 E~-7 AP
+
+(AjG-) (GjF-)
+
+
+
+f 5 E~jC#- EojO- (F~jE-) OjB- C#jB- (EjD-) r 7717777 r 7 7 r r r r r r r 7 7 r 7 r 7 r r 7 7 r 7 r 7 7
+
+q-7 F#7 B-7 E7
+
+(F jE,-) (E,jC-)
+
+
+
+f 9 BjA- BjA- (DjC-) AjG- AjG- (CjB'-) r 7 r 7 r 7 r 7 r 7 r 7 r 7 r 7 r 7 r 7 r 7 r 7 r 7 r 7 r 7 r 7 -) -J
+
+A-7 D7 G-7 C7
+
+
+
+TUNE 9 (CD TRACK 14) I B~
+
+
+
+fe AjG- AjG-(CjB~- ) GjF- GjF- (B~jA~-) 7 7 7 7 Z 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 2 7 7 7 7 2 2 7 7 2 7 I
+
+E0 A7~9 D0 G 7~9
+
+5 F jE~- FjE,- (A~jG~- ) E,jD,- E,jD,- (F~jE- )
+
+
+
+f 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 2 7 7 7 2 2 2 7 2 2 2 2 7 7 2 7 I C0 F7~9 E,7,9 B r 0
+
+9 C#jB- C#jB- (EjD- ) BjA- BjA- (D jC-1
+
+
+
+f 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 2 7 7 7 7 7 2 7 7 7 2 7 7 7 7 7 H 07~9 B 7)9 G#0 F~0
+
+
+
+
+
+Chapter 9
+
+
+
+
+TUNE 10 (CD TRACK 15) I S~
+
+Bbj A~- (OjB-) A,jG~- (BjA-)
+
+
+
+Try using this hexatonic on tune 11 as it sounds the ~9, ,5 and 13 of the chords.
+
+TUNE 11 (CD TRACK 16) I So
+
+DjC- E~jO- CjBb­
+
+
+
+At>jF~-
+
+
+
+EjD-
+
+
+
+F I:\~ 5
+
+
+
+See also the note on page 242.
+
+
+
+TUNE 6 (CD TRACK 11) I E~ ~
+
+(G/F-)
+
+
+
+(E7/C=-)
+
+5
+
+
+
+(B/A-)
+
+
+
+TUNE 7 (CD TRACK 12) I E7
+
+(A>/F=-)
+
+
+
+(E/D-) (D/C-)
+
+A7jF:i- A~jn- (B/A-)
+
+
+
+F::-7 B7
+
+(C/B,-) (B,/A7-)
+
+
+
+TUNE 9 (CD TRACK 14) I E~
+
+EjD- EjD- (GjF-) DjC- DjC- (FjE,-)
+
+
+
+B0 E71>9 A0 D7,9
+
+CjB,- CjB>- (bjC~-) B,j A~- B,j A,- (C~ jB-)
+
+
+
+GO C7~9 F0 B,7,9
+
+
+
+~~~~~~~~~~~~~~
+
+
+
+..:
+
+
+
+
+
+Chapter 9
+
+
+
+
+;~~; TUNE 10 (CD TRACK 15) I H
+
+."'9;."
+
+"£1£b
+
+
+
+B
+
+9 AjG- AjG- (CjBp-) GjF- GjF- (B~jA~-)
+
+
+
+Try using this hexatonic on tune 11 as it sounds the 19, ,5 and 13 of the chords.
+
+TUNE 11 (CD TRACK 16) I H
+
+
+
+J
+
+
+
+See also the note on page 242.
+
+
+
+
+
+CHAPTER 10
+
+
+The next hexatonic is a two minor triads a tritone apart. It fits well over diminished chords or dominant chords that are being played with diminished scales.
+
+EXAMPLE: H-jC­
+
+FU-jC­
+
+
+
+~ r ~J ~r #3 J ~
+
+
+
+For example, the hexatonics or E,-iA- can be played over a 0 diminished chord or a C7 chord.
+
+EXAMPLE
+
+Eb-jA­
+
+/1..7 9 11 ,5 ,13 ,13 :13 /1..7 9 3 11
+
+
+
+q07
+
+
+
+F~- jC- Eb-jA­
+
+b9 t11 5 13 13 ,7 :9 3 :11 '9
+
+
+
+C7
+
+
+
+
+
+I
+
+
+
+
+11
+
+
+
+l~
+
+
+
+r r~[ E!pc r [rt~P#r Id Ed J REdS J E J J 4!,'
+
+
+
+J fJ~J~5#fJ J G~ [#[ r!f t rfi- [!F#C trr rEx 4!,'
+
+
+
+. , ­_« 1
+
+
+
+
+
+Chapter 10
+
+
+H-/C­
+
+
+
+!t
+
+
+
+~2;b t t E!r #( t E ~ #r r [~r #J J #E q3 d J #~ J a
+
+27
+
+
+
+l;~ =I J J-d J II J J ~r ftr ~r EJ ~ II" r ~ ­ ill J ~1 J #J~mm #
+
+
+
+l';' E-r~; f=t4@:[jE r!~ J#4lw l~JJ j
+
+
+
+~3~~ 1 J ~J #J j J #r J J 1] #3 [1[#6 IF 6-1' IE Efl
+
+
+
+,. 35 ~ rr- I - I .. til ". .. I I
+
+
+
+7! tJ " ~ J . . I I l I --­ i I -
+
+
+
+Lf.
+
+..
+
+
+
+J I I
+
+;
+
+i I I _ -fII-~ -fll-C
+
+
+
+b44~-~ ==-==--=fjff J J~4 2 JdF-Fi¥( e C'r ~!J
+
+
+
+.- [E r~p-EgE~fr iJ~~~3 iJ 3#3 iqJ~JJ \ ' b--
+
+
+
+-
+
+4­.... -fII- - I
+
+
+
+ILf/" L I I ~ :4i~~ . .
+
+(e -­ r .,.~
+
+
+
+49 ­
+
+, 11m
+
+tJ ..
+
+
+
+53
+
+
+
+t;~ #f qr Err Pr! t+CJ [IE #[ /[ r"r r p[ r~:r~.===-~­
+
+
+
+~} J J~JP fJqJP J J w;J~J1JJ J lID j J#J JdQJi3 Qr
+
+
+
+=j #cqf Ftr r F r* rpE~~ f [iW~~ F f¥.[ E r!fE=[#jJ m
+
+
+
+,5;" J J J l#J tWU JJ J j -J J J #" ;l#] ;"j ~J [1p l r­
+
+
+
+60
+
+, I
+
+
+
+- -' I
+
+
+
+. J# Err t [ [ E f r
+
+
+
+9
+
+
+
+' q .. J;tJ J ] ja#J J j Jd J ina J;3 J Jdd j J«J J#J J ~ J 4:
+
+
+
+~ .J MIIJ~E#Ft [ [E r CE L
+
+
+
+5
+
+
+
+•
+
+
+
+7
+
+
+
+11
+
+
+
+I ­­..
+
+
+
+• ::=
+
+3
+
+-
+
+-
+
+-
+
+-
+
+­
+
+
+
+- - -­
+
+
+
+L.
+
+
+
+
+
+V
+
+
+.JI
+
+'.L
+
+~ .
+
+c::
+
+\I
+
+JL.
+
+u . . ~.
+
+~
+
+
+
+.L
+
+
+
+
+
+I
+
+
+
+
+D—/A»—
+
+
+
+ik
+
+
+
+e ol [ I
+
+o) l
+
+
+
+| & L 'm I % = R o el
+
+N N by q 1428 k¢ r e~ 'Y . .3 'Y =N [ i I ey .Tx
+
+
+
+'Y o . L30
+
+x|
+
+
+
+. Qh_'
+
+T L i T Ind W M
+
+L
+
+
+
+h-tb' ™ L1
+
+w I R +o
+
+olq‘
+
+o Zlto e ] 22
+
+2o £ |
+
+
+
+Py
+
+L ¥
+
+
+
+11
+
+
+
+ofi'
+
+
+
+be
+
+
+
+l
+
+
+
+"=C=:~=~c:-~~#,@@!fr L~ g~jkw
+
+~ .
+
+
+
+.- ±~-DMaWJf¥Jidq¥3@PJ J Tt#I##$i·
+
+
+
+~. 'u*~=E~ 5i~#=F ~~ ~.~.. .. £-"'~----y=!&f~ji;±§~~:~~~-tG~~--;~-F c.
+
+
+
+f# . d.. .J iiJtjf¥Jj# a 4t~f~Jf~~¥fl
+
+
+
+.-=t=f!#J J?jp£J~~~=l 's . '1 ~ q ~
+
+
+
+·:"-:-~=====2-tm.J::N~F~i'fi=~lj~
+
+
+
+~~Jt£~lf§.~~-@ttiJz¥t L
+
+
+
+~~~fp#~$J=fkkf_~W 9 :
+
+
+
+~~rp;s=~~~il;'ji6'
+
+
+
+J=;S--I=:;SJff.=~ij#J~; , ~~t~~~-~Er··i- .~<:t&: Ol : '1 ~ ~Q
+
+u .:
+
+
+
+:::t-Jr~fil=J=JfJ!]01Wrr=fi!rqFAy$f
+
+
+
+.··--=E¢FT~--=:; ==~~-4Mti~~J.~'~~t' .~~ ;§ ~q "'.:
+
+
+
+5 .
+
+'"
+
+
+
+- - -
+
+
+
+. . . . . ~:~~_~.~~ t. . . . . ~
+
+
+
+I . .:
+
+
+
+Br/E­
+
+
+
+•
+
+
+
+10 ..
+
+t ..
+
+•
+
+11
+
+. I" . ..
+
+•
+
+
+
+'s' ~~J~J J J~J9Jd J/: JJJ'~~r~er c:F~rl
+
+
+
+~~~r*r~r r er~E f jd9J~) J~Ja J Jd~J J J~J~J J '9'
+
+
+
+I' c:i ~~ .(. .. ~ ~ ~ = gJ J Ed J J)P l ] 24 J~ J j J 9 J~ C~ e E;~ E: F~r; c:i. c:i
+
+. 'ill =-1 ::1 7/(."
+
+
+
+::'~1~ ~rf'r~tJ iiJ~j~J~j J~J9ja Jq:~a~iW 1 J~J~~J J ~L' I
+
+
+
+I ­
+
+
+
+Ar/D­
+
+
+
+mmmmm mm J # nub
+
+
+
+8 t: ­
+
+_[;1[#[ rJ[~f r:;"r#f fir J mJI~J Jj mla J J
+
+
+
+, J J JQJJ J J ilJ J ; [IE rJ c r#f!r E r [j#t r f/tt
+
+
+
+f t r r; #ee r ; #0 r E r = #f ; IE r r 'f I J J j ,3 2 J J #]11 If OJ
+
+, # #~
+
+," J J #J ,J ;j J J 1 9 E Ir If r c IC #f i I[!r #f -$ E c #r r #f qr CJ D
+
+
+
+
+
+L
+
+
+
+
+DESCENDING GRID: F~-/C-
+
+Try playing 8 notes of any hexatonic melody using the notes of the grid as starting notes.
+
+F:-jC- G-jC- A,-jD- A-jb- B-jF- C-jG,- G-jG- D-jAl>- E~-jA- E-jB~- F-jB­
+
+,.,
+
+.- .. .
+
+U
+
+
+
+1\
+
+~ ...,
+
+U I
+
+
+
+
+
+I
+
+
+!
+
+,.,
+
+:u ._­'LJO
+
+,
+
+~
+
+u ~.
+
+
+
+
+
+I
+
+
+1\
+
+~
+
+U
+
+
+
+
+
+I
+
+
+1\
+
+~~
+
+
+
+EXAMPLE using the same melodic phrase from slarting note of the grid.
+
+A,-jD- A-jE,­
+
+
+
+EXAMPLE using diflerent melodic phrases from each starting note of the grid.
+
+
+
+F~- jC- A,-jD- .
+
+I I I I l ~ b. • 1 1-
+
+• - -
+
+
+
+Also, try improvising using any rhythm but starting your phrase on the notes of the grid. Have each hexatonic be 1 bar, 2 bars or 4 bars each.
+
+
+
+ASCENDING GRID: F=- C-
+
+Try playing 8 notes of any hexatonic melody using the noll'- ,
+
+F~-jC- F-jB- E-jB?- b-jA- O-jA,- O,-jG- C-jF=- b­
+
+[ II ~-- ...
+
+=n ~ -~ u .-­
+
+----e---­
+
+- -
+
+i -e- ~ I-'~ ~-e­ I
+
+..J. I
+
+..L ro~~ -::::z.n ~
+
+~
+
+i ! .. !
+
+I i i
+
+~ i I
+
+-LJ
+
+..;; r'\ <t+ 3:I~ .
+
+I '-,
+
+
+
+
+
+i
+
+
+I
+
+
+L i
+
+-LJ TY -I~
+
+~
+
+t. "
+
+
+
+
+
+i
+
+
+!
+
+11 I ~~~-t-­~~~~ I-­J--l10 r'\ ~, ~~-
+
+v () -~
+
+t. ! -8
+
+
+
+
+
+i
+
+
+!
+
+i I
+
+
+
+
+
+II
+
+
+~~~--++
+
+~~~ra-~ ~~~~~ ~
+
+~~~-'---~~
+
+
+
+EXAMPLE using the same melodic phrase from each staning note of the grid.
+
+F~- jC- F-jB- E-jB,- E,- jA­
+
+
+
+=-till3 J 3.1 rtJ 4¥1 ~fJ~lJ ~'9@=giJ·~ 3...- ~~0 :
+
+
+
+EXAMPLE using different melodic phrases from each starting note of the grid.
+
+H-jC- F-jB- E-jB1- E1-jA­
+
+
+
+~ · JiJ Cb:: d ~ ~~ m 5J M tiM ~ ~ r~r Fir dJd JM J ;-F I I il I E m~·-
+
+
+
+Also, try improvising using any rhythm but starting your phrase on the notes of the grid. Have each hexatonic be 1 bar, 2 bars or 4 bars each.
+
+
+
+
+
+APPLICATIONS
+
+
+c Try using hexatonic #10 on tune 8 (the dominant 7T h chords).
+
+
+
+TUNE 8 (CD TRACK 13) I C
+
+Hexatonic: A- jE~- (F~- jC-) D- j A~- (B- jF-'
+
+
+
+Chord
+
+.5 B- jF- (Ao- jD-)
+
+
+
+9 A-jE~- (F~-jC-) B- jF- (A~- jD-)
+
+
+
+C~- jG- (B~- jE-) B- jF- (Ab- jD-) A- jE~- (F~- jC­
+
+
+
+D~7 G7 C~7 Bt>~7
+
+D- j A~- (B- jF-
+
+
+
+21 c- jG- (B~- jE-) B- jF- (A~- jD-)
+
+
+
+F
+
+2S A-jb- (Ft-jC-) B-jF-
+
+
+
+C Fait.
+
+29 A- jEb- (Ft- jC-) A- jE~- (F~- jC­
+
+
+
+TUNE 8 (CD TRACK 13) I B~
+
+'"exatonic B- jF- (Ao- jD-) E-jB,- (C-
+
+
+
+Chord ( F F B,7
+
+E,- j A- ((- jF::-) O-jG- (B:>-jE-)
+
+
+
+E'6 3 G7,9 D-7
+
+9 B- jF- (A,- jD-) 0- jG- (Bo>- jE-)
+
+
+
+F7 D-7 G7
+
+13 b-jA- ((-jF~-) 0- jG- (B,- jE-) B- jF- (Ao-~
+
+
+
+A7 D-7 G7 (-7 F7
+
+17 B- jF- (A,- jD-) E-jB,- (C- =
+
+
+
+(-7 F7 Bn\ F-7 B~7
+
+21 ((-jF~- ) 0- jG- (B~- jE-)
+
+
+
+b6 EO AF9?13 D-7 G7~9
+
+25 B-jF- (A?-jD-) O-jG­
+
+
+
+alt,
+
+29 B- jF- (A~- jD-) B- /F­
+
+:1
+
+
+
+,. ",''',''- .
+
+.. • • I< '" ~ ~ __
+
+
+
+TUNE 8 (CD TRACK 13) I E,
+
+
+
+Hexaton,c F~- /C- (E~- / A-) B-/F- (A?-/D-
+
+
+
+Chord
+
+5 B~-/E-(G-/O-) A~- /D-(F-/B-)
+
+
+
+9 F~- /C- (E~- / A-) A,-/D- (F-/B-)
+
+
+
+13 B~-/E- (G-/O-) A;,- /D- (F-/B-) F#-/C- (E~- / A­
+
+
+
+B-7 E7 A-7 D7 G-7 C7
+
+F~- /C- (Et>- / A-) B- /F- (A~- /D-'
+
+
+
+G-7 C7 FIl C-7
+
+21 B?-/E- (G-/O-) A~- /D- (F-/B-)
+
+
+
+A-7
+
+F~-/C-(H-/A-) A~-/D-
+
+
+
+alt.
+
+F#-/C- (H-/A-) F#-/C­ (E~-/A-)
+
+
+
+
+
+CHAPTER 11
+
+
+D+/C+
+
+Hexatonic eleven, two augmented triads a whole step apart, creates a whole-tone scale and sound. For example, D+/C+ could be played on C7, D7, E7, F~7, A~7 and B,7.
+
+
+
+D+/C+
+
+
+
+~ .". L..
+
+
+
+It could also be used on minor chords. C+/B+ could be played over C-(A)7, for example. In this instance, it is the C that is the unusual note that creates the rub.
+
+O+/B+
+
+
+
+~ /\7 3 11 5 13 C>9: 'j ~
+
+mm .... .... =~=m J d r r
+
+# ~L m
+
+C-A
+
+
+
+~ m 'I
+
+
+
+.
+
+
+
+- -
+
+
+
+-
+
+
+
+---::J-I
+
+---<
+
+~
+
+
+
+J-
+
+
+
+=j
+
+
+
+1-1
+
+1-1
+
+1-1
+
+LI
+
+
+
+DO/CO
+
+Hexatonic twelve is two diminished triads a whole apart.
+
+DO/CO
+
+
+
+~ r - j ~r ~C ~ oi I'~
+
+
+
+For example, DO/CO can be played on diminished chords: C07, b07, F~o7 and A07 or the dominant chords A,7, B7, D7 and F7.
+
+BO/CO hexatonic is another that can be played over those same chords.
+
+BO/CO
+
+
+
+~ Fe ] &r J-'r~
+
+
+
+- - --: I
+
+
+
+
+
+Chapter I I
+
+
+
+
+1
+
+
+
+d
+
+
+
+7 J I - ll.
+
+-
+
+.. I ...J- -
+
+
+
+9
+
+
+
+B-/C+
+
+Hexatonic thirteen is a minor triad over an augmented triad separated by a half step.
+
+B-/C+
+
+
+
+~ c ~ @ ~
+
+
+
+For example, could be used on A-7, Ct>7=5, F:0 or B7,9sus4.
+
+
+
+/
+
+
+
+. : I
+
+
+
+:, <' • • ~'.~.
+
+B-/C+
+
+
+
+-
+
+
+
+~ . . . - . . . ~ ~r r~E~r IT1- U A IT J 9 P-fill 3 j; J Ir Err J :![ r r L
+
+
+
+.~ i j J ~J J;3 J ~J ( r E!f r F · ok b
+
+
+
+Bb+/C
+
+Hexatonic fourteen is a major triad and an augmented triad separated by a whole step.
+
+
+
+B,+/C
+
+
+
+For example, Bb+/C could used on E0, C7, B,,\7~5 and F:7alt.
+
+
+
+~-'-1
+
+
+
+, 1 I .
+
+' I L T
+
+T J ­
+
+
+
+3
+
+
+
+I I T . .
+
+. . . . • •.f=.
+
+I I I I
+
+
+
+'JJL
+
+
+
+11
+
+
+
+BO/C-
+
+Hexatonic fifteen is a diminished triad and a minor triad separated by a half step.
+
+BO/C­
+
+
+
+, ~I I ( J ~r J ~ J :
+
+
+
+For example, BO/C- can be used on C-7, F7, A0 and B7alt.
+
+
+
+~-: I
+
+
+
+r
+
+.. :• . ~ "'". • ~ 4 • ~
+
+
+
+it~E ftc E £r"FlI r Eb~r r j J J Jd49 ~ J
+
+
+
+11
+
+
+
+H-jC
+
+Hexatonic sixteen is a minor triad over a major triad, a minor third apart.
+
+E.-je
+
+
+
+~ ~ ~ ". . . J L
+
+Since this hexatonic is another subset of the diminished scale, E,-/C fits well over C7, B7, F~7 or A7. It has a nice "bluesy" flavor, too.
+
+
+
+'. ", ... .- .
+
+E:>-/C
+
+
+
+t j J J d d J d qJ I[ F [1 ~jd IJ J ~F c["Pr E ~[T IT ~f'F'E ~F
+
+
+
+,- r f FiE'f~f~t r [JoE'fcFi iJdd oJ JIJ ] JUd 2 1 J
+
+
+
+,9 13 Jdd;JI] J~.fdIJ J CPriE C[OE~F~f fFbr gr eta
+
+
+
+f [ e r T ~r [ f E be r ~f E c bFbf m [ [~F J J J J ~J d IJ ] ] dP
+
+
+
+" ~ ~f b
+
+, iJdddjJq]d r [ ry r nbf~ rbF f;~[~Ebf J r
+
+
+
+APPLICATIONS.
+
+Try applying any of the hexatonics to progressions 13 and 14. For example, over the C-7 chord, try any these hexatonics: FIE!>, D-/EI>, D/b, D+/E~+, D-IC-, B~/C-, B-/C-, D/C-, C~+/B+, G+/F, D/E~+, BO/C-.
+
+
+
+TUNE 13 (CD TRACK 18) I C
+
+(-7 Dorian
+
+
+
+B~-7 Dorian
+
+
+
+17 A~-7 Dorian
+
+
+
+E -7 Dorian
+
+
+
+D-7 Dorian
+
+@~~~~~~~~~~~~~I
+
+
+
+TUNE 14 (CD TRACK 19) I C
+
+
+
+C~-7 Dorian
+
+
+
+9 B-7 Dorian
+
+
+
+-7 Dorian
+
+
+
+33 Dorian F -7
+
+
+
+~ 7 777 ////17:/// Tr1~Z //L/ TTTZ L L L L ............... .
+
+
+
+41 b-7 Dorian
+
+
+
+Try applying any.of the hexatonics to progressions 13 and 14.
+
+For example, over the D-7 chord, try any of these hexatonics: 1
+
+GIF, ElF, E+/F+, E-/D-, C/D-, O-/D-, E/D-, b+/Do+, A.,..G, OO/D-.
+
+
+
+TUNE 13 (CD TRACK 18) I B,
+
+
+
+D-7 Dorian
+
+
+
+9 C -7 Dorian
+
+
+
+17 B~-7 Dorian
+
+
+
+. . ~ / / / 9 .! . . . . . . . . . . .-C'. FTz:7.:.'1 7...... . / / 77jTZ/ 25 G#-7 Dorian ...'" '7771 ~ .~ci~~····i~~~~··.·'+=~~:S~; ~ ;:;~'~I~~'~···~'~~~T~.~"~~'7~"""~7~g~; . . . . ,_,,~, , ~ . . ZJ. iT7~~r.
+
+
+
+33 F #-7 Dorian
+
+
+
+41 Dorian E -7
+
+~~~~~~~~~~~~fZ~1
+
+
+
+. I
+
+
+
+TUNE 14 (CD TRACK 19) I B?
+
+b-7 DOrian
+
+
+
+9 C~-7 Dorian
+
+
+
+17 -7 Dorian
+
+
+
+33 G -7 Dorian
+
+
+
+41
+
+
+
+Try applying any 9f the hexatonics to progressions 13 and 14. If "'
+
+For example, over the A-7 chord, try any of these hexatonics: D/C, B-IC, B/C, B+IC+, B-/A-, G/A-, G~-/A-, B,+/A,+, E+ID, B/C+, G:o/A-.
+
+
+
+TUNE 13 (CD TRACK 18) I E,
+
+
+
+A -7 Dorian
+
+
+
+~ 777 7 7 7 777 7 7 Z ZZ: Z TT 7 Z Z Z z 7 Z , 7 2 Z 7 7 Z 7 Z 7-./~ 7 7 r L L 7 7 7 71 z 7 z 777] z z T7 L 7 L T z TZ Z 2 z 27 Z L L L L L L L
+
+
+
+9 G-7 Dorian
+
+
+
+17 Dorian F -7
+
+
+
+25 E~-7 Dorian
+
+
+
+Dorian
+
+
+
+41 Dorian B -7
+
+@~~~~~~~~~~~H
+
+
+
+> -,
+
+
+
+TUNE 14 (CD TRACK 19) I E,
+
+
+
+9 Ab 7 Dorian
+
+
+
+Dorian
+
+
+
+25
+
+
+
+7 Dorian
+
+
+
+
+
+ACKNOWLEDGMENTS
+
+
+I wish to thank the following people:
+
+Adam Roberts for help on the book.
+
+Jeri Bergonzi edited and wrote the text.
+
+Hans-jorg Rudiger for suggestions and putting it all together.
+
+
+
+THE MUSICIANS
+
+Andrea l\1ichelutti drums (plays Bosphorus Master Series cymbals) Renato Chicco piano
+
+Dave Santoro bass
+
+Jerry Bergo1tzi plays Selmer saxophones, Rico reeds and uses Zildjian cymbals.
+
+
+
+- --I
+
+
+
+UHexatonic scales are six note
+
+scales. This book presents apractical
+
+method for the construction of hexatonic scales
+
+that are useful for both the improviser and com­
+
+poser. Many modern piano players use hexatonic voic­
+
+ings by stacking the triads to create aparticular harmony.
+
+We improvise ··in" the sound of the voicing and using hexa­
+
+tonic voicings and lines can lend avery contemporary sound.
+
+As with the other books in this series, there is aplay along CD
+
+to tryout all of these different sounds.
+
+If you liked checking out ··Pentatonics", you'll have fun with • _ _ _. L . - ­_ ......I...­
+
+
+
+
+

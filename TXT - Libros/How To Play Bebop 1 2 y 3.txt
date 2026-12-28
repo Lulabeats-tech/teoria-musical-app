@@ -1,0 +1,10249 @@
+> < D BAKERS
+
+
+
+<o%| BEBOP
+
+
+
+: -iE)RB ?LLSIITISTRUMENTS
+
+
+
+1 — ancj3 Ofhgf Sccaalleessin Common Use
+
+
+
+I I
+
+
+
+e
+
+
+
+1 e
+
+
+
+] I
+
+
+
+] I
+
+
+
+1 I
+
+
+
+] I
+
+
+
+I I
+
+
+
+0000 0 &
+
+
+
+Preface
+
+
+
+Of all the styles to emerge from jazz, perhaps the most important and pervasive in terms of in
+
+fluence and consequence is that body of music which had its inception in the early 1940s. In the playing of its two main giants, Dizzy Gillespie and Charlie Parker, the music which is now known as bebop was born.
+
+In the ensuing years, the music and its musicians have not only endured but have grown in
+
+stature and influence. Since Diz and Bird, virtually every voice in jazz has demonstrated an indebtedness to them and the exciting new style that they pioneered.
+
+[ think that one could say without fear of contradiction that bebop is the common practice
+
+period of jazz. Very little music in popular idioms has escaped its influence and older styles that coexist with it have absorbed many of its characteristics and strengths. .
+
+Almost all later styles—cool, hard bop, funky, contemporary mainstream (4ths, pentatonics,
+
+angularity, etc.), thirdstream, fusion, etc.—have all borrowed liberally from the language, structure, syntax, grammar, gestures, etc., of bebop.
+
+For years it has been an unwritten law that the understanding of, and ability to function com-
+
+fortably in bebop represents a solid basis for dealing with almost all other jazz styles; even though many of the styles of ‘“‘free jazz’’ seemed to have leaped backwards to earlier styles for their major impetuses, the base majority of today’s players came from bebop or one of its myriad offshoots.
+
+One need only observe the ever important groups such as those of the master Dizzy Gillespie,
+
+Art Blakey’s Jazz Messengers, Horace Silver’s groups, groups led by such musicians as J. J. Johnson, Freddie Hubbard, Woody Shaw, Sonny Rollins, Dexter Gordon, Stan Getz, McCoy Tyner, James Moody, Wynton Marsalis, etc., to realize that bebop is still the main center of the jazz universe.
+
+In our major educational institutions the bebop flame continues to burn brightly as we see
+
+generation after generation of young talent emerging with a healthy respect and solid understanding of this rich tradition. To be sure, many of these players will choose styles such as fusion, various areas of free improvisation, etc., but their musical vistas will be infinitely wider for having come to terms with bebop. Perhaps saxophonist-composer-educator-bandleader Frank Foster really hit the nail on the head when he referred to the music in this way: ‘‘Bebop, the music of the future.”’
+
+
+
+
+
+Table of Contents
+
+
+
+
+Part I The Bebop Scales
+
+
+
+The Bebop Dominant Scale . .......... e 1
+
+
+
+The Bebop MajorScale. . ... ... i e e e 12
+
+
+
+Bebop Solo . ..o e 38
+
+
+
+Part II Other Scales and Their Use
+
+
+
+Scale Syllabus . . ... .. 40
+
+
+
+20 Public Domain Whole-Tone Patterns ... ......c.u ... 43
+
+
+
+26 Public Domain Diminished Patterns . ....... ... .. 45
+
+
+
+
+
+Part 1
+
+
+
+
+THE BEBOP SCALES
+
+
+
+From the early 1920s, jazz musicians attempted to make their improvised lines flow more smoothly by
+
+connecting scales and scale tones through the use of chromatic passing tones. In a detailed analysis of more than 500 solos by the acknowledged giants from Louis Armstrong through Lester Young and Coleman Hawkins, one is aware, first, of the increased use of scales (as opposed to arpeggios and chord outlines) and then the increasing use of chromaticism within these scales. An unusual fact about this increased chromaticism is that, despite the frequent re-occurrence of certain licks or patterns, no discernible design with regard to how the extra chromatic tones are added emerges. The overall impression is a somewhat arbitrary or random use of chromaticism.
+
+When one listens to the great players from the distant and near past, one of the main things that tends to
+
+“date” their playing (aside from technological improvements in recording techniques, changes with regard to harmonic and rhythmic formulae, etc.) is this lack of unanimity with regard to the use of melodic chromaticism.
+
+From his earliest recordings Charlie Parker can be observed groping for a method for making the modes of
+
+the major scale sound less awkward and for rendering them more conducive to swing and forward motion. Gradually, in a systematic and logical way, he began using certain scales with added chromatic tones. Dizzy, approaching the scales from an entirely different direction, began utilizing the same techniques for transforming them. These scales became the backbone of all jazz from bebop to modal music.
+
+A study of a large number of representative solos from the bebop era yields a set of very complex governing
+
+rules thathave now been internalized and are a part ofthe language of all good players in the bebop and post-bebop tradition. Very simply stated, the added chromatic tones make the scales “come out right.”” Play a descending mixolydian scale and then play the bebop version of the scale and see how much smoother the second scale moves,
+
+
+
+F7 (C") F7 (C -)
+
+| | |
+
+i 1 T I i
+
+Mmixolydion bebop
+
+
+
+There are a number of reasons why the second scale makes sense. First, inthe second scale all of the chord
+
+tones are on down beats; and second, the tonic of the scale falls on beat one of each successive measure, and the fifth (C) falls on beat 3.
+
+THE BEBOP DOMINANT SCALE
+
+This scale is spelled 1-2-3-4-5-6-b7- : 7-1 and the rules governing its use are given with the dominant
+
+seventh chord as the point of reference. The scale is also used on the related minor seventh chord (II) and. under special conditions to be discussed later, on the related half-diminished seventh chord (VII). i.e. the following;
+
+
+
+G-
+
+
+
+C = C-D-E-F-G-A-Bb-B§-C
+
+7
+
+
+
+LE¢ (under special conditions)
+
+7
+
+Rules
+
+1. On adominantseventh chord the scale is reckoned from the root of the chord. i.e.. C7 = C dominant
+
+(bebop)
+
+!\) On a minor seventh chord the scale is reckoned from the root of the related dominant seventh chord,
+
+i.e.. G- = C dominant (bebop)
+
+
+
+N B O H y E B N I 3. When conditions dictate the use of this scale on a half-diminished chord, its starting point is reckoned from the root of the two related dominant seventh chords, i.e., the following Eg as a VII related to C, (V of F minor or F major), or Ed as a Il related to A, (V of D minor or D major) This rule is fully explained in the section of this chapter entitled USING THE BEBOP DOMINANT SCALE OVER A HALF-DIMINISHED CHORD. 4. The scale usually moves in basic eighth-note patterns. wn In pure form the scale invariably starts on a down beat. 6. In pure form the scale starts on a chord tone (1, 3, 5, or b7) of the dominant seventh chord. Cr(6) onthe 1 on the 3 | I l! ! == on the b7 on the S L AR 7. Often the descending form of the scale is used, but practice both ascending and descending exercises. C7(G-o)h#1£1 on the 3 on the b7 2 e b¥ bF ' 8. Aslongasthe scale starts on a chord tone, the line may ascend (example 1) or descend (example 2) in a scalar fashion and return the same way.
+
+(#41)
+
+
+
+mzfi ' il PR P | wby | &%
+
+
+
+9. The line may also descend and then ascend in scalar fashion (example 1) or ascend and then descend
+
+in scalar fashion (example 2).
+
+
+
+(€ ))
+
+1 l 1 ——
+
+
+
+(#2)
+
+] 1 £te
+
+s; 1 ) O— | 1 I 1
+
+
+
+10. When the line starts on the 3rd, it may descend chromatically to the 6th, i.e., the following:
+
+
+
+] ! ‘ ! | { Sl Sout s,
+
+
+
+N
+
+o = o 17 (@] o =] o © - = ¢} S =3 z = @ joN — = [¢] =] jo a w O o =3 [aR o j=n = o 3 s8] = o =2 < jmg ] = —t = o (oS ) P_
+
+
+
+Jl2 N p
+
+
+
+Endings
+
+The endings of phrases are very important, and two particular endings appear with great frequency:
+
+
+
+(1)
+
+
+
+==
+
+/
+
+
+
+A (%2)
+
+
+
+e tr——
+
+
+
+The line should use whichever of the two endings make this possible. Eventually the player will make this
+
+choice intuitively.
+
+
+
+Please note that in examples #2 and # A the extra half step between the tonic and the b7 has been omitted.
+
+he rule governing this situation is as follows: if the line is ending, use a whole step as in examples #2 and #AIf e line is to continue, use the half step as usual. as in the following example:
+
+
+
+i ] | i | B |
+
+
+
+i | | b ol o T b- o === e I
+
+
+
+Practice the different endings starting on other chord tones, as in the following examples:
+
+
+
+]
+
+—— e I — -
+
+
+
+1 ] ] | | ET | &9 ] 1 i |
+
+
+
+rting the Scale on Non-chord Tones
+
+
+
+follow: When starting the scale on a non-chord tone many options exist. Some of the most frequently used ones
+
+
+
+l 1. Use the scale without the extra half step, as in the following examples:
+
+
+
++ —— | S— I el b i § | o § &
+
++
+
+
+
+l 2. Use the scale without the extra half step until you reach the b7, at which time balance is restored and
+
+the previous rules are once more operative, as in the following examples:
+
+
+
+|
+
+D x
+
+
+
+o U i i Nl
+
+
+
+3. Make the non-chord tone a quarter note, as in the following examples:
+
+
+
+] AD I » 1 AS ] OK T 1
+
+_d_‘*% —
+
+e @
+
+
+
+L
+
+
+
+4. Insert a half step before the first chord tone you come to, as in the following examples:
+
+
+
+G Prrerty oo R LT oot o —
+
+
+
+b
+
+
+
+( — f L—F_T—FPP 1OR : g—k lfil | l—d
+
+
+
+¢ e . y M—‘Ll_u I ;4 1
+
+
+
+5. Syncopate the first chord tone you come to, as in the following examples:
+
+
+
+| L | 1 1 ] &' $ l—éb' L ! ! ]-
+
+
+
+6. From the b2, approach the tonic from a half step below, as in the following example:
+
+
+
+Iy
+
+
+
+7. From the b3 approach the 3rd from a half step above, as in the following example:
+
+
+
+8. From the #4 descend chromatically to the 3rd, as in the following example:
+
+
+
+I 9. From the b6 approach the 5th from a half step below or ascend chromatically to the b7, as in the l following examples:
+
+
+
+l F ! d — ‘dl t 1 1 l
+
+
+
+X I e 1]
+
+| 1 1 ;—1
+
+' I T §
+
+1
+
+
+
+l 10. When the line starts with a chord tone on an upbeat, all of the preceding nine non-chord tone rules are
+
+operative since it places a non-chord tone on a down beat.
+
+11. Generally, move by step, half step, or skip until a chord tone occurs on a down beat. All of the
+
+preceding examples exemplify this rule.
+
+Extending the Bebop Line
+
+The bebop dominant scale may be extended through the use of a number of techniques which are a part of
+
+the common language of all good players. Some of the more common ones follow:
+
+1. Upon arrival on the b7 the line may ascend along a major seventh chord (in this case BbA9), allowing
+
+for extension or change of direction, as in the following examples:
+
+
+
+l b. PE RS ek o 7 i | IA ) E ] i + (¥ H | . @
+
+
+
+' containing that note, as in the following example (the diminished chord usually sets up a modulation): 2. Upon arrival on the 3rd, 5th, or b7th, the line may proceed along the outline of the diminished chord
+
+
+
+!)@ Key of F "4 . '@3 VK]
+
+5 I I {_ 1 G
+
+
+
+I key of D major
+
+
+
+fi ) M ) { D — 1 & {h VP‘L —1 A 1 i
+
+
+
+D major D minor
+
+
+
+' 2 ~ . o o e = (hp>-eSS ! oF— foR}
+
+PR —— s — | (>
+
+
+
+APy
+
+) T p—— B ——= —
+
+' 2 (or)
+
+
+
+D major ov D minor
+
+\ p— | Fl
+
+(e)
+
+B _ : . D major, Fmajor Dminhov, or
+
+
+
+=== w—— fi—‘—b-,-‘b‘} (.‘_) \he)
+
+
+
+Examples A and B may be combined with examples C through H, as in the following example:
+
+
+
+i ’ » ' . o dodedd |
+
+1
+
++ b¥
+
+
+
+3. The bebop line may be extended through the use of what I shall hereafter refer to as deflection. When
+
+leaving the Sth of the scale, the line may be deflected in the manner of the following examples (make sure that when the line resumes its descent the Sth is on a down beat):
+
+
+
+N
+
+
+
+« +
+
+
+
+O fi{ — Fr— it il P‘-\:E_} —— — —1 IJ_-J-I =
+
+-+¥3 p? %% b¥
+
+
+
+= 1'_'_' i i For—r— TAG]
+
+i —— | —— =
+
+
+
+@ —— 1 ! 1 ]
+
+
+
+Enclosure
+
+The bebop line may be extended by enclosing the root or the 5th of the chord. This is accomplished by
+
+delaying the arrival of the chord tone by inserting the notes one half step above and one half step below the tone in question, as in the following examples:
+
+
+
+\ 1%
+
+
+
+If the line originates from the 3rd or the b7th. the rule remains operative. as in the following examples:
+
+
+
+— t e —— I }if N N —
+
+
+
+—3 I — il |
+
+J b LS
+
+
+
+If the 3rd is to be enclosed within a line, start on the b5th, as in the following example:
+
+
+
+4
+
+
+
+Or skip from the 4th and return by half step. as in the following example:
+
+
+
+\
+
+—-1
+
+
+
+‘ b
+
+
+
+These techniques for extending lines are particularly useful in modal situations (as in example 1, which
+
+example 2, which follows), in double time passages where more material is needed to fill the same number of measures (as in follows). and simply for variety.
+
+
+
+G- (¢c7)
+
+
+
+Y T + 5
+
+1 |
+
+) M — —] . — i
+
+
+
+l originol i
+
+
+
+i J | SS————— —j:
+
+double time
+
+I =obp] 1- = e — — -
+
+[ — + ¥
+
+
+
+
+
+i
+
+
+
+
+
+i
+
+
+
+
+I 8
+
+Examples of Enclosure in Actual Compositions w e B E O B $# N E E E R R S R M
+
+[. *Anthropology”: measure 1. measure 7
+
+2. Bebop™": introduction, measures 8-9; measure 8; measure 16: measures 18-19: measures 22-23;
+
+measure 32
+
+
+
+X Swo L “Confirmation™: measure 7 “*Donna Lee™: measures 4-5; measure 13 “Groovin® High™: pick-ups and beat 1, measure 4, measures 8-9, measure 12 “Little Willie Leaps’: measure 4 “*Nica’s Dream™™: introduction, interlude, and tag “Night in Tunisia”: measures 7-8, measures 15-16, measures 31-32 “Ornithology’’: measures 13-14, measures 15-16, measures 29-30 — *“Quicksilver™: measure 2, measures 9-10, measures 11-12, measure 50, measures 57-58, measure
+
+59, measures 61-62
+
+11. “The Serpent’s Tooth™: measure 1, measure 8, measure 25 12. “Woody’'n You": measures 6-7-8, measures 14-15-16, measures 30-31-32
+
+Achieving Variety with the Bebop Dominant Scales
+
+1. Start the scale on something other than the first beat of the measure, as in the following examples:
+
+
+
+S——rrrer-rF N P —— R { 1 A=A
+
+y 2 — | Seme— m— _"_
+
+
+
+\R
+
+
+
+2. Vary the starting note (not just the tonic and not just chord tones), as in the following examples:
+
+
+
+| ] |
+
+s
+
+
+
+3. Vary the endings, as in the following examples:
+
+
+
+!%; Y
+
+
+
+1 1 — | | 1 l { ———t] ‘lhl 1 I 1 —trv' M | SSS—————
+
+
+
+‘Ffi i ~
+
+ermr) . ' PPoe- [ 1on ———
+
+
+
+4. Balance ascending and descending motion, as in the following example:
+
+
+
+‘EEgE - _5;1 . ] 1 i —
+
+
+
+5. Bury the scale within a line, as in the following examples:
+
+
+
+H 1 | ] 1 d f
+
+
+
+bl ] i i ] l% k — fr— 1 o | 1 i i } } { i e e ——
+
+
+
+b b
+
+A | I 1 i el \l}l =
+
+4
+
+
+
+:
+
+
+
+NaW ]'] .
+
+
+
+6. Turns may be used on any chord tone, as in the following examples:
+
+
+
+o i, = = —-— e?
+
+
+
+e n |
+
+S S -‘E_ } 0 S —1
+
+
+
+N =t — T=Ys3 0
+
+— ] —ORY
+
+b
+
+
+
+1 Ffiq”—.fi
+
+
+
+] il
+
+
+
+7. Join bebop scales to other bebop scales, as in the following examples:
+
+
+
+E.b7 Eb_
+
+\ 4 2
+
+/ w
+
+G Cq%4 gD,
+
+
+
+% 2
+
+
+
+g
+
+
+
+11
+
+8. Join the bebop scales to other scale types, as in the following examples:
+
+
+
+duminished
+
+) Y i !l
+
+CESSSs | Fop T = s be oR}—
+
+
+
+diminished /whole +one.
+
+
+
+i et
+
+q
+
+
+
+9. Use various delays, as in the following examples:
+
+
+
+10. Use extensions.
+
+11. Use double time.
+
+Using the Bebop Dominant Scale Over a Half-diminished Chord
+
+
+
+operative, as exemplified here: When the half-diminished chord is treated as a minor seventh (IT), then all of the aforementioned rules are
+
+
+
+GH Cy
+
+(O—FAFAFF S : use rules for C,
+
+P,
+
+
+
+However, if the half-diminished chord is perceived as part of a I1 V., VII situation (i.e., G- C, Eg A D- asin
+
+“Back Home Again in Indiana.” “Whisper Not,” etc.), then observe the following rule: treat the ¢ (VII) as the related I V progression, as in the following example:
+
+
+
+G- Cy Eg Az D-
+
+
+
+THE BEBOP MAJOR SCALE
+
+The rationale for the use of the bebop major scale is the same as that for the use of the bebop dominant scale,
+
+This scale is spelled 1-2-3-4-5-#5-6-7-8 and is used over any major type chord.
+
+
+
+12
+
+
+
+Rules
+
+1. The scale usually moves in basic eighth note patterns and usually descends. 2. In pure form the scale invariably starts on a down beat. 3. Inpure form the scale starts on a chord tone. For the purposes of the use of this scale the chord tones
+
+are 1, 3, 5, and 6 (not 7). as in the following example:
+
+
+
+C from+het From the 3
+
+~ ] 1 : v — P
+
+' SE=== == S=E
+
+* +
+
+from+he 5 From +he o
+
+—_— ——— 1 ] | - | 1
+
+(l ) | II % I { 1 ! ! } i N —| | } { { D
+
+
+
+4. Aslong asthe scale starts on a chord tone, the line may ascend and/or descend in scalar fashion, as in
+
+the following examples:
+
+
+
+N e P
+
+g.\l It ;-N { | Bl | —— ) 1 —1 S S
+
+1 I 1 H -‘l. I ] 1 __J 1 | i ' J
+
+
+
+5. When the scale starts on the 9th, descend chromatically to the major 7th. then observe the basic rule,
+
+as in the following examples:
+
+
+
+&= EE=E=—=——=1
+
+
+
+6. When the scale starts on the major 7th, descend chromatically to the 5th of the chord, as in the
+
+following examples:
+
+
+
+L__m:._l__s [ p—— o
+
+2 1 1 I 1
+
+. u . DI I ] P A" »Y
+
+
+
+13
+
+l 7. When starting on a non-chord tone move by step, half step, or skip until a chord tone (1. 3, 5, or 6)
+
+l occurs on a down beat. ‘
+
+8. When the solo line starts on a non-chord tone or when the line has a chord tone on an upbeat, insert a
+
+half step just before a chord tone to restore balance to the line, as in the following examples:
+
+
+
+I t ,'-fi_n"l
+
+w
+
+
+
+1. —
+
+1 1 | | E—| | 1
+
+)1 1 | B 1 FaYp]
+
+m—— S N | 11 L4 Y
+
+) S— T l
+
+
+
+fi —L e——— e W } — e ] 174 Y) ] o — 1
+
+
+
+—
+
+—1+—1 (= 125
+
+
+
+9. Forvariety, approach the chord tone which initiates the line by a half step above and a half step below
+
+(enclosure), as in the following examples:
+
+
+
+Vd 4 —
+
+
+
+fifip'_‘)_ S ——-—T = l i1 T fl | [A%] o]
+
+J w b — | —
+
+
+
+%] T ! HWM”— 1—1 ¥
+
+
+
+— +
+
+
+
+lAchieving Variety with the Bebop Major Scale
+
+1. Start the scale on something other than the first beat of the measure. 2. Vary the starting note (not just the tonic and not just chord tones). 3. Balance ascending and descending motion.
+
+4. Bury the scale within less obvious lines.
+
+l
+
+5. Turns may be used on any chord tone, as in the following examples:
+
+
+
+} T i B — A 1 1 { ™
+
+:
+
+*
+
+
+
+(- ] i Bl J T _‘_
+
+
+
+-1 —1 [TaYp)
+
+L € s 1 1 1 TV
+
+e SS— S |
+
+
+
+O —1 1 f I 1
+
+
+
+Tr—
+
+
+
+G T = L] 1 | .| < o4 1 43-
+
+
+
+Internalizing the Bebop Scales: Some Exercises
+
+1. Broken 3rds.
+
+A. Whenascending or descending resume the diatonic line from a chord tone on a downbeat. ( This
+
+rule maintains whether starting from a chord tone or a non-chord tone.)
+
+
+
+| ) —] z e —
+
+(A & Fo =] L e
+
+| ————
+
+
+
+] M
+
+
+
+B. In broken lines the extra half step is usually omitted, i.e. the following example:
+
+
+
+_ O .
+
+[ 7. Y ] T 1
+
+—] — M
+
+
+
+2. Toresume the diatonic line from a non-chord tone, use one of the rules governing non-chord tones, i.e.
+
+the following examples:
+
+A. Omit the half step.
+
+
+
+Cy
+
+
+
+G 71— ‘ R A R AT SR
+
+
+
+s
+
+|
+
+N B. Use a quarter note on the non-chord tone. P e | 1 I B) (im) Y — — — S p = S E— I — 1 I . o r
+
+
+
+C. Syncopate the next chord tone.
+
+
+
+c) ——p—— — 7 S (v — e
+
+: IR o T
+
+
+
+I D. Add an extra half step before the next chord tone.
+
+
+
+b & e e e e e pre—
+
++
+
+
+
+**In short, get to a chord tone on a down beat as soon as possible.
+
+3. Broken triads.
+
+A. Resume the diatonic line with a chord tone, as in the following examples:
+
+
+
+[ l(%'ca,‘ SS==S= === EES==Sis T == 1 *+ v F £ ETE: S FT e T T F Joene =
+
+
+
+Q‘“- B. Ifthelineis resumed with a non-chord tone, use one of the rules for dealing with non-chord tones, as in the following examples: } { I | ) N | { ! T et o T — PTG _L' ———
+
+
+
+« < el |
+
+
+
+U 2
+
+- <
+
+
+
+
+
+I
+
+
+16
+
+4. Broken chords.
+
+A.
+
+Resume the diatonic line with a chord tone, as in the following examples:
+
+
+
+)| L 1 1 i i ot
+
+F— " | 3o & = .
+
+
+
+B. Ifthe line resumes from a non-chord tone, use one of the rules governing non-chord tones, as in
+
+the following examples:
+
+
+
+Cy omi+ 2 step
+
+| e |
+
+{ I I oy f { ;
+
+
+
+@ =7 o — u"fi*}\' 7 ;47 — ——eg e
+
+omut /2 step
+
+= — ~r—r
+
+
+
+é FEF T ————
+
+ML o o
+
+
+
+17
+
+5. Some four-note groups. (Resume the complete line with a chord tone.)
+
+
+
+Cy
+
+(A)§
+
+T v 3
+
+_ optional [
+
+
+
+l(B) i 250 fii&llfi:% !{‘F‘mfi-“i—h ———
+
+
+
+F'Framanon chord +one use vhe N
+
+
+
+I(C) € q_:dj:d#:j:t‘-flidi . | rues for non-chovd tones. [ i i I 1 }
+
+i —— )
+
+Op‘Hm\O—L\ B
+
+
+
+! ] h' 1 ] } i I 1 f 7 —- R —
+
+| I 1 1 |
+
+
+
++I5v 5 F
+
+OP'HOT\Q.L ~
+
+P - 1 11— 11—+ f
+
+7 ] 1
+
+-
+
+—
+
+
+
+From a. non- chord tone use the rules foY nom - chord fones
+
+
+
+LY [\ ) T I 7 | 1 :—;?__‘fil':—; i 1 1 p—" e I =-
+
+a—
+
+
+
+~ x ~ ?fi ey 1 1 [ } ] ] 1o | o | 1 |-a1 . R R 1 ] ;7 i
+
+
+
+LS \Fromo.non-ehom 1one USE appropriate rules. 1 —1 1 2 ?W: —1 l . — — I
+
+
+
+18
+
+
+
+6. Inthe following examples resume the line from a chord tone or use the appropriate rules for non-chord
+
+tones.
+
+
+
+A & — 1 I —1 — —o——
+
+
+
+P s 1 1 T
+
+
+
+b¢ 5% &
+
+{nm-chord.m
+
+(C) ‘--\' f r—r— i 1 I I I V1 1 ' —g ] ~ 1 l!:; — s
+
+FF s ¥b
+
+
+
+( 1 T [ 1 1 S —— D) ] | 1 PN e > 1 | | s—— _‘_
+
+
+
+(E) 2-} T P—— b I &L’ i | IR | | I | 1 1 Pt | | e 1
+
+——
+
+(non- chord fone.)
+
+(F) 02 Y } o p—— pr———1
+
+Q 1 1 | I | )| ] -R —
+
+F, | E— — W
+
+
+
+B N A 1 )| fi N Bamenps | P ) [P~ —
+
+(6) | =~ P a——— = S S S— 3 _‘l_ b"['
+
+(non-chovd tone)
+
+
+
+
+
+v
+
+
+
+
+(H) 1 E [ | sty ity I T | i
+
+
+
+(T N Fp——— — Jr—
+
+] e
+
+¥Fv ¥ ¥
+
+
+
+( ) J f | r—t ] 1 — I-i $ ) L N - E—
+
+
+
+19
+
+
+
+7. Triplets. If the scale is to function normally, make the middle note of the triplet the chord tone (and
+
+when going to the tonic, start on the major 7th), as in the following examples:
+
+
+
+8. Triplets. When starting the triplet on a chord tone, use one of the rules for non-chord tones, as in the
+
+following examples:
+
+Tonic
+
+A. Enclosure (extra half step)
+
+
+
+3
+
+
+
+IA) ¢ — 1 —1—1 ‘ i — @ 5 P, ] [ S— —
+
+
+
+| l B. Non-chord tone as a quarter note
+
+
+
+' 28 s -— : . ) T s ———t ==
+
+
+
+I C. Chord tone syncopated
+
+
+
+‘ 3
+
+c) — —7
+
+
+
+i |
+
+
+
+F. Non-chord tone as a quarter note
+
+
+
+3
+
+[ ——
+
+A N | f o
+
+
+
+G. Chord tone syncopated
+
+
+
+3
+
+
+
+(G') Vi I ] ] L' + Y O e ;l [ l[
+
+7
+
+
+
+H. Extra half step omitted
+
+
+
+3
+
+[ ———
+
+
+
+%
+
+
+
+5th
+
+1. Extra half step
+
+
+
+(pregerreet)
+
+3 3
+
+
+
+G e I
+
+
+
+J. Non-chord tone as a quarter note
+
+
+
+3
+
+
+
+@ )
+
+Do
+
+
+
+A%fig—r—fi?—k SS==
+
+
+
+(L) (
+
+
+
+21
+
+
+
+7th (This is the only exception of the chord tone in the middle.) M. Extra half step
+
+
+
+3
+
+| | [ )
+
+) | -}
+
+y [ =
+
+
+
+l N. Non-chord tone as a quarter note
+
+
+
+3
+
+
+
+I\‘ 1 1 ‘l'l\ ) I I 1
+
+P, [ =, S— _‘-/ ! l'
+
+
+
+O) g = { ] ~ I L*] 17 ;‘; ;.
+
+L
+
+-»-
+
+
+
+l P. Extra half step omitted
+
+
+
+3 j_T—
+
+b ] 1 | f—
+
+| 1 |
+
+
+
+l Although less frequently used, the above rules maintain for as cending triplet figures, as in the following
+
+examples (starting on a non-chord tone):
+
+
+
+3
+
+
+
+I 9. In a string of triplets the last triplet determines the rule, as in the following examples:
+
+
+
+C
+
+7 3 £ 3 starting on a non-chord tone
+
+3 3 ~
+
+
+
+) G ) I | | | | ] L ! 1 1 ] ¢ J 1 lI fil } T S N
+
+N fo o s- | .‘_
+
+
+
+Cy = 3 3 3 3 3 ~
+
+
+
+17 1] ——— +—1—§ 1 w —==] T~~~ —— — 1 ] 7 17 ] = == re
+
+
+
+22
+
+More Exercises for Internalizing the Bebop Scales
+
+1. Bebopscales(dominant). Play into the sound ofthe chord as quickly as possible. Use the cycle, with
+
+each chord lasting two measures.
+
+A. From the tonic of the chord
+
+B. From other predetermined chord tones (3, 5, b7)
+
+C. From predetermined non-chord tones
+
+D. All scales from a single predetermined starting tone, as in the following example using C:
+
+
+
+Cy F7
+
+N J— ¥ e Y-
+
+i : !
+
+
+
+) 3 Bb,
+
+N ¥* [———— (—— 1 £y ~ < 7 f —1 — e ————
+
+‘W %4 I —1
+
+
+
+Eb Ab
+
+
+
+SRENE 1 e v A
+
+
+
+E. Start each successive scale from the next highest chord tone in rotation, as in the following
+
+example:
+
+
+
+C7 Fv B b 7 Eb7
+
+i P m———
+
+D 1 II' N N””_ P { 1 1 | i VP
+
+
+
+F. Start each successive scale from the next highest or lowest chromatic tone, as in the following
+
+examples:
+
+
+
+Cy Fr &b, ED, | Aby
+
+k==t , ———— ¢ {oR]
+
+
+
+Cy Fv Bby E‘b7 Ab7
+
+pl ; I ] | F 1 LA.
+
+
+
+23
+
+G. Choose starting tones randomly.
+
+H. Playing a continuous line, move into each new chord by conjunct motion (by half Step or whole
+
+step). as in the following example:
+
+
+
+Cy F ~
+
+’ i
+
+| | f
+
+
+
+.
+
+
+
+- . GO S pr s * -i [
+
+
+
+2. Bebopscales(dominant). Repeat all exercises from # 1 (A-H). Use changes that move at the rate of
+
+one per measure, as in the following;
+
+
+
+3. Playing by EAR realize random 7th and minor 7th chords using the bebop scales from a single starting
+
+tone, as in the following example using C:
+
+
+
+Cy Ab.,
+
+P | g
+
+
+
+E7
+
+= okt ' r —1 . T 1 f { = S
+
+
+
+F7 Fi#- (87)
+
+
+
+J | F———— — i" -el
+
+Dy
+
+
+
+€ st PO == l
+
+
+
+Using starting notes chosen randomly, play the preceding exercise. As preparation, practice the following exercise, leaving a measure to listen to each new chord before playing.
+
+
+
+24
+
+Aby PLAY
+
+m—— e ~———~—— i E— 1{ — .
+
+l\‘J ¥ E e 2®- —1 beseg—&—=
+
+
+
+( (@) = — 7 —1 T 1 ! 1 T 1 7 oy
+
+) ] t 1
+
+N |
+
+P,
+
+
+
+4. Using the instructions for #1, 2, and 3, play exercises using the bebop major scale, as in the following
+
+example using C as the s tarting tone:
+
+
+
+ca Fa
+
+
+
+@ I o = ¢ o i — — —(——
+
+o3 — <+ —b
+
+
+
+:é—_‘ H——1—=¢tc N & &9
+
+
+
+5. Using the instructions for #1, 2, and 3, play exercises mixing major and dominant bebop scales, as in
+
+the following example using E as the starting tone:
+
+
+
+Cy Fa
+
+
+
+‘ F T35
+
+
+
+_ B8ba
+
+\ i-" e
+
+Q ] ra S —— E— —— W
+
+
+
+6. Spins from a chord tone. (Spins are scalar ascending figures.)
+
+
+
+3 note spins:
+
+
+
+(\‘ 7 /. TRy — —_';-;B. ~
+
+%
+
+
+
+-" PO i— T —::,0—9,9—,_—. I
+
+(N =4 == _—
+
+
+
+(2) (D
+
+
+
+4 note spins:
+
+
+
+(Z)GL L — FrFrFrr Tt rr~——rFrr it Frr——rrr R o
+
+
+
+5 note spins:
+
+
+
+l 6 note spins:
+
+
+
+| ! N | , ! 1 'I T—1 | { — | 1 .
+
+
+
+I @ ——— ' E st e P — J
+
+
+
+
+
+I
+
+
+7. Spins from non-chord tones.
+
+
+
+l( l) E Cy
+
+¥ A | ? B
+
+
+
+g \v oL
+
+g
+
+
+
+26
+
+
+
+() DT o —1on =5 T T+ —{OoR|— . ——(OK}
+
+: + +
+
+
+
+p—— ——
+
+1 | — | i
+
+| B | 1 ]
+
+
+
+p
+
+(6) 1 M | 1 J
+
+P, Wfi
+
+
+
+To restore the balance in a string of spins, you may alter the last pattern, as in the following example:
+
+
+
+g Sy
+
+I Y 1 1| ¥ T .
+
+I 1 1 | 1 IviN] 1 { }
+
+] ] ¥ 4
+
+~
+
+
+
+Or, ina string of spins, add the half'step at any point to restore the balance, as in the following example:
+
+
+
+-~
+
+-A —
+
+| ) |
+
+7 3 (&7
+
+
+
+(D) (6
+
+P, T / | B
+
+
+
+(2) 1 biF 3‘__ — H
+
+
+
+= ] lfl-l | I 1 ] 1
+
+3) O PJ_‘_ #fii d—t\ T T+ Hbwhe e ] > .
+
+
+
+27
+
+
+
+Some Examples of Embellishment with Ascending Scales
+
+
+
+l(2)(, « R IME
+
+
+
+1o ’lil%:fi g ™1 i I | WI ! |
+
+L J-_’ =
+
+
+
+An Example of a Bebop Solo Using Bebop Scales, Enclosure, Embellishment, Etc.
+
+Because of copyright restrictions it is not possible to print Clifford Brown’s solo on “Confirmation,” but by
+
+numbering the four choruses of the solo (A), (B),(C), and (D), examples of these device s will be indicated. This solo can be found on the album 4 Night At Birdland: Blue Note 1522; published trans criptions can be found in 28 Modern Jazz Trumpet Solos by Ken Slone and The Jazz Sty le of Clifford Brown by David Baker.
+
+Bebop Scales
+
+(A) measures 8, 11-12, 12-13, 17-18, 26, 29-30, and 30-31 (B) measures 4-5, 6, 7, 11-13, 15, 17, 22, and 27
+
+(®) measures 3, 6, and 18-19
+
+(D) measures 3, 6-7, and 11-12
+
+Enclosures
+
+(A) measures 2, 3-4, 22, 29, and 31
+
+(B) measures 7, 9-10, and 25-26
+
+(&) measures 16-17, 28, and 30
+
+(D) measures 8-9, 9-10, 16, and 18-19
+
+Other Embellishments
+
+(A) measures 6, 15, and 27-28
+
+A Perpetual Motion Exercise
+
+
+
+This exercise is designed to hel p aplayerdevelop a sense of line. The patternmay be used whenever a set of
+
+changes (11 V, orV_) move around t he key circle at the rate of two measures apiece, as in the following examples:
+
+1. Blues
+
+
+
+| F, F7[| c- | F | Bb]
+
+
+
+Fz Fy C.. $bp Fy
+
+IA) J , b,
+
+. 1 T ! 1 it
+
+
+
+28
+
+
+
+2. Bridge of “I Got Rhythm”
+
+
+
+(A-) D, (D-) G, (G-) C, (C) F,
+
+
+
+|— 2 | 2—i | 2 | 2 !l
+
+
+
+Dy Gz
+
+
+
+®) (EO——1-1- — ] — 1 5% wbe— ]
+
+
+
+Cy
+
+
+
+ol 7 M & ! " | I i &) —1 Lllm[ — 1 [ ib'izm—‘ | 1 1 1
+
+
+
+Fa
+
+
+
+” Ab Gb, , F, l (F-) Bb, I (Bb-) Eb, l (Eb-) Ab, l Db
+
+
+
+F—2— —2— —2—
+
+
+
+" Ab Gb, Fq ‘5b7 (7
+
+m- 'T'
+
+
+
+Eb, (eb-) (Aby)
+
+
+
+LY I S~ ] | 1 1 1 v 1 ! } | E ] 1
+
+
+
+Eb-Aby b
+
+
+
+>
+
+
+
+29
+
+4. “Yesterdays”
+
+
+
+number (10)
+
+(E) A, ] (A-)D7, (DY G, ‘ (G)C, ‘ (C)F
+
+
+
+Double-time the line.
+
+
+
+A7
+
+Dy
+
+
+
+(D) " % | N . | = % I—1 5é :
+
+
+
+5. The pattern may be treated as a II V. 1 pattern (incomplete).
+
+
+
+> | o e ||
+
+
+
+) T D-G, D) C —— 7 T e —— S l e ] —
+
+
+
+30
+
+
+
+|
+
+The perpetual motion exercise. Start on any Il chord and play back to the point of origination.
+
+
+
+pa " °-bq o C.7 T
+
+Ly} 1 ] I I T ] I ‘_Efi.(&fi 1 I
+
+
+
+F.:7bq F-6b7 bg
+
+
+
+‘\' — 111 wd = = Wgr o L g gP- Eb, b4 Eb-
+
+
+
+¢ L mbwgre PP ]
+
+
+
+Ab, *9 Ab-o &
+
+&= — f :bigdqjutfi'gfifi:
+
+
+
+Db-Gb, ¥ P F#-
+
+
+
+: Eib; I
+
+
+
+A, 67bq (rem———— 8- E7bq
+
+Q_ —— = l { — —1 ij fi! ] 11
+
+
+
+E-Aq®a A-
+
+-foy——
+
+(i — 7L i F——
+
+
+
+= Dy b9 D-Gy bq
+
+e FTere
+
+
+
+31
+
+Perpetual motion exercise #2.
+
+
+
+G-¢;
+
+
+
+e
+
+
+
+Pen'|
+
+
+
+Pt +0n l
+
+
+
+L) & % ‘%
+
+
+
+/2
+
+
+
+
+
+I
+
+
+
+
+I,
+
+
+
+
+
+I
+
+
+
+
+32
+
+E-Aq
+
+
+
+GFETR D- &y e e o o e o e s I FEFEES
+
+
+
+‘ = DL T
+
+
+
+Jazz Calisthenics
+
+All of these exercises fit over these chords: G-, C, E¢
+
+Each of the following exercises takes four forms:
+
+
+
+J.__ — T
+
+1 {
+
+
+
+e t PR,
+
+
+
+fi' — 1 A 1
+
+
+
+Practice the four forms from the 3rd of the chord, as in the following examples:
+
+
+
+ST . o S S B NN
+
+
+
+Practice the four forms from the Sth of the chord, as in the following examples:
+
+
+
+l— LD
+
+. —~ Ko
+
+
+
+I(A) SbeteRP T P rstore P o T -fim
+
+
+
+* ¥,
+
+
+
+Some possible continuations using enclosure.
+
+
+
+_Tm
+
+-
+
+
+
+
+
+v
+
+
+P, _‘_
+
+
+
+{ — f thes
+
+¥
+
+
+
+(2)@ y | =i S _4 ) A m— I S [LL';
+
+
+
+(3
+
+
+
+Some possible continuations using deflection.
+
+
+
+€)) - T S — T—
+
+
+
+(2) ! | P — %fi_%:
+
+
+
+E
+
+
+
+— -
+
+
+
+Some possible continuations using enclosure and deflection.
+
+
+
+~ g A DPyp php DEAE £ 2 DR $byy, phpbrie S obe o
+
+
+
+‘ I @ — ] F S | 3 — [y [ .
+
+
+
+==L 27 ' :
+
+
+
+I\ I I —£ o
+
+
+
+36
+
+Use your imagination to develop other continuation exercises.
+
+Using the rules for non-chord tones, construct exercises using all four forms, as in the following examples:
+
+
+
+37
+
+
+
+
+
+BEBOP SOLO
+
+
+
+
+( )= indicotion of enclosure
+
+f:|= indicotion of bebop scole
+
+
+
+S 2 Df : — i i e m—— ’A—'—lp; 7 —
+
+e — 1 -0 @ —
+
+i b
+
+bel N-
+
+
+
+’ i 1 -= . |7 pad
+
+
+
+5 N e — 9 by oby
+
+
+
+: e oy 3 | S b \
+
+
+
+= 7
+
+
+
+’ -= T e Fvbe-—~ 17
+
+G ~ 7 3
+
+
+
+1 s i —J 1 ] 172 7 i T 3 ! 7 12
+
+
+
+8% b > Eb 3%
+
+3% —-) = ] l'f!
+
+J ! i L J | —-
+
+A-D7 b 3
+
+T ritone substitution - - - -- 4 E
+
+
+
+P, gy A ] b* \ ;
+
+
+
+= —1 ma - ] & | -1 ; P
+
+C-’ 3
+
+b Car F Fy
+
+i g S — i L 1 —1 ; P R S 20 e 72— s l
+
+
+
+) \ N
+
+
+
+] < Iy I +—
+
+
+
+j_ ol NC it yu
+
+Gb R 8 Ey
+
+
+
+& . n 4 1} b 2 l &%é ¢
+
+\ el
+
+
+
+38
+
+Eb
+
+
+
+Cy
+
+
+
+_w S| &4 .Y i ”wfi 1 ] N 5¢ . et Bb, £ Iy Cy W 4 e 4 Q v 1
+
+
+
+S M /| | ' < i $ T1®|m J " l .w il .; | \.'il .,n._—.— w o |t ™ A Q e = H 7 e — i e \ et C -AL fi N, i ] 0 Ll
+
+| Al
+
+» § | == ——— o]
+
+80 Ab - Db
+
+GPb
+
+
+
+b4 bops
+
+o8 I'h
+
+
+
+39
+
+
+
+
+
+Part 11
+
+
+
+
+OTHER SCALES AND THEIR USE
+
+
+
+Jazz figures from bebop forward. The following syllabus is based on information gleaned from the study of performance practices of the major
+
+
+
+SCALE SYLLABUS
+
+
+
+Relationship Of Chords To Scales
+
+
+
+Major Family
+
+Chord Type (i) Scale Form
+
+Major—13579.. .. ... . . Major12345678
+
+Major (#4)13579 811 . . . Lydian1238#45678
+
+Major (R485)138579 811 . . Lydian Augmented 1234445678 Major (b6 8#9)1357 911 13. . Augmented 1 235 b6 7 1
+
+Major13579 ....... .. . . diminished 1 b2 L343 8456 b7 8 Major13579 . . . . . . Harmonic Major123454,67 8 Major13579 ... .. . . . blues1b3434845b78
+
+Major13579 ... .. .. . . minor pentatonic 1 b345 b7 8 Major13579 ... . .. . . Major pentatonic 123568
+
+
+
+minor Family
+
+Chord Type
+
+Scale Form
+
+minor, tonic (1) Function .......... Dorian12b3456 b78
+
+Natural minor 12 b345 b6 p7 8
+
+Phrygian 1 b2 b345h6 b7 8
+
+Ascending Melodic minor
+
+12b345678
+
+Harmonic minor12b345h678
+
+minor pentatonic 1 b345 b7 8
+
+Blues 1 b3 334845578
+
+minor 7th (1) Function ........ .. Dorian12b3456 479
+
+Ascending melodic minor
+
+12h345678
+
+Harmonic minor 1234556 7 1
+
+minor Pentatonic 1 b3 4 5 b7 8
+
+Blues1b33484578
+
+diminished (start with whole step)
+
+12b3484g85678
+
+
+
+40
+
+
+
+
+
+Dominant Family
+
+
+Chord Type Scale Form
+
+Dominant 7th unaltered . ... ... ... Mixolydian 123456 b7 8
+
+135b79 Lydian Dominant 123 $4 56 b7 8
+
+Major Pentatonic 123568
+
+minor Pentatonic 1 b345 b7 8
+
+‘ Blues 1 b3334845b78
+
+Dominant 7th $11. ... ... .. ... . . Lydian dominant
+
+135b79811 1238456b78
+
+Dominant 7th b5, §5orboth. ... . Whole Tone 12384 85 §6
+
+13b5b7
+
+1385 b7
+
+1 3(b585) b7
+
+
+
+Chord Type Scale Form
+
+Dominant 7th(b9). .. . ... ... ... .. Diminished
+
+135b7b9 1b2b3838456bH78
+
+Dominant 7th$9. ... . .. R Diminished 1 b2 b3 §3 $45b7 8
+
+135 b7 89 Diminished whole tone
+
+1h2ob3h384854868
+
+Dorian12b3456 b7 8
+
+Blues 1 b3 5§34 845b78
+
+minor pentatonic 1 b34 5 b7 8
+
+Dominant7thb9and$9 ... ... ... . diminished 1 b2 b3 43 56 b7 8
+
+diminished whole tone
+
+1b2b3 4384485868
+
+minor pentatonic 1 b3 45 b7 8
+
+Blues1b3434845b78
+
+Dominant7thbsand b9 ... ... ... diminished
+
+1b2b3838456b78
+
+diminished whole tone
+
+1h2b3 034485868
+
+minor pentatonic 1 b3 45 b7 8
+
+Blues 1 b3 834 #45b78
+
+Dominant?th . .... ... ... ... . diminishea scale
+
+b5and b9 13 b5 b7 b9 1b2b3038456b78 $5and $9 13 85 b7 #9 minor pentatonic
+
+b5 and #913b5 b78#9 1p345b78 #5 and b9 13 #5 b7 b9 Blues 1 b3 834 845b78
+
+(and/combination)
+
+
+
+41
+
+
+
+Half-diminished chords
+
+
+
+Chord Type
+
+Scale Form
+
+
+
+(half-diminished 7th . .. .. = Locrian 1 b2 b3 4 b5 be b7 8 (87) Locrian$2 —12b34b5b6 b7 8
+
+or
+
+
+
+minor 7th(b5) . ... .. . . .. . diminished (start with whole step) 1b3b5b7 12b348485678
+
+blues 1 b3 434 845 b7 8
+
+
+
+diminished chords
+
+diminished 7th . ... . .. . . = diminished scale
+
+(07) (start with whole step)
+
+1b3b56 12b348485678
+
+
+
+Scales for Jazz Improvisation by Dan Haerle, etc. Lydian Concept by George Russell, 4 New Approach To Ear Training book, i.e.. Jazz Improvisation by David Baker, The Complere Method For specific information about the use of these scales I recommend any good improvisation method or scale for Improvisation by Jerry Coker, The for the Jazz Musician by David Baker,
+
+
+
+recordings by the jazz giants. One method of pursuing this information is For all serious players the best method for learning the correct use of the scales is through the study of to isolate situations in various tunes that logically suggest a particular scale, as in the following examples:
+
+
+
+(ke me A" man | . ¢ Dy #s D-Gy Cc
+
+
+
+Suggests a
+
+Whole fone scale
+
+
+
+CARAVAN . Cyb9 Gg Cy ba F-
+
+
+
+i i I‘l I‘\ L LS| 1 _J 2 2 2 = L 2 | 1 V ARY A 7 AR 4 "\J J ! T 42 7 7 ) 4 & e | ’ Suggests a. diminished. scale
+
+
+
+[NICA's DREAM] gb- A Ab- A Bb-a 1 i ) 1 { A7 > | J Y gl )| 1 1 L | » ] J | ) | )~ — D
+
+" suggests vhe use of ascending melodic minor scales
+
+
+
+DEWEY SQUARE EP Ab- Db, G- Cy F, %1 gb, G- C7 F- BP; ( & II / ,I ’/ ,/ ’1 ,/ 'I ,I ,/ ’1 '/ ,/ ’/’1 ,/ ’1 ’1 ,1 '1 ,l ,1 ’1,1 ,1,1 ,1 ’1 ya ’1 /r
+
+\—-——v\,
+
+Suggests
+
+alydi.o.m
+
+deminant scole.
+
+
+
+42
+
+
+
+Observe how established players play over those changes. It is advisable to transcribe those patterns and
+
+commit them to memory for future use. To locate those places in tunes (and what specific tunes), search various fake books, sheet music, play-along booklets, etc.
+
+The following public domain patterns for whole tone and diminished scales were gleaned from various solos
+
+by the established giants. Study, learn, and use the patterns in your playing and personalize them. Once the player understands the technique, the process should then be used to build a vocabulary based onthe other scales.
+
+
+
+20 PUBLIC DOMAIN WHOLE-TONE PATTERNS
+
+
+
+J#r I 7 $ |
+
+[————
+
+£
+
+|
+
+ar ] e
+
+
+
+N 1 lfil‘fi
+
+2 {\1= &f — | i lv"' { f')
+
+
+
+"% w8 oohEos | tho
+
+
+
+-f —t—1T—1 — 1 1
+
+
+
+
+
+I
+
+
+
+
+
+I
+
+
+
+
+
+I
+
+
+
+
+
+I
+
+
+
+
+
+I
+
+
+
+
+l
+
+
+
+
+
+I
+
+
+
+
+
+I
+
+
+
+
+“ l
+
+
+
+1
+
+bF + OpF
+
+(e———p———
+
+
+
+foe) - 9 &S = P "
+
+-1
+
+
+
+! i ey
+
+
+
+b
+
+
+
+b
+
+
+
+W N =7 M be 3 3 N~ = TR = ==
+
+
+
+3
+
+
+
+be b
+
+
+
+I‘I‘;
+
+
+
+b
+
+9
+
+
+
+] — |
+
+18 @ 7.4 e .04 1
+
+
+
+19 (é tc = ' e Loy = F — DO —
+
+
+
+20 ( ] i = o E pe—
+
+l—__L)
+
+
+
+26 PUBLIC DOMAIN DIMINISHED PATTERNS
+
+
+
+%
+
+1 (O N be—p T Tt T 1
+
+b
+
+
+
+2 } %—l | ——— ] ll#l . I, 1
+
+
+
+e
+
+3 (7T — —F o wD® T 1 _J ]
+
+[
+
+
+
+N, "
+
+ltfi___F—lfi —
+
+4 —1 1 ! {j—fi
+
+
+
+b¥ &
+
+
+
+5 N P — T mSP
+
+S ege S i e
+
+
+
+6 N P , o e e e e e
+
+H 1 1 =-e.
+
+
+
+= e e o e e P e N
+
+
+
+45
+
+l+ 0 oy ) n ] H m ” i 3 ] J # T o o o rm N o I 7] _ l.‘ . l* I e T | i , |
+
+46
+
+
+
+21 \M Cdony 1 1 oo f 64
+
+
+
+N, . F—F—PIL
+
+22 () b‘ffif—ibd—i_‘ 4
+
+#
+
+
+
+A T
+
+
+
+N
+
+
+
+’ D
+
+
+
+25 ' ] ’ = = €ETC
+
+3
+
+
+
+2% ' ' =
+
+4 » be ¢
+
+
+
+The reader may wish to practice the exercises in this book with the Jamey Acbersold jazz play-along
+
+records, particularly the following:
+
+Volume 3: The II V_ Progression
+
+Volume 6: All Bird
+
+Volume 16: Turnarounds. Cycles & II/V7S
+
+Volume 21: Gettin' It Together
+
+Volume 24: Major & Minor
+
+
+
+47
+
+3 —N - O
+
+
+
+Learning the Bebop Language:
+
+Patterns, Formulae and Other Linking Materials
+
+
+
+
+
+Preface
+
+
+
+
+Of all the styles to emerge from jazz, perhaps the most important and pervasive in terms of in
+
+fluence and consequence is that body of music which had its inception in the early 1940s. In the playing of its two main giants, Dizzy Gillespie and Charlie Parker, the music which is now known as bebop was born.
+
+In the ensuing years, the music and its musicians have not only endured but have grown in
+
+stature and influence. Since Diz and Bird, virtually every voice in jazz has demonstrated an indebtedness to them and the exciting new style that they pioneered.
+
+I think that one could say without fear of contradiction that bebop is the common practice
+
+period of jazz. Very little music in popular idioms has escaped its influence and older styles that coexist with it have absorbed many of its characteristics and strengths. .
+
+Almost all later styles—cool, hard bop, funky, contemporary mainstream (4ths, pentatonics,
+
+angularity, etc.), thirdstream, fusion, etc.—have all borrowed liberally from the language, structure, syntax, grammar, gestures, etc., of bebop.
+
+For years it has been an unwritten law that the understanding of, and ability to function com-
+
+fortably in bebop represents a solid basis for dealing with almost all other jazz styles; even though many of the styles of ‘‘free jazz’’ seemed to have leaped backwards to earlier styles for their major impetuses, the base majority of today’s players came from bebop or one of its myriad offshoots.
+
+One need only observe the ever important groups such as those of the master Dizzy Gillespie,
+
+Art Blakey’s Jazz Messengers, Horace Silver’s groups, groups led by such musicians as J. J. Johnson, Freddie Hubbard, Woody Shaw, Sonny Rollins, Dexter Gordon, Stan Getz, McCoy Tyner, James Moody, Wynton Marsalis, etc., to realize that bebop is still the main center of the jazz universe.
+
+In our major educational institutions the bebop flame continues to burn brightly as we see
+
+generation after generation of young talent emerging with a healthy respect and solid understanding of this rich tradition. To be sure, many of these players will choose styles such as fusion, various areas of free improvisation, etc., but their musical vistas will be infinitely wider for having come to terms with bebop. Perhaps saxophonist-composer-educator-bandleader Frank Foster really hit the nail on the head when he referred to the music in this way: ‘‘Bebop, the music of the future.”
+
+
+
+
+
+Table of Contents
+
+
+
+
+Chapter 1: The Use of the II, V7 Progression in Bebop............ .. 1
+
+
+
+Chapter 2: TheIII, VI, II, V Progressionin Bebop . ............coooooeeo 11
+
+
+
+Chapter 3: TheMajor Chord ...............ooooiiiie 24
+
+
+
+Chapter4: Thell, V7 Progressionin Minor ....................ooooeoo 33
+
+
+
+Chapter 5: The CycleinBebop ... .......coouueonee e 44
+
+
+
+Chapter 6: The Use of the Turnback in Bebop ... 50
+
+
+
+Chapter 7: Other Important Formulae in Bebop ... 56
+
+
+
+Chapter 8: A New Approach To Constructing Bass Lines Based on the Bebop Scales ... 62
+
+
+
+Appendix: A List of Essential Bebop Tunes for Memorization . ... .................. 72
+
+
+
+
+
+Chapter 1
+
+
+
+
+THE USE OF THE 11 V, PROGRESSION IN BEBOP
+
+
+
+Although there are an infinite number of ways of combining different quality chords, there are relatively few
+
+combinations in widespread use. These combinations we will call formulae. The kinds of formulae enjoying longevity are directly related to style, era, type of tune, tempo, and many other factors.
+
+Just as we have been able to deduce certain seemingly logical chord movements in non-jazz music (for
+
+example, V, usually resolves to I or VI, IV usually goes to IT or V, etc.) we can, through the analysis of standards, jazz tunes, etc., extract certain formulae which will greatly aid the jazz player.
+
+One of the most important progressions in music is that of a minor seventh chord resolving up a fourth or
+
+down a fifth to a dominant seventh chord. This progression is commonly known as the II V, progression. An overwhelming portion of the success of the improvisor rests on his ability to handle this progression successfully. Virtually every composition written in the jazz and pop idioms consists of combinations of this most important progression.
+
+The 101 patterns in this chapter are among the favorites in bebop and are a part of the language, in some
+
+modification or another, of all good players. All of the patterns were actually taken from recorded solos. One could speak of these materials as virtually public domain.
+
+These patterns should be practiced in all keys, at all tempos, and varying all factors (rhythm, articulation,
+
+meter, volume, root movements like those exemplified in examples A through F, etc.). Some suggestions for combining IT V, patterns are exemplified in the following:
+
+
+
+A. Half steps ascending and descending.
+
+
+
+D-1G, | Eb-1Ab, | E-1 A; 1 F-1Bb, | E-|1 A, | Eb- | Ab, |
+
+
+
+|-—{ ascending } |
+
+
+
+B. Whole steps ascending and descending.
+
+
+
+— ! descending I_[
+
+
+
+D-1G, 1 E-1 A, I F#- 1B, E-l A, I D-1G, |
+
+
+
+}-—-l ascending IL |
+
+
+
+C. Minor thirds ascending and descending.
+
+
+
+D-1G, 1 F-1Bb | Ab-I1 Db, | B-1 E, | Ab- | Db, | F- | Bb, |
+
+
+
+|-_.l ascending ! |
+
+
+
+D. Major thirds ascending and descending.
+
+
+
+D-1G, 1 F# 1B, | Bb- | Eb, | F#1 B, I D- 1 G, |
+
+
+
+H ascending # !
+
+
+
+E. Perfect fourths ascending and descending.
+
+
+
+| ldescending l | f = = b B
+
+D-1G, 1 G 1C ICIF,IF-IBo I CIF,1G1CIDIG,]I
+
+
+
+|——] ascending IL -
+
+
+
+F. Irregular root movement.
+
+
+
+D-1G, | Eb- | Ab,; 1 Gb- | B, | F-1 Bb, | A- I D, | etc
+
+
+
+Since the vast majority of tunes use the II V, progression at a rate of change of one measure apiece, the 101
+
+patterns which follow reflect this.
+
+
+
+101 Favorite Bebop Era II V, Patterns
+
+
+
+. D-Gy
+
+1 \\l r i i 1 1 | \ | Pl {
+
+o>
+
+
+
+2 \O -— I ] I — 1 ]
+
+e
+
+
+
+N _ — (e
+
+
+
+3 N { ] — T —1 1 ] J_JW [ cemmntl | 1 1 i H ] I I f —
+
+et D’Lbi" L —o—1
+
+
+
+4 &fil—'fl'—?’{ | (€ [ o T e g ® - — |
+
+
+
+5 ) | I ) ] e | ; 1 1 H 1 ] Lo 1 1 ] ) § i T 1 1 | 1 J = 7 ‘1\
+
+3 S 4
+
+
+
+6 ] 1 1 1 T 1 I Y IP_II 1 I 1
+
+v & v I H I ] i l\ g w & o
+
+—
+
+
+
+s
+
+N 4
+
+D
+
+
+
+¥ b¥p (%)
+
+
+
+€5
+
+
+
+q
+
+
+
+15
+
+
+
+" yh Lo - |
+
+1
+
+
+
+17
+
+
+
+18
+
+
+
+19
+
+
+
+q ) P = i e il
+
+I I
+
+7
+
+{
+
+<
+
+
+
+€ Y ] [
+
+| =
+
+
+
+&
+
+|
+
+]
+
+
+
+- Pl | ¥ -
+
+f l'/'\
+
+&
+
+
+
+X | | 1 i P e
+
+I -o-bf—' P gor e 14
+
+H |
+
+8
+
+
+
+P2 S &Y 1 ) | t | S— | 1 ] 1
+
+4
+
+I I
+
+
+
+] 1
+
+7
+
+
+
+| )s
+
+I 1
+
+
+
+b2 9 bo-
+
+
+
+et
+
+
+
+41 \"
+
+y i L -
+
+
+
+ll'_ ]
+
+
+
+o @ |
+
+
+
+44 i
+
+
+
+45
+
+
+
+T % L 1IN (o)
+
+hda)
+
+
+
+oy T® g
+
+
+
+¢
+
+
+
+LM
+
+
+
+| ‘ | w 18 I | ol R MH- ) | I | H-’-R A N
+
+. P obe gherF FHREY ~
+
+Sq\j l!ll{[l‘l
+
+
+
+3
+
+
+
+wHHIIJ At i S . S Pohe ¥ 0w N I — e
+
+
+
+p—#—bxfif—gf—f—p_k
+
+G compbe—
+
+3 3
+
+
+
+fi 3 !
+
+
+
+3
+
+63gi- " | —1 ™ 1 —1 I;N'E'j
+
+
+
+J * |~
+
+
+
+E—l'.—-itp| he | 3
+
+65 | —t A I— It' '#P — ! .I:fi___é_; ]
+
+
+
+= o EL___;__J.-—-l
+
+
+
+1 +
+
+T
+
+
+
+70? —t M
+
+—] im—
+
+
+
+. ™~ 3 . l .+
+
+™\
+
+
+
+—
+
+3
+
+
+
+prpt
+
+Te ]
+
+
+
+——
+
+17
+
+3K
+
+
+
+78 E= '
+
+
+
+n =T »- — .
+
+
+
+
+
+I
+
+
+
+
+- S=i=
+
+|
+
+
+
+:
+
+
+
+~
+
+
+
+83 (S}
+
+
+
+1[1!4‘ i
+
+
+
+
+
+I
+
+
+
+
+D.lg_b-p- (e>
+
+o
+
+b~
+
+87 J
+
+
+
+88 J ) PSRRI |
+
+
+
+I”\ .
+
+89
+
+
+
+é o 1Y ll_ [ 1
+
+90
+
+
+
+-’_
+
+]
+
+1
+
+A
+
+
+
+o
+
+3 —
+
+Al
+
+|8
+
+
+
+p
+
+r 4
+
+1
+
+
+
+—
+
+
+
+e ~— 3
+
+
+
++ £ +° % °°
+
+
+
+A
+
+99 (4 ' S N J T —r——
+
+J 3 CETY bt d s F
+
+3 — 37
+
+100 () e 5t ——
+
+
+
+mk = T I 1 } ‘;I i oo —— 1 1 { 'r'1 m—— T | 1 PR N
+
+
+
+I1 V, progressions which move at the rate of two beats apiece should also be practiced using all of the one
+
+measure per change strategies. One of the more common uses of the IT V, progression moving at two beats apiece occurs in the much used IIT VI I II V, progression, which is the subject of the next chapter.
+
+
+
+10
+
+
+
+|
+
+
+
+
+
+Chapter 2
+
+
+
+
+THE 111 VI I V PROGRESSION IN BEBOP
+
+
+
+The sequence of minor 7th chord resolving to dominant 7th chord moving down by whole steps at the rate of
+
+two beats per chord is one of the most frequently used sequences in all of jazz and popular music. This sequence can be found in virtually any conventional standard or bebop tune, and is often used as a turnback in the blues (as in the following example)
+
+
+
+G- Cgq F F
+
+(@i9) A=—T1 T AT o
+
+
+
+as the penuitimate sequence of changes in a pop tune (as in the following example)
+
+
+
+G- Cq
+
+F F
+
+
+
+& ) | f oo 1 D= ) Logp = F ] LY St A\ "Y, 4
+
+.~ 7 [
+
+
+
+and in many tunes in which this sequence is indigenous (as in the following examples).
+
+
+
+“All God’s Children Got Rhythm”
+
+
+
+@8- E7 ®A- D3 @G- Cy @ F @ E- Ay
+
+(‘ J ll l’ ll ll ll Il ’I Il ll ll I’ ’l Illl ll ?1 Il II l’ Il
+
+P,
+
+
+
+@ D- Gy
+
+(\ J II I] II II {#‘-
+
+
+
+*“Joy Spring”
+
+
+
+. ® A- Dy ® G- Cy
+
+[. VAW y A VA i 7 7 Lyl J L 7 VA 4 ¥ A 4 7
+
+
+
+“Moment’s Notice”
+
+
+
+. @ D- G @C- F; @ Bb- Eb,
+
+pi fl Il II ll ll l’ ll ll Il ll I, ll %‘.JJ'C n
+
+7
+
+
+
+11
+
+A LIST OF TUNES WHICH USE THE 11l VI Il V PROGRESSION
+
+
+
+The following is a random list of tunes which use (or can use) the I1T VI | II V, progression.
+
+
+
+“All God’s Children Got Rhythm” (“Little Willie Leaps,” etc.)
+
+measures 3 & 4
+
+measures 9, 10 & 11
+
+measures 13 & 14
+
+
+
+“Confirmation”
+
+measures 2, 3 & 4
+
+measures 9, 10 & 11
+
+measures 14 & 15
+
+measures 26, 27 & 28 (in the last 8)
+
+
+
+“Daahoud”
+
+measures 8, 9 & 10
+
+measures 24, 25 & 26
+
+
+
+“Gertrude’s Bounce”
+
+measures 3 & 4
+
+measures 11 & 12
+
+measures 27 & 28
+
+
+
+“If I Love Again”
+
+measures 5 & 6
+
+measures 22 & 23
+
+
+
+“Joy Spring”
+
+measures 5 & 6
+
+measures 13 & 14
+
+measures 29 & 30
+
+
+
+“Kiss and Run”
+
+measures 3 & 4
+
+measures 7 & 8
+
+measures 11 & 12
+
+
+
+“The Scene Is Clean
+
+measures 1, 2 & 3
+
+measures 8 & 9
+
+measures 17, 18 & 19
+
+measures 24 & 25
+
+
+
+“Take the ‘A’ Train”
+
+possible in measures 7 & 8
+
+
+
+“Body and Soul”
+
+measures 4 & 5
+
+measures 12 & 13
+
+measures 28 & 29
+
+
+
+12
+
+11. I Let a Song Go Out of My Heart”
+
+possible in measures 7 & 8
+
+
+
+12. “Sophisticated Lady”
+
+measures 19 & 20
+
+
+
+13. “Have You Met Miss Jones”
+
+measures 29 & 30
+
+
+
+14. “My Foolish Heart”
+
+measures 2 & 3
+
+measures 18 & 19
+
+
+
+15. “I Can’t Get Started”
+
+measures 7 & 8
+
+measures 23 & 24
+
+
+
+16. “Tt Might As Well Be Spring”
+
+measures 22 & 23
+
+
+
+17, “Speak Low”
+
+measures 13 & 14
+
+
+
+18. “T've Grown Accustomed To Her Face”
+
+measures 14 & 15
+
+measures 18 & 19
+
+
+
+19. “Qld Devil Moon’
+
+measures 45 & 46
+
+
+
+20. “QOur Love Is Here To Stay”
+
+measures 9 & 10
+
+measures 25 & 26
+
+
+
+21. “My Funny Valentine”
+
+measures 30, 31 & 32
+
+
+
+22, “Imagination”
+
+measures 7 & 8
+
+
+
+23. “Everything Happens To Me”
+
+measures 6 & 7
+
+measures 14 & 15
+
+measures 30 & 31
+
+
+
+24. “Like Someone In Love”
+
+measures 29 & 30
+
+
+
+13
+
+I 29. “I Should Care”
+
+measures 17, 18 & 19
+
+
+
+I 30. “Personality”’
+
+measures 4 & 5
+
+measures 6 & 7
+
+measures 28 & 29
+
+measures 30 & 31
+
+
+
+l 31. “But Beautiful”
+
+measures 29 & 30
+
+
+
+l 32. “You’ve Changed”
+
+measures 7 & 8
+
+
+
+l 33. “Yardbird Suite”
+
+possible in measures 7 & 8
+
+
+
+I 34. “Dewey Square”
+
+possible in measures 7 & 8
+
+
+
+“Back Home Again in Indiana”
+
+
+
+l 36. measures 29 & 30
+
+“How High the Moon™ (“Ornithology,” etc.)
+
+measures 29 & 30
+
+
+
+37. “I Got Rhythm” tunes
+
+measures 3 & 4
+
+measures 7 & 8
+
+
+
+I 38. *“St. Thomas”
+
+measures 2 & 3 -
+
+possible in measures 6 & 7
+
+
+
+B “Along Came Betty”
+
+measures 19 & 20
+
+
+
+1. “Whisper Not”
+
+
+
+l 41. measures 30 & 31
+
+“I Remember Clifford”
+
+measures 13 & 14
+
+measures 29 & 30
+
+
+
+42, “Get Happy”
+
+measures 17, 18 & 19
+
+measures 21, 22 & 23
+
+
+
+14
+
+43. “Dolphin Dance”
+
+measures 27, 28, 29 & 30
+
+
+
+44, “Meditation”
+
+measures 53 & 54
+
+
+
+45. “Autumn Leaves”
+
+measures 27 & 28
+
+
+
+46. “Blues for Alice” (any blues using “Bird” changes)
+
+measures 2, 3 & 4
+
+measures 11 & 12
+
+
+
+47. “Ceora”
+
+measures 15 & 16
+
+
+
+48. “Days of Wine and Roses”
+
+measures 13 & 14
+
+measures 29 & 30
+
+
+
+49. “Gentle Rain”
+
+measures 5 & 6
+
+measures 21 & 22
+
+measures 31 & 32
+
+
+
+50. “Moment’s Notice”
+
+measures 8, 9 & 10
+
+measures 24, 25 & 26
+
+
+
+51. “My Little Suede Shoes”
+
+measures 2 & 3
+
+measures 6 & 7
+
+measures 9 & 10
+
+measures 13 & 14
+
+measures 18 & 19
+
+measures 22 & 23
+
+measures 24 & 25
+
+measures 30 & 31
+
+
+
+15
+
+100 III VI | II V Patterns
+
+
+
+Ay D- Gy
+
+
+
+OO =" Fr Dy £ ko heh
+
+= r g » T
+
+
+
+e-’. o 3
+
+@ ¥ p iy 2 TP P for T
+
+L=
+
+
+
+3 : -3 _
+
+
+
+o— | 1 y T — i
+
+
+
+O—F e ————— i 1 i i — P —we——3 P pabe ey
+
+
+
+@ = = PP oo
+
+[ S |
+
+
+
+, A3 . 1 — — l%‘l T 9 ;’ — D% o ] ke 1
+
+
+
+. EP .-
+
+
+
+@ @ e P, 1 s 1 ] #-‘_
+
+
+
+@) (€ & bO o b —F tw ! =
+
+
+
+¥
+
+
+
+@ (= S — ——r— , = 3 ; :74‘ e e =
+
+
+
+16
+
+=Y
+
+|4
+
+
+
+_fi
+
+
+
+1Y
+
+
+
+I o =
+
+¥ ¥ 3
+
+
+
+{ 3
+
+1
+
+\1)
+
+
+
+- w— o d ® e
+
+
+
+17
+
+1
+
+
+
+] == I i EZE —=a=T= l :
+
+1 ] @¢ & por e l ‘ | 1 L’
+
+
+
+: =yt | % |
+
+
+
+I@ == P
+
+
+
+16 ! ' bl 1 l * === @"
+
+
+
+I === E===== H— =
+
+
+
+| e E=—=—F="¢ . _ ‘ l g ‘ln o p——— ] = -k l?? ' l .-
+
+
+
+i l@ l “;:&:#:q-__p_j#lj -= o
+
+
+
+. m I@@% =T b*h*fi{; i l - , —— ] T= ‘ ] E;-LF p D2 ) —
+
+
+
+= 18
+
+H
+
+
+
+b
+
+
+
+@ & f 1
+
+¥_"_ Y &
+
+X 4
+
+
+
+E
+
+@ (@ ] I
+
+
+
+i a— 1 —
+
+| S— 1
+
+
+
+!
+
+—1
+
+V.4
+
+*
+
+
+
+1
+
+@ (¢ L 4
+
+
+
+@ —T E- 1
+
+1 —
+
+3
+
+
+
+1
+
+]
+
+1%
+
+|74
+
+
+
+o 3
+
+
+
+® ¢ D et T —
+
+! —
+
+
+
+o
+
+f
+
+"3
+
+L4
+
+D
+
+
+
+@ v ——— 1 ™
+
+
+
+
+
+T
+
+
+
+
+® e == 3 =
+
+
+
+6 3 — A v
+
+
+
+—
+
+]
+
+
+
+=r
+
+é (@
+
+
+
+YN
+
+
+
+®
+
+
+
+®
+
+
+
+
+
+I
+
+
+1
+
+
+
+
+
+i
+
+
+*
+
+
+
+20
+
+® &-
+
+
+
+! - 1l Ney | I e
+
+
+
+21
+
+\Z
+
+
+
+3z
+
+
+
+=
+
+
+
+<)
+
+
+
+&
+
+
+
+] ] —
+
+
+
+
+
+I
+
+
+——
+
+
+
+3
+
+
+
+@ —=* e S
+
+‘ | —— |
+
+
+
+@?55' e ge—w = =L ¢ L i—
+
+3
+
+[ —— 3
+
+
+
+@ (€ p I { p—I —— " ® 1 —t _—f e L
+
+
+
+@%. == e —
+
+
+
+N
+
+—~ 4 o
+
+
+
+..-
+
+i e o p P FF
+
+5 /7 $ 1 S < z Y et
+
+
+
+DlGEZ S eSS 2 e e e s o e =
+
+
+
+b k-h T
+
+‘, Eof 0P P | lPss Se— R M —
+
+
+
+23
+
+
+
+
+
+Chapter 3
+
+
+
+
+THE MAJOR CHORD
+
+
+
+l subsequent periods. The reader is encouraged to familiarize hi The patterns in this chapter are patterns which, since the bebop era, have emerged as virtually public domain. They are musical ideas drawn from the playing of almost every major figure from the bebop era and
+
+mself with all of the patterns, ultimately settling on
+
+a select number of particularly attractive ideas to be committ ed to memory and then learned in all keys and at all
+
+
+
+l itself; once internalized, they should simply provide points of departure. tempos. Keep in mind that the use of these patterns and all ot her pre-set materials should never become an end in
+
+
+
+100 Public Domain Major Patterns
+
+
+
+I -. p 9P o c 1(:1 ] = — — ] ' -—=
+
+
+
+'2. ) = | 1 i o | = : T T
+
+
+
+3 3
+
+
+
+I3 . —J—4_1 ] LJ I I ] L,+
+
+
+
+l e 4 —— 1 | SO 1 { ]l l*} f
+
+l 1 3 1-
+
+
+
+1 1 1 — =t —d — ” AY = ]
+
+
+
+3 3
+
+pmmea——— .
+
+
+
+— I, 1 N — 3 3 3 3 s
+
+¥+ o
+
+
+
+I53 Y —1 34— 1 1 7
+
+
+
+1
+
+
+
+l6 d = =-
+
+
+
+I 24
+
+3 N — — S —~ el |
+
+
+
+
+
+I
+
+
+
+
+5
+
+
+
+3 — 3, .
+
+-‘l- —ifi—fll‘} | V4 | £ ) N | |
+
+|l
+
+3
+
+—
+
+T 1 1
+
+T ]{ 1 | B
+
+j | il
+
+
+
+3
+
+| 1 ]
+
+| -S | I | S— | —t]
+
+
+
+f ] | i N
+
+—Lp— i_.!_‘ —d]
+
+
+
+1
+
+F — R IR
+
+
+
+o~
+
+1 | S |
+
+]
+
+
+
+¥ | T -
+
+i H,] » g
+
+
+
+A]‘
+
+i i
+
+
+
+LR ] 1 PR s
+
+\3__/
+
+
+
+o~ ] 7
+
+i ] X ]
+
+| W I S="
+
+
+
+P — p ] ) I | ; H
+
+
+
+| I N — —
+
+mfi:——i—-
+
+— < L 1 # l
+
+
+
+25
+
+ol L
+
+
+
+-
+
+
+
+D
+
+
+
+N
+
+
+
+I ¢
+
+
+
+L |
+
+
+
+H
+
+— o
+
+
+
+74
+
+
+
+.
+
+
+
+oo ]
+
+4
+
+
+
+26
+
+~ =
+
+
+
+te
+
+-~
+
+
+
+J
+
+
+
+D
+
+
+
+
+
+i
+
+
+3~
+
+
+
+J
+
+
+
+N
+
+i 1 1
+
+43
+
+
+
+J s r— ——] b
+
+N
+
+1 —=
+
+
+
+27
+
+XD R ) y P e T i \ i1 - =1 909 P 1 1 —1 ») n) r 1™ ™™ —1 1 . :‘13; o-‘. 2+ Dy S== —7 | I — —1 ——
+
+1
+
+
+
+@J -, y | 1 © f%j —7 gor £ s = (@] = : &- r b >
+
+
+
+n | | ! - ~
+
+=+
+
+
+
+28
+
+5 .U'
+
+s
+
+
+
+ol
+
+
+
+Y o2 GESE
+
+
+
+N [ T . . o l _
+
+
+
+o @ il IR % z & 1” —
+
+
+
+- T ™ fAIR
+
+4
+
+
+
+5o hl
+
+=
+
+
+
+7o
+
+} 4
+
+
+
+29
+
+cr L fal
+
+A
+
+
+
+” »| |
+
+
+
+B
+
+
+
+ey
+
+
+
+|
+
+
+
+30
+
+1
+
+
+
+T W T R — —» 1.7 . o~ T 1 PN | I | —-
+
+. . | S 1~
+
+3
+
+
+
+83 G ”| ~ < s e T — » 2 WYY 4 st & v | L — @- =
+
+
+
+& |- ] A‘,
+
+1 1 | |
+
+85 | 1 H | 1 ‘;lfi
+
+
+
+
+
+v
+
+
+
+
+I Py -l'-]L
+
+86 A -| ] 1 ] 4
+
+
+
+.’-
+
+
+
+87 — t "{l —— ] o — 1 3 | el 1
+
+
+
+p—@ o
+
+88 LI | \A
+
+y | b8 | 1 I |
+
+e 1 i
+
+
+
+
+
+i
+
+
+
+
+2 1 Py VAI D \y | ) | | = N T i 1 7 —1—1 ll} | LS 1 '4.'
+
+
+
+1 : I {—F P
+
+90 \ J S — }*1'
+
+
+
+a1 1 | I | P
+
+1 i
+
+
+
+S, | —
+
+\Y { i A e e 3
+
+92 1 | 4 } 1 Il
+
+
+
+93 1 l’} } llll{ — 1—7
+
+* s *;t?fifi""
+
+
+
+| e
+
+94 e e i
+
+g =
+
+
+
+3
+
+] e
+
+95 4 1 ] 1 v+
+
+
+
+I p— 1 1 1
+
+9 1 | 1 ] T—T
+
+]
+
+
+
+s Sy
+
+
+
+31
+
+-0 >» ] | L
+
+
+
+(e
+
+
+
+100
+
+
+
+Also the following quotes: b
+
+
+
+WAL “Country Gardens” “The William Tell Overture” “Habanera” from Carmen “The Golddiggers’ Song” other bebop tunes “High Society” “Don’t Be That Way” “Buttons & Bows” “A Bushel and a Peck”
+
+10. “Cocktails for Two”
+
+11. “Kerry Dance”
+
+12. “T'll Remember April”’
+
+13. pop tunes
+
+14. “Minute Waltz”
+
+
+
+32
+
+
+
+
+
+Chapter 4
+
+
+
+
+THE 1l V; PROGRESSION IN MINOR
+
+
+
+Although the regular II V; progression is often used in a minor key, players such as Dizzy, Bird, J.J., and
+
+Bud Powell will more often use a half diminished chord ( @ ) followed by some sort of altered dominant (b9, #9, etc.). The examples in this chapter are taken from the recorded literature and should be practiced in the same ways as the major II Vs,
+
+Very often, even when not specified, bebop players will use a minor Il V, on the III of the key if it is followed
+
+by the II V., as in the following example:
+
+
+
+D@ 1G* 1 C-1F,1BbA I Bb A
+
+
+
+Some tunes on which this is commonly done are;
+
+1. “Stella By Starlight” (6 measures from the end)
+
+
+
+— SvmuaLawn “The Nearness of You” (6 measures from the end) “I Love You™ (6 measures from the end) “Speak Low” (6 measures from the end) “Soul Eyes” (6 measures from the end) “Valse Hot” (6 measures from the end) “Along Came Betty” (6 measures from the end) “Stablemates” (6 measures from the end) “Are You Real” (6 measures from the end) “I'll Remember April” (6 measures from the end)
+
+
+
+Some 11 V., Patterns in Minor
+
+
+
+Dg (- G7(en QL
+
+
+
+1 b1 o — g g_ X
+
+==
+
+48] T T T
+
+£ I
+
+
+
+3E ] Tre— [ —_—— T 1111 —7 ) W I 1[\}
+
+
+
+4_,,!!, == —- BT £ y R } N 11 —— H &5
+
+/
+
+
+
+5 ¢ —7 T T 1 1 E— TR BN S o=
+
+
+
+33
+
+Z
+
+
+
+
+
+I
+
+
+
+
+1
+
+| N
+
+4
+
+
+
+:(:F/
+
+
+
+
+
+I
+
+
+
+
+1
+
+£ | AN
+
+@ L4
+
+
+
+}
+
+
+
+
+
+I
+
+
+>
+
+
+
+¥
+
+| B
+
+1
+
+
+
+
+
+i
+
+
+VRN XN
+
+1
+
+y 4
+
+
+
+rd
+
+
+
+
+
+I
+
+
+L
+
+
+
+T 1
+
+| EVE BN
+
+Y
+
+1
+
+
+
+1
+
+I~
+
+y i
+
+% /
+
+
+
+1 . & L
+
+
+
+
+
+I
+
+
+7 S N
+
+7/
+
+
+
+
+
+i
+
+
+Y
+
+7
+
+
+
+llll I { | |
+
+19 1 P e e e —— | I | hd
+
+v ¥
+
+
+
+- e e
+
+20 SE&
+
+
+
+1\-
+
+
+
+A r——— e 1 1 —— { =*} | 1 —— | ] ]\‘ i
+
+22 g _._Ei:#t—{’*\ }
+
+
+
+E\ 1 fih _____FT . -: l’ i\
+
+
+
+o — S |
+
+
+
+25 L\ ' | -—— 2 —a
+
+I—’
+
+
+
+N p— | { P i |
+
+26 ' P— j
+
+
+
+IST
+
+1, ) I —— I I
+
+27 (€ e o, L
+
+
+
+b ~ — _—— . — 13 —t—T 1
+
+T-
+
+
+
+29 ( - =
+
+
+
+;s 2 — o S S—— bepy S— 29 E— 27 2 t py —¥ —
+
+30 & z L <
+
+e
+
+
+
+b, o | | { 1 1 1 3
+
+‘—#’ M
+
+
+
+35
+
+o T——
+
+(be
+
+
+
+fi 1 e |
+
+] |
+
+b¥be (¥)
+
+
+
+© 3 T €2
+
+i —
+
+€ )
+
+
+
+2p by (@)
+
+1 ]
+
+
+
+e a=
+
+
+
+b )
+
+T S o e e
+
+
+
+43 lad TRNA Db b (o) e bw g e wh® 36 ( { :
+
+SOy ¥ P L1 | S — 1 =- I
+
+
+
+1 =
+
+Q1 1 § — } ) s— — 1 ] 1
+
+M
+
+
+
+47
+
+
+
+43 Y i O U I — _u_fi 1N b i o F—
+
+
+
+1 m— — -i H—w i
+
+
+
+>, r’l“l‘—‘; ! }
+
+€ 1 I &
+
+
+
+P i L m——) p— p— f 1 T | — ——
+
+
+
+52 | 1% i
+
+
+
+o De 'b-lp-b'-%b?f (h#)
+
+53 1
+
+
+
+54- 1 'l 1
+
+M
+
+
+
+- ) - — 1
+
+55
+
+s
+
+
+
+b 3
+
+At ] , l i
+
+R l-t\
+
+) — t) ( )
+
+
+
+I | qum— N i 1 P—
+
+57 1 { 1 2z 1 1 { ) R e
+
+| J P 1 T —
+
+
+
+0 o0
+
+
+
+o hY
+
+]
+
+
+
+& e ¥
+
+
+
+3 P V4 A T
+
+
+
+
+
+v
+
+
+1|
+
+
+
+
+
+X
+
+
+
+
+b2 b
+
+d
+
+:é?‘ 7 1
+
+
+
+Y o
+
+
+
+S o} =7
+
+(#)
+
+
+
+(+)
+
+
+
+o5
+
+b
+
+
+
+3 ]G ‘rd
+
+Tummeeei—
+
+
+
+2
+
+5 d 174
+
+b
+
+
+
+= (8] ¥ 3 &) i 1 o _I.DI i *Hb bV (%) b 'E't\ ¥ & (%) 38
+
+—~
+
+¥ T 1
+
+. — oo+ (5%)
+
+
+
+B L= d i g *l 'l S F b X3 ¥ bROe ) 4 — H 3 pe 1 T Lt f—————— re——r— ] — b (5+) I S e Eer ' 3 [ ¥ — [ IV’ M fy ] 3
+
+—
+
+_*
+
+3
+
+— o p ¥ ty (F)
+
+
+
+3,
+
+—
+
+| E—
+
+
+
+i | {
+
+N —
+
+
+
+1 1 §
+
+| S—
+
+
+
+}
+
+
+
+& 37 (5 Y I » 8o L 1 4 ] o I_ s o il - 1 1 L : A P st | N 1 i 1 i .y 17 1 ] b T | ] | =y I [r—— 1 i 1 N 1 1 L . ;.l 3 3 blg_’“ 3 L= 902 o 28 1 — " | ~ ol Ju —1 — | 1 | bpPe he by - 1 1 1 o) | — ] Ld 1 ¥ o i } D
+
+
+
+40
+
+Al
+
+
+
+L
+
+
+
+100 fi
+
+pS
+
+
+
+P o 8 HIL
+
+101 ]
+
+
+
+102 s | 1 B % fr b¥ “ k¥
+
+o £ P2 beb
+
+) I— | -1 1
+
+{03
+
+
+
+p. N lin 1 ® .
+
+
+
+108 1
+
+59
+
+
+
+41
+
+10 (¢ ] I
+
+
+
+m
+
+
+
+112
+
+
+
+13 |
+
+114
+
+
+
+RS «
+
+
+
+i 8 L 18 &
+
+
+
+g & L n ™
+
+—
+
+
+
+124
+
+1
+
+
+
+122 I
+
+
+
+8 \_—amu N Q4 f—— D] 1 1
+
+|
+
+|
+
+
+
+] s 7
+
+
+
+
+
+Chapter 5
+
+
+
+
+THE CYCLE IN BEBOP
+
+
+
+In bebop the cycle is most often found in the form of consecutive dominant 7th chords (C, F,; Bb, Eb, etc.).
+
+It is this form that is most often referred to in jazz vernacular as the cycle.
+
+The cycle may be used in a variety of playing situations, among them the following;
+
+I. Tunes that specifically call for the use of the cycle, i.e., “Jordu” and “Pick Yourself Up”
+
+II. Tunes in which the cycle might be arbitrarily imposed to make the tune more challenging or interesting,
+
+as in the following examples:
+
+A. In many standards in measures 7 and 8 of A A B A type tunes, starting on the III, as in the
+
+following:
+
+
+
+~ o C D7 D-Gy J Ey Aq Dy 6y !
+
+@;AI —1 2-! 2 = T 777 777 2 — ) 23 S—" -
+
+g
+
+
+
+B. In three possible places in the blues:
+
+(1) measures 1-4, starting on the bIl,
+
+(2) measures 9 & 10, starting on the III,
+
+(3) measures 11 & 12, starting on the III,
+
+
+
+x F7 F7 Fr Fy gby Bb7
+
+7 r)f’r 2 o A N f o raY e /2 4 24 :7 ‘-\7 L 2 4 7 U';l U"; L"I r-’: F ARV ARV AR 4 L & 77
+
+J @
+
+1
+
+
+
+Fa Fa Cy Bb7 F? F7
+
+€ 77— y d o s Av;r Dy G’-’; C;r # D;: 67 C7
+
+] @
+
+J
+
+
+
+)
+
+G- ¢- F; D- Gz C-F F-8b, ED Ab, D- Gy
+
+S AID Ffi_sji—‘_s?__#;t .D7 67 C7 1;7 1’/ 1’ / / / / T / —
+
+
+
+N C- Fz
+
+O —~~ —
+
+
+
+44
+
+The following is a list of some recorded examples of the cycle. Keep in mind that cycles were used a lot more
+
+frequently in jam sessions and live performances than on recordings, perhaps because of the greater spirit of adventure present in less formal settings.
+
+
+
+1. Milestones (Columbia 9428): Miles Davis. Listen to “Two Bass Hit”: John Coltrane and
+
+Cannonball Adderley during exchanges of fours.
+
+2. The Eminent Jay Jay Johnson (Blue Note BLP 1505, vol. 1). Listen to “Turnpike,” to the second
+
+chorus of each soloist: Clifford Brown, J.J. Johnson, Jimmy Heath, and John Lewis.
+
+3. Ezz-thetic (Riverside 375): George Russell. Listen to David Baker’s solo on “Honesty.”
+
+Mulligan Meets Monk (Riverside 247): Thelonius Monk. Listen to Monk’s piano solo on““ Rhythm-a-ning,” second chorus in the A sections.
+
+5. Smithsonian Collection of Classic Jazz (Smithsonian P6 11891). On “I Got Rhythm” (side 7)
+
+listen to Don Byas on his fourth improvisational chorus (A sections).
+
+6. The Bebop Boys (Savoy SJL 2225). Listen to Sonny Stitt’s solo on “7 Up.”
+
+Fat Girl: The Savoy Sessions (Savoy SJL.2216): Fats Navarro. On‘‘Goin’ To Minton’s” listen to Leo Parker’s first chorus and Fats’s second chorus.
+
+8. Piano Giants, vol. I (Prestige P-24052). Listen to Al Haig’s second chorus on “Opus Caprice.”
+
+. King Cole Trio: Trio Days (Capitol M-11033). Listen to Nat Cole on “Bop Kick.”
+
+10. The Bebop Boys (Savoy SJL 2225). Listen to all soloists on “Smokey Hollow Jump.”
+
+L1. The Greatest of Dizzy Gillespie (RCA Victor LPM-2398). Listen to Don Byas’s solo on “52nd
+
+Street Theme.”
+
+12, Clifford Brown and Max Roach: Jordu 1955 (Trip Jazz TLP 5540). Listen to all soloists on
+
+“Jordu.”
+
+13. Two Hours With Thelonius (Riverside RS-3020): Thelonius Monk. On “Rhythm-a-ning” listen to
+
+Monk’s third chorus and Charlie Rouse’s sixth chorus.
+
+
+
+Some Cycle Patterns
+
+
+
+/IL‘ r & ' s 1 B i lfil 1 i
+
+OO JdJdsior e [ frsbed & [ TT7 T e T
+
+bdbe 96—
+
+
+
+. ¥y 87 Ev A7 D7 G7 o
+
+~ ol f Y ] y | T T | wo— | T — | f 117 fl#d ll J t‘_d—é )
+
+“‘ o [4
+
+
+
+I S S S ] Y o ———— I, 1 . — W 11 — T T
+
+(] —®—1 —
+
+— 11+
+
+) L S— e
+
+
+
+3
+
+
+
+®- © 3 S Loy &-1-3-(:.35b5) [T ] ) | T_-; i | A3 i-1 1 —— ] 1 ¥+ °P° e (1b7 :Lb’r! T — 1 1 ] fa i 1 F be 1 17 ! + 1701 1 H | oY I | %4 1 { ] Hfi" 1b751 A — 1 b ® 1 T
+
+o
+
+
+
+46
+
+© & _ I
+
+- ! » 1 [ i
+
+
+
+B el |
+
+
+
+b¥
+
+
+
+|
+
+
+
+12
+
+174
+
+E—
+
+
+
+i |
+
+
+
+
+
+i
+
+
+
+
+~
+
+_‘.V
+
+
+
+E 1 >
+
+
+
+47
+
+®
+
+
+
+r——3
+
+
+
+® { ‘ / ]
+
+—— ]
+
+
+
+[ " A 1 ol | T } | 2} ,
+
+® 1 *+p
+
+
+
+. 572 2 7 | 1 \ A d
+
+*
+
+
+
+. et
+
+7 i
+
+™
+
+
+
+1 h
+
+-~z
+
+3
+
+be o £y
+
+| ', 1
+
+
+
++
+
+=
+
+
+
+48
+
+{ ey 4
+
+i | 4
+
+
+
+o7
+
+
+
+be- Do
+
+=l 1z
+
+——
+
+
+
+12N
+
+i 7 i
+
+
+
+202 abe o
+
+1
+
+) -~
+
+
+
+L
+
+
+
+49
+
+_- -.‘- - - - Chapter 6 THE USE OF THE TURNBACK IN BEBOP The term turnback usually refers to a two-measure progression consisting of four chords. This progression serves a number of purposes. First, it helps define the form of a composition. For instance, in a blues the last two measures of each chorus consists of aI chord. The first four measures also consist of al chord; consequently, the listener hears six measures of a tonic chord. These six measures could be divided1 +5,5+1,4+2,24+4,0r3+ 3. By using the turnback the performer is able to clearly indicate the correct division 2 + 4. Secondly, the turnback serves the purpose of providing a link from one chorus to another. A third purpose served is that of preventing staticness. For example, the turnback provides the possibility for harmonic motion where no motion exists. A fourth purpose served is that of providing rhythmic and melodic interest at the ends of sections within compositions. The performer may introduce one of the turnback patterns when: 1. The composition calls for that specific progression, as in the following example: Dmig &7 CM;, E0 AP Db ( L I 7 7 ll L L 1 /7 7 ] y ) : rawi L 7 I 7 7 7 { 7 77 77 V4 4 ll 4 7 4 7 2. The last two measures of one section of a tune consist of a tonic chord and the first beat of the next section is also a tonic chord. (The tonic chord may be major or minor.) Here are two examples: Dmi, Gy Fmi; Bb, CMy CHy C @( LS I 7 VAV R L/ 4 £ VA 1 7 VAN AEY SR 4 L) £ ¢ L7 7 7 ko S L 77 7 L 77 7 L 2 7 7 L LT V A AV A 4 V4 Fawi - ~—— SUbe'H“U-tE: Il II ’1 ,1 ’I Il ’1 £ ll S ll P Emiy Ay DM, DMy Dmi, G7 CMy CHq @ 7777 y 77 A 4 77 o y y A B A o 71— I 77 7 17777 I 77 7 17777 y 777 ST o o 4 1+ F S A S S 7 A S S ' 1 D C . ' Bb Eb ! ! .c 'C eb t | M e et s e, substitute : S —FF A 77T 77 Substitute : " — 7777 [ A4 LA 4 50
+
+The combination of the turnback with the IT V,, progression comprises one of the most important formulae in
+
+jazz. The ability to cope with turnbacks makes the improviser’s task infinitely easier.
+
+Virtually every composition written in the jazz and pop idioms can be enlivened and made more interesting
+
+by the interjection of well-placed turnbacks. Here are some basic turnback formulae:
+
+
+
+C Ari 4 Dmiq G7
+
+
+
+. C Az Dy Gz
+
+
+
+cM (17,9,6,0r 1) Eb Ab Db
+
+
+
+@G
+
+
+
+cM (7,9,6,0r 10D gb Eb Db
+
+
+
+@ &
+
+
+
+eM (1.9,6,0r2) B AP Db
+
+
+
+eq (79,6, 0r11) Eb D b
+
+
+
+©
+
+
+
+eM (7.9, 6,0r 10 eb AP G
+
+
+
+@B
+
+
+
+The following examples, drawn from recordings, are based on formula #3 (I bIII bVI bII); all exercises are
+
+in the key of C and should be transposed to all keys.
+
+
+
+45 Examples of Formula #3 Turnbacks
+
+
+
+® ’.fi F | | 4 IR
+
+
+
+-t —— pm— T
+
+® rr e i ST ===
+
+
+
+@ 1 lrh‘] 1 N 1 T A s Bt o PP —
+
+—
+
+
+
+
+
+i be b--£
+
+
+
+
+
+I
+
+
+
+
+“'L——-—'_—L——l
+
+
+
+C
+
+
+
+1.
+
+
+
+52
+
+_,fi YN
+
+
+
+
+
+I
+
+
+| 4
+
+| >4
+
+
+
+p—
+
+| E——- —
+
+
+
+lips
+
+
+
+l. . * ™ [0 e I _nl+ 1 i 0 R 1. . 1 + L] : rofR
+
+T e e TTe Nay e
+
+
+
+® @ »- | . e~ 1P L
+
+1
+
+
+
+Ab
+
+Y
+
+
+
+Ab Dby
+
+1 =
+
+!
+
+]
+
+= D@
+
+
+
+vy o
+
+
+
+o Y I
+
+
+
+4 o
+
+
+
+m@ »|
+
+” [r—
+
+
+
+{\E N
+
+J
+
+
+
+: . 'hifi'
+
+b
+
+o2 1 Y
+
+
+
+
+
+I
+
+
+(o7
+
+
+
+D‘j.h
+
+
+
+e, ]
+
+
+
+4
+
+
+
+54
+
+|
+
+
+
+§ r;\ N Ml g J
+
+
+
+5 = e e e = p—
+
+—p® + 5 pi—ih%
+
+
+
+oy —
+
+
+
+Some Recorded Examples of Turnbacks
+
+
+
+1. Bird: The Savoy Recordings/Master Takes (Savoy SJL 220). Listen to Miles Daviss solo on““Half Nelson,”
+
+Miles Davis: Workin’ and Steamin’ (Prestige P-24034). Listen to all of the soloists on “Half Nelson.”
+
+Miles Davis: Here Is Miles Davis At His Rare Of All Rarest Performances, Vol. 1 (Kings of Jazz K1.J-20025). Listen to all of the soloists on “Half Nelson.”
+
+Wardell Gray (Prestige PR 7343). Listen to Art Farmer on “Farmer's Market.” ’
+
+Fats Navarro/Tadd Dameron (Milestone M-47041). Listen to Fats on “Lady Be Good.”
+
+Fats Navarro: Prime Source (Blue Note BN-LA-507-H2, Matrix BN 333-1). Listen to Fats on “Lady Bird” (both takes).
+
+Fat Girl: The Savoy Sessions (Savoy SJL 2216, Matrix S 3483). Listen to Fats on “Nostalgia.”
+
+Clifford Brown Memorial Album (Blue Note BST-81526). Listen to all soloists on “Brownie Speaks.” The entire A section consists of a turnback progression, i.e., Bb; Db, | Gb F, etc.
+
+Luminescence! The Barry Harris Sextet (Prestige PR 7498). Listen to Slide Hampton’s solo on “Dance of the Infidels.”
+
+10. The George Russell Sextet At The Five Spot (Decca DL 79220). Listen to David Baker’s solos on “Sippin’ At the Bells” and “Beast Blues.”
+
+11. The George Russell Sextet in Kansas City (Decca DL 4183). Listen to David Baker’s solo on “Sandu.”
+
+
+
+Many tunes consist primarily of turnback changes (i.e., “Friday the 13th,” “Bemsha Swing,” “Brownie
+
+Speaks,” “CTA,” etc.) and solos on these tunes should be studied.
+
+As with cycles, it seems that turnbacks were and are more frequently used in less formal settings such as jam
+
+sessions and live concerts as opposed to studio recording sessions.
+
+
+
+35
+
+
+
+
+
+Chapter 7
+
+
+
+
+OTHER IMPORTANT FORMULAE IN BEBOP
+
+
+
+Although there are an infinite number of ways of combining different quality chords, there are relatively few
+
+combinations in widespread use. These combinations we call “formulae.” The kinds of formulae enjoying longevity are directly related to style, era, type of tune, tempo, and many other factors.
+
+Just as we have been able to deduce certain seemingly logical chord movements in non-jazz music (i.e., V,
+
+usually resolving to I or VI, IV usuaily goingto I or V, etc.), we can, through the analysis of standards, jazz tunes, etc., extract certain formulae which greatly aid the aspiring bebop player. Some of these progressions are dealt with in the chapters on turnbacks (6), cycles (5), the IT V, progression (1 and 4), and the III VI II V progression (2).
+
+In viewing much-used formulae it seems useful to start with large forms, that is, generic types. The two
+
+most-used tune types in bebop (and perhaps in all of jazz) are the blues and “I Got Rhythm.” For this reason these two sets of changes are the subjects of their own chapters in Volume 3 of this “How To Play Bebop™ series.
+
+While no other sets of changes are anywhere near as widely used, the following list constitutes the most
+
+frequently utilized large forms (tunes):
+
+1. “Sweet Georgia Brown”
+
+2. “What Is This Thing Called Love?”’
+
+3. “Back Home Again in Indiana” ) 4. “Love Me or Leave Me”
+
+5. “All the Things You Are”
+
+6. “Fine and Dandy”
+
+7. “Lady Be Good”
+
+8. “Cherokee”
+
+9. “How High the Moon”
+
+10. ‘Honeysuckle Rose”
+
+11. “Out of Nowhere”
+
+12. “Pennies From Heaven”
+
+13. “There Will Never Be Another You”
+
+14, “All God’s Children Got Rhythm”
+
+15. “T'lIl Remember April”
+
+16. “Idaho” -
+
+17. ‘Lullaby in Rhythm”
+
+18. “Perdido”
+
+
+
+Very often the changes of entire sections of a tune are interchangeable. The serious player is well-advised to
+
+seek out these building blocks and learn them in all keys and in all tempos. The following lists give some of these important middle-length formulae.
+
+
+
+L Formula CICID,ID,ID-1G,1CICI
+
+Tunes: 1. “Take the ‘A’ Train”
+
+2. “The Girl From Ipanema”
+
+3. “Mood Indigo”
+
+4. *‘Solitude”
+
+5. “Bernie’s Tune” (minor)
+
+6. “I Got It Bad”
+
+7. “Desafinado”
+
+8. “Those Lazy, Hazy, Crazy Days of Summer”
+
+
+
+56
+
+9. “Darktown Strutter’s Ball”
+
+10. *“I Cried For You”
+
+11. “Jersey Bounce™
+
+12. “Crazy Rhythm”
+
+13. “Exactly Like You”
+
+14. “Watch What Happens™
+
+15. “September in the Rain”
+
+16. “I Ain’t Got Nobody™”
+
+17. “These Are the Things 1 Love”
+
+18. “On the Alamo”
+
+19. “Sunny” (Jerome Kern)
+
+
+
+II. Tunes that use the same bridge (Formula: G- 1 C, | FI FI1 A-1 D, 1 D-1 G, |)
+
+Tunes: 1 “Honeysuckle Rose”
+
+2 “On the Sunny Side of the Street”
+
+3 ““Satin Doll”
+
+4 “Squeeze Me”
+
+5 “More” s
+
+6 “You Call It Madness”
+
+7. “You Can Depend On Me”’
+
+8. “Coquette”
+
+9 “When It's Darkness On the Delta”
+
+10 “Music, Maestro, Please’ (slightly altered)
+
+11 “September in the Rain”
+
+12 “Moonglow’ (slightly modified)
+
+13 ““Surrey With the Fringe On Top”
+
+
+
+II. Formula: CICIC-1F,1BblBbl Bb | Eb, | etc
+
+Tunes: “How High the Moon”
+
+“Tune Up”
+
+“Laura”
+
+“Cherokee’ (bridge)
+
+“Invitation” (bridge: minor)
+
+“Afternoon in Paris” (changes 2x as fast)
+
+“The End of a Love Affair’ (changes 2x as fast)
+
+“Joy Spring” (bridge) (changes 2x as fast)
+
+“Milestones” (bridge) (changes 2x as fast)
+
+“Wave” (bridge)
+
+“One Note Samba” (bridge)
+
+“Star Eyes” (bridge)
+
+“Daahoud” (bridge)
+
+“What Is This Thing Called Love?”” (measures 15-19)
+
+“ Almost Like Being in Love’ (bridge)
+
+“Secret Love” (bridge)
+
+“Watch What Happens” (bridge)
+
+“Bebop” (bridge)
+
+“Solar”
+
+
+
+IV. Formula: Tunes in which the first four changes are IVI | 1 V (C A- | D- G,)
+
+Tunes: L. Any tune with “I Got Rhythm” changes; see chapter on turnbacks (6) and chapter
+
+on “I Got Rhythm™ in Volume 3 of this “How To Play Bebop” series.
+
+“Again9’
+
+[958 “At Last”
+
+“Don’t Be That Way”
+
+
+
+57
+
+e R SR “Get Happy” “Gypsy in My Soul” “Hallelujah” “I Wor’t Dance” “Sometimes I'm Happy”’
+
+10. “Let’s Fall in Love”
+
+11. “Can’t Help Lovin’ That Man of Mine”
+
+12. “Cheek To Cheek”
+
+13. “The Way You Look Tonight”
+
+14. “Zing Went the Strings of My Heart”
+
+15. “Heart and Soul”
+
+16. “Blue Moon”
+
+17. “Am I Blue”
+
+18. “I Could Write a Book”
+
+19. “I've Got the World on a String”
+
+20. “JaDa”
+
+21. “Mean To Me¢”
+
+22. “Shoe Shine Boy”’
+
+23. “A Sunday Kind of Love”
+
+24. “Taking a Chance on Love”
+
+25. “Love Me or Leave Me”
+
+26. “St. Thomas”
+
+27. “Ease Away Walk”
+
+28. “I Can’t Get Started”
+
+29. “I’'m in the Mood for Love”
+
+30. “Isn’t It Romantic?”
+
+31 “It’s the Talk of the Town”
+
+32. “My Future Just Passed”
+
+33. “My Song”
+
+34, “Once in a While” (bridge)
+
+35. “South of the Border”’
+
+36. “Symphony”
+
+37. “Two Sleepy People”
+
+38. “Try a Little Tenderness”
+
+39. “The Gold Diggers Song”
+
+40. “Love Walked In”
+
+41. “Mountain Greenery’’
+
+42. “Perfidia” .
+
+43. “Where Are You Now”
+
+44. “There I Go”
+
+45. “Till Then”
+
+
+
+V. Formula: C C#° 1 D- Ebte | (E- A,)
+
+Tunes: 1 “Liza”
+
+2 “I Got Rhythm” tunes
+
+3 “Bewitched, Bothered, and Bewildered”’
+
+4. “Cherokee”
+
+s “Easy Living”
+
+6. “Making Whoopee”
+
+7 “Once I Loved”
+
+
+
+et 8 “Have You Met Miss Jones”’
+
+“I Remember Clifford”
+
+10. “Joy Spring”
+
+11. “You Took Advantage of Me”’
+
+12. “It Could Happen To You”
+
+
+
+58
+
+13. “Fried Bananas”
+
+14. *Call Me Irresponsible”
+
+15. “Moonlight Becomes You”
+
+16. “But Beautiful”
+
+17. “A Sunday Kind of Love”
+
+18. “Birth of the Blues”
+
+19. “‘Locomotion”
+
+20. “Spring Will Be a Little Late This Year”
+
+21. ‘‘Ain’t Misbehavin’
+
+22. “My Shining Hour”
+
+23. “T’'ve Got the World on a String”
+
+24. “Moonlight in Vermont”
+
+25. “Imagination”*
+
+26. “’S Wonderful”*
+
+27. “Deep Purple”™*
+
+28. “What Am I Here For’*
+
+29. ““Pensativo™*
+
+30. °“’Sposin’ ”
+
+31. ““Especially For You”
+
+32. “I Saw Stars”
+
+33. “Stormy Weather”
+
+34, “Got a Date With an Angel”
+
+35. “My Buddy”
+
+36. “The Sheik”
+
+37. “Sleep”
+
+38. “Will You Still Be Mine”
+
+39. “The Way You Look Tonight” (bridge)
+
+40. “IfI Loved You”
+
+41. “Slow Boat to China”
+
+42. “The Song Is You”
+
+43. “Tiptoe Through the Tulips”
+
+* indicates longer chord duration
+
+
+
+Formula: C | B- E, | A- D, | etc,, or some modification; see chapter 2 on the III VIII V
+
+progression
+
+Tunes: 1. “Confirmation”
+
+2. “There Will Never Be Another You”
+
+3. “Days of Wine and Roses” (measures 13 and 14)
+
+4. Bird blues
+
+5. “I Should Care”
+
+
+
+Formula: C I G- C, | F (tunes that cadence to the IV chord)
+
+Tunes: 1. “Misty” (A and B sections)
+
+2. “Satin Doll” (bridge)
+
+3. “The Nearness of You”
+
+4. Dblues
+
+5. “Cherokee”
+
+6. “Confirmation” (bridge)
+
+7. “Have You Met Miss Jones” (bridge)
+
+8. “I Remember You” (A and B sections)
+
+9. “Lady Be Good” (into bridge)
+
+10. ‘‘Please Be Kind”
+
+11. “There Will Never Be Another You”
+
+12. “Who Can I Tum To”
+
+
+
+59
+
+13. “Pennies From Heaven”
+
+14. “I May Be Wrong”
+
+15. “If I Had You”
+
+16. “Lonesome Road”
+
+17. “’Deed I Do”
+
+18. “Red Sails in the Sunset”
+
+19. *“September in the Rain’’
+
+20. “Old Rockin’ Chair”
+
+21. *“Stairway To the Stars”
+
+22. “I'll Always Be in Love With You”
+
+23. “Santa Claus Is Coming To Town”
+
+24. “Show Me the Way To Go Home”
+
+25. “Margie”
+
+26. “I'm Through With Love”
+
+27. “And the Angels Sing”
+
+28. “Girl of My Dreams”
+
+
+
+29. “I Got Rhythm” L A N~
+
+30. “Between the Devil and the Deep Blue Sea”
+
+31. “Soon”
+
+32. “Guilty”
+
+
+
+VHI. Formula: T | IV#mi, or some modification
+
+Tunes: “Whispering” (“Groovin’ High”)
+
+“I Remember You” (A and B sections)
+
+“I'm Getting Sentimental Over You”
+
+“Night and Day”
+
+“Spring Is Here”
+
+“An Evening Thought”
+
+“You’ve Changed”
+
+“The Days of Wine and Roses”
+
+“Stella By Starlight” (measures 24 and 25)
+
+i CORXA LN “Aulil” '
+
+
+
+IX. Formula: Cycle (dominant 7ths)
+
+Tunes: 1. “Jordu”
+
+2 “Pick Yourself Up”
+
+3 “Heart and Soul” (bridge)
+
+4, “Stompin’ At the Savoy” (bridge)
+
+5. “Candy” (bridge)
+
+6 “Nice Work If You Can Get It”’
+
+7 “Sweet Georgia Brown”
+
+8 “Five Foot Two, Eyes of Blue”
+
+S. “Up a Lazy River”
+
+10. “Basin Street Blues”
+
+11. “There’ll Be Some Changes”
+
+12. “Rose of the Rio Grande”
+
+13. “I Got Rhythm” (bridge)
+
+14. “Jazz Me Blues”
+
+15. “I Wished On the Moon’’
+
+16. “Shine On Harvest Moon”
+
+17. “Sweet Lorraine”
+
+18. “Who’s Sorry Now”
+
+19. *“I Know That You Know”
+
+20. “Ballin’ the Jack”
+
+
+
+60
+
+21, “A Good Man Is Hard To Find”
+
+22, “Alice Blue Gown”
+
+
+
+X.
+
+Search for much-used but unusual formulae like this one: Eb- Ab, I D- G, I CICI
+
+Tunes: 1 “Half Nelson” (measures 7 and 8)
+
+2 “You Stepped Out of a Dream” (measures 15 and 16) 3 “Lover Man” (measure 7)
+
+4. “All the Things You Are” (measures 27 and 28)
+
+5. “Along Came Betty”” (measures 2 and 3, etc.)
+
+6 “Darn That Dream” (measure 24)
+
+7 “Dewey Square” (measures 2, 3 and 4)
+
+
+
+e 8 “The End of a Love Affair” (measures 7 and 8)
+
+“I Let a Song Go Out of My Heart” (measures 23 and 24)
+
+10. “Laura” (measures 29 and 30)
+
+11. “Strollin’ ”* (measures 3 and 4, etc.)
+
+12. “My Old Flame” (measures 7 and 8)
+
+13. “Nica’s Dream” (measures 40, 41 and 42)
+
+14. “Killer Joe (bridge)
+
+1.5, “Are You Real” (measures 9 and 10; measures 33 and 34) 16. “Stablemates” (measures 1 and 2)
+
+17. “You're a Weaver of Dreams” (measures 29 and 30) 18. “Lover Come Back To Me” (bridge, measures 5 through 8, opposite direction:
+
+D- G, I Eb- Ab)
+
+19. “Afternoon in Paris” (measures 23 and 24)
+
+20. “Milestones” (measures 23 and 24)
+
+21. “Moment’s Notice” (measures 1 and 2; measures 5 and 6) 22. “Sweet and Lovely” (measures 23 and 24)
+
+
+
+The preceding lists of examples do not pretend to be exhaustive, but the study of the tunes on it should
+
+facilitate the learning of new tunes. The reader is encouraged to search for other formulae, to catalogue and remember them, and finally to be able to play on them in any key and at any tempo.
+
+
+
+61
+
+
+
+
+
+Chapter 8
+
+
+
+
+A NEW APPROACH TO CONSTRUCTING BASS LINES
+
+BASED ON THE BEBOP SCALES
+
+
+
+Before beginning the exercises in this chapter, review the information on the bebop scales given inJazz
+
+Improvisation (revised edition) by David Baker (chapter VI, pp. 40-48) and How To Play Bebop, vol. 1 by David Baker. The same rules apply with the exception that the quarter note is now the unit rather than the eighth note.
+
+Rules
+
+
+
+1. Place chord tones on beats one and three.
+
+2. On adominant seventh chord the scale is reckoned from the root of the chord, i.e., C; = C dominant bebop.
+
+3. On the minor seventh chord the scale is reckoned from the root of the related dominant seventh chord,
+
+i.e., G- = C dominant bebop.
+
+The scale usually moves in basic quarter notes.
+
+5. In pure form the scale invariably starts on a downbeat.
+
+In pure form the scale starts on a chord tone (1, 3, 5 or b7) of the dominant seventh chord.
+
+
+
+Using blues changes or fragments thereof, the following sample lines have been constructed employing
+
+various devices such as special endings, deflection, enclosure, non-chord tone beginnings, etc.
+
+
+
+Blues in F.
+
+
+
+® F A x
+
+
+
+® [g \ 3
+
+
+
+62
+
+@ ST [ =y i 3
+
+1 2 3 4 3 2 1 7 b7
+
+
+
+@¥{!:'; e T i o
+
+
+
+o~ Frophr Pevre
+
+@ (- | ‘o LR T
+
+
+
+Lines with bebop endings.
+
+
+
+£ 20 o
+
+
+
+i b 111
+
+
+
+__f L e Teg £ EOL L tbpohpbety,
+
+
+
+———Y f T — '_Fu?_'— T 1 I
+
+1 | 1 1 ] 1 1 L3 1 1 i 1 1 {
+
+T T +
+
+
+
+63
+
+Lines starting on the 3rd of the chord.
+
+
+
+s
+
+]
+
+</
+
+
+
+= —— l‘l f ] I I
+
+
+
+J [ oy § &N
+
+
+
+—T 1 "
+
+T 1 L] [ | 1 1
+
+¥
+
+
+
+J [ ey i =9}
+
+
+
+£ e —
+
+t 1 1 i
+
+
+
+425
+
+Sy
+
+Lo Saa
+
+=]
+
+
+
+vc‘:':;hromah'cs
+
+.
+
+®) LI T o A et
+
+
+
+> _N
+
+Lo
+
+[ =5y i &9
+
+
+
+64
+
+Lines starting on the 5th of the chord.
+
+
+
+@ 5= > 5 b ? Do
+
+o 4 —— S i == | 1 L 1 '[ 1 1 I
+
+
+
+3
+
+1 ]
+
+o - I 1 I ] ! ] i i o 2 o1
+
+
+
+4+ b
+
+»
+
+N | ! 1
+
+T
+
+
+
+Efertes o, , bpittir
+
+
+
+O $ be o :
+
+' I
+
+
+
+e - fre deand
+
+
+
+— —E'jFb?_—,’ D‘iq:fifi:
+
+
+
+| 1 1
+
+- —— t et
+
+&
+
+
+
+Lines starting on the 7th of the chord.
+
+
+
+b F £ obe Dt o
+
+@.1 —2 Y b 2 1 1 { I 1 1 { 1 = t 1 1 ! '[ 1 1
+
+L T 1 y
+
+
+
+Tt . Il " i P T o———+= 1 I I i 1
+
+
+
+Lines using the technique of deflection (which refers to the practice of moving from the 5th to a half step below and- H L.l D o b = F02 £ g2 | T 4, £bp P £ 2 ohe be S — — P Al Ste jond—4 ——7 I 1 I- lfi ._.—.i M1 1 +l| i o 4l ol i o i —— T
+
+- = = ¥+ pbe ¥ L 1 1 I 1 Ld L] L
+
+
+
+1 | T
+
+'. l 1 1
+
+1
+
+T
+
+
+
+= be o JuE
+
+1 e (Lo
+
+
+
+p ¥ #be
+
+P ey
+
+Sl \r
+
+
+
+L | | P . \
+
+o | | 2 | &
+
+
+
+66
+
+;I: ! I I i —&Te.
+
+
+
+E
+
+
+
+@ e } tmetd
+
+
+
+Lines using the technique of enclosure (which refers to the practice of delaying the arrival of the root or the 5th of the chord by inserting the notes one half step above and one half step below the tone in question).
+
+
+
+6 O 1 T 1 (>t $)e e ve 2o, Lov0 s evp, he bp, { ! 1 + ¥ t 1 1 — T 1 ¥ T
+
+J
+
+e 4
+
+
+
+o ] " | 3 ( q
+
+
+
+67
+
+® r‘;(bfiet)%?b?f?%’-.
+
+
+
+£ 20 o (bepy) gy
+
+
+
+LEse—s Sras AY
+
+raw i 1 I } [ 1 & &7)
+
+
+
+EEs==E= = ) + b ee
+
+
+
+£ eV 92 .
+
+P
+
+LEA T
+
+ol
+
+
+
+Lines starting on non-chord tones.
+
+
+
+O —— L e e = 32 br e gp, . = i 1 | ! V" o
+
+
+
+O i e P I F P st s o worrre {1 ! [ | ] ] | 1 ; { ! 1 T
+
+
+
+~ e E==sSes
+
+@ S v l'
+
+h |
+
+
+
+g, _F 2 2 02 e gp,
+
+@ -LR | ‘>’
+
+
+
+68
+
+I I - by £ 9 Do
+
+et
+
+
+
+
+
+I
+
+
+3
+
+- e
+
+
+
+[ =2 4 5T)
+
+
+
+z¥e Zhe %tbtg L 9 ¥ ) | ¥ 1 b f 1 1 I —pheof be C.Pn
+
+- PP =
+
+s i [ =2 4 =7
+
+
+
+f—te s
+
+| et
+
+i ¥ 1
+
+-
+
+
+
+L - l . - | 3 i L o b2 9 p r . Fbg o LEgEr 1 o BN
+
+¥ 1 :ulp—f_nr 1 1 H 1 + 1 1-1 1 r= vy Sl S @
+
+
+
+2V £he Do I o I o ] ' tlI — i L | 1 1 :wl:&tc:
+
+L)
+
+
+
+202 9p 2 o D®
+
+1 I J{fi’l'{
+
+1 &Fe;
+
+1
+
+
+
+2 90 = pe—tic I I’IJ 1 ' '
+
+1 1
+
+
+
+2 b F 5 e 3 1 1
+
+o
+
+
+
+The following lines have been constructed on a set of changes familiar to most jazz players.
+
+
+
+o Gy
+
+69
+
+-por—»
+
+i rp ] i
+
+Do —wbe—g
+
+
+
+-’-
+
+
+
+14 = be o He ¥ | VRN 1 e — — ® t ——
+
+1 R 1 L 1 ! L)
+
+
+
+> 2 ¥ 2 e o be o e e e |
+
+
+
+" * g i s
+
+
+
+
+
+i
+
+
+Ln T »——Ei: ~d
+
+ol
+
+
+
+r £ » o Do o o $ #be o il 1 1 !}
+
+|
+
+
+
+—f —gbp e ¥ Do o be ' 1 1§ 1
+
+{ 1
+
+
+
+s
+
+. &fe
+
+
+
+* pb‘f__b_'p_ i —
+
+
+
+
+
+i
+
+
+
+
+P i
+
+\il 10
+
+L |
+
+
+
+P $0#Dby o T ) a— i
+
+- 1
+
+
+
+1
+
+
+
+1 - — ] |
+
+g
+
+
+
+il 70
+
+
+
+
+
+W
+
+
+
+
+71
+
+I :
+
+Appendix
+
+
+
+I (A LIST OF ESSENTIAL BEBOP TUNES FOR MEMORIZATION)
+
+
+
+I 1. AFTERNOONIN PARIS ... John Lewis
+
+2. ANTHROPOLOGY . ..o s, Dizzy Gillespie 3. BACKHOME BLUES . ... . e Charlie Parker
+
+I 4. BARBADOS ... .. Charlie Parker
+
+5. BEBOP ... Dizzy Gillespie 6. BEBOP REVISITED . ...t David Baker
+
+
+
+I T.BILLIE’S BOUNCE . . ... i e e i, Charlie Parker B.BIRDLIKE. .. ... Freddie Hubbard
+
+9. BLOOMDIDO ... . Charlie parker
+
+10. BOUNCIN WITH BUD ... o e e e e e Bud Powell
+
+
+
+I 11. BROWNIE SPEAKS ... e, 12, CALCUTTA CUTIE ... e Clifford Brown Horace Silver
+
+13, CHERYL ..o Charlie Parker
+
+
+
+I 14, CHI-CHI ... e i Charlie Parker 15. CONFIRMATION . ..o e e, Charlie Parker
+
+16. COOKIN’ AT THE CONTINENTAL . ... ... Horace Silver 17.DANCE OF THE INFIDELS . ....... ... i, Bud Powell
+
+I 18.DEWEY SQUARE . . ... .ot Charlie Parker
+
+19. DEXTERITY . Charlie Parker 20. DONN A Jackie McLean
+
+
+
+I 2. DONNA LEE . ... e e, Charlie Parker 22.DON'T ARGUE . ... s, Kai Winding
+
+23. ETERNAL TRIANGLE . ... ... s, Sonny Stitt 24. FOUR BROTHERS . ... .. i Jimmy Giuffre
+
+
+
+I 25.GOOD BAIT ... 26. GROOVIN HIGH ... ... s i Dizzy Gillespie Tadd Dameron
+
+27. HALF NELSON ... e e e s Miles Davis
+
+
+
+l 28. HOT HOUSE . ... e Tadd Dameron 29. JORDU ... Duke Jordan
+
+JO. JOY SPRING ... e Clifford Brown 3I.LITTLE WILLIE LEAPS .. .. o e Charlie Parker
+
+
+
+I 32 . MAYREH ... 33. MILESTONES (0ld) . . ..ot e e e Horace Silver Miles Davis
+
+34. MOHAWK . Charlie Parker
+
+
+
+I 35. MOOSETHE MOOCH . ... ... i, Charlie Parker 36 ANIGHT INTUNISIA . ... s, Dizzy Gillespie
+
+37, OPU S V J. J. Johnson 38. ORNITHOLOGY . ..o Benny Harris 39. PASSPORT . .. Charlie Parker 40. RELAXIN’ AT CAMARILLO . ... ..., Charlie Parker 41. QUICKSILVER ... .. Horace Silver 2. ROOM 608 . . .. o Horace Silver 43. SALT PEANUTS (entire tune) . ... .......ouuunuune e Dizzy Gillespie 44. SCRAPPLEFROM THE APPLE . .. ... Charlie Parker 45. THE SERPENT’S TOOTH . . ... ..o Miles Davis 46. SHAW NUFF . ... i Dizzy Gillespie & Charlie Parker 47. SIPPIN’ AT BELLS ... o Miles Davis 48. SPLIT KICK ..o Horace Silver 49. STEEPLECHASE .. ... . Charlie Parker 50. THAT’'SEARL,BROTHER . ... ... Gil Fuller SILTHINGS TOCOME. . ... Dizzy Gillespie 52 WAL Bud Powell 53. WHERE YOU AT ? ... e, Horace Silver 54. WOODY’ N YOU ... e Dizzy Gillespie 55.YARDBIRD SUITE . ... ...t e, Charlie Parker
+
+
+
+I F-I Techniques for Learrijng
+
+1 I .no -.-
+
+
+
+Preface I
+
+
+
+Of all the styles to emerge from jazz, perhaps the most important and pervasive in terms of in
+
+fluence and consequence is that body of music which had its inception in the early 1940s. In the playing of its two main giants, Dizzy Gillespie and Charlie Parker, the music which is now known as bebop was born.
+
+In the ensuing years, the music and its musicians have not only endured but have grown in
+
+stature and influence. Since Diz and Bird, virtually every voice in jazz has demonstrated an indebtedness to them and the exciting new style that they pioneered.
+
+I think that one could say without fear of contradiction that bebop is the common practice
+
+period of jazz. Very little music in popular idioms has escaped its influence and older styles that coexist with it have absorbed many of its characteristics and strengths.
+
+Almost all later styles-cool, hard bop, funky, contemporary mainstream (4ths, pentatonics,
+
+angularity, etc.), thirdstream, fusion, etc.-have all borrowed liberally from the language, structure, syntax, grammar, gestures, etc., of bebop.
+
+For years it has been an unwritten law that the understanding of, and ability to function com-
+
+fortably in bebop represents a solid basis for dealing with almost all other jazz styles; even though many of the styles of "free jazz" seemed to have leaped backwards to earlier styles for their major impetuses, the base majority of today's players came from bebop or one of its myriad offshoots.
+
+One need only observe the ever important groups such as those of the master Dizzy Gillespie,
+
+Art Blakey's Jazz Messengers, Horace Silver's groups, groups led by such musicians as J. J. Johnson, Freddie Hubbard, Woody Shaw, Sonny Rollins, Dexter Gordon, Stan Getz, McCoy Tyner, James Moody, Wynton Marsalis, etc., to realize that bebop is still the main center of the jazz universe.
+
+In our major educational institutions the bebop flame continues to burn brightly as we see
+
+generation after generation of young talent emerging with a healthy respect and solid understanding of this rich tradition. To be sure, many of these players will choose styles such as fusion, various areas of free improvisation, etc., but their musical vistas will be infinitely wider for having come to terms with bebop. Perhaps saxophonist-composer-educator-bandleader Frank Foster really hit the nail on the head when he referred to the music in this way: "Bebop, the music of the future."
+
+
+
+
+
+Table of Contents
+
+
+
+
+I Chapterl: Thecontrafact . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1
+
+
+
+I Chapter 2: A Technique for Learning Tunes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+
+Chapter 3: A Technique for Learning and Internalizing a Composition Using Bebop Tunes . . . . . . . . . . . . . . . 11
+
+
+
+I Chapter 4: Using Bebop Compositions and Arrangements As a Means of Learning to Play Bebop . . . . . . . . . . 28 Chapter 5: The Use of Quotation in Bebop Solos . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 30
+
+
+
+E h a p t e r 6: An Approach to Developing Thematic Fluency Using the "Piggyback" Technique . . . . . . . . . . . . . 36
+
+
+
+Chapter 7: Another Approach to Learning to Improvise on the Blues . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 42
+
+
+
+I, hapter 8: An Approach to Improvising on "Rhythm" Tunes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 50
+
+ppendix: A List of Essential Bebop Tunes for Memorization . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 59
+
+
+
+
+
+Chapter 1
+
+
+
+
+THE CONTRAFACT
+
+
+
+NOTE: I am indebted to an excellent article in Journal of Jazz Studies (June
+
+1975) entitled "Charlie Parker and Harmonic Sources of Bebop Composition: Thoughts on the Repertory of New Jazz in the 1940s" by James Patrick for the present use of the term "melodic contrafact" and some of the following ideas regarding its importance.
+
+
+
+A contrafact is a tune which is based on an extant set of chord changes (harmonic progression), and it was
+
+this type of tune which comprised a large portion of the bebop repertoire. To be sure, throughout the history of Western music (jazz included) composers have used extant harmonic schemes as the basis for new original compositions; the chorale prelude is but one example, Jazz compositions such as Sidney Bechefs "Shag" (1932), based o n U I Got Rhythm"; "Moten Swing," basedon"You're DrivingMe Crazy"; "Trumpet No End," based on "Blue Skies"; "Rainbow Mist," based on "Body and Soul"; "Up On Teddy's Hill," based on "Honeysuckle Rose"; "Dickie's Dream," based on "I Found a New Baby"; andL'Daybreak Express," "Hot and Bothered," "Slippery Horn," and ''Braggin' in Brass," all of which are based on "Tiger Rag," are all examples that predate the beboppers' use of contrafacts.
+
+After the blues, the changes to "I Got Rhythm" serve as the basis for more bebop tunes than any other single
+
+composition. Other favorite bases for tunes include "What Is This Thing Called Love," "How High the Moon," and "Honeysuckle Rose."
+
+The contrafact was valuable for a wide variety of reasons. During the bebop era the working performer was
+
+expected to function without music most of the time and to be familiar with a common body of tunes and changes which were virtually public domain. (This is perhaps even more crucial in today's bebop.) Many of the tunes which served as bases were tunes which were a part of the basic repertoire of the bands in which the beboppers served their respective apprenticeships and were consequently very familiar to them. It seems perfectly logical, then, that in choosing tunes for the ubiquitous jam sessions, the often hastily prepared record dates, and the gigs that used X amount of memorized heads in X hours, that musicians would rely on already memorized chord structures, which meant simply learning new melodies instead of learning both new melodies and new chords.
+
+In contrast to the compositions of previous eras, the newly written compositions were inextricably linked to
+
+and interwoven with the ensuing improvisations. Many of the tunes probably began very loosely and then crystallized, possibly accounting, in a minor way, for the large number of bebop compositions with the A sections varied and those which were actually throughcomposed, such as "Confmation," "Hot House," "Half Nelson,"
+
+"Moose the Mooch," "Klaunstance," and "Cardboard" Further evidence of this can be seen in the number of melodic phrases shared by different tunes, among them the following: "Ornithology" A 1-2 equals "Anthropology" B 1-2; "Ornithology" A 7-8 equals "Anthropology" B 7-8; and "Cool Blues" 1-2 equals "Perhaps" 1-2.
+
+The new approaches to improvisation during the bebop era demanded new compositional vehicles
+
+consistent with those approaches. The contrafact was an inexpensive way of putting together new material with minimum rehearsals, retakes, and composer's fees. It was also a way to avoid paying royalties on recordings of compositions which were chosen simply because the changes provided good improvisational vehicles.
+
+Any good improviser in the bebop tradition is expected not only to know and recognize a large body of tunes
+
+strictly from the changes, but is also obligated to know the most frequently played heads on those changes. (Make it a practice to learn as many heads as possible on a given set of changes.) The remaining pages in this chapter will !ist some of the most frequently played tunes along vith a number of their contrafacts.
+
+
+
+I. "I Got APhythm"
+
+1. "Anthropology"
+
+2. "Boppin' a
+
+3. "Cailing Dr. Jazz"
+
+
+
+"Celerity"
+
+" Crazyology"
+
+"CTA" (altered changes)
+
+"Dizzy Atmosphere" (different bridge)
+
+"Eternal Triangle7' (different bridge)
+
+"Good Baity' (A sections only)
+
+"Moose the Mooch"
+
+"Movey'
+
+oleo7'
+
+
+
+"An Oscar for Treadwell"
+
+"PassportYY
+
+"Red Cross"
+
+"Room 608" (different bridge)
+
+"Rhythm- a-ning"
+
+'L Salt Peanuts"
+
+"The Serpent's Tooth"
+
+" Steeplechase"
+
+"Turnpike"
+
+"Webb City"
+
+"Jay Jay"
+
+"Eb Pob"
+
+"Goin' to Minton's"
+
+"Fat Girl"
+
+" somyside"
+
+"0 Go Mo"
+
+"Dot's Groovy"
+
+"Down for the Double"
+
+"On the Scene"
+
+"52nd Street Theme"
+
+"Flying Home"
+
+" Seven Come Eleveny'
+
+"Lemon Drop"
+
+"Lester Leaps In"
+
+"Apple Honey"
+
+"Tuxedo Junction7'
+
+"Love You Madly"
+
+"Cheers"
+
+"Merry-Go-Round"
+
+"One Bass Hit"
+
+" OopBopSha-Bad
+
+" AhLeu-Cha"
+
+"The Theme7'
+
+"Cottontail"
+
+"Dexterity"
+
+
+
+II. "All God's Children Got Rhythm''
+
+1. "Coffee Pot" (J.J. Johnson)
+
+2. "Little Willie Leaps" (Miles Davis)
+
+3. "Mayreh" (Horace Silver)
+
+4. "Never Felt That Way Before" (Sonny Stitt)
+
+5. " Surburban Eyes" (Quebec)
+
+
+
+111. "All the Things You Are"
+
+1. "Bird of Paradise" (Charlie Parker)
+
+2. "Charge Account'' (LamberUStewart)
+
+3. "Getting Together" (Mingus)
+
+4. "Prince Albert" (Dorham/Roach)
+
+5. "Young Lee" (Konitz)
+
+
+
+IV. "Cherokee"
+
+1. "Blue Serge" (Chaloff)
+
+2. "Brown Skins" (Gigi Gryce)
+
+3. "Home Cookin' 11" (Charlie Parker)
+
+4. "KO KO" (Charlie Parker)
+
+5. "Marshmallow" ( Warne Marsh)
+
+6. "Parker 5 1" (Jimmy Raney)
+
+7. "Serenade to a Square" (Bud Powell)
+
+8. " Warmin' Up a Riff' (Charlie Parker)
+
+9. "You Gotta Dig It to Dig It" (Byrd)
+
+
+
+V. ''Confiation"
+
+1. "As I Live and Bopy' (Getz)
+
+2. "Denial" (Davis)
+
+3. "I Know" ( Rollins)
+
+4. "Juicy Lucy" (Silver)
+
+5. " Strivers Row" ( Rollins)
+
+
+
+VI. "Fine and Dandy"
+
+I. "Bebop Romp" (Fats Navarro)
+
+2. "Blue Boy" (Tristano)
+
+3. "Double Date" (Rugolo)
+
+4. "Keen and Peachy" (BurnsIRogers)
+
+5. "Sax of a Kind" (KoniWMarsh)
+
+6. " Westwood Walk." (Mulligan)
+
+
+
+VII. "Honeysuckle Rose"
+
+1. "Cindy's Tune" (Pepper Adarns)-
+
+2. "Cuban Holiday" (Wooten)
+
+3. "Kicks" (Nat Cole)
+
+4. "Lester Blows Again" (Lester Young)
+
+5. " Marmaduke" (Charlie Parker)
+
+6. "Plain Jane" ( Rollins)
+
+7. "Up On Teddy's Hill" (Christian)
+
+8. "Scrapple from the Apple" (Charlie Parker) (Rhythm bridge)
+
+
+
+VIII. "Sweet Georgia Brown''
+
+1. "Dig" ("Donna") (McLean)
+
+2. " Stoptime" (Silver)
+
+3. "Teapot" (J.J. Johnson)
+
+4. "Bright Mississippi" (Monk)
+
+5. "Sweet C!iRord" (Clifford Brown)
+
+6. "Swing House" (Muiligan)
+
+
+
+IX. "Back Home Again in Indiana"
+
+1. ''Donna Lee" (Charlie Parker)
+
+2. "Ice Freezes Red" (Fats Navarro) . ,
+
+3. "Naptown U. S.A." (J.J. Johnson)
+
+4. "Deliberation" (Tristano)
+
+5. "No Figs" (Tristano)
+
+
+
+X. "What Is This Thing Called Love"
+
+1. "Barry's Bop" (Fats Navarro)
+
+2. "Hot House" (Tadd Dameron)
+
+3. " 100 Proof' (J. J. Johnson)
+
+4. "Flat Blaclr" (J.J. Johnson)
+
+5. " Subconscious-Lee" (Tristano)
+
+6. "Fifth Avenue" (Coltrane)
+
+
+
+XI. "Love Me or Leave Me"
+
+1. "Lullaby of Birdland" (Shearing)
+
+2. "Night on Bop Mountain" (Winding)
+
+3. " Overtime" ( Rugolo)
+
+4. "Segment/DiverseY' (Charlie Parker)
+
+5. "Minor March" (McLean)
+
+6. "Minor's Holiday" (Dorham)
+
+
+
+XI. "Out of Nowhere"
+
+1. "Casbah" (Tadd Dameron)
+
+2. "Nostalgia" (Fats Navarro)
+
+3. " Sans Souci" (Gigi Gryce)
+
+4. "Round House" (Mulligan)
+
+5. "Jayne" (Omette Coleman)
+
+
+
+XIII. "Lady Be Good"
+
+1. "Fats Blows" (Fats Navarro)
+
+2. "The Fox Hunt" (Abene)
+
+3. "Rifftide" (Hawkins)
+
+4. "Two Fathers" (Moody)
+
+-
+
+5. " Hackensack." (Monk)
+
+6. "In a Rush" (Moody)
+
+
+
+XIV. "How High the Moon"
+
+1. "More Moon7' (Rogers)
+
+2. "Indiana Winter" (FeatherIMoore)
+
+3. " Lennie-Bird" (Tristano)
+
+4. "Luminescence" (Barry Harris)
+
+5. "Ornithology" (Benny Harris)
+
+6. "Satellite" (Coltrane)
+
+
+
+XV. "Pennies from Heaven"
+
+1. "Stop" (Lanphere)
+
+2. "Hi Becic" (Konitz)
+
+3. "Lemie's Pennies" (Tristano)
+
+3. "Froggy Day" (Ronnie Bail)
+
+5. "East Thirty-Second" (Tristano)
+
+
+
+
+
+Chapter 2
+
+
+
+
+A TECHNIQUE FOR LEARNING TUNES
+
+
+
+Sing the melody over and over until it is correctly implanted. Listen to recordings; check fake books, sheet music, etc.
+
+Note all that you can observe from the melody:
+
+Form (AABA, ABA, ABAC, blues, rhythm, based on another tune, throughcomposed, etc.)
+
+Vertical, horizontal, modal, combination?
+
+Length (32, 64, 12, 16, odd number of bars, etc.)
+
+Ascertain the mode (major, minor, combination)
+
+Is it diatonic to one key or does it move in and out of several keys? Is it modal? One scale? (Sing through it, identifying notes out of the key.)
+
+Determine the highest and lowest note in the song (the song's melodic frame).
+
+Check the highest and lowest note in each phrase (the melodic frame of each phrase).
+
+On what degree of the key does the tune start and finish?
+
+On what degree of the key does each phrase start and finish?
+
+What is the relationship of the bridge to the rest of the tune? (Standard bridge?)
+
+Isolate chord and scale outlines (even if disguised).
+
+Identify sequences and their relationship to each other, i.e., "Groovin' High": 3 different 2 bar phrases in whole step or minor third relationship
+
+Identify the large skips (those greater than a 4th). How is the skip best remembered ("Over the Rainbow," "Blue Bossa," "I Love You," etc.)?
+
+Identify unusual intervals ("I Love You," "Maria," "I'll Close My Eyes").
+
+Look for melodic formulae (i.e., 5-1-2-3: "Ornithology," "How High the Moon," "The Shadow of Your Smile," and "What Kind of Fool Am I").
+
+Look for harmonic formulae ("Liza," "Tiptoe Through the Tulips," etc.). Also check for turnarounds, cycles, etc.
+
+Look for rhythmic formulae (bossa nova, samba, boogaloo, predominantly double time, reiterative a la Bach as in "Giant Steps" and "Countdown," etc.).
+
+Genus/differentia How is the tune similar to other tunes in the same genre? How does it differ? For example, look at these four examples of the blues, examining similarities and differences: "Watermelon Man," "Bass Blues," "Israel," and "Brother." Do the same for rhythm tunes like "Turnpike" and "Serpent's Tooth" and for other tunes in other genres.
+
+If the tune is a bebop tune, learn the individual I1 V7 patterns in the tune in all keys.
+
+A. Play each II V7 pattern on all II V7 situations in the tune in question
+
+B. Play the I1 V7 patterns on any tune.
+
+Sing through the chord roots, using chromaticism to link the notes together; try this on tunes like "Blue Bossa" "Over the Rainbow." "Sugar." "Satin Doll." "What Is This Thing Called Love," "Tune Up," and "Countdown"
+
+Sing guide tones through the tune.
+
+
+
+9. Practice simple patterns a la Trane, as in the following:
+
+1212
+
+1 2 3 1 (b3)
+
+1 2 3 5 (b3) (#5)
+
+1 3 1 3 (b3)
+
+1 3 5 3 (b3) (#5)
+
+1 7 1 7 (b7)
+
+1 7 6 1 (b7)
+
+1 7 6 5 (b7)
+
+simple 7th chords and their inversions:
+
+1357
+
+135b7
+
+1 b3 5 b7
+
+1 b3 b5 b7
+
+1 b3 b5 6
+
+13#5b7
+
+etc.
+
+simple 9th chords including alterations:
+
+1 3 5 7 9 1 1 13
+
+etc.
+
+
+
+I 10. Practice using scales and modes and their inversions. 1 1. Patterned scales and modes.
+
+12. Scales and modes deflected
+
+( 13. II V, patterns.
+
+
+
+1 HOW TO LEARN SPECIFIC TUNES AND SPECIFIC N P E S OF TUNES 1. h simple popular tune: "Over the Rainbow" j fint eight measures only)
+
+
+
+I 1. Note that the melody of the entire first eight measures is diatonic to the major key. (Every note is in the key of the music.)
+
+2. The highest note is the tonic of the key and the lowest note is the major 6 th; in the key of C, for example,
+
+
+
+1 the range of the first eight measures of "Over the Rainbow" is low A to C a tenth above. 3. The melody starts on the tonic of the keg.
+
+4. Now check the skips; the smaller intervals should take care of themselves. Here are the skips in the first
+
+
+
+I eight measures of "Over the Rainbow" in the key of C: 1 to 8 (C to C)
+
+1 to 6 (C to A)
+
+6 to 4 (A to F)
+
+5. Next play the first eight measures ofUOver the Rainbow" in all keys by following the foregoing steps.
+
+
+
+I For example, here is the procedure in the key of E major: (a) Play the E major scale from E to E and then back down to low C#. (b) Play the skips: 1 to 8 (E to E), 1 to 6 (E to C#), and 6 to 4 ( C # to A).
+
+
+
+I (c) Play the melody in the key of E.
+
+II. An easy jazz tune: " ~ u g a i '
+
+1. Note that the entire melody consists of a minor pentatonic scale (1 b3 4 5 b7 3).
+
+2. The hignest note is the b3 and the lowest note is the b7: play the minor pentatonic scale from the b i up
+
+I past the octave to the b3.
+
+
+
+The melody starts on the tonic.
+
+Note that there are no skips in the melody; each new phrase starts on the last note of the previous phrase or on the next highest or lowest note.
+
+The melody is entirely sequential with the first two phrases being very similar.
+
+Now play the melody in any key, observing the foregoing points.
+
+This tune is also an easy one on which to practice learning changes, using the following procedure:
+
+(a) Length is 16 measures
+
+(b) Minor key
+
+(c) Two eight-measure sections (four four-measure groups) (d) Sing the letter names of the roots; here they are in the key of C minor:
+
+
+
+y2 St€p 4th '/2* whok y2 -I
+
+I I I I I
+
+I- I rn I I cr\ I r ~n
+
+r d~ I U I ry 11
+
+
+
+Observe that the first eight-measure section consists entirely of I, 11, and V chords. The second eight-measure section has the root movement tonic, up a tritone, down a half-step, down a whole step, down a half-step, up a perfect fourth, and up a half-step.
+
+(e) Now play the roots in the key of C minor.
+
+( f ) Next sing the letter names of the roots in any key, then play them
+
+(g) Finally, supply the proper chord qualities:
+
+
+
+minor dimhishad dominant mi nfl minW minm minm ,
+
+
+
+-
+
+L hw-diminlshcrt dominant mi^ dominant rninm dominant dominant
+
+
+
+I, darninant darninan+ darninan+
+
+
+
+III. Another good practice tune and set of changes: Kenny Dorham's "Blue Bossa"
+
+1. Minor key
+
+2. The melody starts on the fifth.
+
+3. The phrases are largely sequential.
+
+4. The First three phrases consist basically of descending scales.
+
+5. The skip is easy to remember, the note you skip to is the same note whlch started the phrase (works for
+
+both of the first two phrases).
+
+6. The starting notes of each of the first three phrases move down in successive whole steps.
+
+
+
+7. The first phrase is the relative major scale starting on the third; the second phrase is the same scale
+
+starting on the second. (If the piece is in C minor, the scale is Eb major.) The third phrase is a major scale a whole step lower starting on the second.
+
+8. Now practice playing the melody in all keys, observing the foregoing points.
+
+
+
+The changes are very easily learned by playing the roots using chromatic joining notes, as in the following
+
+example:
+
+
+
+Mental notes:
+
+(1) The second eight-measure phrase goes to a I1 V7 I a half-step above the opening key; if the key is C
+
+minor, the II V is to Db major.
+
+
+
+(2) The changes then resolve to I1 V I in - the original key; in C minor this is D I G, I C- I C-. Practice singing and playing the roots and complete changes in all keys. A word of caution. if you are already able to play melodies and changes in any key without the
+
+recommended intermediate steps, then forget this chapter. The axiom is "If it ain't broke, don't fm i t "
+
+Another aid to learning changes is the use of guide tones. (Guide tones can also serve as harmony lines
+
+when playing "instant arrangements.") In using guide tones observe the following rules:
+
+1. On major chords move 7 to 6 or some variation such as 7-5-6, as in the following examples:
+
+
+
+2. On minor chords move b7 to 6 or some variation such as b7-5-6 or 1-7-b7-6, as in the following
+
+examples:
+
+
+
+3. On dominant seventh chords move 4 to 3, as in the following example:
+
+
+
+Practice singing and playing through various tunes using this technique (example A) or different variations
+
+(example B):
+
+
+
+Strive to be able to follow guide tones through familiar and unfamiliar tunes both by ear and reading
+
+changes. Once comfortable with following gu.de tones, proceed to a more sophisticated use of guide tones, combining them with the bebop scales, as in the following examples:
+
+
+
+1 u I i
+
+[ e
+
+
+
+)
+
+
+
+
+
+Chapter 3
+
+
+
+
+A TECHNIQUE FOR LEARNING AND INTERNALIZING
+
+A COMPOSITION USING BEBOP TUNES
+
+
+
+1. The first step in this process is learning the melody and being able to reproduce it accurately. For
+
+illustrative purposes the tune "Groovin' for Diz" will be used
+
+
+
+" Groovin' for Diz"
+
+by David N. Baker
+
+
+
+If the melody is based on an extant set of changes, as is often the case with bebop tunes, learn the original melody and all others with the same changes. For example, "Whispering" is the originai and "Groovin' High," "On the Bean," "Stumpyy" and "Grooviri for Diz" are compositions based on the same harmonic structure.
+
+Practice playing the melody in all keys. ,41so. practice playing the melody silently, bringmg notes. phrases.
+
+and sections to audibility on command For example, play silently for four measures, then aloud for four measures: or play the melody silently, audibilizing random notes of your own choosing. As a variation on this exercise. try tallring, reading or engagmg in some other unrelated activity while silently playing the melody, and
+
+
+
+bring the line to audibility on command in the proper place. Practice this exercise during a recorded solo of the tune while an improvisation is in progress, i.e., during a Charlie Parker improvisation on any familiar "line," play the melodic phrases on command in their proper place. You should be able to do this accurately with any tune that you really know. To sharpen your abilities along this line, practice starting the melody from any point, such as playing the fifth and sixth measures. D o this exercise from all points in the melody and in different keys.
+
+2. Next learn to play the roots to the tune, as in this example from "Groovin' for Diz":
+
+
+
+First play the roots along with a commercial recording, a play-along record, or a live rhythm section; then play them solo. (All exercises should ultimately be done with the changes and the sound of the changes memorized) Play through the root movements in different keys, at different tempos, and withvaried meters. Then play through the changes, putting leading tones to the roots in the manner of a bass player, as in the following examples:
+
+(a) From M step below:
+
+
+
+(b) From M step above:
+
+
+
+(c) From a whole step above:
+
+
+
+As before, follow the root movement silently, bringing the line to audibility on command. (Continue practicing with recordings while engaging in unrelated activities.) Now, mix the melody and roots, first in a systemized way, such as alternating four measures of the melody with four measures of roots (example A), then randomly mixing the two (example B).
+
+
+
+Also sing silently, randomly bringing either the roots or the melody to audibility on command
+
+3. Now use root-oriented patterns such as 1-2-1-2, 1-2-3-1, 1-2-3-5, 1-3-5-3, 1-3-1-3, 1-7-1-7, 1-7-6-5,
+
+and so on, as in the following example:
+
+
+
+Mix these patterns with the other approaches (both solo and accompanied), as in the following example:
+
+
+
+D o not neglect the silent singing exercises!
+
+
+
+4. Next play seventh chords through the changes, as in the following example:
+
+
+
+Practice the seventh chords in various ways, as in the following examples:
+
+(a) Play the chords in their different inversions:
+
+
+
+(b) Invert the chord on a single change:
+
+
+
+(c) Mix the inversions:
+
+
+
+(d) Resolve the chord to the nearest chord tone in the next change:
+
+
+
+(e) DO not neglect descending chord realizations:
+
+
+
+Now mix the exercises as before, as in the following example:
+
+
+
+€b A-
+
+~b
+
+
+
+While singing silently, be able to bring to audibility on command any of the preceeding exercises on your instrument, at the same time you are doing other distracting things.
+
+5. Next play through the changes using the major scale and its derivatives (dorian, mixolydian and locrian),
+
+as in the following example:
+
+
+
+dor i a n
+
+
+
+(a) Play scalar variations:
+
+
+
+using quotes based on the major scale:
+
+
+
+A-
+
+
+
+(c) Play random scalar melodies:
+
+
+
+(d) Play quotes from bebop tunes:
+
+
+
+Now mix the scales with all of the previous exercises. Be sure to continue silent practice as before.
+
+6. Play guide tones through the changes. (Explanatory note: Guide tones are pitches which resolve in such
+
+a way as to indicate the underpinning harmonic motion.) In a major chord, play 7 to 6; in a minor(I1) chord, play b7 to 6; in a dominant (V7) chord, play 4 to 3. Treat a half-diminished chord as a 11, and diminished and augmented chords as Vs. (Before attempting this exercise, simplify all changes by making them 11, V or I.) The following example illustrates guide tone movement
+
+
+
+(a) Practice variants of the guide tone formula, such as those illustrated in examples 1 and 2:
+
+
+
+(b) Mix the techniques as before, as in the following example:
+
+
+
+Be sure and practice all techniques alone, with recordings, with other players, and with a rhythm section.
+
+(c) While it is not as crucial, practice playing the 9th the 31-4 the 5th etc., through the chords, as in the
+
+following example:
+
+
+
+7. Next play through the changes using the bebop scales and their variants, as illustrated in the following
+
+example. (For information on the bebop scales see How To Play Bebop, vol. I.)
+
+
+
+Now mix all of the previous techniques, systematically and at random, as in the following example:
+
+
+
+I With your acquisition of the bebop scales, your improvisation should be taking on a greater degree of
+
+
+
+1 sophistication, enabling you to improvise lengthy, imaginative solos with or without accompaniment. 8. Now we will explore the tune itself as a source of improvisational materials. "Groovin' for Diz" consists
+
+of two vaguely familiar major scale patterns (example A, measures 1-2 and example B, measures 5-6); a I1 V, pattern (example C, measure 7) and two variants (example D, measures 9-10 and example E, measure 1 I); four independent I1 V, patterns (example F, measures 3-4; example G, measures 13- 14; example H, measures 15-1 6; and example I, measures 29-30); and, finally, a turnaround (example J, measures 31-32).
+
+
+
+f-h
+
+
+
+A- n . .
+
+
+
+As with the majority of bebop tunes, the raw materials come from within the bebop vocabulary and, in turn,
+
+feed the bebop vocabulary.
+
+Now, leaving the major chords (Eb) silent, play through the changes using the pattern in example F on all I1
+
+V, situations, as in the following example:
+
+
+
+Next play through the changes using the pattern in example C on all of the I1 V, situations:
+
+
+
+Then play through the changes using the pattern in example D:
+
+
+
+Finally, take the remaining patterns (with the exception of example J, the turnaround) through all of the
+
+changes. Make sure to also use the major chord patterns over the I1 V, changes.
+
+
+
+Next try mixing the patterns randomly on the changes:
+
+
+
+All of the patterns in this section (8) should be practiced observing previous instructions, that is, playing
+
+silently, playing solo, etc. Now mix all of the preceding techniques:
+
+
+
+It is absolutely essential that you do these exercises with play-along recordings; commercial recordings; a
+
+rhythm section; and, especially, solo.
+
+9. Play through the changes using other I1 V, patterns, melodic patterns, and scalar configurations culled
+
+from bebop tunes, the solos of your favorite players, pattern books, etc., as in the following example:
+
+
+
+On the other hand, the patterns from"Groovin' for Diz" should be utilized in the performance of other tunes (solo and accompanied).
+
+10. As soon as facility permits, begin transcribing solos by Bird, Dizzy, Bud Powell, et al., from any of the
+
+many available versions of tunes such as "Groovin' High," "Half Nelson," "Hot House," etc. D O NOT write the solos down; rather, learn them by rote. You may have to work some of the solos out at half speed in order to hear and perfect them. After you have sharpened your hearing you might want to read from some of the various transcription books (such as the Omnibook, those in the Giants of Jazz series and the Jazz Styles and Analysis series, and others) in order to verify your notes. As with the material from "Groovin' for Diz," excerpt I1 V7 patterns and melodic patterns, and transfer them to various parts of the tune. Practice playing the solos with the recordings; with play-along records and tapes; with a live rhythm section; and, especially, solo.
+
+Now go back to the mixing techniques, as in the following example:
+
+
+
+Also practice in the following manner:
+
+
+
+I I irn prov is&m
+
+
+
+Now improvise on the changes, deciding what to play as you move along rather than predetermining what
+
+materials will be used. When you have internalized the tune to this degree, go back and add altered chords and scales to the mix, as in the following example:
+
+
+
+While it will not be necessary (or even possible) to approach every bebop tune with this degree of
+
+thoroughness, you will grow at an unprecedented rate of speed if over the next six months or a year you internalize the following 34 tunes in the prescribed manner. (You will find yourself very quickly in the enviable position of being able to initiate ideas and directions rather than simply reacting to environmental conditions.)
+
+
+
+1. "Anthropology" (Dizzy Gillespie)
+
+2. "Bebop" (Dizzy Gillespie)
+
+3. "Confinnation" (Charlie Parker)
+
+
+
+4. "Dance of the Infidels" (Bud Powell)
+
+5. "Dewey Square" (Charlie Parker)
+
+6. "Dexterity" (Charlie Parker)
+
+7. "Donna" (Jackie McLean)
+
+8. "Donna Lee" (Charlie Parker)
+
+9. "Eternal Triangle" (Sonny Stitt)
+
+10. "Good Bait" (Tadd Dameron)
+
+1 1. "Groovin' High" (Dizzy Gillespie)
+
+12. "Half Nelson" (Miles Davis)
+
+13. "Hot House" (Tadd Dameron)
+
+14. "Joy Spring" (Clifford Brown)
+
+15. "Little Willie Leaps" (Charlie Parker)
+
+16. "Mayreh" (Horace Silver)
+
+17. "Milestones" (old) (Miles Davis)
+
+18. "Moose the Mooch" (Charlie Parker)
+
+19. "A Night in Tunisia" (Dizzy Gillespie)
+
+20. "Ornithology" (Benny Hams)
+
+21. "Passport" (Charlie Parker)
+
+22. "Quicksilver" (Horace Silver)
+
+23. "Relaxin' at Camarillo" (Charlie Parker)
+
+24. "Room 608" (Horace Silver)
+
+25. " Salt Peanuts" (Dizzy Gillespie)
+
+26. "Scrapple from the Apple" (Charlie Parker)
+
+27. "The Serpent's Tooth" (Miles Davis)
+
+28. "Sippin' at Bells" (Miles Davis)
+
+29. "Split Kick" (Horace Silver)
+
+30. "Steeplechase" (Charlie Parker)
+
+31. "That's Earl, Brother" (Gil Fuller)
+
+32. "Wail" (Bud Powell)
+
+33. "Woody 'n' You" (Dizzy Gillespie)
+
+34. "Yardbird Suite" (Charlie Parker)
+
+
+
+These 34 tunes should be acquired at the rate of one per week. The internalization process will speed up as
+
+you study in the manner prescribed for "Groovin' for Diz." Make this an on-going project. (There is a longer list of bebop tunes at the end of this volume.)
+
+For further practice choose familiar tunes from a fake book, sheet music, or other source and use these tunes
+
+to develop the ability to improvise on changes at sight; it is essential that you develop the ability to hear changes in your head before improvising. Play the guide tones through the changes, then the roots, and so on, as in the following example: -
+
+
+
+Your ultimate goal should be the memorization and internalization of as many bebop tunes as possible using the comprehensive method described for "Groovin' for Diz."
+
+The tunes on the bebop list were all chosen because they each contain several melodic/harmonic patterns
+
+which have endured over the years and still enjoy high currency among today's jazz musicians. The patterns in these tunes comprise a substantial portion of the language of every important jazz player since the ascendency of
+
+
+
+Dizzy Gillespie and Charlie Parker. In addition to the raw material contained in these tunes, each of the tunes is still played frequently, and each makes considerable technical demands.
+
+For practice purposes virtually all of the changes to the tunes on the list can be found on the various play-
+
+along records and tapes; search the Jarney Aebersold series, the Ray Ricker series, the David Berger series, the tape that goes with my Advanced Improvisation book, and the tape that goes with Jerry Coker's Complete Method for Improvisation.
+
+Remember: the best source for these and all other bebop tunes is the recordings by the giants of the music-
+
+Diz, Bird, J.J., Moody, Dexter, Miles, Trane, Rollins, et al.
+
+
+
+ANOTHER TUNE TO FURTHER SOLIDIFY THE PRINCIPLES
+
+PUT FORTH IN THIS CHAPTER
+
+Using the tune "Birdsong" (melody and changes), employ the techniques described for "Groovin' for Diz"
+
+to sharpen your understanding of the entire process.
+
+
+
+"Birdsong"
+
+by David N. Baker
+
+
+
+In addition, take each individual phrase and apply it to the entire tune, as in examples 1, 1-A, and 1-B.
+
+Example 1 uses measures 1 and 2 of"Birdsong." The pattern uses the notes of the major scale and starts on
+
+the 5th of the home key. (Be sure to figure the home key of the I1 V7 measures, ie., F- Bb, = Eb major.)
+
+
+
+-ETC.
+
+
+
+Example 1-A uses measures 3 and 4 of"Birdsong" The pattern uses the notes of the major scale and starts
+
+on the tonic of the home key.
+
+
+
+Example 1-B uses measures 9 and 10 of "Birdsong" The pattern uses the notes of the major scale and starts
+
+on the 5th of the home key.
+
+
+
+Next transpose each phrase to the key of C and take each individual phrase through all 12 keys, as in
+
+examples 2-A through 2-G.
+
+
+
+Finally, play the entire tune in all 12 keys.
+
+
+
+
+
+Chapter 4
+
+
+
+
+USING BEBOP COMPOSITIONS AND ARRANGEMENTS
+
+AS A MEANS OF LEARNING TO PLAY BEBOP
+
+
+
+Many recordings of bebop compositions are learned virtually in their entirety, i. e., introductions, interludes,
+
+backgrounds, endings, etc. Most good players are able to walk on the stand with other players and draw from a storehouse of these virtually public domain arrangements. Sometimes it is simply an introduction that everyone recognizes and can play, such as the standard introductions to "All the Things You Are," "Wail," " Star Eyes,"
+
+"I'll Remember April," " Walkin'," "Milestones," " Split Kick," "Dance ofthe Infidels," etc. (Many also use the introduction as the ending) In other instances it might be an introduction and ending, such as those in " 'Round About Midnight" and "Bebop." In still other instances it might be an entire arrangement with or without backgrounds and interludes; many of Dizzy's compositions fall into this category, i.e., "Groovin' High," "A Night in Tunisia," "The Champ," "Birk's Works," "Salt Peanuts," andUTwoBass Hit." Other compositions in this category include "Good Bait" (has a shout chorus); "Half Nelson" (has a background that it shares with "Ladybird"); "Room 608"; "That's Earl, Brother"; "Nica's Dream"; "Cherokee" (has a standard ending); and others.
+
+Many tunes, in the course of their evolution, have used not only the original background, etc., but have also
+
+acquired additional material from subsequent popular recordings, and a literate player is expected to also know that material. Copyright restrictions prevent the inclusion of all of this material in this book, but the following list of tunes includes the recordings from which the material may be gleaned. (This list represents only a random sampling, and the reader is encouraged to search for others.)
+
+
+
+ESSENTIAL TUNES THAT REQUIRE LEARNING MORE THAN JUST THE HEAD
+
+1. "Bebop" by Dizzy Gillespie. Introduction, head, tag (same as introduction). Recordings: ( 1) Dizzy
+
+Gillespie: The Development of an American Artist ( Smithsonian R004); (2) Charlie Parker, BirdAt the Roost: The Savoy Sessions (Savoy SJL 1108); and (3) Charlie Parker on Dial, vol. 1 (Spotlite 101).
+
+2. "Groovin' High" by Dizzy Gillespie. Introduction, head, modulation in Db, modulation back to Eb,
+
+head, tag (half time). Recordings: (1) Dizzy Gillespie: The Development of an American Artist (Smithsonian R004); (2) Charlie Parker, BirdAt the Roost: The Savoy Sessions ( Savoy SJL 1 108); and (3) Charlie Parker, Yardbird in Lotusland (Phoenix Jazz 17).
+
+3. "A Night in Tunisia" by Dizzy Gillespie. Introduction, head, interlude, second interlude, shout
+
+chorus (later recordings by Clifford et al.), head. Recordings: ( 1) Charlie Parker, Bird At the Roost: The Savoy Sessions (Savoy SJL 1108); (2) Charlie Parker on Dial, voL 1 (Spotlite 101); (3) The Greatest Jazz Concert Ever (Prestige PR 24024); and (4) A Night At Birdland with the Art Blakey Quintet (Blue Note BLP-1522).
+
+4. "Blue 'n Boogie" by Dizzy Gillespie. Introduction, head, backgrounds, interlude (break), head
+
+Recordings: (1) Charlie Parker, Yardbird in Lotusland (Phoenix Jazz 17) and (2) Walkin': The Miles Davis Sextet (Prestige LP 7076).
+
+5. "Salt Peanuts" by Dizzy Gillespie. Introduction, head, interludes, head, ending. Recordings: (1)
+
+Dizzy Gillespie: The Development of an American Artist (Smithsonian R004); (2) Charlie Parker, Yardbird in Lotusland (Phoenix Jazz 17); and (3) The Greatest Jazz Concert Ever (Prestige PR 24024).
+
+6. "All the Things You Are" by Jerome Kern/"Bird of Paradise" by Charlie Parker. Introduction,
+
+head, ending (same as introduction). Recordings: ( 1) The Greatest Jazz Concert Ever (Prestige PR 24024); (2) Charlie Parker, Yardbird in Lotusland (Phoenix Jazz 17); and (3) Charlie Parker on Dial, vol. 4 (Spotlite 104).
+
+
+
+" 'Round About Midnight" by Thelonious Monk. Introduction, head, interlude, head, tag. Recordings: (1) Charlie Parker: Live Sessions (Up Front Records UPF-172); (2) Miles Davis: Collectors' Items (Prestige LP 7044); and (3) The Miles Davis Quintet, 'Round About Midnight (Columbia CL 949).
+
+"The Chase" by Dexter Gordon Introduction, head, tag(same as introduction). Recording Jazz in Revolution (New World Records NW 284).
+
+"Dear Old Stockholm," a traditional folksong arranged by Miles Davis. Introduction, head (vamps within the structure of the head), head, tag. Recordings: (1) Miles Davis, Vol. 1 (Blue Note 1501) and (2) The Miles Davis Quintet: 'Round About Midnight (Columbia CL 949).
+
+"Nica's Dream" by Horace Silver. Introduction, head, interlude (between solos), shout chorus, head, tag. Recording Nica's Dream (New World Records NW 242).
+
+"Milestones" (the old one) by Miles Davis. Introduction, head Recording Charlie Parker, Bird The Savoy Recordings (Master Takes) (Savoy SJL 2201).
+
+"Two Bass Hit" by John Lewis. Head, long interlude (really an extension of the head), modulation back to C, ending. Recordings: (1) The Miles Davis Quintet, 'RoundAboutMidnight (ColumbiaCL 949) and (2) Miles Davis, Milestones (Columbia CS 9428).
+
+"That's Earl, Brother" by Gil Fuller. Introduction, head. Recording Charlie Parker, Charlie Parker (Pickwick PC-3054/SPC-3054).
+
+"Walkin' " by Richard Carpenter. Introduction, head, shout chorus, head, tag (same as introduction). Recording The Miles Davis Sextet, Walkin' (Prestige LP 7076).
+
+"Room 608" by Horace Silver. Introduction, head, interludes, head, tag (same as introduction). Recording: Horace Silver and the Jazz Messengers (Blue Note BLP-15 18).
+
+
+
+
+
+Chapter 4
+
+
+
+
+) USING BEBOP COMPOSITIONS AND ARRANGEMENTS AS A MEANS OF LEARNING TO PLAY BEBOP
+
+
+
+I Many recordings of bebop compositions are learned virtually in their entirety, i. e., introductions, interludes, backgrounds, endings, etc. Most good players are able to walk on the stand with other players and draw from a
+
+storehouse of these virtually public domain arrangements. Sometimes it is simply an introduction that everyone recognizes and can play, such as the standard introductions to "All the Things You Are," "Wail," " Star Eyes,"
+
+
+
+( "I'll Remember April," " Walkin'," "Milestones," " Split Kick," "Dance of the Infidels," etc. (Many also use the introduction as the ending) In other instances it might be an introduction and ending, such as those in" 'Round About Midnight" and "Bebop." In still other instances it might be an entire arrangement with or without backgrounds and interludes; many of Dizzy's compositions fall into this category, i.e., "Groovin' High," "A Night in Tunisia," "The Champ," "Birk's Works," "Salt Peanuts," andUTwoBass Hit" Other compositions in this category include "Good Bait" (has a shout chorus); "Half Nelson" (has a background that it shares with
+
+
+
+I "Ladybird"); "Room 608"; "That's Earl, Brother"; "Nica's Dream"; "Cherokee" (has a standard ending); and others.
+
+Many tunes, in the course of their evolution, have used not only the original background, etc., but have also
+
+
+
+) acquired additional material from subsequent popular recordings, and a literate player is expected to also know that material. Copyright restrictions prevent the inclusion of all of this material in this book, but the following list of tunes includes the recordings from which the material may be gleaned. (This list represents only a random
+
+
+
+I sampling, and the reader is encouraged to search for others.) ESSENTIAL TUNES THAT REQQUlRE LEARNING MORE THAN JUST THE HEAD
+
+
+
+I 1. "Bebop" by Dizzy Gillespie. Introduction, head, tag (same as introduction). Recordings: (1) Dizzy
+
+Gillespie: The Development of an American Artist (Smithsonian R004); (2) Charlie Parker, BirdAt the Roost: The Savoy Sessions (Savoy SJL 1108); and (3) Charlie Parker on Dial, vol. 1 (Spotlite 101).
+
+2. "Groovin' High" by Dizzy Gillespie. Introduction, head, modulation in Db, modulation back to Eb,
+
+head, tag (half time). Recordings: (1) Dizzy Gillespia. The Development of an American Artist
+
+
+
+I (Smithsonian R004); (2) Charlie Parker, BirdAt the Roost: The Savoy Sessions ( Savoy SJL 1 108);
+
+and (3) Charlie Parker, Yardbird in Lotusland (Phoenix Jazz 17).
+
+3. "A Night in Tunisia" by Dizzy Gillespie. Introduction, head, interlude, second interlude, shout
+
+
+
+I chorus (later recordings by Clifford et al.), head. Recordings: (I) Charlie Parker, BirdAt the Roost: The Savoy Sessions (Savoy SJL 1108); (2) Charlie Parker on Dial, vol. 1 (Spotlite 101); (3) The Greatest Jazz Concert Ever (Prestige PR 24024); and (4) A Night At Birdland with the Art Blakey
+
+
+
+1 Quintet (Blue Note BLP-1522).
+
+4. "Blue 'n Boogie" by Dizzy Gillespie. Introduction, head, backgrounds, interlude (break), head
+
+Recordings: ( 1) Charlie Parker, Yardbird in Lotusland (Phoenix Jazz 17) and (2) Walkin': The Miles Davis Sextet (Prestige LP 7076).
+
+5 . "Salt Peanutsy' by Dizzy Gillespie. Introduction, head, interludes, head, ending Recordings: ( I )
+
+
+
+I Dizzy Gillespie: The Development of an American Artist (Smithsonian R004); ( 2 ) Charlie Parker, Yardbird in Lotusland (Phoenix Jazz 17); and (3) The Greatest Jazz Concert Ever (Prestige PR 24024).
+
+
+
+I 6. "All the Things You Are" by Jerome Kern/"Bird of Paradise" by Charlie Parker. Introduction, head, ending (same as introduction). Recordings: ( 1) The Greatest Jazz Concert Ever (Prestige PR 24024); (2) Charlie Parker, Yardbird in Lotusland (Phoenix Jazz 17); and (3) Charlie Parker on Dial, vol. 4 (Spotlite 104).
+
+
+
+7. " 'Round About Midnight" by Thelonious Monk. Introduction, head, interlude, head, tag.
+
+Recordings: (1) Charlie Parker Live Sessions (Up Front Records UPF-172); (2) Miles Davis: Collectors' Items (Prestige LP 7044); and (3) The Miles Davis Quintet, 'Round About Midnight (Columbia CL 949).
+
+8. "The Chase" by Dexter Gordon Introduction, head, tag(same as introduction). Recording: Jazz in
+
+Revolution (New World Records NW 284).
+
+9. "Dear Old Stockholm," a traditional folksong arranged by Miles Davis. Introduction, head (vamps
+
+within the structure of the head), head, tag. Recordings: ( 1) Miles Davis, Vol. 1 (Blue Note 1 50 1) and (2) The Miles Davis Quintet: 'Round About Midnight (Columbia CL 949).
+
+10. "Nica's Dream" by Horace Silver. Introduction, head, interlude (between solos), shout chorus,
+
+head, tag. Recording Nica's Dream (New World Records NW 242).
+
+11. "Milestones" (the old one) by Miles Davis. Introduction, head. Recording: Charlie Parker, Bird
+
+The Savoy Recordings (Master Takes) (Savoy SJL 2201).
+
+12. "Two Bass Hit" by John Lewis. Head, long interlude (really an extension of the head), modulation
+
+back to C, ending. Recordings: (1) The Miles Davis Quintet, 'RoundAboutMidnight (Columbia CL 949) and (2) Miles Davis, Milestones (Columbia CS 9428).
+
+13. "That's Earl, Brother" by Gil Fuller. Introduction, head. Recording: Charlie Parker, Charlie
+
+Parker (Pickwick PC-305 4/SPC-305 4).
+
+14. "Walkin' " by Richard Carpenter. Introduction, head, shout chorus, head, tag (same as
+
+introduction). Recording: The Miles Davis Sextet, Walkin' (Prestige LP 7076).
+
+15. "Room 608" by Horace Silver. Introduction, head, interludes, head, tag (same as introduction).
+
+Recording: Horace Silver and the Jazz Messengers (Blue Note BLP-15 18).
+
+
+
+
+
+Chapter 5
+
+
+
+
+THE USE OF QUOTATION IN BEBOP SOLOS
+
+
+
+Charlie Parker, Dizzy Gillespie, J. J. Johnson, Bud Powell, and their compatriots brought the art of
+
+quotation to a new level. To be sure, the technique of quoting is as old as jazz itself, but it was certainly never used in greater profusion than in bebop.
+
+The source of most of these quotes was the music itself. Indeed, a study of hundreds of solos indicates that
+
+an overwhelming percentage of the quotes used by the seminal beboppers were drawn from jazz sources such as otherjazz compositions (i. e., "Cool Blues," "Anthropology," "Hot House," "Ornithology," andUDoma Lee"); specific licks, patterns, etc., of other great jazz players such as Dizzy, Bird, Bud, Miles, et al., (and many of these ultimately became public domain patterns which are pervasive in the playing of virtually all good players); blues and other patterns drawn from the great legacy of jazz; and, finally, extraneous sources.
+
+Quotes were (and are) used virtually anywhere in a composition; however, quotes drawn from extraneous
+
+sources are almost always used at points of rest, i.e., the I chord. Of course, this same type of material is
+
+frequently used over the entire tonic group (i.e., I1 I V, I I ( I ( ). The source of these quotes and the frequency of their use varies from player to player and from situation to situation. The sources include traditional melodies such as "High Society," "Don't Be That Way," "Buttons and Bows," "A Bushel and a Peck,"
+
+"Cocktails for Two," " Kerry Dance," "I'll Remember April," and "Tenderly"; melodies from operas and other classical sources such as the "Habanera" from Carmen, "The William Tell Overture," and Chopin's "Minute Waltz"; and melodies from other black folk music.
+
+These same type materials are also used in I1 V, situations, with the difference that a broader range of
+
+materials is used, including quotes from other bebop tunes, other jazz tunes, and other jazz solos. (Sometimes a player will quote himself from earlier solos as well as other soloists.)
+
+The quote is most effective when used in unusual (unexpected) places and situations; avoid the use of a
+
+quote at the beginning of a section, particularly to open a solo. There are, of course, notable exceptions such as when the opening quote is a restatement or a paraphrase of the previous player's closing phrase, i.e., Benny Golson's opening phrase on "Moanin' " which paraphrases Lee Morgan's final statement (Blue Note BLP 4003/84003).
+
+Other players such as Fats Navarro, Horace Silver, Bird, and Diz violate this rule with great success.
+
+However, even in the playing of these acknowledged giants quotes seem most effective when integrated into the line (exemplified by the entire following example); used across changes (as in points 2,3,4,9, and 10); and placed in contexts unlike their original settings (as in - points 1, 2, 3, 7, and 10).
+
+
+
+Often a quote is altered melodically, rhythmically, or harmonically, as in the following examples:
+
+-
+
+
+
+A NIGHT IN TUNISIA .................................... Dizzy Gillespie
+
+OPUS v .................................................. J. J. Johnson
+
+ORNITHOLOGY .......................................... Benny Harris
+
+PASSPORT ............................................... Charlie Parker
+
+RELAXIN' AT CAMARILLO .............................. Charlie Parker
+
+QUICKSILVER ........................................... Horace Silver
+
+ROOM 608 ................................................ Horace Silver
+
+SALT PEANUTS (entire tune) .............................. Dizzy Gillespie
+
+SCRAPPLE FROM THE APPLE ........................... Charlie Parker
+
+THE SERPENT'S TOOTH ................................. Miles Davis
+
+SHAW NUFF ............................................. Dizzy Gillespie & Charlie Parker
+
+SIPPIN' AT BELLS ........................................ Miles Davis
+
+SPLIT KICK .............................................. Horace Silver
+
+STEEPLECHASE ......................................... Charlie Parker
+
+THAT' S EARL, BROTHER ................................ Gil Fuller
+
+THINGS TO COME ....................................... Dizzy Gillespie
+
+WAIL .................................................... Bud Powell
+
+WHERE YOU AT? ........................................ Horace Silver
+
+WOODY 'N' YOU ......................................... Dizzy Gillespie
+
+YARDBIRD SUITE ........................................ Charlie Parker
+
+
+
+Melodies (quotes) are often interchangeable when used in a parallel place in another tune, as in the
+
+following (examples have been transposed to the same key):
+
+
+
+One could conceivably play the melody of one of the improvisations from the bridge of "Joy Spring" over the 1 st 8 of "Afternoon in Paris" or over the 1 st 8 of "The End of a Love Affair" (starting in measure 2).
+
+The following strategies are designed to develop skills necessary to the technique of quoting. They achieve
+
+this by simply:
+
+(a) forcing the player to leam a vast number of disparate melodies
+
+(b) developing instant recall
+
+(c) training the ear-tshand skills that allow the student to instantly play what he hears
+
+(d) fostering rapid and accurate identification of intervallic sequences-(e) fostering the ability to instantly transpose entire melodies or portions thereof to different keys dictated
+
+by the changes
+
+
+
+) (f) training the ear to hear and the mind to think in this relatively unorthodox manner
+
+Strategy I
+
+
+
+( The first strategy is in the form of a game. Two or more players can participate. RULES: The first player plays four or eight measures of a tune (jazz, pop, standard, folk, non-jazz, etc.).
+
+The next player has a time limit (1 5 or 30 seconds) to respond by taking the last two different pitches of the first player's tune and using those two pitches to start another tune. Hc plays four or eight measures and the next player responds as the second player did
+
+
+
+The player must start with the identical pitches from the end of the preceding player's phrase; this helps to
+
+develop his sense of relative pitch. As the players become more proficient, the game can be made more difficult in a number of ways, some of which follow:
+
+1. Use three or four overlapping pitches instead of two.
+
+2. Trim the time limit to five seconds or to one or two beats of the previous tune's meter.
+
+3. Restrict the area from which the compositions can be drawn, such as only bebop tunes, only show
+
+tunes, or only tunes by Thelonious Monk.
+
+The players should prepare for the game by learning the opening interval of as many tunes (in all idioms) as
+
+possible. The following tunes, for example, all begin with an ascending half-step:
+
+1. "What's New"
+
+2. "Getting Sentimental Over You"
+
+3. "Serenade in Blue"
+
+4. "Early Autumn"
+
+5. "I Remember You"
+
+6. "Fascination" -
+
+7. "You and the Night and the Music"
+
+For maximum benefits the players should make an effort to learn as many tunes in their entirety as possible.
+
+Ideally, to function properly in this game, players need to be able to play the melodies in all keys. The players must work diligently to break free of tonal restrictions that might prevent them from hearing intervals in an unrestricted way. For example, in the musical examples given on how to play the game, the first player played "Twinkle Twinkle Little Star." The last interval of that line is 2 to 1 in the key of C, but the second player's line ("Three BlindMice") begins 3 to 2 in the bey ofBb. The pitches in both examples are the same (D followed by C) and if the ear persists in hearing the first key area, it will prevent the mind from functioning unimpaired in hearing 3 to 2 in the new key and will insist on trying to find a phrase that moves 2 to 1 as in the first example.
+
+The player may choose to organize the newly-learned tunes in various ways such as by genre, style, tempo,
+
+title, composer, etc., as in the following examples:
+
+Bebop Tunes Beginning with an Ascending Perfect 4th
+
+1. "Anthropology"
+
+2. "Dexterity"
+
+3. "Good Bait"
+
+4. "Little Willie Leaps"
+
+5. "Joy Spring"
+
+Etc.
+
+
+
+Standards Beginning with an Ascending Perfect 4th
+
+1. "The Nearness of YOU"
+
+2. "How High the Moon"
+
+3. "The Shadow of Your Smile"
+
+4. "Again"
+
+5. "All God's Children Got Rhythm
+
+6. "The Breeze and I"
+
+Etc.
+
+
+
+Blues Beginning with an Ascending Perfect 4th
+
+1. "Straight No Chaser"
+
+2. "Now's the Time"
+
+E tc.
+
+
+
+Strategy I1
+
+The second strategy involves playing a given melody through changes. For the purposes of exemplifying
+
+this approach, the opening phrase of "In a Country Garden" will be used
+
+Opening phrase, "In a Country Garden":
+
+
+
+In this technique the chosen melody continues on into the new key area by altering the pitches to fit that key,
+
+in examples 1 a, 1 b, 1 c, and 1 d:
+
+
+
+The following procedure was used to determine the proper notes in examples 1 a, 1 b, 1 c, and Id:
+
+1. Assign numerical designations to the melody to be used (see the example of the opening phrase of"1n a
+
+Country Garden").
+
+2. Determine the actual major key of the changes in question, for example: D- 1 G7 I C = key of C.
+
+3. Play the appropriate numerical designations for the major key of the changes.
+
+Practice this technique using short, easily remembered melodic fragments over clearly defined changes, as
+
+in examples 2a, 2b, and 2c and also examples 3a and 3b.
+
+
+
+r - - - - k ~ y of A - - Key I$ Ab - - - ,
+
+8- E7 ' r - - - - sb- PY
+
+
+
+
+
+Chapter 6
+
+
+
+
+AN APPROACH TO DEVELOPING THEMATIC FLUENCY
+
+USING THE "PIGGYBACK" TECHNIQUE
+
+
+
+"Piggyback" is a term appropriated by the author to describe a technique for developing thematic material;
+
+constructing smooth, flowing lines; developing the ear; and fostering quick reactions. Simply put, in this technique the last note of any phrase is reinterpreted as the starting note of an identical phrase in a different key, as in the following examples:
+
+
+
+Practice this technique on entire tunes or just on individual phrases, as in the following examples:
+
+
+
+» @ | ;;
+
+
+
+" BIRDSONG "
+
+
+
+C . F-rp o b |
+
+4+ (&
+
+
+
+gt e )- FELL 7 o or ep e tte =\
+
+
+
+B- p —C Ev 8b-EPy
+
+
+
+g S jl“fi"?“‘—¢ "l'b"['
+
+
+
+37
+
+The following are examples of the use of the piggyback technique on the tune "Bebop Revisited."
+
+
+
+"Bebop Revisited"
+
+by David N. Baker
+
+
+
+
+
+ORIGINAL
+
+
+—A ¢
+
+rpll
+
+Y- W
+
+J | ) S L +
+
+
+
+N
+
+]
+
+B [}
+
+
+
+1 1
+
+
+
+
+
+v
+
+
+
+
+THE IDEA THROUGH
+
+
+
+ALL KEYS ! o
+
+
+
+A
+
+2 1 1
+
+H
+
+
+
+d"_i-—d-p
+
+== =at bt J
+
+
+
+Dy
+
+
+
+L [
+
+
+
+< G-
+
+I 1
+
+1 I 1
+
+
+
+C- Fy
+
+. (ll
+
+
+
+Hé » |
+
+—lfig—l”——"i,_
+
+b¥
+
+G_
+
+
+
+a9 - T
+
+Po o 0®
+
+
+
+p—2
+
+
+
+39
+
+"Bebop Revisited": I1 V, Patterns Piggybacked
+
+
+
+"Bebop Revisited": I11 VI I1 V and
+
+I11 VI I1 V I Patterns Piggybacked
+
+
+
+ETC.
+
+
+
+
+
+Chapter 7
+
+
+
+
+I ANOTHER APPROACH TO LEARNING TO IMPROVISE
+
+ON THE BLUES
+
+
+
+1 The blues serve as the basis for more bebop tunes than any other single composition. Bird alone has over 17 5 recordings of the blues. For this reason, if no other, the good player must be totally comfortable with blues
+
+changes.
+
+
+
+( Start by learning as many blues tunes of all kinds as possible: riff blues, throughcomposed blues, altered
+
+blues, minor blues, unusual blues, etc. Learn all tunes by ear whenever possible, and learn them in all keys. Then learn as many solos by the acknowledged giants of the blues as possible, particularly those of Bird, Diz, Moody, J.J., Rollins, Stitt, Miles, et al.
+
+
+
+1 The following riff blues are relatively easily learned and should be learned directly from recordings or by rote rather than from fake books or other written sources. Listen - Sing - Play in all keys.
+
+
+
+1. "Bag's Groove"
+
+2, "Blue and Boogie"
+
+
+
+I 3. "Birk's Works" 4. "Blue Bird" 5. "Blue Monk"
+
+
+
+I 6. "Blues in Bebop"
+
+7. "Blues in the Closet"
+
+8. "Blues Walk"
+
+
+
+( 9. "Buzzy"
+
+10. "Cool Bluesv
+
+11. "Emanon"
+
+12. " Jumpin' with Symphony Sid"
+
+1 3. " Misterioso"
+
+14. "Now's the Time"
+
+15. "Red Top"
+
+
+
+1 16. "Sack 0' Woe" 17. "Sandu" 18. "The Skunk"
+
+
+
+) 19. " Sonnymoon for Two"
+
+20. "The Squirrel"
+
+21. "Things Ain't What They Used to Be"
+
+
+
+) 22. "Tenor Madness"
+
+23. "Filthy McNasty"
+
+24. "Wee Dot"
+
+
+
+( 25. "Kentucky Oysters"
+
+26. "Mr. P.C."
+
+27. "Bessie's Blues"
+
+
+
+) 28. "Vierd Blues"
+
+29. "K.C. Blues"
+
+30. "The Champ"
+
+31. "Unit7"
+
+
+
+1 32. "Naptown Blues" 33. "Night Train9' 34. "Tear It Down"
+
+
+
+I! 35. "Scotch and Water"
+
+
+
+"This Here"
+
+"Blue Seven"
+
+"Laird B aird"
+
+"Blues By Five"
+
+"The Breakthrough"
+
+"By Accident"
+
+"Clarence's Place"
+
+"The Jody Grind"
+
+"Some Other Blues"
+
+"West Coast Blues"
+
+"7 Up"
+
+"Dahomey Dance"
+
+"Bockanal"
+
+"Cool"
+
+" Morpo"
+
+', Popo"
+
+"Bud's Blues"
+
+"Eleven Sixty"
+
+
+
+Now improvise on the blues, interchanging riffs from the various riff blues, as in the following examples (all
+
+riffs in the key of F):
+
+
+
+The reader should also experiment with the technique of playing the blues using a single scale color, i. e., the
+
+blues scale, the whole tone scale, the diminished scale, the bebop scale, etc. In the examples which follow A uses the blues scale, B uses the whole tone scale, C uses the diminished scale, and D uses the bebop scales.
+
+
+
+® r=rdes L F 7 3 s boba— L7 7 50—
+
+3 5b7 3
+
+
+
+i'#‘ 5 ) ” f\3 As 3 S = fia IFT—E 1
+
+L i S s s s s s B S B S N T S
+
+. = c NS
+
+
+
+@ Vj l_‘ [y } f | ‘i e = E2SsSe=s ~ 2 ™~
+
+
+
+) E——— 8b7 jl&:il—b'q F:7 | T I - 3 3 1 13 : 7: 2 b.l.-P
+
+3 3
+
+
+
+Fp (8
+
+
+
+® ) N P T —1 | — be AN ¥ o : T+ P — —— \Ifid/—i-
+
+ab, (+s) —
+
+
+
+-1 1 ) e ) |
+
+
+
+Bb'y (+s) Fq(5) AP (+5) b, (+5) Gb,(+s)
+
+T I ——
+
+Nz
+
+F.,(ba)
+
+h 1 l———q 1y \ Rm—
+
+S | ) —— — ) S ~ £
+
+
+
+e b&_ :q;\%
+
+
+
+Q) —— Cqba) 7
+
+
+
+— bemad I .
+
+e — —~— T
+
+
+
+o, ] i SN N | I H ‘ o769 60 A jpb7(*"') 677("9)
+
+
+
+
+
+I
+
+
+The following is a list of blues which are basically throughcomposed, that is, a single motive does not serve
+
+as the basis for the entire tune.
+
+Some Through-Composed Blues
+
+"Au Privave"
+
+"Chi Chi"
+
+"Cosmic Rays"
+
+"Mohawk"
+
+"Cheryl"
+
+"Barbados"
+
+"Perhaps"
+
+"Billie's Bounce"
+
+"Visa"
+
+"Back Home Blues"
+
+bloomd did^'^
+
+" Merry-Go-Round"
+
+"Parker's Mood"
+
+" Straight No Chaser"
+
+" Walkin' "
+
+"Now's the Time"
+
+"Another Hairdo"
+
+"Relaxin' At Camarillo"
+
+" Sippin' At Bells"
+
+"Dance of the Infidels"
+
+"Ba-lue Bolivar Ba-lues Are"
+
+" Sandu"
+
+"Bongo Bop"
+
+"Farmer's Market"
+
+"Red Top"
+
+"Opus De Funk"
+
+" Stratusphunk"
+
+" 245"
+
+
+
+The following is a list of blues in which the changes, the form, the mode, or some other crucial component
+
+has been altered.
+
+Some Altered Blues
+
+"Blues for Alice"
+
+"Laird B aird"
+
+"Watermelon Man"
+
+"Israel"
+
+" Sippin' At Bells"
+
+"Dance of the Infidels"
+
+"Scotch and Water"
+
+"Bass Blues7'
+
+"Birk's Works"
+
+"Freddie Freeloader"
+
+"West Coast Blues"
+
+"All Blues"
+
+"Kentucky Oysters"
+
+"Lonely Avenue"
+
+"Tiny's Blues"
+
+"Let's Play"
+
+"Si ST'
+
+"Back Home Blues"
+
+"I Still Care"
+
+
+
+The following is a list of blues in minor.
+
+Some Minor Blues
+
+1. "Birk's Works"
+
+2. "Israel"
+
+3. "Mr. P.C."
+
+4. "Stolen Moments"
+
+5. "Low and Sweet"
+
+6. "Jazz Bo"
+
+7. "Blues Are Sad"
+
+8. "Blues in the Mood"
+
+9. "LeftBank"
+
+
+
+The next examples show some of the mogt-used harmonic alterations for the blues.
+
+
+
+Harmonic alterations for the first four measures of the blues:
+
+
+
+Harmonic alterations for the second four measures of the blues:
+
+
+
+Harmonic alterations for the last four measures of the blues:
+
+
+
+The following is an alphabetical list of some of the most frequently played - -blues (composer and key
+
+included).
+
+"Another Hairdo" (Bb) by Charlie Parker
+
+"Au Privave" (F) by Charlie Parker
+
+"Back Home Blues" (C) by Charlie Parker
+
+"Bag's Groove" (F) by Milt Jackson
+
+"Ba-lue Bolivar Ba-lues Are" (Bb) by T. Monk
+
+"Barbados" (F) by Charlie Parker
+
+"Billie's Bounce" (F) by Charlie Parker
+
+"Birk's Works" (Bb) by Dizzy Gillespie
+
+"Bloomdido" (Bb) by Charlie Parker
+
+"Blue and Boogie" (Bb) by Dizzy Gillespie
+
+"Blue Bird" (Eb) by Charlie Parker
+
+"Blue Monk" (Bb) by T. Monk
+
+"Blue Seven" (Bb) by Sonny Rollins
+
+"Blues By Five" (F) by Red Garland
+
+"Blues for Alice" (F) by Charlie Parker
+
+"Blues in the Closet" (Bb) by Oscar Pettiford
+
+"Blues Walk" (Bb) by Clifford Brown
+
+"Bongo Bop" (F) by Charlie Parker
+
+"The Breakthrough" (Bb) by Hank Mobley
+
+"Buzzy" (Bb) by Charlie Parker
+
+"By Accident" (Bb) by Sonny Stitt
+
+"Cheryl" (C) by Charlie Parker -
+
+"Chi Chi" (Ab) by Charlie Parker
+
+"Clarence's Place" (F minor) by Freddie Hubbard
+
+"Cool Blues" (C) by Charlie Parker
+
+"Cosmic Rays" (C) by Charlie Parker
+
+"Dance of the Infidels" (F) by Bud Powell
+
+"Emanon" (Bb) by Dizzy Gillespie
+
+"Farmer's Market" (F) by Art Farmer
+
+"The Jody Grind" (Bb minor) by Horace Silver
+
+"Jumpin' with Symphony Sid" (Bb) by Lester Young
+
+"KC. Blues" (C) by Charlie Parker
+
+"Laird Baird" (Bb) by Charlie Parker
+
+"Mohawk" (Bb) by Charlie Parker
+
+"Mysterioso" (B b) by T. Monk
+
+"Now's the Time" (F) by Charlie Parker
+
+"Parker's Mood" (Bb) by Charlie Parker
+
+"Perhaps" (C) by Charlie Parker
+
+"Red Top" (F) by Gene Arnrnons
+
+
+
+" Relaxin' at Carnarillo" (C) by Charlie Parker
+
+"Sack 0' Woe" (F) by Cannonball Adderley
+
+"Sandu" (Eb) by Clifford Brown
+
+"7 Up" (Bb) by Sonny Stitt
+
+" Sippin' at Bells" (F) by Miles Davis
+
+"The Skunk" (Bb) by Howard McGhee
+
+"Some Other Blues" (F) by John Coltrane
+
+"Sonnymoon for Two" (Bb) by Sonny Rollins
+
+"Straight No Chaser" (F) by T. Monk
+
+"Tenor Madness" (Bb) by Sonny Rollins
+
+"Two Bass Hit" (C) by Dizzy Gillespie
+
+"Vierd Blues" (Bb) by Miles Davis
+
+"Visa" (C) by Charlie Parker
+
+"Walkin' " (F) by Richard Carpenter
+
+"West Coast Blues" (Bb) by Wes Montgomery
+
+
+
+Some Easy to Medium Difficulty Blues Solos for Memorization
+
+Barbados .......................... J. J. Johnson (Columbia CL 1084) Bloozineff ......................... J. J. Johnson (Columbia CS-8537) W akin' . . . . . . . . . . . . . . . . . . . . . . . . . . . J. J. Johnson \
+
+Miles Davis
+
+(Prestige LP 7076)
+
+Lucky Thompson
+
+Horace Silver 1
+
+Now's the Time .................... J. J. Johnson (Columbia CL 1 16 1)
+
+Charlie Parker ( Savoy 220 1 )
+
+Miles Davis }
+
+Charlie Parker (Verve MGV-8001)
+
+Cheryl ............................ Charlie Parker (Savoy 1 108) Billie's Bounce ..................... Charlie Parker (Savoy 2201) Hootie Blues ....................... Charlie Parker (Folkways Jazz, vol. 10: Boogie Woogie. FJ 28 10) Straight No Chaser ................. Miles Davis
+
+} (Columbia CS 9428)
+
+Cannonball Adderley
+
+Sack 0' Woe ...................... Cannonball Adderley (Riverside RLP 344)
+
+
+
+
+
+Chapter 8
+
+
+
+
+AN APPROACH TO IMPROVISING ON "RHYTHM" TUNES
+
+
+
+After the blues, the changes to "I Got Rhythm'' serve as the basis for more bebop tunes than any other single
+
+composition. Bird alone has in excess of 150 recordings of tunes based on these changes. Since the 1950s many more tunes have been written on the changes to "I Got Rhythm."
+
+Because this vehicle comprises such a large portion of the modern jazz player's repertory, it is absolutely
+
+necessary that any good player be perfectly comfortable with these changes. The following technique is one way of gaining facility with "Rhythm" tunes,
+
+1. Learn as many "Rhythm" heads as possible, as well as selected improvisations. The heads should be
+
+learned in all keys and at all tempos.
+
+2. Play the melodies along with the records until they feel comfortable; imitate the feel, articulation,
+
+inflection, etc., of the player on the record (Bird, Diz, J.J., Dexter, etc.).
+
+3. Play through some improvisations by your favorite players; learn them by ear or go to sources such as
+
+the Omnibook and other books of transcriptions.
+
+4. Now choose three rhythm heads (I've arbitrarily chosen "Anthropology," "Dexterity," and "Moose
+
+the Mooch" for this example) and practice them in the following manner:
+
+A. Interchange the "eights" as in the following charts:
+
+
+
+CHORUS # 1 "Anthropology" "Dexterity" "Moose the "Anthropology"
+
+Mooch"
+
+
+
+CHORUS # 2 "Dexterity" "Moose the "Anthropology" "Dexterity"
+
+Mooch"
+
+
+
+CHORUS # 3 "Moose the - "Anthropology" "Dexterity" "Moose the
+
+Mooch" Mooch"
+
+
+
+"Anthropology" Bird improvisation "Anthropology" Bird improvisation
+
+
+
+@ @ @
+
+t - 8 - - i k 8 - @ 1 +8~-------1 8 i
+
+
+
+CHORUS # 1 Your own "Anthropology" Your own "Anthropology"
+
+improvisation improvisation
+
+
+
+CHORUS #2 "Dexterity" Diz Bird "Moose the
+
+improvisation improvisation Mooch"
+
+
+
+CHORUS # 3 "Anthropology" Your own "Dexterity" Diz
+
+improvisation improvisation
+
+
+
+B. Interchange the "fours" as in the following examples:
+
+
+
+@ ' l ~ n ~ r ~ p ~ l " D ~ e x ~ t e t r i l t y t t @ "Moose Mooch" "Anthropology"
+
+
+
+Diz
+
+
+
+"Moose the Mooch" improvisation improvisation 'Dexterity"
+
+
+
+Needless to say, all lines and other materials (your own improvisations excepted) should be memorized for
+
+maximum benefits and efficiency. All good players should definitely memorize and analyze rhythm solos by their favorite players, i.e., Fats Navarro, Dizzy, Clifford, Bird, Getz, Bud, etc.
+
+5. Next, practice variants on rhythm changes.
+
+
+
+Variants on A Sections
+
+
+
+
+
+Variants on the B Section
+
+
+(Bridge)
+
+
+
+A. Look for other variants.
+
+B. Examine in the literature the use of a multiplicity of different scales.
+
+C. Explore (hands on) the use of these same scales.
+
+D. Look for public domain ideas in your favorite solos (and in all solos).
+
+
+
+MODEL LINES BASED ON THE "A" SECTIONS OF "RHYTHM" TUNES
+
+The player should memorize some or all of the following eight-measure segments and play them in different
+
+keys and at different tempos. The player should then play them with a live rhythm section or with one of the many recorded play-along versions of "I Got Rhythm."
+
+
+
+r!F+ rmd
+
+
+
+© @k e e S S e s e i | I N e e e B e —_— . J—d:d:—l—' b¥ & ¥+ ¥ 9% +5 Cmiy-4 By Cmiy oz Dmiq Gy
+
+@ Fy Fmi, 8, EP Eoy
+
+] fi l=l I = l‘ 1 7 N it 1 ] ]
+
+s _V‘Wfli"“t"ib 5
+
+
+
+M mi Gy P %E% F7 rand Cmig F7 &
+
+
+
++ bF
+
+C_;‘ Bb Boy Gy Cmi, CH#oy Dmiy
+
+@ ] I T a— T T I :M.D & ——
+
+
+
+Craiy Fy Frmiy B> Eb Eoy
+
+
+
+— T ' j oo | 1 7T | ] e 1 ¢ Y56
+
+
+
+Dmiz Gy Cmi, F, ab
+
+
+
+b% b ‘
+
+
+
+®( 1 t =SS STE s sl % 1 @ J FT —1 1 1 8b Boy Crmiy CHoy bty G7 Py : .
+
+Cmiy Fy Fnig 8by Eb Eoy
+
+
+
++ 5ot ¥ b¥hHe { [*i } i—'?—"T'.—’_ 1 1 — #0ep¥
+
+Dmiy; 67 Cmiy F7 gb
+
+ST FFFrr 15 = {aeggpadgy————
+
+*Hp5 5 + o
+
+
+
+F¥ 4 & [ Eq Aq Dy G7 |
+
+
+
+@ f e e o= L%
+
+
+
+Cy F7 1 & Eb Aby
+
+
+
+e de ) T
+
+
+
+rqst Dmiy 67 Crmiy F 'andeiy Frq b
+
+
+
+e T & oF
+
+
+
+35
+
+Some Compositions Based on "I Got Rhythm"
+
+"Allen's Alley"
+
+"Anthropology"
+
+"Boppin' a Riff"
+
+"Calling Dr. Jazz"
+
+"Celerity"
+
+"Crazyology" (A sections altered)
+
+"CTA" (A sections altered)
+
+"Dexterity"
+
+"Dizzy Atmosphere" (different bridge) -
+
+"Eb Pob"
+
+"Eternal Triangle" (different bridge)
+
+"Everything's Cool"
+
+"Fat Girl"
+
+"Good Bait" (the bridge is also an A section)
+
+"Goin' to Minton's"
+
+"Hollerin' and Screamin' "
+
+"I Got Rhythm"
+
+"I'm an Errand Boy for Rhythm''
+
+" Jumpin' at the Woodside"
+
+"Kim"
+
+"Lemon Drop"
+
+"Lester Leaps In"
+
+"Merry-GeRound" (different bridge)
+
+"Moose the Mooch"
+
+"Move"
+
+"No Moe" (different bridge)
+
+"Oleo"
+
+"An Oscar for Treadwell"
+
+
+
+"Ow"
+
+"Passport"
+
+"Professor Bop"
+
+"Red Cross"
+
+"Room 608" (different bridge)
+
+" Rhythmaning"
+
+"Salt Peanuts"
+
+"Serpent's Tooth"
+
+"Shaw Nuff'
+
+" Steeplechase"
+
+"The Theme"
+
+"Thriving from a Riff'
+
+"Turnpike"
+
+"Wail"
+
+"Webb City"
+
+"Wee"
+
+
+
+Recommended "I Got Rhythm" Solos
+
+Charlie Parker
+
+"Moose the Mooch" ..................... Bird Symbols 407 "Anthropology" ......................... Columbia 3483 1 "Celerity" .............................. Verve 8002/Verve 25 12 "An Oscar for Treadwell" ................ Verve 8002/Verve 2501 " K i m ................................. Verve 8005/Verve 8840 "Thriving from a Riff' .................... Savoy 2201 "Red Cross" ............................ Savoy 2201 "Passport" .............................. Verve 80001Verve 8009 " Steeplechase" .......................... Savoy 2201 "Shaw Nuff' ............................ Phoenix Jazz 17
+
+
+
+All of the above are transcribed and published in the Charlie Parker Omnibook (Atlantic Music Corp.,
+
+1978). Other "I Got Rhythm" solos by Charlie Parker can be found in the doctoral dissertation Charlie Parker Techniques of Improvisation, vol. 2 by Thomas Owens (AM Arbor, Michigan and London, England: University Microfilms International, 1 974).
+
+
+
+Dizzy Gillespie -
+
+"Good Bait" (A sections only) .............................. A Concert in Paris Roost LP 2214
+
+"Anthropology" (2 takes) ................................... The Greatest of the Small Bands Black
+
+and White, vol. 96 RCA 741 106
+
+"Wee" ................................................... For Musicians Only Verve 2506
+
+"Dizzy Atmosphere," "Salt Peanuts," and "Shaw Nuff' ....... Dizzy Gillespie: The Small Groups
+
+(1 945-1 946) Phoenix Records LP-2
+
+"Wee" and "Salt Peanuts" ................................. The Greatest Jazz Concert Ever Prestige
+
+24024
+
+"Shaw Nuff' ............................................. The Smithsonian Collection of Classic
+
+Jazz, side 7. P6 11891
+
+
+
+Fats Navarro
+
+"Calling Dr. Jazz," ''Hollerin' and Screamin'," "Eb Pob," and " Goin' to Minton's" ................................... Fat Girl: The Savoy Sessions Savoy
+
+SJL 2216
+
+
+
+"Anthropology" ........................................... Fats Navarro/Tadd Dameron Milestone
+
+M-4704 1
+
+"Wail" ................................................... Fats Navarro: Prime Source Blue Note
+
+BN-LA-507-H2
+
+
+
+All of the above are transcribed and published in The Jazz Style ofFats Navarro by DavidBaker(Giants of
+
+Jazz Series: Columbia Pictures Publications/Studio PR, 1982. 16333 NW 54th Avenue, P.O. Box 4340, Hialeah, Florida 3 30 14).
+
+Study the solos of the myriad excellent "Rhythm players on record.
+
+
+
+
+
+Appendix
+
+
+
+
+A LIST OF ESSENTIAL BEBOP TUNES FOR MEMORIZATION
+
+
+
+AFTERNOON IN PARIS .................................. John Lewis
+
+ANTHROPOLOGY ........................................ Dizzy Gillespie
+
+BACK HOME BLUES ..................................... Charlie Parker
+
+BARBADOS .............................................. Charlie Parker
+
+BEBOP ................................................... Dizzy Gillespie
+
+BEBOP REVISITED ....................................... David Baker
+
+BILLIE'S BOUNCE . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Charlie Parker
+
+BIRDLIKE ................................................ Freddie Hubbard
+
+BLOOMDIDO ............................................. Charlie Parker
+
+BOUNCIN' WITH BUD ................................... Bud Powell
+
+BROWNIE SPEAKS ....................................... Clifford Brown
+
+CALCUTTA CUTIE ....................................... Horace Silver
+
+CHERYL ................................................. Charlie Parker
+
+CHI-CHI .................................................. Charlie Parker
+
+CONFIRMATION ......................................... Charlie Parker
+
+COOKIN' AT THE CONTINENTAL ....................... Horace Silver
+
+DANCE OF THE INFIDELS .............................. Bud Powell
+
+DEWEY SQUARE ........................................ Charlie Parker
+
+DEXTERITY ............................................. Charlie Parker
+
+DONNA .................................................. Jackie McLean
+
+DONNA LEE ............................................. Charlie Parker
+
+DON'T ARGUE ................. : ......................... Kai Winding
+
+ETERNAL TRIANGLE .................................... Sonny Stitt
+
+FOUR BROTHERS ........................................ Jimmy Giuffre
+
+GOOD BAIT .............................................. Tadd Dameron
+
+GROOVIN' HIGH ......................................... Dizzy Gillespie
+
+HALF NELSON ........................................... Miles Davis
+
+HOT HOUSE ............................................. Tadd Dameron
+
+JORDU ................................................... Duke Jordan
+
+JOY SPRING ............................................. Clifford Brown
+
+LITI'LE WILLIE LEAPS .................................. Charlie Parker
+
+MAYREH ................................................. Horace Silver
+
+MILE STONES (old) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Miles Davis
+
+MOHAWK . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Charlie Parker
+
+MOOSE THE MOOCH . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Charlie Parker
+
+
+
+.ZZ 1 $8.95 in U.S.A.
+
+
+
+Jew David Baker Books from Alfred
+
+
+
+IMPROVISATION
+
+(276i)Stringed Instruments
+
+(2749) Jazz Improvisation,
+
+New Edition, 1983 For over a decade musictans everywhere have made t h ~ s text t h e ~ r worktng bible. From fundamentals to advanced technlques, wtth pages o f practice rnatertal in every chapter. plus provocative study questtons and selected record~ngs, one of A m e r ~ c a ' s most gtfted all-around musicians and teachers shares hts knowledge w ~ t h you.
+
+(2753) Techniques of
+
+Improvisation, Vol. 1 Three volumes cover every aspect o f tmprovtsatlon. Volume 1 IS a method for developtng techn~que, based on George Russell's Lydian Chrornattc Concept.
+
+(2754) Techniques of
+
+Improvisation, Vol. 2 volume 2 of 3
+
+Improvisation, Vol. 1 T h ~ s efftclent course covers every aspect of tmprovtsatlon from a dtscuss~on of tts nature, terminology, and b a s ~ c approaches to annotated solos Reference charts tllustrate scales, cycles, multlple stops, pro gresslons and thetr patterns, etc Volume 1, Vlolln & Vtola-vlolln f~ngertngs suggested by Ertc Blndman and Greg F r ~ e d , vlola ftngertngs by Barry Shaptro
+
+(2762) Stringed Instruments
+
+Advanced Improvisation N o w in a revised, easy-to-read format. N o t just a workbook, but an tnsplrtng t w o volume g u ~ d e t o jazz ideas. oroblems. and soluttons.
+
+volumes-covers the II, V7 Progressions.
+
+(2755) Techniques of
+
+Improvisation, Vol. 3 Volume 3 of 3
+
+volumes-covers Turnbacks
+
+
+
+BOOKS ON JAZZ
+
+Improvisation, Vol. 2 Vol 2. Cello & S t r ~ n g Bass-bass ftngertngs suggested by Paul Berner, multiple stop ftnger~ngs by Baker and M ~ k e Vandemark
+
+
+
+(2751) Jazz Pedagogy,
+
+(2778) Jazz Styles
+
+& Analysis: Trombone David Baker, who first became famous as a trombonist, IS o n e of the world's leading authorities o n the use o f the tnstrument i n jazz. He thoroughly annotates 247 transcr~bed solos by 191 trombonists. More than a l ~ b r a r y o f great performances, thts I S a crltical guide for performers to the state of the art.
+
+(2752) Jazz Quiz Book
+
+A deltghtful book of jazz trtvla that ~n cludes games, puzzles, nostalgia and other ttemsl It IS not only f u n and ex ctttng, but IS also tntended to be challengtng and educational All of the rnatertal has been mettculously researched and e d ~ t e d Perfect for jazz lovers, teachers, students and professtonals
+
+
+
+HOW TO PLAY BEBOP
+
+For Teachers and
+
+Students
+
+Thts volume IS the f ~ r s t jazz teachlng methods text One of Amertca's great mustclan-teachers shows how to develop jazz courses and jazz ensembles, w ~ t h classroom tested lesson plans. rehearsal technlques. practlce suggesttons, ~mprovlsatlonal Ideas, and tdeas for school and pr~vate teachers and students
+
+
+
+(2748) HOW to Play Bebop,
+
+(2746) HOW to Play Bebop,
+
+Vol. 1
+
+Ftrst In a three volume sertes, thts book tncludes scales, chords and modes necessary to play bebop mustc A great tntroduct~on t o a style that I S most lnfluentlal In today's mum
+
+(27.27) HOW to Play Bebop,
+
+Vol. 2
+
+T h ~ s volume covers the bebop language, patterns, formulas and other linking rnater~als. It also Introduces chord progressions and cycles, and gtves a listing of pteces to memorize for a greater understanding of the bebop feel.
+
+
+
+ARRANGING
+
+(2750) Arranging & Composing,
+
+Rev. Ed., 1985
+
+T h ~ s professtonal manual lets you share the secrets of hts success Baker explalns hls practtcal w o r k ~ n g technlques for plan0 trlo, jazz quartet. four and f ~ v e volce wrtttng, chord substttuttons, volctngs, bass patterns, and much more
+
+Vol. 3
+
+In thts book, methods for
+
+learn~ng, memoriztng and utillzlng bebop tunes are discussed, along w ~ t h another list o f essent~al tunes for mernorlzatton. Includes two secttons on tmprovlsatton.
+
+
+
+Alfred Publishing Company, Inc.
+
+16380 Roscoe Blvd., P.O. Box 10003, Van Nuys, CA 91410-0003
+
+1 %-
+
+
+
+
+

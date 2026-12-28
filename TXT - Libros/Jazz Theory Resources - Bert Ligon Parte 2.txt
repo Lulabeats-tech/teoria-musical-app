@@ -1,0 +1,4768 @@
+chromatic leading tones. A line is shown where all the chromatic tones (a.) sound before resolving up to the D dorian pitches (b.). It is as if the motive as a whole has a leading tone motive.
+
+17.3
+
+a. b.
+
+
+
+& c w ‰ j w œ # # œ # # œ œ w œ w œ # œ # œ œ œ œ œ œ œ œ ˙
+
+
+
+Side-slipping may appear in two forms: a line could begin in the tonal area, move up or down and then return; or could begin in a remote key and lead back to the tonal area.
+
+Planing & Chromatic Motivic Development
+
+Lines that side-slip move as if shifting to other geometric or musical planes just above or below the tonal center. Lines may shift to other levels further than a step above or below, and may move to all available planes. This shifting of a motive is related to analytical cubism. Picasso and cubist painters defied the conventional approach to space and representational art. Three dimensional objects were flattened onto a two dimensional canvas where many geometric planes were visible at once. Picasso explained that he did not paint what he saw, but what he knew. A contemporary improviser knows that melodic fragments or motives exist in eleven geometric planes (keys) other than the tonal center. Shifting motives to these other planes or keys is consequently called “planing.” John Coltrane illustrated this concept when he played the four note motive from A Love Supreme in all twelve keys.
+
+Musical ideas may be planed freely or systematically. Much of traditional music is based on moving musical ideas the interval of a perfect fourth or fifth as dominant theme moving up a perfect fourth to the tonic. Many improvisers avoid this by planing motives with a mixture of intervals, following arpeggios and by scale steps. Some improvisers choose to plane their musical motives following one of the symmetrical divisions of the octave: two tritone intervals; three major third intervals; four minor third intervals; six whole steps; or twelve half-steps. The two examples below illustrate how this may work.
+
+A four-note motive is played over D dorian and sequenced down major thirds through Bb # and F before returning to D dorian. One more repetition of the motive occurs up a perfect fourth.
+
+17.4 Planing by transposing motive down by major thirds
+
+
+
+& c ‰ J # œ œ œ œ œ ‰ Jœ œ œ œ œb œb œ œb œ# œn œ œ œ œ œ œ ˙ n œ œ n œ œ
+
+
+
+The four-note motive in ex. 17.5 is transposed up by minor thirds beginning in D minor and moving # through F minor, G minor and B minor before returning to D minor.
+
+17.5 Planing by transposing motive up by minor thirds
+
+
+
+& Œ œ œ œ œ œ œ œ œ œ œb œ œb œ œ œ# œ# œ# œn œ œ # œ n œ œ œ ˙ œ
+
+A tone common to two different scales may be used as a pivot. The Cn is common to both the D minor n b and F minor pentatonic scales shown in ex. 17.6 and the F is common to both the D minor and B minor pentatonic scales shown in ex. 17.7.
+
+17.6 Using common tones as pivots
+
+Dm7 Fm7 Dm 7
+
+
+
+& www b b ww œ œ œ ˙ ww œ œ œ œ œ ‰ j b œ ww b w b œ œ œ œ œb œ œ œ œ
+
+
+
+17.7 Using common tones as pivots Dm7 b B
+
+ww ww m 7 Dm 7 w b b www b œ œ b œ b œ œ b n œ ˙ w b œ œ œ œ œ œ œ ‰ Jœ
+
+& b œ n œ œ œ w
+
+
+
+A motive can be transposed following any set of pitches. A six-note motive is sequenced in ex. 17.8 with its original intervals intact and the top note following the D dorian mode from A down to A. As the motives get transposed, the top note remains within the tonal center while many of the other pitches create dissonance. This is like playing outside with one foot still in the door. Eleven notes of the chromatic scale occur in the line.
+
+17.8 Planing transposing motive following scale tones
+
+
+
+& c Œ œ œ œ œ œ œ œ œ n œ œ œ œ b œ b œ n œ Œ Ó œ œ œ b œ œ œ œ œb b œ œ œ œ œ
+
+
+
+& œ œ œ b œ œ œ b œ œ n œ œ œ œ b œ œ œ œ œ œ Ó ˙ œ œ œ œ œ œ œ œ œ œ
+
+
+
+Pentatonic & Quartal Approaches
+
+Traditional tonal music is based on tertian triads. Melodies worldwide are based on tones of a major triad, presumably due to its presence in the overtone series. If one wants to depart from the tertian traditions, then quartal triads and structures are logical choices. Pentatonic scales are used often used to derive motivic material because of the many simple melodic shapes, and quartal triads that can be derived from them.
+
+The previous examples were designed to illustrate specific concepts. Many of the concepts may overlap in real musical examples. The following excerpts may be analyzed with variety of approaches and not strictly one distinct approach. It would be convenient for theorists if all melodic ideas used only singular music principles, but this is not the nature of anything as complex as art. This has its parallel in any science: when observing something, the answer depends on the question (is light a wave? is light a particle?) This should be instructive as to the nature of music and the perils of attempting to explain music theory principles.
+
+Wayne Shorter’s use of quartal material in his compositions often inspired the use of quartal sounds by those improvising over Shorter’s music. Herbie Hancock, in ex. 17.9 excerpted from his improvisation on Shorter’s Speak No Evil, used the quartal chord D-G-C in its first inversion (see page 325). The motive was sequenced at three other diatonic levels all containing tones from a C dorian scale. Hancock
+
+then sequenced the pattern transposing it up by minor thirds. If the first occurrence of the motive rep-b # resents C dorian, the next could represent E , F , A and then C again. It is impossible and unimportant to know whether Hancock conceived of the line by thinking of a superimposed harmonic progression or by intervallic transposition. The entire phrase is balanced and the chromatic passage was rhythmically and melodically prepared. Hancock presented the first motives simply, leaving space before each motive. The motive was first repeated after five beats, then five beats again, then after only three beats. There is no space between the motives during the chromatic planing sequence.
+
+17.9 Planing quartal motives by minor thirds
+
+3
+
+3 3
+
+
+
+& c œ œ b œ ˙ Œ 3 Œ Ó Œ b œ œ œ ˙ œ œ œ œ œ œ œ ˙
+
+
+
+3 3 œ n œ
+
+3 3
+
+
+
+& Œ œ œ b # 3 œ œ œ œ n œ # # œ œ b œ œ œ œ
+
+
+
+Quartal chords and their inversions have fascinated more than just jazz musicians as the next few examples illustrate. In fact many jazz composers and improvisers have looked to Bartók (17.10-11), Holst (17.12), Hindemith (17.13), Stravinsky, Copland and others for inspiration.
+
+17.10 Quartal melodic fragments in Twentieth Century music
+
+
+
+& 3 j ‰ b œ b ˙ œ b œ œ œ b 4 b œ b b œ œ ‰ b œ œ
+
+
+
+? œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ 3 4
+
+17.11
+
+
+
+? b œ œ œ 3 œ œ œ 4 œ œ œ # œ . œ œ ˙
+
+
+
+17.12
+
+
+
+& 4 2 j . œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ
+
+17.13
+
+
+
+? c œ œ b œ n ˙ œ b œ œ # œ# œ# œ# œ œ œn b œ œ œ œ
+
+Tom Harrell used quartal patterns in these excerpts to slip in and out of “Rhythm Changes” in the key of F major.
+
+
+
+In this first example a motive was sequenced moving down by whole steps. The first motive began on F b b and was displaced beginning on E , D , B and partially again on A. The perfect fourth interval at the end of each motive was emphasized.
+
+17.14 Planing quartal motives by whole steps
+
+
+
+& ‰ J œ œ œ œ j b œb ‰ Jœ ‰ Jœ œb œb ‰ Jœ ‰ œ J œ œ œ# œ œb œ œ œ œb
+
+
+
+Harrell began this excerpt with a motive that could have been derived from a pentatonic scale emphasizing an ascending perfect fourth answered by a descending minor third. It was immediately sequenced down by a whole step. In the second measure the descending minor third was replaced by a perfect
+
+fourth interval as the line continued. The perfect fourth intervals emphasized in this passage move down b b b b # in whole steps: C-F, B-E , A-D , F-B, E-A.
+
+17.15 Planing quartal motives by whole steps
+
+
+
+& œ œ œ j b œ œb œ œb œ œb œb œn n œ # œ œ œ
+
+
+
+Harrell sequenced a four-note motive (Bb b b #-A-F-E ) down a major third (at F) and then down a second n (at E ). From that point, the line continued with alternating ascending and descending perfect fourth intervals sequenced down by whole steps.
+
+17.16 Planing quartal motives by various intervals
+
+
+
+œ œ P4 intervals sequenced by WS b œ œ b œ œb œ# œn œ# œ œ œ
+
+& c Ó œ œ œ œ b œ b œ œb œb œ#
+
+4 note motives: # œ œ n œ n œ œ œ œn
+
+
+
+Quartal intervals are not the only intervals used to blur the key center. Kenny Dorham used a whole step
+
+pattern chromatically sequenced over this traditional harmonic progression. To return to the key, b Dorham used a conventional outline no. 1 clearly defining the Cm7 - F7, landing on the third of the B .
+
+
+
+17.17 Whole-step sequential pattern followed by outline no. 1 b b b œœœ œ#œ œn œb œ# B œ G7 Cm 7 F7 Dm 7 G7 Cm7 F7 B œ œ œ # œ œ
+
+& c n œ b œ n œ œ b œ j # œ œ n œ œ œ b œ b œ b œ œ œ œ œ b œ œ œ 3
+
+
+
+This next passage occurred in an improvisation by Joey Calderazzo over a D pedal. A very simple whole-step 1-2-3 pattern is chromatically sequenced over the pedal. The rhythmic setting allows the listener to hear the individual motives. This 1-2-3 pattern can be derived from a pentatonic scale.
+
+17.18 Whole-Step 1-2-3 sequential pattern
+
+
+
+& Ó œ œ œ # # œ œ œ œ # # n œ œ œ b œ œ œ œ b œ œ œ œ œ œ b œ
+
+
+
+& œ n œ n # œ œ n # œ b œ n œ Ó b œ n œ n œ n œ # œ n œ b b n œ œ b œ œ n œ œ b œ b n œ œ n œ
+
+
+
+A quick view of the B b blues chorus below and it is clear that the improviser was not thinking about a traditional harmonic framework. Rather than outlining chord tones, McCoy Tyner chose four-note motives and developed them sequentially transposing them to other planes or pitch levels. This four-note pattern is the first four tones of a minor pentatonic scale. All of the pitches could be labeled as part of a vertical structure of the underlying traditional blues progression, but the labels would often prove meaningless and misleading. A better understanding may be achieved by tracing the individual motives independent of any explicit or implicit harmonic progression.
+
+
+
+17.19 b B Blues excerpt a. œ œ b œ b œ . œ b b b œ œ b œ œ œ œ b. # œ b ‰ Jœ
+
+& Ó ‰ J . œ ‰ b œ ‰ J Œ œ œ œ œ Œ ‰ J ‰ J J
+
+
+
+& ‰ Jœb c. # œ œ e. d. œ œ b œ œ # œ œ œ œ œ œ œ œ œ œ œ œ b œ Œ ‰ # œ œ # œ œ ‰ Jœ# f. g. J
+
+
+
+& œ œ œ œ# œ# œ œ# œn œn œb œn œ œ# h. i. b œ œ œ œ b œ œ œ œ œ œ Œ ‰ jœ œb œb
+
+
+
+The four-note group began the phrase at (a.) and recurred eight more times at seven other pitch levels.
+
+The four-note group (a.) can be derived from an F minor pentatonic scale. These tones are also upper b chords tones (5-7-root-9) of B 7. In m.4, the four-note motive was transposed a tritone away. These tones b b # b can also be analyzed as chords tones of an altered B 7 ( 13-11-3-9) or as tones from the tritone substi-
+
+tute dominant E7 (5-7-R-9). The motive from m.4 was transposed down a half step for m.5 at (c.). This b motive, missing one tone, contains chord tones (5-7-R-[9]) of the E 7 chord. Tyner’s motives to this b b point in the blues chorus were consistently with the upper structures (5-7-root-9) of the B 7, E7 and E 7 chords.
+
+17.20 Motives related to the underlying harmonic structure
+
+
+
+b a. b. c. w b w b w
+
+B 7 B 7 E7 E 7 b b w # w # w n w n w n w b w n w n w b w n
+
+& w n w b w
+
+5 b # b 7 R 9 13 11 39 9 R 7 5 5 7 R 9
+
+
+
+In mm.6-9 it appears no effort was made to coordinate the four-note motives with the underlying har-b mony. The motives seem to follow a progression independent of the blues. The B minor motive of m.5 moves up to C# # # minor (d.), to F minor (e.), E minor (f.), D minor (g.), and to C minor (h.) again. After b # # the leap (m3) from B up to C and the bigger leap (P4) up to F , the four-note groupings follow a de-# scending step line back to C . The rhythmic character of the four-note group was altered by addition and subtraction of pitches and by shifting at the point of transposition.
+
+17.21 Motives freely transposed over second phrase
+
+d. e. f. g. h.
+
+
+
+& w # w w # # w w w # w w # w # w # w w w w w w w w w w #
+
+
+
+In m.10 of the blues, where one would expect an F7, the original four-notes recurred in retrograde matching the same chord tones that were used earlier in mm. 1-5. The four-note group at (i.) are the upper chord tones (5-7-R-9) of the F7 chord
+
+17.22 Motive related to the underlying harmonic structure
+
+& n F7 w n w b w n w
+
+
+
+9 R 7 5
+
+The excerpt below was improvised over F minor. Michael Brecker moved away from the key center using
+
+symmetrical six-note pentatonic patterns sequenced in descending half-steps before returning to F mi-b nor. Brecker used these pentatonic scales: (a.) B minor pentatonic, (b). B minor pentatonic, (c.) A mi-# nor pentatonic, (d.) G minor pentatonic, (e.) F minor pentatonic.
+
+17.23 Chromatically sequenced pentatonic scale patterns
+
+
+
+& c Œ ‰ œ œ œ œ œ œ œ b œ œ œ n œ œ b b œ b œ œ b œ # œ n œ # œ œ n œ œ œ œ b œ œ
+
+a.
+
+e. b. c.
+
+& œ œ œ œ œ# œ œ# œ# œ# œ œn œb œn
+
+d.
+
+
+
+The symmetry of ex. 17.23 is not present in ex. 17.24. Brecker may have superimposed another progres-
+
+sion over the given chords as shown below. All of the superimposed chords can be derived from the key b b of three sharps. The notes over the B 7 chord can be analyzed as chord tones of the B 7 or its tritone b substitute E7 and seem to clearly point to E minor.
+
+
+
+17.24 Superimposed progression implied # b
+
+Fm7 F m7 E Bm7 E7 E m7
+
+Fm 7 b b B 7 Em 7
+
+
+
+& c Ó Œ œ b œ n Ó b œ œ œ n œ # œ # œ œ œ œ # œ œ œ# œ œ œ œb ˙
+
+This improviser planed a four-note motive over a modal blues in C minor shown in ex. 17.25. The motive itself is quartal (D-G-C-F), a departure from tertian structures and can be derived from a pentatonic scale. The motive occurred earlier in the improvisation, and is shown here in an excerpt from the seventeenth and eighteenth choruses. At (a.) the pitches related to the key center of C minor; (b.) the motive side-slipped down a half-step; (c.) the motive moved back to the original key; (d.) the motive side-slipped up a half-step and at (e.) up another half-step; and finally at (f.) up a fourth from the original, but the notes again related to the original key center.
+
+17.25 Motivic planing or side-slipping
+
+
+
+& c Ó a. œ œ œ œ ˙ œ œ œ œ œ# œ# œ œ œ œ œ œ œ œ œ œ œ œ œ œ
+
+b. c. œ œ œ
+
+& œ b œ e. b œ œ b œ b œ œb œ œ œ œn œn œn œ œ œ œ œ œ œ œ œb œ œ œ
+
+d. f.
+
+
+
+This excerpt illustrates sequencing a motive at the tritone. Tete Montoliu played this motive over the n first few measures of a blues progression in F beginning on the F and shifted to the B a tritone away, n back to the F, and then to the B again. The three note motive can be derived from a pentatonic scale. Is n the motive on B suggesting a tritone substitution?
+
+
+
+17.26 œ œ b œ œ œ œ œn
+
+F7 œ œ œ# œn œ œ œn œ œb
+
+B b7
+
+& b c œ œ œ œ œ n Ó œ œ œ# œn œ œ œn ˙
+
+
+
+Many different three and four note patterns can be extracted from pentatonic scales. These melodic fragments can be strung together and freely planed to create long lines that move in, out and around a key center. The melodic line shown in ex. 17.27 was created using the four note patterns shown below the line.
+
+17.27 Planing in & around F minor using patterns extracted from pentatonic scales
+
+
+
+& c # œ œ b # œ œ œ n œ n œ œ b œn œb œ œ œ ‰ j b œ œ n œ œ # œ œ b œ n œ œ œ
+
+
+
+& c # # ww b n ww ww b n ww n ww b ww b ww b b n # # www ww ww n ww b w
+
+
+
+& BEYOND
+
+Jazz improvisation is rarely totally free. Jazz musicians usually follow some set of instructions when im provising as a group. A twelve-bar blues with common chord changes in the key of F at a medium tempo is an example of set of instructions that a group will agree upon as a point of departure. Parameters may changes within that set of instructions: the tempo may be double-timed, alternate sets of chord changes may be imposed, the piece may modulate on some cue. With all the freedom that offered by this mini mal set of instructions, some jazz musicians have looked for other ways to motivate and direct improvi sations. Some borrowed twentieth century aleatoric concepts, where a composer might not specify par ticular pitches or rhythms. Some musicians throw away all instructions and choose to play “free” jazz. The composition forms and may be decided moments before the performance, and may in part be dic tated by chance. Many of these performances may sound “free” as they are far removed from tradi tional sounds, but they may be following very strict sets of instructions. There is little theory to discuss with “free” jazz, but here are some of the other ways musicians choose to direct their improvisations.
+
+Tone Rows
+
+If the traditional set of instructions is to give the improvisers a set of chords to which they will improvise melody lines and bass lines, then the opposite would be to give them lines and let the chords be the result of those lines. Tone rows, literally rows of tones, may be given to the performers to execute with specific or non-specific rhythmic values. The rows may be twelve-tone rows or any assortment of pitches. The tone rows may be split into sections and performed as a canon.
+
+For sections of a original piece called In Remembrance, tone rows, were given to the bass and to the saxophone. The tone row was not a twelve-tone row, merely a row of tones without given rhythm indications. The vertical alignment, or chords, would change with every performance as each performer would choose to perform them with different rhythmic values.
+
+Isorhythms
+
+An isorhythm was a technique common to the composition of medieval motets where one rhythmic pattern was repeated over and over while other musical elements were free to vary. In a contemporary improvisational setting, the rhythm may be given without any pitches. The improvisers must provide the pitches while following a predetermined rhythm. The isorhythm may be divided into sections where three improvisers perform it as a canon. The tone rows may be applied to the isorhythms at some point in the structure of the performance.
+
+Creative Groupings
+
+Specific groupings of musicians may be determined ahead of time. The orchestration of the piece is given in the instructions and the notes and rhythms may be determined in other ways. One player may be designated to lead a section while another follows. The one who follows tries to mimic or imitate the ideas of the leader in something that resembles fugal or traditional imitative entrances. The designated leaders may change throughout the group by cues. This can be an exercise is rethinking the organization of a quartet. In so many jazz settings, the four members of a quartet all play at the same time for most of a piece, the exception being the obligatory “trading fours” with the drummer. In a quartet, there can be four soloists (soloist meaning without any accompaniment), and ten other groupings of duos and trios. With the instrumentation of piano, bass, drums and saxophone, the group can be split into six duos: piano/bass, piano/drums, piano/saxophone, bass/drums, bass/saxophone, and drums/saxophone; four trios: piano/bass/drums, piano/bass/saxophone, piano/drums/saxophone, and bass/drums/saxophone. If a soloists is to follow another, the second soloist may be instructed to begin with the actual pitches or single pitch on which the first ended.
+
+Descriptions of Playing Techniques or Effects
+
+A section may have a set of instructions that has nothing to do with rhythms or pitches but may describe playing techniques or desired effects. The performers may be instructed to play anything from the following list and more: glissandos or smears, high or the highest notes possible, low or the lowest notes possible, fast or fast as possible, agitated, short staccato notes, slow or calm, muted, half valve tones, breathy sounds, strings bowing near and even behind the bridge, and endless other ideas. Almost any of these instructions may be combined with others as: play a smear up to the loudest and highest notes possible on the instrument and decrescendo playing staccato notes down to the lowest tones and fade to breath sounds. One set of instructions may involve using the instrument in unorthodox ways which might include using pitched instruments as percussion instruments.
+
+Modes
+
+Some sections may instruct the performers to play within a certain mode. This can be refreshing after contrapuntal chromatic parts. Often performers using these improvisational methods want the modal sections to be strictly within the designated mode allowing for no outside chromatic embellishment, side-slipping or planing. The modal sections are meant to be a very specific color and a contrast to more dissonant and dodecaphonic sections.
+
+Form
+
+The form is often decided just before a performance by making a list of possible approaches, determining cues and rough timings. One composition for a quartet may be:
+
+(Leader cues transitions between sections)
+
+I. Twelve tone row without rhythmic designation played freely by the group.
+
+II. Isorhythm pattern divided into three sections A, B & C, with the fourth section improvised freely. (player plays A, B & C, improvises D then repeats) Notes determined by the musicians
+
+III. Four part round or canon following these instructions:
+
+• long smears
+
+• legato twelve tone row from I.
+
+• improvise freely
+
+• percussive sounds on the instrument
+
+IV. G dorian (bass instrument may play a bass line)
+
+V. Original twelve tone row from I. applied to the isorhythm from II. Each musician takes a turn at
+
+improvising counterpoint. Repeat and ritard to end of row.
+
+Musical ideas from this point are only limited by imagination. Are there other ways to organize improvisational music for a group of musicians? Are there ways to combine these structural concepts with traditional structural, melodic and rhythmic materials?
+
+
+
+XVIII. ANALYSIS: The BIG Picture
+
+
+
+TRANSCRIPTION
+
+It is often said that transcribing jazz improvisations is one of the best tools for learning to improvise jazz. Transcription is a great tool, but many questions arise: why? what to transcribe? how much? how to? what is done after transcribing? Analysis is defined as the separation whole into separate components for individual study. The previous chapters have dealt with many of these separate components, approaches and tools for developing jazz music. The material was gathered and sorted from hundreds of transcriptions of great jazz performances. How do these pieces fit into the whole of a jazz improvisation? This chapter will attempt to answer the why, what, how much, and what then questions of jazz transcription and analysis. Five well-known improvisations will be analyzed. The analyses should be studied in conjunction with repeated listening to the recordings.
+
+WHY TRANSCRIBE?
+
+Like so many other arts, learning jazz improvisation owes much to imitating the Masters. Every great jazz artist can list those they imitated while learning to play. These artists developed their own unique voice while emulating someone else; much the same way a child becomes a unique individual even though beginning by imitating parent’s words and actions. Historically, imitation was the only way jazz was passed on from one musician to another and from one generation to another. Books about jazz came later.
+
+Ear development is one of the primary benefits of transcribing. Training the ears to take musical dictation from an outside source helps the ears hear the music from the inside source. Imitation should go beyond just playing the notes and rhythms: an artists’ inflections and articulations should also be mimicked. There is a common musical vocabulary that all jazz musicians must know. This vocabulary is part of the socialization of jazz musicians. We often listen for that common language from an artist before accepting the unique artistic expressions. We are often more comfortable with the individual expression of an artist once we sense they have done their homework and speak our common language. Transcription expedites the development of melodic vocabulary.
+
+WHAT & HOW MUCH to TRANSCRIBE?
+
+Transcribe what interests you as an artist. Begin transcribing improvisations with a low degree of difficulty in order to develop skills and to prevent discouragement. The first attempts should be short phrases, maybe only two to four measures of a particular improvisation. One or two potent phrases can provide hours of practice room material. With practice, entire improvisations will be easier to transcribe. In the beginning an entire improvisation might be too difficult, too time consuming, and too much to digest to make it worth the investment of time.
+
+HOW TO?
+
+There are many methods and tools to aid transcription. There are many digital devices that can slow down the playback of a recording and even stop the recording on a single note. These may help the process, but can in some ways be damaging to the learning process. Stopping a melodic line on every pitch and plucking randomly on an instrument to find the pitch will be time consuming and counterproductive. Learn to depend on your ear. Resist the temptation to check every single pitch with an in-
+
+strument. Write out the phrase and then check it for accuracy with an outside source. Try to hear b phrases, not just individual pitches. Let your intellect assist your ears. For example, if a piece is in B , b then the B , D and F will sound consonant and the other pitches will sound dissonant to varying degrees. Groups of chromatic and diatonic dissonances will usually point to a consonant note. Learn to hear those groups of notes as you would perceive a noun clause or a verb clause in a sentence: not as separate words or letters but as a unit. In difficult passages it may be helpful to notate rhythms first, identify the primary pitches on downbeats and significant rhythmic places, and then fill in the secondary pitches that complete the line.
+
+WHAT THEN?
+
+After completing a transcription fragment or complete improvisation, analyze the material. Determine what is being done literally and conceptually. Practice playing the entire transcription along with the recording matching rhythms, pitches, phrasing and articulations. Take choice fragments and practice them literally in all keys. Examine the same fragments conceptually: what musical principles are at work? How could the same principles apply in a different way to the same or other musical settings? What could be added or subtracted to the fragment and how else might it be applied? One fragment could occupy hours of inventive work in the practice room.
+
+
+
+ANALYSIS
+
+Why analyze a solo? There is a practical motive for most jazz theorists: we want to play quality jazz solos. By examining outstanding improvisations by great jazz artists we can find specific things to practice, find ways of organizing our thinking about structure, train our ears and brains to listen more intently and intelligently to the music we love.
+
+Analysis is defined as the separation whole into separate components for individual study. Data must be gathered, sorted into categories and classified, and then connections and conclusions can be formulated. Analysis begins with asking the right questions. Better questions yield more useful information. Have a list of questions on hand when you begin your analysis. No improvisation will include all the elements on any list.
+
+There is no set formula or paradigm for a jazz improvisation. Several improvisations will share similar characteristics. One improvisation may focus on thematic and motivic transformation, another on improvising over the harmony using common melodic outlines, another may rely on paraphrasing the original theme. Treat each improvisation as an individual avoiding forcing square pegs into round holes or dismissing one as irrelevant because it does utilize the same principles as another. Do not try to make the improvisation fit your idea of what should be there; analyze what is actually in the music.
+
+Some questions may lead to dead ends. A specific approach may be searched for and not found. Determine that by asking the questions, and then move on to another area. Traces of one approach may be found, and later determine to be insignificant for the analysis. Leave it behind, the job is not to justify every note, or to justify any note. The absence of a specific approach may be significant to the analysis.
+
+Some of your search should be microscopic, and some macroscopic. You may have to examine small pieces of the solo, down to individual notes in some cases. You should also step back and look at the overall larger picture of the solo: how does it build? what are the devices that give the entire solo form and structure? Is there a shape and how is it achieved? Examine the trees and the forest.
+
+SPECIFIC QUESTIONS to ASK ABOUT an IMPROVISATION:
+
+The outline below is a source for questions about the specific devices used to create an improvisation. An improvisation can be based on the melodic material or the harmonic structure. A study of theme and variations by Bach, Mozart, Beethoven and others will reveal the same: that variations are based on melodic or harmonic material. Within these two large categories are many separate divisions. If the improvisation is based on melodic paraphrasing, what devices were used? If the improvisation is based on the harmonic progression, was it specific or general?
+
+I. Paraphrasing the Melody
+
+A. What figurations were added to the melody? (NTs, PT, arpeggio tones, etc.) B. How was the rhythmic content altered?
+
+C. How was the general contour ornamenting or embellished?
+
+II. Improvising on the Harmony
+
+A. Harmonic Generalization
+
+1. Triadic generalization
+
+2. Blues scales
+
+3. Common clichés
+
+B. Harmonically Specific
+
+1. Specific arpeggios (1-3-5-7 & 3-5-7-9)
+
+2. Scales (related first to the key center, or specific chord symbol) 3. Guide tones (3rds & 7ths)
+
+4. Outlines nos. 1, 2 & 3
+
+5. Step progression: simple ascending or descending step motion in the middle of more angular lines. (Outline no. 1 is a typical example.)
+
+C. Harmonic superimposition
+
+1. Tritone substitutions
+
+2. Additions to the basic progression
+
+3. Specific scale colorizations
+
+4. Mode changes
+
+5. Side slipping or planing
+
+An improvisation may include many overlapping concepts. A single phrase may begin using harmonic generalization, move to harmonic specificity and end by paraphrasing the original theme or melody. Within an improvisation, compositional and motivic devices may be applied to any of the developmental processes listed above. The list below reviews some of these devices that are illustrated in chapter 12 beginning on page 318.
+
+III. Compositional Devices for Motivic Development
+
+A. Repetition: The theme must recur for it to be a theme. What elements recur in the improvisation
+
+and how are they similar or different?
+
+B. Sequencing: Transposing to other pitch levels in a repeating series. C. Fragmentation: Using a smaller portion of the initial idea. D. Addition or interpolation: The opposite of fragmentation. Material is added to the motive. The
+
+new material can occur before, after, or in the middle of the original motive which is usually intact and recognizable.
+
+E. Embellish or ornament: This differs from the addition of notes before or after as it involves the elaboration of the original note using neighbor tones while still following the general contour of the original idea.
+
+F. Augmentation: To augment is to make something larger. Musically this can apply to the rhythmic units, the intervals and even the orchestration.
+
+G. Diminution: To diminish is to reduce something. This can apply to rhythmic units, the intervals
+
+and the orchestration.
+
+H. Inversion: The intervals of the original idea can be turned upside down. They can be inverted
+
+using exact intervals or generally following the diatonic intervals.
+
+I. Retrograde: The motive is played with the pitches in reverse order. This is not perceived by the
+
+casual observer, but can be a useful device.
+
+J. Retrograde inversion: the original can occur upside down and backwards. This is also not always
+
+recognizable to the casual observer.
+
+K. Displacement: May be applied to rhythms or pitches. Pitches may be displaced by moving
+
+them up or down an octave. A motive may be rhythmically displaced to a different part of the phrase earlier or later than might be expected
+
+L. Mode Change: The motive might be set in other modes.
+
+M. Iteration: Repetition. Making a simple rhythm more active by repeating melodic pitches. O. Quotes from other sources
+
+After closely examining individual notes in relationship to the original melody or harmonic structure, it is helpful to view the improvisation from a larger perspective. How are the phrases formed without considering harmonic implications? Is there a relationship between phrases? Are there connections? Do several phrases work together to imply larger architectonic forms? A phrase can begin only three different ways: before the downbeat, on the downbeat, and after the downbeat. A phrase can be long or short. Do the length and placement of phrases contribute to the musical result of the improvisation?
+
+IV. Phrasing
+
+A. Length (short or long, relationship)
+
+B. Placement (before, on, after)
+
+C. Connections (last notes or note of one phrase begins the next phrase)
+
+What types of rhythmic character are present in the improvisation? Were there instances of polyrhythmic superimposition? Was there a contrast between simple and complex subdivisions? How does the rhythmic character contribute to the structure of phrases, phrase groups and the overall form?
+
+VI. Rhythmic Development (polyrhythm, contrasts)
+
+How was contrast used as a developmental tool?
+
+VII. Contrasts to look for:
+
+A. Harmonic specificity and harmonic generalization
+
+B. High and low ranges
+
+C. Loud and soft
+
+D. Simplicity and complexity
+
+E. Short and long phrases
+
+F. Thick textures and space
+
+G. Agitated and calm
+
+
+
+The improvisation can be examined in an even larger context. What is the overall shape and character? What musical mechanisms help determine the contour?
+
+VIII. Overall Character
+
+A. Agitated, calm, relentless, conversational, etc.
+
+B. What musical elements contribute to the overall mood?
+
+C. When is the high point of the solo? How is that achieved? D. Resolves conflict or not?
+
+E. What is attractive about the solo? sound? rhythm? melodic ideas? technical interest? formal? feeling?
+
+F. Harmonic vocabulary
+
+It is recommended that the following improvisation analyses be
+
+studied in conjunction with frequent listening to the recordings.
+
+
+
+SO WHAT: MILES DAVIS
+
+In the liner notes from the Kind of Blue recording session, Bill Evans described the tune So What as “a simple figure based on 16 measures of one scale, 8 of another and 8 more of the first.” Miles Davis did not base his So What improvisation on “scale running.” Without the harmonic framework of traditional harmony, Davis chose to develop his ideas using motivic devices including: repetition, fragmentation, sequencing, and diminution. Davis improvised two thirty-two measures choruses employing two major themes, one for each chorus with some overlap, and referred to both themes in his closing statement.
+
+Davis introduced theme 1 in m.2 after a initial “sigh” motive. Theme no. 1 can be divided into three parts as indicated by the lower case letters a., b., and c. The theme is a palindrome1 with an additional note at the end. The rising fragment of a. was balanced by the falling fragment of c. Davis sequenced the theme in mm.4-7. The fragment c. was saved for the end of the phrase as Davis worked primarily with fragments a. and b. Fragment b. was transposed up a diatonic third in m.6. Fragment c. was rhythmically displaced to end on the upbeat of beat four in m.7. The D was repeated up an octave to bridge the first A section with the second and recalls the initial “sigh” motive.
+
+
+
+18.1
+
+
+
+& c Ó œ . I b. b. Sequence: Theme 1: j œ œ Œ Œ Œ Ó ‰ j œ . œ œ œ œ œ ˙ . œ. œ- œ. œ œ
+
+1 c. a.
+
+a.
+
+
+
+& œ œ. œ œ œ Seq. cont.: b. b. b. > œ œ œ. œ œ X . œ œ œ œ Ó œ J œ œ œ œ œ œ > . c. a. a.
+
+
+
+Fragment b. occurred inverted in m.10 and was answered by fragment c. The pitches of c. were changed, but the general shape (descending, ending with repeated note) remains unchanged. This occurrence alone may be difficult to hear, but in conjunction with numerous appearances of fragment c. at the ends
+
+
+
+1 A word, phrase, verse, or sentence that reads the same backward or forward. Examples: radar, refer, civic, deified, rotator, Poor Dan is in a droop.
+
+of phrases the relationship becomes clear. The inversion of b. returned in m.14 transposed up a step
+
+from m.10 and again was answered by fragment c. Fragment c. was preceded by triadic material in m.13: # the E a leading tone to F, a passing tone (G), A and the leading tone C . These two phrases in the second A section are symmetrical.
+
+
+
+b. inverted . œ>
+
+& J œ. œ œ (1/2 V) 3 œ^ œ Œ Ó Œ ∑ œ ˙
+
+c.
+
+
+
+& Œ ‰ j # œ œ œ œ œ œ Œ ∑ J b. inverted œ. . œ .œ
+
+3 œ œ œ œ . œ œ. c.
+
+
+
+Section B began with a. transposed a tritone away from its first occurrence in m.3. A scale passage that
+
+may suggest fragment a. followed. The line ended with fragment c. again, up a half-step from its last ap-b pearance in m.15. Another scale passage followed that included the unusual leap of a tritone (D-A ) in m.23. This phrase, as all preceding phrases, ended with fragment c., this time transposed up a perfect fifth higher than in m.15. The pitches (D and A) are the same as those in m.3 and m.7, but inverted and the rhythmic value of the repeated notes is augmented
+
+
+
+& Œ b œ œ œ ˙ b œ b œ b œ b a. c. > b œ œ œ b b . ¿b œ. œ b ¿ Œ œ b œ b
+
+7 b> œ œ > > > œ > ¿
+
+
+
+& Ó # œ^ # œ b œ œ œ œ b b œ n œ ‰ j j œ œ b c. c. b> œ . b . b œ œ b œ œ œ œ> b> œb œ>
+
+1 b> œb œ œ >
+
+
+
+& c. > (1/2 V) œ Œ Ó Ó Ó ˙ œ œ ‰ œ œ. œ. J > œ œ> œ
+
+5
+
+
+
+The inversion of fragment b. returned in m.30 answered by fragment c. Fragment c. occurred with the same pitches in m.25 and m.31. This short idea signaled the end to the first chorus.
+
+
+
+& Ó Ó Ó ˙ b. inverted Theme 2: c. ˙ ˙> œ> œ œ
+
+œ. œ
+
+9
+
+The second chorus is an ideal structural point to introduce a second theme. Davis chose a secondary theme that contrasted in many ways to the theme no. 1. Theme no. 1 was introduced between the pitches of D and A; theme no. 2 is between C and G in an upper register. Theme no. 1 was rhythmically active with eighth note subdivisions; theme no. 2 floated above the rhythm section using notes of longer values. Theme no. 2 anticipated the second chorus and is answered in mm.34-35. Theme no. 2 was stated again in the lower register in mm.36-37 and was answered in mm.38-39 similarly to mm.34-35. An inverted fragment b. appeared to be a part of the answer to theme no. 2.
+
+
+
+& œ ‰ œ . ˙ ˙ J II Theme 2: b. inverted Theme 2 . œ-w œ . œ . down octave: œ œ J
+
+3 Theme 2 answer
+
+
+
+& T2 down octave T2 answer in upper octave: . (1/2 V) œ . œ œ (1/2 V) œ^ œ Ó Œ œ œ œ œ Œ ˙ # œ œ ˙ J 3
+
+7 b. inverted
+
+
+
+The second A section of the second chorus began with a bluesy response to theme no. 2. The first two short phrases end with fragment c. of theme no. 1. It is as if Davis wanted to remind the listener of the first theme before further development of the second theme. The phrase in mm.45-47 which is nearly identical to the sequence that occurred in mm.4-7 was an additional reminder of the material of theme no. 1.
+
+Bluesy response
+
+
+
+& œ . (1/2 V) (1/2 V) j œ Œ ‰ j ∑ b œ œ œ œ. . œ œ œ> œ> œ œ œ
+
+1 c. c.
+
+
+
+Sequence of T1. Echoes mm.4-7: T2 up half-step: b. b. b. b œ j ‰ j œ> œ œ œ j Ó Œ & œ œ œ. œ œ . œ œ . œ ¿ œ . ¿ œ œ > >
+
+5 a. a. c.
+
+Having reacquainted the listener with theme no. 1, Davis continued the development of theme no. 2. At section B of the second chorus Davis played theme no. 2 up a half-step. The answer in the lower octave, in mm.50-51 was filled in with passing tones. A short passage (mm.53-54) that recalled fragment a. of theme no. 1 ended with theme no. 2 transposed to another pitch level in m.55.
+
+
+
+& œ . T2 up half-step: T2 with PTs down octave: œ ˙ . b œ j b œ Œ ‰ J œ J b . œb. œ ¿ œb œ œ œb Ó œ>
+
+9
+
+& b b œ b Ó œ . b œ œ œ œ b œ œ œ ‰ Jœb ‰ J b a. T2 transposed: > > b œ œ œ œ œ œ
+
+œ b . Ó J > œ >
+
+3 a. a.
+
+Davis anticipated the last section of the chorus with a return of theme no. 2 in the original key. The answer in m.59 was rhythmically more active than previously heard. A response grew out of the theme no. 2 answer that included the inverted fragment b. and fragment c.
+
+
+
+T2 b. inverted T2 answer ˙ j ˙ ˙ œ. œ ˙ œ . œ œ œ œ œ> œ œ œ œ
+
+& .
+
+7
+
+c.
+
+A concluding paragraph of a well written essay sums up the major points discussed in the exposition and body. Davis seemed to follow this model and refers to both themes in his concluding line. The line begins with fragment a. as if to restate the sequences found in mm.4-7 or mm.45-47. Theme no. 2 recurred in m.63, and then Davis played the remainder of theme no. 1 ending with a rhythmic augmented fragment c.
+
+
+
+& œ œ œ œ œ > œ Œ Ó ‰ j b Œ Ó # œ> ˙ T2 j œ œ . œ> œ œ œ œ # œ- œ > > > œ-.
+
+1 c. a.
+
+EXCERPTS from SO WHAT
+
+Separating individual motives and themes, the component parts of the whole improvisation, makes them easier to trace, examine and compare their characteristics. Theme no. 1 is shown with its three fragments in ex. 18.2.
+
+18.2
+
+Theme no. 1 Fragment a. Fragment b. Fragment c.
+
+
+
+& Œ œ œ œ œ . œ . œ œ œ . Œ Ó j j j j . œ œ œ œ œ œ- œ.
+
+2
+
+The “M” shaped palindrome structure of theme no. 1 is clear as illustrated in ex. 18.3.
+
+18.3 Theme no. 1 as a Palindrome
+
+
+
+& w w w w w Davis began developing theme no. 1 by repeating the first two fragments, transposing fragment b. and returning to the complete theme in this phrase from mm.4-7.
+
+18.4 Repetition of theme no. 1 fragments from mm.4-7.
+
+
+
+& ‰ j œ X . œ œ œ œ œ œ œ œ œ b. b. b. b. >
+
+œ œ. œ œ œ J œ œ œ œ œ œ œ > .
+
+4 a. a. a.
+
+c.
+
+Forty-one measures after mm.4-7, Davis recalled and played almost the exact phrase in mm.45-47.
+
+18.5 Repetition of theme no. 1 fragments from mm.45-47
+
+
+
+& ‰ j œ> œ œ œ j œ œ œ. b. b. b. j
+
+¿ œ œ œ . œ œ . œ . ¿ œ œ > >
+
+4 5 a. a. c.
+
+Twelve phrases in the improvisation ended with fragment c. This recurrence of material unified the improvisation more than any other element. The first two occurrences were almost identical, both ended on an upbeat and both used the dominant falling to the tonic. The third occurrence in m.12 was a bit disguised with smaller intervals and augmented rhythmic values. In m.15, the rhythmic values of fragment c. were closer to the original although the interval was slightly diminished. MM.21-22 recalled the fragment heard in m.15, but up a half-step. The original pitches, though inverted, returned in the two occurrences at mm.24-25 and mm.30-31. Davis created a rising step progression with the endings of the three phrases in mm.41-47. Each phrase ended with fragment c. and each fragment was a step higher than the previous (mm.41, 43 and 47.) The fragment from mm.60-61 used the same pitches as that of m.47. Davis ended the improvisation in mm.64-65 with the original pitches, the dominant and tonic, but the rhythmic values were doubled.
+
+18.6 Twelve occurrences of fragment c. as phrase endings
+
+
+
+& œ & & œ & œ ˙ œ œ œ Œ j j 3 œ œ œ œ œ
+
+3 8 12 16
+
+
+
+& œ j j œ œ ˙ œ œ œ b ¿ & & & . J J œ œ œ b œ œ
+
+25 31
+
+21 41
+
+
+
+& œ j j œ œ . œ œ œ œ œ . œ & & J J & œ œ œ
+
+43 65 61 47
+
+At the midpoint of the two chorus improvisation after developing one theme and its fragments for the first half, Davis introduced a contrasting second theme. Theme no. 2 floated while the first was more rhythmically active. Theme no. 1 was primarily constructed with the notes of a D minor chord and the second was based on the upper extensions, the 7-9-11, or a superimposed C major triad over the D dorian. Davis repeated theme no. 2 with the first two pitches transposed down an octave. Theme no. 2 returned anticipating the B section in m.48. The triadic shape of the answer was disguised with passing tones. A short reference to the triadic theme no. 2 occurred in mm.54-55. Davis anticipated the last A section with another return of theme no. 2 in m.56. Theme no. 2 recurred one last time in m.63 as a part of the last phrase, a summary including material from both themes.
+
+18.7 Occurrences of Theme no. 2
+
+
+
+˙ b. inverted . œ-w œ . œ . œ œ
+
+& Ó œ ‰ .œ J J
+
+33
+
+
+
+Ó œ Œ œ œ œ œ œ^ œ . œ œ (1/2 V) .
+
+& ˙ ˙ J 3
+
+37
+
+
+
+& Ó Œ b . œ œ œ ˙ . b œ b œ J œ J b . œb. œ ¿ œb œ œ œb
+
+49
+
+
+
+& b œ œ b . Ó œ J
+
+55
+
+
+
+& Ó œ œ œ œ ˙ ˙ j . ˙ œ œ œ ˙ œ . œ œ
+
+57
+
+
+
+18.8 Last phrase of improvisation as summary of all thematic materials
+
+
+
+& ‰ j œ Ó œ œ œ œ # œ œ œ œ> œ b # œ> ˙ œ œ . Œ Theme no. 2 c. j > œ- œ > > . œ-
+
+62 a.
+
+
+
+OVERVIEW of THEMATIC MATERIAL
+
+The charts below provide a overview of the thematic material in the Davis improvisation.
+
+FIRST CHORUS
+
+A (mm.1-8) A (mm.9-16) B (mm.17-24) A (mm.25-32) Theme no. 1, fragments Fragment a., Fragments a., c., & Fragment a., a., b., & c. inversion of b. inversion of b. inversion of b
+
+SECOND CHORUS
+
+A (mm.33-40) A (mm.41-48) B (mm.49-56) A (mm.57-64) Theme no. 2, Theme no. 1, Theme no. 2, Theme no. 2, inversion of b., frag- fragments a., b., & c. fragment a. inversion of b. ment of Theme 2 Summary of all ideas in
+
+the last phrase:
+
+(mm.62-65)
+
+Without a harmonic progression, this modal improvisation included no guide-tones or outlines. There were no instances of exotic scales or harmonic substitutions. Davis developed two main themes and their fragments using motivic devices including: repetition, fragmentation, sequencing, and diminution. This improvisation is an exceptional lesson in motivic development and economical construction. Miles was frugal with notes, which made it easier to see and hear the simple structures. Miles constructed a logical improvisation manipulating fragments of his themes like Picasso in an analytical cubist painting.
+
+ALL BLUES: CANNONBALL ADDERLEY
+
+Cannonball Adderley used several recurring musical elements in this improvisation. These elements and their transformations helped create a coherent organization. The form is a modal blues. The material used to construct the entire improvisation was introduced by Adderley in the first four measures. He began with extended arpeggios in thirds using a rhythmic motive that recurred with variations. A bluesy motive and a bop figure resembling outline no. 3 followed. Cannonball showed his wonderful sense of balance in this solo. Flurried passages were answered with simple swinging eighth note passages, such as the iteration device in mm.28-30 and mm.37-38. Modal passages were contrasted and balanced with bluesy or be-bop figures. Extended arpeggios, leaping almost two octaves contrasted with measured trill figures that restrained the melodic motion. Recurring rhythmic motives lent a continuity to the material even when the pitch content changed. Outline no. 3 lent continuity in form and structure to lines with much rhythmic variety. The rhythmic vocabulary ranged from relaxed, simple eighth notes lines to flurries of sixteenth notes and sixteenth note triplets. Certain areas of the form were treated the same, as if Adderley conceived the passages as a certain mood or character beyond just the harmonic implications. Many phrases ended with the bop outlines. Almost every chorus ended with an ethereal phrase avoiding harmonic and rhythmic clarity.
+
+A rhythmic motive (R1) was introduced in the first phrase. Two eighth notes on the downbeats emphasized the strong beats of one and four, creating the duple meter ( 6 ). The pitches suggested an extended
+
+4
+
+tertian (1-3-5-7-9-11) G chord. A bluesy 4-3-1-7 idea answered followed by a bop sounding figure that eventually Adderley developed into outline no. 3. The 4-3-1-7 shape was the first item to be developed as Adderley sequenced it over the C7 in mm.5-6.
+
+18.9
+
+
+
+& 4 Œ œ œ 6 Ó . Ó I Rhythmic motive 1 (R1) G7 4-3-1-7 Motive œ œ Œ œ œ œ Œ œ œ œ Œ œ œ œ Œ
+
+1 œ œ œ œ # œ œ œ œ œ œ
+
+7 9 11 9 7 5 3 1
+
+Bop figure: 4-3-1-7 motive developed
+
+
+
+& œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ 3 C7 ˙ . j b œ œ b œ . œ ˙ ‰ Jœ œ œb œ
+
+3
+
+
+
+The upper extensions returned over the G7 as Adderley emphasized the 7-9-11 of G7. The rhythm (R2) was related to R1 but stressed beats one, three and five. The accents of R2 suggested a triple ( 3 ) instead
+
+2
+
+of the duple meter ( 6 ). The bop figure returned to end the phrase. Adderley treated the last four
+
+4
+
+measures of the first chorus with a harmonic and rhythmic vagueness that created an ethereal mood. R2 returned in the last two measures of the form.
+
+
+
+& œ œ Œ œ œ Œ œ# œ œn G7 Ethereal section: R2 D7 Bop figure 3 3 3 œ œ œ . b œ œ ≈ j œ œ œ Œ Œ Œ # œ œ œ œ œ œ N œ œ # œ. œ œ
+
+
+
+E b R2 7 D7 G7 # œ b œ b j œ œ œ œ œ b r b Œ œ œb Œ œ œ œ
+
+& # œ œ œ ‰ J # ‰ œ œ n œ n œ œ œ Œ Œ Œ œ œ
+
+0
+
+
+
+Another variation of R1 occurred in mm.13-14 at the beginning of the second chorus using only the two eighth notes on the down beats. The melody emphasized the upper extensions (9 & 13) and recalled the bluesy motive. A flurry of notes, G mixolydian scale with two chromatic passing tones, led to the recur-
+
+ring bop figure. This time the figure was recognizable as outline no. 3. A chromatic line was suggested # n n within the outline: (D-C-C-B ). Adderley answered with a static measured trill as a contrast to the vigorous outline figure.
+
+
+
+II Bop figure: G7 4-3-1-7 motive 5
+
+& œ Œ Œ Œ œ œ œ outline no. 3 œ œ Œ Œ ‰ j œ œ œ œ œ œ œ œ # œ œ œ
+
+3 # œ # œ œ n œ œ # œ œ œ œ œ œ œ . R3
+
+
+
+Measured trill: Measured trill: C7
+
+
+
+& œ œ b Œ Œ b œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ ˙ œ œ œ œ œ œ œ œ œ œ 3 3 3 3
+
+6
+
+The static measured trills were abandoned for the chromatic and rhythmically exciting line in mm.19-20. Outline no. 2 was followed by outline no. 3 and a arpeggio of the upper extensions (7-9-11-13-R) of the G7 chord. The sixteenth notes provided a rhythmic contrast, and the wide range of the line (almost two octaves) contrasted with the static nature of the previous measured trills.
+
+G7 Upper ext. 3
+
+
+
+& œ œ 3 3 œ ˙ j ‰ œ œ œ œ œ œ # œ œ œ n œ œ œ œ œ œ œ b œ œ n œ œ b œ œ œ
+
+# œ œ œ œ œ œ œ œ 3
+
+G7 7 9 11 13 R Outline no. 2 Outline no. 3
+
+
+
+& w w w w w w w w w w 9
+
+
+
+An ethereal feeling was again created on the last four measures of the form. Adderley recalled R3 and the bluesy 4-3-1-7 motive in the closing measures of the second chorus.
+
+
+
+1 & D7 b E7 D7 Ethereal section: œ œ j j ‰ J ‰ b œ œ œ ‰ œ œ œ b b œ n œ œ b œ # œ b œ œ œ b œ œ
+
+
+
+G7 3 4-3-1-7 Motive 3 œ œ œ # œ œ
+
+& Œ œ Œ œ œ Œ œ œ Œ œ œ œ jœ .œ
+
+3
+
+R3
+
+
+
+The measured trill returned at the top of chorus three. It was answered by a lengthy flurry of sixteenth # n n notes that included outline no. 3, with the internal chromatic implications (D-C-C-B ), and ended with the extended tertian arpeggio.
+
+
+
+& Œ œ œ œ ˙ III G7 Measured trill: 3 œ œ œ œ œ œ œ œ œ ˙ # œ œ Œ ‰ J n œ œ œ# œ
+
+5 3 3
+
+
+
+Upper Extensions
+
+
+
+& œ œ œ œ 3 œ . b œ œ œ œ œ Œ Œ œ b œ œ œ # œ œ œ œ œ œ œ œ œ œ œ œ # œ œ œ œ 3 n œ œ œ œ œ
+
+5 7 9 11 13 R Iteration:
+
+
+
+Outline no. 3 w w w wn w
+
+&
+
+7
+
+As a contrast to the sixteenth notes, Adderley played a repeated eighth note line. These repeated notes are called iteration. Rhythmic variation no. 4, occurred in m.31 featured a slightly diminished version of the pair of notes found in the other rhythmic variations. Rather than the two eighth notes of R1-3, the
+
+pair were the first two notes of an eighth note triplet. The ethereal section returned with ambiguous float-# # ing rhythms and distant notes such as the C , the 11 of G7 in m.35. The last two measures contained a return to R3 and the measured trill. The melodic material that began the fourth chorus again suggested the upper extensions (5-7-9-11) of the G7 chord.
+
+
+
+& Œ Œ C7 Iteration sequence: G7 3 3 œ œ œ œ œ œ œb œ
+
+œ œ œ œ œ r œ œ œ b œ œ œ ‰ œ œ œ œ œ œ œ œ œ
+
+9 œ œ
+
+R4
+
+
+
+2 & D7 b E7 3 Ethereal section: œ œ b œ œ D7 œ b ˙ b Œ ‰ b œ œ œ œ Œ Œ Œ œ b œ œ œ œ œ œ œ œ J b b œ . b œ œ œ
+
+
+
+# G7 3 j œ œ œ
+
+& œ Œ œ œ œ œ œ measured trill Œ Œ Œ ‰ œ œ œ œ Œ # œ
+
+5 R3
+
+
+
+Adderley played another iteration sequence at the beginning of chorus four. Outline no. 3 returned
+
+paired with an arpeggio that emphasized the upper extensions (5-7-9-11-13) of G7. The internal chro-# n n matic implications (D-C-C-B ) were again implied in outline no. 3.
+
+
+
+IV G7 Outline no. 3 3 3 Extensions # œ œ œ œ œ œ œ œ œ b œ œ œ œ œb œ
+
+& Iteration sequence: ‰ j œ œ œ œ œ œ b œ œ œ œ œ œ œ œ œ œ # œ œn œ œ
+
+5 7 9 11 13
+
+
+
+& w w w
+
+n w w
+
+7
+
+
+
+The line in m.40 suggested the tertian extensions (7-9-11-13) and at the same times has a blues feeling b n due to the D-C and the B-G. R1 returned in mm.61-62 with an inserted measured trill.
+
+C7 3 3
+
+
+
+& œ ‰ œ œ œ œ œb œ œ b œ Œ œ œ œ Œ œ b œ œ œ œ œ œ œ œ œ œ œ Œ œ œ œ # r œ 0 Measured trill R1
+
+
+
+R1 continued through m.62 and led to another occurrence of outline no. 3 which Adderley again paired with the upper extension arpeggio. The rhythmically diminished pair of notes from R4 were used again in m.65. The note pairs were played with progressively larger rhythmic values in mm.65-66. In m.65, the pair of notes were the first two notes of an eighth note triplet; on the downbeat of m.66 they return to a pair of eighth notes; and at the end of m.66 they have become two quarter notes. The improvisation
+
+ended with one last reference to outline no. 3 with the suggestion of the internal chromatic line, with a n missing the D .
+
+
+
+& G7 Upper extension D7 R1 3 3 3 j 3 œ œ œ œ œ œ œ œ 3 ‰ œ œ ‰ œ œ œ œ Œ œ œ œ œ œ Œ œ œ œ œ œ œ œ J J # œ œ œ œ œ œ
+
+
+
+Outline no. 3 7 9 11 13 Fragment of R4 w w w
+
+& w w
+
+3
+
+
+
+& b œ E b œ 7 D7 G7 b œ Œ ‰ œ œ œ # œ Œ ‰ j œ œ ‰ j . œ ˙ J œ œ œ# œ œ œ œ # œ œ
+
+G7
+
+
+
+& w w ¿ w w 6
+
+
+
+EXCERPTS from ALL BLUES
+
+
+
+RHYTHMIC MOTIVES
+
+18.10a R1
+
+
+
+& 4 Œ œ œ œ œ Œ œ œ œ Œ œ œ œ 6 Ó . Ó I G7 Œ œ œ œ Œ
+
+1 œ œ œ œ œ œ œ œ
+
+18.10b R1 at m.41 18.10c R1 at m.43
+
+
+
+& œ œ & œ œ Œ œ œ œ œ œ b œ œ Œ Œ ‰ œ C7 G7 3 j
+
+# œ œ œ
+
+1 3
+
+
+
+18.11a R2 Implies triple meter ( 3 6 ) instead of duple meter ( )
+
+2 4
+
+
+
+6 œ 1 2 œ œ œ œ
+
+4 œ œ œ œ œ œ œ œ œ œ œ œ
+
+
+
+2 3 ˙ ˙ ˙ œ œ œ œ œ œ œ œ œ œ œ œ
+
+
+
+1 2 3
+
+18.11b R2 in mm.7-8
+
+G7
+
+
+
+& œ œ Œ œ œ Œ œ œ # œ n œ œ œ
+
+8
+
+18.11c R2 in mm.11-12
+
+
+
+& œ # G7 œ b œ Œ œ œ b Œ œ œ œ œ
+
+œ
+
+12
+
+
+
+18.12a R3 in mm.13-14 18.12b R3 in mm.23-24
+
+II 3
+
+
+
+& œ & œ œ œ Œ Œ Œ œ œ œ œ œ œ jœ .œ œ G7 G7 œ Œ Œ Œ œ œ Œ
+
+3 3
+
+
+
+18.12c R3 in mm.32-33 18.12d R3 in mm.35-36
+
+D7 G7
+
+
+
+2 & # œ Œ Œ Œ œ œ œ œ œ œ œ Œ Œ Œ œ & œ œ œ œ Œ b œ . b œ œ œ 5
+
+
+
+18.13a R4 in m.31
+
+G7 3 3
+
+
+
+& œ œ œ œ œ ‰ œ œ œ œ œ
+
+1
+
+18.13b R4 fragment in m.45
+
+
+
+& D7 b E 3 3 3 b œ œ œ ‰ œ 7 D7 G7 œ œ œ œ œ Œ œ œ b œ Œ ‰ œ œ œ # œ œ J J J
+
+
+
+OUTLINE EXAMPLES
+
+18.14a Outline no. 3 in m.4 18.14b Outline no. 3 in mm.7-8
+
+3 G7
+
+
+
+& œ œ œ œ & œ œ œ œ œ # œ n # œ n œ œ œ œ œ
+
+4 8
+
+
+
+18.14c Outline no. 3 in mm.15-16
+
+
+
+& œ œ œ œ œ œ n œ # œ œ œ œn œ œ œ œ
+
+16
+
+18.14d Outline no. 3 from another improvisation
+
+
+
+& Œ œ œ b œ œ b œ œ b œ œ œ b œ Bb b m 7 E7 3 3
+
+œ œ œ œ # œ
+
+
+
+18.14e Outline no. 3 at the end of the improvisation
+
+
+
+& œ ‰ j . œ ˙ œ œ # j
+
+œ n œ œ œ œ œ œ #
+
+44
+
+
+
+& œ œ ¿ n œ œ
+
+
+
+OUTLINE EXAMPLES FOLLOWED by EXTENDED TERTIAN ARPEGGIOS
+
+18.15a Outline no. 2 & no. 3 in mm.19-20
+
+3 3
+
+
+
+& Œ œ ˙ œ œ œ œ œ # œ œ œ n œ œ œ œ b œ œ œ n œ œ œ œ œ œ
+
+20
+
+
+
+& œ œ œ œ œ œ œ œ œ œ
+
+
+
+18.15b Outline no. 3 in m.27
+
+
+
+& œ œ œ œ œ œ # 3 œ . œ œ Œ
+
+œ œ œ œ œ œ œ œ œ œ # œ œ œ œ n œ œ œ œ œ
+
+28
+
+
+
+& œ œ œ œ œ œ œn œ
+
+
+
+18.15c Outline no. 3 in mm.38-39
+
+
+
+& œj 3 3 œ # œ œ œ œ œ œ œ œ œ œ œ œ # n œ œ œ œ œ œ
+
+
+
+& n œ œ
+
+œ œ œ 39
+
+
+
+18.15d Outline no. 3 in mm.43-44
+
+
+
+& œ j 3 œ œ œ œ œ œ œ œ œ œ œ œ œ œ
+
+44
+
+& œ œ œ
+
+œ œ
+
+
+
+EXTENDED TERTIAN ARPEGGIOS
+
+18.16a G mixolydian: scale 18.16b Extended tertian arpeggio
+
+
+
+& w w w w w w w w w w w w w w w w
+
+R 2 3 4 5 6 7 R R 3 5 7 9 11 13 R
+
+18.16c Extended tertian arpeggio at the beginning of the improvisation
+
+G7
+
+
+
+& œ œ œ œ Œ œ œ œ Œ œ œ œ Œ œ œ œ Œ œ œ 1 œ œ œ œ ˙
+
+
+
+& w w w w w w w w
+
+7 9 11 9 7 5 3 R
+
+18.16d Other extended tertian arpeggios throughout the improvisation
+
+
+
+3 œ œ ˙ œ . œ #
+
+& œ œ œ œ Œ 3 œ œ œ j & œ œ œ œ & œ œ œ œ
+
+œ
+
+21
+
+7 9 11 13 R 28 39 7 9 11 13 R 5 7 9 11 13
+
+
+
+& œ œ œ œ œ œ œ
+
+44 7 9 11 13
+
+4-3-1-7 BLUES FIGURE
+
+18.17 4-3-1-7 Blues figure throughout the improvisation
+
+
+
+& b œ . œ œ ˙ & C7 3 ˙ . œ j ‰ Jœ œ œb œ
+
+œ œ œ œ œ œ œ œ
+
+4 5
+
+
+
+3
+
+
+
+& œ œ œ œ œ œ Œ & œ œ œ œ jœ .œ
+
+44
+
+14
+
+MEASURED TRILL FIGURE
+
+18.18 4-3-1-7 Measured trill figure throughout the improvisation
+
+C7 3 3 3 3
+
+
+
+& œ œ œ œ œ œ œ œ œ œ b Œ Œ b œ œ œ œ œ œ œ œ œ œ œ œ œ ˙ œ œ œ œ œ
+
+17
+
+
+
+œ 3 3 & J
+
+& œ œ œ œ œ œ œ b œ œ 3 3 œ œ œ œ œ œ œ œ œ ˙
+
+26
+
+42
+
+ITERATION
+
+18.19 Iteration throughout the improvisation
+
+
+
+& b œ œ œ œ œ œ Œ Œ œ œ œ œ œ œ b œ r b œ œ œ œ œ œ œ œ œ œ œ œ œ 29
+
+
+
+G7
+
+
+
+& œ œ œ j b œ œ œ œ œb œ œ
+
+œ œ œ b œ œ
+
+29
+
+
+
+ETHEREAL FLOATING VAGUENESS
+
+18.20 Ethereal section at the end of first chorus
+
+
+
+D7 b E7 D7 G7 œ œ œ . # œ œ≈ b Œ œ œb Œ œ œ œ
+
+& N œ œ # œ . œ‰ J# ‰ œ œ n œ œ œ œ Œ œœ b œ 3 œ b œ j j b r œœ œ œ n b
+
+œ
+
+9
+
+18.20b Ethereal section at the end of second chorus
+
+
+
+& ‰ J j b œ œ œ ‰ œ ‰ œ œ œ œ b b œ D7 b E7 D7 G7 œ œ j
+
+œ œ œ n œ # œ b œ œ b œ b œ
+
+21
+
+
+
+18.20c Ethereal section at the end of third chorus
+
+
+
+& ‰ J j b œ œ œ ‰ œ ‰ œ œ œ œ b b œ D7 b E7 D7 G7 œ œ j
+
+œ œ œ n œ # œ b œ œ b œ b œ
+
+32
+
+PHRASE CONTENT
+
+
+
+FIRST CHORUS ‘
+
+Extended tertian arpeg- 4-3-1-7 Motive Bop Figure gios using Rhythmic related to outline no. 3 Motive no. 1 (R1)
+
+1 ‘
+
+4-3-1-7 Motive R2 derived from R1 Bop Figure
+
+5 ‘
+
+Ethereal Section Rhythmic Motive no. 2 R3
+
+(G harmonic minor)
+
+9
+
+
+
+SECOND CHORUS ‘
+
+R1 Scale with chromatic Bop Figure 4-3-1-7 Motive passing tones Outline no. 3
+
+1 3 ‘
+
+Measured trill Outline no. 1 connects Outline no. 3 /extended
+
+to next measure tertian arpeggio
+
+1 7 ‘
+
+Ethereal Section R3 4-3-1-7 Motive 2 1
+
+
+
+THIRD CHORUS ‘
+
+Measured trill figures Extended bop figure Upper extension arpeg-
+
+gio
+
+2 5
+
+Relaxed motive using it- R4
+
+eration
+
+2 9 ‘
+
+Ethereal Section R3
+
+(G harmonic minor)
+
+3 3
+
+FOURTH CHORUS
+
+Iteration idea returns Outline no. 3 Extended arpeggio Bluesy ending 3 7
+
+R2 Trill figure added to Outline no. 3 ends with
+
+rhythmic Motive no. 2 extended arpeggio
+
+4 1
+
+R4–Rhythmic activity R3 Outline No. 3 winds down
+
+4 5
+
+It should be apparent from these transcriptions that constructing improvisations is more that playing the correct chords and scale tones. Cannonball Adderley introduced at the beginning of the improvisation a few musical elements that recurred transformed and varied to create a coherent organization. A rhythmic motive recurred in several forms. Adderley implied several bop outlines and extended tertian arpeggios over this modal framework and often linked the two elements. The improvisation was balanced by contrasting rhythms, textures, moods, subdivisions and implied metric divisions.
+
+BLUE in GREEN: JOHN COLTRANE
+
+John Coltrane contributed so much to jazz from the complex harmonic passages in Giant Steps and Countdown to the modal improvisations and beyond. This improvisation was chosen for its simplicity. The short ten measure melodic line was constructed primarily from a single step progression elaborated with octave displaced notes and rapid scale passages. The melody is shown on the top line and the implied step progression on the bottom. The step progression often adheres to voice leading principles.
+
+
+
+Coltrane leapt a perfect fifth to the An which began the descending step progression. The line returned n n to A on beat three after moving to surrounding tones below and above to further embellished the A .
+
+There was a 4-3 suspension on the D minor chord. Another octave leap suggested a G7 preceding the n b Cm7 so that the F sounds like the seventh resolving to the third (E ) of Cm. The octave displacement b b n continued and the seventh of F (E ) resolved to the third of B (D ) completing a descending scale that n n # began on A. The step line was octave displaced again as the D leaps up to the C , the 9 of the A7.
+
+
+
+18.21 b b Gm 9 b 9 b b 9 A7
+
+
+
+& c ≈ r b œ . . r œ œ œ œ 13 Dm9 Cm7 F7 B maj7 A7 13 3 r œ œ œ . œ œ œ œ œ œ œ œ œ b œ œ œ œ . œ œ œ
+
+
+
+& b ˙ c ˙ ˙ œ œ ˙ b ˙ ˙ ˙
+
+1
+
+
+
+A secondary step line was introduced in m.3 which continued briefly through m.5 (F to E). Coltrane played an F triad over the A7 in m.3 and the Dm7 in m.4. The F triad works as a triadic superimposition
+
+for many of these chords and Coltrane seemed to be using these common tones to provide melodic b b # continuity. The F triad creates a Gm11 over the Gm7; it is the 5-7-9 of the B maj7; it supplies the 13 and n
+
+9 over the A7; and is the 3-5-7 of the Dm7 chord. The descending step line continued from the C down n n n
+
+to B , the ninth of Am7, to the fifth of Dm (A ), and came to rest again on the A as the ninth of Gm7 in n m.6. A broken arpeggio octave displaced the A to the lower register for the A7. Coltrane used the as-n cending D melodic minor scale to bring the line back up the octave to the A again. Note that he used a n b n b B when ascending and at the top a B . The B helped the line ascend and the B brought it back down n to the A .
+
+
+
+& bDm 7 b b 99 E7 Am9 Dm9 Gm 9 A7 3 œ 3 6 ≈ œ n œ œ œ b œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ .œ œn œ# œ œ œ œ
+
+
+
+& n œ ˙ ˙ ˙ œ ˙ b w œ . j
+
+. œ ˙ œ
+
+
+
+The B b b n n , the 9 of A7 resolved as expected to the A , the fifth of Dm. The A was reinforced by the D min nor arpeggio and then moved down a step to G , the fifth of Cm7. The first step progression ended here n with a leap of a perfect fifth to a D . The improvisation began with perfect fifth leap. A new step progression began on the D. The D was surrounded by diatonic neighbor tones (D-Eb-C-D) over the F7, yet the b placement in different octaves disguises the close intervallic relationship. The E , as the seventh of F7 b resolved to the third of B . As with many improvisations in a bop style, which this piece is not, Coltrane b played a 3-5-7-9 arpeggio over the B maj7 chord. This arpeggio recalled the melodic shape from m.3. b # b n The arpeggio octave displaced the step line again and the C and B , the 9 and 9 of A7 resolved to A , the fifth of Dm7. Coltrane played scale passages over the A7, this time strictly playing D harmonic mi-
+
+nor. D ascending melodic minor returned in m.9 over the Dm7. The step line continued through the G # b n and F, the 9 and 9 of E7 resolved to E , the fifth of Am7. This voice leading referred to the similar passage leading to the Dm7 in mm.8-9.
+
+
+
+& bDm 9 Cm 9 b b b 9 9 F7 B maj7 b Dm 9 b A7 13 E7 j 13 3 œ œ 5 r ≈ œ ‰ ≈ œ . œ œ œ œ œ . . œ œ œ œ œ œ b œ œ œ œ œ # œ œ œ œ œ œ œ # œ œ œ œ œ n œ œ œ
+
+
+
+& b œ b œ . œ œ j œ œ ˙ ˙ ˙ . œ ≈ œ œ b œ J œ œ œ . œ
+
+
+
+One skip interrupted the descending step line as Coltrane concluded this improvisation, fading away to almost nothing. Bill Evans then metrically modulated the piece to double time for the next soloist.
+
+
+
+Am9 Dm9 Gm 9
+
+
+
+0 & b Œ Ó œ œ œ œ . œ n b œ œ . œ # œ œ œ œ
+
+
+
+0 & b Œ Ó ˙ . œ œ œ . œ œ
+
+
+
+Coltrane’s melodic line over Blue in Green is profoundly expressive though only ten measures in duration. The simple underlying structure contributes to expressiveness as it gave him a logical framework to which he applied creative octave displacements, scale and arpeggio passages.
+
+
+
+FREDDIE FREELOADER: WYNTON KELLY
+
+Wynton Kelly played a short, simple, well constructed improvisation on Freddie Freeloader. One central element that makes this solo a classic was the groove; the soulful swinging feel from the beginning to the end. The most difficult element to describe or adequately discuss is that elusive quality called “feel.” It cannot be quantified, codified, indexed and cataloged. It can be experienced from listening to the recording. We are lucky to be living in the an age where recordings of jazz classics are plentiful and can be accessed from anywhere on the planet. Kelly constructed the improvisation using short, simple statements, built up to an emphatic two-handed blues testimony and finally restored a calm that prepared the entrance of Miles Davis.
+
+CONTRASTS
+
+Contrasts contributed to the success of this improvisation. An improvisation constructed out of a single device, no matter how interesting, becomes predictable and uninteresting. Here are some elements Kelly manipulated for contrast:
+
+• contrasted phrase lengths—short phrases & long phrases
+
+• contrast between blues generalization & harmonic specificity • contrast between simple triadic melodies & extended tertian melodies • contrasting accompanying approaches—simple inconspicuous independent left hand, left hand answering the melody, & emphatic left hand, accenting with the melody
+
+SOLO CONTOUR
+
+Kelly played four blues choruses. The improvisation began simply with short statements and ended with a simple descending scale. Each chorus gathered a little more steam until the climax in mm.36-40. There are highs and lows within each chorus, but each one propelled the improvisation to the climax. In the first and second chorus, almost identical material recurred (mm.7-12 and mm.19-24). The recurrence of almost identical phrases preserved continuity within the improvisation. Rather that repeat exactly what he played before, Kelly added rhythmic complexity (mm.19-20) and chromatic elaboration.
+
+The rhythm section reached cruising altitude in the third chorus and settled in to a comfortable groove (listen to the sidestick snare on beat two and Kelly’s later emphasis on beat four). Kelly testified with stylistic gospel blues lines and double stops. This was the last stage building to the climax in mm.36-40. The climax was effective in part because of the arrangement and timing of previous material. Had Kelly begun with emphatic statements then mm.36-40 would not have been perceived as climactic.
+
+PHRASE CONNECTIONS
+
+Kelly helped the listener follow his improvisation with carefully connected phrases. Guide tones (GT) occurred regularly at significant rhythmic spots. Phrases often began on a note or notes that ended the previous phrases. Rhythmic and melodic motives recurred transformed, though still recognizable, moving the improvisation to a logical conclusion.
+
+
+
+Kelly began with four very short statements based on the dominant rising and falling to the tonic, elab-n n b orated with various neighbor tones. The chromatic tones (E , G , & G ) are not heard as alterations of
+
+the dominants, rather as neighbor tones pointing to F. In m.5, after playing around the root and fifth of b b b n E 7, Kelly played the seventh and third identifying the E 7. The D resolved back to D in mm.7-8. The n b D in m.7 was surrounded by its upper and lower neighbors, and the B triadic material led back to the n b n lower D . An unembellished B arpeggio led to the guide tone A , the third of F7, in m.9, which Kelly ap-# proached with a chromatic leading tone, G . The leading tone/guide tone idea was sequenced for the b b E 7, and the emphasis on beat four of m.9 created syncopation. Kelly was careful to play D in m.10 to b b # comply with the E 7. The descending B arpeggio in m.11 yielded the upper tertian extensions (9-11-13) b # of the A lydian dominant sound. An arpeggio that again emphasized upper extensions (7-9-11-13) of b the A lydian dominant sound led to the top of the second chorus.
+
+Kelly’s left hand accompaniment was spare during this first chorus. Kelly played simple voicings using just the tritone, the third and seventh, of the dominant chords. The chords were played very softly and usually short; the only held chord occurred in the last measure of the first chorus. The chords were used to launch some lines and punctuate others, and primarily occurred in the spaces between the right hand lines.
+
+18.21
+
+
+
+& b I b B7 r œ œ b c b œ n œ ‰ j Œ Œ œ œ œ œ Œ œ œ œ # œ Œ n œ œ œ Œ b œ œn .œ œ Œ œ
+
+5 1 5 1 5 1 5 1
+
+
+
+& b b ‰ E b 7 œ . b œ > œ B 7 œ r b œ œ œ # œ œ . œ 3 œ œ # œ œ œ ‰ ‰ j b œ œ œ œb œ Œ ‰ œ œ œ œ œ œ . œ œ œ J J œ œ
+
+7 3 3 3
+
+
+
+& b b œ # b # # b (7-9-11-13) œ r 11 œ F7 #> œ œ œ œ œ œ œ#> œn E 7 A 9 # œ œ b œ œ œ œ> œ œ 3 œ œ . œ ‰ j # œ b œ œ œ œ œ œ Œ œ œ . b
+
+3 3 7 7 # 3 (9-11-13)
+
+
+
+Kelly played with the Bb n triad in the first phrase of the second chorus. The D was emphasized in m.13 # b preceded by its leading tone, C . The triadic arpeggio in mm.14-15 led to the guide tone A which began b b to point towards the E 7 chord in m.17. Kelly interrupted the resolution of the dissonant A to the con-b sonant G with the chromatic passage (all chromatic passing tones between F and B , the original notes b from m.1). Kelly clarified the E 7 sound by landing on the guide tone third preceded by its leading tone # b F , and leaping to the seventh, D . As a contrast to the preceding triadic shapes, Kelly played the upper b # extensions of the E 7 suggesting a lydian dominant chord with the 7-9-11-13 arpeggio that recalled ma-b b n terial from m.12. The guide tone D from mm.17-19 was resolved back to the major third of B (D ) in mm.19-20.
+
+
+
+The material heard in mm.19-24 was a transformation and development of the material heard in mm.7-b 12. The B triadic shape in m.29 was elaborated with sixteenth note subdivision compared to the triplet
+
+and dotted eighth notes of m.7. M.20 and m.8 are almost identical. Kelly reused the chromatic leading b tone the third of the F7 and the E 7 chords in mm.21-22 as he had done in mm.9-10. The descending b arpeggio over the A 7 chord in mm.22-23 recalled the similar arpeggio in m.11. An ascending arpeggio
+
+bridged the end of the second chorus to the top of the third as Kelly did in mm.12-13. Both of the first b choruses ended on the major third of B .
+
+The accompaniment style for the second chorus was the same as the first: sparsely punctuated left hand tritones, the only long note occurred in the last measure of the chorus.
+
+
+
+& b II b œ œ œ B œ 3 7 œ 3 œ œ œ # œ œ œ œ r œ œ # œ œœ œ # œ 3 b 3 œ œ œ # œ œ œ . ‰ j Œ œ Œ ‰ œ b œ œ œ œ œ œ œ J
+
+3 3 3 3 7
+
+
+
+& b b œ œ 3 œ œ Œ œ œ # œ œ œ œ œ œbœœ b r E 7 # œ 3 œ œ œ œ œ œb> b n b> œ œ GT: Db b GT: D B 7 3 n œ œ œbŒ œnœœœ
+
+œ œ œ œ ‰ Œ ‰ j œ œ œ œ #
+
+7 #
+
+3 7 (7-9-11-13) 7 3 3
+
+& b b # F7 b # ↓ b r 11 œ . œ œ E 7 A 9 œ œ # œ # œœ œœ œœ n œn œ b ¿ œ ‰ 3 œ . œ ¿ ‰ œ œ ‰ j . b œ œ b œ ˙ œ J J J
+
+1 #
+
+3 3 (7-9-11-13)
+
+
+
+The swinging groove intensified during the third chorus. Kelly emphasized beat four in mm.24-27 and b the side-stick snare responded emphasizing beat two. A B triad was the source for melodic material that b emphasized the major third (D) and dominant seventh (A ) in mm.25-28. A short repeated note rhyth-
+
+mic idea recurred several times in the chorus in m.26, m.28, m.29, m.31-32, and expanded in m.35. Kelly b b turned to the B minor blues scale in mm.28-30; the D in this phrase acted as the guide tone seventh of b b b n E 7 and the minor third of B minor blues scale. Kelly resolved the D back to D in mm.30-31. The
+
+double stops, 4-3 “amen” suspensions and bluesy elements give this chorus a gospel blues feeling. The # third of F7 was again emphasized in m.33. A lydian dominant sound was suggested by the 7-9-11-13 b arpeggio over the E 7 in m.34. An emphatic extension of the repeated note rhythmic idea occurred in b b m.35 using the B triad over the A 7, which set up the beginning of the climax. The minor blues line in octaves began the climax to the improvisation in m.36.
+
+The left hand accompaniment pattern shifted from dialog with the right hand to a more independent approach. Kelly used variations of the “Charleston” rhythm placing the chords on beat one and the upbeat of two, sometimes stressing upbeats of four and two. In m.35, Kelly shifted to the emphatic accompaniment style of playing both hands simultaneously.
+
+
+
+& b III b ↓ Emphasis on beat four œ B 7 ↓ b œ œ œ œ œœ ↓ . œ> . œ œ b œ> œ r # œ # . œ œ Œ ‰ j ‰ j ‰ j œ œ œ b œ œ œ œ b œ œ ¿ œ œ
+
+5 Short Rhy. idea
+
+3 7 3 3
+
+
+
+& b b E b b GT: D b 7 œ B7 Rhy. j Rhy. > œ œ œ . n œ œ œ b œ .œ œ œ 3 b ¿ b œ œb œ 3 3 œ œ ‰ ‰ œ œ Œ ‰ J¿ œ œ b ¿ œ œ r œ n œ œ n œ œ # œ œ œ œ b œ œ œ
+
+9 n
+
+
+
+& b b > 3 3 œ œ n œ 3 3 œ œ 3b œ œ œ # œ 3 œ œ n œ b œ œ œ> œ> b œ œ œ Œ ‰ œ œ œ œ œ œ b œ œ œ œ œ Rhy. 7 3 GT: D 3 b # b 11 A 9 n œ F7 œ b œ b œ E 7 œ n œ œ œ J œ b œ œ J J
+
+3 # # 3 7 (7-9-11-13) (9-11-13)
+
+Kelly continued the assertive and energetic accompaniment approach from mm.35-38. This passage sounds like the climax of a big band shout chorus with the octave reinforced melody in the right hand over the left hand playing almost identical rhythms. (The climax is shown below in ex. 18.22). The left hand returned to the independent “Charleston” rhythm in m.40.
+
+The B b minor blues scale material with the lowered third and seventh contributed to the powerful climax. Kelly recalled two other rhythmic devices that occurred earlier in the improvisation: the short, two note idea from mm.26, 28, 31-32, and 35 returned in m.37; and the stress on beat four occurred again in mm.37 and 39. The climax ended with the displaced quarter note triplet and eighth note triple in m.39. The rapid passage in m.40 seemed to release the last bit of energy from the preceding climactic section.
+
+& b œ b œ n œ œ œ œbœœœ œnœ¿ œ b œ 3 œ ‰ J œ ‰ J œ œ ‰ œ Œ b œ J IV B 7 3 œ b 3 n œ b œ b œ b œ œ œ œ œ œ œ b œ œ b œ œ œ n œ b œ b œn œb œ œ
+
+7 ¿ Emphasis on beat four n ¿
+
+Rhy.
+
+To contrast with the preceding phrase, Kelly used the sparse left hand accompaniment again in the re-
+
+maining measures of the improvisation. The insistent quality of the preceding minor blues ideas are # contrasted with the return of the extended tertian arpeggio (7-9-11-13) creating a lydian dominant b b b n sound for the E 7. The guide tone D emphasized over the E 7 in mm.41-42 was resolved back to D in n mm.42-44. The two D guide tones in mm.42-44 accent beat four as Kelly had done several times. In the n b first two choruses, Kelly led to the A , the guide tone of F7, using an ascending B arpeggio, and he did
+
+so again in this last chorus in m.44. Kelly emphasized guide tones on the downbeats of the final four n b b b b b measures: the third of F7 (A ), the seventh of E 7 (D ), the seventh of A 7 (G ), and finally the third of B n (D ). The descending step line in mm.45-48 and diminishing rhythmic activity helped quiet the emotional intensity and prepare for the entrance of the next soloist, Miles Davis.
+
+
+
+1 & b b E b b b B7 GT: D n 3 7 GT: D > œ # œ # œ œ 3 œ œ ‰ j Œ œ œ œ œ œ b œ œ œ œb œ œ œ # œ œ œ œ # œ b œ œ œœ œ œ œ r ..œœ œ œ .œ n # œ > # 7 3 3 (7-9-11-13)
+
+
+
+& b b F7 b # b b 11 œ œ b> œ œ œ œ E 7 > A 9 3 B7 b œ œ œ 3 œ> œ œ œ Ó œ œ b œ œ œ œ œ œ œ œ œ œ œ ˙
+
+5 3 7 7 3
+
+
+
+Ex. 18.22 illustrates how Kelly’s left hand accompaniment contributed to the high point of the improvisation. Every important note in the right hand was doubled at the octave and supported with a three note left hand voicing. The three note voicings included a seventh, third and thirteenth.
+
+
+
+b œ 18.22 Emphatic left hand accompaniment at climax of improvisation # n œ b œ b œ b b œ
+
+A 11 3 9 œ œ > œ œ œ œ b œ œ œ œ œ œ œ b œ œ œ
+
+& œ œ Œ ‰ œ œ œ œ ‰ J œ ‰ J œ œ b œ J bb c œ œ> œ> 3 B 7 n œ b œ b œ b œ œ
+
+
+
+? b œœ œœ .. œœ œœ œœ œœ œœ œœ œœ œœ b œ œ n œ b œ b œ n œ œ œ œ b œ œ œ œ œ . œ b œ œ œ œ œ œ œ c ‰ bb œœ œœ b œœ b œœ œœ œœ œœ œœ œœ œœ œœ œœ J J J J ‰ J Œ Œ
+
+5 3
+
+A fundamental theme and variation technique is for subsequent versions of a melody to be more embellished while retaining the same underlying structure. This can be found in the Chopin and Beethoven examples on the following page.
+
+18.23 b Chopin, Nocturne in E, Op. 9, no. 2
+
+
+
+& bbb First time: œ œ œ . œ œ œ œ . . œ œ œ . œ œ œ œ 12 œ . œ œ .œ œ œ J J 8 J J J J œ Ÿ m Second time: b œ œ .œœ œ œœœm œnœœ . œ œ . œ œ œ b œœ œ n œ œ 12 œ œœ b œœ œ bbb œ n œ œ œ J n œ œ œ œ œ .œ b œ . J & 8 J
+
+
+
+18.24 Beethoven, variation from Movement III, Symphony no. 9 œ œ œ Œ
+
+& œ bb Original theme: ˙ œ j . œ c ˙ œ ˙ . œ œ J œ
+
+
+
+& œœœœœœœœ bb # œ œ œ œ œ œ œ œ œ Variation: . c œ œ œ œ œ œ œœœ œœ œœœœœœ œnœœœœ œb œœ œnœ n Œ
+
+œœ œ # œ
+
+
+
+Some would be surprised to find this technique in a blues improvisation. The very similar passages from mm.7-12 and mm.19-24 are juxtaposed in ex. 18.23. The bottom line illustrates the basic framework from which both phrases were constructed.
+
+
+
+18.25 Similar passages from mm.7-12 and mm.19-24 and their framework B b 7 3 > œ # œ œ . # F7 œ œ œ œ œ œ œ œ œ œ œ#> œn
+
+& bb c ‰ œ œ .œ ‰ ‰ j œ # œ œ œ œ œ J œ œ
+
+
+
+7 . # œ Œ œ œ 3 # œ œ œ œ œ œb œ œ œ œ ¿ œ
+
+& bb c ‰ Œ ‰ j œ œ ‰ ¿ œ œ œ œ J œ œ #
+
+
+
+& c w w w w w w w 19 w bb w w w
+
+
+
+& bb B b 7 > œ # F7 œ # œ 3 œ œ . œ œ œ œ œ œ œ œ œ#> œn c ‰ œ œ .œ ‰ ‰ j œ # œ œ œ œ œ J œ œ
+
+
+
+7 . œ # œ œ # œ œ œ œ œ œb œ œ
+
+& bb 3 ¿ œ c Œ œ œ ‰ Œ ‰ j œ œ ‰ ¿ œ œ œ œ
+
+œ œ J #
+
+
+
+& c w w w w w w w 19 w bb w w w MELODIC VOCABULARY
+
+Kelly used a variety of materials for melodic sources. He kept a balance between triadic generalization, major and minor blues lines, and specific colorizations of lydian dominant chords. The following chart traces the melodic vocabulary measure by measure in the improvisation. A chart like this may be useful for practicing blending different melodic approaches within an improvisation.
+
+
+
+FIRST CHORUS ‘ ‘ ‘
+
+Tonic & Dominant
+
+1
+
+Triadic ‘ Blues Scale Triadic 5
+
+Triadic ‘ ‘ Extended Tertian b # (A 9 11) 9
+
+
+
+SECOND CHORUS ‘ ‘ ‘
+
+Triadic
+
+1 3
+
+Extended Tertian ‘ ‘ Triadic b # (E 9 11) 1 7
+
+Triadic ‘ ‘ Extended Tertian b # (A 9 11) 2 1
+
+
+
+THIRD CHORUS ‘ ‘ ‘
+
+Major Blues
+
+2 5
+
+Minor Blues ‘ ‘ ‘ 2 9
+
+Triadic Extended Tertian Extended Tertian Minor Blues b # b #
+
+(E 9 11) (A 9 11)
+
+3 3
+
+
+
+FOURTH CHORUS ‘ ‘ ‘
+
+Minor Blues
+
+3 7
+
+Extended Tertian ‘ ‘ Triadic b # (E 9 11) 4 1
+
+Guide Tones: Guide Tones: Guide Tones: Guide Tones: n b b b b n b A = 3rd of F7 D = 3rd of E 7 G = 7th of A 7 D = 3rd of B 7 4 5
+
+
+
+PHRASE CHART
+
+Individual musical phrases can be short or long, and may begin before, on, or after the downbeat. The following chart traces the phrase lengths and beginnings measure by measure through Kelly’s improvisation. A chart like this may be useful for practicing contrasting phrase material.
+
+
+
+FIRST CHORUS
+
+Short/After Short/After Short/After Short/After * 1
+
+Short/After Long/Before * Short/After 5
+
+(Long/Before) Short/Before * 9
+
+
+
+SECOND CHORUS
+
+Short/After Short/Before ‡ Short/After 1 3
+
+Short/After Short/After * Short/Before * 1 7
+
+(Short/Before) Short/Before ‡ Short/Before Short/Before ‡ 2 1
+
+
+
+THIRD CHORUS
+
+Short/After Short/After Short/After Long/After 2 5
+
+(Long/After) Long/Before Short/After 2 9
+
+(Long/Before) Short/Before 3 3 *
+
+
+
+FOURTH CHORUS
+
+Short/After Short/After Short/After Short/After ‡ 3 7
+
+Long/After Long/Before 4 1
+
+(Long/Before, cont.)
+
+4 5
+
+
+
+Kelly phrases were carefully connected. Lines often began on the same pitch or within a step of the pitch that ended the preceding phrase. Other phrases were connected by using and developing similar motives. In the chart above, “*” represents phrases that began on the same pitch as the ending pitch of preceding phrases; “‡” represents phrases that began within a step of the previous ending pitch.
+
+Wynton Kelly’s short, simple improvisation on Freddie Freeloader is a model of ingenious construction. Never loosing focus on the groove and feeling, Kelly contrasted accompaniment approaches, melodic approaches, phrasing elements. Rhythmic and melodic motives recurred transformed, though still recognizable, moving the improvisation to a logical conclusion. These elements were used to construct a solo with a discernible emotional curve from the simple beginning to the emphatic climax, to the restored calm of the last phrase.
+
+BILLIE’S BOUNCE: CHARLIE PARKER
+
+Charlie Parker’s four chorus improvisation on Billie’s Bounce was constructed using a balance of triadic generalization and very specific outlines. The phrases were balanced, contrasting varied rhythmic subdivisions, phrase lengths, and the important use of space.
+
+
+
+18.26 Melody F b B
+
+
+
+& b c ‰ j œ œ # œ œ œ Ó Œ ‰ j .. B °7 F7 b œœ œ œœ œœ ‰ ..œœ
+
+œ œœ œœ œœ œœ # œ œ œ œœb œœn œœ œœ n œ œ
+
+1
+
+
+
+& b Œ ‰ œ œ œ ‰ b œ œ œ ‰ Jœ œ Œ ‰ Jœn B b 7 F7 Am 7 D7 j j œ b ‰ . œ b œ œ œ # œ œ
+
+œ œ œ #
+
+
+
+Alto 8vb
+
+
+
+& b # œ œœ œœ œœ ‰ ..œœ œœ ‰ jœ Gm 7 C7 F7 D7 Gm 7 C7 œ œ N œ œ ‰ J # œ œ œ œ œ œ œ œ ‰ j ‰ J ..
+
+
+
+The improvisation began with an elaboration of the F major triad using chromatic passing tones. The
+
+underlying triadic structure resembles the Shaker tune Simple Gifts (see ex. 18.28). Parker’s second n phrase began on the last pitch of the first phrase transposed up an octave. The absence of a D , and the b emphasis on F and C suggested Parker was still employing the F triad for the melodic structure. The A , b b the guide tone and seventh of B , was the only obvious concession to the B 7 chord, and it returned to n A in m.19. Outline no. 2 was suggested in m.21, then Parker descended to C through a chromatic passing tone. The implications of C7 in m.22 were ignored in favor of a return to the same F triad elaboration found in m.14. This melodic shape occurred later in a rhythmically diminished form in m.34.
+
+18.27 Improvisation
+
+
+
+b n œ œ I F F7 3 œ œ œ œ Œ œ œ œ œ œ œ œ
+
+& 3 GT # œ œ œ Ó Œ ‰ J œ œ œ œ œ b œ œ
+
+
+
+& œ œ œ b Triadic: œ œ œ
+
+œ œ
+
+3
+
+
+
+7 & b B b 7 F7 GT GT ∑ œ œ œ œb œ œ œ œ b œ œ œ œ œ œ œ œ# œ œ œn œ œ œ œ œ b n
+
+Gm 7 C7 F7 D7 œ œ œ œ œ b œ œ œ œ œ œ œ œ œ
+
+& b 3 3 Œ ‰ ∑ œ œ œ œ œ œ œ Œ
+
+
+
+& œ œ œ œ œ œ œ b œ œ Outline no. 2 Triadic œ œ œ 1
+
+
+
+Chorus two began with a oddly placed rhythmic statement of F minor blues material. The notation is an
+
+approximation (as is all music notation) and the recording should be consulted (as with all transcrip-b tions). A triadic line returned in mm.27-28 ending on the guide tone E . The melody in m.28 was se-b b n quenced over the B 7 in m.29 stressed all of the B chords tones, including the identifying third (D ) b and seventh (A ). The F triadic material returned in mm.30-31 with a relaxed eighth note feel.
+
+
+
+& b 3 b œ œ œ ‰ œ ‰ œ 3 b œ œ œ œ ¿ œ ≈ œ b œ œ Ó Œ ‰ j n 3 j II F7 F Minor Blues F7 œ œ # œ œ œ œ œ œ œ œ œb œ ‰ œ
+
+
+
+& b œ œ Triadic Outline no. 3 œ œ œ œ œb
+
+5
+
+
+
+& b B b 7 F7 3 GTs: œ œ œ Œ Ó œ œ œ œ œ œ œ ∑ œ œ œ œ œ b œ œ
+
+
+
+b œ Triadic œ œ œ œ œ
+
+& œ
+
+9
+
+
+
+After a measure of rest (m.32) Parker played the most energetic phrase of the solo. Outline no. 3 began
+
+the phrase in m.33. The G, E and D were preceded by their leading tones. Parker implied outline no. 1 b and included a 9 over the C7 in m.34. The F triadic shape heard in m.14 and 22 returned in m.34 in rhythmic diminution. The phrase ended quietly returning to eighth note subdivisions. The ascending F arpeggio that connected the second chorus to the third is reminiscent of the “Mannheim Rocket,” the ascending arpeggio motive that begin works such as the Finale of the Mozart Symphony in G minor, K.550 and the Beethoven Piano Sonata in F minor, Op. 2, No. 1.
+
+
+
+& Œ œ#œ œ œ b b œœ Gm 7 C7 F7 D7 Gm7 C7 œ œ œ œ # œ œ œ # œ n œ œ n j œ œ œ œœœ œ œ œ œœœœœ 3 œ ‰ Œ ‰ j œ œ œ b œ œ œ œ œ
+
+
+
+& œ œ œ œ œ œ œœœœœ b œ Outline no. 2 Outline no.1 œ œ œ œ b œœ œ œœ
+
+œ œ œ œ œ
+
+3 Triadic
+
+
+
+A descending step progression began in m.37 and returned to the Cn that began the phrase in m.36. The b steps did lead to the third of B which might suggest outline no. 3 with passing tones or outline no. 1. A
+
+universal jazz improvisation device is to play the 3-5-7-9 arpeggio after arriving on the third of the target b chord, and this is exactly what Parker did on the B chord in m.38. The step line seemed to break into n b b n b n two pieces as the D resolved to D and the B resolved to A . The D ultimately resolved to the C in
+
+m.39. The upper line continued from the A to the G and on down to the C through the same chromatic b n b n n b n notes heard in m.37-39 (E-D-D-C ). That chromatic line (D-D-C ) was played in m.4 of the melody.
+
+
+
+III b 3 F B F7 3 œ œ b œ œ œ œ œ œb
+
+& b 3 œ Œ œ œ œ œ œ b œ œ b œ œ œ œ œ œ œ œ b œ œ œb œ
+
+N œ œ œ œ b œ œ
+
+
+
+& œ œ œ b œ œ œ œ œ b œ œ Step progression œ œ
+
+b œ œ œ b b œ œ œ œ b œ
+
+7
+
+
+
+With no preparation, Parker played an A b in m.41, an octave and a sixth above where the previous b b phrase ended. The material was based on the F triad, the A the only concession to the B 7 chord. The n A is avoided in m.42, but Parker played it on the downbeat of m.43 as expected with the F chord. n Outline no. 1 began on the C in m. 43 and continued to the Gm7 in m.45. Two notes were necessary for b the D7, a secondary dominant (V7/ii). D7, as the V7 in Gm, must have an E from the key signature and # an F as the leading tone. Both of these notes occurred significantly over the D7 in m. 44 as they did in b b m.8 of the melody. Outline no. 1 was sequenced in m.46-47. The altered ninths (D & E ) were borrowed b tones from F minor, created a downward pull to the line and recalled the 9 of D7 in m.44. Parker connected the third chorus to the fourth with a long tone suggesting a moment of repose.
+
+
+
+& b B b 3 7 ( ) b œ F7 Aø7 D7 œ œ œ Ó Œ ‰ J œ œ œ œ œb œ œ Œ ‰ œ œ . b œ œ œ œ œ œ œ œ # œ J J n b
+
+
+
+& œ œ b œ 3 b œ œ œ
+
+œ œ #
+
+1
+
+Outline no. 1
+
+b 3 œ œ . ‰ œ œ œ ˙
+
+& œ œ œ œ Gm 7 C7 F7 D7 Gm 7 C7 b œ b œ œ œ œ Œ ‰ œ œ œ œ œ œ œ œ Ó
+
+
+
+b œ œ Outline no. 1 Sequence of Outline no. 1 b œ œ œ œ œ œ œ œ œ œ
+
+&
+
+5
+
+
+
+The long line that began in m.48 was constructed of short ideas landing on oddly placed rhythmic b b spots. The G in m.48 was on the upbeat of one, the A in m.49 accented beat four, an E stopped the line in m.50, the G anticipated beat one of m.51 and the C ended the line on the upbeat of three.
+
+
+
+& b IV b F B7 F7 3 j ∑ . œ œ œ œ œ b œ œ œ œ œ œ œ œb œ œ œ œ b œ œ œ œ 9 GT
+
+
+
+Parker repeated a bluesy idea heard earlier in m.17. The line was based on the F minor triad, while the b n b A and D clearly suggested the B 7. The line accented beat three in m.53 and beat two of m.54. A
+
+polyrhythm was suggested as the accents occurred three beats apart. The line in m.55 answered the blues b n # line and Parker resolved the A to A . Outline no. 1 returned in m.56 including the guide tone F .
+
+
+
+& Œ ‰ j œ œ œ 3 b œ œ œ œ œ œ œ œ œ œ œ# œ J œ œ œ b b œ Œ ‰ œ œ œ œ œ œ œ œ œb B b 7 F7 Am 7 D7 F minor idea from m.17 developed 3 n
+
+
+
+b Outline no. 1 œ œ œ œ œ#
+
+&
+
+3
+
+
+
+Outline no. 3 occurred in mm.61-62. Parker added the common chromatic elaboration (G-F# n-F-E). This same chromatic elaboration was heard in mm.9-10 of the melody. The improvisation was brought to a close as Parker returned to triadic generalization in the final measures, ignoring implications of the D7, Gm7 and C7 chords.
+
+
+
+& œ Œ ‰ œ b œ j Gm 7 3 C7 F7 D7 Gm 7 C7 F œ œ œ œ œ# œ n œ œ Œ Ó œ œ œ œ œ œ œ œ . œ # œ
+
+œ œ J œ œ œ œ œ œ œ
+
+
+
+& œ œ b Outline no. 3 Triadic œ œ œ œ œ œ œ œ œ
+
+œ œ œ œ
+
+7
+
+7 3
+
+The triadic shape that Parker used (a.) at the beginning of the improvisation can be found at the heart of other melodic fragments. Lou Donaldson played almost the identical line (b.), and the Shaker song, Simple Gifts, follows the shape without chromatic embellishment.
+
+18.28
+
+a. b. c.
+
+
+
+& b 3 3 c n œ œ œ œ n œ œ # œ œ œ œ œ œ œ œ œ œ# œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ Œ
+
+
+
+& b c ˙ ˙ œ ˙ ˙ ˙ œ ˙ ˙ ˙ œ ˙ ˙ ˙ ˙
+
+
+
+PHRASE CHART
+
+The following chart traces the melodic approaches used by Parker in his improvisation on Billie’s Bounce. A chart like this may be useful for practicing contrasting phrase material.
+
+
+
+FIRST CHORUS ‘ ‘ ∑
+
+Triadic
+
+Triadic b n ‘ ∑ & GT (A ) Triadic & GT (A )
+
+Outline no. 2 ∑ ∑ Triadic
+
+SECOND CHORUS
+
+F minor blues Triadic Outline no. 3
+
+Bb b ‘ ∑ 7 arpeggio/GT (A ) Triadic
+
+Busy: Outline no. 2 Outline no. 1/triadic Simple Triadic/Arpeggio
+
+THIRD CHORUS
+
+Descending Step pro- Step progression, cont. Step progression, cont. Step progression, cont. gression (3-5-7-9 arpeggio)
+
+
+
+∑ b n GT (A )/Blues triadic GT (A) Modulation GTs # b generalization Outline no. 1 (F & E )
+
+Outline no. 1, cont. Sequence Outline no. 1 Held note = repose
+
+
+
+FOURTH CHORUS b b ∑
+
+GT (A ) GT (E )
+
+
+
+Blues. Entrance stag- # Blues line answered. GT GT (F) n gered by dotted half (A ) b GT (A )
+
+Outline no. 3 b n GT: 7th-3rd (B-A) Triadic
+
+ANALYSIS SUMMARY
+
+In any search for meaning, the answers can only be as good as the questions asked. More questions yield more information and the more information helps bring the picture of the whole into better focus.
+
+There is no indisputable paradigm for the form or approach to a jazz improvisation. Improvisations are as unique as the artists who create them. There are many elements of music about which many questions can be formed. Be prepared to accept the music as it is, ask the questions, accept the answers. If one tool for analysis works, then implement it; when it becomes ineffective, replace it with another tool.
+
+Many musical materials overlap. A common melodic outline implies the use of guide tones and may create a step progression. An outline may be sequenced. Some lines can be at once harmonically general and specific. Guide tones may be observed within a line based on triadic generalization.
+
+Learn to examine more than just notes in relationship to chords. Learn to consider melodies lines as horizontal, linear entities and avoid strict, vertical thinking. How are the phrases related? What is the rhythmic character? The significant notes may be on the downbeats of the measure but they can be anticipated and delayed. Measure lines exist only in music notation. What elements contribute to the character of the whole or parts of the improvisation? Good music theory reveals something about the way the music sounds and suggests practical applications for implementing those concepts.
+
+Developing Practice Materials
+
+The book, Comprehensive Technique for Jazz Musicians, was written from materials gathered from transcriptions. There are numerous examples of extracted practical musical concepts and applications for implementing them in improvisations and compositions. These would include:
+
+• Extract specific examples from solos. Learn in all keys. Transpose to minor. Add to, take away and personally adapt these ideas.
+
+• Use large scale charts of improvisational approaches in creating improvisation agendas for practice.
+
+• Extract rhythmic ideas to add to your vocabulary. Include contrasts between simple and complex subdivisions, polyrhythmic ideas, displacement, etc.
+
+
+
+XIX.
+
+EXPANDING HARMONIC VOCABULARY
+
+
+
+INTRODUCTION
+
+One challenge of life is avoiding falling into predictable patterns. This is especially true for artists. After finding a workable vocabulary, painting techniques, concepts of form and color, and harmonic progressions, too many artists continue to use and reuse the same material. Driven composers, writers and artists continue to challenge the assumptions of their own vocabulary. This can be seen in the development of many diverse composers: Beethoven, Stravinsky, The Beatles, Sting, and Miles Davis.
+
+The driving force of music is rhythm and melody is the lifeline. Harmony may be secondary to melody and rhythm, but can do much to color and propel a musical story. New harmonic possibilities often spurs creation of new melodies. Reharmonizing a good melody may make it better or can create a contrasting mood. This chapter should provide a challenge to discover new harmonic sounds and introduce some methods for challenging harmonic boundaries.
+
+Chords happen by themselves only in a music theory class—in music they occur in a logical progression we call harmony. Harmony is like a sentence: a sentence has form—different types of words working together to create meaning beyond any single word in the sentence. A string of polysyllabic words strung together does not insure meaning. Often, simple sentences work best. The same is true for a musical progression. Harmony has its own logic and grammar, and like writing, takes years of experience to develop the skills and ears to create meaningful, balanced musical creations.
+
+A simple melody (C–D–E or DO–RE–MI) will be used to illustrate some harmonic possibilities. There are an infinite number of possible solutions for harmonizing these pitches; only a few will be examined.
+
+The first example (ex. 19.1) uses common chords in a typical progression: I–V–I. Functional harmony (harmony functioning to point to a tonic) is centuries old, still quite familiar and useful, and may often be the best choice in a given musical setting. Some contemporary harmony relies on extensions of the
+
+diatonic chords to further color the harmony. An extended C major becomes C major 7, C major 9, or # C major 13 11 (ex. 19.2a). D minor becomes Dm11 (ex. 19.2b).
+
+
+
+19.1 19.2a 19.2b
+
+
+
+& c œœœ # ˙˙˙ ˙˙˙ ˙˙˙ œœœœ ˙˙˙˙ & ˙ ˙˙˙ ˙˙˙ ˙˙˙ ˙˙˙ ˙˙˙ ˙˙˙ ˙˙ ˙˙˙ ˙
+
+˙˙ ˙
+
+
+
+? œ œ ? c w ˙ w
+
+
+
+A simple ii–V–I progression in F (Gm7– C7– F) can be expanded using more extended and colorful tertian chords as in ex. 19.3.
+
+19.3
+
+Gm9 C9 Fm aj7
+
+
+
+& c œ ˙˙ œ b œœœ œ œ œ œ ˙˙
+
+
+
+? b œœ œ ˙ c œ ˙
+
+
+
+A variety of ninths (9, b # b # b 9, 9) and fifths ( 5, 5, 5) or substitutes for the fifth (13, 13) can be added to a dominant seventh chord. Ex. 19.4 shows a simple voicing for a G9 chord. The notes that have to remain for the chord to be a G dominant chord are the root (G) and the third and seventh (B and F). The fifth
+
+and ninth can be altered and the chord still be a G dominant. There are twelve combinations with the # b five voices shown. There are more if you consider all the enharmonic spellings, but a 5 and 13 are the # b same pitch (the difference in a musical setting is that the 5 wants to resolve up and the 13 wants to re-# b # solve down). The altered notes are sometimes written with enharmonic spellings ( 9 = B instead of A ). These extended tertian (chords built in thirds) chords provide expanded sounds used in traditional progressions.
+
+19.4 Possible dominants with alterations
+
+
+
+G9 13 b b # b b9 13 5 5 9 b G9 G9 G9 G9 G13 G7 13
+
+
+
+& c b www ww ˙˙˙ ww b ww b # ˙˙˙ b www b w ww ˙ ˙ w ww ww
+
+
+
+? w w w w w w c
+
+
+
+G7b b # # 9 # 9 b b 9 # b9 9 9 G7 5 G13 G7 13 G7 G7 5
+
+
+
+& b b b b b ww ww b www b www b www b www w w ww ww w w
+
+
+
+? w w w w w w
+
+
+
+Pointing in one direction and arriving at another is a device used by magicians, comedians, great story tellers, and composers of music to create a surprise and maintain the interest of the audience. After sounding chords that clearly point to one place, composers often use a deceptive resolution to this end. The F and E7 in ex. 19.5 seem to point to A minor, but instead the progression arrives at A major. In this context, the resolution is brighter in contrast to the previous chords in the progression. Ex. 19.6 transposes the same root progression as ex. 19.5 to the key of D. The progression almost sounds like functional harmony even though the A chord is not a dominant. Like ex. 19.5, the resolution to major is unexpected and bright.
+
+
+
+19.5 19.6 # 9
+
+
+
+& c ˙˙ # ˙˙˙ œœœœ œœœœb Fm aj7 b # b 11 E7 5 Amaj7 B 9 Am 9 Dmaj7
+
+# n c & œœœ œœœœ ˙ # ˙˙ œ
+
+
+
+? œœ œœ b # œœ ˙ œœ ? c c ˙˙˙# b œ ˙ œ
+
+
+
+Dominants that progress downward in fifths or down chromatically always sound good. Colorful alter-
+
+ations and upper extensions of these dominants generate motion. Using bass notes a tritone away # b b # b # changes little of the sound of the passage in ex. 19.7. A7 9 13 would become E 9 11, A 9 11 would be-# b b # # # come D7 9 13, G7 13 9 11 would become C 7 9. (see discussion on tritone substitution, chapter 6, p.127). Ex. 19.8 shows dominants with other colorful alterations. In ex. 19.8, the roots move traditionally in downward fifths. The root movement could be chromatic using tritone substitutions. Try this passage with all eight combinations of tritone substitutions.
+
+
+
+19.7 19.8 # b 9
+
+
+
+& c # ˙˙ b œœ n c b œœ # ˙˙˙˙ œœœ & œœœ ˙ b ˙˙n b A7b # # # # 9 b # b b 11 11 1111 13 A 9 G13 11 G 9 F9 B 9
+
+œ n œœ œœ œ
+
+
+
+? œœ b b œœ ˙˙ b ˙ ? b œœ b œœ c c b ˙˙ œ b œ ˙ b œ œ
+
+
+
+Using parallel chords of the same quality can disguise the tonal center. The progression in ex. 19. 9 is interesting because each new chord cancels out the expectations of the previous one. The Cm7 removes the En b b from the Dm9; the B , C and E of the Cm9 are canceled by the Bm9. D is the only common tone with all three chords. While ex. 19.9 was interesting from the movement of like chords, mixtures of different chord types are more common. Ex. 19.10 shows a mixture of major and minor ninth chords. The key center is disguised by the mixture of accidentals. The voices in the right hand are moving parallel and in contrary motion to those in the left hand.
+
+19.9 19.10
+
+
+
+& c œœœœ œœœœ c # b ˙˙˙ Dm9 Cm 9 Bm 9 Fm aj7 Em 9 Dm aj7 ˙˙˙ & # œœœœ œœœœ
+
+˙ # ˙
+
+
+
+? œœ b œ # ˙ œ œ ˙ œ # ˙ ? œ œ c œ c ˙ œ ˙
+
+
+
+Augmented major seventh chords can be built on the third degree of melodic minor and harmonic minor scales. They also can be constructed from augmented scales and major scales with a flatted sixth. The bass line in ex. 19.11 retains some of the feeling of traditional harmony, but the chords have moved beyond being functional. Augmented major seventh chords diffuse any sense of tonality and pitch center since the chord tones can point so many different places.
+
+19.11
+
+
+
+& c b œœ # ˙˙˙ œœœ œœ D b # # # b 11 55 maj7 G maj7 Fmaj7
+
+œ ˙
+
+
+
+? b b œ b œœ ˙˙n c b œ
+
+
+
+Moving chords in a parallel fashion is sometimes called planing. This device was used by Debussy, Duke Ellington, and many others. This parallel harmony, forbidden in “classical” harmony, can be very ex-
+
+pressive. The lydian chords in ex. 19.12 move in a parallel plane and get brighter as they progress. The b b D suggests 4 flats, the E suggests 2 flats, and the F no sharps/no flats. As each chord sounds, flatted notes are raised creating a brighter and brighter effect.
+
+19.12
+
+
+
+& c ˙˙˙ œœœ œœœ ˙ œ œ D b # # # b 11 1111 maj7 E maj7 Fmaj7
+
+
+
+? b b ˙ œ œ ˙ b œ c b œ
+
+Ex. 19.13 begins with the same chord as ex. 19.12, but moves in contrary motion. The harmony is more b dissonant and varied than previous examples. The progression goes from bright to dark: the D lydian b sounding chord is followed by a C minor/major 9, and then the A/B .
+
+19.13
+
+
+
+& c # ˙˙˙ œœœ œœœ ˙ œ œ D b # b 11 maj maj7 Cm 7 A/B
+
+
+
+? b b œ b œ b ˙ œ œ ˙ c b œ œ b ˙
+
+
+
+Some chords are created by placing one chord on top of another bass note or on top of another chord. The resulting sound is usually called a polychord, though a true polychord is the stacking of two chords one on top of the other. The resulting chords can be named in a traditional way but are often notated with slashes indicating the two chords or the chord and the different bass note. A common practice is to notate true polychords with a horizontal slash (—) with the top chord on top, the bottom chord on the bottom, and to notate chords with different bass notes with a (/) where the first part is the chord, the second part indicates the bass note. For example:
+
+D
+
+C= D triad over a C triad C/D = C triad over a D bass note
+
+A common slash chord is created by placing the IV chord over the dominant bass note: F triad over G in the bass (F/G). Essentially the same sound is created placing the ii7 chord over the dominant bass: Dm7 over G in the bass (Dm7/G). The sound is a dominant ninth chord with a suspended fourth. These chords are often notated as G7sus, G7sus4, and G9sus4, as well as the slash chord notation. The following example shows three possible harmonizations of the melody using suspended dominant sounds. The first (ex. 19.14.a) uses simple triads over the dominant bass notes. Ex. 19.14.b shows the minor seventh chord over the bass note. (The chords in ex. 19.14.b are five note chords using just the notes of a pentatonic scale). Ex. 19.14.c uses harmonic color similar to that of ex. 19.9, but changes the bass notes. Ex. 19.14c is brighter than ex. 19.9 as the suggested mixolydian sounds are brighter than dorian.
+
+19.14.a 19.14.b 19.14.c
+
+
+
+& c ˙˙˙ œœœ œœœ F/G b G/A A/B Fm7/B Gm 7/C Am 7/D Dm 9/G Cm9/F Bm 9/E # b b n ˙˙˙˙ ˙˙˙ œœœœ
+
+œ œ ˙ œœœœ b œœœœ œœœœ # b # ˙
+
+
+
+? ˙˙ œœ ˙˙ œ b œœ b ˙˙ œœ œœ œœ c œœ # œ ˙ ˙ œ ˙ b œ œ œ
+
+
+
+Ex. 19.15 is a series of simple triads over the “wrong” bass note. These chords could be labeled differ-b ently, but often the slash chord notation gets the better and quicker results from performers. A /A could # b b # # be called A minor major 7 11; G/A = A minor major 7 11, E/F = F minor major 7 11. Notice the con-
+
+trary motion in the outer voices. Ex. 19.16 is another series of simple triads over different bass notes. b # # C/D could be called C minor/major 7 11, but slash chord notation would probably get better results.
+
+19.15 19.16
+
+
+
+& c ˙˙ c b œœ b œœ œœœ # ˙˙˙ & œœœ b A b b E b b b /A G/A A /G G/A C/D F
+
+œœ n ˙ b ˙˙n œ œœ œ
+
+
+
+? œ b n ˙ b b ? œ b œœ b œœ ˙ c c œœ b ˙ ˙ œ b œ b œ œ ˙
+
+
+
+Ex. 19.17 contrasts two chord types: the minor/major 7 and the augmented major 7, two chord types from the melodic minor scale. There is contrary motion in the outer voices. The upper voices in ex. 19.18 are augmented triads which move in contrary motion to the bass notes. The augmented triads over the bass notes create minor/major 7 chords.
+
+19.17 19.18
+
+
+
+& c # ˙˙ c b b œœ n ˙˙˙ b œœ œœœ & b œœœ # ˙ ˙˙ œœ Fm maj b # b # 5 maj maj maj maj 7 E maj7 Dm 7 Fm 7 E m 7 C m7 œ œœ œ
+
+
+
+? b n œ œœ n ˙ ? œ b œ b œ c ˙ c # ˙ œ b œ # ˙
+
+
+
+Some instances call for a mixture of voice leading as in ex. 19.19. Each separate chord could be labeled, but for best results, write out exactly what is wanted to eliminate the confusion caused by an oddly named or misinterpreted chord symbol.
+
+19.19
+
+
+
+& c œ œ ˙ b œ b œ b œœ œœn œœ # œ œœ
+
+
+
+? b œ œ œ œ œ œ b œ c b œ œ
+
+
+
+Where a musical passage is located in relationship to the rest of the piece determines aspects of harmonic choices. This phrase from a big band jazz piece, Brainstorm, occurs in two different places in the piece. The first time it leads to more development material; the second leads back to a solo on the form. The first time (ex. 19.20) feels completely unresolved, helping it to move the piece along. The sec-
+
+ond time (ex. 19.21) it is stated a major third higher and feels more resolved in this context, by landing b on B minor/major 9.
+
+19.20 19.21
+
+
+
+& b œ ww œœ œœœ n # œœœ w # n œ # œ œ œœ c # n # b www G/A b # # b b b b b maj F /G G/F A/F B /B B/C B /B B/B D /A B m7 # œœ b œœœ # b n # œœœ ww œœœ # b n œœœ # œ # œœ œ
+
+
+
+? b b w œœ b # # œœ œ n œœ w b œœ c œœ # œœ n œ œ n w œ b œ b w b œ œ œ # œ n œ n w
+
+
+
+VOICE LEADING
+
+
+
+Good voice leading is crucial to the success of a musical passage. Voices sound more musical when there is smooth motion avoiding awkward leaps. If each individual voice leads smoothly to the next point, the result sounds less like a succession of chords and more like the result of moving lines. Voices lead smoothly in all of the examples shown in this chapter. The examples would work if played by many combinations of instruments. The outer voices, the highest and lowest, are often in contrary motion. The inner voices, even in the most dissonant and complex chords, often move in steps with occasional leaps of a third. Good voice leading makes the music seamless and propels it in a linear fashion.
+
+
+
+HARMONIC RHYTHM
+
+
+
+Harmonic rhythm is the rhythm in which the chords change in the musical work. In a 4 piece where the
+
+4
+
+chords change every beat, the harmonic rhythm is quarter notes; every two beats = half note harmonic rhythm; every measure = whole note harmonic rhythm. Most well crafted pieces vary the harmonic rhythms. When chords change in rhythms that are too predictable the music may become monotonous. These examples are shown out of any musical context. Any assortment of harmonic rhythms could be used elongating the duration of the chords to any length. In ex. 19.22, the chords were taken from ex. 19.9 and expanded into an eight measure phrase. The melody still follows the C–D–E contour over six measures, though extra notes have been added. A composer should examine hundreds of musical works from a variety of composers and styles to develop a sense of harmonic rhythm and harmonic pacing.
+
+19.22
+
+
+
+& c . œ ˙ b œ œ œ œ q»¡•º Dm 9 Cm 9 ‰ j . j œ œ j ˙˙˙ œ œ œ œ œœœ ˙˙˙ œ œ œ b œœ ..œœ œ ˙ b œ ˙ ˙ œ ˙ œ œ œ b ˙ J
+
+? ˙˙ .. œœ ˙˙ b œœ œœ .. b œœ ˙˙ ˙˙ . J J
+
+c ˙ Œ ‰ œ ˙ ‰ Ó œ œ . œ ˙ ˙ J J J
+
+
+
+& Bm 9 b b 9 b # A ‰ j m 9 D 13 11 j œ ˙ œ # œ # œ œ b œ œœ ˙˙ œœ # b œ œ œ b œœœ Œ ‰ b .. œœ ˙˙ ˙˙ Œ œ œ ˙ œ œ nn ‰ b œ n œœ ˙˙ ˙˙ .. J # œ œ ˙ ˙ # œ b œ ? # œ œ ˙ ˙ # œ ‰ ‰ Œ ‰ b œœ ˙˙ ..˙˙ Œ œ œ ˙ ˙ œ b œ J J J
+
+
+
+MIXTURE of HARMONIC COLORS
+
+
+
+The major/minor harmonic systems depends on employing different chord types to propel the music. In the typical progression, ii7-V7-I (Dm7-G7-C), three chord types may be employed: minor seventh, dominant seventh, and major. Music can be interesting utilizing only one type of chord, but most of the
+
+music we hear is composed of some variety of chord types, even if only two: major and minor. Many b best-selling pop and rock tunes only use major triads (IV-V-I = F-G-C, or sometimes B-F-C); many blues tunes utilize only dominant sevenths; and there are several compositions which use only minor sevenths or other single chord types exclusively. Claude Debussy and Duke Ellington used parallel chords of the same quality effectively, but never for the entire piece. Mixing the chord types to create a progression that is meaningful, that can tell a story, create drama and tension, is the life mission of many composers. Aspiring composers should examine hundreds of compositions from many style periods and composers to gain a sense of timing and purpose. Ask questions of the music. When did the chords change, how often, and at what pace? What were the different densities and their relation to the overall shape of the piece. Densities will be different from composition to composition. What may be a dissonance and intense harmonic moment in a Baroque piece should be compared to its own context and not to chords found in Stravinsky, Messiaen or Schwantner compositions.
+
+Some composers have used formula, even serialist techniques to arrive at a varied harmonic progression. Alternating chord types is one such device used by many composers. Some of the examples in this article alternate from one chord type to another and back to the first.
+
+In the introduction to Passenger (University of North Texas One O’Clock Lab Band, Lab ’88) several devices were used to attempt to make the music interesting, varied and moving. The first two phrases in the introduction employ alternating major ninth and minor ninth chords. The third and fourth phrases use more complex sonorities which drives the music forward, creating more tension by the densities of the chords. The first phrase, ex. 19.23, begins with a major ninth chord and then alternates (M-m-M-m-M-m). The second phrase, ex. 19.24, begins with a minor ninth and then alternates (m-M-m-M-m-M). The melody for the second phrase is the same as the first, but transposed down a major third. The first two phrases are orchestrated for the brass section in a slow chorale style, shown here in a piano reduction.
+
+19.23 Bert Ligon: Passenger
+
+
+
+& c B b # m aj7 Fm9 Fmaj7 Cm9 j Bm aj7 Gm 9 œœ # # œœœ ... œœœ œœ . œœœ b # # œ # œœœ www œ b œ w # œ
+
+
+
+? . j œ b w œ œ œœ œ c # w # œ . n œ œ b œ œœœ# w # œ . n œ
+
+
+
+19.24 Bert Ligon: Passenger
+
+
+
+& c b n # œœœ œœœ # # Cm9 Fmaj7 Am9 Dm aj7 # Fm 9 Bm aj7 b œœœ # œ n œ œœœ # ... œ # œ # œœœ ˙˙˙ œ # ˙ . œ
+
+
+
+? œ œ œ # œ # œ # œ c # œ œ # œ ...˙˙˙ œ œ œ # œ œ
+
+
+
+The melody for the third phrase, ex. 19.25, is the melodic inversion of the first phrase: what intervals ascended before now descend and vice-versa. The chords are much more dense and have more variety:
+
+polychords, augmented major sevenths, lydian major sevenths. The phrase ends with a minor chord b with major seventh and an augmented eleventh, or viewed another way: A major over A minor.
+
+
+
+19.25 Bert Ligon: Passenger # # # # #
+
+F # b b 5 5 11 11 /G G/F E m aj7 Dm aj7 Fmaj7 Emaj7 A/A
+
+
+
+& c # b # œœ œœœ # # œœ # b ˙˙˙ # ˙˙˙ b ˙ # ˙ # œœœ œ # # œœœ œœ # œœ œ # œ ˙ œ œ # ˙ ? # œ b œ ˙ c œ œ ˙ ˙ œ # œ n œ b œ ˙ œ
+
+
+
+The piano plays the next section which begins to set up the time feel for the piece (fast swing). Ex. 19.26 shows the harmonic framework for the fourth phrase. Augmented triads descend over ascending bass
+
+lines creating a planing effect of minor/major sevenths chords. The last sounds are parallel diatonic # b chords from D harmonic minor with bass notes a fifth below: F maj7 5/B — Eø7/A.
+
+
+
+E maj # # b maj b maj maj maj maj 5 m 19.26 Bert Ligon: Passenger b # 7 F m 7 A m 7 Bm 7 C m 7 Em 7 Fm aj7 /B Eø7/A
+
+
+
+& c b œœœb œœœ# n # b œœœn œœœ# œœœ# w # œœœn # ˙˙˙ wwwb ˙
+
+
+
+? b œ œ # œ ˙ b œ œ w c # œ œ b ˙ b œ w # œ b œ
+
+
+
+Some interesting chords can still be derived from ancient scales. Even Stravinsky’s shocking chord from b Rite of Spring is constructed with notes from A harmonic minor (Ex. 19.27).
+
+19.27 Stravinsky: Rite of Spring
+
+E b b b 7 over F chord: Built using all the tones of the A harmonic minor scale
+
+
+
+& bbb 2 b b n b ˙ ˙ ˙ ˙ b ˙ b ˙ b ˙ b ˙ 4 œ œ œœœb œœœœ œœœœ œœœœ œœœb œœœœ œœœœ œœœœ
+
+
+
+? 2 b b bbb 4 œœœ œœœ œœœ œœœ b b œœœ œœœ œœœ œœœ b œ œ œ œ b œ œ œ œ
+
+
+
+Review the previously shown examples for harmonic variety. The following examples used alternating chord types: Ex. 19.1, 5, 10, 17, 23, and 24. The following examples used similar or same chord type: Ex. 19.7, 8, 9, 12, 14, 15, 18, and 26.
+
+TYPES of MOTION
+
+There are four possible types of motion between a pair of voices:
+
+• Parallel: parts move in the same direction with the same constant interval types. Can be effective in short passages, tedious over longer periods. Makes the distinction between the two lines difficult to discern.
+
+• Similar: parts move in the same direction with different interval types. Similar to parallel, but less dependent.
+
+• Oblique: one part moves and the other remains stationary. Can be pleasing for short passages, but eventually the voices will both want to move, and move independently.
+
+• Contrary: one part moves up and the other down. Typically the most interesting, because it clearly defines the independence of the two voices.
+
+It is best to begin with just the outer voices when creating harmonic passages. Good relationships between the outer voices may be enough to make the passage interesting. If the outer voice are interesting, then try different qualities of chords to create the inner voices.
+
+Review the previously shown examples for types of motion. The following examples had contrary motion: Ex. 19.1, 19.3, 19.5, 19.13, 19.14.c, 19.15, 19.17, 19.18, 19.19, 19.20, 19.21, and 19.26. The following examples had combinations of contrary and similar motion: Ex. 19.6, 19.8, 19.11, 19.23, 19.24, and 19.25. The following examples had parallel or similar motion: Ex. 19.12, 19.14.a, 19.14.b, and 19.16.
+
+CREATING with NEW VOCABULARY
+
+Here are a few suggestions on applying these and other sounds. Remember, part of creativity is taking chances and being playful.
+
+• Don’t dismiss chords that sound ugly to you at first. Some chords dismissed now as useless may become very good friends later.
+
+• Trust your ears to hear where the chords want to move.
+
+• Follow a simple step-line that can be elaborated later.
+
+• Always consider voice-leading. These sonorities should sound like voices in motion, not unrelated chords in some sequence.
+
+• Keep densities and colors consistent. Chords should be in company of related sonorities. If the vocabulary is basic I-IV-V functional harmony, a wild mystery chord might sound inappropriate. In a context of dissonant polychords, resolving to a major triad might sound foolish. Jackson Pollock and Norman Rockwell paintings probably would not hang together on the same wall. On one end of a scale you have simple, basic functional chords and complex polychords on the other. Music based on simpler chords will probably not venture too far to the side of the complex chords and vise-versa. Harmonic passages using chords falling on the scale between the simple functional chords and the more complex contemporary chords may venture into the ancient and to the contemporary ends of the scale. It takes some practice and a critical ear to compose music with harmony that sounds like it goes together. Surprise resolutions should have a sense of inevitability.
+
+• Remember that any pitch can be a the root, 3rd, 5th, 7th. 9th, 11th, or 13th with any number of alterations. The note “C” can be any of the following:
+
+Melody Root of 3rd of 5th of 7th of 9th of 11th of 13th of
+
+Note b # # b b b
+
+C C chords A or A F or F D, D , or B or B G or G E or E b
+
+chords chords D chords chords chords chords
+
+• Work with short phrases at first. Don't try to conceive 32 measures of constantly moving harmony. If a short passage works, try sequencing it at another pitch level, or trying similar harmony.
+
+EAR TRAINING
+
+It is easier to write what you can hear, so step one must be to train your ears to recognize more sonorities. There were not that many different chord types used in this chapter to learn.
+
+• Learn the basic chords—major triads: can you hear them? imagine the sonority? can you recognize them in different contexts? Move on to minor, diminished, augmented chords.
+
+• Learn the most common chords derived from major and minor (harmonic) scales: major, major 7, minor, minor 7, dominant 7, half-diminished 7 (ø7), diminished 7 (°7).
+
+• Enhance those basic sounds by learning chords with added notes and extensions: (major 9, ma-# b # jor 6/9, major 7 11, minor 9, minor 6/9, dominant 9/13, dominant 7 with altered 9ths ( 9, 9) alb # b # tered fifths ( 5, 11, 13, 13, 5). b
+
+• Learn chords derived from other scales such as melodic minor, major with a 6, diminished, # # augmented: (minor major 7, ø7 2, major 7 5).
+
+• Learn “mystery” chords and polychords (chords superimposed on one another). • Take new chords one at a time, play them in different keys, or on different pitches until you are familiar with their sound.
+
+POSSIBLE HARMONIZATIONS of the PITCH “C”
+
+
+
+19.28 Harmonization with major seventh chords
+
+A b b b b b m aj7 Fmaj7 D m aj7 B maj7 G m aj7 Em aj7
+
+
+
+& c ww b b www www b www www www b b w www ww w w ww w
+
+
+
+? b b w w b w w b ww b wwwb c b w b w w b w b w b w w
+
+
+
+19.29 Harmonization with minor ninth chords
+
+Am9 b Fm9 Dm 9 Bm 9 Gm9
+
+
+
+& c www ww www b www b w b b wwwww w wwwb w
+
+
+
+? w b w ww w b w w w c w w w b w w w w
+
+
+
+19.30 Harmonization with dominant seventh chords # # b
+
+C13 b 9 b b 9 5 b C7 13 A 13 F13 D7 13 D9 D7 9
+
+
+
+& ww w b ww ww w b ww ww ww b w b w ww w b w w
+
+
+
+? b w w w w w b w ww # ww b ww ww ww ww b w w
+
+
+
+Bb b b b b b b 9 9 b b # b 9 13 9 9 13 B 19.30 Harmonization with dominant seventh chords # b # 9 B 9 B13 B7 alt. A7 13 E 13 E 13 11 E7 13
+
+
+
+& n ww b ww w b ww ww www www ww # www w n w w w ww b w w # w
+
+
+
+? b b w b w w b w b w w w ww # b ww b ww n ww # b w b w b w ww # ww w
+
+
+
+19.31 Harmonization with lydian dominant seventh chords # # # # b
+
+C9 11 b b 11 11 11 B 9 G 9 E 9
+
+
+
+& c b # www w wwww ww www b ww
+
+
+
+? b b w w b b w b ww b ww c ww b ww b w
+
+
+
+b # # # 19.32 Harmonization with augmented major seventh chords
+
+A 5 b 5 5 maj7 Em aj7 D m aj7
+
+
+
+& c ww www b www b w ww w
+
+
+
+? w c b w b w
+
+
+
+19.33 Harmonization with half diminished chords # # # b
+
+Dø7 2 2 2 B ø7 Gø7
+
+
+
+& c b www b www www b w b w
+
+
+
+? b b b w www ww c w b w
+
+
+
+19.34 Harmonization with dominant suspended chords.
+
+(Sometimes notated as C/D Am7/C, Am9/D)
+
+C7sus b b F7sus D7sus B 7sus G7sus E7sus
+
+
+
+& c ww wwwb www b www www b www b w w w b w
+
+
+
+? b w b ww ww ww b ww b w b c w ww w w b w w
+
+
+
+19.35 Harmonization using Poly or Slash chords
+
+C/D b b b b C/B A /A A /G F/G F/E
+
+
+
+& c b ww b ww www www www www b w w ww b ww w w
+
+
+
+? b w w n n ww c b w ww b b ww w w n w w b w w
+
+
+
+19.36 Harmonization with True Polychords and Extended Tertian chords b D C b # A b F b E aug. Fm D maj75 # #
+
+A G F aug F m Dmaj7 5
+
+
+
+& c b www ww www wwwb www b www# w ww b w w
+
+
+
+? # w # b w www # # www c b wwwb # # n w b w www n w b w
+
+XX. CODA
+
+
+
+The development of jazz improvisation vocabulary is many ways mirrors the development of Western art music. A great deal of jazz is based on the major/minor key systems common to music of the Baroque through late Romantic periods. As the jazz art form grew, some jazz artists, as many composers in the late nineteenth and early twentieth centuries, felt the major/minor systems had been exhausted. It became increasingly more difficult to compose music that expressed their originality. Jazz composers and improvisers began to use different harmonic materials imposed over the major/minor systems, and later to create new music with harmonic progressions that did not function in traditional ways. Many jazz artists throughout the history of jazz were influenced by non-jazz music of the twentieth century trying to find ways to in corporate the sounds borrowed from Stravinsky, Bartók, Ravel, Debussy, and the unusual methods for constructing music borrowed from Schoenberg, Cage, Boulez, and others.
+
+Tonal music is not dead, and the evolution of jazz is yet completed. Jazz, as this book is written, still reflects a wide spectrum of musical expressions. Jazz has always been a melting pot of styles: African rhythms and performance practices fused with European harmonic vocabulary, forms and instruments. Jazz influenced popular music and in turn has borrowed from popular and folk music, world and ethnic music, and even American country and western.
+
+Students are often surprised at how much jazz theory is practical “real time” applications of traditional theory. To grow as an artist, keep your ears, eyes and mind open. Learn from what ever sources are at tractive. Bach, Beethoven and Mozart are invaluable sources of melodic invention, as is the music of all cultures. Art Tatum was one of the greatest pianists in the world. There is a story about him visiting some bar where a mediocre pianist was playing. One of Tatum’s entourage suggested they leave because pianist was uninteresting. Tatum wanted to stay because he heard the one thing the pianist really did well. This may have been why Tatum was such an exceptional musician: he consistently found the one thing that someone did well and learned from it. Find those attractive things in music and learn from them.
+
+If music is a vehicle for expression, then music theory should provide tools and resources to expedite the search for what ever is needed to bring those expressions to life.
+
+
+
+Appendix I.
+
+Reference for Chord/Scale Relationships
+
+The chords in the following chart are sorted by single identifying pitches Triads may have perfect, diminished or augmented fifths; triads with perfect fifths can have a major or a minor third; a triad with major third may have a minor or major seventh, and so on.
+
+Fifth P5 d5 A5
+
+
+
+Third M 3 m3 m3 M 3
+
+
+
+Triads Major Minor Diminished Augmented
+
+
+
+M 7 m7 M 7 m7 m7 d7 M 7 m7 # #
+
+7th maj Maj7 Dom7 m7 m7 ø7 °7 maj 5 7 5
+
+chords
+
+
+
+7sus °maj7 n # # maj
+
+9th Maj9 9 ( 5) m 9 m9 ø7 2 °7 with rare 9 5
+
+chords & added
+
+beyond tones*
+
+
+
+Maj7( # b n 11) Maj76/9 maj 9 (13) m7 6/9 m11
+
+7 9 ( 5) m 6/9 b b
+
+# Maj7 7 9 ( 13) #
+
+( 11/ 9) # n
+
+7 9 ( 5) # b
+
+7 9 ( 13) #
+
+9 ( 11) b b
+
+7 ( 9 5) b #
+
+7 ( 5 9) b
+
+13 ( 9) #
+
+13 ( 9) b
+
+9 ( 13) # b
+
+13 ( 11 9)
+
+9sus b
+
+7sus 9
+
+*(usually a whole step above one of the chord tones, ex. E°7 with F# # , A, C, or D added)
+
+There are many shorthand symbols for chords. There is no single agreed upon standard so one should be familiar with and expect to find a number of possibilities. Here is a partial list of symbols you may encounter:
+
+C major 7 = Cmaj7, Cma7, CM7, C ∆7 (C∆ can also mean just a major triad). In some parts of the world the triangle is unknown. “M” can cause problems depending on the accuracy of penmanship. Rehearsals have stopped to measure the size of the “M’s” to determine major or minor. The “maj” abbreviation is clear. C6 may be encountered in older music, and means C major with an added sixth. C6 does not mean C13, as C13 implies a dominant seventh chord. A C2 chord indicates the root, second and fifth but may often be in first inversion as C2/E.
+
+C minor 7 = Cm7, Cmi7, Cmin7, C–7. The “–” sign can be ambiguous, the “mi” and “min” unnecessary. Using “maj” for major and “m” for minor and staying consistent should insure your
+
+symbols are clearly understood. A Cm6 means a minor chord with an added major sixth. If a b # minor sixth is wanted above the minor chord it may occur as: Cm 6, Cm 5 (even though by def-b inition a minor chord has a perfect fifth), or A /C. Cm6/9 indicates a major sixth and major ninth added to the chord.
+
+C half-diminished b b b = Cø7, Cm7 5, Cmin7 5, C–75. This chord is found naturally in both the major and harmonic minor scales. Showing it with an alteration is unnecessary when there is a symbol (ø) which means half-diminished. The 7 is redundant, since this chord cannot half-diminished without the seventh, but is common practice to include it in the symbol.
+
+C minor major 7 maj = Cm7, Cm∆7, C–∆7. I would try to avoid the triangle and the “-” and use the “m” for the minor third, and the “maj” to refer to the seventh. Try to separate the two to avoid “mmaj7.” A Cmmaj76/9 indicates a major sixth and major ninth added to the minor major seventh chord.
+
+Slash Chords: Some chords are created by placing one chord on top of another bass note or on top of another chord. The resulting sound is usually called a polychord, though a true polychord would only be the stacking of two chords, one on top of the other. These chords can be named in a traditional way but are often notated with slashes indicating the two chords or the chord and the different bass note. A common practice is to notate true polychords with a horizontal slash (—) with the top chord on top, the bottom chord on the bottom, and to notate chords with different bass notes with a (/) where the first part is the chord, the second part indicates the bass note. For example:
+
+D
+
+C= D triad over a C triad C/D = C triad over a D bass note
+
+
+
+Raised notes (# # ) should be shown with the universally understood musical sign “.” Raised notes # may occur as “+” so that C7 with a raised ninth may appear as: C7 9, C7+9, and even the C7 9+.
+
+The plus sign is often misread as “add,” so that C7+9 could be interpreted as C7 add a ninth # # (D ) when someone meant a D . The “+” sign could also refer to the fifth so that someone may interpret the C7+9 or C7 9+ as a C9 chord with a raised fifth.
+
+
+
+Lowered notes (b b ) should be shown with the universally understood musical sign “” Lowered b notes may occur as “–” so that C7 with a lowered ninth may appear as: C7 9, or C7 –9, and even # b the C7 9–. In music notation means raise and means lower so these symbols are preferable to the (+) and (–).
+
+Extensions: When discussing scales use numbers 1-7 or 1-8. When discussing tertian chords use
+
+the odd numbers: 1-3-5-7-9-11-13. The sixth degree of the scale in a chord is the thirteenth, so C # # 13, not C6; C9 11, not C9 4.
+
+CHORD/SCALE RELATIONSHIPS
+
+SCALES
+
+SCALES FORMULA
+
+1 Major W W 1/2 W W W 1/2 2 Harmonic Minor W 1/2 W W 1/2 A2 1/2
+
+3 Melodic Minor W 1/2 W W W W 1/2 b 4 Major with a 6 (Harmonic Major) W W 1/2 W 1/2 A2 1/2 5 Diminished (1/2 Whole) 6 Diminished (Whole 1/2) 7 Whole Tone W W W W W W 8 Augmented minor 3rd 1/2 m3 1/2 m3
+
+1. 2. 3.
+
+
+
+& b ˙ n ˙ n ˙ n ˙ ˙ ˙ ˙ ˙ & & b ˙ ˙ ˙ b ˙ ˙ ˙ ˙ ˙ ˙ ˙ ˙ ˙ ˙ ˙ ˙ ˙
+
+
+
+4. 5. 6.
+
+
+
+& b ˙ ˙ b ˙ ˙ ˙ & n ˙ ˙ & # ˙ ˙ ˙ # ˙ # ˙ b ˙ n ˙ b ˙ ˙ b ˙ ˙ ˙ ˙ ˙ ˙ ˙ ˙ ˙ ˙
+
+
+
+7. 8.
+
+
+
+& b ˙ ˙ ˙ n ˙ b # ˙ & # ˙ ˙ ˙ # ˙ ˙ ˙ ˙ ˙ ˙
+
+
+
+Diminished scale is like a diminished 7 chord with leading tones to each chord tone and an augmented scale is like an augmented triad with leading tones to each chord tone.
+
+Diminished Scale Augmented Scale
+
+
+
+& b ˙ ˙ b ˙ n ˙ n œ œ & ˙ b ˙ # œ ˙ œ # œ # œ œ
+
+
+
+CHORDS with SCALE SOURCES:
+
+
+
+CHORD TYPE SCALE SOURCE CHARACTERISTICS n
+
+1 Major 7 Ionian; 1st mode Major 4, 7 # 2 Major 7 Lydian; 4th mode Major 11 ## 3 Major 7 6th mode Harmonic Minor 9, 11 b b 4 Major 7 Major with a 6 6 or 13 # b 5 Major 7 Augmented Maj/Min3, 5, 5 or 6
+
+
+
+1. 2. 3. 4. 5.
+
+
+
+& ˙ œ ˙ œ ˙ œ ˙ œ ˙ œ ˙ œ œ œ ˙ œ ˙ # œ ˙ ˙ # œ ˙ œ b œ ˙ œ ˙ b ˙ ˙ ˙ œ ˙ œ ˙ # œ ˙ œ ˙ # œ
+
+
+
+CHORD TYPE SCALE SOURCE CHARACTERISTICS
+
+6 Minor 7 Dorian; 2nd mode Major Major 6, m3 b b 7 Minor 7 Aeolian; 6th mode Major 6, 3 b b 8 Minor 7 Phrygian; 3rd mode Major 2, 6 # 9 Minor 7 4th mode Harmonic Minor 4 b b
+
+10 Minor 7 Dorian 2; 2nd mode Melodic 2
+
+Minor
+
+
+
+6. 7. 8. 9. 10.
+
+
+
+& b ˙ œ b ˙ œ b ˙ œ b ˙ œ b ˙ œ ˙ œ ˙ b œ ˙ b œ ˙ œ b ˙ œ b ˙ œ ˙ œ b ˙ œ b ˙ œ b ˙ # œ ˙ œ ˙ œ ˙ b œ ˙ œ ˙ b œ
+
+
+
+CHORD TYPE SCALE SOURCE CHARACTERISTICS b b
+
+11 ø7 Locrian; 7th mode Major 5, 2 b b 12 ø7 2nd mode Harmonic Minor 5, 2 # # 13 ø7 Locrian 2; 6th mode of Melodic 2
+
+Minor b #
+
+14 ø7 2nd mode Major with a 6 2
+
+
+
+11. 12. 13. 14.
+
+
+
+& b ˙ œ b ˙ œ b ˙ œ b ˙ œ b ˙ b œ b ˙ n œ b ˙ b œ b ˙ n œ b ˙ œ b ˙ œ b ˙ œ b ˙ œ ˙ b œ ˙ b œ ˙ œ ˙ œ
+
+CHORD TYPE SCALE SOURCE CHARACTERISTICS b
+
+15 Minor/Major 7 1st mode Harmonic Minor 6 n 16 Minor/Major 7 1st mode Melodic Minor 6 # 17 Minor/Major 7 4th mode Major with a b6 11 # 18 Minor/Major 7 Augmented Maj/Min3, 5, 5
+
+
+
+15. 16 17. 18.
+
+
+
+& ˙ œ n ˙ œ ˙ œ ˙ œ œ ˙ b œ b ˙ œ ˙ b œ ˙ n œ b ˙ œ b ˙ # œ ˙ b ˙ œ ˙ œ ˙ œ ˙ ˙ n œ
+
+
+
+CHORD TYPE SCALE SOURCE CHARACTERISTICS # # n
+
+19 Major 7 5 3rd mode Harmonic Minor 5, 4 # # # 20 Major 7 5 3rd mode Melodic Minor 5, 11 # b n b 21 Major 7 5. Major with a 6 5, 13 b b
+
+Major 7 6 or 13 # b # # #
+
+22 Major 7 5 6th mode Major with a 6 5, 9, 11 # # 23 Major 7 5 Augmented Maj/Min3, 5, 5
+
+
+
+19. 20. 21. 22. 23.
+
+
+
+& ˙ œ ˙ œ n ˙ œ ˙ œ ˙ œ # b ˙ œ ˙ œ ˙ ˙ # œ # ˙ œ œ ˙ # œ # ˙ œ b œ ˙ œ ˙ ˙ ˙ œ ˙ œ ˙ œ ˙ # œ ˙ # œ
+
+
+
+CHORD TYPE SCALE SOURCE CHARACTERISTICS
+
+24 Diminished 7 7th mode Harmonic Minor Traditional sound 25 Diminished 7 Diminished W 1/2 Tones whole step above each chord
+
+b member available
+
+26 Diminished 7 7th mode Major with a 6 b
+
+27 Diminished 7 6th mode Major with a 6
+
+
+
+24. 25. 26. 27.
+
+
+
+& b ˙ # œ b ˙ n œ # œ b ˙ # œ b ˙ b œ œ ˙ œ œ n œ ˙ œ ˙ # œ ˙ ˙ # œ ˙ œ ˙ œ # ˙ œ # ˙ # œ b ˙ ˙ # ˙ œ
+
+
+
+CHORD TYPE SCALE SOURCE CHARACTERISTICS n n
+
+28 Dominant 7 Mixolydian; 5th mode Major 9, 5,13 b b 29 Dominant 7 5th mode Harmonic Minor 9, 13 b b 30 Dominant 7 5th mode Major with a 6 13, 9 b b # b n 31 Dominant 7 3rd mode Major with a 6 9, 9, 13, 5 b # 32 Dominant 7 Lydian 7; 4th mode Melodic 9, 11, 13
+
+Minor b # b b
+
+33 Dominant 7 Super locrian; 7th mode Melodic 9, 9, 13, 5
+
+Minor b b
+
+34 Dominant 7 Mixolydian 6; 5th mode Melodic 13
+
+Minor b #
+
+35 Dominant 7 Diminished 1/2 W 13, 9, 11 # 36 Dominant 7 Whole Tone 9, 5
+
+
+
+28. 29. 30. 31. 32.
+
+
+
+& b ˙ œ b ˙ œ b ˙ œ b ˙ œ b ˙ œ ˙ œ ˙ œ ˙ œ ˙ b œ ˙ b ˙ ˙ b œ ˙ œ ˙ œ œ ˙ # œ ˙ œ ˙ b œ ˙ b œ ˙ b b œ œ ˙ œ
+
+
+
+33. 34 35. 36.
+
+
+
+& b ˙ œ b ˙ œ b ˙ œ b ˙ œ b œ b œ b œ b ˙ b œ ˙ ˙ œ ˙ # œ # œ # œ b œ n ˙ ˙ œ ˙ b œ ˙ œ ˙ b œ ˙ œ
+
+
+
+SCALES with DERIVED CHORDS:
+
+
+
+MAJOR SCALE CHORD TYPES
+
+1st Major 7
+
+2nd Minor 7
+
+3rd Minor 7
+
+4th Major 7
+
+5th Dominant 7
+
+6th Minor 7
+
+7th ø7
+
+
+
+& w ww ww C Cm aj7 Cmaj9 C6 C6 C2 C2/E Dm Dm7 Dm 9 Dm 11 Em Em7 9maj7 w www www ww www www www ww ww
+
+w ww ww ww w w www w
+
+
+
+? w w w w w w w www w w w www w w w
+
+
+
+& www www ww w w www ww w www www www w www ww www w w ww w w F # 11 Fmaj7 Fm aj9 Fm aj7 G G7 G9 G13 G7sus4 G9sus4 G13sus4
+
+
+
+? w w ww w w ww w ww ww ww ww w w
+
+
+
+& ww w w Am Am7 11 Am 9 Am11 B ° Bø7 Bø7 www www www
+
+w ww www ww w
+
+? w w w ww ww
+
+w w w
+
+
+
+
+
+HARMONIC MINOR CHORD TYPES
+
+
+1st Minor (major 7)
+
+2nd ø7 #
+
+3rd Major 7 5
+
+4th Minor 7
+
+5th Dominant 7
+
+6th Major 7
+
+7th °7
+
+
+
+& n www wwwn Cm Cm maj b # b maj 115 7 Cm 9 D ° Dø7 Dø7 E aug E maj7
+
+wwwb b ww wwwb ww w b b w wwwb w w ww
+
+
+
+? b w b w b w w w w w w w
+
+
+
+& Fm Fm 7 b b b9 b 99 Fm9 G G7 G7 G7 b w 13 G7sus4 G7sus ww w b b wwwb n b wwwn ww w wwwb ww www b w wwwb ww w
+
+
+
+? b n w w ww n ww w w w w ww
+
+
+
+& b A b # # 11 b b 9 b # G A maj7 A maj7 A maj7 9 b B ° B°7 B°7(add G) b A n wwwb ww w www b www n wwwn b w ww w www ww b w b w wwwb b w b w b w b ww b ? w w w w
+
+
+
+MAJOR with a b 6 CHORD TYPE
+
+(Harmonic Major)
+
+1st Major 7 b
+
+1st Major 7 6
+
+2nd iiø7
+
+3rd Dominant 7 # b b n
+
+( 9, 9, 13, 5)
+
+4th Minor (major 7) b n
+
+5th Dominant 7 ( 9, 13) #
+
+6th Major 7 5
+
+6th °7, °maj7
+
+7th °7
+
+
+
+& www ww ww Cm aj7b # 9 # b 6 2 Dø7 E7 13 E7alt.
+
+b w wwwb www w w w
+
+
+
+? # # w w ww ww wwwb
+
+w ww
+
+
+
+& Fm maj # Em b maj maj 119 7 Fm 9 Fm 7 F ° m aj9 G13 Fm n b ww w b w ww www ww www b ww w w
+
+
+
+? b w ww wwwb b ww wwwb w
+
+w
+
+
+
+A b # b b 5 m aj7 G/A A°maj7 B°7 B°7(add E ) B°7(add G)
+
+
+
+& ww www w www ww w ww b w b w b w
+
+
+
+? w www b w w
+
+w b w b w
+
+
+
+
+
+MELODIC MINOR CHORD TYPE
+
+
+1st Minor (major 7) b b
+
+2nd Minor 7 ( 9) or 7sus 9 #
+
+3rd Major 7 5 #
+
+4th Dominant 9 11
+
+Lydian dominant b
+
+5th Dominant 9 13 #
+
+6th ø7 2
+
+7th Dominant 7 # b b b
+
+( 9, 9, 13, 5,)
+
+
+
+Cm Cm maj # # b b maj 25 7 Cm 9 Aø7/D Aø7 /D E aug E m aj7
+
+
+
+& n www www wwwn ww wwwb b b w wwwb b w wwwb w
+
+
+
+? w ww b w b w w w w w w
+
+
+
+F9 # b # 11 132 G9 Aø7 B7alt.
+
+
+
+& ww b w www www www
+
+b w b w b w
+
+
+
+? ww ww w ww w
+
+
+
+1/2W DIMINISHED CHORD TYPE
+
+b Dominant 7 # n #
+
+( 9, 9, 13, 11)
+
+
+
+C7b # # b b # 11 b # # 11 9 99 # # 9 9 C7 9 C7 9 C13 11 C7 C13 11
+
+
+
+& # # # # www # b www # b wwwb b b www b www # w b w b ww
+
+
+
+? b b www ww ww ww ww ww ww
+
+W1/2 DIMINISHED CHORD TYPE
+
+
+
+°7, °7 with added notes
+
+
+
+C b ° 7 C ° 7( add B ) C ° 7( add D ) C ° m aj7( add D ) C ° 7( add F ) C ° 7( add A)
+
+
+
+& w ww # w # ww # w #w b w b w b w b w wwwb w wwwn b
+
+
+
+? w w w # w # ww b w w w w ww w
+
+
+
+WHOLE TONE CHORD TYPE #
+
+Dominant 7 (9, 5)
+
+
+
+& w # ww # ww C7# b # # # 5 5 5 511 C7 C9 C9 b ww # ww # ww
+
+
+
+? b w b w b w b w w w w w
+
+
+
+AUGMENTED CHORD TYPE #
+
+Major 7 5
+
+Major 7
+
+minor (major 7)
+
+
+
+& Cmaj7# # B aug. 5 # 5 maj C aug. Cm 7 Cm aj7 9 # w # ww b ww # ww w w www#
+
+
+
+? w # w w w www
+
+
+
+Appendix II.
+
+Elaborations of Static Harmony
+
+Diatonic and chromatic elaborations may be introduced in the accompaniment or in the melodic improvisation that introduces more motion than implied by the static harmonic implications. Several common elaborations are cataloged in this appendix.
+
+ELABORATIONS of ii7-V7 PROGRESSIONS
+
+This is the most common shown over ii7-V7-I in C major. A chromatic line is inserted beginning on the root of the ii7 chord which moves down to the third of the V7 chord.
+
+II.1 Traditional
+
+
+
+& ˙˙ ˙˙˙ c .. Dm7 G7 j j .. ‰ ‰ .. ˙˙ ˙˙ œœ œœ ‰ j œœ ‰ j œœ œ
+
+# ˙ n ˙ # œ n œ n ˙ œ œ
+
+
+
+? j c w ˙ .. .. œ œ .. œ œ œ ˙ ˙ œ .
+
+
+
+II.2 Traditional
+
+
+
+& ˙˙ c Dm7 G7 .. .. .. ˙˙˙ ˙˙ ˙˙ œ œ œ œœ œ œ
+
+# ˙ n ˙ # œ œ œ n œ œ œ n ˙ œ œ
+
+
+
+? j c w ˙ .. .. œ œ .. œ œ œ ˙ ˙ œ .
+
+
+
+II.3 Ex. 10.56a from Chapter 10 b b
+
+
+
+& b bb c œ œ œ ˙ b B m7 E 7 3 3
+
+œ œ œ œ œ n œ œ œ œ œ # œ
+
+
+
+II.4 Ex. 10.55 from Chapter 10
+
+
+
+& b c œ Œ Ó œ œ œ Gm 7 C7 F 3 b œ œ œ œ b œ œ œ
+
+¿ œ œ œ # ¿ œn œ
+
+
+
+II.5 Ex. 10.59 from Chapter 10
+
+
+
+& ## cEm7 A7 D œ œ œ œ Œ Ó œ œ # œ œ n œ œ œ œ œ œ œ œ œ œb
+
+
+
+Several examples of this type of elaboration occurred in the improvisations of Cannonball Adderley and Charlie Parker shown in chapter 18.
+
+ELABORATIONS of a C MAJOR CHORD USUALLY as TONIC (I)
+
+II.6 # b 5-5-6-6 over two measures
+
+
+
+c .. C j j .. .. ≈ œœ ≈ ... ˙˙˙ ˙˙˙b œœœ ≈ œœœ œœœ œœœ œœœb ≈ ... œœœ œœœ œœœ
+
+& ˙˙˙ ˙˙˙# œœœ œœœ œœœ œœœ# œœœ œœœ œœœ œ
+
+
+
+? c w w .. .. œ œ œ œ .. . . œ œ œ œ œ œ
+
+
+
+II.7 # b 5-5-6-7 over four measures as the first four measures of blues
+
+
+
+& # ww c C C7 F b w www www www ww w
+
+
+
+? c w w w w w
+
+
+
+II.8 # b 5-5-6-7 implied in melodic line over the first four measures of blues from Tete
+
+Montoliu
+
+
+
+& b c ‰ J œ œ œ ‰ J œ œ œ ‰ J F F7 j j b œ ˙. b œ n œ œ ‰ j œ œ œ ‰ J Œ ‰ Œ ‰ Œ
+
+
+
+II.9 5-6-7-6 diatonic elaboration
+
+
+
+& ˙˙ ˙˙˙ c C ˙ .. ˙˙˙ ˙˙˙
+
+
+
+? c w w ..
+
+
+
+II.10 b R-7-6-7-R-7-7 diatonic elaboration over first four measures of blues leading to IV.
+
+
+
+& ˙ b w c C C C C7 F ˙ ˙ ˙ .. ˙ ˙ ˙˙ ˙˙ ˙˙ ˙˙˙ ˙˙˙ ˙˙ ˙˙ ˙˙˙ ˙˙˙ ˙˙ ˙˙ ww ˙
+
+
+
+? c w w .. w w w w w
+
+
+
+II.11 # # Two chromatic lines implied: 1-2-2-3 & 3-4-4-5
+
+
+
+& c ˙˙˙ œœœ ww # œœœ ww œ # œ ˙
+
+
+
+? c w w
+
+
+
+II.12 Several chromatic elaborations # #
+
+1-2-2-3 3-4-4-5 Combined 3rds: 6ths: 6ths:
+
+
+
+& b b w œ n œ w w ˙ # c ˙ C C C C C7 w œ # œ w ˙ œ # œ
+
+˙ œ œ # w # œ # œ ˙ œ œ ww ˙ # ˙˙ œœ œœ
+
+
+
+? c w w w w w w w w w w
+
+
+
+II.13 # 3-4-4-5 implied by melody
+
+C
+
+
+
+& ˙ œ œ œ ˙ œ œ œ b ˙ Ó # œ œ ˙
+
+:
+
+œ œ œ œ # œ œ b œ œ œ œ b œ # œ œ b II.14 Bluesy chromatic elaboration over C7 . œ .
+
+& œœ œ œ œ œ b œ œœ b œ œ # œ œ œ b œ # œœ b œœ n œœ œ # œ œ œ b œœ # œ n œ œ œœœ n œ œœœb www
+
+
+
+II.15 # 3-4-4-5 implied by melody from Sonny Stitt
+
+
+
+& b b c œ B b
+
+œ œ œ œ œ œ œ œ œ n œ œ œ œ œ n œ œ b œ œ œ œ #
+
+
+
+II.16 # 3-4-4-5 implied by melody from Tete Montoliu F 3 7 B 7 j œ œ b œ
+
+& b c n œ œ ‰ œ œ œ œ œ ‰ œ b œ J
+
+
+
+II.17 # # b 3-4-4-5 & 5-5-6-7 implied by melody from Tete Montoliu
+
+
+
+& b c ‰ Jœ œ œ# F 3 F7 3 3 3 œ œ œ b œ œ œ œ œ œ # œ œ œ n œ 3 b œ œ œ n œ œ œ œ œ J œ J b œ œ œ œ
+
+
+
+II.18 b # b b Descending 5-5-4-3 3-4-4-5 & 7-6-6-5 for end of blues phrase
+
+
+
+& c œ œ œ œ w Œ Œ œ œ œ 3 3 3 3 3 3 3 3 3 œ œ b œ œ œ œ
+
+
+
+? Œ œb Œ œb # œ b œ œ b œ œ b œ œœ n œ b w œ œ ˙ # n œœ c œœ w œ w œ ww b œ œ œ b œ œ œ œ œ œ b œ œ œ œ œ œ œ œ # œ n œ œ œœ b œœ ˙˙ œ w ˙ œ
+
+
+
+II.19 9-R-7-R elaboration in pop style
+
+
+
+& ˙˙˙ c C 3 3 3 3 .. .. .. ˙˙˙ ˙˙ ˙˙˙ œœœ œœœ j œœœ œœœ j œœ œœ j œœœ œœœ j
+
+˙ œ œ œ œ œ œ
+
+
+
+? 3 3 c 3 j j 3 j j w w .. .. œ œ .. œ œ œ œ œ œ œ œ œ œ
+
+II.20 Cycle of Dominants on B Section of “Rhythm Changes”
+
+D7 G7
+
+
+
+& c œ œ œ œ œ œ œ œ œ œ œ # œ œ œ n œ œ œ œ # œ œ œ # œ œ œ
+
+
+
+? c œ œ œ œ # œ œ œ œ œ œ œ # œ œ œ œ œ
+
+C7 b F7 B
+
+
+
+& œ œ œ œ b œ œ œ œ œ œ b œ n œ œ œ œ œ œ œ # œ œ œ œ œ œ
+
+
+
+? œ œ œ œ œ b # œ œ œ œ œ œ # œ œ œ œ œ œ
+
+
+
+ELABORATIONS of a D MINOR CHORD as i, vi, or i
+
+
+
+II.21 b # n b 5-6 [ 5]-6-6 “Secret Agent” elaboration over Dm. # b b (Chords may appear as: Dm - Dm 5 - Dm6, or Dm - Dm 13 - Dm6 or Dm - B/D - Dm6)
+
+
+
+& ‰ ˙˙˙ c .. Dm j j j .. .. ˙˙˙b ˙˙˙n ˙˙˙b œœœ œœœ œœœb œœœ ‰ œœœn œœœ ‰ œœœ œœœb œœœ
+
+
+
+? c w w .. .. œ ˙ .. j œ . œ . J ˙ œ
+
+
+
+II.22 b 7-6-6-6 elaboration over Dm
+
+
+
+& ˙˙ ˙˙ ˙˙ ˙˙ 4 œœ Œ œœ c .. Dm j j j j 3 .. ‰ ‰ ‰ ‰ .. œœ Œ œœ œœ Œ œœ œœ Œ œœ
+
+˙ œ œ n ˙ b ˙ n ˙ œ œ b œ œ n œ œ
+
+
+
+? 3 c w w .. .. ˙ .. 4 œ œ œ ˙ œ œ œ ˙ œ ˙ œ
+
+
+
+II.23 Blues Etude In F with elaborations & compound melody examples
+
+
+
+& b c œ œ œ j b œ œ œ b œ œ n œ # œ œ ‰ œ œ œ œ œn œ œ Œ ‰ Jœ œ œ b œ œ œb œ
+
+
+
+& b Œ ‰ j œ œ # œ œ œ œ œ œ œb Œ ‰ Jœb œ œ ‰ Jœ œn œ# œb œn œ œ# Œ Œ œ œ
+
+
+
+& b œ œ Œ Œ ‰ jœ œ j œ œ # œ n œ œ Ó œ b œ # œ b œ œ œ n œ b œ . œ
+
+
+
+& b œ œ œ œ œ œ œ # j b œ w ‰ œ œ # œ œ œ œ œ œ œ ‰ Jœ œ œ œ œb œ
+
+
+
+& b ‰ Jœ ‰ j œ œ # œ Ó œ Œ b ‰ œ œ # œ œ œ ‰ j œ œ œ œ # J b œ n œ œ œ œ œ n œ
+
+
+
+& b œ œ œ œ œ œ œ œ œ œ # n œ œ œ œ œ œ œ œ œ œ œn œ œ œ # œ b œ œ œ œ ‰ œ œ œ œ
+
+
+
+Appendix III. Endings
+
+Musicians should go to jobs with a few standard endings in their toolbag in order to avoid potential train wrecks. Appendix III catalogs several common endings and their variations.
+
+ENDINGS to BLUES
+
+
+
+III.1 Blues turnaround and ending using common chromatic elaborations b b b
+
+B 3 3 3 3 G 9 F13 3 3 B9 B 13
+
+
+
+& bb c Œ œ œ Œ œ œ œ œ œ œ œ œ # n œ œ b œ œ b œœ œœ n œ œ b œ œ œ ˙˙ œ # # œœœ n œœœn ˙˙˙ œ œ ˙
+
+
+
+? b œ b œ œ b œ ˙ œ b œ œ b œ œ b œ œ œ ˙ c # n bb œ œ œ œ œ œ œ œ œ œ n œœ b œœ ˙˙ b œ œ ˙
+
+
+
+III.2 Blues turnaround and ending using common chromatic elaborations
+
+
+
+F 3 3 b œœ œœ œœn œœ œœ œœ
+
+& # œœ b 3 b c Œ b œœ œœ n b n œœ œ œ œ ˙˙
+
+b œ œ b œ ˙
+
+
+
+? w œ c œ œ œ b œ
+
+
+
+& b F 9 9 9 D7 G13 C7 F13 3 œ œ œ œ œ 3 3 Œ n œ œ b œ œ œ œœ # œœ n b œœ ww œ III.3 Blues turnaround and ending using common chromatic elaborations # b #
+
+
+
+? b œ œ b œ œ œ œ œ œ œ # œœ n œ b œ w
+
+b n œ œœ b w œ w
+
+
+
+& c œ œ ‰ J n b œ b œ œ œ Œ b b b III.4 Blues ending. Top line improvised. U œ œ
+
+œ n b œœœ œ œ œ
+
+
+
+? c U b j Œ œ œ n œ œ . b œ œ œ œ
+
+
+
+III.5 Blues ending. Last two measures improvised.
+
+
+
+& ‰ n œ œ œœœ œœœ œœœ œœœ œ ‰ J n b œ b œ œ b œ . œ œ b œ œ œœ œœ b c Inner descending voice is in contrary motion to bass line. T T U
+
+. œ œ œ œ œ œ œ œ b œ n œ Œ œœœ b œ œ œ
+
+
+
+? c U b ∑ Ó Œ œ œ œ n œ œ œ
+
+œ œ œ œ
+
+
+
+III.6 Blues ending. Last two measures improvised.
+
+
+
+& b œ œ b c ‰ .. Contrary motion: Bass line from III.5 is now melody and the inner voice is in the bass. T T U
+
+œœœ œœ n n œ œœ œœœ œœœ œœœœ œ b œœœ œ œ œœœ n ‰ J b b œ œ b œ n œ Œ œœœ b b œ œ œ œ œ . œ
+
+
+
+? œ œ œ U b c b œ œ œ b œ œ œ ∑ Ó Œ œ
+
+
+
+ENDINGS to STANDARD TUNES
+
+
+
+III.7 Ending to a pretend song in standard style. Standards typically end on tonic at “*”
+
+from which point several options are available
+
+
+
+& ˙˙ ˙˙ b c œ œ Gm7 C7 F * ˙ ˙˙˙
+
+˙˙˙ ww ww w w
+
+
+
+? ww ww ww ww c w b
+
+& ‰ Œ . œœœ j ‰ .. ˙ œœ œœœ ˙ œœb . œœn œ œ œ œ œœœ . œ n œ œ b . > . . œ c III.8 Ending in swing style. Sometimes called “Ellington” ending > . . U
+
+
+
+Gm7 j . . ..œœ> œœ. œœ. œ
+
+? C7 Fmaj7 œ > U ˙˙ . œœ c ‰ ˙ œœ .. b ‰ œ œ œ œ Œ
+
+b œ n œ œ . œ œ
+
+
+
+III.9 “Ellington” ending may repeat the last chord with this rhythmic extension. The last
+
+
+
+& b j œ c œ Œ œ œ Œ œ œ Œ œœœ ‰ J b ˙˙˙ œ œ œ œ . œ n œ œ > n . . # œœœœ chord is often absurdly dissonant, final one may be held or played with a fall-off. œœœœ # n œœœœ œœœœ œœœœ
+
+F13 b
+
+? > œ œ œ œ œ œ c . . b œ ˙ b b œœœ œœœ œœœ œœœ œœœ
+
+b œ œ œ œ Œ Œ ‰ Œ œ n œ J œ . œ ˙ œ œ œ œ œ J
+
+
+
+& b . Piano solo: œ œ tutti: j œ c ‰ œœœ III.10 “Basie” ending: solo piano answers ensemble who rejoins on final chord > . . U .. œœ œœœ Ó œ Œ n œ ‰ œœ Œ Gm7 ˙ . J ˙ œœb . œœn œœœ œ j œ œ ..œœ> œœ. œœ.
+
+? œ C7 Fmaj7 ˙˙ œ . œœ # U b œœ c œ b ‰ ˙ œœ .. Ó Œ ‰ J Œ œ œ
+
+
+
+TAG EXTENSIONS
+
+
+
+The last phrase may be repeated in various fashions. These extensions are called the “tag.”
+
+
+
+& b c ‰ ‰ ...œœœ œœœ œ . œ .. œ œœ œœ III.11 Tag Extension add the iii7 - V7/ii, repeat the ii7 - V7, then “Basie” ending > . . . . . > j j œ œ Gm7 œœœ . œ b œ . œœb ˙˙ .. œœ œœœ ˙˙˙ b b 9 C7 Am7 .
+
+
+
+? ..œœ> œœ. œœ. .. œ bE D7 ˙ ..œœ> œœ. œœ 9 . œ œ ˙ œœ # .. c ‰ œœ œ . œœ ˙˙ b œ ‰ œœ ˙˙ b J J
+
+
+
+& b > . U . œ œ . j œ ‰ Ó œ Œ n œ ‰ œœ Œ ˙ . œœœ .. œœ œœœ ˙ œœb . œœn J œœœ œ j Gm7 C7 œ œ œœ Fmaj7 ..œœ> œœ. œœ. ? ˙˙ œ . U œœ œ # œ ‰ ˙ œœ .. b Ó Œ ‰ J Œ b œ œ
+
+
+
+& ‰ œœœ œ ‰ .. œ œœœb .. œœ œœœ . œœ œœœb œ . œ . œœ ˙˙ œ . œœb ˙˙ b b B b > . . . > . j . j b . œ c III.12 b Tag Extension add the ii7 - V7/III, iii7 - V7/ii - ii7 - V7, then “Ellington”
+
+
+
+? Gm7 m7 E C7 b> ..œœ> œœ. œœ. œœ .. œ ˙ ..œœ œœ. œœ. b œœ 7 .. œ ˙ b b œ . œœ ˙˙ c ‰ ‰ œ . œœ ˙˙ b J J
+
+
+
+& b > . U . > . . . œ j œ ‰ . œ œœ ‰ Œ ˙ . . b œœ ˙ œœb . œœn œ œ œ œ œ œ œœœ . œ n œ œ œ b b Am7 j > 9 E . 7 D7 Gm7 C7 F . . # . ˙˙ œ . Fmaj7 > U ? œ . b œœ b ‰ œœ œœ œœ .. ‰ œ œ œ œ Œ b œ n œ œ . œ . ˙ œ œ
+
+
+
+III.13 Blues, “Ellington” and “Basie” occupy the same rhythmic space. Even if the ending call
+
+
+
+& œ b œ n œ Œ œœœ b œ œ j œ œ œ œœ b œ œ b c œ œ ‰ J n œ b b œ is missed, the band should be able to end together. T T U
+
+
+
+& b œ U n œ œ œ c Ó Œ ‰ œœ Œ n œœœ œ # œ œ J
+
+
+
+? c > . . U b ‰ œ œ œ œ Œ œ n œ œ . œ
+
+
+
+III.14 Endings beginning an extended progression starting on the iiø7/iii. Often called the
+
+“flat five” ending. Better name might be “sharp four”
+
+
+
+& b Gm7 b # > . . C7 Bø7 Gø7/B F/A G°7 j j j œ c ‰ ‰ . ‰ ...œœœ œœ œœœ œ œ . œœb ˙˙ ‰ .. œœœn œœœ œœœ b œœœ œœœ œœœ œœœn œœœ .
+
+
+
+? ..œœ> œœ. œœ. .. œ œ œ œ œ œ œœ œ ˙ œ œ c ‰ ‰ œ . œœ ˙˙ b n œ œ b œ œ ‰ œ ‰ .. œ # œ œ J J J # # b 11 11 Gm9 G 9 Fmaj7 j j b ‰ j ‰ Œ ‰ n b & œœ ˙˙ ww œœœœ œœœœ œœ œœœœ œœœœ b nn œ œ œœ ˙˙ ww
+
+
+
+? j j j œ œ b œ œ œ œ ˙ w ‰ ‰ Œ ‰ b n œ œ b œ œ œ œ ˙ w
+
+
+
+III.15 Another version of “flat five” or “sharp four” ending # # Gm7 b b 9 b 11 > . . . C7 Bø7 B 9 A7 13 A 9 j j j œ
+
+& b c ‰ ‰ ‰ ‰ œœœ .. œ œœ œœœ . œ . œœb ˙˙ œœœn œœœ œœœ œœœ b œœœ b œœœ ... n œœœ œœœ
+
+
+
+? ..œœ> œœ. œœ. .. œ ˙ œ œ b œ œ œ œ . b œ œ œœ c ‰ ‰ œ . œœ ˙˙ ‰ b n œ œ b œ œ ‰ œ œ . b œ œ J J J # b 11 G9 G maj7 Fmaj7 j j b ‰ j ‰ Œ ‰ n & œœ ˙˙ ww œœ n œœœœ œœœœ œœœœ œ b b œœœ nn œ œ œœ ˙˙ ww
+
+
+
+? j j j œ œ œ œ œ œ ˙ w ‰ ‰ Œ ‰ b n œ œ b œ œ œ œ ˙ w
+
+
+
+III.16 Another version of “flat five” or “sharp four” ending # # Gm7 b 9 b 9 >
+
+
+
+& b . j j j c ‰ ‰ ‰ ‰ œœœ . . C7 Bø7 E7 13 Aø7 D7 13 .. œ . œœ œœœ œ œ . œœb ˙˙ œœœn
+
+œœœ œœœ œœœ b ˙˙˙ œœœb ...œœœ
+
+
+
+? ..œœ> œœ. œœ. œœ .. œ ˙ œ œ # œœ c ‰ ‰ œœ ‰ n œ œ . # ‰ ˙˙ œ . œœ ˙˙ b n œ œ œ œ . J J J # b 9 # 11 Gø7 C7 13 Fmaj7 j j b ‰ j ‰ Œ ‰ & b n œœ ˙˙ ww n œ ˙ w nn œœœ œœœb œœœ œœœ b œœœ œ ˙ w j j j ? œ œ ‰ œœ œœ ‰ œ œ ˙ w Œ ‰ b œ œ œ œ ˙ w
+
+
+
+BALLAD ENDINGS
+
+
+
+III.17 Ballad style ending on a major seventh chord a half-step above tonic # # b
+
+
+
+& b c œœœ œœ Gm7 11 11 C7 G maj7 Fmaj7 œ ww œœœ œœ œœb
+
+w n ww ww w w
+
+
+
+? ˙˙ œœ œ w w c œ œœ w b b w w w
+
+
+
+III.18 Ballad style ending with two major seventh chords preceding tonic # # b b
+
+
+
+& b c œœœ œœ Gm7 11 11 C7 D maj7 G maj7 Fmaj7 œ n œœœ œœ œœb
+
+˙˙˙b ˙˙˙ ww ww w w
+
+
+
+? ˙˙ œœ œ w c b ˙˙ ˙ w œ œœ b b ˙ w w
+
+
+
+III.19 Ballad style ending with four major seventh chords preceding tonic # # b b b b
+
+
+
+& b c œœœ œœ Gm7 11 11 C7 E maj7 A maj7 D maj7 G maj7 Fmaj7 œ n œœœ œœ œœb
+
+œœœ œœœ œœœb œœœ ww ww w w
+
+
+
+? ˙˙ œ œœ b œœ œ c œœ œ œ œœ w w b b b œ b œ w w
+
+
+
+III.20 Ballad style ending with cycle of 5ths major 7ths chords preceding tonic # # b b b b b
+
+
+
+& b c œœœ œœ Gm7 11 11 C7 Fmaj7 B maj7 E maj7 A maj7 D maj7 G maj7 Fmaj7 œ n œœœ œœœ œœ œœb
+
+œœœ œœœ œœœ œœœb œœœ ˙˙˙ ww w
+
+
+
+? ˙˙ œœ œ œœ œ œœ œ c œœ œ œ œœ b ˙ w b b œ b œ b œ ˙ w
+
+III.21 # Ballad style ending with cycle of 5ths 911 chords preceding tonic
+
+Gm7 b # # # # # 11 b 11 b 11 b 11 b 11 C7 Fmaj7 B 9 E 9 A 9 D 9 G 9
+
+
+
+& b b œœb œœ œœ œœ c œœœ œœ œœ œœ œœ œœ œ œœ œœb œœb œœ œ œœœ œœ œœb œœ œœ œœ œœ œœ œœ œœ œ œœ b œœ œœ
+
+
+
+? ˙˙ b ˙ b ˙ b b œœ œ ˙˙ ˙ ˙˙ b ˙˙ ˙ c b ˙˙ b œ œœ b ˙ b ˙˙ b ˙
+
+Fmaj7# 11
+
+
+
+& b n www www ww ww
+
+
+
+? ww ww b w w
+
+
+
+III.22 Ballad style ending with cycle of 5ths unrelated major 7th chords preceding tonic
+
+
+
+& b Gm7 b b b b b C7 œ œœ E maj7 G maj7 Bmaj7 Dmaj7 Gmaj7 B maj7 E maj7 Gmaj7 Fmaj7 c œœœ b œœœ œœ œœ b b œœœ # # œ œœœ œ œœœ n œ # œ # œœœ # # œ œœœ # œ œœœ n n œ b œœœ b œ b œœœœ n www œ œ ww ˙˙ œ b œœ ? œœ œ # œ b œ c œœ b œ œ œ œœ b œœ b œ w n œ œ b œ n w
+
+
+
+III.23 Ballad style ending with any “flat five” or “sharp four” ending # b b b b
+
+
+
+& b c œœœ œœ Gm7 11 C7 Bø7 Gø7/B F/A A 13 D maj7 G maj7 Fmaj7 œ b b œœœ œœ œœb ˙˙˙n œœœ b n œœ ww ww œœœb ˙˙˙ œœœ œœœ b œœœ œœœ œœœœ œœ ww ww
+
+
+
+? ˙˙ œœ œ ˙ ˙ ˙ b ˙ w w c b ˙˙ ˙ œ œœ b n ˙ b ˙ ˙ b ˙ b ˙ w w
+
+
+
+Appendix IV. Composing Tips
+
+COMPOSING TIPS
+
+Teaching composition is one of the most difficult jobs. How can a teacher instruct a student how to write music that the student hears? It can not be done. What can be done is helping the student to recognize and develop strong elements in their writing. For the process to begin, the student must have written something. At that point the teacher’s job is to help them find and make choices The ultimate choices will be made by the students. If the student has only a first draft, there is nothing to choose from. The teacher can assist in the rewriting process, instruct the student on questions to ask, and help with procedures and organizational ideas from a long history of great composers arrangers and writers.
+
+MUSIC THEORY RULES
+
+Two great rules of all music theory:
+
+No. 1 Does it sound good?
+
+No. 2 Does it sound good?
+
+All else is a discussion of music theory principles, not music theory rules. When a composer creates a musical idea, at some point he must refer to rule no. 1. If the answer is “yes,” he might want to ask “why.” At that point he may discover a principle working that will be helpful in developing this piece or other compositions. If the answer is “no, it doesn’t sound good,” the composer will again have to ask “why,” and may discover other helpful principles. The composer should always refer to the two rules and try to determine the principles behind the answers. If something sounds good, you would want the tools and understand the principles in order to create music later that sounds good. It follows that the composer would also want to understand the things that made the music not sound good.
+
+REWRITING
+
+Hemingway once said that writers were not paid to write, writers were paid to rewrite. This is good advice to all composers and arrangers. In the process of writing and rewriting, the composer must constantly refer to rule no. 2 (or rule no. 1). A first draft gives the composer no choices. Examination of all the elements of a piece and a deliberate reworking of these elements gives the composer choices. If the composer has written several versions of one section of a composition, the choice can be made for the most effective and musical. Sometimes after writing and rewriting a section of music, I have had five versions to choose from. Sometimes it is the sixth version, a combination of the best elements of the first five that I end up with. Other times, it is the first draft that best conveyed the musical idea. Having done the other five versions was helpful in determining which idea was the best. How else could you know without the other choices?
+
+GETTING STARTED
+
+Let inspiration carry you as far as it will. Try not to be critical of what comes naturally. It is hard enough to get the flow going, so do not constantly criticize your output at the beginning stages. Let the juices flow. After the inspired moment has past, then the work can begin.
+
+The composition process may begin with any number of musical elements. It may only be a rhythmic idea, a melodic germ, or possibly a harmonic progression. It may start from a formal idea (ABACABA), or from an orchestration concept, a combination of sounds, then trying to imagine music that would make that sound work. There is no set way to begin. Move with what moves you at the moment.
+
+REWRITING by ASKING QUESTIONS
+
+MELODIC MATERIAL PHRASING
+
+Range: too much? Not enough? Too extreme? Phrase content: Is the phrase form = abcdefghaij
+
+or more clear: abac, abba, abcc, etc.
+
+Contour (emotional curve, climax timing, story Phrase beginnings: (before the downbeat/on the telling) downbeat/after the downbeat: B/O/A) Busy/not busy enough Phrase lengths: short and long phrasing as con-
+
+trasts
+
+Vague? Are the rhythms natural? FOCUS:
+
+Which area or musical element should get the
+
+most attention at any point?
+
+HARMONY Harmony
+
+Too busy/ not busy enough Melody
+
+Does it support or conflict with the melody Counterpoint (does the secondary material sup-
+
+port or conflict with the primary material?)
+
+Are there possible substitutions, deceptive resolu-Orchestration tions, reharmonizations, which could help propel
+
+the piece.
+
+Material may recur in the piece in different har-Do the secondary elements distract from or sup-monic settings or different modes. port the primary element
+
+ACCOMPANIMENT CHOICES: FORM
+
+The larger structure of the piece:
+
+No accompaniment? Introduction/ exposition of main themes/
+
+Development of main themes/ transitions/ re-
+
+statement of themes (maybe different setting than
+
+in the beginning)/ ending
+
+Independent? What is the relationships of the themes, transi-
+
+tions, introduction and ending?
+
+Dialog? Contour (emotional curve of the entire piece,
+
+does it tell a story, how to control the curve.)
+
+melodic material
+
+Emphatic matching of the accompaniment and
+
+melody. 1 to 1 relationship?
+
+CONTRASTS
+
+An A section is usually followed by a B section at some point. For a B section to sound like a B section it has to be different from the A section. That sounds like an obvious statement. Many beginning composers get locked into their first ideas, and write what they consider B sections when they are actually more of a development of the A ideas. Make sure the B section contrasts in one or more ways to the character of the A section. Some possible contrasts areas include:
+
+• Harmonic character
+
+• Bright/dark character, Modulations
+
+• Type of harmonic vocabulary: Traditional & substitutions, Mystery chords, Pedals • Simplification of original
+
+• Complication of original
+
+• Harmonic rhythm (if A is active then B could be less harmonically active)
+
+• Melodic range (if A remains low, then B could go a little higher, A returns low, B1 return a little higher than B.)
+
+• Orchestration (change of colors and accompaniment)
+
+• Texture (small and thin/big and thickly textured)
+
+• Rhythmic activity (applies to the melody and accompaniment) smooth/jagged, Active/passive, what is the basic unit? 8ths? then quarters, dotted quarters, dotted eighths, and sixteenths provide contrast.
+
+• Phrases beginnings (before the downbeat/on the downbeat/after the downbeat: B/O/A) • Phrase lengths: short and long phrasing as contrasts
+
+CONSISTENCIES
+
+Contrasts are very important, but consistency is a factor. This is often very difficult for some beginning composers. Harmonic vocabulary: might not mix dodecaphonic writing with I-IV-V within phrases. Extended tertian chords and polychords may not have bebop sounding ii7-V7-I passages in between.
+
+
+
+COMPOSITIONAL DEVICES for MOTIVIC DEVELOPMENT
+
+Review from Chapter 12, pp.336-340.
+
+Repetition: The theme must recur for it to be a theme.
+
+Sequencing: Transposing to other pitch levels in a repeating series. Fragmentation: Using a smaller portion of the initial idea.
+
+Addition or interpolation: The opposite of fragmentation. Material is added to the motive. The new
+
+material can occur before, after, or in the middle of the original motive which is usually intact and recognizable.
+
+Embellish or ornament: This differs from the addition of notes before or after as it involves the
+
+elaboration of the original note using neighbor tones while still following the general contour of the original idea.
+
+Augmentation: To augment is to make something larger. Musically this can apply to the rhythmic
+
+units, the intervals and even the orchestration.
+
+Diminution: To diminish is to reduce something. This can apply to rhythmic units, the intervals and
+
+the orchestration.
+
+Inversion: The intervals of the original idea can be turned upside down. They can be inverted using
+
+exact intervals or generally following the diatonic intervals.
+
+Retrograde: The motive is played with the pitches in reverse order. This is not perceived by the casual
+
+observer, but can be a useful device.
+
+Retrograde inversion: the original can occur upside down and backwards. This is also not always rec-
+
+ognizable to the casual observer.
+
+Displacement: May be applied to rhythms or pitches. Pitches may be displaced by moving them up or
+
+down an octave. A motive may be rhythmically displaced to a different part of the phrase earlier or later than might be expected
+
+Mode Change: The motive might be set in other modes.
+
+Iteration: Repetition. Making a simple rhythm more active by repeating melodic pitches.
+
+LISTENING
+
+Someone once said, “stealing a little is plagiarism, stealing a great deal is prolific writing.” Stravinsky once said, that he stole a great deal from Mozart, but was sure Mozart would be pleased with what he did with it. Listen to many styles, not just your area of expertise. Ask yourself about the rules of music. If it sounded good, why? Remember what made it sound good and use the principles. If it sounded bad, certainly try to remember why and avoid whatever was the cause.
+
+Appendix V: THEORY APPLICATIONS
+
+
+
+This appendix illustrates the application of theoretical concepts to a standard jazz tune based on a traditional harmonic progression.
+
+GENERAL CONCEPTS
+
+I. Improvise by Paraphrasing the melody
+
+A. Learn Melody
+
+B. Play around with the melody
+
+C. Use melody framework to create more elaborate lines
+
+II. Improvise on the Harmony
+
+A. Harmonic Generalization
+
+1. Determine Key Areas
+
+2. Determine Triads for Generalization: Review triads with neighbor tones
+
+B. Harmonic Specificity
+
+1. Arpeggiate each chord
+
+a. 1-3-5-7
+
+b. 3-5-7-9
+
+2. Guide Tones
+
+a. Locate all 3rds
+
+b. Precede all 3rds with their UNT. This will often be the 7th of the preceding chord. c. Precede all 3rds with their UNT & LNT.
+
+3. Outlines
+
+a. Play simple outlines to connect each adjacent chord a fifth apart b. apply some basic elaborations of the outlines
+
+4. Specific Scale Color Superimpositions
+
+Decide if any colorful substitutions would be musically effective # a. ø7 2 for m7 (ii7) or ø7 (iiø7)
+
+b. Other dominant colors
+
+(1) Mixolydian, 5th mode major
+
+(2) 5th mode Harmonic minor
+
+(3) Superlocrian, 7th mode of melodic minor b
+
+(4) Mixolydian 6, 5th mode melodic minor b
+
+(5) Lydian 7, 4th mode melodic minor b
+
+(6) 5th mode Major 6 b
+
+(7) 3rd mode Major 6
+
+(8) 1/2W Diminished
+
+(9) Whole Tone
+
+c. Lydian for Major I
+
+APPLIED to a STANDARD PROGRESSION
+
+Progression No. 1 (first eight measures shown)
+
+Am7 Dm7 G7 Cmaj7 Fmaj7 Bø7 E7 Am7
+
+vi7 ii7 V7 I IV iiø7/vi V7/vi vi7
+
+II. Improvise on the Harmony
+
+A. Harmonic Generalization
+
+1. Determine Key Areas
+
+2. Determine Triads for Generalization: Review triads with neighbor tones
+
+Analysis shows the progression to be in the key of C or A minor. Two basic triads for generalization: C major and A minor. Review basic triads, neighbor tones, and triadic generalization concepts from Chapter 4. The C major blues scale and A minor blues scale both generalize these two triads and would work as melodic material for the entire progression. Apply triadic exercises from Chapter 3 of Comprehensive Technique for Jazz Musicians.
+
+C Major triad with neighbor tone patterns
+
+
+
+& œ œ ˙ ˙ œ œ ˙ ˙ œ ˙ œ ˙ ˙ œ œ # ˙ œ œ # ˙ œ ˙ œ # ˙ œœ ˙ œ œ # ˙ # ˙ ˙ ˙ œ œ ˙ ˙ œ œ œ ˙ œ ˙ œ ˙ œ # ˙
+
+
+
+? œ œ ˙ ˙ œ œ ˙ ˙ œ ˙ œ ˙ ˙ œ œ # ˙ œ œ # ˙ œ ˙ œ # ˙ œœ ˙ œ œ # ˙ # ˙ ˙ ˙ œ œ ˙ ˙ œ œ œ ˙ œ ˙ œ ˙ œ # ˙
+
+
+
+A Minor triad with neighbor tone patterns
+
+
+
+& œ œ ˙ œ œ œ œ # ˙ ˙ œ œ # ˙ ˙ œ ˙ œ # ˙ ˙ # ˙ œ œ ˙ ˙ œ œ # ˙ œ ˙ œ ˙ œ ˙ œ # ˙ œ œ # ˙ ˙ œ œ # ˙ ˙ œ ˙ œ # ˙
+
+
+
+? œ œ # ˙ ˙ œ œ # ˙ ˙ œ ˙ œ # ˙ ˙ œ œ ‰ œ œ# ˙ œ œ˙ # ˙ œ œ ˙ ˙ œ œ # ˙ œ ˙ œ ˙ œ ˙ œ # ˙ ˙ œ œ # ˙ ˙ œ ˙ œ # ˙
+
+
+
+Blues Scale ideas applied to progression
+
+
+
+& c . j Œ œ œ œ Œ œ œ # œ œ Œ ‰ Jœ Am 7 Dm7 G7 Cm aj7 j œ œ œ œ œ œ b œ œ œ œ n
+
+# œ œ œ . ˙ œ
+
+
+
+? œ œ œ . œ œ œ œ n œ œ œ b œ œ œ œ œ œ # œ œ œ ˙ . c # œ œ œ Œ Œ ‰ J Œ J J
+
+Fmaj7 Bø7 E7 Am 7
+
+
+
+& œ œ . 3 œ Œ ‰ j œ œ œ ‰ j Œ œ œ œ œ œ œ ‰ J J œ œ œ œ . œ ˙
+
+
+
+? œ œ œ œ œ œ œ . œ œ œ œ œ 3 J œ ‰ J Œ ‰ œ œ œ ‰ j Œ œ ˙ . J
+
+B. Harmonic Specificity
+
+1. Arpeggiate each chord
+
+a. 1-3-5-7
+
+
+
+& œ œ œ œ œ œ œ œ œ œ œ œ œ œ c œ œ œ œ œ œ œ Am7 Dm7 G7 Cm aj7 U U U U
+
+œ œ œ œ œ œ œ
+
+
+
+? c œ œ œ œ œ œ œU œ œ œ œ U œ œ œ œ œU œ œ œ œ œU œ œ œ œ œ œ œ
+
+
+
+& œ œ œ œ œ œ œ Fmaj7 Bø7 E7 Am 7 U U U œ œ œ œ œU œ œ œ œ œ œ œ œ œ œ œ œ
+
+œ œ # œ œ
+
+
+
+? U U # œ œ œ œ U œ œ œ œ œ œ œU œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ
+
+
+
+b. 3-5-7-9
+
+
+
+& œ œ œ œ œ œ œ c œ œ œ œ œ œ œU Am7 Dm 7 G7 Cm aj7 U U œ œ œ œ œU
+
+œ œ œ œ œ œ œ
+
+œ œ
+
+
+
+? U œ œ œ œ œ œ œU œ œ œ œ œ œ œU œ œ œ œ œ œ œU c œ œ œ œ œ œ œ
+
+
+
+Fmaj7 Bø7 E7 Am 7 U U œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œU œ œ œ œ œU n œ œ œ œ
+
+& # œ œ œ
+
+
+
+? œ œ n œ œ U U œ œ œ œ œU œ œ # œ œ œ œ œ œ œ œ œ œU œ œ œ œ œ œ œ
+
+
+
+2. Guide Tones
+
+a. Locate all 3rds
+
+Am7 Dm7 G7 Cmaj7 Fmaj7 Bø7 E7 Am 7
+
+
+
+& c w w w w w # w w w
+
+
+
+? w w # w w w c w w w
+
+
+
+b. Precede all 3rds with their UNT. This will often be the 7th of the preceding chord.
+
+Am7 Dm 7 G7 Cmaj7 Fmaj7 Bø7 E7 Am7
+
+
+
+& c œ œ . ˙ œ ˙ . œ . w ˙ œ ˙ . œ . œ # ˙ ˙ . œ . ˙
+
+
+
+? œ œ ˙ . œ . ˙ œ . # ˙ . ˙ œ ˙ . œ . c œ ˙ œ ˙ . w
+
+
+
+c. Precede all 3rds with their UNT & LNT.
+
+Am7 Dm 7 G7 Cmaj7 Fmaj7 Bø7 E7 Am7
+
+
+
+& c œ œ ˙ . œ œ . œ œ . ˙ # œ œ w # œ œ ˙ . . œ œ ˙ . ˙ œ œ# # œ œ # ˙ . ˙
+
+
+
+? œ œ œ œ . # œ œ . œ œ . # ˙ ˙ . c ˙ œ œ# . œ œ ˙ ˙ . ˙ œ œ# # ˙ . œ œ w
+
+
+
+3. Outlines
+
+a. Play simple outlines to connect each adjacent chord a fifth apart
+
+Outline No. 1
+
+Am 7 Dm 7 G7 Cm aj7 Fmaj7 Bø7 E7 Am 7
+
+
+
+& c œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ # œ œ œ w
+
+
+
+? œ œ œ œ œ œ œ œ œ c œ œ œ œ œ œ œ œ w œ œ œ œ œ œ œ œ œ œ # œ
+
+b. apply some basic elaborations of the outlines
+
+
+
+Outline No. 1: UNT & LNT encircling of each third
+
+Am 7 Dm 7 G7 Cmaj7
+
+
+
+& c œ œ œ œ œ œ# œ œ œ œ# œ œ œ œ œ œ œ œ œ œ œ# œ
+
+
+
+? c œ œ œ œ œ œ œ œ# œ œ œ œ œ œ œ œ# œ œ œ œ œ œ#
+
+Fm aj7 Bø7 E7 Am7
+
+
+
+& œ œ œ œ œ œ # œ œ œ œ œ œ œ # œ œ w
+
+
+
+? œ œ œ œ œ œ œ # œ œ œ œ w œ œ œ # œ
+
+
+
+b. apply some basic elaborations of the outlines
+
+Outline No. 1: 3-5-7-9 arpeggios merge with outline no. 1
+
+Am7 Dm7 G7 Cmaj7
+
+
+
+& c œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ
+
+
+
+? œ œ œ œ œ œ œ œ œ œ œ œ œ œ c œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ
+
+Fmaj7 Bø7 E7 Am 7
+
+
+
+& œ œ œ œ œ œ œ œ œ œ œ œ # œ œ œ œ œ œ œ œ œ œ w œ œ
+
+
+
+? œ œ œ œ œ œ # œ œ œ œ œ œ œ œ œ œ œ œ œ œ w œ œ œ œ
+
+
+
+a. Play simple outlines to connect each adjacent chord a fifth apart
+
+Outline No. 2 from odd to even measures
+
+
+
+& c œ œ œ œ œ . ‰ J . œ ‰ J J Am7 Dm7 G7 Cmaj7 œ œ w œ œ w
+
+J
+
+
+
+? œ . œ œ œ œ w œ œ w œ œ œ . J c ‰ J J ‰ J
+
+
+
+& œ œ œ œ ‰ w # œ œ Fmaj7 Bø7 E7 Am 7 j œ ‰ œ j w œ
+
+. J . œ J
+
+
+
+? . œ œ œ œ w œ w œ œ # œ œ œ . ‰ J ‰ J J J
+
+
+
+b. apply some basic elaborations of the outlines
+
+Outline No. 2 from odd to even measures/ 3rds have chromatic approaches
+
+Am 7 Dm7 G7 Cm aj7
+
+
+
+& c Œ Œ œ œ b œ ˙ . œ œ . œ ˙ # œ œ œ œ œ œ œ œ œ œ
+
+
+
+? œ œ b . œ ˙ c Œ œ œ œ ˙ . # Œ œ œ œ œ œ œ œ œ œ œ
+
+Fmaj7 Bø7 E7 Am 7
+
+
+
+& œ œ b . œ ˙ œ œ b œ ˙ . Œ Œ œ œ œ œ œ # œ œ œ œ œ
+
+
+
+? œ œ b œ ˙ . œ œ b . œ ˙ # œ œ œ œ œ œ œ œ œ œ Œ Œ
+
+
+
+a. Play simple outlines to connect each adjacent chord a fifth apart
+
+Outline No. 2 from even to odd measures
+
+Am 7 Dm 7 G7 Cm aj7
+
+
+
+& c w j j œ œ w œ œ œ œ œ œ œ . . œ
+
+
+
+? w œ œ w œ œ œ œ . œ œ c œ œ . J J
+
+Fmaj7 Bø7 E7 Am 7
+
+
+
+& w j ‰ j œ œ # œ œ œ œ œ œ œ w œ .
+
+
+
+? w œ œ # œ œ œ . œ ‰ Jœ œ œ œ w J
+
+
+
+b. apply some basic elaborations of the outlines
+
+Outline No. 2 from even to odd measures/ 3rds chromatically approached
+
+Am 7 Dm7 G7 Cmaj7
+
+
+
+& c ‰ œ œ œ ˙ ‰ œ œ # b œ . œ œ œ œ œ œ œ . ˙ œ œ œ œ œ
+
+
+
+? œ œ œ ˙ œ œ # b œ œ . c ‰ œ œ œ œ œ . ‰ œ ˙ œ œ œ œ œ
+
+
+
+Fmaj7 Bø7 E7 Am7
+
+
+
+& ˙ ‰ ‰ j ‰ j œ œ œ # œ . œ œ œ œ œ œ œ œ œ œ w
+
+
+
+? ˙ œ œ œ j # œ ‰ œ . œ œ œ œ œ ‰ Jœ œ œ ‰ œ w
+
+
+
+a. Play simple outlines to connect each adjacent chord a fifth apart
+
+Outline No. 3 from odd to even measures
+
+
+
+& œ œ œ œ œ œ c œ Am 7 Dm7 G7 Cm aj7 j œ ‰ œ ‰ ‰ j œ œ œ J œ œ . œ œ œ œ œ œ J
+
+
+
+? œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ . c ‰ J ‰ J ‰ J J
+
+
+
+Fm aj7 Bø7 E7 Am 7
+
+
+
+& œ j œ ‰ œ œ œ # œ œ œ œ œ œ œ œ . J œ œ w
+
+
+
+? œ œ œ œ œ # œ œ œ œ œ œ . œ œ ‰ J œ œ w J
+
+
+
+b. apply some basic elaborations of the outlines
+
+Outline No. 3 from odd to even measures/ 3-5-7-9 arpeggios even to odd/encircled 3rds with
+
+UNT & LNT
+
+Am 7 Dm7 G7 Cmaj7
+
+
+
+& c œ œ œ œ b œ œ œ œ œ œ œ œ œ œ œ œ# œ œ œ b œ œ œ œ œ œ œ
+
+
+
+? œ œ œ œ œ œ b œ œ œ œ œ œ œ œ œ œ# œ œ œ b œ œ œ œ œ œ œ c
+
+
+
+Fm aj7 Bø7 E7 Am 7
+
+
+
+& œ œ œ œ œ# œ œ œ œ œ œ œ œ œ œ # œ œ œ œ w
+
+
+
+? œ œ œ œ œ# œ œ œ œ œ œ œ œ œ œ # œ œ œ œ w
+
+
+
+a. Play simple outlines to connect each adjacent chord a fifth apart
+
+Outline No. 3 from even to odd measures/ 3-5-7-9 arpeggios odd to even/
+
+
+
+& c ‰ j œ ‰ ‰ j œ œ ‰ œ ‰ j œ œ œ œ Am 7 Dm7 G7 Cmaj7 j j
+
+œ œ œ œ œ œ œ œ œ œ ‰ jœ œ
+
+
+
+? c œ œ ‰ Jœ œ œ œ œ ‰ jœ œ œ ‰ Jœ œ œ œ œ ‰ jœ œ ‰ Jœ œ ‰ Jœ
+
+Fm aj7 Bø7 E7 Am 7
+
+
+
+& ‰ j j j œ ‰ ‰ j ‰ j œ œ œ ‰ œ w œ œ œ œ œ œ œ œ # œ œ
+
+
+
+? j œ ‰ œ œ œ ‰ j œ ‰ œ w œ œ œ ‰ J œ œ ‰ j œ œ # œ œ J
+
+
+
+b. apply some basic elaborations of the outlines
+
+Outline No. 3 from even to odd measures/ 3-5-7-9 arpeggios odd to even/encircled 3rds w/ UNT
+
+& LNT
+
+Am 7 Dm 7 G7 Cmaj7
+
+
+
+& c b œ œ œ œ œ b œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ œ# œ œ œ # œ # œ
+
+
+
+? œ œ œ œ b œ c œ œ œ œ œ œ œ œ œ œ b œ œ œ œ œ œ œ œ œ œ# œ œ œ # œ # œ
+
+Fm aj7 Bø7 E7 Am7
+
+
+
+& b œ œ œ œ œ œ œ œ œ# œ œ œ œ œ w œ œ œ œ œ œ # œ œ
+
+
+
+? b œ œ œ œ œ œ œ œ œ# œ œ œ œ œ w œ œ œ œ œ œ # œ œ
+
+
+
+Continue with harmonic specific exercises from Chapters 2 and 15 of Comprehensive Technique for Jazz Musicians.
+
+4. Specific Scale Color Superimpositions
+
+Decide if any colorful substitutions would be musically effective # a. ø7 2 for m7 (ii7) or ø7 (iiø7)
+
+b. Other dominant colors
+
+(3) Superlocrian, 7th mode of melodic minor
+
+(8) 1/2W Diminished
+
+c. Lydian for Major I
+
+
+
+& c # œ œ œ œ œ œ œ œ b œ œ œ Am7 Dm 7 G7 Cm aj7 œ œ # œ œ œ œ œ œ œ œ
+
+œ b œ œ # œ œ œ œ œ
+
+
+
+? œ œ œ œ œ œ œ œ œ œ œ (1/2W Diminished) (Lydian) # œ œ œ œ œ # œ œ b œ œ œ b œ œ # œ œ œ œ œ œ c
+
+
+
+Fm aj7 (Locrian 2, 6th Mode of (Superlocrian, 7th Mode of Bø7 # œ œ œ Œ ‰ œ œ œ œ œb œ œ œ D melodic minor) F melodic minor) œ œ
+
+& J œ w # œ œ œ œ ‰ J œ E7 Am7
+
+
+
+? œ œ œ œ œ œ œ œ œ œ œ œb œ œ w Œ ‰ J # œ œ œ œ ‰ J œ
+
+
+
+4. Specific Scale Color Superimpositions
+
+Decide if any colorful substitutions would be musically effective # a. ø7 2 for m7 (ii7) or ø7 (iiø7)
+
+b. Other dominant colors
+
+(3) Superlocrian, 7th mode of melodic minor b
+
+(7) 3rd mode Major 6 # #
+
+
+
+& b œ b œ œ œ œ b œ # œ œ œ œ b œ œ œb œ# Am7 b 9 b 9 Dm 7 G7 13 Cm aj7 C7 13 ‰ j œ œ œ b œ œ œ b œ ‰ j
+
+œ œ œ œ Œ b œ œ
+
+
+
+? c # œ œ œ œ œ œ œ œ Œ œ œ œ 3rd mode Eb b major 6 secondary dominant b œ œ œ b œ b œ œ œ b œ œ b œ b œ œ œb œ#
+
+‰ J b œ œ ‰ J
+
+
+
+& Fmaj7 # b5 b 2 Bø7 E7 9 Am7 œ œ œ œ Œ ‰ œ # œ œ œ ‰ j b œ œ n œ œ œ Œ œ œ œ J œ œ Œ œ œ œ œ
+
+
+
+? œ œ œ œ # œ Altered Locrian œ œ œ # œ œ œ 2 b œ œ n œ œ œ Œ ‰ J œ œ Œ œ œ ‰ œ œ Œ J
+
+
+
+
+
