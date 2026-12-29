@@ -1,0 +1,432 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0.3 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
+<score-partwise version="4.0.3">
+  <movement-title>TUNE 8 GREAT MOMENTS INSTRUMENTS)</movement-title>
+  <identification>
+    <creator type="composer">mass nu</creator>
+    <creator type="lyricist">A 7</creator>
+    <creator type="lyricist">E—7</creator>
+    <creator type="lyricist">llIAPILR H)</creator>
+    <encoding>
+      <software>Audiveris 5.11.0</software>
+      <supports type="yes" element="print" attribute="new-system" value="yes"></supports>
+      <supports type="yes" element="print" attribute="new-page" value="yes"></supports>
+      <supports type="yes" element="accidental"></supports>
+      <supports type="yes" element="beam"></supports>
+      <supports type="yes" element="stem"></supports>
+      <software>ProxyMusic 4.0.3</software>
+      <encoding-date>2026-12-28</encoding-date>
+    </encoding>
+    <source>C:\Users\Facu\Desktop\TXT\PDF\OCR Final\Vol.3 Dentro de la Improvisacion Líneas de Jazz - Jerry Bergonzi.pdf</source>
+    <miscellaneous>
+      <miscellaneous-field name="source-file">C:\Users\Facu\Desktop\TXT\PDF\OCR Final\Vol.3 Dentro de la Improvisacion Líneas de Jazz - Jerry Bergonzi.pdf</miscellaneous-field>
+      <miscellaneous-field name="source-sheet-64">1 2 3 4 5 6 7 8 9</miscellaneous-field>
+      <miscellaneous-field name="source-sheet-65">1 2 3 4 5 6 7 8</miscellaneous-field>
+    </miscellaneous>
+  </identification>
+  <defaults>
+    <scaling>
+      <millimeters>6.7733</millimeters>
+      <tenths>40</tenths>
+    </scaling>
+    <page-layout>
+      <page-height>1893</page-height>
+      <page-width>1382</page-width>
+      <page-margins type="both">
+        <left-margin>80</left-margin>
+        <right-margin>80</right-margin>
+        <top-margin>80</top-margin>
+        <bottom-margin>80</bottom-margin>
+      </page-margins>
+    </page-layout>
+    <lyric-font font-family="Sans Serif" font-size="10"></lyric-font>
+  </defaults>
+  <credit page="1">
+    <credit-type>composer</credit-type>
+    <credit-words default-x="1107" default-y="1766" font-family="sans-serif" font-size="12">mass nu</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="376" default-y="1718" font-family="sans-serif" font-size="10">Play through this next tune and cross the bar lines with any of the methods discussed previously.</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="374" default-y="1688" font-family="sans-serif" font-size="10">Once you have crossed from bar 1 to 2 and 3 to 5 to 6, go back and repeat the exercise crossing</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="374" default-y="1658" font-family="sans-serif" font-size="10">between bars 2 to 3, 4 to 5, 6 7, etc.</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="1290" default-y="1656" font-family="sans-serif" font-size="33">I</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-type>lyricist</credit-type>
+    <credit-words default-x="342" default-y="1494" font-family="sans-serif" font-size="10">A 7</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-type>lyricist</credit-type>
+    <credit-words default-x="218" default-y="1493" font-family="sans-serif" font-size="8">E—7</credit-words>
+  </credit>
+  <credit page="2">
+    <credit-type>lyricist</credit-type>
+    <credit-words default-x="92" default-y="1774" font-family="sans-serif" font-style="italic" font-size="9">llIAPILR H)</credit-words>
+  </credit>
+  <credit page="2">
+    <credit-words default-x="521" default-y="1714" font-family="sans-serif" font-size="10">TUNE 8 GREAT MOMENTS INSTRUMENTS)</credit-words>
+  </credit>
+  <credit page="2">
+    <credit-words default-x="94" default-y="1622" font-family="sans-serif" font-size="32" font-weight="bold">l</credit-words>
+  </credit>
+  <credit page="2">
+    <credit-words default-x="720" default-y="1616" font-family="sans-serif" font-style="italic" font-size="9">FA</credit-words>
+  </credit>
+  <credit page="2">
+    <credit-words default-x="980" default-y="1466" font-family="sans-serif" font-style="italic" font-size="10">Ea</credit-words>
+  </credit>
+  <credit page="2">
+    <credit-words default-x="704" default-y="1018" font-family="sans-serif" font-style="italic" font-size="9">FA</credit-words>
+  </credit>
+  <credit page="2">
+    <credit-words default-x="976" default-y="866" font-family="sans-serif" font-style="italic" font-size="7">Era</credit-words>
+  </credit>
+  <credit page="2">
+    <credit-words default-x="152" default-y="574" font-family="sans-serif" font-style="italic" font-size="9">FA</credit-words>
+  </credit>
+  <part-list>
+    <score-part id="P1">
+      <part-name>Voice</part-name>
+      <part-abbreviation>Voice</part-abbreviation>
+      <score-instrument id="P1-I1">
+        <instrument-name>Voice Oohs</instrument-name>
+      </score-instrument>
+      <midi-instrument id="P1-I1">
+        <midi-channel>1</midi-channel>
+        <midi-program>54</midi-program>
+        <volume>78</volume>
+      </midi-instrument>
+    </score-part>
+  </part-list>
+  <!--= = = = = = = = = = = = = = = = = = = = = = = = = = = = =-->
+  <part id="P1">
+    <!--=======================================================-->
+    <measure number="1" width="107">
+      <print>
+        <system-layout>
+          <system-margins>
+            <left-margin>280</left-margin>
+            <right-margin>32</right-margin>
+          </system-margins>
+          <top-system-distance>334</top-system-distance>
+        </system-layout>
+        <measure-numbering>system</measure-numbering>
+      </print>
+      <attributes>
+        <divisions>0</divisions>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+    </measure>
+    <!--=======================================================-->
+    <measure number="2" width="268"></measure>
+    <!--=======================================================-->
+    <measure number="3" width="268"></measure>
+    <!--=======================================================-->
+    <measure number="4" width="303">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>64</left-margin>
+            <right-margin>32</right-margin>
+          </system-margins>
+          <system-distance>114</system-distance>
+        </system-layout>
+      </print>
+      <attributes>
+        <clef>
+          <sign>G</sign>
+          <line>2</line>
+        </clef>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+    </measure>
+    <!--=======================================================-->
+    <measure number="5" width="275"></measure>
+    <!--=======================================================-->
+    <measure number="6" width="276"></measure>
+    <!--=======================================================-->
+    <measure number="7" width="304">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>64</left-margin>
+            <right-margin>33</right-margin>
+          </system-margins>
+          <system-distance>108</system-distance>
+        </system-layout>
+      </print>
+      <attributes>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+    </measure>
+    <!--=======================================================-->
+    <measure number="8" width="274"></measure>
+    <!--=======================================================-->
+    <measure number="9" width="276"></measure>
+    <!--=======================================================-->
+    <measure number="10" width="304">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>62</left-margin>
+            <right-margin>34</right-margin>
+          </system-margins>
+          <system-distance>109</system-distance>
+        </system-layout>
+      </print>
+      <attributes>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+    </measure>
+    <!--=======================================================-->
+    <measure number="11" width="275"></measure>
+    <!--=======================================================-->
+    <measure number="12" width="274"></measure>
+    <!--=======================================================-->
+    <measure number="13" width="304">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>62</left-margin>
+            <right-margin>34</right-margin>
+          </system-margins>
+          <system-distance>108</system-distance>
+        </system-layout>
+      </print>
+      <attributes>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+    </measure>
+    <!--=======================================================-->
+    <measure number="14" width="275"></measure>
+    <!--=======================================================-->
+    <measure number="15" width="276"></measure>
+    <!--=======================================================-->
+    <measure number="16" width="306">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>61</left-margin>
+            <right-margin>33</right-margin>
+          </system-margins>
+          <system-distance>108</system-distance>
+        </system-layout>
+      </print>
+      <attributes>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+    </measure>
+    <!--=======================================================-->
+    <measure number="17" width="275"></measure>
+    <!--=======================================================-->
+    <measure number="18" width="276"></measure>
+    <!--=======================================================-->
+    <measure number="19" width="212">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>61</left-margin>
+            <right-margin>33</right-margin>
+          </system-margins>
+          <system-distance>110</system-distance>
+        </system-layout>
+      </print>
+      <attributes>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+    </measure>
+    <!--=======================================================-->
+    <measure number="20" width="182"></measure>
+    <!--=======================================================-->
+    <measure number="21" width="182"></measure>
+    <!--=======================================================-->
+    <measure number="22" width="181"></measure>
+    <!--=======================================================-->
+    <measure number="23" width="182"></measure>
+    <!--=======================================================-->
+    <measure number="24" width="306">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>62</left-margin>
+            <right-margin>33</right-margin>
+          </system-margins>
+          <system-distance>110</system-distance>
+        </system-layout>
+      </print>
+      <attributes>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+    </measure>
+    <!--=======================================================-->
+    <measure number="25" width="274"></measure>
+    <!--=======================================================-->
+    <measure number="35" width="326">
+      <print new-page="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>30</left-margin>
+            <right-margin>72</right-margin>
+          </system-margins>
+          <top-system-distance>206</top-system-distance>
+        </system-layout>
+        <measure-numbering>system</measure-numbering>
+      </print>
+      <attributes>
+        <divisions>0</divisions>
+        <time symbol="common">
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+    </measure>
+    <!--=======================================================-->
+    <measure number="36" width="266"></measure>
+    <!--=======================================================-->
+    <measure number="37" width="265"></measure>
+    <!--=======================================================-->
+    <measure number="38" width="308">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>28</left-margin>
+            <right-margin>72</right-margin>
+          </system-margins>
+          <system-distance>110</system-distance>
+        </system-layout>
+      </print>
+      <attributes>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+    </measure>
+    <!--=======================================================-->
+    <measure number="39" width="274"></measure>
+    <!--=======================================================-->
+    <measure number="40" width="272"></measure>
+    <!--=======================================================-->
+    <measure number="41" width="302">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>32</left-margin>
+            <right-margin>74</right-margin>
+          </system-margins>
+          <system-distance>109</system-distance>
+        </system-layout>
+      </print>
+      <attributes>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+    </measure>
+    <!--=======================================================-->
+    <measure number="42" width="274"></measure>
+    <!--=======================================================-->
+    <measure number="43" width="273"></measure>
+    <!--=======================================================-->
+    <measure number="44" width="298">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>35</left-margin>
+            <right-margin>75</right-margin>
+          </system-margins>
+          <system-distance>110</system-distance>
+        </system-layout>
+      </print>
+      <attributes>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+    </measure>
+    <!--=======================================================-->
+    <measure number="45" width="274"></measure>
+    <!--=======================================================-->
+    <measure number="46" width="273"></measure>
+    <!--=======================================================-->
+    <measure number="47" width="308">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>24</left-margin>
+            <right-margin>76</right-margin>
+          </system-margins>
+          <system-distance>110</system-distance>
+        </system-layout>
+      </print>
+      <attributes>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+    </measure>
+    <!--=======================================================-->
+    <measure number="48" width="274"></measure>
+    <!--=======================================================-->
+    <measure number="49" width="272"></measure>
+    <!--=======================================================-->
+    <measure number="50" width="308">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>22</left-margin>
+            <right-margin>77</right-margin>
+          </system-margins>
+          <system-distance>108</system-distance>
+        </system-layout>
+      </print>
+      <attributes>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+    </measure>
+    <!--=======================================================-->
+    <measure number="51" width="274"></measure>
+    <!--=======================================================-->
+    <measure number="52" width="273"></measure>
+    <!--=======================================================-->
+    <measure number="53" width="202">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>34</left-margin>
+            <right-margin>77</right-margin>
+          </system-margins>
+          <system-distance>110</system-distance>
+        </system-layout>
+      </print>
+      <attributes>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+    </measure>
+    <!--=======================================================-->
+    <measure number="54" width="180"></measure>
+    <!--=======================================================-->
+    <measure number="55" width="180"></measure>
+    <!--=======================================================-->
+    <measure number="56" width="180"></measure>
+    <!--=======================================================-->
+    <measure number="57" width="180"></measure>
+    <!--=======================================================-->
+    <measure number="58" width="291">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>37</left-margin>
+            <right-margin>78</right-margin>
+          </system-margins>
+          <system-distance>111</system-distance>
+        </system-layout>
+      </print>
+      <attributes>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+    </measure>
+    <!--=======================================================-->
+    <measure number="59" width="274"></measure>
+    <!--=======================================================-->
+    <measure number="60" width="273"></measure>
+  </part>
+</score-partwise>

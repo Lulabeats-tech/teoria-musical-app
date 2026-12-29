@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0.3 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
+<score-partwise version="4.0.3">
+  <movement-title>—-—-——-—-—-—————_—._._._________._________________________("0203ANDPENTATONIIS</movement-title>
+  <identification>
+    <rights>pentatonics that ﬁt these chords.</rights>
+    <encoding>
+      <software>Audiveris 5.11.0</software>
+      <supports type="yes" element="print" attribute="new-system" value="yes"></supports>
+      <supports type="yes" element="print" attribute="new-page" value="yes"></supports>
+      <supports type="yes" element="accidental"></supports>
+      <supports type="yes" element="beam"></supports>
+      <supports type="yes" element="stem"></supports>
+      <software>ProxyMusic 4.0.3</software>
+      <encoding-date>2026-12-28</encoding-date>
+    </encoding>
+    <source>C:\Users\Facu\Desktop\TXT\PDF\OCR Final\Recortado\Vol.2 Dentro de la Improvisacion Pentatonicas - Jerry Bergonzi.pdf</source>
+    <miscellaneous>
+      <miscellaneous-field name="source-file">C:\Users\Facu\Desktop\TXT\PDF\OCR Final\Recortado\Vol.2 Dentro de la Improvisacion Pentatonicas - Jerry Bergonzi.pdf</miscellaneous-field>
+      <miscellaneous-field name="source-sheet-23">1 2 3 4 5 6</miscellaneous-field>
+    </miscellaneous>
+  </identification>
+  <defaults>
+    <scaling>
+      <millimeters>13.2080</millimeters>
+      <tenths>40</tenths>
+    </scaling>
+    <page-layout>
+      <page-height>1959</page-height>
+      <page-width>1432</page-width>
+      <page-margins type="both">
+        <left-margin>80</left-margin>
+        <right-margin>80</right-margin>
+        <top-margin>80</top-margin>
+        <bottom-margin>80</bottom-margin>
+      </page-margins>
+    </page-layout>
+    <lyric-font font-family="Sans Serif" font-size="10"></lyric-font>
+  </defaults>
+  <credit page="1">
+    <credit-words default-x="215" default-y="1799" font-family="serif" font-size="22">—-—-——-—-—-—————_—._._._________._________________________("0203ANDPENTATONIIS</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="294" default-y="1687" font-family="serif" font-size="16">DA</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="265" default-y="1531" font-family="serif" font-size="16">FA</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="1018" default-y="1525" font-family="serif" font-size="16">EA</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="515" default-y="1371" font-family="serif" font-size="16">BA</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="780" default-y="1100" font-family="serif" font-size="16">FA</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="512" default-y="944" font-family="serif" font-size="16">EA</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="1015" default-y="941" font-family="serif" font-size="16">BA</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="1014" default-y="783" font-family="serif" font-size="16">DA</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="430" default-y="560" font-family="serif" font-size="19">pentatonics that ﬁt these chords.</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="1234" default-y="169" font-family="serif" font-size="19">31</credit-words>
+  </credit>
+  <part-list>
+    <score-part id="P1">
+      <part-name>Voice</part-name>
+      <part-abbreviation>Voice</part-abbreviation>
+      <score-instrument id="P1-I1">
+        <instrument-name>Voice Oohs</instrument-name>
+      </score-instrument>
+      <midi-instrument id="P1-I1">
+        <midi-channel>1</midi-channel>
+        <midi-program>54</midi-program>
+        <volume>78</volume>
+      </midi-instrument>
+    </score-part>
+  </part-list>
+  <!--= = = = = = = = = = = = = = = = = = = = = = = = = = = = =-->
+  <part id="P1">
+    <!--=======================================================-->
+    <measure number="1" width="308">
+      <print>
+        <system-layout>
+          <system-margins>
+            <left-margin>135</left-margin>
+            <right-margin>96</right-margin>
+          </system-margins>
+          <top-system-distance>204</top-system-distance>
+        </system-layout>
+        <measure-numbering>system</measure-numbering>
+      </print>
+      <attributes>
+        <divisions>0</divisions>
+        <time symbol="common">
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+        <clef>
+          <sign>G</sign>
+          <line>2</line>
+        </clef>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+    </measure>
+    <!--=======================================================-->
+    <measure number="2" width="244"></measure>
+    <!--=======================================================-->
+    <measure number="3" width="244"></measure>
+    <!--=======================================================-->
+    <measure number="4" width="285">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>134</left-margin>
+            <right-margin>97</right-margin>
+          </system-margins>
+          <system-distance>117</system-distance>
+        </system-layout>
+      </print>
+      <attributes>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+    </measure>
+    <!--=======================================================-->
+    <measure number="5" width="251"></measure>
+    <!--=======================================================-->
+    <measure number="6" width="251"></measure>
+    <!--=======================================================-->
+    <measure number="7" width="286">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>133</left-margin>
+            <right-margin>98</right-margin>
+          </system-margins>
+          <system-distance>118</system-distance>
+        </system-layout>
+      </print>
+      <attributes>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+    </measure>
+    <!--=======================================================-->
+    <measure number="8" width="251"></measure>
+    <!--=======================================================-->
+    <measure number="9" width="251"></measure>
+    <!--=======================================================-->
+    <measure number="10" width="309">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>130</left-margin>
+            <right-margin>98</right-margin>
+          </system-margins>
+          <system-distance>231</system-distance>
+        </system-layout>
+      </print>
+      <attributes>
+        <time symbol="common">
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+    </measure>
+    <!--=======================================================-->
+    <measure number="11" width="245"></measure>
+    <!--=======================================================-->
+    <measure number="12" width="245"></measure>
+    <!--=======================================================-->
+    <measure number="13" width="287">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>129</left-margin>
+            <right-margin>99</right-margin>
+          </system-margins>
+          <system-distance>118</system-distance>
+        </system-layout>
+      </print>
+      <attributes>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+    </measure>
+    <!--=======================================================-->
+    <measure number="14" width="252"></measure>
+    <!--=======================================================-->
+    <measure number="15" width="252"></measure>
+    <!--=======================================================-->
+    <measure number="16" width="287">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>128</left-margin>
+            <right-margin>99</right-margin>
+          </system-margins>
+          <system-distance>117</system-distance>
+        </system-layout>
+      </print>
+      <attributes>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+    </measure>
+    <!--=======================================================-->
+    <measure number="17" width="252"></measure>
+    <!--=======================================================-->
+    <measure number="18" width="252"></measure>
+  </part>
+</score-partwise>

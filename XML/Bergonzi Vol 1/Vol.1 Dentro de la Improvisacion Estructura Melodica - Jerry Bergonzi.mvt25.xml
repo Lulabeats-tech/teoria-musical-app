@@ -1,0 +1,3621 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0.3 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
+<score-partwise version="4.0.3">
+  <movement-number>9 13 11 12</movement-number>
+  <movement-title>starting on three. For example, stacking groupings in ﬁfths over C major would sound like this:</movement-title>
+  <identification>
+    <creator type="composer">X AVOID NOTES</creator>
+    <creator type="lyricist">TUNE #9 ”FANGS FROM AFAR”</creator>
+    <creator type="lyricist">TENSIONS</creator>
+    <creator type="lyricist">X I UPPER STRUCTURE GROUPINGS 9-13</creator>
+    <creator type="lyricist">XI UPPER STRUCTURE GROUPINGS 9—1 3</creator>
+    <rights>9 is the same as 2</rights>
+    <rights>11 is the same as 4</rights>
+    <rights>13 is the same as 6</rights>
+    <rights>is the same as l’2</rights>
+    <rights>is the same as</rights>
+    <rights>Major chords use: 9, ll11, and 13</rights>
+    <rights>Minor chords use: 9, 11, and 13</rights>
+    <rights>9th interval to the third.</rights>
+    <rights>to use in his or her improvisation.</rights>
+    <rights>9-13 PERMUTATIONS</rights>
+    <rights>For The Advanced Player:</rights>
+    <rights>of and etc...</rights>
+    <encoding>
+      <software>Audiveris 5.11.0</software>
+      <supports type="yes" element="print" attribute="new-system" value="yes"></supports>
+      <supports type="yes" element="print" attribute="new-page" value="yes"></supports>
+      <supports type="yes" element="accidental"></supports>
+      <supports type="yes" element="beam"></supports>
+      <supports type="yes" element="stem"></supports>
+      <software>ProxyMusic 4.0.3</software>
+      <encoding-date>2026-12-27</encoding-date>
+    </encoding>
+    <source>C:\Users\Facu\Desktop\TXT\PDF\OCR Final\Vol.1 Dentro de la Improvisacion Estructura Melodica - Jerry Bergonzi.pdf</source>
+    <miscellaneous>
+      <miscellaneous-field name="source-file">C:\Users\Facu\Desktop\TXT\PDF\OCR Final\Vol.1 Dentro de la Improvisacion Estructura Melodica - Jerry Bergonzi.pdf</miscellaneous-field>
+      <miscellaneous-field name="source-sheet-65">1 2 3 4 5 6 7</miscellaneous-field>
+      <miscellaneous-field name="source-sheet-66">1 2 3 4 5 6 7 8 9</miscellaneous-field>
+      <miscellaneous-field name="source-sheet-67">1</miscellaneous-field>
+      <miscellaneous-field name="source-sheet-68">1 2</miscellaneous-field>
+      <miscellaneous-field name="source-sheet-69">1 2</miscellaneous-field>
+      <miscellaneous-field name="source-sheet-70">1</miscellaneous-field>
+    </miscellaneous>
+  </identification>
+  <defaults>
+    <scaling>
+      <millimeters>6.7733</millimeters>
+      <tenths>40</tenths>
+    </scaling>
+    <page-layout>
+      <page-height>1889</page-height>
+      <page-width>1382</page-width>
+      <page-margins type="both">
+        <left-margin>80</left-margin>
+        <right-margin>80</right-margin>
+        <top-margin>80</top-margin>
+        <bottom-margin>80</bottom-margin>
+      </page-margins>
+    </page-layout>
+    <lyric-font font-family="Sans Serif" font-size="10"></lyric-font>
+  </defaults>
+  <credit page="1">
+    <credit-type>composer</credit-type>
+    <credit-words default-x="1080" default-y="1748" font-family="sans-serif" font-size="9" font-weight="bold">X AVOID NOTES</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-type>lyricist</credit-type>
+    <credit-words default-x="289" default-y="1702" font-family="sans-serif" font-size="14">TUNE #9 ”FANGS FROM AFAR”</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="376" default-y="1659" font-family="serif" font-size="11">Instruments</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="991" default-y="1252" font-family="sans-serif" font-size="9">FA</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="1213" default-y="130" font-family="sans-serif" font-size="8">67</credit-words>
+  </credit>
+  <credit page="2">
+    <credit-words default-x="125" default-y="1756" font-family="sans-serif" font-size="9" font-weight="bold">X AVOID NOTES</credit-words>
+  </credit>
+  <credit page="2">
+    <credit-words default-x="302" default-y="1699" font-family="sans-serif" font-size="14">TUNE #9 ”FANGS FROM AFAR”</credit-words>
+  </credit>
+  <credit page="2">
+    <credit-words default-x="1012" default-y="1574" font-family="sans-serif" font-size="9">FA</credit-words>
+  </credit>
+  <credit page="2">
+    <credit-words default-x="722" default-y="1080" font-family="sans-serif" font-size="9">EA</credit-words>
+  </credit>
+  <credit page="2">
+    <credit-words default-x="192" default-y="1092" font-family="sans-serif" font-size="9">FA</credit-words>
+  </credit>
+  <credit page="2">
+    <credit-words default-x="718" default-y="914" font-family="sans-serif" font-size="9">EA</credit-words>
+  </credit>
+  <credit page="2">
+    <credit-words default-x="1016" default-y="750" font-family="sans-serif" font-size="18" font-weight="bold">v—_.Ow</credit-words>
+  </credit>
+  <credit page="2">
+    <credit-words default-x="978" default-y="574" font-family="sans-serif" font-size="9">FA</credit-words>
+  </credit>
+  <credit page="2">
+    <credit-words default-x="704" default-y="248" font-family="sans-serif" font-size="9">FA</credit-words>
+  </credit>
+  <credit page="3">
+    <credit-words default-x="214" default-y="1622" font-family="sans-serif" font-size="23" font-weight="bold">XI UPPER STRUCTURE GROUPINGS 9-13</credit-words>
+  </credit>
+  <credit page="3">
+    <credit-type>lyricist</credit-type>
+    <credit-words default-x="303" default-y="1419" font-family="sans-serif" font-size="14" font-weight="bold">TENSIONS</credit-words>
+  </credit>
+  <credit page="3">
+    <credit-words default-x="363" default-y="1376" font-family="serif" font-size="10">The music of today incorporates not only triads and seventh chords but ninths, elevenths, and thirteenths</credit-words>
+  </credit>
+  <credit page="3">
+    <credit-words default-x="364" default-y="1346" font-family="serif" font-size="10">as well. Theses notes 9, 1 1, and 13, are upper chord tones and are called “upper structure” notes or “tensions”.</credit-words>
+  </credit>
+  <credit page="3">
+    <credit-words default-x="364" default-y="1316" font-family="serif" font-size="10">They are particular chord tones which add sounds to the basic tonality of the chord; that is, 9, I 1,</credit-words>
+  </credit>
+  <credit page="3">
+    <credit-words default-x="364" default-y="1286" font-family="serif" font-size="10">and 13, are extensions of 1, 3, 5, and 7. Think of every chord as if it were a rainbow, the</credit-words>
+  </credit>
+  <credit page="3">
+    <credit-words default-x="1181" default-y="1286" font-family="serif" font-size="10">being the</credit-words>
+  </credit>
+  <credit page="3">
+    <credit-words default-x="364" default-y="1256" font-family="serif" font-size="10">primary colors and the 9-11—13 the secondary colors.</credit-words>
+  </credit>
+  <credit page="3">
+    <credit-words default-x="363" default-y="1213" font-family="serif" font-size="10">Tensions derive their numbers from the second octave the chord scale.</credit-words>
+  </credit>
+  <credit page="3">
+    <credit-words default-x="364" default-y="751" font-family="serif" font-size="11">9 is the same as 2</credit-words>
+  </credit>
+  <credit page="3">
+    <credit-words default-x="366" default-y="710" font-family="serif" font-size="11">11 is the same as 4</credit-words>
+  </credit>
+  <credit page="3">
+    <credit-words default-x="366" default-y="668" font-family="serif" font-size="11">13 is the same as 6</credit-words>
+  </credit>
+  <credit page="3">
+    <credit-words default-x="390" default-y="626" font-family="serif" font-size="11">is the same as l’2</credit-words>
+  </credit>
+  <credit page="3">
+    <credit-words default-x="404" default-y="584" font-family="serif" font-size="12">is the same as</credit-words>
+  </credit>
+  <credit page="3">
+    <credit-words default-x="365" default-y="500" font-family="serif" font-size="10">Major chords use: 9, ll11, and 13</credit-words>
+  </credit>
+  <credit page="3">
+    <credit-words default-x="366" default-y="458" font-family="serif" font-size="11">Minor chords use: 9, 11, and 13</credit-words>
+  </credit>
+  <credit page="3">
+    <credit-words default-x="366" default-y="254" font-family="serif" font-size="10">9th interval to the third.</credit-words>
+  </credit>
+  <credit page="3">
+    <credit-words default-x="1240" default-y="120" font-family="serif" font-size="9">69</credit-words>
+  </credit>
+  <credit page="4">
+    <credit-type>lyricist</credit-type>
+    <credit-words default-x="118" default-y="1762" font-family="sans-serif" font-size="10" font-weight="bold">X I UPPER STRUCTURE GROUPINGS 9-13</credit-words>
+  </credit>
+  <credit page="4">
+    <credit-words default-x="354" default-y="1665" font-family="serif" font-size="10">The next four note grouping to incorporates tensions or upper structure notes; that grouping is</credit-words>
+  </credit>
+  <credit page="4">
+    <credit-words default-x="423" default-y="1635" font-family="serif" font-size="9">1—13 for major and dominant chords and 9—11—12—13 for minor chords. As with the PI'CViOus</credit-words>
+  </credit>
+  <credit page="4">
+    <credit-words default-x="353" default-y="1606" font-family="serif" font-size="10">groupings 1 — 5 and 5 — 9, make the appropriate ﬂat or sharp alterations for minor 7"5 chords and</credit-words>
+  </credit>
+  <credit page="4">
+    <credit-words default-x="414" default-y="1574" font-family="serif" font-size="10">chords according to their respective scales.</credit-words>
+  </credit>
+  <credit page="4">
+    <credit-words default-x="862" default-y="1570" font-family="serif" font-size="3" font-weight="bold">-</credit-words>
+  </credit>
+  <credit page="4">
+    <credit-words default-x="344" default-y="1004" font-family="serif" font-size="10">to use in his or her improvisation.</credit-words>
+  </credit>
+  <credit page="4">
+    <credit-words default-x="298" default-y="920" font-family="sans-serif" font-size="15" font-weight="bold">9-13 PERMUTATIONS</credit-words>
+  </credit>
+  <credit page="5">
+    <credit-words default-x="812" default-y="1751" font-family="sans-serif" font-size="9" font-weight="bold">X1 UPPER STRUCTURE GROUPINGS 9—1 3</credit-words>
+  </credit>
+  <credit page="5">
+    <credit-words default-x="350" default-y="1698" font-family="serif" font-size="11">24 Permutations of 9-11—12-13</credit-words>
+  </credit>
+  <credit page="5">
+    <credit-words default-x="608" default-y="1656" font-family="serif" font-size="11">11 9 12 13</credit-words>
+  </credit>
+  <credit page="5">
+    <credit-words default-x="398" default-y="1656" font-family="serif" font-size="11">9 11 12 13</credit-words>
+  </credit>
+  <credit page="5">
+    <credit-words default-x="830" default-y="1654" font-family="serif" font-size="11">12 9 1] 13</credit-words>
+  </credit>
+  <credit page="5">
+    <credit-words default-x="1057" default-y="1652" font-family="serif" font-size="11">13 12 9 11</credit-words>
+  </credit>
+  <credit page="5">
+    <credit-words default-x="398" default-y="1615" font-family="serif" font-size="11">9 11 13 12</credit-words>
+  </credit>
+  <credit page="5">
+    <credit-words default-x="830" default-y="1614" font-family="serif" font-size="11">12 9 13 11</credit-words>
+  </credit>
+  <credit page="5">
+    <credit-words default-x="608" default-y="1614" font-family="serif" font-size="11">11 9 13 12</credit-words>
+  </credit>
+  <credit page="5">
+    <credit-words default-x="1057" default-y="1611" font-family="serif" font-size="11">13 12 11 9</credit-words>
+  </credit>
+  <credit page="5">
+    <credit-words default-x="829" default-y="1572" font-family="serif" font-size="11">12 .11</credit-words>
+  </credit>
+  <credit page="5">
+    <credit-words default-x="608" default-y="1572" font-family="serif" font-size="11">11 12 13 9</credit-words>
+  </credit>
+  <credit page="5">
+    <credit-words default-x="928" default-y="1570" font-family="serif" font-size="11">9 13</credit-words>
+  </credit>
+  <credit page="5">
+    <credit-words default-x="397" default-y="1572" font-family="serif" font-size="11">9 12 11 13</credit-words>
+  </credit>
+  <credit page="5">
+    <credit-words default-x="1057" default-y="1569" font-family="serif" font-size="11">13 9 12 11</credit-words>
+  </credit>
+  <credit page="5">
+    <credit-words default-x="828" default-y="1530" font-family="serif" font-size="11">12 11 13 9</credit-words>
+  </credit>
+  <credit page="5">
+    <credit-words default-x="608" default-y="1530" font-family="serif" font-size="11">11 12 9 13</credit-words>
+  </credit>
+  <credit page="5">
+    <credit-words default-x="396" default-y="1530" font-family="serif" font-size="11">9 12 13 11</credit-words>
+  </credit>
+  <credit page="5">
+    <credit-words default-x="1026" default-y="1528" font-family="serif" font-size="10">c. 13</credit-words>
+  </credit>
+  <credit page="5">
+    <credit-words default-x="1108" default-y="1527" font-family="serif" font-size="10">9 11 12</credit-words>
+  </credit>
+  <credit page="5">
+    <credit-words default-x="828" default-y="1488" font-family="serif" font-size="11">12 13</credit-words>
+  </credit>
+  <credit page="5">
+    <credit-words default-x="608" default-y="1488" font-family="serif" font-size="11">11 13 12 9</credit-words>
+  </credit>
+  <credit page="5">
+    <credit-words default-x="928" default-y="1488" font-family="serif" font-size="11">9 11</credit-words>
+  </credit>
+  <credit page="5">
+    <credit-words default-x="1056" default-y="1486" font-family="serif" font-size="11">13 11 9 12</credit-words>
+  </credit>
+  <credit page="5">
+    <credit-words default-x="396" default-y="1488" font-family="serif" font-size="11">9 13 12 11</credit-words>
+  </credit>
+  <credit page="5">
+    <credit-words default-x="828" default-y="1446" font-family="serif" font-size="11">12 13 11</credit-words>
+  </credit>
+  <credit page="5">
+    <credit-words default-x="608" default-y="1447" font-family="serif" font-size="11">11 13 9 12</credit-words>
+  </credit>
+  <credit page="5">
+    <credit-words default-x="970" default-y="1446" font-family="serif" font-size="11">9</credit-words>
+  </credit>
+  <credit page="5">
+    <credit-words default-x="1056" default-y="1445" font-family="serif" font-size="11">13 11 12 9</credit-words>
+  </credit>
+  <credit page="5">
+    <credit-words default-x="396" default-y="1446" font-family="serif" font-size="11">9 13 11 12</credit-words>
+  </credit>
+  <credit page="5">
+    <credit-words default-x="346" default-y="1405" font-family="serif" font-size="10">Just as the 1- 5 grouping and the 5 - 9 grouping are symmetrically identical, so is the 9 - 13, it is simply</credit-words>
+  </credit>
+  <credit page="5">
+    <credit-words default-x="348" default-y="1374" font-family="serif" font-size="10">displaced by yet another ﬁfth.</credit-words>
+  </credit>
+  <credit page="5">
+    <credit-words default-x="346" default-y="738" font-family="serif" font-size="11">For The Advanced Player:</credit-words>
+  </credit>
+  <credit page="5">
+    <credit-words default-x="346" default-y="666" font-family="serif" font-size="10">of and etc...</credit-words>
+  </credit>
+  <credit page="6">
+    <credit-type>lyricist</credit-type>
+    <credit-words default-x="131" default-y="1788" font-family="sans-serif" font-size="9" font-weight="bold">XI UPPER STRUCTURE GROUPINGS 9—1 3</credit-words>
+  </credit>
+  <credit page="6">
+    <credit-words default-x="1094" default-y="1718" font-family="serif" font-size="10">starting on Six and</credit-words>
+  </credit>
+  <credit page="6">
+    <credit-words default-x="440" default-y="1701" font-family="serif" font-size="10">starting on three. For example, stacking groupings in ﬁfths over C major would sound like this:</credit-words>
+  </credit>
+  <part-list>
+    <score-part id="P1">
+      <part-name>Voice</part-name>
+      <part-abbreviation>Voice</part-abbreviation>
+      <score-instrument id="P1-I1">
+        <instrument-name>Voice Oohs</instrument-name>
+      </score-instrument>
+      <midi-instrument id="P1-I1">
+        <midi-channel>1</midi-channel>
+        <midi-program>54</midi-program>
+        <volume>78</volume>
+      </midi-instrument>
+    </score-part>
+    <score-part id="P2">
+      <part-name>Voice</part-name>
+      <part-abbreviation>Voice</part-abbreviation>
+      <score-instrument id="P2-I1">
+        <instrument-name>Voice Oohs</instrument-name>
+      </score-instrument>
+      <midi-instrument id="P2-I1">
+        <midi-channel>2</midi-channel>
+        <midi-program>54</midi-program>
+        <volume>78</volume>
+      </midi-instrument>
+    </score-part>
+    <score-part id="P3">
+      <part-name>Voice</part-name>
+      <part-abbreviation>Voice</part-abbreviation>
+      <score-instrument id="P3-I1">
+        <instrument-name>Voice Oohs</instrument-name>
+      </score-instrument>
+      <midi-instrument id="P3-I1">
+        <midi-channel>3</midi-channel>
+        <midi-program>54</midi-program>
+        <volume>78</volume>
+      </midi-instrument>
+    </score-part>
+  </part-list>
+  <!--= = = = = = = = = = = = = = = = = = = = = = = = = = = = =-->
+  <part id="P1">
+    <!--=======================================================-->
+    <measure number="1">
+      <print>
+        <measure-numbering>system</measure-numbering>
+      </print>
+      <attributes>
+        <divisions>0</divisions>
+        <clef>
+          <sign>C</sign>
+          <line>2</line>
+        </clef>
+        <staff-details print-object="no"></staff-details>
+      </attributes>
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="2">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="3">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="4">
+      <print new-system="yes"></print>
+      <attributes>
+        <key>
+          <fifths>-2</fifths>
+        </key>
+        <staff-details print-object="no"></staff-details>
+      </attributes>
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="5">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="6">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="7">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="8">
+      <print new-system="yes"></print>
+      <attributes>
+        <staff-details print-object="no"></staff-details>
+      </attributes>
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="9">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="10">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="11">
+      <print new-system="yes"></print>
+      <attributes>
+        <staff-details print-object="no"></staff-details>
+      </attributes>
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="12">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="13">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="14">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="15">
+      <print new-system="yes"></print>
+      <attributes>
+        <staff-details print-object="no"></staff-details>
+      </attributes>
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="16">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="17">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="18">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="19">
+      <print new-system="yes"></print>
+      <attributes>
+        <staff-details print-object="no"></staff-details>
+      </attributes>
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="20">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="21">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="22" width="330">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>30</left-margin>
+            <right-margin>71</right-margin>
+          </system-margins>
+          <system-distance>125</system-distance>
+        </system-layout>
+      </print>
+      <attributes>
+        <key>
+          <fifths>0</fifths>
+        </key>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+    </measure>
+    <!--=======================================================-->
+    <measure number="23" width="264"></measure>
+    <!--=======================================================-->
+    <measure number="24" width="264"></measure>
+    <!--=======================================================-->
+    <measure number="25">
+      <print new-page="yes">
+        <measure-numbering>system</measure-numbering>
+      </print>
+      <attributes>
+        <divisions>0</divisions>
+        <key>
+          <fifths>-1</fifths>
+        </key>
+        <time symbol="common">
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+        <staff-details print-object="no"></staff-details>
+      </attributes>
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="26">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="27">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="28">
+      <print new-system="yes"></print>
+      <attributes>
+        <staff-details print-object="no"></staff-details>
+      </attributes>
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="29">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="30">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="31">
+      <print new-system="yes"></print>
+      <attributes>
+        <staff-details print-object="no"></staff-details>
+      </attributes>
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="32">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="33">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="34">
+      <print new-system="yes"></print>
+      <attributes>
+        <staff-details print-object="no"></staff-details>
+      </attributes>
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="35">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="36">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="37">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="38">
+      <print new-system="yes"></print>
+      <attributes>
+        <staff-details print-object="no"></staff-details>
+      </attributes>
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="39">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="40">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="41">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="42">
+      <print new-system="yes"></print>
+      <attributes>
+        <staff-details print-object="no"></staff-details>
+      </attributes>
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="43">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="44">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="45">
+      <print new-system="yes"></print>
+      <attributes>
+        <staff-details print-object="no"></staff-details>
+      </attributes>
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="46">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="47">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="48">
+      <print new-system="yes"></print>
+      <attributes>
+        <staff-details print-object="no"></staff-details>
+      </attributes>
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="49">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="50">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="57">
+      <print new-page="yes">
+        <measure-numbering>system</measure-numbering>
+      </print>
+      <attributes>
+        <divisions>3</divisions>
+        <staff-details print-object="no"></staff-details>
+      </attributes>
+      <note>
+        <rest measure="yes"></rest>
+        <duration>12</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="58">
+      <print new-page="yes">
+        <measure-numbering>system</measure-numbering>
+      </print>
+      <attributes>
+        <divisions>2</divisions>
+        <time symbol="common">
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+        <staff-details print-object="no"></staff-details>
+      </attributes>
+      <note>
+        <rest measure="yes"></rest>
+        <duration>8</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="59">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>8</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="60">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>8</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="61">
+      <print new-system="yes"></print>
+      <attributes>
+        <staff-details print-object="no"></staff-details>
+      </attributes>
+      <note>
+        <rest measure="yes"></rest>
+        <duration>8</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="62">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>8</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="63">
+      <print new-page="yes">
+        <measure-numbering>system</measure-numbering>
+      </print>
+      <attributes>
+        <divisions>2</divisions>
+        <time symbol="common">
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+        <staff-details print-object="no"></staff-details>
+      </attributes>
+      <note>
+        <rest measure="yes"></rest>
+        <duration>8</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="64">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>8</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="65">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>8</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="66">
+      <print new-system="yes"></print>
+      <attributes>
+        <staff-details print-object="no"></staff-details>
+      </attributes>
+      <note>
+        <rest measure="yes"></rest>
+        <duration>8</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="67">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>8</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="68">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>8</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="69">
+      <print new-page="yes">
+        <measure-numbering>system</measure-numbering>
+      </print>
+      <attributes>
+        <divisions>2</divisions>
+        <time symbol="common">
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+        <staff-details print-object="no"></staff-details>
+      </attributes>
+      <note>
+        <rest measure="yes"></rest>
+        <duration>8</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="70">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>8</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="71">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>8</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+  </part>
+  <!--= = = = = = = = = = = = = = = = = = = = = = = = = = = = =-->
+  <part id="P2">
+    <!--=======================================================-->
+    <measure number="1">
+      <print>
+        <measure-numbering>none</measure-numbering>
+      </print>
+      <attributes>
+        <divisions>0</divisions>
+        <clef>
+          <sign>G</sign>
+          <line>2</line>
+        </clef>
+        <staff-details print-object="no"></staff-details>
+      </attributes>
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="2">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="3">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="4">
+      <print new-system="yes"></print>
+      <attributes>
+        <key>
+          <fifths>-2</fifths>
+        </key>
+        <staff-details print-object="no"></staff-details>
+      </attributes>
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="5">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="6">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="7">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="8">
+      <print new-system="yes"></print>
+      <attributes>
+        <staff-details print-object="no"></staff-details>
+      </attributes>
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="9">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="10">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="11">
+      <print new-system="yes"></print>
+      <attributes>
+        <staff-details print-object="no"></staff-details>
+      </attributes>
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="12">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="13">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="14">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="15">
+      <print new-system="yes"></print>
+      <attributes>
+        <staff-details print-object="no"></staff-details>
+      </attributes>
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="16">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="17">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="18">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="19">
+      <print new-system="yes"></print>
+      <attributes>
+        <staff-details print-object="no"></staff-details>
+      </attributes>
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="20">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="21">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="22" width="323">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>30</left-margin>
+            <right-margin>71</right-margin>
+          </system-margins>
+          <system-distance>125</system-distance>
+        </system-layout>
+        <staff-layout number="1">
+          <staff-distance>126</staff-distance>
+        </staff-layout>
+      </print>
+      <attributes>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+    </measure>
+    <!--=======================================================-->
+    <measure number="23" width="264"></measure>
+    <!--=======================================================-->
+    <measure number="24" width="264"></measure>
+    <!--=======================================================-->
+    <measure number="25">
+      <print new-page="yes">
+        <measure-numbering>none</measure-numbering>
+      </print>
+      <attributes>
+        <divisions>0</divisions>
+        <key>
+          <fifths>-1</fifths>
+        </key>
+        <time symbol="common">
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+        <staff-details print-object="no"></staff-details>
+      </attributes>
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="26">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="27">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="28">
+      <print new-system="yes"></print>
+      <attributes>
+        <staff-details print-object="no"></staff-details>
+      </attributes>
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="29">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="30">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="31">
+      <print new-system="yes"></print>
+      <attributes>
+        <staff-details print-object="no"></staff-details>
+      </attributes>
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="32">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="33">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="34">
+      <print new-system="yes"></print>
+      <attributes>
+        <staff-details print-object="no"></staff-details>
+      </attributes>
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="35">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="36">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="37">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="38">
+      <print new-system="yes"></print>
+      <attributes>
+        <staff-details print-object="no"></staff-details>
+      </attributes>
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="39">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="40">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="41">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="42">
+      <print new-system="yes"></print>
+      <attributes>
+        <staff-details print-object="no"></staff-details>
+      </attributes>
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="43">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="44">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="45">
+      <print new-system="yes"></print>
+      <attributes>
+        <staff-details print-object="no"></staff-details>
+      </attributes>
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="46">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="47">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="48">
+      <print new-system="yes"></print>
+      <attributes>
+        <staff-details print-object="no"></staff-details>
+      </attributes>
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="49">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="50">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>0</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="57">
+      <print new-page="yes">
+        <measure-numbering>none</measure-numbering>
+      </print>
+      <attributes>
+        <divisions>3</divisions>
+        <staff-details print-object="no"></staff-details>
+      </attributes>
+      <note>
+        <rest measure="yes"></rest>
+        <duration>12</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="58">
+      <print new-page="yes">
+        <measure-numbering>none</measure-numbering>
+      </print>
+      <attributes>
+        <divisions>2</divisions>
+        <time symbol="common">
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+        <staff-details print-object="no"></staff-details>
+      </attributes>
+      <note>
+        <rest measure="yes"></rest>
+        <duration>8</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="59">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>8</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="60">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>8</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="61">
+      <print new-system="yes"></print>
+      <attributes>
+        <staff-details print-object="no"></staff-details>
+      </attributes>
+      <note>
+        <rest measure="yes"></rest>
+        <duration>8</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="62">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>8</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="63">
+      <print new-page="yes">
+        <measure-numbering>none</measure-numbering>
+      </print>
+      <attributes>
+        <divisions>2</divisions>
+        <time symbol="common">
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+        <staff-details print-object="no"></staff-details>
+      </attributes>
+      <note>
+        <rest measure="yes"></rest>
+        <duration>8</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="64">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>8</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="65">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>8</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="66">
+      <print new-system="yes"></print>
+      <attributes>
+        <staff-details print-object="no"></staff-details>
+      </attributes>
+      <note>
+        <rest measure="yes"></rest>
+        <duration>8</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="67">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>8</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="68">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>8</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="69">
+      <print new-page="yes">
+        <measure-numbering>none</measure-numbering>
+      </print>
+      <attributes>
+        <divisions>2</divisions>
+        <time symbol="common">
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+        <staff-details print-object="no"></staff-details>
+      </attributes>
+      <note>
+        <rest measure="yes"></rest>
+        <duration>8</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="70">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>8</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="71">
+      <note>
+        <rest measure="yes"></rest>
+        <duration>8</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+  </part>
+  <!--= = = = = = = = = = = = = = = = = = = = = = = = = = = = =-->
+  <part id="P3">
+    <!--=======================================================-->
+    <measure number="1" width="158">
+      <print>
+        <system-layout>
+          <system-margins>
+            <left-margin>234</left-margin>
+            <right-margin>64</right-margin>
+          </system-margins>
+          <top-system-distance>231</top-system-distance>
+        </system-layout>
+        <measure-numbering>none</measure-numbering>
+      </print>
+      <attributes>
+        <divisions>0</divisions>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+    </measure>
+    <!--=======================================================-->
+    <measure number="2" width="256"></measure>
+    <!--=======================================================-->
+    <measure number="3" width="256"></measure>
+    <!--=======================================================-->
+    <measure number="4" width="328">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>38</left-margin>
+            <right-margin>66</right-margin>
+          </system-margins>
+          <system-distance>134</system-distance>
+        </system-layout>
+      </print>
+      <attributes>
+        <key>
+          <fifths>-2</fifths>
+        </key>
+        <clef>
+          <sign>G</sign>
+          <line>2</line>
+        </clef>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+    </measure>
+    <!--=======================================================-->
+    <measure number="5" width="264"></measure>
+    <!--=======================================================-->
+    <measure number="6" width="264"></measure>
+    <!--=======================================================-->
+    <measure number="7" width="264">
+      <barline location="right">
+        <bar-style>light-light</bar-style>
+      </barline>
+      <attributes>
+        <measure-style>
+          <measure-repeat type="start" slashes="1"></measure-repeat>
+        </measure-style>
+      </attributes>
+    </measure>
+    <!--=======================================================-->
+    <measure number="8" width="328">
+      <attributes>
+        <staff-details print-object="yes"></staff-details>
+        <measure-style>
+          <measure-repeat type="stop"></measure-repeat>
+        </measure-style>
+      </attributes>
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>36</left-margin>
+            <right-margin>66</right-margin>
+          </system-margins>
+          <system-distance>125</system-distance>
+        </system-layout>
+      </print>
+    </measure>
+    <!--=======================================================-->
+    <measure number="9" width="264"></measure>
+    <!--=======================================================-->
+    <measure number="10" width="264"></measure>
+    <!--=======================================================-->
+    <measure number="11" width="328">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>34</left-margin>
+            <right-margin>68</right-margin>
+          </system-margins>
+          <system-distance>124</system-distance>
+        </system-layout>
+      </print>
+      <attributes>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+    </measure>
+    <!--=======================================================-->
+    <measure number="12" width="264"></measure>
+    <!--=======================================================-->
+    <measure number="13" width="264"></measure>
+    <!--=======================================================-->
+    <measure number="14" width="263">
+      <barline location="right">
+        <bar-style>light-light</bar-style>
+      </barline>
+      <attributes>
+        <measure-style>
+          <measure-repeat type="start" slashes="1"></measure-repeat>
+        </measure-style>
+      </attributes>
+    </measure>
+    <!--=======================================================-->
+    <measure number="15" width="327">
+      <attributes>
+        <staff-details print-object="yes"></staff-details>
+        <measure-style>
+          <measure-repeat type="stop"></measure-repeat>
+        </measure-style>
+      </attributes>
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>34</left-margin>
+            <right-margin>69</right-margin>
+          </system-margins>
+          <system-distance>124</system-distance>
+        </system-layout>
+      </print>
+    </measure>
+    <!--=======================================================-->
+    <measure number="16" width="264"></measure>
+    <!--=======================================================-->
+    <measure number="17" width="264"></measure>
+    <!--=======================================================-->
+    <measure number="18" width="264">
+      <attributes>
+        <measure-style>
+          <measure-repeat type="start" slashes="1"></measure-repeat>
+        </measure-style>
+      </attributes>
+    </measure>
+    <!--=======================================================-->
+    <measure number="19" width="325">
+      <attributes>
+        <staff-details print-object="yes"></staff-details>
+        <measure-style>
+          <measure-repeat type="stop"></measure-repeat>
+        </measure-style>
+      </attributes>
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>36</left-margin>
+            <right-margin>69</right-margin>
+          </system-margins>
+          <system-distance>124</system-distance>
+        </system-layout>
+      </print>
+    </measure>
+    <!--=======================================================-->
+    <measure number="20" width="264"></measure>
+    <!--=======================================================-->
+    <measure number="21" width="264"></measure>
+    <!--=======================================================-->
+    <measure number="22" width="321">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>30</left-margin>
+            <right-margin>71</right-margin>
+          </system-margins>
+          <system-distance>125</system-distance>
+        </system-layout>
+        <staff-layout number="1">
+          <staff-distance>136</staff-distance>
+        </staff-layout>
+      </print>
+      <attributes>
+        <key>
+          <fifths>0</fifths>
+        </key>
+        <clef>
+          <sign>F</sign>
+          <line>4</line>
+        </clef>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+    </measure>
+    <!--=======================================================-->
+    <measure number="23" width="264"></measure>
+    <!--=======================================================-->
+    <measure number="24" width="264"></measure>
+    <!--=======================================================-->
+    <measure number="25" width="352">
+      <print new-page="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>42</left-margin>
+            <right-margin>55</right-margin>
+          </system-margins>
+          <top-system-distance>230</top-system-distance>
+        </system-layout>
+        <measure-numbering>none</measure-numbering>
+      </print>
+      <attributes>
+        <divisions>0</divisions>
+        <key>
+          <fifths>-1</fifths>
+        </key>
+        <time symbol="common">
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+        <clef>
+          <sign>G</sign>
+          <line>2</line>
+        </clef>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+    </measure>
+    <!--=======================================================-->
+    <measure number="26" width="258"></measure>
+    <!--=======================================================-->
+    <measure number="27" width="260"></measure>
+    <!--=======================================================-->
+    <measure number="28" width="328">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>38</left-margin>
+            <right-margin>59</right-margin>
+          </system-margins>
+          <system-distance>125</system-distance>
+        </system-layout>
+      </print>
+      <attributes>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+    </measure>
+    <!--=======================================================-->
+    <measure number="29" width="265"></measure>
+    <!--=======================================================-->
+    <measure number="30" width="532">
+      <attributes>
+        <measure-style>
+          <measure-repeat type="start" slashes="1"></measure-repeat>
+        </measure-style>
+      </attributes>
+    </measure>
+    <!--=======================================================-->
+    <measure number="31" width="328">
+      <attributes>
+        <staff-details print-object="yes"></staff-details>
+        <measure-style>
+          <measure-repeat type="stop"></measure-repeat>
+        </measure-style>
+      </attributes>
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>34</left-margin>
+            <right-margin>63</right-margin>
+          </system-margins>
+          <system-distance>125</system-distance>
+        </system-layout>
+      </print>
+    </measure>
+    <!--=======================================================-->
+    <measure number="32" width="266"></measure>
+    <!--=======================================================-->
+    <measure number="33" width="266"></measure>
+    <!--=======================================================-->
+    <measure number="34" width="328">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>30</left-margin>
+            <right-margin>68</right-margin>
+          </system-margins>
+          <system-distance>126</system-distance>
+        </system-layout>
+      </print>
+      <attributes>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+    </measure>
+    <!--=======================================================-->
+    <measure number="35" width="266"></measure>
+    <!--=======================================================-->
+    <measure number="36" width="266"></measure>
+    <!--=======================================================-->
+    <measure number="37" width="264">
+      <barline location="right">
+        <bar-style>light-light</bar-style>
+      </barline>
+      <attributes>
+        <measure-style>
+          <measure-repeat type="start" slashes="1"></measure-repeat>
+        </measure-style>
+      </attributes>
+    </measure>
+    <!--=======================================================-->
+    <measure number="38" width="328">
+      <attributes>
+        <staff-details print-object="yes"></staff-details>
+        <measure-style>
+          <measure-repeat type="stop"></measure-repeat>
+        </measure-style>
+      </attributes>
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>26</left-margin>
+            <right-margin>72</right-margin>
+          </system-margins>
+          <system-distance>126</system-distance>
+        </system-layout>
+      </print>
+    </measure>
+    <!--=======================================================-->
+    <measure number="39" width="266"></measure>
+    <!--=======================================================-->
+    <measure number="40" width="266"></measure>
+    <!--=======================================================-->
+    <measure number="41" width="264">
+      <attributes>
+        <measure-style>
+          <measure-repeat type="start" slashes="1"></measure-repeat>
+        </measure-style>
+      </attributes>
+    </measure>
+    <!--=======================================================-->
+    <measure number="42" width="328">
+      <attributes>
+        <staff-details print-object="yes"></staff-details>
+        <measure-style>
+          <measure-repeat type="stop"></measure-repeat>
+        </measure-style>
+      </attributes>
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>23</left-margin>
+            <right-margin>75</right-margin>
+          </system-margins>
+          <system-distance>126</system-distance>
+        </system-layout>
+      </print>
+    </measure>
+    <!--=======================================================-->
+    <measure number="43" width="266"></measure>
+    <!--=======================================================-->
+    <measure number="44" width="266"></measure>
+    <!--=======================================================-->
+    <measure number="45" width="328">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>18</left-margin>
+            <right-margin>79</right-margin>
+          </system-margins>
+          <system-distance>126</system-distance>
+        </system-layout>
+      </print>
+      <attributes>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+    </measure>
+    <!--=======================================================-->
+    <measure number="46" width="265"></measure>
+    <!--=======================================================-->
+    <measure number="47" width="266"></measure>
+    <!--=======================================================-->
+    <measure number="48" width="328">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>15</left-margin>
+            <right-margin>82</right-margin>
+          </system-margins>
+          <system-distance>125</system-distance>
+        </system-layout>
+      </print>
+      <attributes>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+    </measure>
+    <!--=======================================================-->
+    <measure number="49" width="265"></measure>
+    <!--=======================================================-->
+    <measure number="50" width="266"></measure>
+    <!--=======================================================-->
+    <measure number="57" width="878">
+      <print new-page="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>252</left-margin>
+            <right-margin>93</right-margin>
+          </system-margins>
+          <top-system-distance>669</top-system-distance>
+        </system-layout>
+        <measure-numbering>none</measure-numbering>
+      </print>
+      <attributes>
+        <divisions>3</divisions>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+      <direction placement="above">
+        <direction-type>
+          <words default-y="24" relative-x="-3" font-family="serif" font-size="9">C Minor Scale</words>
+        </direction-type>
+      </direction>
+      <note default-x="66">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem default-y="-15">up</stem>
+        <lyric number="1" placement="below" default-y="-598">
+          <syllabic>single</syllabic>
+          <text>Each</text>
+        </lyric>
+        <lyric number="1" placement="below" default-y="-598">
+          <syllabic>single</syllabic>
+          <text>type</text>
+        </lyric>
+        <lyric number="2" placement="below" default-y="-723">
+          <syllabic>single</syllabic>
+          <text>Dominant</text>
+        </lyric>
+        <lyric number="3" placement="below" default-y="-765">
+          <syllabic>single</syllabic>
+          <text>Notice</text>
+        </lyric>
+        <lyric number="4" placement="below" default-y="-796">
+          <syllabic>single</syllabic>
+          <text>on</text>
+        </lyric>
+        <lyric number="5" placement="below" default-y="-826">
+          <syllabic>single</syllabic>
+          <text>discussed</text>
+        </lyric>
+        <lyric number="6" placement="below" default-y="-856">
+          <syllabic>single</syllabic>
+          <text>interval</text>
+        </lyric>
+      </note>
+      <note default-x="120">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem default-y="-9">up</stem>
+        <lyric number="1" placement="below" default-y="-598">
+          <syllabic>single</syllabic>
+          <text>of</text>
+        </lyric>
+        <lyric number="3" placement="below" default-y="-765">
+          <syllabic>single</syllabic>
+          <text>that</text>
+        </lyric>
+        <lyric number="4" placement="below" default-y="-795">
+          <syllabic>single</syllabic>
+          <text>dominant</text>
+        </lyric>
+        <lyric number="5" placement="below" default-y="-826">
+          <syllabic>single</syllabic>
+          <text>in</text>
+        </lyric>
+        <lyric number="5" placement="below" default-y="-826">
+          <syllabic>single</syllabic>
+          <text>the</text>
+        </lyric>
+        <lyric number="6" placement="below" default-y="-856">
+          <syllabic>single</syllabic>
+          <text>between</text>
+        </lyric>
+      </note>
+      <note default-x="174">
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <accidental>flat</accidental>
+        <stem default-y="-5">up</stem>
+        <lyric number="1" placement="below" default-y="-598">
+          <syllabic>single</syllabic>
+          <text>chord</text>
+        </lyric>
+        <lyric number="2" placement="below" default-y="-723">
+          <syllabic>single</syllabic>
+          <text>chords</text>
+        </lyric>
+        <lyric number="4" placement="below" default-y="-795">
+          <syllabic>single</syllabic>
+          <text>and</text>
+        </lyric>
+        <lyric number="5" placement="below" default-y="-826">
+          <syllabic>single</syllabic>
+          <text>previous</text>
+        </lyric>
+        <lyric number="6" placement="below" default-y="-856">
+          <syllabic>single</syllabic>
+          <text>the</text>
+        </lyric>
+      </note>
+      <note default-x="228">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem default-y="1">up</stem>
+        <lyric number="1" placement="below" default-y="-598">
+          <syllabic>single</syllabic>
+          <text>uses</text>
+        </lyric>
+        <lyric number="2" placement="below" default-y="-724">
+          <syllabic>single</syllabic>
+          <text>use:</text>
+        </lyric>
+        <lyric number="3" placement="below" default-y="-765">
+          <syllabic>single</syllabic>
+          <text>dominant</text>
+        </lyric>
+        <lyric number="4" placement="below" default-y="-795">
+          <syllabic>single</syllabic>
+          <text>major</text>
+        </lyric>
+        <lyric number="6" placement="below" default-y="-855">
+          <syllabic>single</syllabic>
+          <text>third</text>
+        </lyric>
+      </note>
+      <backup>
+        <duration>12</duration>
+      </backup>
+      <barline location="right">
+        <bar-style>light-light</bar-style>
+      </barline>
+    </measure>
+    <!--=======================================================-->
+    <measure number="58" width="313">
+      <print new-page="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>239</left-margin>
+            <right-margin>184</right-margin>
+          </system-margins>
+          <top-system-distance>322</top-system-distance>
+        </system-layout>
+        <measure-numbering>none</measure-numbering>
+      </print>
+      <attributes>
+        <divisions>2</divisions>
+        <time symbol="common">
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+      <direction placement="above">
+        <direction-type>
+          <words default-y="32" relative-x="0" font-family="serif" font-size="9">C Major 7</words>
+        </direction-type>
+      </direction>
+      <note default-x="90">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="1">up</stem>
+        <beam number="1">begin</beam>
+      </note>
+      <note default-x="126">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="3">up</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="164">
+        <pitch>
+          <step>F</step>
+          <alter>1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>sharp</accidental>
+        <stem default-y="6">up</stem>
+        <beam number="1">continue</beam>
+        <lyric number="1" placement="below" default-y="-74">
+          <syllabic>single</syllabic>
+          <text>ll”</text>
+        </lyric>
+      </note>
+      <note default-x="202">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="10">up</stem>
+        <beam number="1">end</beam>
+        <lyric number="1" placement="below" default-y="-74">
+          <syllabic>single</syllabic>
+          <text>l3</text>
+        </lyric>
+      </note>
+      <note default-x="238">
+        <rest>
+          <display-step>C</display-step>
+          <display-octave>5</display-octave>
+        </rest>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>half</type>
+      </note>
+      <barline location="right">
+        <bar-style>light-light</bar-style>
+      </barline>
+    </measure>
+    <!--=======================================================-->
+    <measure number="59" width="242">
+      <direction placement="above">
+        <direction-type>
+          <words default-y="219" relative-x="-356" font-family="serif" font-size="18">GROUPINGS </words>
+        </direction-type>
+        <direction-type>
+          <metronome>
+            <beat-unit>whole</beat-unit>
+            <per-minute>9-10-“1-13, 9-11-12-13</per-minute>
+          </metronome>
+        </direction-type>
+        <sound tempo="36"></sound>
+      </direction>
+      <direction placement="above">
+        <direction-type>
+          <words default-y="32" relative-x="0" font-family="serif" font-size="8">C Dominant 7</words>
+        </direction-type>
+      </direction>
+      <note default-x="20">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="1">up</stem>
+        <beam number="1">begin</beam>
+      </note>
+      <note default-x="56">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="3">up</stem>
+        <beam number="1">continue</beam>
+        <lyric number="1" placement="below" default-y="-74">
+          <syllabic>single</syllabic>
+          <text>ll)</text>
+        </lyric>
+      </note>
+      <note default-x="94">
+        <pitch>
+          <step>F</step>
+          <alter>1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>sharp</accidental>
+        <stem default-y="6">up</stem>
+        <beam number="1">continue</beam>
+        <lyric number="1" placement="below" default-y="-74">
+          <syllabic>single</syllabic>
+          <text>ll”</text>
+        </lyric>
+      </note>
+      <note default-x="130">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="10">up</stem>
+        <beam number="1">end</beam>
+      </note>
+      <note default-x="167">
+        <rest>
+          <display-step>C</display-step>
+          <display-octave>5</display-octave>
+        </rest>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>half</type>
+      </note>
+      <barline location="right">
+        <bar-style>light-light</bar-style>
+      </barline>
+    </measure>
+    <!--=======================================================-->
+    <measure number="60" width="244">
+      <direction placement="above">
+        <direction-type>
+          <words default-y="32" relative-x="-2" font-family="serif" font-size="9">C Dominant 7 H3</words>
+        </direction-type>
+      </direction>
+      <note default-x="19">
+        <pitch>
+          <step>D</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem default-y="0">up</stem>
+        <beam number="1">begin</beam>
+        <lyric number="1" placement="below" default-y="-74">
+          <syllabic>single</syllabic>
+          <text>la?</text>
+        </lyric>
+      </note>
+      <note default-x="56">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="3">up</stem>
+        <beam number="1">continue</beam>
+        <lyric number="1" placement="below" default-y="-74">
+          <syllabic>single</syllabic>
+          <text>ii)</text>
+        </lyric>
+      </note>
+      <note default-x="94">
+        <pitch>
+          <step>F</step>
+          <alter>1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>sharp</accidental>
+        <stem default-y="6">up</stem>
+        <beam number="1">continue</beam>
+        <lyric number="1" placement="below" default-y="-74">
+          <syllabic>single</syllabic>
+          <text>ii”</text>
+        </lyric>
+      </note>
+      <note default-x="132">
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem default-y="9">up</stem>
+        <beam number="1">end</beam>
+        <lyric number="1" placement="below" default-y="-74">
+          <syllabic>single</syllabic>
+          <text>“3</text>
+        </lyric>
+      </note>
+      <note default-x="168">
+        <rest>
+          <display-step>C</display-step>
+          <display-octave>5</display-octave>
+        </rest>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>half</type>
+      </note>
+      <barline location="right">
+        <bar-style>light-heavy</bar-style>
+      </barline>
+    </measure>
+    <!--=======================================================-->
+    <measure number="61" width="291">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>236</left-margin>
+            <right-margin>442</right-margin>
+          </system-margins>
+          <system-distance>148</system-distance>
+        </system-layout>
+      </print>
+      <attributes>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+      <direction placement="above">
+        <direction-type>
+          <words default-y="32" relative-x="-1" font-family="serif" font-size="8">C Minor 7</words>
+        </direction-type>
+      </direction>
+      <note default-x="56">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="1">up</stem>
+        <beam number="1">begin</beam>
+        <notations>
+          <articulations>
+            <caesura default-x="88" default-y="-914" placement="below"></caesura>
+          </articulations>
+        </notations>
+        <lyric number="2" placement="below" default-y="-144">
+          <syllabic>single</syllabic>
+          <text>These</text>
+        </lyric>
+        <lyric number="3" placement="below" default-y="-174">
+          <syllabic>single</syllabic>
+          <text>practice</text>
+        </lyric>
+        <lyric number="4" placement="below" default-y="-204">
+          <syllabic>single</syllabic>
+          <text>of</text>
+        </lyric>
+        <lyric number="5" placement="below" default-y="-235">
+          <syllabic>single</syllabic>
+          <text>able</text>
+        </lyric>
+        <lyric number="6" placement="below" default-y="-265">
+          <syllabic>single</syllabic>
+          <text>of</text>
+        </lyric>
+        <lyric number="7" placement="below" default-y="-423">
+          <syllabic>single</syllabic>
+          <text>with</text>
+        </lyric>
+        <lyric number="8" placement="below" default-y="-453">
+          <syllabic>single</syllabic>
+          <text>chords.</text>
+        </lyric>
+        <lyric number="16" placement="below" default-y="-789">
+          <syllabic>single</syllabic>
+          <text>Remember</text>
+        </lyric>
+        <lyric number="17" placement="below" default-y="-819">
+          <syllabic>single</syllabic>
+          <text>l</text>
+        </lyric>
+      </note>
+      <note default-x="96">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="3">up</stem>
+        <beam number="1">continue</beam>
+        <lyric number="1" placement="below" default-y="-74">
+          <syllabic>single</syllabic>
+          <text>ll</text>
+        </lyric>
+        <lyric number="2" placement="below" default-y="-144">
+          <syllabic>single</syllabic>
+          <text>upper</text>
+        </lyric>
+        <lyric number="3" placement="below" default-y="-174">
+          <syllabic>single</syllabic>
+          <text>they</text>
+        </lyric>
+        <lyric number="4" placement="below" default-y="-204">
+          <syllabic>single</syllabic>
+          <text>numbers</text>
+        </lyric>
+        <lyric number="5" placement="below" default-y="-234">
+          <syllabic>single</syllabic>
+          <text>to</text>
+        </lyric>
+        <lyric number="6" placement="below" default-y="-265">
+          <syllabic>single</syllabic>
+          <text>different</text>
+        </lyric>
+        <lyric number="7" placement="below" default-y="-422">
+          <syllabic>single</syllabic>
+          <text>the</text>
+        </lyric>
+        <lyric number="9" placement="below" default-y="-495">
+          <syllabic>single</syllabic>
+          <text>pemmtations</text>
+        </lyric>
+        <lyric number="17" placement="below" default-y="-820">
+          <syllabic>single</syllabic>
+          <text>of</text>
+        </lyric>
+      </note>
+      <note default-x="135">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="7">up</stem>
+        <beam number="1">continue</beam>
+        <lyric number="3" placement="below" default-y="-174">
+          <syllabic>single</syllabic>
+          <text>will</text>
+        </lyric>
+        <lyric number="4" placement="below" default-y="-204">
+          <syllabic>single</syllabic>
+          <text>or</text>
+        </lyric>
+        <lyric number="5" placement="below" default-y="-234">
+          <syllabic>single</syllabic>
+          <text>recognize</text>
+        </lyric>
+        <lyric number="7" placement="below" default-y="-423">
+          <syllabic>single</syllabic>
+          <text>other</text>
+        </lyric>
+        <lyric number="16" placement="below" default-y="-789">
+          <syllabic>single</syllabic>
+          <text>that</text>
+        </lyric>
+        <lyric number="17" placement="below" default-y="-819">
+          <syllabic>single</syllabic>
+          <text>the</text>
+        </lyric>
+      </note>
+      <note default-x="174">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="10">up</stem>
+        <beam number="1">end</beam>
+        <lyric number="1" placement="below" default-y="-74">
+          <syllabic>single</syllabic>
+          <text>l3</text>
+        </lyric>
+        <lyric number="2" placement="below" default-y="-144">
+          <syllabic>single</syllabic>
+          <text>structure</text>
+        </lyric>
+        <lyric number="6" placement="below" default-y="-265">
+          <syllabic>single</syllabic>
+          <text>colors.</text>
+        </lyric>
+        <lyric number="16" placement="below" default-y="-789">
+          <syllabic>single</syllabic>
+          <text>when</text>
+        </lyric>
+        <lyric number="17" placement="below" default-y="-819">
+          <syllabic>single</syllabic>
+          <text>minor</text>
+        </lyric>
+      </note>
+      <note default-x="213">
+        <rest>
+          <display-step>C</display-step>
+          <display-octave>5</display-octave>
+        </rest>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>half</type>
+      </note>
+      <barline location="right">
+        <bar-style>light-light</bar-style>
+      </barline>
+    </measure>
+    <!--=======================================================-->
+    <measure number="62" width="253">
+      <direction placement="above">
+        <direction-type>
+          <words default-y="32" relative-x="-2" font-family="serif" font-size="8">C Minor 7|&gt; 5</words>
+        </direction-type>
+      </direction>
+      <note default-x="19">
+        <pitch>
+          <step>D</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem default-y="-7">up</stem>
+        <beam number="1">begin</beam>
+        <lyric number="1" placement="below" default-y="-74">
+          <syllabic>single</syllabic>
+          <text>i)?</text>
+        </lyric>
+        <lyric number="2" placement="below" default-y="-144">
+          <syllabic>single</syllabic>
+          <text>some</text>
+        </lyric>
+        <lyric number="3" placement="below" default-y="-174">
+          <syllabic>single</syllabic>
+          <text>familiar.</text>
+        </lyric>
+        <lyric number="4" placement="below" default-y="-204">
+          <syllabic>single</syllabic>
+          <text>notes.</text>
+        </lyric>
+        <lyric number="5" placement="below" default-y="-234">
+          <syllabic>single</syllabic>
+          <text>the</text>
+        </lyric>
+        <lyric number="6" placement="below" default-y="-264">
+          <syllabic>single</syllabic>
+          <text>modern</text>
+        </lyric>
+        <lyric number="7" placement="below" default-y="-423">
+          <syllabic>single</syllabic>
+          <text>notes,</text>
+        </lyric>
+        <lyric number="13" placement="below" default-y="-664">
+          <syllabic>single</syllabic>
+          <text>m</text>
+        </lyric>
+        <lyric number="16" placement="below" default-y="-789">
+          <syllabic>single</syllabic>
+          <text>these</text>
+        </lyric>
+        <lyric number="17" placement="below" default-y="-820">
+          <syllabic>single</syllabic>
+          <text>of</text>
+        </lyric>
+      </note>
+      <note default-x="59">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="3">up</stem>
+        <beam number="1">continue</beam>
+        <lyric number="1" placement="below" default-y="-74">
+          <syllabic>single</syllabic>
+          <text>ll</text>
+        </lyric>
+        <lyric number="4" placement="below" default-y="-204">
+          <syllabic>single</syllabic>
+          <text>If</text>
+        </lyric>
+        <lyric number="5" placement="below" default-y="-235">
+          <syllabic>single</syllabic>
+          <text>things</text>
+        </lyric>
+        <lyric number="6" placement="below" default-y="-265">
+          <syllabic>single</syllabic>
+          <text>musician</text>
+        </lyric>
+        <lyric number="7" placement="below" default-y="-423">
+          <syllabic>single</syllabic>
+          <text>there</text>
+        </lyric>
+        <lyric number="16" placement="below" default-y="-789">
+          <syllabic>single</syllabic>
+          <text>numbers</text>
+        </lyric>
+        <lyric number="17" placement="below" default-y="-820">
+          <syllabic>single</syllabic>
+          <text>the</text>
+        </lyric>
+      </note>
+      <note default-x="98">
+        <pitch>
+          <step>G</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem default-y="6">up</stem>
+        <beam number="1">continue</beam>
+        <lyric number="1" placement="below" default-y="-74">
+          <syllabic>single</syllabic>
+          <text>H2</text>
+        </lyric>
+        <lyric number="2" placement="below" default-y="-144">
+          <syllabic>single</syllabic>
+          <text>getting</text>
+        </lyric>
+        <lyric number="3" placement="below" default-y="-174">
+          <syllabic>single</syllabic>
+          <text>“Ear</text>
+        </lyric>
+        <lyric number="4" placement="below" default-y="-205">
+          <syllabic>single</syllabic>
+          <text>you</text>
+        </lyric>
+        <lyric number="5" placement="below" default-y="-234">
+          <syllabic>single</syllabic>
+          <text>which</text>
+        </lyric>
+        <lyric number="7" placement="below" default-y="-423">
+          <syllabic>single</syllabic>
+          <text>are</text>
+        </lyric>
+        <lyric number="15" placement="below" default-y="-748">
+          <syllabic>single</syllabic>
+          <text>ﬁ11</text>
+        </lyric>
+        <lyric number="17" placement="below" default-y="-820">
+          <syllabic>single</syllabic>
+          <text>major.</text>
+        </lyric>
+      </note>
+      <note default-x="136">
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem default-y="10">up</stem>
+        <beam number="1">end</beam>
+        <lyric number="1" placement="below" default-y="-74">
+          <syllabic>single</syllabic>
+          <text>H3</text>
+        </lyric>
+        <lyric number="2" placement="below" default-y="-144">
+          <syllabic>single</syllabic>
+          <text>used</text>
+        </lyric>
+        <lyric number="3" placement="below" default-y="-174">
+          <syllabic>single</syllabic>
+          <text>training”</text>
+        </lyric>
+        <lyric number="4" placement="below" default-y="-205">
+          <syllabic>single</syllabic>
+          <text>play</text>
+        </lyric>
+        <lyric number="6" placement="below" default-y="-265">
+          <syllabic>single</syllabic>
+          <text>recognizes</text>
+        </lyric>
+        <lyric number="16" placement="below" default-y="-789">
+          <syllabic>single</syllabic>
+          <text>to</text>
+        </lyric>
+      </note>
+      <note default-x="175">
+        <rest>
+          <display-step>B</display-step>
+          <display-octave>4</display-octave>
+        </rest>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>half</type>
+      </note>
+      <barline location="right">
+        <bar-style>light-heavy</bar-style>
+      </barline>
+    </measure>
+    <!--=======================================================-->
+    <measure number="63" width="310">
+      <print new-page="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>234</left-margin>
+            <right-margin>195</right-margin>
+          </system-margins>
+          <top-system-distance>530</top-system-distance>
+        </system-layout>
+        <measure-numbering>none</measure-numbering>
+      </print>
+      <attributes>
+        <divisions>2</divisions>
+        <time symbol="common">
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+      <direction placement="above">
+        <direction-type>
+          <words default-y="27" relative-x="-2" font-family="serif" font-size="9">C Maior 7</words>
+        </direction-type>
+      </direction>
+      <note default-x="90">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-5">up</stem>
+        <beam number="1">begin</beam>
+      </note>
+      <note default-x="126">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-2">up</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="162">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="2">up</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="200">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="5">up</stem>
+        <beam number="1">end</beam>
+      </note>
+      <note default-x="236">
+        <rest>
+          <display-step>B</display-step>
+          <display-octave>4</display-octave>
+        </rest>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>half</type>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="64" width="240">
+      <note default-x="19">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-65">down</stem>
+        <beam number="1">begin</beam>
+      </note>
+      <note default-x="56">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-61">down</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="92">
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-58">down</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="130">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-54">down</stem>
+        <beam number="1">end</beam>
+      </note>
+      <note default-x="166">
+        <rest>
+          <display-step>C</display-step>
+          <display-octave>5</display-octave>
+        </rest>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>half</type>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="65" width="243">
+      <note default-x="20">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-44">down</stem>
+        <beam number="1">begin</beam>
+        <lyric number="2" placement="below" default-y="-108">
+          <syllabic>single</syllabic>
+          <text>I</text>
+        </lyric>
+      </note>
+      <note default-x="56">
+        <pitch>
+          <step>E</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-41">down</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="94">
+        <pitch>
+          <step>F</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>sharp</accidental>
+        <stem default-y="-37">down</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="132">
+        <pitch>
+          <step>A</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-34">down</stem>
+        <beam number="1">end</beam>
+      </note>
+      <note default-x="168">
+        <rest>
+          <display-step>C</display-step>
+          <display-octave>5</display-octave>
+        </rest>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>half</type>
+      </note>
+      <barline location="right">
+        <bar-style>light-light</bar-style>
+      </barline>
+    </measure>
+    <!--=======================================================-->
+    <measure number="66" width="288">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>234</left-margin>
+            <right-margin>196</right-margin>
+          </system-margins>
+          <system-distance>148</system-distance>
+        </system-layout>
+      </print>
+      <attributes>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+      <direction placement="above">
+        <direction-type>
+          <words default-y="26" relative-x="-2" font-family="serif" font-size="8">C Minor 7</words>
+        </direction-type>
+      </direction>
+      <note default-x="57">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-5">up</stem>
+        <beam number="1">begin</beam>
+        <lyric number="3" placement="below" default-y="-180">
+          <syllabic>single</syllabic>
+          <text>When</text>
+        </lyric>
+        <lyric number="4" placement="below" default-y="-210">
+          <syllabic>single</syllabic>
+          <text>the</text>
+        </lyric>
+        <lyric number="5" placement="below" default-y="-240">
+          <syllabic>single</syllabic>
+          <text>major</text>
+        </lyric>
+        <lyric number="6" placement="below" default-y="-270">
+          <syllabic>single</syllabic>
+          <text>and</text>
+        </lyric>
+        <lyric number="7" placement="below" default-y="-396">
+          <syllabic>single</syllabic>
+          <text>we</text>
+        </lyric>
+      </note>
+      <note default-x="96">
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem default-y="-2">up</stem>
+        <beam number="1">continue</beam>
+        <lyric number="3" placement="below" default-y="-180">
+          <syllabic>single</syllabic>
+          <text>studying</text>
+        </lyric>
+        <lyric number="4" placement="below" default-y="-210">
+          <syllabic>single</syllabic>
+          <text>above</text>
+        </lyric>
+        <lyric number="5" placement="below" default-y="-240">
+          <syllabic>single</syllabic>
+          <text>is</text>
+        </lyric>
+        <lyric number="7" placement="below" default-y="-396">
+          <syllabic>single</syllabic>
+          <text>continue</text>
+        </lyric>
+      </note>
+      <note default-x="134">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="1">up</stem>
+        <beam number="1">continue</beam>
+        <lyric number="5" placement="below" default-y="-240">
+          <syllabic>single</syllabic>
+          <text>the</text>
+        </lyric>
+        <lyric number="7" placement="below" default-y="-396">
+          <syllabic>single</syllabic>
+          <text>to</text>
+        </lyric>
+      </note>
+      <note default-x="172">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="5">up</stem>
+        <beam number="1">end</beam>
+        <lyric number="3" placement="below" default-y="-180">
+          <syllabic>single</syllabic>
+          <text>these</text>
+        </lyric>
+        <lyric number="4" placement="below" default-y="-210">
+          <syllabic>single</syllabic>
+          <text>example</text>
+        </lyric>
+        <lyric number="5" placement="below" default-y="-240">
+          <syllabic>single</syllabic>
+          <text>same</text>
+        </lyric>
+        <lyric number="6" placement="below" default-y="-270">
+          <syllabic>end</syllabic>
+          <text>of</text>
+        </lyric>
+        <lyric number="7" placement="below" default-y="-396">
+          <syllabic>single</syllabic>
+          <text>build</text>
+        </lyric>
+      </note>
+      <note default-x="210">
+        <rest>
+          <display-step>B</display-step>
+          <display-octave>4</display-octave>
+        </rest>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>half</type>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="67" width="251">
+      <note default-x="20">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-64">down</stem>
+        <beam number="1">begin</beam>
+        <lyric number="3" placement="below" default-y="-180">
+          <syllabic>single</syllabic>
+          <text>of</text>
+        </lyric>
+        <lyric number="5" placement="below" default-y="-240">
+          <syllabic>single</syllabic>
+          <text>of</text>
+        </lyric>
+        <lyric number="6" placement="below" default-y="-270">
+          <syllabic>single</syllabic>
+          <text>the</text>
+        </lyric>
+        <lyric number="7" placement="below" default-y="-396">
+          <syllabic>single</syllabic>
+          <text>note</text>
+        </lyric>
+      </note>
+      <note default-x="58">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem default-y="-61">down</stem>
+        <beam number="1">continue</beam>
+        <lyric number="3" placement="below" default-y="-180">
+          <syllabic>single</syllabic>
+          <text>notes</text>
+        </lyric>
+        <lyric number="4" placement="below" default-y="-210">
+          <syllabic>single</syllabic>
+          <text>of</text>
+        </lyric>
+        <lyric number="5" placement="below" default-y="-240">
+          <syllabic>single</syllabic>
+          <text>major.</text>
+        </lyric>
+        <lyric number="6" placement="below" default-y="-270">
+          <syllabic>single</syllabic>
+          <text>same</text>
+        </lyric>
+        <lyric number="7" placement="below" default-y="-396">
+          <syllabic>single</syllabic>
+          <text>groupings</text>
+        </lyric>
+      </note>
+      <note default-x="96">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-58">down</stem>
+        <beam number="1">continue</beam>
+        <lyric number="3" placement="below" default-y="-180">
+          <syllabic>single</syllabic>
+          <text>it</text>
+        </lyric>
+        <lyric number="4" placement="below" default-y="-210">
+          <syllabic>single</syllabic>
+          <text>C</text>
+        </lyric>
+        <lyric number="6" placement="below" default-y="-271">
+          <syllabic>single</syllabic>
+          <text>as</text>
+        </lyric>
+      </note>
+      <note default-x="135">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-55">down</stem>
+        <beam number="1">end</beam>
+        <lyric number="3" placement="below" default-y="-180">
+          <syllabic>single</syllabic>
+          <text>becomes</text>
+        </lyric>
+        <lyric number="4" placement="below" default-y="-210">
+          <syllabic>single</syllabic>
+          <text>major</text>
+        </lyric>
+        <lyric number="5" placement="below" default-y="-240">
+          <syllabic>single</syllabic>
+          <text>Similarly,</text>
+        </lyric>
+        <lyric number="7" placement="below" default-y="-397">
+          <syllabic>single</syllabic>
+          <text>upward</text>
+        </lyric>
+      </note>
+      <note default-x="173">
+        <rest>
+          <display-step>B</display-step>
+          <display-octave>4</display-octave>
+        </rest>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>half</type>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="68" width="254">
+      <note default-x="20">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-45">down</stem>
+        <beam number="1">begin</beam>
+        <lyric number="3" placement="below" default-y="-180">
+          <syllabic>single</syllabic>
+          <text>how</text>
+        </lyric>
+        <lyric number="4" placement="below" default-y="-210">
+          <syllabic>single</syllabic>
+          <text>as</text>
+        </lyric>
+        <lyric number="5" placement="below" default-y="-241">
+          <syllabic>end</syllabic>
+          <text>of</text>
+        </lyric>
+        <lyric number="5" placement="below" default-y="-241">
+          <syllabic>single</syllabic>
+          <text>C</text>
+        </lyric>
+        <lyric number="6" placement="below" default-y="-271">
+          <syllabic>single</syllabic>
+          <text>minor.</text>
+        </lyric>
+        <lyric number="7" placement="below" default-y="-397">
+          <syllabic>single</syllabic>
+          <text>the</text>
+        </lyric>
+      </note>
+      <note default-x="58">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-41">down</stem>
+        <beam number="1">continue</beam>
+        <lyric number="5" placement="below" default-y="-241">
+          <syllabic>single</syllabic>
+          <text>minor</text>
+        </lyric>
+        <lyric number="7" placement="below" default-y="-397">
+          <syllabic>single</syllabic>
+          <text>melodies</text>
+        </lyric>
+      </note>
+      <note default-x="98">
+        <pitch>
+          <step>G</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-38">down</stem>
+        <beam number="1">continue</beam>
+        <lyric number="3" placement="below" default-y="-180">
+          <syllabic>single</syllabic>
+          <text>different</text>
+        </lyric>
+        <lyric number="4" placement="below" default-y="-210">
+          <syllabic>single</syllabic>
+          <text>of</text>
+        </lyric>
+        <lyric number="5" placement="below" default-y="-241">
+          <syllabic>single</syllabic>
+          <text>is</text>
+        </lyric>
+      </note>
+      <note default-x="137">
+        <pitch>
+          <step>A</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-35">down</stem>
+        <beam number="1">end</beam>
+        <lyric number="3" placement="below" default-y="-180">
+          <syllabic>single</syllabic>
+          <text>chords</text>
+        </lyric>
+        <lyric number="4" placement="below" default-y="-210">
+          <syllabic>single</syllabic>
+          <text>G</text>
+        </lyric>
+        <lyric number="5" placement="below" default-y="-241">
+          <syllabic>single</syllabic>
+          <text>the</text>
+        </lyric>
+        <lyric number="7" placement="below" default-y="-397">
+          <syllabic>single</syllabic>
+          <text>become</text>
+        </lyric>
+      </note>
+      <note default-x="176">
+        <rest>
+          <display-step>B</display-step>
+          <display-octave>4</display-octave>
+        </rest>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>half</type>
+      </note>
+      <barline location="right">
+        <bar-style>light-light</bar-style>
+      </barline>
+    </measure>
+    <!--=======================================================-->
+    <measure number="69" width="312">
+      <print new-page="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>254</left-margin>
+            <right-margin>171</right-margin>
+          </system-margins>
+          <top-system-distance>186</top-system-distance>
+        </system-layout>
+        <measure-numbering>none</measure-numbering>
+      </print>
+      <attributes>
+        <divisions>2</divisions>
+        <time symbol="common">
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+      <direction placement="above">
+        <direction-type>
+          <words default-y="27" relative-x="0" font-family="serif" font-size="9">C Major 7</words>
+        </direction-type>
+      </direction>
+      <note default-x="90">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-5">up</stem>
+        <beam number="1">begin</beam>
+        <lyric number="1" placement="below" default-y="-84">
+          <syllabic>single</syllabic>
+          <text>l</text>
+        </lyric>
+      </note>
+      <note default-x="126">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-2">up</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="164">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="1">up</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="201">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="5">up</stem>
+        <beam number="1">end</beam>
+      </note>
+      <note default-x="238">
+        <rest>
+          <display-step>C</display-step>
+          <display-octave>5</display-octave>
+        </rest>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>half</type>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="70" width="241">
+      <note default-x="20">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-64">down</stem>
+        <beam number="1">begin</beam>
+        <lyric number="2" placement="below" default-y="-107">
+          <syllabic>single</syllabic>
+          <text>l</text>
+        </lyric>
+      </note>
+      <note default-x="56">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-61">down</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="94">
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-57">down</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="130">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-54">down</stem>
+        <beam number="1">end</beam>
+      </note>
+      <note default-x="167">
+        <rest>
+          <display-step>C</display-step>
+          <display-octave>5</display-octave>
+        </rest>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>half</type>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="71" width="244">
+      <note default-x="20">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-44">down</stem>
+        <beam number="1">begin</beam>
+        <lyric number="2" placement="below" default-y="-107">
+          <syllabic>single</syllabic>
+          <text>l</text>
+        </lyric>
+      </note>
+      <note default-x="57">
+        <pitch>
+          <step>E</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-41">down</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="94">
+        <pitch>
+          <step>F</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>sharp</accidental>
+        <stem default-y="-37">down</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="132">
+        <pitch>
+          <step>A</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-34">down</stem>
+        <beam number="1">end</beam>
+      </note>
+      <note default-x="169">
+        <rest>
+          <display-step>B</display-step>
+          <display-octave>4</display-octave>
+        </rest>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>half</type>
+      </note>
+    </measure>
+  </part>
+</score-partwise>
