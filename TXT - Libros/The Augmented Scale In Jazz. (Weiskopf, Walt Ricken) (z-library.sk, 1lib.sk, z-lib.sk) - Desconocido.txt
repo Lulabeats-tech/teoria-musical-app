@@ -1,0 +1,5123 @@
+T i X M *
+
+
+
+
+
+i
+
+
+
+
+?
+
+
+
+p r
+
+
+
+* f
+
+
+
+A V
+
+UKV> 8
+
+
+
+'
+
+sss ^ as ^ Kte - ia ? *
+
+
+
+S » *
+
+
+
+t ü wc : íí S^
+
+
+
+tr e MWC A - , . -
+
+- K K & SSK
+
+
+
+Py Walt WiJ 0 « Ram ó n Ricke
+
+. - = : v :
+
+
+
+W 5 Í 4
+
+
+
+EomiLinstruments
+
+
+
+’
+
+it * My * -)
+
+**s
+
+
+
+fe A; . .. 5 VASASKOLAN
+
+THE AUGMENTED SCALE
+
+
+
+IN JAZZ
+
+
+
+BY
+
+
+
+WALT WEISKOPF
+
+
+
+AND
+
+
+
+RAMON RICKER
+
+
+
+VASA 3 : CC LAM '
+
+*
+
+JDR
+
+GAYLE
+
+
+
+© 1993 Jamey Aebersold
+
+
+
+Jamey Aebersold, 1211 Aebersold Dr . , New Albany, Indiana 47150
+
+
+
+/ <
+
+
+
+
+
+TABLE OF CONTENTS
+
+
+
+
+Introduction . . . . . . . . 3
+
+
+
+Augmented Scale Construction . . 3
+
+
+
+How Composers and Performers Have Used Augmented Material . 6
+
+
+
+How You Can Use the Augmented Scale . 12
+
+
+
+Rules for Using Augmented Scales . . . . 13
+
+
+
+Introductory Exercises . . . . . . 15
+
+
+
+Diatonic Patterns . . . . . . . 23
+
+
+
+Chromatic Patterns . . . . . . . 29
+
+
+
+Minor II - V - I Patterns . . . . 34
+
+
+
+Etudes . . . . . . 36
+
+
+
+About the Authors . . . . 60
+
+
+
+Music copying by David Rivello and Ramon Ricker
+
+
+
+l
+
+
+
+l
+
+
+
+
+
+INTRODUCTION
+
+
+
+
+
+Much has been written about diminished scales , triads and seventh chords and their use in jazz
+
+improvisation, but relatively little discussion has focused on augmented material . Of the tw ' o , the
+
+diminished scale has taken the primary roie in coloring jazz improvisation through the Swing and Bebop
+
+eras and retains that position today . The augmented scale and triad , on the other hand have been used ,
+
+in modem jazz in more of an intuitive way . What this book attempts to do is to de - mystify the augmented
+
+scale and put it to practical use in various jazz settings . While certain jazz theory and improvisation books
+
+have discussed this scale in passing , the authors are aware of no previous writings or publications which
+
+have dealt with this subject in depth .
+
+
+
+The first section of this book explains the scale and its possible uses . The second section offers exercises
+
+and etudes which will help the student develop the technique necessary to use the material in jazz
+
+improvisation but perhaps most importantly , this section will aid in assimilating the sound of the scale
+
+in one ' s ear .
+
+
+
+AUGMENTED SCALE CONSTRUCTION
+
+
+
+Often called the " ifnor third , half - step scale , the augmented scale bears the same relationship to aug -
+
+mented triads as does the diminished scale to diminished seventh chords. The eight - note diminished
+
+scale is made up of two diminished seventh chords related by a whole - step . ( i . e . , CdinT and DdinT ) .
+
+Similarly , the six note augmented scale can be thought of as tw o augmented triads a minor third apart,
+
+( C + and Eb + for example) ! . Looked at another way . one can build the scale by alternating minor third
+
+and minor second intervals until the octave is reached . ( Ex . l )
+
+
+
+Example 1 . Augmented scale construction
+
+
+
+0 e © e 11
+
+
+
+e U ml m 2 m 3 m 3 m - ¿ > m3
+
+D # +
+
+
+
+}
+
+TV cymKM j e e d signify a r ised fifth hi a Jioia ¿ > mbui a > tC + J - J ne aDbreviation “ aug ” is also equally correct - -
+
+( Caug ) . One frequently encounters “ # 5 ” and “ + 5 ” in chord symbols such as C ? + 5 .
+
+
+
+4
+
+
+
+Because of its symmetrical nature , there are only four different augmented scales . ( As there are only four
+
+different augmented triads . ) In other words , the twelve augmented scales use only four different sets of
+
+"
+
+notes . In the example below notice how the scales C , E , ! Ab are related . ( Remember to think
+
+enharmonicaily ) . Also look at Db . F , A ; D , F #, Bb and Eb , G , B . An augmented scale uses the same
+
+notes as the augmented scale a major third away.
+
+"
+
+Example 2 . Augmented scales constructed on every half step
+
+
+
+o o U o jo . o " I Cl Ml Cl 1 ° " po ^ =
+
+
+
+11 — U
+
+LO o
+
+ti nr IF
+
+o
+
+
+
+d - - ^- " I U Cl to - °-1 ° Cl Cl po— ^ z V
+
+
+
+Ier il o * < y T le o I Cl r Cl ju o —
+
+4
+
+
+
+in JLL - l Ü Cl 4i . 1 » - IÜ " f t o feFHf o it U » > O
+
+1 11 J Cl
+
+
+
+tu ° $ o- 0 t l > X3 n | o to jg -^ e -o ° t
+
+
+
+If the reader is familiar with basic jazz theory he / she will remember that it is accepted practice to call the
+
+scale which alternates whole step - half step, the diminished scale . ( It begins with a whole step . ) It is
+
+equally correct and accepted to call the scale which alternates half step - whole step , the inverted
+
+diminished scale. (It begins with a half step . ) It follows that the same logic can be applied to the
+
+augmented scale . Therefore , the inverted augmented scale begins with a half step and alternates half
+
+step , minor third . Those readers with an analytical or theoretical bent will have already discovered that
+
+the C augmented scale has the same notes in it as the D #, G or B inverted augmented scales .
+
+
+
+Example 3 . Inverted augmented scales constructed on every half step
+
+
+
+r ( y Cl ^ = 1
+
+o o -U TI nr co Io If 5
+
+* 1 fO TF ~
+
+
+
+t g o o in : if UL ci O- o tu » " go » ° t °
+
+
+
+É ( 1 fc u - o Cl O t ? UL ci ptl ff — ^ = t O- L * i « t ) t
+
+
+
+o - go ci ci L o
+
+t tu ° 1 “ EZ ? . jjo 4 So o —
+
+/
+
+
+
+I i ; fl O o T o ri to w pn no ci re ^
+
+
+
+So i » ko V a a bn . p 11 fp
+
+o cl f o
+
+
+
+1
+
+
+
+6
+
+
+
+How Composers and Performers Have Used Augmented Material
+
+
+
+In examining improvised solos it appears to the authors that most soloists have used augmented scales
+
+and triads in an intuitive manner . It is doubtful that many of the players cited in this book have
+
+systematically tried to codify their use of this material . They know what sounds good to them . It is their
+
+ears and intuition that occasionally lead them to the use of augmented material . However , two players
+
+that might be an exception to this speculation are John Coltrane and Michael Brecker .
+
+
+
+Coltrane ’ s composition One Down , One Up 2 is a perfect example of the use of the augmented scale . In
+
+fact the entire composition is based on this scale , as is Trane ’ s solo . The tune is thirty - two bars long with
+
+the form AABA . Structurally , it is reminiscent of his more familiar composition Impressions 3, in that
+
+
+
+only two chords are used for the entire piece . Instead of minor chords , One Down , One Up uses dominant ; ^ chords . The “ A ” section is Bb # 5 . Similarly , in the “ B ” section only Ab " 7# 5 is used . Coltrane ’ s first
+
+solo after the head is an intense fourteen choruses ( 6 : 30 in length) . After McCoy Tyner solos Trane re -
+
+enters with a second solo . This solo is three minutes long before he states the head out ! During this nine
+
+and one half minutes of improvising over just two chords , Coltrane almost exclusively uses the Bb
+
+inverted augmented scale for the “ A ” section , and the Ab inverted augmented scale for the “ B ” section !
+
+What makes this even more unique is that other players of Coltrane ’ s generation would usually choose
+
+to improvise on material based on the whole tone scale when playing over this chord type . Below are
+
+excerpts , in tenor saxophone key , from the head and the solo . ( Ex . 4 and 5 J
+
+
+
+Example 4 . First three measures of One Down , One Up
+
+
+
+C 7 ' t
+
+
+
+i F 0 t etc . rui ff * P
+
+1 * 3 ? 1
+
+
+
+v.
+
+
+
+Example 5 . Exerpt of Coltrane ’ s solo on One Down , One Up
+
+
+
+c 7 +
+
+
+
+0 etc # * * * 0 0
+
+4 F
+
+44 45
+
+
+
+2
+
+THE MASTERY OF JOHN COLTRANE , VOL . 2 . ( To the Beat of a Different Drummer ); MCA Impulse 2 - 4139 . A
+
+
+
+different version can also be found by McCoy Tyner on RE - EVALUATION : THE IMPULSE YEARS ; MCA lmpulse - 2 - 4156 . 3 Impressions is AAJ3A . The A sections are Dmi 7 and the B section is Ebmi 7 .
+
+
+
+
+
+i
+
+
+E
+
+
+
+/
+
+
+
+Michael Brecker seems to use augmented material relatively often . Over altered dominant chords one W y » ^
+
+of his favorite techniques is to outline a major chord a major third above the root . In example six,
+
+an Amaj7 # 5 chord is emphasized . Beats one through three of this passage can be analyzed as part of the
+
+
+
+" ^
+
+F augmented scale . In example seven an Ebmaj chord is outlined . This is could be derived from the
+
+B augmented scale .
+
+
+
+Example 6 . Michael Brecker example from Freight Trane 4
+
+
+
++ 5
+
+F 7 +9
+
+
+
+S — - h » jU i T f T
+
+i i — ± - ft * ü » ^ — — \ 7
+
+
+
+Example 7 . Michael Brecker example from Straphangin ’ 5
+
+
+
+B 7+
+
+
+
+t uJai f , n P * pi > r , tf - PVn
+
+
+
+Bob Berg occasionally uses this same technique . In the following example from Steppin the chord ^
+
+is D H . Berg plays the upper extensions of the chord by outlining a major chord based on the ^ ^ seventh of D # ll (Crnaj ^ ) . This could be derived from the C augmented scale . (Ex . 8)
+
+
+
+Example 8 . Bob Berg example from Steppin ’
+
+
+
+G 7 +
+
+
+
+T UJ T p = f = : p A / \ ~ r \ * J
+
+
+
+4 ^ — ~ " /-—
+
+
+
+4 YOU CAN ' T UVE WITHOUT IT (Jack Wilkins) , Chiarascuro , CR 185-
+
+5 STRAPHANGIN * (The Brecker Brothers) , Arista , AL 9550
+
+6 LIVE IN EUROPE ( Bob Berg ) , Red Records, VPA 178-
+
+
+
+8
+
+
+
+Keeping examples 6 , 7 and 8 in mind , observe how the maj / t 0 chord is included in the chords outlined
+
+below . From a player ’ s standpoint the augmented scale can be used with any chord which contains
+
+a m a j c h o r d . (Ex . 9)
+
+*
+
+
+
+Example 9 . Major seventh , augmented chords contained within other chords
+
+
+
+£ 13 ( jfll ) use the Bb augmented scale
+
+
+
+I e
+
+
+
+Pi - o -
+
+BWj 7 # 5
+
+
+
+7 5 use the £ augmented scale ^
+
+rHH >
+
+e f e
+
+e
+
+
+
+Emaj 7 | 5
+
+7
+
+Cmi 9 (maj ) / • I * • rfc re* n ft *
+
+
+
+i O e o e . i 1 i ^ a i
+
+Epmaj 7 ff 5
+
+
+
+Q ffll use the Gb augmented scale ^ ^ ^ ^
+
+
+
+V o e
+
+
+
+“ > G maj 7 | 5 ^
+
+
+
+Below is an example played by Michael Brecker . The tune is Freight Train . The changes are the same
+
+as measures 2-4 of Blues for Alice changes . Beginning with the C7 , Brecker plays off of the Bb aug -
+
+mented scale . (Ex . 10 )
+
+
+
+Example 10 . Brecker example from Freight Train
+
+
+
+I kbl ( ) Gmi 7 ^ D 7 9 L 7 Fmi 7 # <15 ) , — . i — , 3 4-k k P i iMm I Bb augmented scale á mm I
+
+
+
+
+
+i
+
+
+
+
+p Ü* " 9
+
+
+
+A perfect example of the augmented scale played intact in a solo is Michael Breckers improvisation on
+
+NotEthopia from Straphangin ’ ( the Brecker Brothers) . (Ex . 11)
+
+
+
+Example 11 . Brecker example from Not Eihopia
+
+
+
+G 7 alt - —
+
+JL '
+
+£ |« „ t * a I L
+
+
+
+( B Augmented scale )
+
+
+
+Another way to think of the construction of the scale is as three major triads , a major third apart . When
+
+these triads are combined the result is the augmented scale . ( Ex . 12)
+
+
+
+Example 12 . The augmented scale broken down to three major triads
+
+
+
+The B. Eb 2 ^ O rr. ajcr tri - ds when combined Torn » the B ( Eb < tnu G ) augmented scaie s ;
+
+Eb major triad
+
+
+
+1 G major triad O o o -
+
+1 rs t
+
+u XT — e e
+
+1
+
+B major triad
+
+_ B Eb and G ( ) augmented scale ( s ) _
+
+
+
+-V
+
+
+
+Oliver Nelson used this triadic permutation of the scale as a compositional device in the bridge of Hoe -
+
+Down . 1 (Ex . 13) Likewise Freddie Hubbard played the same “ lick ” in his solo on Surv / va / o tiie Fittest . 8 /
+
+(Ex . 14)
+
+
+
+Example 13 . Measures 16 - 20 of Hoe - Down
+
+
+
+Bridge
+
+
+
+4 JL .. S •• L Jt p — * 4 •V - j — , - J D — — i — — — i a * I--i - Jt « ^ - 7 i B major triad G major triad Eb major triad B major triad
+
+
+
+7 FULL NELSON ; Verve V -8508
+
+MUDEN VOYAGE ; Blue Note S4195
+
+
+
+1
+
+
+
+10
+
+
+
+Example 14. The augmented scale in Freddie Hubbard ’ s solo on Survival of the Fittest
+
+
+
+Concert key
+
+A auzmcrded scale
+
+
+
+t hr JL —
+
+L L ? \
+
+Sr l r 1
+
+- - i M l • 1 # -t Vr J - 4
+
+
+
+F major triad Db major triad . A major triad F major triad
+
+
+
+In the 1978 recording by David Liebman entitled Pendulum , the title cut is based entirely on a pedal G .
+
+All three soloists, Randy Brecker (trumpet) , Richie Beirach (piano ) and Dave Leibman ( tenor
+
+saxophone) use the augmented scale during their solos . (Ex . 15,16,17)
+
+
+
+Example 15. Randy Brecker excerpt from Pendulum
+
+
+
+Trumpet key
+
+Apedal
+
+g
+
+
+
+W SfcEj
+
+f
+
+
+
+# m 2 4 # 4 # / i 3 A
+
+t J . . ."
+
+
+
+Example 16 . Richie Beirach excerpt from Pendulum
+
+
+
+Concert key
+
+G pedal
+
+• i
+
+AAAr JL
+
+r j rj w — w • • i r I J -
+
+F augmented scale
+
+F augmented scale J C augmented scale _
+
+
+
+Example 17 . David Liebman excerpt from Pendulum
+
+
+
+Tenor key
+
+
+
+Apedai- jU ¿
+
+
+
+u f k [ , ! g ? » f i r AAA / £ f I m
+
+C augmented scale
+
+
+
+I 11
+
+
+
+The augmented scale has not been limited to jazz . Film ‘ " serious and even pop rock composers have " ,
+
+used it . The English composer , Gustav Holst employed it in his suite for large orchestra , The Planets .
+
+Listen for the celeste in the Neptune movement for an obvious example " jit ] can be found in both the ,
+
+musical and theoretical literature in many sources : Lendvai , for example , refers to it as his ‘ 1:3 modal ’
+
+scale, and finds it in the music of Bart ók ; it marks the hexachordal division of Schonberg’ s Wunderreihe ,
+
+of the Ode to Napoleon ( Op . 41) , and it can be found in the late piano sonatas of Scriabin . It is Babbitt ’ s
+
+“ third - order ' ’ all - combinatorial hexachord , Martino ' s ' Type E. " and Forte ' s 6 20 . " 9 Those with an -
+
+interest in non - jazz music theory may find the study of Robert Wason ' s article (cited below ) and Frederic
+
+Rzewski’s music ( “ The People United Will Never Be Defeated! ’ ’ ) of benefit . If your research calls for
+
+
+
+a more passive approach , try listening carefully to those “ spooky ' ” sections in film and television scores. — Often the augmented scale is being used . Or check out the piano introduction to Frank Zappa’ s , Little
+
+House I Used To Live InHere he breaks up the augmented scale into two augmented triads a minor
+
+third apart and stacks one on top of the other . Other examples of augmented material in improvised solos
+
+can be found in the music of David Liebman , Jerry Bergonzi and Warren Bernhardt . Listen to Liebman’ s
+
+
+
+Third Visit , Bergonzi ’ s Essentials 12 and Bernhardt ’ s solo on Modern Times 13 from the Steps Ahead ”
+
+album of the same name.
+
+
+
+* V
+
+
+
+9 Robert Wason , “ Tonality and Atonality in Frederic Rzewski ’ s Variations on The People United Will Never Be Defeated ! ”
+
+Perspectives of New Music , Vol . 26 , No . 1 (Winter 1988) , p . 121 .
+
+10
+
+BURNT WEENY SANDWICH ; reissue 10/91 , Barking Pumpkin D21S - 74239
+
+11 THE DUO LIWT , Advance Music 86001
+
+12
+
+THE JERRY BERGONZI QUARTET FEATURING BRUCE GERTZt Not Fat 3
+
+13 STEPS AHEAD , MODERN TIMES , Elektra Musician 60351 - 2
+
+
+
+1
+
+
+
+12
+
+
+
+How You Can Use The Augmented Scale
+
+
+
+One of the most straightforward applications of the augmented scale is to use it on major 7, # 5 chords .
+
+From the example below it can be seen that only the D # and G are not full - fledged chord members .
+
+However , those two notes can be thought of as passing tones or under auxiliaries to the E and G # . -
+
+
+
+Cmaj \ ( CA 7 + , CA 7 it 5 ,CA + ) C augmented scale
+
+
+
+i m 0 0 I 0 0 0 -1 K
+
+
+
+This brings us to an important point . Most people would agree that a major scale sounds quite good when
+
+played over a major chord . But when the notes are looked at on an individual basis some will be found
+
+to be more dissonant than others . Let ’ s take an improviser’s point of view and analyze each note of the
+
+C major scale as if it were to be played over a C major chord .
+
+
+
+• C (root) A good note choice if you are a bass player, but not so good if you
+
+are improvising . Not colorful enough .
+
+• D (ninth) A colorful note choice . It ’ s drawback is that it doesn ’ t express the
+
+harmonv or function of the chord . ¥
+
+• E (third) An excellent note choice that tells us the quality and function of the
+
+chord i . e . , whether ft is major or minor . ( In this case it is major . )
+
+• F (fourth) The weakest note in the entire scale . It sounds “ wrong” if sustained
+
+against the chord, i e . ., the F must resolve to E . .
+
+G (fifth) It doesn’ t sound bad, but it is not as colorful as the sixth or ninth . It
+
+is usually the first note to be omitted in a voicing .
+
+A (sixth) A colorful note choice . It’s drawback is that it doesn ’ t express the
+
+harmony or function of the chord .
+
+B( seventh ) An excellent note choice that tells us if the chord wants to move to
+
+another chord or stay where it is . (In this case it wants to stay where it is .
+
+If the note was Bb it would want to move . )
+
+
+
+Just because a certain scale is said to work over a certain chord, it does not mean that all the notes
+
+in that scale are equal . Some even sound downright “ bad and wrong ” when landed on and sustained .
+
+This is certainly the case with the augmented scale . Therefore, it’s use is not for the faint of heart . The
+
+player must use his / her intuition and ear, knowing that, on an individual basis, there are always two notes
+
+in each scale that will “ clash” if not played as passing tones .
+
+
+
+With this fair warning it is now time for the part that every jazz theory / exercise book must have
+
+RULES . —
+
+
+
+• • • ^
+
+
+
+I 13 r t ~ m -.
+
+
+
+Rules For Using The Augmented Scale
+
+
+
+The reader should realize that there are many ways to conceptualize the use of scales over chords .
+
+
+
+I Coltrane, for example in One Up , One Down probably derived his harmonic material from the inverted -augmented scale . Others cited in this book may have simply used their intuition and ear . It is not the
+
+
+
+! is that many players use this scale in different ways . In an effort to help the student we have devised a set of rules . Use them as a starting point and remember that rules are made to be broken .
+
+• authors ' purpose to speculate on what others think about when they improvise . What we have observed
+
+
+
+I # The augmented scale is a possible scale choice over any chord that contains an augmented triad within
+
+it . Since the scale is symmetrical there will be three starting notes available , but the end result will be
+
+
+
+» the same . In other words if a C augmented scale sounds good over a given chord, then the E and Ab augmented scales will also work . In the examples that follow some notes are circled . Unless a strong dissonance is desired avoid stopping on them . These notes should be treated as passing tones .
+
+
+
+I • For maj 7 # s chords, build an augmented scale on the root ( third or raised fifth )
+
+
+
+I Cmaj 7 + [ CA 7 + , CA 7 I 5 . CA +] L augmented scale Gr augmented scale 1
+
+I u
+
+
+
+I i 1 * ÜEgEtEj © F ° e ? -
+
+
+
+For min / maj 7 chords , build an augmented scale on the major seventh ( minor third ,
+
+
+
+I perfect fifth )
+
+s . v
+
+
+
+Cmi ( 47 ) [ CmiiMli , C - a ) 7 )
+
+
+
+1 m
+
+l # B augmented scale Eb augmented scale G augmented scale sit©
+
+- e -
+
+- 0 -
+
+
+
+
+
+I
+
+
+
+
+I • For dominant chords in general, build an augmented scale on the root ( third or raised fifth )
+
+
+
+I C 7 C 13( IM C 7 | C 7 ? etc - * * £ augmented scale G # augmented scale C « , 8 » » K o u | ! Io t m 3 ( O ) 0 jQ I - O - ^ -50
+
+
+
+
+
+I
+
+
+
+
+1
+
+14 I
+
+
+
+For half diminished chords , build an augmented scale on the seventh ( second or raised -
+
+fourth ) .
+
+
+
+C * [ Bb augmented scale ) -
+
+D zupncKted tcde F augmented seek i o
+
+CmM C ^ add 9 e -
+
+
+
+O
+
+0 n ( ) i -“ i i » wii"
+
+
+
+Exercises, Patterns and Etudes
+
+
+
+An effective way to get the sound of a scale in your ears and the technique to play it under your fingers
+
+is to create patterns from the triads and /or sevenths chords which are found in the scale . This technique
+
+is used in the exercises that follow (nos . 1 - 9) . They cover all twelve keys . As discussed earlier, because
+
+of its symmetrical nature , there are only four different augmented scales . Therefore, when your fingers
+
+leam C, they also know E and G #. If you learn these patterns from the four lowest notes on your
+
+instrument, your fingers will have practiced all the possible finger combinations for all twelve keys .
+
+However , hours of repetition must follow until you can easily play these patterns starting on any note .
+
+
+
+With the theoretical discussion in the opening pages of this book and with the introductory exercises as
+
+models it is hoped that the reader would be able to devise his / her own practice patterns . That, of course ,
+
+is the goal and the student should aim for it . In the meantime use the patterns that begin on page 23 as
+
+a starting point . They are given without rhythmic variation and if played verbatim during the course of
+
+a solo they will sound stiff, unmusical and “ plugged in . ' ’ It is up to you to vary them in ways that create
+
+music . This is really what we all should be striving for . Assimilate the material , internalize it, then make
+
+it your own . Certainly everyone uses “ licks . ” Even classical composers like Mozart, Bach , Beethoven ,
+
+(you name one) had their “ licks ” . But what master composers and improvisers all leam how to do is to
+
+create art from basic material . "
+
+
+
+The sentence your are presently reading should make sense to you .
+
+
+
+Does this one?
+
+
+
+To sense you are presently make the sentence you should reading .
+
+
+
+Both sentences use exactly the same words, but the second one is garbled . The difference between a good
+
+improviser and a weak one is often exactly the same as the difference in the above two sentences. If you
+
+want to be an accomplished improviser you must leam to make musical sense out of harmonic, melodic
+
+and rhythmic material . Leam some words, construct some sentences . Get some paragraphs that have
+
+meaning - then tell a story .
+
+
+
+( KD «« « " on nttCuipt * to exploit oTiu to ucnicn ¿ > ííáí c in a musical way some ways
+
+lilV
+
+
+
+to use this scale in jazz . They simulate improvised solos and were written with the saxophone in mind .
+
+Other instrumentalists may have to make adjustments in range .
+
+
+
+. !’
+
+
+
+s
+
+
+
+Introductory Exercises
+
+
+
+1 | v .. . f ~ T . . f .’ m hi 0- - t -\ r+- * - C # ZM bm 0 1- 0 # t > # i * 3 3 * - « W o ^ ^
+
+
+
+bi > r . - PJL ' T +-i — — ^-T -T ~ 0 t > # ¡ n ¡ # + 0 ; * ü 3 .; m. fc0 ^ = : r f r — - - - — :- > a z * J • Hr * T 0 m V 0 I
+
+
+
+j - * j * * t # + h + ± ± + isdi — — t * i i • r * tj* 1
+
+
+
+í « * £ 8 m 0-
+
+
+
+¿ fa » : Vr £ = ^ 0 — > 0 # f £3E | ©
+
+
+
+2 1 ^
+
+iS ~ « » T 8 r
+
+4 0 - - JL \
+
+
+
+
+
+I
+
+
+O
+
+
+
+u * . !.. I i LUJ ? J L £ . * 1 * r : T , g = p * I i* U . m . vm . j- 0 -W S * J * i I , o
+
+
+
+— 0 - -j 4 1 = * f * o
+
+^ ? f » E - | I El ! Í 4 ! r , , l * f - - - n r f T T r s. fr - T
+
+dl U J n ! 1
+
+> . •
+
+
+
+4 0 r V 04 m ? -I-4 # * I B 8 t f . h « . * # 5
+
+
+
+I 8# 1 80 8 nH - J 8 »
+
+
+
+4 t £ 3 M 8 * # Í *
+
+
+
+» * r - 9 + — 6 t J - * »* - ' J= J m £
+
+-
+
+
+
+í6
+
+
+
+C — g i + . « , > - S í » * 0 i- i S • 5 f» ! # * ¿ i U . « - - r * if \ : tF ! - # : * -
+
+t r ' rr
+
+
+
+# * - ® T . 41 ^ f # u n q r . =
+
+gf " F Um | | > i T — r UH p o * r #
+
+
+
+t k + # n- i « * * 1 R it / f - f . f f f Ti * = » -4fc » - u f - T fe T — — J » y j ^ JL } \ >+ ^ * 1 \ *
+
+
+
+k ? fi , * i . k 31 í t # * 0 * 0 I 0 Stb *-J 0
+
+
+
+fe . 0 3 0 0 I-0 0 0 S 0 I 0 0 # U c = s t 0
+
+
+
+Q 0 M E ^ * 5 g j » -° F T - - fr T * — - F a 1 + 1 = > r t — f ^ r — f ji
+
+
+
+V F í ^ JLF - S ? « fe . f £ jU- ^ í r- — « r H i * tr fe ti# fe — m
+
+
+
+— i » bt i f g ~ 4 ! r 0 0 -* l # = ^ = ^ J • » fTm = : r & # 4 * I -• i » J i . N 3 3 . } • J \ J J : v » * = & = * f 3
+
+
+
+b k 0 f f ¡ I 0 * c É f ! * - i r W 3 ' T-1
+
+
+
+ik F RA : = i -
+
+i 5 0 0 F É { F ^ * #
+
+
+
+' «* — . F 7 1 “ t “ F ^ - T - t - * 3 * fe r- ^ - Si * »
+
+
+
+£ T » — . — , — » r — ¿ * f — f { “ T i | # * — 1 “i 1 i F - ^ . i m m ?
+
+
+
+m i o
+
+
+
+i f | i
+
+
+
+* HS no I Ü it t> • » » - P n \k « i * MW » -í Sívi > C . ; Jps ; > ne 3 ^ >
+
+< >
+
+
+
+g vi / V » -* * A , J * ; r % 'i % ‘t ' - n r ii » -; ' t — = ' H % II a r * '- IT
+
+B a .
+
+%
+
+% = - -
+
+% I '
+
+i» 2 1
+
+* >
+
+
+
+/ - 11 V
+
+, J s • / V < 1 *
+
+- » r « I v
+
+
+
+E ' 1 / v : re nr r : ‘- \ T r * » * -4
+
+r * 1 « I nr
+
+r : 1
+
+
+
+fc í " p = r 4 5 t < 1
+
+
+
+a T » I I * =
+
+1 I
+
+' 1 i
+
+r . n
+
+
+
+
+
+I
+
+
+< >
+
+* < 1 <» V t iiV = % % « « = i =
+
+
+
+< >« i V / -V • k11 » 2 2 it l | 4 -I * rj f J * = T 4-n rF 11 < 1 % * % 2 ' r a V- i \ -' 4 4
+
+
+
+% % l ¥ 1 V * v I % = : -' i %--T /
+
+% <* 1 ' 1 ii» vu
+
+' J n V rtV
+
+2 ' ~ r T
+
+% 4 a ; <
+
+
+
+’ i * v
+
+
+
+/ AT tfT V IV 4 4 4 it % n rsr % < 1 t * tv V 4 14
+
+
+
+n r V
+
+I 4 t i ' 14
+
+-j
+
+
+
+IS
+
+
+
+5 ! * « if H if . : 1 . , f . ? 1 » r - n 4 r E - * m g tT « * Ki . X T * ‘ : f -
+
+- C = S -
+
+
+
+M . t * m f C # , ; ... . ii ¡¡ » } — - . S» ^ ~~ ~ o . ~ . - f u - # - ~ . m . , f . 7 — S» ir ^ • j ^ » « 1 1 — * U J —- - — — ^ ; : > ^ — — = —
+
+VS — i I ^ v
+
+' *
+
+
+
+0 W 3 # JJ 0 0 * 1f * 90 * — 0 m i i
+
+
+
+i : fr . jU .. ^ a f - f > ^ ig ^ ~ . ^ K « 1 - 3 ' #
+
+# ? 0
+
+b
+
+
+
+& 0 — * . 0 r + - T 5 * 0 s i 5 I - - \ 4 J fc * -t ; * tt tff F ^
+
+
+
+I jjK í j , \ I fe * 0 l . E M f m kiiLkA' Í Xs -^ ^ ^¥ esip
+
+
+
+0
+
+90
+
+- » n > # k Tfe i
+
+^ 0
+
+
+
+70 m t m m ^
+
+§ Llr * 0 J t i * m 0 L I k 0
+
+
+
+L
+
+r " I i ' i
+
+
+
+V = 4 eSss > Q til t í » t í Jrs >- cr tSN > 03 T í f t 3 jp « > n c á (-- -** H • Sv . d 4 1 . ^ 4 > 11 fe 4 fe 4 !
+
+n " M 4 4 I * I
+
+4
+
+14 4 4 ii- =
+
+% i » = % V -
+
+I U
+
+. i
+
+ii i fe
+
+
+
+< > i < 1 ' 14 ir _ n i fe fe
+
+' i t * , j * - n T ; i i %- 114 % * fe
+
+u tr
+
+i 4 1 ' ' 1 T . s \ - M - I = fe
+
+4 is = r 4 4
+
+M » i * « i *- I i 3 *
+
+^ ttT 4 r = - - 4 n
+
+1 » I n
+
+- 1 = / If ti / 4 fe
+
+fJT \ l > • v % fiT
+
+I fe ti 4
+
+
+
+/ i ii * 14 ' 114- ' I 4 ' 4 i tro I
+
+I . i < 1 fe m 14 4 II 4 fe
+
+i - : -1 ' U * 4 fe fe s
+
+\ r .
+
+
+
+/ r 1 ~ - I ii * I 1 » tir í 14 V * 4-i--trT ir 14 < i fe n
+
+ir til / ii 4
+
+- -
+
+4 s fe fe
+
+4 ‘ tV ; -14 4 4 L fe
+
+4 ; -=
+
+I < i « i fe ll 4 4 \ u 14
+
+l , fc • i %
+
+% fe fe n 4 4 4 fe
+
+“ 4 ti » =
+
+« I i ii < > I n
+
+u ' i i » fe fe fe 4 i , »
+
+ir M 4 4- ’ -
+
+
+
+m IV * \ “ « i h 14 • i 4 i
+
+-^ ' > T 4 ll fe
+
+I < » i fe ti ' < 1 fe
+
+i 4 4
+
+4 4 fe fe
+
+I < > i u
+
+" 4 4 fe w 4
+
+i l >
+
+T * « » i - V: v
+
+fe
+
+/
+
+r 4 « > 1 H i fe 14 fe
+
+c
+
+
+
+/ • ,V 014
+
+
+
+* 04 04 U o 0
+
+04 04
+
+% <-%
+
+
+
+u ft
+
+0 c .
+
+= At 0
+
+< > r i
+
+0 0 04
+
+« 0 0
+
+ii r = =
+
+\
+
+
+
+w
+
+
+
+% aai i / T9 4
+
+i - / 0
+
+i.
+
+1 % *
+
+' u • i *
+
+\ •- ' =
+
+« i
+
+w =
+
+« i < i
+
+I ii « i
+
+n i -
+
+14 = 2 i .. «
+
+< i i .
+
+
+
+
+
+ii
+
+
+
+
+u < i (I < i % *
+
+» » 0 h A 0 - - - -
+
+
+
+% A
+
+%
+
+\
+
+I % ' 1
+
+:
+
+% 0
+
+Ol- 1 0 --'- 04 a . 014 - -
+
+n 01 At 04 -
+
+
+
+n in 1 0 1 0- v A * - a . OL 0 » ( i 1 _ U - % \ OIU * - - : , - * 1 » ( 1 1 U - - 0144 = 4 1
+
+<>
+
+-
+
+1 >
+
+
+
+t i k-< 5 01 ¡r r 41 r* r Q ¡ ‘ * r * * r ) * Jll
+
+• -
+
+O o u K u l l ^ r i V . ?
+
+i , i ° 4 ^
+
+
+
+E
+
+
+
+21
+
+* * ! * £¥ • - * * -
+
+
+
+t . t / ! 1 r 2 # m S - ; » 2 4 e- — - • — 4 : :-. 4 4 4 t * 4 * : 1 Sr—- 4
+
+4 -
+
+
+
+ÉÉ í " 4 -A L . jt * te 4 : í L i m L jt iu _ ^ 1 4 4 -' ZZ 1 4 - L * r l * T a
+
+
+
+f cf * — 1 — y ; t — t t r - ftf i u I-F - = JA 0 *
+
+
+
+teir ' > ^ T i ' . / b > S 4-o
+
+4 4
+
+IS F 4 4 4
+
+
+
+if i 9 r i f - ir # f ^ f r f Ff fr f j . r " - r-~--i £ : -4 -4- ~ " £ - 4g ? — v F # Iit T
+
+
+
+i ; 4 - rj jy , JTT >
+
+P rJU = ^ z -4 “ ^ T . j 1 0
+
+e
+
+4 f li 4 4 4 4 4
+
+v ® 3 fr jj * / wi-” : «
+
+
+
+I K . bxJjf fc r f r t r S t k . > u 4 TZ 9 ff
+
+§ - . . - * * r
+
+
+
+I to ' 4 -4 4 -* r W — ft tF r * | J 1 £ x 3 szLU » - bhL ' o ^ 4 4 4 4 4 4 I 4 4 4 tu -t el £ P 4 f * 4 > 4 & 4 4 I 1
+
+
+
+hi ? JL e t , jt A £ e £ i 4 F r k f * 4 * t
+
+
+
+p — ~ ... 0 ~ * x- J - i J u r ^ pr J , f , t t 1 iff : 1 » a * i JXjZ o -
+
+
+
+
+
+I
+
+
+1
+
+
+
+¿ Á . , I
+
+
+
+- a > # # » # JL . I
+
+9 04 24 C 3 ? - 0 ~ : — fc #
+
+tk 3 ^ Í ' O -” ‘ V L : : r * «; » * * — 0 - ^ - - 0 -If x i *
+
+^ s »
+
+
+
+Í I # r — * * . — f - r - ñ b * fr t ~ ? ft . ’ • . . -# * i- i . if b* ft ~ * - £ Hi i t i- j i .. ii i l Til l l ! , fe = í ^ — 1 -
+
+
+
+i I W i 1 S 3 -0 ' 0 tt 1 1 1 r # . . Ij \ j * -K * — 1 - ; - t ; . i K-L * V-* S -?- -— * 1 — . ta - ^ - I , ! j J 1 — Í * * - 3 fW ¥ V O
+
+
+
+^
+
+
+
+b6 -J * 4 T ft tat V ta - r * nr - r r rwfj
+
+
+
+r dT 1 . r 1D ¡ 0 r * * PiTR ^
+
+
+
+t í \ tat - i T 0- 0 ~ i y — # i = 0 -w mm w
+
+
+
+u p 1 fw # fj # 4 1 S -* > » . p p « \ ú r> » jr 9 f t £ ^ *
+
+
+
+n * £ # K i
+
+* * IF
+
+
+
+• y
+
+
+
+I 4 \ 0 - - - t f -Ml t f ; — 1 * » KJ £ ^ 3- KJ 5 * J Jta o
+
+
+
+A — I 1 0 0 3 0 0 sg ft g - - jm 0 * - m .. . . 0 E k * * 0 4 t — ^ T - ^ , * r F & ,
+
+
+
+£ * ¡ > 5 g . F ..f f f I
+
+
+
+I 1- 2 " f I -JTY PR JJNJ J pi J e -
+
+
+
+i r 23 . asrtrr ; DIATONIC PATTERNS *
+
+
+
+. ' • V / .• C ¿ +, C 7 alt , C 13 I > - A , D * ¿ O 70 m + a 4 h T . i t « 1 ~ rr # . =
+
+i 54 r , r , í ' ' ' 4 -tJ T V $ # i — * — * — * -
+
+
+
+ft T ^ 70 m 0 m 4 O # gzaa -94 f? * 0 * i « I Q 0 70 - J 0
+
+O
+
+
+
+J í-
+
+
+
+T - p - 8 * fc , í £ * t * 1 i ^ I
+
+P J J { J i 33 a i T ~ ' * E * “ J ;
+
+
+
+, i > < ff * f f ir 1 I i - 0 0 X r ffr - » i ^ 3 & * . * X * $ » . J q » « " 1 IV » « > * J - W j * =
+
+
+
+m * # i 5 J , r * ! « z . SM * e * i * r T -- r * — | — —
+
+
+
+¿ fe
+
+§ i * 0 0 0 0
+
+0
+
+»
+
+O
+
+t
+
+
+
+£ o
+
+1 *
+
+* — F fe 0 - t & U
+
+
+
+8 # s = Xr f r < : f f ü . | h é » ¿ fe t
+
+rY | _ r [ M . * ^ - p í o- r
+
+
+
+g - J ? 4 - , < ! 1 f a , , fe ~ ¡ —- 8 f y f f f |
+
+— T — i h p i J * < " J F 1 1 Í - - =
+
+^- # P « I J J --
+
+
+
+4 « t * F - V - X i - - r i r r aj — 4 j ii 4 ji -
+
+. • -
+
+
+
+6 6
+
+11 y 8 # * fe *
+
+6 1
+
+6
+
+
+
+* inese patterns are aerrved from the C augmented scale . Transpose them to all keys .
+
+
+
+t
+
+
+
+C - S 44> JVt » c < * - ) e . ) r > K e > C - i e . 4 ) Hs > e > * > > í í 4 ¿ ft * N * r a 8 8 * o 8 I J CD 00 vi C * tn co 4 * --
+
+
+
+= t - 3 c ti i it ti 4 '14 4 4 * * t *
+
+c v
+
+nr * U
+
+- 4 4 . +
+
+< i i V
+
+< i n
+
+3 ¿
+
+l > t 4 « ' 1 MB
+
+4
+
+
+
+Iflr - n ' i r ' i _ %% ^ £ i i 4 4 n
+
+)
+
+« I < 1 u iijt n
+
+(
+
+
+
+i * I » I ' 1 U p 1 * < h v
+
+
+
+H 4 i — i > < > ' i * < i I u pQi ; r -11 i i > 4 « i ' s i U 4 4 » l ll « i ' » I . h I < 1 % ' 1 4 > 1 4 * = ' .. 1 * 4 < > U ll : ' 1 , I 4-V k r 4 u < l-M * 4 4 i 4 * V 4 4 4 = 4 t: 1 \ < 1 4-T i 4 < > 4 i i ' . 4 = t ; 14 % « > It 4 4 vtir HT M * = tV t 4 ittrt ^ 4 < > % 4 4 i ltli n- 4 r * = 4 if Ilf M 4 0 ! ) D 9 k 9 fT- tiT
+
+"4 4
+
+" 14
+
+
+
+
+
+I
+
+
+
+
+J
+
+
+
+c
+
+
+
+I - ir 1 ± 24 ^ * 4 0 -2 0 -r - r -M * j ~ m ff- - ? - 1 1 J V r * * r . I ' • > # ¡• « f T f y I 7 ¿ ^ CA +, C alt , C !? ( f 11 \ D -A , D- T i Sr | f r f - f - ¡ f f to
+
+* i 1 j - 1
+
+u a .
+
+
+
+u * ¿ A
+
+I 5 3 — ! E É E = iB g . — ^ - g r rV - - i t — t
+
+
+
+i c A £ * 0 ¡ 3 # , - j I * * 3 * I I
+
+
+
+i £ £ . J-. V * # # tt- h # r * Ti . * E =3 0 — n « S 3 S * 0 t 0 i 0 l íete * i
+
+
+
+i I , rj - V - ji - l . | - . j . . . ; L -- I I J < i
+
+
+
+I ! i ~ j j » . jr0 . 3 = * r i FTJLf - - L- I iM ^ *— 4 ; — & g --i e S ^ > dac igrt | T- Ü -i *= j * f f -f i t -= i ^ < * \ > 10 P » T a . = tf y f Wd , I f : 0 • ^ » s * • 0-I 1 0 -e I 4 k - 4 i « 3 i t gp m I ^ ^ m g y o fefee f f nP I
+
+
+
+
+
+I
+
+
+
+
+
+I
+
+
+to
+
+o
+
+8 8 ? eJSNd > 8 < • 8 < t | SH4 > SS ss 8 ^ jájHsU
+
+
+
+j ' ' 4 1 ^ b fti ! » t r * : á J » 6 i > I 4 > J * * W- 14-u 4 h * * L Í 4 i n n I- 1 t > i 4 + 4 m * 4 t ; 4 3 _
+
+
+
+ii ’i In u 4 -14 * i 5 4 4 ’ 3 i 4 ' % < i 11 4 ] t- , 1 > ; 1 * - = % < k i *
+
+1 ll
+
+I • u ' 11
+
+
+
+I 4 4 V 4 * “ t ^
+
+
+
+i 14 Q «» a r s I * • ; i 4- - % -114 % X * I « i " ' 1 14 r v fir 4 r * 11 i
+
+
+
+ft ? ' 4 C _ " J 1- 11 w > I % 4 10 ' < i tttiT u
+
+i « L 4
+
+$ I
+
+1 $ ' > > * 11
+
+% i J S
+
+%
+
+11 i
+
+_n 14
+
+- I ^ = 1 1 = ) * \
+
+u i “ \ ff
+
+u 14
+
+%
+
+< 1 I 1
+
+tl !4
+
+i % t
+
+'
+
+U i
+
+% * = 1
+
+$ 4
+
+CI
+
+% % 1
+
+
+
+i : * i mL ILL
+
+
+
+• •
+
+
+
+I I 27 T C x + C a l t . C i ? ' rn \ w — » t m JL 2 ü z * 37 - # - X - 0 - - 0 - - 0 1 - * — • I r 0 r ^ & O - J I * * I
+
+
+
+i ^ „ dn , rjQ rm r , » f r f ñ £f f r f fr h , . tr « , u .. ..- . ^ ... .. .. : j 4 - . ^ rT , «3 ? 5 7 * — ?-* ^ .
+
+
+
+' I ^ \ b 0 0 10 0 0 0 f 0 5 0 0 £ Hf y rT - r m ^ 0 0 I r y u 3 3 ? ¿ 3 ^ li f e f r ¿ f k r * , k . + m 39 p I • J rrn ^ n 0 7i-S ±- 0 - 0 - 9 0 -3 3- 0
+
+I ( 1 > i * p tr r
+
+* J
+
+
+
+I « fe t k i # * 0 : i t f - l -- P Í f - - f — if 0 0
+
+
+
+I | . 1 ~~ g # ¡ h--0 _ — i » Hu i 1 LJ ( i I Ti < " $ . ' i I . } i 0 | | J h ¿ — — i —- . L J - - U - - - 0 - - 0 — J — IT j J i J — V : V . T . . — f f — = J I
+
+
+
+! 6 £ # É a # J 3 6 i • I * £ i * * £ É 4 4 P É 3 É I * c 0 i j 0 - ¿ « \ > v * * *
+
+
+
+I I 5 5 * * 44 0 I 3 3 o 5 J 3 l > # 4 £ 0 4 # * I I 3 # 3
+
+
+
+I i I IM 46 3 o
+
+j
+
+
+
+
+
+I
+
+
+
+
+
+I
+
+
+J * r '
+
+
+
+É 3 3 3 i 3
+
+*
+
+
+
+t IpBt |-» T r jr LLT é 9fi o * 1
+
+
+
+* i - ftjL -M i , . ' i L nm rfTT 5 » c r . i rF 5 - i-^-1 ^ ftr + Mdr 7 " f s f *
+
+
+
+9 ^ if r r rirr ^ ^
+
+9 -iPK f , < | £ R * P p * 9 5 1 *
+
+1 15 * 9 s
+
+
+
+0 - - - 0 ? eS nr á r £fef .:f > £ ag — F # #
+
+0
+
+9 3
+
+
+
+0 6 0 - Z Í - 0 i 0 — —
+
+- r = ? = a * 0 0
+
+3 m r
+
+
+
+i m SESEE í # * * t * * a fr- ^ t a t í * 4 - - - ' i *
+
+
+
+e ~ t f rt 1 » ih * F < A T . É3 tj j — 71 Er=iP — 1 1 Ir - J M 0 £ « ki 1 7 * ! \ • 0 " ~ r - j - r f 1 - 1 « — —
+
+
+
+0 1
+
+V 3 « r 0 0 0 # 1* i i
+
+V * 8
+
+
+
+s i
+
+
+
+u 0 0 1 - t 0 U ¡ « 3 & # 0 Ú 3 0 Hir - rw * - f " rtr - f i F r f i-é a
+
+1 w * ^
+
+3
+
+9 V
+
+
+
+9 -
+
+i 0 • • » - 0 i r-rv w 3 PV - ^ , ^ J i j i ^ J * j i i - 8v i 0 r ~ m 0 z M rzr zMZZzzMi ^ ~ > j > j j i « , 9 9-
+
+
+
+
+
+I
+
+
+
+
+ca ‘ v- va ‘ n i i| f I 3‘ ) 3 ‘ + y 3 i ^
+
+S V
+
+
+
+r 29 CHROMATIC PATTERNS*
+
+
+
+I j- « r 1 ÉÜ- TTif T pF v 5 < F V- e * » * 1 If
+
+
+
+I f - . j i ^ Jt tt tJ H1 U £ = 3 = £ = 5 fe £ - » 8 > r - £ . J .ri.- 1 * 3 itr - 5 Mr j r r * _ v _ . ^ ^ _ J - n . ~ ' £ v I ^ n . ti T . u :- L ^ = p = :
+
+
+
+tefe * t • # • .- A \ > M bjt 0 L * i0 * * #
+
+
+
+
+
+I
+
+
+
+
+1 f -^ - - ri= . r T 4 j / *---- -- > _ ' -i , J - » - « - £- f -4- - j - » jj » ! 4^ J > # • is == ifr fc == r v P — > M V — g N É E Ü F
+
+
+
+t ¡ÉÜ ? W - rnw J i T . J . -- 4 J J 1- 0 T jT * j ir * - !
+
+
+
+H r 0 ! M # * f * gq * — — # 1 f m
+
+
+
+A ' zgzdj * v« * r lr _ f - T r ezTl ’ g lír / T V r r . . * r i _ r r _ LjgJ — Ll — 1 9 J
+
+*
+
+
+
+ft H * A ^ E f f l’ tir f ? f £ > f > trk Jfe U . . g g fc jg
+
+# fe
+
+
+
+h 0 9 m r Ü 0 8 f P f . - -—
+
+— n A PA
+
+
+
+L 5
+
+5
+
+
+
+* 3 fc E 5 « t > 0 0 U 5
+
+
+
+i .. - j . j pq ai
+
+^ ~ , i . Igb & M f ^
+
+* These patterns combine augmented scales built on all scale degrees. Transpose them where applicable
+
+
+
+% .
+
+“ H " n =
+
+ft J a < L
+
+I »
+
+
+
+ft ft _
+
+
+
+ft U : $ 1 Í l [ ? % ii ' < k 4 I '
+
+ft ' $ 1 r \ ll % 1 > ft ft
+
+
+
+r X k i-.
+
+ft 1-
+
+ft A I C 4 J '
+
+ft - V 1 , l L "
+
+
+
+ft H ft - ft a
+
+» 1 U
+
+
+
+t ft - - 4 - 1 = i
+
+^ i ft ' 1 HI
+
+- - xn H i i Ii 14 - 1
+
+I "I ft
+
+
+
+i I . t p ft a 4 a 1
+
+Í “ 1 ets - > L * _ =
+
+A ft I < 1 = * a A
+
+u ft I JV ' % * < >
+
+
+
+» 1 = ^
+
+ft u n i « i > 7 l _ > r i % ll ft l > i ' J l- A -
+
+ft
+
+ft k IL ' M y M
+
+
+
+í HI Vj i > jf ik ft ; : • I » 1 J :- ft li -n n .
+
+i i k ll i k ' 1 ii n I ' ” f t , .
+
+A ‘ u u . " " g • I ll ft -k ft £ k — i a 4 R
+
+% < 1 *
+
+li ' ft ft
+
+ft M r, ft l- l * = » ll
+
+ft u
+
+
+
+l Jl I
+
+* 4 .-
+
+ft
+
+' « I a 4 a kV "
+
+| ft ft
+
+1 ft
+
+* ' 1 _ ' í k « I ft Ik ft
+
+Al ft l jy rft < L
+
+ii H T » ft
+
+fti jr sfti a • “ i
+
+
+
+* 4 , * ; fts ” = * s r * a « « i* r 1 41
+
+O < S 5 E < < sl C 3 05 o í ^ ^ rn < 3 < ? ll
+
+
+
+f
+
+
+
+31
+
+
+
+5.1 .•
+
+
+
+11 ** -# r ?M i + • \ > *--~ zrr * r- ^ : rm * i ^ f - r - n . it -. ~ * # . " * n . z Z $t . , = , 1 : • > dJL - 1 r F i T i + • J rs i - 7
+
+
+
+t * # ~ ~ ' # - t .- » 1 ~ # , 4- - kJ J - 1 . i —
+
+# SE ft r - - - - F T f - X — x i — i . t » bJ .
+
+£ r * x - Tv - i i r — - r - v — - Ü T L Ü _ L - ij - > - 1 [ f - 1 - ir , - ft - # - m g . I r “ *1
+
+
+
+i- i 3- tv — # i t # ^ I - J . * * 1 J-* TV tiM ^ I ff
+
+
+
+P ¥ | t TT : | | > , 0 i * jT F fc * == s | - - : : l » ¥ i -3 * i 3 = ^
+
+
+
+: r ‘ Lpr y 1 vrr - p. LJ ^
+
+J r v $ -
+
+
+
+5
+
+
+
+| v i > Cid , ü í - ILT . - I; i » 3 1 » 1 V 0 e
+
+
+
+13 ^ I f 5 #- # 31 * fil * ^ z - r T rj & - » i , . Ji # i #- f ¿ = = ¿ 3
+
+
+
+É > r g i » ; »r T T if 1 m f 1 » ! » 3 C ! feEE ÉÉ 4 1 . . if * r 1 V = 5 — trr 1 w
+
+
+
+¥ i ? i 0 L I * # i I# ¥ * 3 # > # m 3 3
+
+
+
+# -
+
+
+
+Efc , - i - tyQj r 1 ' L ! ' '
+
+i 5
+
+
+
+4 ~ p » J 3 j W ^
+
+
+
+
+
+I
+
+
+
+
+— » - tf : > tf I
+
+15 h . ' tf f tf tf tf ~ ?> tf m tf - E
+
+® m sm i> 0 tf
+
+
+
+
+
+I
+
+
+
+
+U 9 h a u R tf S É E É Ptf 3 tf as tf wrt i i tf
+
+‘ tf tf tf í * tf fttf " O V *
+
+
+
+16 - -i I ~ ? * i * 5 * d iQ > - - . fe X — M # - i * : -#-É E 5 tn £ $ E T
+
+
+
+i m = . tf \ >Jt tf- tf 9 fe ~ * f í 9 i9 i9 9 8 \ > i i 9 9 9 9 * l > * 6 6
+
+
+
+SÉ ¡ I I fe E fflS Itf p tf tf b 9 tf i e E * se s § g
+
+ir Tf r F
+
+3 fe* f >
+
+6 6 6 6 6 6
+
+6 6 C 6
+
+
+
+t s 3 i tf i * 9 -rr - \ I tf 8 9 8 * - é Ld *-8 3
+
+
+
+18 it ¥ , F r If ¥ f F f t « ! , . . ^ ^ ^ 6 . -fe t ;
+
+
+
+. tefe
+
+tf tf tf tf 9 tf 8 f i 9 ¡5 9 f r 8 » tf
+
+f tf
+
+
+
+4 tf ? PPjl. m P • Ii , ,--^-- - i . I . . — tes — ] rfe T F Ijf b fV f ^ r *
+
+»
+
+A tf
+
+
+
+l ^txT j L f- - 1 tf- - -ddfcPf t fas B
+
+
+
+tf h tf L I 8tf tf tf £ 3 fc É 3 tf f tf tn ? P tf P tf » e fel E tf tt
+
+
+
+' . itf '
+
+fc r T - L Ü LXJfVl ^
+
+
+
+# * » • 1 I * 1 ! | F
+
+; n ?
+
+S ' i | ¡ :»’
+
+¡1 ) , ' !
+
+u
+
+
+
+3 JO 8 K- 4 e )- ^ " £ - C 3 * > ) r s > cp C- Src > ! » C - CDr ^ 4 J p * JS d * J í » > * ± jp m ! IV 14
+
+
+
+i 4 -1 4 ' #' r 4 1 av - 4 ti ' v
+
+
+
+-14 a tt I ti 1 ft ' = ft V - % r % ^ ft ' i l 1 > . ' i 1 r * T a a = r
+
+t I ü t »
+
+
+
+* 3 1 T = I ' J
+
+4 ft
+
+
+
+
+
+V
+
+
+
+
+< > 4 z :
+
+I 4
+
+<
+
+ft \ ft y -
+
+» 1
+
+< i
+
+1 > ft
+
+< n
+
+' I 4 4
+
+T a : • =
+
+ft
+
+<> - ir
+
+aa s nT
+
+a a % =
+
+ft U ' I
+
+' I ti i t4 i
+
+% ft
+
+’ J > > < l o 4 4
+
+l 4
+
+-' i
+
+IU
+
+' 1 a a is
+
+S t L H 4 =
+
+ti I.
+
+ft i » v 4
+
+»
+
+
+
+m ' I t is l . a a _ = I . .. ¿ n M
+
+
+
+< 1 ft i i , . :
+
+s «
+
+i 4 2 .
+
+i 1 a I
+
+4 5 % tl 1 - I ft a
+
+S ft
+
+t > 1 '
+
+9 - r , IV I I 4
+
+« I ft
+
+t > i ft
+
+$ $ V = ft í ' L ft
+
+
+
+" ' ft T
+
+* > J
+
+
+
+34 MINOR II -V- I PATTERNS
+
+
+
+D 0 G 7 alt
+
+
+
+tJ t f e 4 4 * r- — # M - m c
+
+
+
+* £ 6 #
+
+t -A « > h
+
+# # *
+
+2 f N* T JT # / # AI J #
+
+
+
+^ »
+
+A -- ij > b , , » ^
+
+> i • r —
+
+04 • * 4-
+
+
+
+4 F 3 lr . If > • r = e
+
+* I
+
+
+
+5 foyf T 1 "" J 3 — frT lr r > - r T i - h - r r - f J -* -- : * * J i i g * ^ —
+
+
+
+r ~ * 3 s * J J n j
+
+
+
+r ‘ , r > r r , . —
+
+- ^ L ff rr 1 J 11 * r » r 1
+
+
+
+^ J~ j « > » ' J J « Í-{ j J l H i * J J jj » - Í -j P - - f = J ji " #
+
+
+
+10 i * J + * $* f 0 -*m 1 * = t > ^ * - a — v
+
+
+
+11 m m m . # 3 0 -St - J U j h « A k
+
+
+
+P E ! ># # hm . &
+
+# g
+
+0
+
+I 1 1 1 1 1 # O = t ^ T U . * I * I j =
+
+5
+
+
+
+35
+
+K . . . y ? * » ' - : '• •
+
+h i r > " - - - - * - —
+
+, D 7 G alt C -
+
+
+
+13 > 0 a Vi 0 0 M 0 0 -- 90 0 W 0 0 If * * 9 ¿
+
+
+
+c
+
+g = g =4 * , jg 9
+
+
+
+15 M V 0 . . . * — r — I * . P = S F jH 1 1 0 - 50 J I # — I _ I .. — 1 -l
+
+* * S ' 3 * LJ W t - — 4 - 3 i J — J I fr J **
+
+
+
+16 - trw t - f w . k W " 1 r t # • #-• '-i 0 p I - 1 j - 8 . * :: J | p 1 i H . ' .. i ¡ h I ¥ t i * f » — l Uf
+
+
+
+17 0 F- # I r *= i
+
+5 11 1 = dd « ¡ d J * t « I * ^ t # • v T * — J -
+
+
+
+18 " " » r ir * j j i j J 1 § J Ng J
+
+U - J - j —
+
+
+
+li 3 J » # I ? J * 0 F #---. !
+
+
+
+20 « *k - 4 4-$ f r V Ju — -L 1 ^ f J 8 f
+
+
+
+2i "- F -g J U J cJ g g * P - 3 -- J 7 3 *
+
+
+
+28 ji -# ~ ZF- F-| Í ; iJ ^ tJ I J tJtw tJ i i » í T t 1- -5 V ^ r * T ' JE 5 5
+
+5 5 5
+
+
+
+23 ~ £ ~ J 0 $ 0 U F 4 t ü ptoi * VJ 0 — *
+
+5
+
+
+
+2A -F - is L - L i ft é rv t j i ^ r T i ^ r r * r r Ir r g 5
+
+
+
+36
+
+Rhythming Out
+
+
+
+Up Tempo Jazz Swing o - | 20
+
+
+
+( F " A — -It + a * 1 rr
+
+
+
+7 ff 1 * * E - E & 1* 5 i J 1 * —
+
+
+
+
+
+i
+
+
+i
+
+
+
+
+C - F7 Bp EP7 G - C7
+
+
+
+I * * WL jm M # I I 1 # t #- 1 - t 21 ? E fii r r —
+
+
+
+9 >
+
+
+
+b t V I 3 >1 Í
+
+s * 4
+
+9 V
+
+
+
+F7
+
+
+
+É / ** >. — * ^ ^ * f f ¡ » f jyp ~ - , r 0 m ? # 9 *
+
+13
+
+
+
+E 7 : S US ^ till j- ifW rr ^ '
+
+t £ 0-) 4 - S = i
+
+17
+
+
+
+Dp 7 sus U h J ñ ± A &
+
+A
+
+
+
+gg - f -f i i -— == = == u nia
+
+
+
+F A
+
+
+
+P # E r
+
+# 0
+
+
+
+7 E \
+
+
+
+C - F 7 Bb G - C 7 F
+
+
+
+£ ^ *
+
+-i 1 * I f
+
+» - { ? # tt
+
+
+
+Based on the chord progression of
+
+“ Tanuki ’ s Night Out ” by Lew Tabackin
+
+•*
+
+
+
+E
+
+
+
+( 37 — áü i - - - . ' ; s . v
+
+
+
+I F -\ r n t. c . n - . . n — r — — i • p É 1 » » « -f c j - v - V -i 1 1 e ) 33
+
+
+
+i G - C7 c- F7 B ? \ A -D7 E > 1 \
+
+
+
+P i p p ? #- a
+
+M ' v F W l * " 37 X . / - # - u
+
+- V
+
+* zr
+
+
+
+I F A § £ tfi ii-» i l ? = ¥ $ £ 1 If f V 41
+
+
+
+I C - F 7 B Eb 7 G - C 7 F t bi b m J0 v I i b # i r l É& ! p f F g ± irtp - tBi - r ^ I # CJ
+
+
+
+I 45
+
+Ep 7
+
+
+
+# b
+
+#
+
+NH
+
+
+
+H v-
+
+>
+
+
+
+53 90 b Lt t ? # - g b b # » — a # 0 — *- V *
+
+
+
+F
+
+
+
+I r I / > # 57 , bp B EEgjgE , T f T 4 f - r = r = » -F r ^ ¥ i i i
+
+
+
+Bb G- C7
+
+
+
+i - \ < * bfj J M ©
+
+
+
+
+
+I
+
+
+I
+
+
+
+
+Way Out Of Town
+
+t
+
+
+
+Medium Tempo Jazz Swing • - 126 A A
+
+
+
+É e * F ~ £- f *-* g I* » - i h - ft g g é E > — A - g £ I f - r
+
+1
+
+
+
+0
+
+
+
+- V r — - T f — » . . . « fa . -bj # p - i
+
+
+
+CMai
+
+
+
+* t ± mm
+
+5
+
+
+
+D - c -
+
+? A L . **
+
+
+
+Ugr Tji , jj > . y ? 5 ¡ 5 , - - jr f ] ET P - I r j GGBE ’ ^ cr ^ s
+
+13
+
+
+
+E 7 ( b 9 ) A -
+
+A m
+
+
+
+3 #
+
+
+
+j * ? ~ ) « * 17 ^
+
+— liLil - P p I a
+
+A
+
+
+
+Ml tl e 5 Á mj 3 * i 5 3 7 J
+
+21
+
+
+
+0 W F ?- D - F - Bb 7 C g # ÉÉEÉ 6 3 25 £ 3 5
+
+
+
+E - G7 A 7 ( p 9) A «
+
+
+
+a g ais * # \ — if - T
+
+
+
+Based on the chord progression of
+
+^ Get Out Of Town ” bv Cole Porter "
+
+
+
+39
+
+
+
+c E 7 ( Í 9) A -- r —
+
+
+
+> iftfi ? - ^
+
+: ~ # !1 r g . . Í 1 » j | 3
+
+
+
+3 ifcac Qii , 0 i 1 _ I : ¡ . . .. * » r 0 3 j j f " fc f * / h * ? — ~ M- f h , ¡ r i r j i r - * j ü » r
+
+32 Li . ^ * iL. i . i * . « ? ^ / ' y ' T3
+
+
+
+7 0 *-
+
+
+
+7 H # # 2 70 P * # W J J # 3
+
+
+
+A 7 ( ? 9) l D - G7
+
+
+
+Xilrr ? . W Í Wt 40 PiTTrrirrr - gni ' T , - « > . i rf L . Ur 5 F7 CMaj D -C -^ P 41 * 0 ^ 0 LT 71 [ J J ^ B -E 7 ( k A~
+
+
+
+VVi / lL iriiT 48 ' » i , , , _ _ I j _ ; ~ [ jr < " ‘ | j P - | -] L I 1 L- 3 4
+
+J
+
+
+
+m t > / r ¿ A m t U ± d 1 ^ 0 M ‘
+
+52
+
+
+
+A 7 ( b 9)
+
+
+
+* ^ - f E # # # Nri ^ i p § =§§
+
+«
+
+
+
+F - Bp 7 E - A 7 ( p 9) D-3
+
+
+
+!' P T ' rri » rr > r J- it J ^ " ^ $ - i 4 -jjP ll , fif = r STT I l ^ j r TITr ' ' r r \ G 7 E 7 ( » 9) ^ A -~
+
+
+
+4 ' 3 # Jjg £ g £ £ £ ^ | j < 3 3 63 3 3 ^
+
+
+
+40 Hardly A Morning Sunrise I
+
+Up Tempo Jazz Swing J - JJO
+
+
+
+A A - A . \ — I fi r \ i T 7 1 r— — r —
+
+~ 0 ~ * M
+
+VT ' C / — ' . y n 0
+
+
+
+! If é T ! i I i L 1 0 ~ . I * I I
+
+/
+
+
+
+*
+
+/ #— * 0 1 — # 1 3 r 1 i =
+
+
+
+\- •
+
+t * * «
+
+r
+
+n i in-
+
+9
+
+
+
+
+
+I
+
+
+
+
+n i 9 - I
+
+*
+
+0 f
+
+
+
+C I AZiU )
+
+
+
+É I P 0 . f ~ F 0 m . 0 5 *
+
+
+
+V I
+
+
+
+0 21 I D - E 7 E p 7 \ 0 . i f 7 r » rl k 0 4 m-0 J 1 0 V -— • I
+
+
+
+25 0 Ú § i f 3 3 V 1 ^ = V I A- I
+
+
+
+& HM I .
+
+
+
+29 T # m - m 0 iJ J J V I
+
+
+
+Based on the chord progression of “ Softly , as in “ — — I
+
+- » » » : - ¿ - , o J u i l l t O W c KSJ . Í 1W1U U 1 htl * l U U v W . ^ - ~ i ¿ lUUUU 4 - * t W ^
+
+
+
+I - 41
+
+f> :
+
+A -
+
+
+
+I P ~ j ML I • — $ - 0 -^ 0 + - * ML ¥ ML- ** m r - 1 M . : r t r » • t 1 i 1 7 * I T , • r - r — i J
+
+
+
+I ‘ 33 /
+
+A
+
+r \
+
+
+
+# — 0 ' # * : 1 \ w * d n- ;
+
+7
+
+
+
+a A
+
+^ M 8 ft p -km
+
+
+
+If Hr # 9 * # # » N - iHt #
+
+
+
+I A 7 ( > 9) t C E -_ b A Tf Ff » H I o - f P I * i 1 X 1 ' Tu i « - ..- J M ' — • T > VP -J u ^ M é T I ' v E 7 E b ° 7 u > I > P - f 2 -ML f f f - p I ^ . U T i f f e = ^ = = I 53
+
+
+
+I A -
+
+. - . c *' 9 - A A n # * C * r
+
+
+
+
+
+I
+
+
+
+
+I 0 f 1 . 1 — f F f it - , f r — g I i I i 1 ^ i 1 p # p 1 ' < J rj I
+
+
+
+
+
+I
+
+
+42
+
+
+
+Lu - Lu
+
+Jazz 3 / 4 152
+
+
+
+í bjL ? o í ^-j . . . Q . \ . S £- m - ti í * T . — L 4 y IM ib » fHT -4 t
+
+m /
+
+C? + B 7
+
+
+
+i # - « M & ft — — 0- # 0 U “ i 1 ft 1 S tr - # T r LL — V * *--- ^ - - — - - r tm F- 0 i ^ i - * 5 i 1 ? £ — t T Tin 7 fidtff : ¡ J L —
+
+7
+
+
+
+i ft rft H ^ PCT L n r j p r i ¡;
+
+
+
+4 : 3 4:3 c
+
+
+
+i i i . m ' ' i i t = B
+
+t 9 r E f fe & f — G * 11 r r r f r a *
+
+* i 0 r f
+
+19
+
+
+
+£ £t te . /* \ * « « • P » í * -— - A & > # » 0 fe 0 J P ft !
+
+25
+
+
+
+3 3 pfcte t e r ¥ r í 3 Fte ¥-JJ i R
+
+t M 3 J * L • 9+ - ^ é tm - * - + y * t )
+
+31
+
+^ C ' +
+
+
+
+ft ¿ f i t-' tes te ted 0 0 § m i
+
+
+
+36 re _ | ( 9 ft ft ft te E ? = 1 ¥ m ft
+
+
+
+ft . C 7 H — » i ft ff gg . - - . •f . f ¥ r ¿ fe I if fr r s I » fe ft i f ft ft - « -
+
+
+
+Based on the chord progression of “ Ju - Ju
+
+by Wayne Shorter
+
+
+
+f \ A •
+
+n 5
+
+É = £ t ¡ A r i L " ^ fe f T ü » grkg ^ ' ' i JJ- j r
+
+W | < ff < f P
+
+a
+
+* -1
+
+5 7
+
+51 J 3
+
+
+
+A A ? ?
+
+
+
+rt I i i l l w v # * * I I XU PIA i r r .. . # * . .. 4 * » in i-# a ? * ^ I t d — a P - I * — - = rli Llif i ’ PP 3 ^
+
+B ^ : n > i l
+
+
+
+. . J n -56
+
+B pA
+
+3
+
+
+
+& ? # # l i ú * á te « 5
+
+
+
+61 c ^ H ?
+
+
+
+J
+
+
+
+5 # « * M g Ml G 411
+
+^ T
+
+#
+
+3 3
+
+si 3
+
+C
+
+
+
+Ci ' +
+
+
+
+E 0 N ÉÉ ^
+
+i * f jC - r -- # V
+
+72
+
+
+
+to L r | * Jl | » | 8 É ^ ^ ^
+
+5 b : rr 1 t; * — » r r rf f f - rfk P |
+
+77
+
++ B 7
+
+
+
+fli * r r . > , , „ it ftf - f « ! tgjg Uff rr 3 5 5 ^
+
+82
+
+WYXjfl*
+
+
+
+1 - 3
+
+
+
+JT 31 tJJ 3 # J ; Ti 3 # | 6 » 3
+
+87
+
+
+
+r \ Gin ( | c 7( j 9 ) cf < f 9
+
+
+
+AN r > - 1 > f » r r I P r 4 ft . a a a ^
+
+
+
+lk ¿ . :
+
+• A Salem
+
+
+
+
+
+i
+
+
+Medium Tempo Jazz Swing 0 3- 116
+
+D -
+
+
+
+t e — - iT : ; 3 a 0 0 0 0 0 t ~ t ~ tz 0
+
+i ** • g * i J *
+
+
+
+/ y- hm - A V \ , h •— ft e ^ t T 1 0’ * t , 0 L . A 0 0
+
+E » 0 0 0 í¿ / gr - =
+
+i ra - J J - - * ± £ rr
+
+
+
+$ 8 i ¿ ffr LB 4- r a r Í 3 3 7 f -3
+
+
+
+p Éá teg fe 0 7 I 1 u e it gle J * 0 fac 0 ' á in r prrj • 1 jH ^ ^
+
+11
+
+
+
+D -
+
+
+
+& ¡ £ z í I - ) ¿¿ n t ) 1 > ” 1 ! t • g HHJ ^ ^ m . 3 C . F Q J
+
+14
+
+
+
+r . ' « A >7 , ! 3 G7 J rp . br F
+
+« U f pg f ’ s fk > ir
+
+/ ?
+
+7
+
+17
+
+
+
+B fr -
+
+
+
+1 0 0 I 0 * 3 0 1, it 0 p # " - > fc
+
+• 20 J
+
+
+
+A7 4 ?
+
+B 13 ( 11 ) It
+
+
+
+# « . 3 A it * 0 IF f n It 0 — # 9 0 9 ' 3 3 p P cy E HN i
+
+Based on the chord progression of “ Witch Hunt ^
+
+by Wayne Shorter
+
+
+
+. ; v ¿ w „
+
+
+
+1 « .
+
+45
+
+
+
+* * • C- - - - i 2 i . o D
+
+\
+
+
+
+í • N # M - M + > j i rv JL-0 i . •* ; i ; .. . j . -/ i i
+
+_ J i 2 J S i i 3 3 ? 5
+
+26
+
+
+
+* «
+
+
+
+E 3 ^ N ; ¿ ¿ É í ' U | " í 1 l- i- j . . . , i . 0 P ¡ 0 > P ~ 1 ^ # # i I * m 0
+
+530
+
+
+
+i -* jm # * FF i
+
+fe r .. ^ ^ —
+
+
+
+¡
+
+
+
+I # # # 0 * = 5 A A 3 3t = b r
+
+9
+
+
+
+( 36
+
+
+
+~ M ~ V ? -Í 0 * 4 STFi r ^ r ry ^ I M EÍÉ f- 0
+
+0
+
+
+
+A [ ? 7 G7 Ftt 7
+
+
+
+b ? U 2 # “ Í TM m 0 - r i » r T ir r s i .
+
+O E é ¡ ¥ 5 3 5 5 i i
+
+42 J 3 3 5 3
+
+
+
+§ É # tei # f » r trigs . 7 0
+
+3
+
+
+
+Bb - A 7 D -
+
+
+
+l » # # + 0 m
+
+g y=t iC \
+
+tf
+
+fe ! O
+
+48 i
+
+
+
+1
+
+
+
+4 ó
+
+
+
+Downside Up
+
+
+
+Up Tempo Jazz Swing < 5 5 ) 6
+
+= Walt Weiskopf
+
+
+
+A / C CfiA 4 -,
+
+
+
+i ~ - A AA . * it * V 2 -^ i j p Í W r ! t I * L X j j L J u 4 -
+
+(« W i - i f - W I s ¡ > » 5T ‘
+
+1
+
+
+
+A / C Bo E 7 ( ? 9) l m 7 J-TT? 0 < 5
+
+
+
+F A [ ? A + Asus Bsus sus
+
+
+
+1 a / 0 0 t ) 0 - m ' s 11 # - 4 - ^ 0 * m r T A t- - n a 0 s
+
+B / D
+
+us Bp / Dp A / C f \ D . S . Only ~
+
+
+
+0 • — b - m rj a
+
+7 7
+
+
+
+ri / 2 £
+
+C' A + A / C
+
+
+
+: ¡ Gr i P h- z ¿ m « T n f G , i* > I . . u ^ # ; — EEEj r * 0 j i j JJ J I J
+
+
+
+D0 < W > F 411 y
+
+3 = # 0 £ te £ £ - » £ P § \ t S '
+
+
+
+Asus C Ü us Bsus
+
+
+
+j PTT * p 7 ?r
+
+»
+
+
+
+sus A B /C A / C BWDb m u
+
+\ > p # # it r * * ri •
+
+
+
+^ ^ A /C A A
+
+
+
+T 1 i 1 i jr # ,= i i r r n » f r j j gg —
+
+5 * Jt — 3 g — 0 I r -t i p
+
+"
+
+
+
+'S ' 1992 , Centran ’ Man Music *
+
+used by permission
+
+
+
+L
+
+47
+
+
+
+. • 3fcA > _ : . r . . A /C E 7 ( b 9) \
+
+\ ? P J 0 _ ' c : rtA #
+
+
+
+r ? # ¡ — — # — — H — + rf m i i 38 Bsus ApA + ASUS SUS
+
+
+
+Dr ' - as - rv * [ I 0 t # to r 8* r , T iU t - H #' * . ü *
+
+, * . ^ B 3 3
+
+EtTSUS B / D A /C B > / Db
+
+
+
+r . r . • - ' 8 9 # iT Í 3 * É 5 ifrir J zm 0 ESE ± A /C A / n
+
+V A
+
+
+
+J * I i N f 0 k L
+
+« r r
+
+is ' 7 '
+
+
+
+A /C J ‘ E 7( > 3 ) F J411 A A A ¡ n f l l f U ’ « #
+
+
+
+• A . ÉÉ pi = ^
+
+V / r . • . . 54 A i _ _ A CMC Dene f r ~ *¿ 0 » * * ff
+
+Kl • . - gzf - \
+
+0 7 0
+
+# 0
+
+t
+
+* f S # # * § feri f tf * faitg £
+
+58
+
+
+
+1 Ebs us B /D- A /C A I E - Lg -t M ^ ? 8 , fr » > r = ÍÉ l t 7 f rY r > r r r *
+
+62 C A + }
+
+v ? . ' *• * A /C A /C
+
+5
+
+
+
+# p ' • 1 P / r i < * tl £ ff
+
+# i
+
+66 B 0
+
+A /C
+
+E 7 ¡ ? 9 )
+
+? ;
+
+
+
+lg-U > 9 * f j r s p i f r J UJLrtm
+
+• J 3 70
+
+w f -* sus Bsus
+
+sus
+
+
+
+ff . L \ gr r r = ig = f as m p 1 Tip r J T » r 8 r H . g • 74
+
+
+
+i mm K EU US A > B/D Bb / Db t í m & 0 h 0 «
+
+D . C . al Fine
+
+
+
+1
+
+
+
+
+
+I
+
+
+
+
+48
+
+
+
+The Same Game
+
+
+
+Quasi Bossa Nova J - 126
+
+
+
+Sir Ab 11 á
+
+
+
+i t P 9 P 0 9 0 0 a ¿ a i m ¿ 0 0 S 1 i ¿ r í l a w ^ m
+
+ApA * - C7 +
+
+
+
+# h * f f hO , ; - ng ^ 6 5 i J
+
+
+
+BU AW | 11 6
+
+
+
+8 ft L \ ¿i ft 8 ft ^ A v JJ =J 33
+
+ApA * - C 7 +
+
+
+
+7 p 0 J ft feg ^ ^ r bii ri — ^ v h M ¡ g rf
+
+J
+
+
+
+B 7/A A
+
+
+
+# r pfpf > J i « p -- É 5 As us- T - i 8 r ÉÜ Ü j
+
+16
+
+Asus
+
+B 7/A
+
+
+
+g | IpV gi ¡ Q - tr -# '
+
+
+
+u ~ BL AM 11 rN \ >
+
+P # - 3 III JS Pit I J . ft & m - P- r
+
+- '
+
+- L - -
+
+
+
+**
+
+Ba^ ed on the chord progression of “ Same Shame
+
+by Bobby Hutcherson
+
+
+
+i i . . .
+
+
+
+
+
+i
+
+
+49
+
+
+
+Jí .
+
+C 7 - h
+
+
+
+A : r - T ? - 5 tu M r 0 * 0 0 \ * 7 JLr 7
+
+& 0 0 * ~ 9 0 w= 4 m ¿ T -- 0 mi e
+
+
+
+BCH - AU 11 * £ ñ A b gZg b g A • ü
+
+) mj ¡ J -M- i 0 r 1 0 ñ ft £ £ t ^ m
+
+m
+
+m í 1
+
+3
+
+3
+
+
+
+TT C 7 + n P
+
+*<
+
+p 3 a 0 t -
+
+& & 5 £2 / / s 2 £ % 3 ES « y « i 0 0
+
+37 3 3 3 3 3 » E =
+
+3
+
+
+
+m 2 . Bp + 11 ? AWT r 3 ' r 3 : j > # 3 x m fl 6 # # 0 0 * 9 ? ~ 0 ~ 7 T 0 # t * 3
+
+41 3
+
+
+
+/
+
+
+
+L < T \ m- 0 - m r 7 x _ \ * 45 & P P % b # - * ^ = 4 5
+
+Asus B 7/ A
+
+
+
+1 P 1 fe
+
+
+
+r = - M É a ^ — - i i i
+
+7
+
+r
+
+
+
+Asus B 7/ A
+
+
+
+i I fo * £ rr r
+
+53
+
+
+
+BW AU 11 A
+
+
+
+0 mrrfrri *
+
+3
+
+57 3
+
+- ^ . - . rtoK V :
+
+
+
+ApA * Ju f- 0 t _ , ^ . M tF — fkp - f . 0 0 * ^ C 7 + S 7 \
+
+jra g 0
+
+0
+
+61
+
+
+
+
+
+I
+
+
+
+
+50
+
+
+
+Moon Juice
+
+
+
+Up Tempo Jazz Swing o - 120
+
+F
+
+
+
+t- ft * \ f t . P
+
+m 0 0 0 t tzzzn m
+
+l . H ' I
+
+»
+
+
+
+I B [ >7 F
+
+
+
+J \ u . i \ A \ tt * * (? # N m « 0 0 ft - " r 0 m W ^ —
+
+* É
+
+
+
+Bb7
+
+F
+
+0 0 cr \ # #
+
+9 * * *
+
+
+
+o m 2 F © • — i
+
+
+
+H rm . + fe W
+
+
+
+18
+
+
+
+[ if J J JtJ
+
+
+
+ML : rj I t = á
+
+8
+
+
+
+0 0 0 2 m 4 0 * 9i 0 0 I
+
+
+
+> 1 * 0 # f # f u r k j
+
+k >
+
+
+
+^ v- ' — — 6» i r ! r g ggg 5 J 3 — K -1 j i 7 r A ~ J 1 ! Zir J i ry jy
+
+t ^
+
+Based on the chord progression of " Moon Germs '
+
+by Joe Fanell
+
+
+
+T - r T T r : . "- —
+
+'
+
+
+
+51
+
+'
+
+
+
+
+
+v
+
+
+^ . ... . : . Ur ^ ' " . ' . .
+
+BP 7
+
+
+
+0 # 0 > m
+
+I j y — # - > ’ * feff * *- rr r •
+
+V r — r * — w m ri 1- .> . * É $ J — + 0 0
+
+
+
+U - F
+
+A
+
+
+
+' f r- * É ^ ^ — r 4 ! # tJL ñ . &r f # . SP i
+
+* -J 0 } I r
+
+n
+
+t )
+
+47
+
+F
+
+- 5 : 2
+
+
+
+3 m 0 ¡ — m F ; i “ ^= 4 4 y i m ^ = #
+
+
+
+> / fv 3 P — & ~ r í t • — • 0 -56
+
+B 7 F
+
+
+
+0 0 ' m 0 0 p 0 0 £ * ¿
+
+E V-
+
+60
+
+r
+
+
+
+r l 0 H - " — , P = # P \ i \ I I m Jr 0 — 0 - r -# 0 ~ ^ 0
+
+F
+
+
+
+i í te A t P > b £ < s H - i fc 3 f = á *
+
+68
+
+
+
+0 ^ t n \ - ETTe hO m
+
+iy
+
+3
+
+A
+
+
+
+# E5 FPP Fr 7 = ? J ¡ i , » r T ig l f
+
+4
+
+
+
+4 0 0 0 0 4 ‘ 4 4 mm 3 V &
+
+5 * 0 ¥ f W 7
+
+F
+
+
+
+/ u i &
+
+0 P 0 9
+
+0 P ¿ je ¥ 4- h
+
+3 * * pt :
+
+
+
+L
+
+52
+
+
+
+Outer Space
+
+Medium Tempo Jazz Swing # = 126
+
+
+
+i* _ t í * ? J t • rt í Ü--; ; ; ^ F - — S T m ^ ~ ¡ 7 7 r i 1 — — 1 , — V 1 — ^ — ! — / — N — uJ ar i j í t J « í t —
+
+3 w /
+
+1 3
+
+3
+
+
+
+i 5 r A ñ t í í * \ / t » . J 7F ^ r - ” 3 - 3 r CJ J ^
+
+
+
+0 0 0 0 i s ¡ e =
+
+
+
+/ 2 . s F t í -í ^ t
+
+& í t
+
+
+
+t - rr - M V - í ^ F ? ^ * -0 -¥-^ f 1 1 ^ 3 1 ít t m
+
+16 3 y ~ T - 3 - J 3 3 í — * r
+
+
+
+H í » l > í * '~ í t , * ' í Ü * A t f -'-r \ ^ .
+
+e> A - , Y -ñ f J I h C . T í kft \ * r 1 T > TJ p - T j T J 3 5 20 < 4 > L
+
+
+
+4 ' N gkA - Í T \ '-t í Jt í * tercctffe
+
+
+
+- * í O-. . 24
+
+
+
+- ^ rfrt 3 í r T Tk / T k -fe ? ft , # kk -üí tlrfa
+
+28 i 1 3 • - I * ^
+
+
+
+- 0 = A £ 7 \ n > ~ / í ^ ass a jjt pt í f -f ir u ^ rdfcfr
+
+
+
+Based on the chord progression of
+
+Out of This World ” by Harold Arlen
+
+
+
+. Í A
+
+L 3 £L
+
+CTV Ln ih LJ ? U ) CD > O M Í
+
+> ’
+
+
+
+> 3 3 e o m ~ ( i : U-“ si < > \ P . V -^ r U » \ -) co = I 3 ? rr»-r f ' V \ ' y ti y ~ e f u » ^ ? L-I L ( * UJ- C 1 5 Í 1 P 4
+
+
+
+U > -- c » ‘ i t ' < I O s 1 » N e } *- c . I u > > 4 V -I » ! *-1 v co- , i
+
+M
+
+u » 4 I
+
+U > i * r y i " I i 7
+
+- - 3 i
+
+s 3 m
+
+B C 1 5 \ J ; ¡ ; I ' i i ’
+
+^ J 1
+
+O í < >
+
+
+
+- e u TI I , B : y I
+
+
+
+Oj e l — e i ,
+
+u U- e L \i í »
+
+
+
+/ nTv p \ : : 1 u Ve P r / tr
+
+/ 1 i
+
+- < » * Ti > v ~ > »- * ' «-
+
+i >
+
+1
+
+
+
+' I 1 * iJ . . A > * - - 14 JA Nj
+
+" I
+
+1 e > 4
+
+
+
+- * n : ü iflr L P / CO- U co f M Tt v r i > / p ; i-iifi i i . ? « i ' TT á i i p / ( JU < 1 1 > rr * I . A % I I JJ I : I » OJ ^r * % \ I v o i c w i *
+
+
+
+1 > NI W $ O * % s o
+
+I )
+
+
+
+I r M ; c 5 * b . :: i I í »
+
+/ Ui %
+
+* ' V S' I I i " 1 ’ jJ
+
+
+
+*
+
+
+
+Major League
+
+
+
+Up Tempo Jazz Swing s - 120 Walt Weiskopf
+
+
+
+DM u
+
+h A
+
+# ' ' O } » » f
+
+L jet — r i i I É * T 1
+
+t e %)
+
+1
+
+
+
+A A
+
+
+
+Í & i > 4 * -5 5 i Í * r 3 PT ° • v I
+
+
+
+5 - eu
+
+GAf t % e £
+
+#
+
+— = 9
+
+
+
+DAf
+
+
+
+fe A A i I
+
+
+
+i 13 i
+
+
+
+AA + GAf A A rs is = fe
+
+15^ ff £ C 2 1 - ff ^ /-r I i > = " - 4 ^* £ i
+
+17
+
+
+
+DAf
+
+
+
+12 - / 5 " Í i » ^ o -r I cv * Í 1 É -I 1 i y -= T t m . = = £ ? Fine 21
+
+
+
+& r ^ . # -
+
+
+
+I k DAf A A fe r r , < r ? t i
+
+25
+
+
+
+* 3 S
+
+ft * *
+
+* 1
+
+
+
+A
+
+GAf A j § P#; JL
+
+
+
+ir r 8 ¡r Ifr r d i ^ 33
+
+© 1992 , Contrary Mary Music
+
+used by permission
+
+
+
+. 2 £ .
+
+
+
+*í *
+
+. . r ; Tr ’ *
+
+— 55
+
+
+
+•• • d ^ DA + A -1 * 0-g 5¡ & ^ X 3 é g = f = g T * - l s* » 0 feml -± fefEfe rr r \J ff Ui " ^ r - 4j- ) i ! m . \ = ^ * - -37
+
+
+
+^ AAf-
+
+i > » « * • < .. . ‘ . GAf / A
+
+
+
+« J rfe « f » ? # # ' , « ~ i « i 7 # jt 0 w r- it fe * # JL # -# £ i SF i u j — — # i — i j
+
+41
+
+
+
+i DAf A ' fe ^ fe o fe fe . H , » 4 o - 0 t =
+
+£ 9 - — W 0 * ±
+
+45
+
+
+
+DAf . f
+
+{
+
+
+
+s * * rv rj 0
+
+
+
+/ V- JL a
+
+
+
+P f < 1 / — 0 - L . 0 0 0 0 k t í í * fei É
+
+\
+
+
+
+GAf A A
+
+12 - > A
+
+$ # # * * # • í * #
+
+t
+
+57
+
+V.--
+
+
+
+/ "v ^ • DAf A > A P t 0 0 I —
+
+Ü H É 0 0
+
+í 0
+
+. ufe t t . k
+
+
+
+61
+
+• * i
+
+
+
+/ v GAf fe . k e —AAf
+
+#
+
+w ; sh ^ + #
+
+
+
+_ A
+
+
+
+• 7 : ~ j
+
+4 i * ¿ ’ ^ i ¡ Si i 1 7 J DAf ~
+
+Í O TO ü gj — — i J Ü br — r ip , -f ir ^ L *
+
+$ ? ¿ > . C . a / / 'ira
+
+
+
+
+
+I
+
+
+
+
+56 i Matawan
+
+Medium Tempo Jazz Swing m- 132 Walt Weiskopf
+
+
+
+GU + A J
+
+90 90 hj 0 0 JJL - 0 * - <
+
+T I 1 1 r- i r JJL I 0 0 r JL .
+
+T r - r 1 r
+
+« J mp 1
+
+
+
+B ¿ 11 # F - B { ? 7 GWL
+
+
+
+
+
+I
+
+
+
+
+3 sr 1 9' " 19 T #--l > P -Í j
+
+5
+
+
+
+A ? A 4 - !
+
+
+
+i l? 4 4 0 ' i 00 . U e t a 0 7 0 7 0 1 I t -£ 1- £ * 10
+
+
+
+I 1 4 ? 4 GI A 4 - > -é " I £ 1 E i
+
+# í ft F r
+
+: ( : ft \ > {L % ~ \ >£
+
+* A
+
+
+
+
+
+I
+
+
+15
+
+
+
+/ V B C - 9- ft 11
+
+J t ‘ 0 L a p p F
+
+
+
+E 11 l ^ £ f -^ ^ G Af Bjiii
+
+1 £ ! > #• 0 £ t £
+
+25
+
+H > 0
+
+
+
+a ^ B Af A ?Ah G 4 AiJ ” 5 on D . S . t é í T 0 - 0 -=
+
+f 7• f
+
+30 fine
+
+
+
+G [ ? AK
+
+
+
+— > ft ... . . Pi . a ' — # gr : 3 w *
+
+
+
+19
+
+
+
+0 i r iu ~ » g i r > ! T - CTt - i - rTt ]-- . 3 41
+
+
+
+- - T ^ ! r k > ftr g © 1992 , Contrary Mary Music ¿ ¿ red by permission .
+
+
+
+57
+
+
+
+i ' o • G } ? A +
+
+
+
+t r b # 9 - 0 - * * ^ — £ — J -1 ^
+
+3 3
+
+45
+
+
+
+?
+
+
+
+f ; . . . / 7 - 7 - 1 r - gf » ; : J » » # » , 4 i - 1 r - r * r ^ — * V * « , V T * — « Hrg ! 1 # 0 s = a n
+
+48 3 3
+
+
+
+r E
+
+Bf 3
+
+0
+
+
+
+P # * 0 2 E
+
+9
+
+51
+
+
+
+Gp Af -
+
+AWP 1
+
+
+
+I 3 # # ' fTN * # # 0 # # £ f t
+
+
+
+54
+
+
+
+* DC? »- O - 3
+
+
+
+* t s - r > r t 0
+
+? 0 * 0 P 9 * V
+
+« - 3 3 3 3
+
+58
+
+
+
+E
+
+411 GpAf
+
+
+
+f p #-« 0— — — — fHTm 1 1 t 1 i n P * Ji # # - f £ - i ^ P I i i a # Hr -R -— — —
+
+p • = F* *
+
+i 1
+
+* B
+
+.
+
+61
+
+
+
+BpAf
+
+
+
+' ¿¿ 'zi . 0 k 0 k P 0 4 X p -7 m frA tt
+
+64 3
+
+3
+
+
+
+MBSC ApAf GP 11
+
+
+
+. U R £ fe '
+
+#
+
+
+
+Si ©
+
+
+
+z '
+
+# If f ?
+
+
+
+D.C. al fine
+
+70
+
+
+
+58 Imagination
+
+Quasi Bossa Nova m = 120 Walt Weiskopf
+
+
+
+- A A^11 11 . * B Apr AU 11 AJ " AWIUBÍ " 0 ^ ° * * * * ^ k u ! tmz 0 T - r J
+
+1
+
+
+
+r « f
+
+
+
+( a l A D V 11 Aky 11 . , i . » DAt R “ VJ Aj ? at ^ 1 * W ^ 1 „ ~- O -. i * • I — ^ ^ ^ . J < = f r i ; i < v — = _ _ c 11 BJ *11 ^ I P U ü i i " P - i ] 7 ^ 6
+
+
+
+BWP ' A A 11 DA 11 BA 11 ¿ $ AW 11 B 11 BU * -# ^
+
+» i 5 ^
+
+
+
+É / *No H ' f | 2 t ;
+
+t )
+
+li
+
+
+
+0 » --Bk B | ? A13 GAf B -C -BI >/B A 13 ( 9 ) At » A I rr , ~ ¿ ^ k ~ * l " » ' f 77 I T -P 7 -F ñ V -jtj Í $
+
+17
+
+
+
+B 4P 1 11 11 B A BW } 11 AAJ 11 A 411 AW 11 ^ ^
+
+
+
+j + - f r r ^ b - -
+
+- " i ( i • ? * fcl fr J ^ '
+
+22 Fine * /
+
+
+
+A ^ n A U 11 BJ * Ü t 1 1 DX h AMP 1 • ttrf • r ^ ^ rjr IV rkJfrfQW > ñ V ri Í Tu 3 ^ i 3 3 * v
+
+BA +
+
+
+
+¡ fei l > J 3 : g g
+
+3 / r r , rr PiiV riJ ¡ r | Ü7 H « ^ n 7
+
+
+
+c 11 Bi BW" AU B j # " A ' 3 " ^
+
+
+
+1 t 6 1 PDl * % wji wm m m
+
+34
+
+
+
+D 11 B B -411 B [ ? Af ^ r - fe b « i . j ¿ n r I i 9 I I tfl # ( ire m fpl I IL , J . "TT — rKW - f k fe
+
+F F ^ ^ # J dPTI 7 - T| W TV á t kh
+
+
+
+© 1992 , Contrary Mary Music
+
+used by permission
+
+
+
+t : é H ¿ ¿ * .. : . It :Mikixl & G * A . = BWB - _ 3 B ? A 13 i _ ^ K u ? 4 ¡ - N . ^ ' J _ " I 1 , , . rp lg r ! LIT ' Cl Ü J ii ü I r ¿ J | Á t ^ bi ’ # P = 42 3 3 ^ GA + B 4 " 4 « Bb ^ fi 11 A ^ n 0 A I rI i 0 0 „ / 0 0 W * " H 0 / m " Í ' . * P É " ' " S kh o , J a, F 3 3 46
+
+
+
+B 411 11 A A A ! 411 411 AW " 41 ' B 3 3 ? 3
+
+
+
+r t ^
+
+
+
+á p AW " ' ' N-* -
+
+— ^ L / Tf C £ j CXJ j Jj ] 1 1 « I J I . M, iT % ^
+
+i , ; ? f # #
+
+
+
+AI > AJ - n Ü Ú 11 D AU11 . >11 oL un > 11 » » IJ " 3- ^
+
+
+
+B
+
+57 i *
+
+
+
+AW 11 4 r - / t ! _ _ _ B 1 B 411 D 1 TN
+
+
+
+= * * ¡- 0 r ~ » ~TT T ? tM 1 rrn ~ T 7 I P fttf - * > I • ! r ' " w 0 # r [ T TTB
+
+61 3
+
+
+
+i* 3 BU B - Bp/ B
+
+
+
+fe - ft 3 EfV V JI H
+
+J ' ' 3 # * SL - 64
+
+* ' hi ft *
+
+
+
+[ > B 11 411 A fe -£ fej > Rgg r
+
+Si # *7 *
+
+
+
+3 8 H
+
+3 3 3
+
+
+
+m w - - GAf B 411 BI > 411 1 A mm * M 0 W # • to Í * P-> * m , i . SWM * t 3 70 D C al Fine . .
+
+
+
+
+

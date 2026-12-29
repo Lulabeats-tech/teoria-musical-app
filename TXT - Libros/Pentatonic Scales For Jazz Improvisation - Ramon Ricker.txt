@@ -1,0 +1,4106 @@
+I Pentatonic Scales
+
+
+
+1 for Jazz Improvisation
+
+THE RAMON RICKER
+
+JAZZ IMPROVISATION SERIES
+
+
+
+SSI
+
+• « r *
+
+
+
+TABLE OF CONTENTS a
+
+INTRODUCTION 1
+
+Chapter
+
+
+
+I . CONSTRUCTION OF PENTATONIC SCALES 2 G
+
+II . APPLICATION OF PENTATONIC SCALES TO VARIOUS
+
+CHORD TYPES 5
+
+' Dominant Seventh Chords 8
+
+Minor Seventh Chords 10 ! Major Seventh Chords 12
+
+
+
+III . APPLICATION OF PENTATONIC SCALES TO CHORD I PROGRESSIONS 15
+
+Modal or Static Harmony 15
+
+Blues 18
+
+IV . ALTERED PENTATONICS 24
+
+V . IMPROVISED SOLOS ( Transcribed by Bill Dobbins ) 26
+
+Joe Farrell , Moon Germs 28
+
+Wayne Shorter , Ginger Bread Boy 31
+
+Joe Henderson , No Me Esqueca 33
+
+Chick Corea , Matrix 34
+
+Keith Jarrett, Forest Flower 36
+
+Herbie Hancock , Hand Jive 37
+
+VI . EXERCISES 38
+
+Diatonic 39 *
+
+Chromatic 49
+
+ll- V -l 68
+
+Turnarounds 7J
+
+Circle of Fifths 74 * * -
+
+
+
+
+
+i
+
+
+
+
+INTRODUCTION
+
+
+
+The pentatonic scale has, of late, drawn considerable atten-
+
+tion by jazz artists as a tool in their improvisation . Perhaps
+
+as a reaction to the melodic patterns of the Bop Era that were
+
+based primarily on chords with third intervals , many jazz artists ,
+
+such as Freddie Hubbard , Chick Corea, and Joe Farrell, turned to
+
+pentratonic scales and patterns in fourths and fifths as a means of
+
+expressing their music . In the continuing evolution of music , it
+
+must be remembered that events that appear as a departure almost
+
+always have roots in the past . The use of pentatonics is no
+
+exception . Numerous tunes of the ' AO' s and ' 50 ' s used pentatonic
+
+scales as an integral part of their melodies ( Symphony Sid ,
+
+Moanin ' , Cousin Mary ) .
+
+The purpose of this book is to acquaint the advanced high
+
+school or college improviser with the vast resource of melodic
+
+material available through the use of pentatonic scales . It is
+
+not intended to be used as a complete method of improvisation , but
+
+rather as a supplement to other , more comprehensive , books which
+
+deal with chord/scale relationships, substitute chords, melodic
+
+development, swing , etc . If pentatonics are used exclusively in
+
+improvisation the result can be a rather predictable, stereotyped
+
+sound . The author can not stress enough the continued study of
+
+chord / scale relationships and their application to jazz improvisa -
+
+tion .
+
+This method , if studied diligently , can provide the student
+
+with materials to build a harmonically " outside " improvisation
+
+while still retaining a logical basis . The use of these scales
+
+has proved particularly effective in turnarounds, and in modal or
+
+vamp playing . They also can be used with satisfying results in
+
+nearly every other circumstance in jazz . Because the scales often
+
+only hint at a basic sonority while outlining the upper extensions
+
+
+
+
+
+CHAPTER I
+
+
+
+
+CONSTRUCTION OF PENTATONIC SCALES
+
+
+
+Pentatonic scales, as used in jazz , are five note scales made up of major
+
+seconds and minor thirds . Within a scale there are two minor thirds leaps in
+
+an octave , thus producing a gap . (Ex . 1 ) In addition there is no leading tone i
+
+( seventh scale degree of a major scale) nor , for that matter , any half step
+
+within the scale . For these reasons, the scales act as chords, and are invert -a
+
+ible .
+
+Example 1
+
+
+
+t
+
+V HI
+
+VH
+
+LJ
+
+m3 m3
+
+
+
+It can be seen that each pentatonic has five possible inversions , or what
+
+the author refers to as Modes . (Ex . 2)
+
+Example 2
+
+C pentatonic
+
+Mode I Mode II Mode III Mode IV Mode V
+
+
+
+The above is not without historical precedent . The pentatonic scales I
+
+"
+
+were tabulated in a similar manner by Annie G . Gilchrist in " Note on . the Modal
+
+
+
+Figure 1
+
+Mode I Pentatonic Scales on Each Half Step *
+
+
+
+- (1) C pentatonic (2) pentatonic (3) D pentatonic (4) E * 3 pentatonic (5) E pentatonic (6) F pentatonic
+
+
+
+/ u ^ — jp 0 ( j m m i ¡ r ¡ n 1 1 m + * vm o
+
+11
+
+
+
+(7) F pentatonic (8) G pentatonic ^
+
+
+
+( 10) A pentatonic (11) B * 5 pentatonic (12) B pentatonic
+
+r
+
+0
+
+
+
+m .
+
+
+
+1
+
+By using the definition found in the first paragraph of this chapter ,
+
+the inquisitive student has probably already constructed three more penta -tonics (Ex . 3) . For our purpose in jazz improvisation , a further restric -tion to the pentatonic construction can be stated . There are no consecutive m 3 leaps .
+
+
+
+Example 3
+
+
+
+
+
+I
+
+
+9 •
+
+
+
+Since there are five different pentatonic scales on each half step
+
+of the chromatic scale, some confusion may arise in identifying them . The author refers to a C pentatonic as C D E G A (1 , 2 , 3 , 5,6 of a C major scale) . These notes when found in any other configuration are still referred to as
+
+cally , mode V C pentatonic . ) C E F A ^ ^ is mode III A pentatonic . See ^ C pentatonic . (Example: A C D E G i s a C pentatonic , but , more specifi -page 47 for a listing of five different pentatonics on each half step .
+
+
+
+C h to c W M f c V T T IVA e
+
+
+
+1 , i C ? £ L C b-
+
+c 4 to r
+
+z Q 9 , to
+
+to
+
+#
+
+\
+
+
+
+r u c ” < 2 rms v * to ? I r < C * ^ P : I * ^ " Baa » " 3
+
+- V~ I I
+
+^ r to I 2
+
+
+
+
+
+i
+
+
+
+
+
+CHAPTER II
+
+
+APPLICATION OF PENTATONIC SCALES TO VARIOUS CHORD TYPES
+
+
+
+In using pentatonic scales with conventional ( tertian ) chord symbols ,
+
+certain combinations are obviously related ( ex . , C pentatonic against C 6 / 9
+
+
+
+chord) while others are obviously more unrelated and " outside " ( dissonant ) .-A valuable extension of this principle is that there is a continuum of rela tionships from " inside " to " outside " which gives the player great control in choosing his degree of consonance or dissonance with the chord . This is related to the number of pentatonic scale tones included among the basic chord tones . Repeated experimentation has shown that this is not always the case and the final assignment of " inside " or " outside " has been done through listening tests . (Ex . 4)
+
+
+
+s
+
+
+
+Example 4
+
+a . ( most inside ) b . c . ( most outside )
+
+C 7
+
+
+
+u
+
+Tf*
+
+Root 9 3 5 13 #11 b6 b7 b9 // 9 7 b9 #9 // 11 bl 3
+
+" 'Tf K
+
+
+
+In the most inside scale (Ex . 4 a ) it can be easily seen that coming to rest on any of the notes will not clash with the C 7 harmony . In fact the 9th and 13th will sound better ( more hip ) as stopping points than the root , 3rd , or 5th .
+
+
+
+In the most outside scale (Ex . 4 c ) two of its members (M7 and bl3 ) will ^
+
+
+
+6 I
+
+
+
+Example 5
+
+a .
+
+C 7 ( most outside ) resolves FA 7 ( most inside)
+
+Swing
+
+D i
+
+hi
+
+I I m i
+
+I HVB .
+
+J
+
+
+
+É Í I » « i r 6 *
+
+I 9 I
+
+
+
+
+
+i
+
+
+~ 0 I
+
+
+
+b . Most outside pentatonic used in sequence i FA 7
+
+C 7
+
+t
+
+
+
+A
+
+
+
+c . Mode IV used in sequence over fast harmonic rhythm
+
+C 7 A 7 CA 7 Dm 7 G 7
+
+
+
+7
+
+
+
+1 It is the author ’ s experience that because each pentatonic contains some
+
+chord tones ( whether they be upper extensions or basic chord members ), any pentatonic can be played over a given sonority provided the ear is the final judge and certain dissonances are used mainly as passing tones or resolved to consonances on held notes . It should be stressed that the author is not advocating indiscriminate use of pentatonics in all styles of jazz . What would be in the style in free or modal playing would be very much out of the style
+
+in Dixieland or Bop music . The inside scales and their relationship
+
+to chord types must be mastered first in order for the more outsid e scales to be effective .
+
+It seemed logical that there should be a way of classifying these scales
+
+
+
+i in a continuum from the most " inside " to the most " outside " when played over a given sonority . Each scale was analyzed with respect to how many basic chord tones were contained . In instances where several scales contai ned an equal
+
+
+
+I number of chord tones , value judgments were made by the author as to which scale was more " inside " or outside . " The scales were then placed in a continuum from " inside " to " outside . "
+
+
+
+
+
+II
+
+
+
+
+Dominant Seventh Chords C7 (C E G BP )
+
+
+
+Pentatonic scales are perhaps most useful when played over a dominant
+
+7 th sonority . A dominant 7 th implies motion . It wants to resolve . In
+
+addition , any number of altered upper extensions can be applied to the basic
+
+dominant 7th sonority without destroying its tendency to resolve . When
+
+pentatonic scales are played above this sonority , upper extensions are empha -
+
+sized . Thus, it is possible for the improviser to change the color of the
+
+basic dominant 7th sound by his choice of scale . For example , above a C 7
+
+chord the improviser might play a scale built on the root . (Ex . 6 a ) This
+
+scale is compatible with a C 7 , C 9 , or C 13 chord , and those sonorities will
+
+be implied . If he chooses to play a scale built on the 3 (Ex . 6b), a C 7 9 ^ ^
+
+chord will be implied . He may elect to " take it out " even further and play
+
+7
+
+a scale built on the t > 5 . This scale implies a C - bg , C 7 + or C 7 11 chord . I
+
+(Ex . 6 c ) ^
+
+6c
+
+Example 6 a 6b
+
+
+
+C 7 C 7 b . ±
+
+ifl gjjfcig
+
+3 U % 5 U
+
+
+
+The above can be both a help and a hindrance to the performer . When
+
+comping behind soloists, most advanced keyboard players add upper extensions
+
+to their voicings . The upper extensions added by the keyboard player should
+
+have a great effect on the soloist ' s choice of scales . For this reason the
+
+soloist must listen intently , and , if it is necessary , ask the pianist what
+
+extensions he is using . This is not to say that the pianist should dictate
+
+the direction of the improvisation . Interaction between pianist and soloist
+
+is essential . As a group plays together they begin to know each other ' s
+
+style , and verbal communication concerning voicings is greatly reduced . For
+
+solos in a big band situation, the same problem exists . The soloist may see
+
+a C 7 chord , but the background at that moment may be C 7 9 . He will sound
+
+correct playing a pentatonic built on the root , but he will sound better
+
+playing a pentatonic built on the b 5 . ^
+
+In the scales of figure 1 (page 3 ), numbers 1 , 4, and 11 contain three
+
+chord tones of a C 7 chord , numbers 6, 8, and 9 contain two chord tones , num -
+
+bers 2, 3 , 5, 7, and 10 contain one chord tone , and number 12 contains no
+
+chord tones .
+
+
+
+&
+
+
+
+1
+
+9
+
+.? Inside Scale Degree Implied Harmony
+
+c root c 7 , c 9 , c 19
+
+£ c b rd 3 C 7#9
+
+51 b 7th C 7sus
+
+f 4 th C 7 sus
+
+* r * 7 $ b 5th ^ C7+ C7 # U
+
+' tiS
+
+I 5 t : b th 6 c 7+#9
+
+
+
+IS 2nd C 7 # 11 5th c 7 ( add M7)
+
+t 7 b 9 r b nd 2 L # 9
+
+3rd r C 7 b # 9 # 9 # 11 5
+
+6th 7 b 9
+
+C # 11
+
+7th r L 7bg # 9 # 11 # 5
+
+Outside
+
+Examples :
+
+Most Inside Pentatonic for B 7 b b Most Outside for B 7
+
+
+
+bT '
+
+- j . 1 ' 1 » » ^
+
+
+
+Most Inside Pentatonic for E 7 Most Outside Pentatonic for . JS 7
+
+
+
+M
+
+%
+
+f
+
+*
+
+
+
+
+
+i
+
+
+
+
+Minor Seventh Chords Cmi 7 [ C Eb G Bb (D F A ) ]
+
+The minor seventh is probably the easiest sonority with which to use
+
+pentatonics . This chord sounds exceptionally normal and stable with the .
+
+natural 9th , and 11th . The 13th is an only slightly less " normal" extension
+
+
+
+Hence the normal chord notes include 1 , 3, 5, 7, 9 , 11 , ( 13 ) . For this I
+
+reason the 9 th and 11th were included as basic chord tones in the following
+
+analyzation .
+
+
+
+No . of chord tones in a Cmi ^ Scale number from figure 1
+
+5 chord tones 4, 11
+
+4 chord tones 6, 9
+
+3 chord tones 1 , 2
+
+7, 8 "
+
+2 chord tones
+
+1 chord tone 3, 12
+
+no chord tones 5, 10
+
+
+
+Inside - Outside
+
+4 H 3 10 5 6 9 2 1 7 8 12
+
+*
+
+
+
+M
+
+
+
+1
+
+11
+
+
+
+Apply Mode I pentatonic scales to minor 7th sonorities from " inside ” to " outside ” on the following scale degrees .
+
+
+
+Inside Scale Degree Examples
+
+b
+
+3rd Most Inside Pentatonic for B b mi 7
+
+b
+
+7th
+
+4 th
+
+b
+
+6 th
+
+b 7
+
+2 nd Most Outside Pentatonic for B b mi '
+
+b
+
+5th
+
+root
+
+5 th
+
+7 th Most Inside Pentatonic for Emi 7
+
+2 nd
+
+6 th
+
+3rd
+
+Outside Most Outside Pentatonic for Emi 7
+
+
+
+Major Seventh Chords Cmaj , CA 7 [ C E G B (D F # )] ^ 1
+
+Major seventh chords are chords of rest . They do not want to resolve .
+
+The upper extensions normally associated with this chord type are the 9 th ,
+
+// 11th, and the 13th . For this reason the 9 th and // 11th were included as
+
+basic chord tones in the following analyzation .
+
+
+
+No . of chord tones in a Cmaj í 9 / 11 / Scale number from figure 1
+
+A chord tones 3 , 8, 1
+
+3 chord tones 5, 6, 10 , 11
+
+2 chord tones 4 , 12
+
+1 chord tone 7, 9
+
+no chord tones 2
+
+; !
+
+Inside Outside
+
+
+
+1 8 3 5 10 6 11 12 4 9 7 2 I
+
+
+
+13
+
+
+
+Apply Mode I pentatonic scales to Major 7 th sonorities from " inside " to " outside " on the following scale degrees .
+
+
+
+Inside Scale Degree
+
+
+
+c root Most Inside Pentatonic for B P &
+
+a 5th
+
+
+
+' 1 P 2nd
+
+3rd
+
+
+
+A 6th Most Outside for E A 7 ^
+
+f 4th ll I
+
+Bb b 7th
+
+% 7th
+
+t ; J > 3rd b
+
+Most Inside ‘ Pentatonic for E
+
+¡ III r ^ 6th
+
+<
+
+9 b
+
+5th
+
+b
+
+2nd
+
+Outside Most Outside Pentatonic for EA *
+
+
+
+14
+
+
+
+1
+
+As previously stated , any pentatonic can be used above a given sonority
+
+provided the ear is the final judge . Outside pentatonics are best reserved for use in sequences , turnarounds, and as a means to create tension in modal playing . In addition, they are inherently better over dominant 7 th , major 7 th, and minor 7 th sonorities . The following is a list of pentatonics that sound particularly good over given sonorities . Some are more outside than others .
+
+
+
+Suggested Mode I penta - 1
+
+Chord Type Symbol Spelling tonics built on the
+
+following scale degrees
+
+
+
+Dominant 7 th c 7 root , b , b 5 , b 7 3 C E G Bb
+
+Dominant 7th // 9 b 3 , b 5 , b 6 , b 2 # c 7//9 C E G Bb D
+
+Dominant 7 th b 2, b 3 , b 5 C 7 b 9 C E G Bb Db ^ 9
+
+E G B b D F * b
+
+Dominant 9 th // 11 root , 2 , 5 C 9 // 11 C
+
+Dom 7 th Aug 5 th C 7 + b , b , b6 5 2 C E G# Bb
+
+Dorn 7th sus C 7 sus C F G Bb b , , b3 7 4
+
+Dominant 13th # root , b , 2 5 Cl 3 C E G Bb D F A
+
+
+
+Major 7 th Cmaj 7 C E G B root , 2 , 5 , 6 I CA 7
+
+Major 7 th // 11 Cma 17 > # C E G B D F 2, 5, 6 , 7 « C / s 7 11 »
+
+Minor 7 th Cmi 7 C b , b , , b6 3 7 4 Eb G Bb i
+
+Half dim . 7 th C 07 I b , b6 5 C Eb Gb Bb Cmi 7 b 5
+
+
+
+Dim 7th c ° 7 None suitable (see C Eb Gb Bbb Chapter IV)
+
+
+
+
+
+I
+
+
+
+
+1 CHAPTER III
+
+APPLICATION OF PENTATONIC SCALES TO CHORD PROGRESSIONS
+
+
+
+Modal or Static Harmony
+
+Currently in vogue are jazz compositions based solely , or in part , on
+
+one chord . These compositions have their roots in latin and rock music ,
+
+
+
+i and most frequently, though certainly not always , have a funk or soul character . Soloing on a tune with limited chord movement poses a specific- - ^ problem creating and maintaining interest . Let us say we have a latin / rock tune based on one chord , E minor . The solo sections are open, meaning each
+
+soloist can play as long as he likes . Even the novice improviser in this circumstance can handle the four notes in the chord ( e g b d ) . If he has some chord / scale background he may even play the Dorian mode on E ( e, f , g , a , b , c # , d ) . The problem is what to do for the rest of the solo! ^
+
+
+
+1 One solution is to use pentatonic scales that slip in and out of the
+
+harmony that the rhythm section is playing . As discussed in the previous chapter , the most inside pentatonic for a minor 7 th chord is one built on
+
+the 3 scale degree . In E minor that scale would be the G pentatonic . ^ Example 7 begins by using the G pentatonic ( Mode II with g omitted ) . At point " a " the solo line uses Mode II of the A 5 pentatonic . The resolution * takes place at point " b " . The solo line momentarily leaves the key of E minor , but it gracefully returns , or resolves . In this example the most
+
+
+
+inside pentatonic is used at the outset . The listener ' s reaction is that — " Everything is fine I understand this ." The most outside scale is then used (refer to inside / outside continuum for min . 7 th chords, page 11) . The listener ' s immediate reaction is, " What ’ s going on ? Is he playing wrong notes ? " When the resolution occurs in the next measure, the listener says to himself, " Oh, now I see what he was doing ." The soloist has created interest . (Ex . 7)
+
+
+
+an
+
+Example 7 a
+
+Rock
+
+
+
+M
+
+
+
+Example 8 illustrates the same principle but at greater length . The
+
+example was taken from a unison saxophone line in Tortilla Mama , an original
+
+big band composition by the author . When it was written there was no con -
+
+scious effort to use pentatonic scales . Though it is a written soli it is
+
+not unlike an improvised solo .
+
+Example 8 i
+
+Latin Rock • ~ I 120
+
+
+
+Gr PitAnioNlC i i A) > P ^ fatouic r
+
+U
+
+ir 0 2
+
+L* * * *
+
+
+
+e Í m # — v
+
+( BAW F . «
+
+r O P í wt á toivic i Or * r -
+
+FJ - Í 3 3
+
+t M J
+
+m = &
+
+
+
+' 4 k
+
+k * « 1 F
+
+& pAis/ tatowifi . 1
+
+
+
+TO m a PFffl 0 ^ P í wt í Wi « - «
+
+r J
+
+
+
+r ( Voiokbor ’ \ , £ SCAD « TOM * i i « 3 LA Mí * NJtiflhbor ^
+
+Ü 1 9 *
+
+ZJ
+
+
+
+1
+
+
+
+1 17
+
+There are no concrete rules for using pentatonics in modal playing ,
+
+just some basic concepts .
+
+1 * Don ' t use pentatonics exclusively . Mix them with other harmonic
+
+material .
+
+2 . Use pentatonics by planing as a means to create harmonic tension .
+
+3 . Start inside . Take it out . Bring it back smoothly and logically .
+
+Outside scales will sound wrong if not surrounded by inside
+
+K scales .
+
+
+
+1 4 . Use pentatonics in sequences . -
+
+5 . Experiment with pentatonics one half step above and below the
+
+basic tonality .
+
+ill
+
+
+
+A
+
+
+
+ñ
+
+
+
+1
+
+
+
+1
+
+
+
+Blues I
+
+Using pentatonies on tunes that have changes is no different than
+
+applying conventional scales or modes to changes . The performer simply
+
+must learn which pentatonics go best with various chord types . As a
+
+means of study the student should begin with a simple blues progression
+
+and write in the scales he wishes to play in each measure . Example 9
+
+illustrates this procedure . In this example the more " inside ” scale
+
+were chosen .
+
+
+
+Example 9
+
+
+
+» , 6 ’ rji É .- 0 - +
+
+\ m W A \
+
+* rc ? 9 - « £ • IT *
+
+P 1
+
+
+
+9- v-+ *
+
+
+
+- a 3 = sq = 07 & i
+
+& 0 ~ & - o - 1
+
+
+
+Once the scales have been selected the student should set the
+
+metronome at a comfortable tempo and begin improvising using those A
+
+notes . Example 10 is a possible realization . Note that this example 1
+
+
+
+19
+
+
+
+Example 10
+
+
+
+Swing < r fi*vL C
+
+
+
+i ¥ 5 3 * 7
+
+
+
+c 7 gp Ü f
+
+
+
+As soon as the student feels he has the basic blues under control, the
+
+
+
+1 next step should be experimentation with altered blues . There are many vari - ations on the twelve bar blues . All of these come under the general heading - of altered blues . Example 11 is one set of altered blues changes . The scales
+
+selected for these changes are more " outside " than the ones of Example 10 . That need not be the case . An " inside " set of scales could have been just as appropriate .
+
+
+
+
+
+i
+
+
+
+
+Example 11 6 ? ( U 1 tn — CP F 7
+
+XT l b » * ' * Ufji & b *
+
+*
+
+CtP W » E * , 1
+
+
+
+20
+
+
+
+Example 12 illustrates one possible solo from the scales given in
+
+
+
+Example 11 . Note the use of the b 5 pentatonic in measures 6, 11 , and 12 . I
+
+Like Example 10 , Example 12 is entirely pentatonic .
+
+
+
+v.
+
+Example 12 1
+
+Moderate Swing c
+
+
+
+* 0 1
+
+>
+
+P n fez *
+
+
+
+ft 2
+
+IfAl 1 1
+
+A
+
+
+
+6 " b 7 tW ' 7
+
+A 2
+
+
+
+Example 13 is a saxophone soli in Skuffle , an original big band com - A
+
+position by the author . Only the lead sax ( soprano ) is given . In this
+
+
+
+Example 13 Skuffle 21 FAIT ftufilt -
+
+rÍ « 1
+
+ttli t L - 1 - J A #
+
+
+
+1 F 1
+
+
+
+t ¿ j
+
+
+
+
+
+I
+
+
+
+
+DM ' i 7 Km ' i
+
+2
+
+r e > ! rvl y I
+
+
+
+f tu ÍÉ £ > kkJ , »
+
+3
+
+* 7
+
+MI ' ' n
+
+
+
+I ^ ^ 7
+
+rfrf rYWii fFrr , f IT kfel <
+
+2 W < 7 c 7 7
+
+
+
+ti i t Jt fe ^
+
+¥
+
+fi r
+
+
+
+« I < LnVi\ ^
+
+22
+
+
+
+i fc í . h
+
+U i i
+
+
+
+Dm , ” ’
+
+
+
+1 >
+
+' 1
+
+
+
+3 i
+
+
+
+Dun i D » 1 ' f * *
+
+5
+
+
+
+I rTTf rVii 1 TTT 7 £ r bf Y f i ^- " ’
+
+
+
+I c á Mi *-C 1 F 7
+
+
+
+S c
+
+
+
+9 fe fc * L - i-
+
+>
+
+
+
+0 zf fuS 7 i 7 5 7 * / i zi ^ ^ z
+
+
+
+é i f Y kt - f
+
+
+
+23
+
+
+
+Assignments
+
+
+
+1 . Study the chart on page 14 .
+
+2 . Study Examples 9 and 11 . Figure out how the scales were selected
+
+
+
+1 and where they fit in their respective inside/ outside continuum . 3 . Play the scales in Examples 9 and 11 on the piano while comping with
+
+
+
+1 the left hand .
+
+4 . Play all the examples on your instrument .
+
+5 . Use a metronome for a rhythm section .
+
+6 . Buy Jamie Aebersold ’ s A New Approach to Jazz Improvisation Vol I and
+
+Nothin ' But Blues Vol . 2 . Apply your pentatonic knowledge to his records .
+
+
+
+1 7 . Try to slip in and out of the basic tonality while you are playing . Donft stay " outside " too long . In blues you can go quite far afield as long as you hit the basic guideposts (the I chord bar 1, the IV chord bar 5, the I chord bar 7 , the V chord bar 9, the I chord bar 11 ) .
+
+8 . Always continue to practice scales and modes . Know how to apply them
+
+to chords . See Jamie Aebersold ' s books if you donft know for sure .
+
+9 . Remember you can ' t play hip "outside" if you can ' t play hip " inside . "
+
+
+
+
+
+i
+
+
+
+
+
+I
+
+
+
+
+
+CHAPTER IV
+
+
+ALTERED PENTATONICS
+
+
+
+It is beyond the scope of this book to discuss in depth the use of
+
+altered pentatonic scales . However, some mention must be made of their I
+
+application to jazz improvisation .
+
+
+
+If an improviser plays a D pentatonic over a C ? chord , only one note —
+
+of that scale will clash the B . If the intention is to play outside, the
+
+D pentatonic with no alterations is perfectly all right . However , if it is
+
+the improviser ’ s purpose to keep all the notes in the scale compatible with ^
+
+chord tones , he must alter the Bfy by lowering it one half step (Ex . 14) .
+
+
+
+Example 14
+
+c 7 c 7
+
+
+
+M W ft B If # jS 9 # 1
+
+9 3 #11 13 M7 9 3 #11 13 b 7
+
+
+
+For dominant seventh chords , six altered pentatonics are particularly
+
+
+
+good . Build a pentatonic with a lowered fifth note on the 2 and 6 scale ^ ^
+
+degree , or build a pentatonic with a lowered second note on the root , 3,
+
+or 6 . (Ex . 15 )
+
+
+
+Example 15
+
+
+
+25
+
+
+
+
+
+I
+
+
+Altered pentatonl cs are perhaps most useful when played against dimin -
+
+ished seventh chords , since every pentatonic scale in its unaltered form clashes in one way or another with that chord . By construct ing an altered pentatonic one step above any diminishe d chord member and lowering the sec -ond note of the scale, four altered pentatonic s result, which are compatible with the diminishe d seventh sonority . (Ex . 16)
+
+
+
+H Example 16
+
+C 0 7
+
+1
+
+
+
+The altered pentatonic exercises that appear on page 77 of this book
+
+are meant as introduct ory exercises . The student intereste d in pursuing
+
+this subject should experimen t by taking any pentatonic scale and lower -
+
+
+
+I ing or raising any one of its chord members one half step . Those scales should then be applied to various chord types . With repeated experimen ta tion the student should be able to apply altered pentatonic s to a variety
+
+of chord types .
+
+
+
+
+
+CHAPTER V
+
+
+IMPROVISED SOLOS
+
+(Transcribed by Bill Dobbins)
+
+
+
+The excerpts of improvised solos that appear in this chapter were
+
+transcribed by Bill Dobbins and are used as study materials for the course
+
+New Concepts in Jazz Theory at the Eastman School of Music . Only penta -
+
+tonic scales were analyzed by the author, and excerpts were chosen that
+
+contained several examples . It should therefore not be inferred that the
+
+represented artists always use pentatonic scales with the frequency shown
+
+
+
+in the examples . i
+
+In measure 16 of Joe Farrell ’ s solo on Moon Germs note the use of a
+
+
+
+D pentatonic over an Fmi chord . That outside sounding melodic line re -^ I
+
+solves in the following measure when the B mi chord is sounded in the ^
+
+rhythm section . In measure 20 Joe plays a pentatonic one half step away
+
+from the chord that the rhythm section is playing . In the following mea -
+
+sure he resolves the line to a D altered pentatonic . Those two measures ^ i
+
+clearly demonstrate one method of effectively handling outside pentatonic
+
+scales . A favorite melodic device of Joe Farrell ' s is pentatonics in
+
+sequence . Measures 28 - 30 and 42-44 are examples . One way to change the
+
+color of an improvised line over relatively slow harmonic rhythm is to
+
+string pentatonic scales together . Measures 54 to the end demonstrate
+
+this .
+
+There is no piano comping for Wayne Shorter ' s solo on Ginger Bread
+
+dialogue
+
+Bog . This allows for greater harmonic freedom by Shorter, and the
+
+between the saxophone and the bass -becomes in effect two part counterpo int .
+
+Without the chords being sounded beneath him, Shorter has the freedom to
+
+stretch the changes farther than normal by using pentatonics that are con -
+
+siderably outside of the basic harmony . Note the use of one pentatonic i
+
+that is played over two changes (measures 18 - 19 and 22 - 25) .
+
+
+
+Joe Henderson ' s solo on No Me Esqueca clearly demonstrates in mea - l
+
+sure 16 the use of an altered pentatonic . In this solo most of the scales
+
+
+
+27
+
+
+
+Keith Jarrett in the excerpt of Forest Flower uses one scale ( a
+
+pentatonic ) over three changes (measures 3 - 5 ) . Note the smooth resolu -tion of the D * 3 and pentatonic in measure 12 to the C pentatonic in measure 13 . From the pentatonic or gapped texture that is present in the entire excerpt , Jarrett begins a more linear texture in measure 14 . That texture is continued into the first few measures of the next chorus ( not shown) .
+
+Hand Jive is an up tempo free piece . For that reason no changes have
+
+been given . In this solo Herbie Hancock combines the more jagged texture
+
+
+
+1 of P 4 ' s , P5 ' s , and pentatonic scales with more linear melodies . In mea -sures 28 - 37 he limits his solo to basically three pentatonic scales whose roots are within an interval of an M2 .
+
+It must be remembered that each artist has developed his improvisa -
+
+tional devices in his own personal way . There are many ways to approach a subject , and the author is not implying that the artists represented in this chapter think of pentatonic scales in the exact manner outlined in this book . What should be evident to the reader is that pentatonic scales and related fourth and fifth intervals are an integral part of many well known jazz musicians ' harmonic vocabulary ; and by studying this book and practicing the exercises the student can develop an improvisational tech -nique that is in keeping with the way players are playing today .
+
+
+
+m
+
+
+
+
+
+I
+
+
+
+
+28 JOE FARRELL ' S 1 Improvised solo on
+
+1st 5 Choruses Moon Germs Moon Germs
+
+CTI 6023
+
+
+
+J \ sSlf U f = a f = f p = f = j — 6 1 — LJ f “ i f 1 , * V r * ffg u — ] ft L — — 1 J
+
+
+
+PlHl B Í ¡
+
+
+
+^ // S ' S f f — B
+
+
+
+[ Trtff i é f á nuitmvrmMrt S
+
+D
+
+Wl m t
+
+t :
+
+
+
+fy w ) , 1 , t L m ^ > 4 - * / — 1 ' » , V , mmm 1 r V T r h 1 - t - * 1 4 + f 1 » t k - / i " f ^ ^ - -# . u -j-V T ” F 1 ) LU — ^ 3 ^ u
+
+
+
+^ FVAI
+
+. . 4 . — 1 g ^ I
+
+
+
+( v f b \ fjfl
+
+Mik Fr ft ^ Lp ' :: - Y LJ -9 7 TTL * tof i / y * Tout
+
+
+
+29
+
+
+
+1
+
+
+
+d 7 - f é * / .
+
+
+
+f 7 F “ & ALTE £ Eb “ | rrDk ^
+
+1 , , lS L 1 rAk F > ll í ? i « . fTYiTiTr ' f . 1
+
+á - rf ' irirmm i
+
+
+
+fe * / >* * /
+
+
+
+
+
+V
+
+
+
+
+1
+
+
+
+r D * ALT. n t Wn ^ ^ ^
+
+¡üü ' fi ir ¡ ] | i " | i ij í 1 1 ! i
+
+
+
+ai ; / TH / *
+
+
+
+
+
+i
+
+
+
+
+33 í
+
+
+
+1 i 4
+
+3
+
+
+
+lili 7 / w z > ^- C * *
+
+
+
+30 . ‘ , 1
+
+4 Í “ É ii FT iX i . . 0 — fefWf
+
+t
+
+3
+
+
+
+P 1 / Í « *• - # - 1
+
+
+
+
+
+II
+
+
+
+
+f - jf ( ] | l ‘ ~ 1 . , 7 ri trf- f r - t - -ii fTf - Hngl É i
+
+
+
+• ) < ¡ P F » ¡ t -
+
+*
+
+t 1
+
+
+
+^ I ? D ACCL — pj
+
+
+
+ai , ; 1
+
+
+
+l í t í KZT ^
+
+§ ffin i M-
+
+
+
+}, 7 ) Í 7
+
+
+
+31
+
+WAYNE SHORTER ' S
+
+Improvised solo on
+
+Ginger Bread Boy *
+
+
+
+1 1st & 2nd Choruses Miles Smiles - Columbia CS 9401
+
+
+
+' UP TB / ~ £ J ~ c . IZO ' ~ ~ i A ^ L i . , yiPO- i rr » , rir | , rrm - , Yri r - _ ALT - , ^
+
+fTi 77 Tr
+
+H c * [ F i &
+
+h
+
+
+
+km fn c n
+
+
+
+I H
+
+w.
+
+it r
+
+
+
+/ T
+
+
+
+¡r i
+
+*
+
+11
+
+
+
+Í L Q ) L $ ^
+
+
+
+ti 0 9
+
+
+
+,
+
+4
+
+L y
+
+
+
+> - > í ri fi r ü ^
+
+I FT fT . . i
+
+1 - r 1 ¿ T V
+
+
+
+es m ü 2 ’ FI ' 4 * F - J I
+
+
+
+vnvj , f w s t v j
+
+l
+
+
+
+33
+
+JOE HENDERSON ' S
+
+
+
+I Improvised solo on
+
+No Me Esqueca
+
+
+
+1 In Pursuit of Blackness
+
+1st Chorus Milestone 9034
+
+
+
+MEOIUM FASR LATIW HIL
+
+
+
+L é
+
+
+
+* r Wm /
+
+EM
+
+í
+
+
+
+
+
+i
+
+
+
+
+y f t ? t Trim = H ^
+
+
+
+3 E
+
+
+
+> A A
+
+r 3 £ . ¡
+
+
+
+¿ > . 7 ' 7 7 A ;
+
+f 7 -
+
+
+
+34 CHICK COREA ' S I Improvised solo on Now He Sings , Now He Sobs
+
+1st 4 Choruses Matrix Solid State SS 18039
+
+
+
+lup TErr \ ? 0 ¿ - 144 I r. m
+
+l
+
+
+
+F ' 1 ivi m ém
+
+I IITJ % * t
+
+~ m n
+
+s
+
+
+
+5
+
+
+
+I i
+
+ff \ U t
+
+lun H k
+
+^ =4 4 M ' 1 .
+
+Or ! s
+
+
+
+e
+
+
+
+s l r ( * MI §
+
+
+
+
+
+I
+
+
+
+
+ÉÉÉÉ F T * TT
+
+
+
+te fc „ f é
+
+IliU w 5
+
+i tVf n
+
+IZX
+
+F r
+
+
+
+n = = 4 ^
+
+7
+
+in T 1 m mi 5
+
+0 1 if
+
+
+
+3 3
+
+r w e F
+
+
+
+¡ j / r
+
+
+
+ipipffff a rrn
+
+6
+
+í / i i
+
+
+
+L TSfg — * L ’ . ~ T . : — , | ^
+
+L k gi § - h jj mJr ti * n
+
+/ I « § i ( MI ;
+
+/ 1 * & TÍ 3
+
+ia : i i
+
+K
+
+== Li 1 ' * — i - M / tC 3 ^ I * ?
+
+5 s fi = * rH ¥£ 1 JL ’
+
+f
+
+
+
+36 KEITH JARRETT ' S I Last 14 bars of Improvised solo on
+
+the 1 st Chorus Forest Flower* Forest Flower
+
+] LATIM WUl [ Atlantic SD 1473 J .
+
+
+
+h A Í t m
+
+9
+
+&
+
+í 8 * *
+
+%
+
+
+
+
+
+i
+
+
+m g
+
+
+
+) 1 ^ ^
+
+Pm i 1 Í
+
+
+
+w f 1 e
+
+1
+
+bjL £ fr *
+
+: a
+
+
+
+Escarc T ¿ k t k £
+
+I £ ' , i ML 7
+
+I »
+
+
+
+* Í appad ut OvnA
+
+í
+
+
+
+r 7 . k ± f
+
+) If
+
+
+
+1 HERBIE HANCOCK ' S 37
+
+Improvised solo on
+
+Hand Jive*
+
+Excerpt starts on
+
+the 54th measure Nefcrtiti of the solo Columbia CS 9594 -
+
+
+
+
+
+I
+
+
+
+
+j É £ - i p J1 k f W —
+
+I f i
+
+
+
+" < ¿ 4 ' if 4 | l f »
+
+
+
+I *
+
+* »
+
+1 I I
+
+iar • = w
+
+
+
+
+
+i
+
+
+£
+
+
+
+fe ! | j
+
+
+
+1 É ^ ‘ fVkrf hK T - -I fWf frf tt rlr r * í ili £ ^ £
+
+5
+
+
+
+5 Í
+
+
+
+
+
+I
+
+
+
+
+EXERCISES i
+
+It is virtually impossible , and in reality unnecessary , for the student
+
+to memorize th § complete inside / outside continuum for every chord type . But
+
+nevertheless, it should be the goal of every student studying this book to
+
+
+
+eventually be able to play five different pentatonic scales on each half i
+
+step or sixty scales .
+
+The Diatonic Exercises should be practiced first . After they are mas -
+
+tered the student should have little difficulty applying them to improvisa -
+
+tion . The student is urged to study the chart on page 14 . If he is
+
+familiar with three or four pentatonics that sound good and best convey the
+
+harmony of the chord, the more outside scales will take care of themselves .
+
+As he is practicing , the student should constantly remind himself how the
+
+exercise he is playing can be applied to chords . For example , if he is
+
+
+
+playing line 1 of number 1 in the Diatonic Exercises , he should be aware ^ I
+
+that that scale could be played with effectiveness over a C 7 , A 7 , F 7 ,
+
+B sus , Gsus, Cmaj 7 , B maj 7 11 , Ami 7 , and a B mi 7 . ^ ^ ^ ^
+
+The student will find that the Diatonic Exercises lay well on most in -
+
+struments . Since exercises 3 - 25 are given in the key of C, they must be
+
+transposed to all keys .
+
+Most intrumentalists who are serious about music have, by the time
+
+they are seniors in high school or entering freshmen in college , a technique
+
+that enables them to play major and minor scales and scales in thirds with
+
+little difficulty . The etude books with which they are familiar endlessly
+
+drill on scales and chords . Every student knows that scales in thirds are
+
+relatively easy when compared to scales in fourths . The thirds are easier
+
+mainly because they have been practiced more . Many of the Chromatic Exer - i
+
+cises in this book are based on fourths, since by skipping some notes in a
+
+pentatonic scale fourths result . It is therefore probable that some dif -
+
+ficulty may be at first encountered in playing some of the exercises . The
+
+Chromatic Exercises are not meant as Mhot licks ." It is highly unlikely
+
+that anyone of these exercises would be played in its entirety during the
+
+improvised solo . However, if as many exercises as possible are committed 1
+
+to memory , the student will have a reserve source of material to draw on
+
+consciously or unconsciously during the course of an improvised solo .
+
+Chord changes have been provided for the II - V - I, Turnaround , and
+
+
+
+Circle of Fifths exercises . Students unfamiliar with these elements in a
+
+jazz should consult the David Baker books on these subjects .
+
+
+
+39
+
+! DIATONIC EXERCISES
+
+
+
+Lh LTP air
+
+'
+
+
+
+ft i
+
+
+
+B llpl Llliflttf b ^
+
+1
+
+
+
+
+
+I
+
+
+
+
+r . vi 1
+
+IB '
+
+riVi
+
+a >
+
+»
+
+
+
+1 » £
+
+
+
+4 £ 1
+
+M I
+
+I *
+
+
+
+iTT ifffi ff ^ trrr i n i ' 7 i
+
+k
+
+n
+
+
+
+40
+
+
+
+£ rt rrn ^ í ik m UM i i
+
+-»
+
+
+
+m i
+
+
+
+1
+
+
+
+m 03 gif U. ± & x * • I
+
+
+
+
+
+i
+
+
+1
+
+
+
+mim £
+
+IB
+
+* P
+
+
+
+i rrfl i rm f f ffte
+
+í pi
+
+
+
+
+
+i
+
+
+r
+
+
+
+í ) rrn irffitHftliTrnn -ni H 1 i
+
+
+
+írtfa ^ ¿ á fiterYcfe i
+
+
+
+m
+
+
+
+1 MODE I 41 ^ feffi
+
+3 . jTD iJJJ i rti f LU i BJj I
+
+MODE II
+
+
+
+: S mj
+
+MODE III
+
+
+
+1 li i
+
+
+
+I MODE IV
+
+
+
+u ' '
+
+
+
+i Í T rU - T Lffi tej tuj | .
+
+11
+
+MODE I
+
+
+
+\ i rmi 11 rrf ' - . Tt r f nn Vil
+
+l » i
+
+I Ai
+
+MODE II
+
+
+
+- f uifi nil jiTiimJ MODE III ml Lm I OTh r [ jirti
+
+
+
+5 U XTSj lTJi jTP fpM [ jjj ' -
+
+
+
+I Ttfj rru
+
+
+
+
+
+I
+
+
+
+
+; - 3 JT ) jft A ? & I J q ' ^
+
+; Tftrj ? ? r é fI ftrfmfjrr jrn
+
+
+
+a jfi i rh J ~ TL j I
+
+S i
+
+
+
+* # r r 5
+
+
+
+5 * r f
+
+
+
+Si
+
+43
+
+3
+
+0
+
+0 3
+
+2
+
+
+
+3
+
+
+
+3 5 3
+
+%
+
+9 1
+
+
+
+10 • _ g rripi i PTT l rrm 4 ... j " )
+
+
+
+r : f ? LLf rJ - L ü
+
+
+
+
+
+i
+
+
+
+
+fiTTi M I i- * -- - 4 -b I» k
+
+
+
+¡ : : mm ! 5
+
+
+
+44
+
+
+
+
+
+I
+
+
+
+
+
+I
+
+
+
+
+
+i
+
+
+
+
+13 id .
+
+
+
+3
+
+
+
+r *
+
+
+
+z 0 h -f ? s ffp T
+
+
+
+^ M oil ulJ I '
+
+
+
+
+
+I
+
+
+
+
+
+I
+
+
+
+
+II 0 0 I
+
+
+
+1 4 - 0 Mirim Hp 3 I I m
+
+$
+
+
+
+17 k rn F
+
+
+
+i uh ttfr m
+
+
+
+E üéí
+
+
+
+19 k m m m 1 Lifr fjfr ftf r a
+
+: -
+
+
+
+1 tfjr im S
+
+
+
+46
+
+
+
+
+
+i
+
+
+
+
+£ í 1
+
+
+
+trrdiJ ^n - pn P I
+
+23 - . D P
+
+Ulfi
+
+
+
+I ' ic J . f r r r r j i
+
+
+
+m mi i
+
+
+
+
+
+i
+
+
+
+
+g- fa j 7 ff
+
+
+
+í I
+
+47
+
+
+
+i MODE MODE MODE MODE MODE 1 I XL T X
+
+
+
+
+
+i
+
+
+
+
+9 p
+
+
+
+i . »
+
+If / f l i jpN *
+
+
+
+D C F 3 b
+
+
+
+
+
+i
+
+
+í
+
+
+
+^ 4 B 9 h * - *
+
+# # P
+
+
+
+E b B D b \ f b £>
+
+
+
+» * U A * -| , S I Lí i = IpM » Ü | | ^ ^ 4 ^
+
+^ — = E L =pda
+
+E D C A
+
+#
+
+
+
+F E b D i k . = * 1 M t ^ . . M * 6 t > » « ¡ EE 3 M
+
+1 F# £ A P B
+
+
+
+48
+
+
+
+MODE MODE MODE MODE MODE
+
+H . SL I
+
+
+
+** [ L , » > » « * | j = ¡ jaj * á
+
+
+
+Bb / lb £ b L . fib D ’ b « b * . b »« , b » ” *
+
+& £ D
+
+
+
+. j . k = «
+
+
+
+THE ABOVE IS A TABLE OF THE SIXTY DIFFEREN T PENTATON IC SCALES . AS .
+
+PREVIOUSL Y STATED . IT SHOULD BE THE SERIOUS STUDENT S GOAL TO BE ABLE TO '
+
+PLAY FIVE DIFFEREN T PENTATON IC SCALES ON EACH CHROMATI C SCALE DEGREE .
+
+
+
+! 4 ! CHROMATIC EXERCISES
+
+
+
+e f In 0 m -f i Ui
+
+'
+
+
+
+:
+
+
+
+M # . * *
+
+
+
+I = é kt . b * . t tk ^
+
+Ü 1
+
+
+
+M J^I I 3
+
+f
+
+
+
+m
+
+
+
+p SgTffrM
+
+
+
+50
+
+
+
+
+
+i
+
+
+
+
+m t
+
+
+
+
+
+i
+
+
+
+
+L
+
+
+
+1
+
+
+
+I ;
+
+
+
+
+
+i
+
+
+
+
+:
+
+
+
+p C ' -
+
+!
+
+
+
+w I
+
+
+
+
+
+V
+
+
+rH
+
+m
+
+
+
+tu HI i »
+
+
+
+2
+
+
+
+it
+
+I!
+
+
+
+3 ft II
+
+
+
+fU
+
+
+
+If
+
+
+
+1
+
+m
+
+LO CO
+
+
+
+ro o
+
+m
+
+A
+
+
+
+
+
+II
+
+
+
+
+%
+
+' 3
+
+
+
+1
+
+C t
+
+
+
+
+
+i
+
+
+
+
+:
+
+
+
+Í
+
+* 3
+
+
+
+iH
+
+¥
+
+t f
+
+
+
+53
+
+
+
+i kid » I Us K . J k M I M # M r U
+
+§
+
+
+
+Hldtg i
+
+
+
+
+
+i
+
+
+?
+
+
+
+«
+
+
+
+ÍéÉ 0
+
+nt *
+
+
+
+b lu . sE y Jn ( ¡ i ^
+
+
+
+
+
+i
+
+
+i
+
+
+
+
+É s TRANSPOSE EXERCISES 15 AND 16 TO ALL SCALE DEGREES , li rffl rtBI ityjj 15 , #
+
+
+
+i h .
+
+h
+
+
+
+*
+
+
+
+- s I *
+
+
+
+= v -
+
+
+
+• I
+
+
+
+1 « 4 « 1 1 1
+
+SH
+
+
+
+in m I L ¡ & J oo r ^ cn r H Pvt - C \ I rvl CV!
+
+
+
+55
+
+
+
+25 , - 0m
+
+
+
+
+
+i
+
+
+
+
+L [ 0
+
+
+
+i '
+
+
+
+9
+
+Ú
+
+m
+
+
+
+ÉÉÉÉ
+
+
+
+| I
+
+
+
+ll it rtfVn ttf PJ m ;
+
+- -
+
+&
+
+l
+
+
+
+M
+
+< ( 3 H
+
+
+
+
+
+i
+
+
+!
+
+
+
+
+
+I
+
+
+
+
+I is ff l jJfS ^
+
+--
+
+. *
+
+
+
+
+
+I
+
+
+I
+
+
+i
+
+
+I #
+
+
+
+
+
+i
+
+
+&
+
+
+
+? ! 6 ! 0
+
+
+
+i J ? 7 j ] / JJI 7 rr ^ fij ° i ^ ^
+
+
+
+n j 1 i 1 1 ^ l l | in -r pT
+
+. . . .
+
+
+
+1 a I j - ? :
+
+
+
+: J 1 iiu i ' 1 V » ; i
+
+
+
+j ^ fe - fe
+
+1 1 Jt + 1 J 1 u • r i
+
+
+
+- HI 11 1 1 f 1 1
+
+I JP a j- * 4 H HI
+
+
+
+I 1 ^ jj H • 1 I 1 HU tH HI :: L J 11 : * « I 11: 1 1 H #f 4 H i / - : i 51 Hi - ^ 4- 5 i-si : • *-4
+
+& ^ i M
+
+I 1 4 = EJ Í rZM r \ CNJ hO —
+
+° K > hO
+
+
+
+WM llilii : j ’ . . : ¡ ¡¡ 1 : 11:1
+
+
+
+58
+
+
+
+36 . i : m
+
+
+
+37 . JL m
+
+
+
+A ±
+
+i Í h r JL “
+
+38 - ! .
+
+
+
+39 . I
+
+
+
+40 . 41
+
+
+
+i A
+
+
+
+É i i
+
+
+
+4 r tr Cr = en -- -
+
+U 1
+
+
+
+r m ttt * i II
+
+
+
+H
+
+
+
+* ¿ :: i
+
+B
+
+%
+
+
+
+t ’ 2 '
+
+
+
+II H
+
+
+
+* lili
+
+1
+
+
+
+« 3 » 3 . .
+
+. III
+
+
+
+60
+
+
+
+'ts . 51 t . M I f
+
+
+
+9
+
+
+
+^ W f t r f = _ _ = l 1 [
+
+
+
+w
+
+
+
+50 . I s
+
+
+
+y j OT
+
+
+
+lpT í T i rift - -^ ifSB t fTP Jfllh
+
+2*
+
+
+
+O 61 á
+
+
+
+9
+
+
+
+i “ f
+
+
+
+L i i . n üB-
+
+i r
+
+
+
+mm .
+
+
+
+\
+
+
+
+4 * 1 . « .¿ lit S t
+
+
+
+hE ÉÉ = L
+
+* < i * r ü
+
+
+
+
+
+i
+
+
+
+
+t s= q
+
+i « ¿ NT M
+
+
+
+
+
+i
+
+
+
+
+«
+
+62
+
+
+
+i i r
+
+í
+
+
+
+57 . b
+
+| f
+
+na *
+
+
+
+f á , £ w t
+
+
+
+59.44 ÜÜ JiTuJ * V ^
+
+* V VA
+
+
+
+| JP r * Ü
+
+
+
+í ? s i
+
+
+
+í
+
+
+
+ftrAlnl
+
+63
+
+
+
+
+
+i
+
+
+I
+
+
+
+
+
+i
+
+
+
+
+1 § i «
+
+
+
+í l Vi ¥ fte
+
+i i
+
+
+
+: ^ ^ ^ 63 1 i P ? m PT í ji i I
+
+
+
+:
+
+;
+
+. - . « I
+
+
+
+1 l
+
+
+
+-. 2
+
+
+
+64
+
+
+
+l s w m
+
+
+
+
+
+i
+
+
+
+
+) n « h 4 J ' = =* * m =
+
+1
+
+
+
+l- f 7 T] tJTOlJTTJ f t l | ( f n iHM flrl .
+
+
+
+
+
+I
+
+
+•} i
+
+
+
+^ * f
+
+
+
+St
+
+1 T Í
+
+
+
+& *
+
+§
+
+
+
+#
+
+
+
+ir ' W n r n Pft + f * r f r * r f r t r r V r ftfrtrrf f
+
+
+
+Pr f i Pki í t K' + ' OZ
+
+
+
+3 ¡ 1 fpfiflWtí u l PrMfyrf á i y V J ’ I
+
+1
+
+
+
+H ^
+
+
+
+66 I , , . kHMfMr ^ -
+
+71 . 1 1 i * * s l
+
+
+
+fe
+
+
+
+J
+
+
+
+m *
+
+
+
+í m *
+
+
+
+h IJ ¡ 1 1 i VftfLr M í Mf i Ir f r p r f 1-
+
+
+
+i 0 y & M rff í m
+
+# s: &
+
+
+
+LL ,
+
+
+
+m
+
+
+
+» 1 Ú M mm
+
+
+
+
+
+i
+
+
+*
+
+
+
+' lUViU
+
+
+
+t * 11
+
+T l
+
+
+
+
+
+i
+
+
+
+
+« M
+
+
+
+68
+
+
+
+EXERCISES ON II - V - I *
+
+
+
+ft* C á
+
+
+
+1 . NP . ism * Éü £ i fw
+
+\ \
+
+
+
+2 ii rm
+
+
+
+, n ’ . f it ?
+
+
+
+W f f . f f % A I k * f ^ < T
+
+
+
+0 Z >
+
+K 1
+
+C ' ü
+
+l
+
+
+
+biti i ^ . ¿ a 1
+
+
+
+6S
+
+
+
+9 .
+
+
+
+a 1
+
+
+
+10 . JJT
+
+] inrrnPtdp ?
+
+
+
+1 11 k fin rrrm i j
+
+I DIM 1
+
+
+
+
+
+i
+
+
+
+
+k rm irjrrn , M CA 1
+
+
+
+I W W Ct?
+
+
+
+k — fTTl ijjj m
+
+
+
+15 . e -
+
+rm jj DIM 1
+
+
+
+M Ü dB DM D » i 1 C ¿ 1 .
+
+ro ro ro ro ro ro ro fO —
+
+co CD s ? Osl ro I •
+
+
+
+- a - j
+
+
+
+f £ tt CP Í » T - 4 J J- I .
+
+< *
+
+
+
+fPI > Ok o o n > o ct 3 i t > H > o I > o l ^- 4-
+
+
+
+t
+
+
+
+71
+
+
+
+1
+
+EXERCISES ON TURNAROUNDS*
+
+
+
+A 7 CtP
+
+C A
+
+
+
+
+
+I
+
+
+<? A » 1 da 7
+
+
+
+A * ’ ^
+
+
+
+q . d cs A * 1 0
+
+
+
+( l pn JT d 7 * tr * t ^ ^ É
+
+
+
+C * E fr 7 , t-Ak 7 ^ ^
+
+6 o * ¡ Ü á i i
+
+
+
+72 cn ebi ^
+
+V hi
+
+
+
+9 . ~ ^
+
+l * T á Wrvi , £
+
+
+
+10 . ~ J P üSJJ
+
+l ft nh £ ¡> 1 i .
+
+
+
+C 7 * t In & * 7
+
+li M ft í ií
+
+
+
+> i rtf 1 * 1 bt
+
+
+
+13 . fi f a ullil I
+
+
+
+- ^ al » 7 ctf er , , . on ^
+
+Bbi 7 0 * 7
+
+
+
+a
+
+
+
+ft ' 1 L ( ¿ A7 '
+
+15 • M itrj
+
+
+
+. ÍÓ
+
+
+
+
+
+i
+
+
+
+
+Wf ^ Z S
+
+in * ' V 1
+
+Mi #
+
+92
+
+
+
+L L ai i . L 0 .
+
+
+
+i # 3 . 4 < tf F Í P ? L
+
+
+
+ff M 0 ¿ ri * Tf c ' K 4
+
+
+
+Pf i «
+
+tafl
+
+
+
+H TO 1 i ft 23 1 1 H ? 4 ?
+
+
+
+9 a i ?
+
+
+
+74
+
+
+
+EXERCISES ON THE CIRCLE OF FIFTHS
+
+
+
+CP rb 7 fit ”
+
+
+
+l | * V é B 7 . i 6 ’ P ? p 7 j ( .6 l - x Í
+
+
+
+
+
+I
+
+
+ai A» 7
+
+2 .
+
+
+
+B 7 £ 7 D 7 £ 7 c
+
+f H . ~ ru
+
+
+
+7 t c b 7 k
+
+3 . b i
+
+
+
+É A> 7 6 * * I
+
+C 7
+
+
+
+< i . ÉÜ § i
+
+
+
+5»\ D A > " u .
+
+
+
+1 7 7 75 A * F 5 » 7 T ) h
+
+5 . ¿ Ü m
+
+
+
+j ¿ ) JO ? r . | L p g C O 1 qjrujTfrrfn ^ i
+
++M f l í * i
+
+
+
+Pj B b 7 Ab 7 lbl-
+
+:
+
+ysms u . .-
+
+
+
+a ( 3 i L B ' , ¿ I t ’ é * Ü Tit ü P Ü lf P7 7 4 * ? i u | í l É p n H 1 1 7 ' . *
+
+re í r D 1
+
+
+
+1 fc 7 fftfitf niVfi U 1 r r g
+
+C V- On . , 7
+
+
+
+Aitif tM ÍTi | . i
+
+za
+
+
+
+
+
+: sis » , 0
+
+7
+
+
+
+nn ¡ I fe W ? ; ?
+
+
+
+1 a .
+
+1 W /
+
+
+
+f f ¡P LLXJ WJJJP PB r r r r ’ ¡ ^
+
+.1
+
+
+
+
+
+X
+
+
+
+
+La a < L L 3
+
+
+
+• i i
+
+
+
+í . ( ) Q 1 1 ¡ y L $ 3 ufi í A ^
+
+*
+
+kf>
+
+
+
+mlirfWí itllH -TT¿ . / JJ * ^ " TI
+
+77
+
+
+
+EXERCISES ON ALTERED PENTATONICS *
+
+
+
+1 ‘ ' tf rr ir ALTERED THIRD NOTE IW Li jf ti rf lf mmm I m ¡
+
+B
+
+‘ te nip
+
+
+
+« r t rr
+
+uorimr
+
+
+
+1 Í n 7]3ifT B ^ ^ 1 * r j
+
+
+
+78
+
+ALTERED SECOND NOTE
+
+
+
+7 . ^ ’
+
+i jjT iAiiffffmriri ' u rm
+
+
+
+8-mm trffl
+
+
+
+l tf LLT rllfitlLr tL r i fe * . . ^
+
+
+
+9 . ,
+
+• Vi
+
+
+
+t ififr r
+
+
+
+ff & ifjftj fP r á Jiql ! Ú D-"
+
+&
+
+
+
+i2 . ' 4U= £ 4 k ^
+
+79
+
+
+
+ALTERED FIFTH NOTE
+
+
+
+I : ftgri teHrJ UJJ n > L * clf
+
+14 , - l LUf t JTfl
+
+
+
+15 , rvimm ¡ rm
+
+171
+
+\ WMm 0
+
+
+
+, »
+
+1
+
+
+
+i — J T T T j i t n T ]
+
+;
+
+
+
+16 ± af . s @ £ J
+
+
+
+17 ' - - - IY g r r T r ¿ h j j j j r 1 j r f - £ f :
+
+
+
+I JIP ^ cx ¿ S rpn JJTP ^ 18 .
+
+
+
+
+
+I
+
+
+
+
+ABOUT THE AUTHOR
+
+
+
+Mr , Ricker is currently an Assistant Professor of Clarinet
+
+at the Eastman School of Music , where in addition to teaching
+
+clarinet and saxophone , he teaches jazz improvisation and is
+
+coordinator of the Woodwind Doublers Institute .
+
+
+
+
+
+i
+
+
+His many articles on jazz and studio teaching have appeared
+
+in Woodwind World , The Instrumentalist , Music Journal , and The
+
+International Musician . He is active as a composer / performer in
+
+both the classical and the jazz fields . His published works in-
+
+clude compositions for jazz ensemble, studio orchestra, wind
+
+ensemble , and clarinet duets . Mr . Ricker has appeared as soloist
+
+on several occasions with the Rochester Philharmonic Orchestra .
+
+He currently plays third clarinet, bass clarinet , and saxophone
+
+with that organization . In the field of jazz he has recorded and
+
+performed with Chuck Mangione , and performed with Buddy Rich on
+
+the NET special " Rich at the Top . " In 1975 he was a recipient of
+
+a National Endowment for the Arts Jazz/Folk/Ethnic Travel Study-
+
+Fellowship Grant to study saxophone and improvisation with Joe
+
+Farrell . Mr . Ricker holds a Bachelor of Music Education Degree
+
+from the University of Denver, a Master of Music in Woodwinds
+
+from Michigan State University , and a Doctor of Musical Arts
+
+Degree in Music Education from the Eastman School .
+
+
+
+
+
+I
+
+
+
+
+
+I
+
+
+
+
+Jazz Instruction Books
+
+
+
+from CPP / Belwin J 1
+
+tsuectefii
+
+
+
+text by Jerry Coker , James Casale , Gary Campbell and PATTERNS FOR JAZZ stands as a monument among PATTERNS FOR JAZZ CunpMtl jinwnr Co fr by * i ] i ] jazz educational materials . This performance - oriented i ] i Jerry Greene is a must for music educators . Condensed i
+
+charts and pertinent explanations are conveniently in - i
+
+serted throughout the book to give greater clarity to the i
+
+application of over 400 patterns built on chords and m i
+
+
+
+scales . The patterns are organized from simple (major i ] triads ) to intermediate (ii - V 7) to complex patterns I (polychords, lydian augmented scales ) . Spiral - bound .
+
+Treble Clef Instruments (SB1) T T 1 Bass Clef Instruments (SB72) |
+
+la I
+
+
+
+Technique
+
+
+
+TECHNIQUE DEVELOPMENT JAZZI OV i a IN FOURTHS FOR ^ ^ I!S! 132 !2 JAZZ IMPROVISATION
+
+
+
+This book in the Ramon Ricker Jazz Improvisation Series ' 4 is for the advanced player . The interval of a fourth is an
+
+integral part of jazz improvisation and the sixty pages of
+
+reading and exercises will give the musician a good
+
+understanding of the interval’s uses . The serious student
+
+should use this book as a supplement to aid and expand
+
+
+
+1
+
+
+
+1
+
+
+
+
+
