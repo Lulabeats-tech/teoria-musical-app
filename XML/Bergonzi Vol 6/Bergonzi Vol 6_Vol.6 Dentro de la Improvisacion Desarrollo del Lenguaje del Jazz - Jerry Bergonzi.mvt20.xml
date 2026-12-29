@@ -1,0 +1,3509 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0.3 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
+<score-partwise version="4.0.3">
+  <movement-title>Example: Fangsfrom Afar</movement-title>
+  <identification>
+    <creator type="lyricist">PART 2</creator>
+    <creator type="composer">M§LOD1( DEVICES-</creator>
+    <creator type="lyricist">followed by an upbeat phrase.</creator>
+    <creator type="lyricist">Example: three-note shape</creator>
+    <creator type="lyricist">PART 1</creator>
+    <creator type="composer">MELODIC DEVICES</creator>
+    <rights>Six-note shapes:</rights>
+    <encoding>
+      <software>Audiveris 5.11.0</software>
+      <supports type="yes" element="print" attribute="new-system" value="yes"></supports>
+      <supports type="yes" element="print" attribute="new-page" value="yes"></supports>
+      <supports type="yes" element="accidental"></supports>
+      <supports type="yes" element="beam"></supports>
+      <supports type="yes" element="stem"></supports>
+      <software>ProxyMusic 4.0.3</software>
+      <encoding-date>2026-12-28</encoding-date>
+    </encoding>
+    <source>C:\Users\Facu\Desktop\TXT\PDF\OCR Final\Recortado\Vol.6 Dentro de la Improvisacion Desarrollo del Lenguaje del Jazz - Jerry Bergonzi.pdf</source>
+    <miscellaneous>
+      <miscellaneous-field name="source-file">C:\Users\Facu\Desktop\TXT\PDF\OCR Final\Recortado\Vol.6 Dentro de la Improvisacion Desarrollo del Lenguaje del Jazz - Jerry Bergonzi.pdf</miscellaneous-field>
+      <miscellaneous-field name="source-sheet-133">4</miscellaneous-field>
+      <miscellaneous-field name="source-sheet-134">1 2 3</miscellaneous-field>
+      <miscellaneous-field name="source-sheet-135">1</miscellaneous-field>
+      <miscellaneous-field name="source-sheet-136">1 2 3 4 5</miscellaneous-field>
+      <miscellaneous-field name="source-sheet-137">1 2</miscellaneous-field>
+    </miscellaneous>
+  </identification>
+  <defaults>
+    <scaling>
+      <millimeters>6.7733</millimeters>
+      <tenths>40</tenths>
+    </scaling>
+    <page-layout>
+      <page-height>1914</page-height>
+      <page-width>1436</page-width>
+      <page-margins type="both">
+        <left-margin>80</left-margin>
+        <right-margin>80</right-margin>
+        <top-margin>80</top-margin>
+        <bottom-margin>80</bottom-margin>
+      </page-margins>
+    </page-layout>
+    <lyric-font font-family="Sans Serif" font-size="10"></lyric-font>
+  </defaults>
+  <credit page="1">
+    <credit-words default-x="1227" default-y="88" font-family="sans-serif" font-size="9">'47</credit-words>
+  </credit>
+  <credit page="2">
+    <credit-type>lyricist</credit-type>
+    <credit-words default-x="162" default-y="1750" font-family="sans-serif" font-size="8" font-weight="bold">PART 2</credit-words>
+  </credit>
+  <credit page="2">
+    <credit-words default-x="231" default-y="1683" font-family="sans-serif" font-size="10">Here is an example of four-note shape 5 using different rhythms.</credit-words>
+  </credit>
+  <credit page="2">
+    <credit-words default-x="181" default-y="92" font-family="sans-serif" font-size="8">148</credit-words>
+  </credit>
+  <credit page="3">
+    <credit-type>composer</credit-type>
+    <credit-words default-x="1105" default-y="1752" font-family="sans-serif" font-size="9" font-weight="bold">M§LOD1( DEVICES-</credit-words>
+  </credit>
+  <credit page="3">
+    <credit-words default-x="516" default-y="1686" font-family="sans-serif" font-size="10">It takes ﬁve bars to work out and on bar six you begin the phrase on beat one</credit-words>
+  </credit>
+  <credit page="3">
+    <credit-words default-x="514" default-y="1660" font-family="sans-serif" font-size="10">again. Needless to say, you. don‘t have to use consecutive eighth notes, nor do</credit-words>
+  </credit>
+  <credit page="3">
+    <credit-words default-x="514" default-y="1634" font-family="sans-serif" font-size="10">you have to use any eighth notes. Five-note shapes add a slightly different</credit-words>
+  </credit>
+  <credit page="3">
+    <credit-words default-x="516" default-y="1608" font-family="sans-serif" font-size="10">ingredient to the mix, as they are more atypical than the four-note shape. Any</credit-words>
+  </credit>
+  <credit page="3">
+    <credit-words default-x="514" default-y="1582" font-family="sans-serif" font-size="10">odd numbered grouping, such as threes, ﬁves, or sevens, will create a downbeat</credit-words>
+  </credit>
+  <credit page="3">
+    <credit-type>lyricist</credit-type>
+    <credit-words default-x="514" default-y="1555" font-family="sans-serif" font-size="10">followed by an upbeat phrase.</credit-words>
+  </credit>
+  <credit page="3">
+    <credit-type>lyricist</credit-type>
+    <credit-words default-x="513" default-y="1504" font-family="sans-serif" font-size="10">Example: three-note shape</credit-words>
+  </credit>
+  <credit page="3">
+    <credit-words default-x="512" default-y="1121" font-family="sans-serif" font-size="10">Six-note shapes:</credit-words>
+  </credit>
+  <credit page="3">
+    <credit-words default-x="1250" default-y="90" font-family="sans-serif" font-size="8">149</credit-words>
+  </credit>
+  <credit page="4">
+    <credit-type>lyricist</credit-type>
+    <credit-words default-x="136" default-y="1748" font-family="sans-serif" font-size="8" font-weight="bold">PART 1</credit-words>
+  </credit>
+  <credit page="4">
+    <credit-words default-x="204" default-y="1680" font-family="sans-serif" font-style="italic" font-size="9">Example: Tell Her to Hold Tight</credit-words>
+  </credit>
+  <credit page="4">
+    <credit-words default-x="852" default-y="318" font-family="sans-serif" font-size="12">1‘</credit-words>
+  </credit>
+  <credit page="4">
+    <credit-words default-x="158" default-y="90" font-family="sans-serif" font-size="8">150</credit-words>
+  </credit>
+  <credit page="5">
+    <credit-type>composer</credit-type>
+    <credit-words default-x="1090" default-y="1752" font-family="sans-serif" font-size="9" font-weight="bold">MELODIC DEVICES</credit-words>
+  </credit>
+  <credit page="5">
+    <credit-words default-x="501" default-y="1679" font-family="sans-serif" font-size="14">2. Limited Range Playing</credit-words>
+  </credit>
+  <credit page="5">
+    <credit-words default-x="500" default-y="1635" font-family="sans-serif" font-size="10">a. Try playing your entire solo (orjust a part of it) within the range of a perfect</credit-words>
+  </credit>
+  <credit page="5">
+    <credit-words default-x="518" default-y="1610" font-family="sans-serif" font-size="10">fifth. Limiting yourself in this way forces the player to greater improvising,</credit-words>
+  </credit>
+  <credit page="5">
+    <credit-words default-x="520" default-y="1583" font-family="sans-serif" font-size="10">playing more motivically and more rhythmically.</credit-words>
+  </credit>
+  <credit page="5">
+    <credit-words default-x="500" default-y="1532" font-family="sans-serif" font-size="10">Example: Fangsfrom Afar</credit-words>
+  </credit>
+  <part-list>
+    <score-part id="P1">
+      <part-name>Voice</part-name>
+      <part-abbreviation>Voice</part-abbreviation>
+      <score-instrument id="P1-I1">
+        <instrument-name>Voice Oohs</instrument-name>
+      </score-instrument>
+      <midi-instrument id="P1-I1">
+        <midi-channel>1</midi-channel>
+        <midi-program>54</midi-program>
+        <volume>78</volume>
+      </midi-instrument>
+    </score-part>
+  </part-list>
+  <!--= = = = = = = = = = = = = = = = = = = = = = = = = = = = =-->
+  <part id="P1">
+    <!--=======================================================-->
+    <measure number="1" width="652">
+      <print>
+        <system-layout>
+          <system-margins>
+            <left-margin>524</left-margin>
+            <right-margin>98</right-margin>
+          </system-margins>
+          <top-system-distance>1612</top-system-distance>
+        </system-layout>
+        <measure-numbering>system</measure-numbering>
+      </print>
+      <attributes>
+        <divisions>2</divisions>
+        <time symbol="common">
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+        <clef>
+          <sign>G</sign>
+          <line>2</line>
+        </clef>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+      <direction placement="above">
+        <direction-type>
+          <words default-y="25" relative-x="0" font-family="sans-serif" font-size="7">Shape D</words>
+        </direction-type>
+      </direction>
+      <note default-x="90">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem default-y="16">up</stem>
+        <beam number="1">begin</beam>
+      </note>
+      <direction placement="above">
+        <direction-type>
+          <dynamics default-y="54" relative-x="-5">
+            <p/>
+          </dynamics>
+        </direction-type>
+        <sound dynamics="56"></sound>
+      </direction>
+      <note default-x="122">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="12">up</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="153">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="9">up</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="185">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="6">up</stem>
+        <beam number="1">end</beam>
+      </note>
+      <direction placement="above">
+        <direction-type>
+          <words default-y="25" relative-x="0" font-family="sans-serif" font-size="7">Shape C</words>
+        </direction-type>
+      </direction>
+      <note default-x="216">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="10">up</stem>
+        <beam number="1">begin</beam>
+      </note>
+      <note default-x="248">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="14">up</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="280">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="17">up</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="312">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="20">up</stem>
+        <beam number="1">end</beam>
+      </note>
+      <backup>
+        <duration>8</duration>
+      </backup>
+    </measure>
+    <!--=======================================================-->
+    <measure number="2" width="310">
+      <print new-page="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>82</left-margin>
+            <right-margin>73</right-margin>
+          </system-margins>
+          <top-system-distance>302</top-system-distance>
+        </system-layout>
+        <measure-numbering>system</measure-numbering>
+      </print>
+      <attributes>
+        <divisions>6</divisions>
+        <time symbol="common">
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+      <direction placement="above">
+        <direction-type>
+          <words default-y="54" relative-x="1" font-family="sans-serif" font-size="9">E _7</words>
+        </direction-type>
+      </direction>
+      <direction placement="above">
+        <direction-type>
+          <words default-y="18" relative-x="0" font-family="sans-serif" font-size="7">Shape C</words>
+        </direction-type>
+      </direction>
+      <direction placement="below">
+        <direction-type>
+          <words default-y="-145" relative-x="-22" font-family="sans-serif" font-style="italic" font-size="9" font-weight="bold">Example:</words>
+        </direction-type>
+      </direction>
+      <note default-x="90">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem default-y="16">up</stem>
+        <beam number="1">begin</beam>
+        <lyric number="1" placement="below" default-y="-257">
+          <syllabic>single</syllabic>
+          <text>A) +</text>
+        </lyric>
+        <lyric number="2" placement="below" default-y="-292">
+          <syllabic>single</syllabic>
+          <text>B) + &amp;</text>
+        </lyric>
+        <lyric number="3" placement="below" default-y="-432">
+          <syllabic>single</syllabic>
+          <text>F)</text>
+        </lyric>
+      </note>
+      <note default-x="129">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="10">up</stem>
+        <beam number="1">end</beam>
+        <lyric number="3" placement="below" default-y="-431">
+          <syllabic>single</syllabic>
+          <text>J»</text>
+        </lyric>
+      </note>
+      <direction placement="below">
+        <direction-type>
+          <words default-y="-223" relative-x="-100" font-family="sans-serif" font-size="9">Five-note shapes:</words>
+        </direction-type>
+      </direction>
+      <note default-x="170">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem default-y="-53">down</stem>
+        <lyric number="1" placement="below" default-y="-257">
+          <syllabic>single</syllabic>
+          <text>b</text>
+        </lyric>
+        <lyric number="3" placement="below" default-y="-432">
+          <syllabic>single</syllabic>
+          <text>f</text>
+        </lyric>
+      </note>
+      <note default-x="226">
+        <pitch>
+          <step>G</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <stem default-y="-28">down</stem>
+        <lyric number="2" placement="below" default-y="-292">
+          <syllabic>single</syllabic>
+          <text>vb ?</text>
+        </lyric>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="3" width="260">
+      <direction placement="above">
+        <direction-type>
+          <words default-y="18" relative-x="-1" font-family="sans-serif" font-size="7" font-weight="bold">Shape C</words>
+        </direction-type>
+      </direction>
+      <note default-x="16">
+        <rest>
+          <display-step>B</display-step>
+          <display-octave>4</display-octave>
+        </rest>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+      </note>
+      <direction placement="above">
+        <direction-type>
+          <words default-y="55" relative-x="-39" font-family="sans-serif" font-size="9">A 7</words>
+        </direction-type>
+      </direction>
+      <note default-x="54">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>9</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem default-y="-34">down</stem>
+        <lyric number="1" placement="below" default-y="-257">
+          <syllabic>single</syllabic>
+          <text>|)</text>
+        </lyric>
+        <lyric number="2" placement="below" default-y="-292">
+          <syllabic>single</syllabic>
+          <text>J) $ +</text>
+        </lyric>
+        <lyric number="3" placement="below" default-y="-431">
+          <syllabic>single</syllabic>
+          <text>N) +</text>
+        </lyric>
+      </note>
+      <note default-x="178">
+        <pitch>
+          <step>G</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-30">down</stem>
+        <beam number="1">begin</beam>
+        <lyric number="2" placement="below" default-y="-291">
+          <syllabic>single</syllabic>
+          <text>‘</text>
+        </lyric>
+      </note>
+      <note default-x="216">
+        <pitch>
+          <step>A</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-25">down</stem>
+        <beam number="1">end</beam>
+        <lyric number="1" placement="below" default-y="-258">
+          <syllabic>single</syllabic>
+          <text>e</text>
+        </lyric>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="4" width="290">
+      <direction placement="above">
+        <direction-type>
+          <words default-y="54" relative-x="0" font-family="sans-serif" font-size="10">C</words>
+        </direction-type>
+      </direction>
+      <direction placement="above">
+        <direction-type>
+          <words default-y="18" relative-x="0" font-family="sans-serif" font-size="7" font-weight="bold">Shape B</words>
+        </direction-type>
+      </direction>
+      <note default-x="16">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <time-modification>
+          <actual-notes>3</actual-notes>
+          <normal-notes>2</normal-notes>
+        </time-modification>
+        <stem default-y="-35">down</stem>
+        <notations>
+          <tuplet type="start" number="1" placement="below"></tuplet>
+        </notations>
+      </note>
+      <direction placement="above">
+        <direction-type>
+          <dynamics default-y="56" relative-x="-18">
+            <p/>
+          </dynamics>
+        </direction-type>
+        <sound dynamics="56"></sound>
+      </direction>
+      <note default-x="62">
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <accidental>flat</accidental>
+        <time-modification>
+          <actual-notes>3</actual-notes>
+          <normal-notes>2</normal-notes>
+        </time-modification>
+        <stem default-y="-40">down</stem>
+      </note>
+      <note default-x="108">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <accidental>flat</accidental>
+        <time-modification>
+          <actual-notes>3</actual-notes>
+          <normal-notes>2</normal-notes>
+        </time-modification>
+        <stem default-y="-54">down</stem>
+        <notations>
+          <tuplet type="stop" number="1"></tuplet>
+        </notations>
+      </note>
+      <note default-x="154">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem default-y="-45">down</stem>
+      </note>
+      <note default-x="208">
+        <rest>
+          <display-step>B</display-step>
+          <display-octave>4</display-octave>
+        </rest>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+      </note>
+      <note default-x="247">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-50">down</stem>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="5" width="258">
+      <direction placement="above">
+        <direction-type>
+          <dynamics default-y="56" relative-x="13">
+            <p/>
+          </dynamics>
+        </direction-type>
+        <sound dynamics="56"></sound>
+      </direction>
+      <direction placement="above">
+        <direction-type>
+          <words default-y="12" relative-x="0" font-family="sans-serif" font-size="7">Shape A</words>
+        </direction-type>
+      </direction>
+      <note default-x="28">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <accidental>flat</accidental>
+        <stem default-y="-48">down</stem>
+      </note>
+      <note default-x="86">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="1">up</stem>
+        <beam number="1">begin</beam>
+      </note>
+      <note default-x="128">
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem default-y="-5">up</stem>
+        <beam number="1">end</beam>
+      </note>
+      <note default-x="168">
+        <rest>
+          <display-step>B</display-step>
+          <display-octave>4</display-octave>
+        </rest>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>half</type>
+      </note>
+      <barline location="right">
+        <bar-style>light-light</bar-style>
+      </barline>
+    </measure>
+    <!--=======================================================-->
+    <measure number="6" width="408">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>89</left-margin>
+            <right-margin>72</right-margin>
+          </system-margins>
+          <system-distance>772</system-distance>
+        </system-layout>
+      </print>
+      <attributes>
+        <time symbol="common">
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+      <direction placement="above">
+        <direction-type>
+          <words default-y="92" relative-x="-10" font-family="sans-serif" font-size="10">Example: Fangsfrom Afar (shape M)</words>
+        </direction-type>
+      </direction>
+      <note default-x="76">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-41">down</stem>
+        <beam number="1">begin</beam>
+      </note>
+      <direction placement="above">
+        <direction-type>
+          <dynamics default-y="38" relative-x="-16">
+            <p/>
+          </dynamics>
+        </direction-type>
+        <sound dynamics="56"></sound>
+      </direction>
+      <direction placement="above">
+        <direction-type>
+          <words default-y="171" relative-x="-51" font-family="sans-serif" font-size="10">Five-note shapes can be very intriguing because if played as consecutive eighth</words>
+        </direction-type>
+      </direction>
+      <direction placement="above">
+        <direction-type>
+          <words default-y="144" relative-x="-51" font-family="sans-serif" font-size="10">notes they create a 5/8 rhythm that passes over the bar lines of 4/4. (or 3/4)</words>
+        </direction-type>
+      </direction>
+      <note default-x="116">
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem default-y="-52">down</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="158">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-56">down</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="198">
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem default-y="-59">down</stem>
+        <beam number="1">end</beam>
+      </note>
+      <note default-x="239">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-69">down</stem>
+        <beam number="1">begin</beam>
+      </note>
+      <note default-x="280">
+        <pitch>
+          <step>E</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>natural</accidental>
+        <stem default-y="-66">down</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="321">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-62">down</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="362">
+        <pitch>
+          <step>D</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem default-y="-59">down</stem>
+        <beam number="1">end</beam>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="7" width="344">
+      <direction placement="above">
+        <direction-type>
+          <words default-y="29" relative-x="1" font-family="sans-serif" font-size="7" font-weight="bold">Blv—7</words>
+        </direction-type>
+      </direction>
+      <note default-x="16">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-57">down</stem>
+        <beam number="1">begin</beam>
+      </note>
+      <note default-x="56">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem default-y="-54">down</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="96">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-51">down</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="137">
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem default-y="-48">down</stem>
+        <beam number="1">end</beam>
+      </note>
+      <note default-x="178">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-61">down</stem>
+        <beam number="1">begin</beam>
+      </note>
+      <note default-x="218">
+        <pitch>
+          <step>D</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem default-y="-57">down</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="258">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-46">down</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="299">
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-51">down</stem>
+        <beam number="1">end</beam>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="8" width="362">
+      <direction placement="above">
+        <direction-type>
+          <dynamics default-y="38" relative-x="20">
+            <p/>
+          </dynamics>
+        </direction-type>
+        <sound dynamics="56"></sound>
+      </direction>
+      <note default-x="26">
+        <pitch>
+          <step>A</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>natural</accidental>
+        <stem default-y="-30">down</stem>
+        <beam number="1">begin</beam>
+      </note>
+      <note default-x="68">
+        <pitch>
+          <step>G</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-32">down</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="110">
+        <pitch>
+          <step>F</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>sharp</accidental>
+        <stem default-y="-36">down</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="147">
+        <pitch>
+          <step>E</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem default-y="-30">down</stem>
+        <beam number="1">end</beam>
+      </note>
+      <note default-x="194">
+        <pitch>
+          <step>A</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-30">down</stem>
+        <beam number="1">begin</beam>
+      </note>
+      <note default-x="236">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem default-y="-33">down</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="276">
+        <pitch>
+          <step>G</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-36">down</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="318">
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem default-y="-40">down</stem>
+        <beam number="1">end</beam>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="9" width="378">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>90</left-margin>
+            <right-margin>442</right-margin>
+          </system-margins>
+          <system-distance>108</system-distance>
+        </system-layout>
+      </print>
+      <attributes>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+      <note default-x="50">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-50">down</stem>
+        <beam number="1">begin</beam>
+        <notations>
+          <articulations>
+            <strong-accent type="up" placement="above" default-y="36"></strong-accent>
+          </articulations>
+        </notations>
+      </note>
+      <note default-x="90">
+        <pitch>
+          <step>F</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>sharp</accidental>
+        <stem default-y="-46">down</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="130">
+        <pitch>
+          <step>G</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-43">down</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="170">
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem default-y="-40">down</stem>
+        <beam number="1">end</beam>
+      </note>
+      <note default-x="212">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-56">down</stem>
+        <beam number="1">begin</beam>
+      </note>
+      <note default-x="252">
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem default-y="-60">down</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="333">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>natural</accidental>
+        <stem default-y="-53">down</stem>
+        <beam number="1">end</beam>
+      </note>
+      <backup>
+        <duration>21</duration>
+      </backup>
+    </measure>
+    <!--=======================================================-->
+    <measure number="10" width="364">
+      <direction placement="above">
+        <direction-type>
+          <words default-y="28" relative-x="1" font-family="sans-serif" font-size="9">DbA</words>
+        </direction-type>
+      </direction>
+      <note default-x="28">
+        <pitch>
+          <step>D</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem default-y="-65">down</stem>
+        <beam number="1">begin</beam>
+      </note>
+      <note default-x="69">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem default-y="-64">down</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="110">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-65">down</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="150">
+        <pitch>
+          <step>D</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-65">down</stem>
+        <beam number="1">end</beam>
+      </note>
+      <note default-x="192">
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem default-y="-60">down</stem>
+        <beam number="1">begin</beam>
+      </note>
+      <note default-x="232">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-63">down</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="273">
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem default-y="-66">down</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="314">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-70">down</stem>
+        <beam number="1">end</beam>
+      </note>
+      <barline location="right">
+        <bar-style>light-light</bar-style>
+      </barline>
+    </measure>
+    <!--=======================================================-->
+    <measure number="11" width="404">
+      <print new-page="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>550</left-margin>
+            <right-margin>65</right-margin>
+          </system-margins>
+          <top-system-distance>406</top-system-distance>
+        </system-layout>
+        <measure-numbering>system</measure-numbering>
+      </print>
+      <attributes>
+        <divisions>2</divisions>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+      <direction placement="above">
+        <direction-type>
+          <dynamics default-y="29" relative-x="1">
+            <f/>
+          </dynamics>
+        </direction-type>
+        <sound dynamics="100"></sound>
+      </direction>
+      <note default-x="54">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-63">down</stem>
+        <beam number="1">begin</beam>
+        <lyric number="2" placement="below" default-y="-201">
+          <syllabic>single</syllabic>
+          <text>shapes</text>
+        </lyric>
+        <lyric number="3" placement="below" default-y="-227">
+          <syllabic>single</syllabic>
+          <text>different</text>
+        </lyric>
+        <lyric number="4" placement="below" default-y="-340">
+          <syllabic>single</syllabic>
+          <text>~1~</text>
+        </lyric>
+      </note>
+      <note default-x="93">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-62">down</stem>
+        <beam number="1">continue</beam>
+        <lyric number="1" placement="below" default-y="-175">
+          <syllabic>single</syllabic>
+          <text>in</text>
+        </lyric>
+        <lyric number="2" placement="below" default-y="-201">
+          <syllabic>single</syllabic>
+          <text>in</text>
+        </lyric>
+        <lyric number="3" placement="below" default-y="-227">
+          <syllabic>single</syllabic>
+          <text>s’ha</text>
+        </lyric>
+        <lyric number="4" placement="below" default-y="-340">
+          <syllabic>single</syllabic>
+          <text>¢</text>
+        </lyric>
+        <lyric number="5" placement="below" default-y="-619">
+          <syllabic>single</syllabic>
+          <text>“</text>
+        </lyric>
+      </note>
+      <note default-x="132">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-60">down</stem>
+        <beam number="1">continue</beam>
+        <lyric number="1" placement="below" default-y="-175">
+          <syllabic>single</syllabic>
+          <text>VOLUME</text>
+        </lyric>
+        <lyric number="2" placement="below" default-y="-201">
+          <syllabic>single</syllabic>
+          <text>mind.</text>
+        </lyric>
+        <lyric number="3" placement="below" default-y="-227">
+          <syllabic>begin</syllabic>
+          <text>pe</text>
+        </lyric>
+      </note>
+      <note default-x="170">
+        <pitch>
+          <step>E</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-59">down</stem>
+        <beam number="1">end</beam>
+        <lyric number="1" placement="below" default-y="-175">
+          <syllabic>single</syllabic>
+          <text>V,</text>
+        </lyric>
+        <lyric number="3" placement="below" default-y="-227">
+          <syllabic>end</syllabic>
+          <text>without</text>
+        </lyric>
+      </note>
+      <note default-x="210">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-57">down</stem>
+        <beam number="1">begin</beam>
+        <lyric number="1" placement="below" default-y="-175">
+          <syllabic>single</syllabic>
+          <text>A</text>
+        </lyric>
+        <lyric number="2" placement="below" default-y="-201">
+          <syllabic>single</syllabic>
+          <text>Just</text>
+        </lyric>
+        <lyric number="4" placement="below" default-y="-340">
+          <syllabic>single</syllabic>
+          <text>Q)</text>
+        </lyric>
+        <lyric number="5" placement="below" default-y="-619">
+          <syllabic>single</syllabic>
+          <text>Y)</text>
+        </lyric>
+      </note>
+      <note default-x="249">
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-55">down</stem>
+        <beam number="1">continue</beam>
+        <lyric number="1" placement="below" default-y="-175">
+          <syllabic>single</syllabic>
+          <text>THESAURUS</text>
+        </lyric>
+        <lyric number="2" placement="below" default-y="-201">
+          <syllabic>single</syllabic>
+          <text>playingthose</text>
+        </lyric>
+        <lyric number="3" placement="below" default-y="-228">
+          <syllabic>single</syllabic>
+          <text>necessarily</text>
+        </lyric>
+      </note>
+      <note default-x="288">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-54">down</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="328">
+        <pitch>
+          <step>E</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-52">down</stem>
+        <beam number="1">end</beam>
+        <lyric number="1" placement="below" default-y="-175">
+          <syllabic>single</syllabic>
+          <text>OF</text>
+        </lyric>
+      </note>
+      <backup>
+        <duration>8</duration>
+      </backup>
+    </measure>
+    <!--=======================================================-->
+    <measure number="12" width="256">
+      <note default-x="40">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>2</voice>
+        <type>eighth</type>
+        <stem default-y="-38">down</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="79">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>2</voice>
+        <type>eighth</type>
+        <stem default-y="-45">down</stem>
+        <beam number="1">end</beam>
+        <lyric number="1" placement="below" default-y="-175">
+          <syllabic>single</syllabic>
+          <text>MELODlES,</text>
+        </lyric>
+        <lyric number="2" placement="below" default-y="-201">
+          <syllabic>single</syllabic>
+          <text>stretches</text>
+        </lyric>
+        <lyric number="3" placement="below" default-y="-227">
+          <syllabic>single</syllabic>
+          <text>conscious</text>
+        </lyric>
+      </note>
+      <note default-x="118">
+        <pitch>
+          <step>A</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>2</voice>
+        <type>eighth</type>
+        <stem default-y="-17">down</stem>
+        <beam number="1">begin</beam>
+        <lyric number="3" placement="below" default-y="-227">
+          <syllabic>single</syllabic>
+          <text>of</text>
+        </lyric>
+      </note>
+      <note default-x="156">
+        <pitch>
+          <step>G</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>2</voice>
+        <type>eighth</type>
+        <stem default-y="-31">down</stem>
+        <beam number="1">end</beam>
+        <lyric number="1" placement="below" default-y="-175">
+          <syllabic>single</syllabic>
+          <text>were</text>
+        </lyric>
+        <lyric number="2" placement="below" default-y="-201">
+          <syllabic>single</syllabic>
+          <text>the</text>
+        </lyric>
+        <lyric number="3" placement="below" default-y="-227">
+          <syllabic>single</syllabic>
+          <text>it.</text>
+        </lyric>
+      </note>
+      <note default-x="194">
+        <pitch>
+          <step>E</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>2</voice>
+        <type>quarter</type>
+        <stem default-y="-41">down</stem>
+        <lyric number="2" placement="below" default-y="-201">
+          <syllabic>single</syllabic>
+          <text>ear</text>
+        </lyric>
+      </note>
+      <barline location="right">
+        <bar-style>light-light</bar-style>
+      </barline>
+    </measure>
+    <!--=======================================================-->
+    <measure number="13" width="592">
+      <print new-page="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>58</left-margin>
+            <right-margin>99</right-margin>
+          </system-margins>
+          <top-system-distance>258</top-system-distance>
+        </system-layout>
+        <measure-numbering>system</measure-numbering>
+      </print>
+      <attributes>
+        <divisions>2</divisions>
+        <time symbol="common">
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+      <note default-x="140">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <accidental>flat</accidental>
+        <stem default-y="19">up</stem>
+      </note>
+      <note default-x="173">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem default-y="-9">up</stem>
+      </note>
+      <note default-x="205">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-9">up</stem>
+      </note>
+      <note default-x="270">
+        <rest>
+          <display-step>B</display-step>
+          <display-octave>4</display-octave>
+        </rest>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+      </note>
+      <note default-x="337">
+        <rest>
+          <display-step>B</display-step>
+          <display-octave>4</display-octave>
+        </rest>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+      </note>
+      <backup>
+        <duration>8</duration>
+      </backup>
+    </measure>
+    <!--=======================================================-->
+    <measure number="14" width="267">
+      <note default-x="16">
+        <rest>
+          <display-step>B</display-step>
+          <display-octave>4</display-octave>
+        </rest>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+      </note>
+      <direction placement="above">
+        <direction-type>
+          <dynamics default-y="48" relative-x="-18">
+            <p/>
+          </dynamics>
+        </direction-type>
+        <sound dynamics="56"></sound>
+      </direction>
+      <note default-x="62">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-44">down</stem>
+        <beam number="1">begin</beam>
+      </note>
+      <note default-x="96">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-35">down</stem>
+        <beam number="1">end</beam>
+        <notations>
+          <articulations>
+            <staccato placement="above" default-y="23"></staccato>
+          </articulations>
+        </notations>
+      </note>
+      <note default-x="128">
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem default-y="30">up</stem>
+        <beam number="1">begin</beam>
+      </note>
+      <note default-x="162">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem default-y="20">up</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="196">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="24">up</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="229">
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem default-y="20">up</stem>
+        <beam number="1">end</beam>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="15" width="260">
+      <harmony default-y="42" relative-x="1" font-size="9.599999" placement="above">
+        <root>
+          <root-step>F</root-step>
+        </root>
+        <kind text="7">dominant</kind>
+      </harmony>
+      <note default-x="16">
+        <rest>
+          <display-step>B</display-step>
+          <display-octave>4</display-octave>
+        </rest>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+      </note>
+      <direction placement="below">
+        <direction-type>
+          <dynamics default-y="-99" relative-x="-20">
+            <p/>
+          </dynamics>
+        </direction-type>
+        <sound dynamics="56"></sound>
+      </direction>
+      <direction placement="above">
+        <direction-type>
+          <words default-y="14" relative-x="0" font-family="sans-serif" font-size="7">Shape BB</words>
+        </direction-type>
+      </direction>
+      <note default-x="49">
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-55">down</stem>
+        <beam number="1">begin</beam>
+      </note>
+      <note default-x="82">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-52">down</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="114">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-50">down</stem>
+        <beam number="1">end</beam>
+      </note>
+      <note default-x="147">
+        <pitch>
+          <step>F</step>
+          <alter>1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>sharp</accidental>
+        <stem default-y="-49">down</stem>
+        <beam number="1">begin</beam>
+      </note>
+      <note default-x="180">
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem default-y="-60">down</stem>
+        <beam number="1">end</beam>
+      </note>
+      <note default-x="211">
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem default-y="-54">down</stem>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="16" width="330">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>59</left-margin>
+            <right-margin>99</right-margin>
+          </system-margins>
+          <system-distance>107</system-distance>
+        </system-layout>
+      </print>
+      <attributes>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+      <note default-x="49">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-50">down</stem>
+        <beam number="1">begin</beam>
+        <lyric number="4" placement="below" default-y="-200">
+          <syllabic>single</syllabic>
+          <text>a</text>
+        </lyric>
+        <lyric number="5" placement="below" default-y="-226">
+          <syllabic>single</syllabic>
+          <text>er</text>
+        </lyric>
+      </note>
+      <note default-x="84">
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem default-y="-53">down</stem>
+        <beam number="1">continue</beam>
+        <lyric number="6" placement="below" default-y="-252">
+          <syllabic>single</syllabic>
+          <text>beats</text>
+        </lyric>
+        <lyric number="7" placement="below" default-y="-322">
+          <syllabic>single</syllabic>
+          <text>Here</text>
+        </lyric>
+      </note>
+      <note default-x="118">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-57">down</stem>
+        <beam number="1">continue</beam>
+        <lyric number="1" placement="below" default-y="-122">
+          <syllabic>single</syllabic>
+          <text>Longer</text>
+        </lyric>
+        <lyric number="2" placement="below" default-y="-148">
+          <syllabic>single</syllabic>
+          <text>or</text>
+        </lyric>
+        <lyric number="3" placement="below" default-y="-174">
+          <syllabic>single</syllabic>
+          <text>grouping</text>
+        </lyric>
+        <lyric number="4" placement="below" default-y="-200">
+          <syllabic>begin</syllabic>
+          <text>five</text>
+        </lyric>
+        <lyric number="5" placement="below" default-y="-226">
+          <syllabic>single</syllabic>
+          <text>of</text>
+        </lyric>
+        <lyric number="7" placement="below" default-y="-322">
+          <syllabic>single</syllabic>
+          <text>are</text>
+        </lyric>
+        <lyric number="8" placement="below" default-y="-357">
+          <syllabic>single</syllabic>
+          <text>First,</text>
+        </lyric>
+        <lyric number="9" placement="below" default-y="-383">
+          <syllabic>single</syllabic>
+          <text>rests</text>
+        </lyric>
+        <lyric number="10" placement="below" default-y="-418">
+          <syllabic>single</syllabic>
+          <text>Be</text>
+        </lyric>
+        <lyric number="10" placement="below" default-y="-418">
+          <syllabic>single</syllabic>
+          <text>sure</text>
+        </lyric>
+        <lyric number="11" placement="below" default-y="-461">
+          <syllabic>single</syllabic>
+          <text>Example:</text>
+        </lyric>
+      </note>
+      <note default-x="152">
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem default-y="-60">down</stem>
+        <beam number="1">end</beam>
+        <lyric number="1" placement="below" default-y="-122">
+          <syllabic>single</syllabic>
+          <text>shapes</text>
+        </lyric>
+        <lyric number="2" placement="below" default-y="-148">
+          <syllabic>single</syllabic>
+          <text>or</text>
+        </lyric>
+        <lyric number="3" placement="below" default-y="-174">
+          <syllabic>single</syllabic>
+          <text>and</text>
+        </lyric>
+        <lyric number="4" placement="below" default-y="-200">
+          <syllabic>end</syllabic>
+          <text>note</text>
+        </lyric>
+        <lyric number="5" placement="below" default-y="-226">
+          <syllabic>single</syllabic>
+          <text>larger</text>
+        </lyric>
+        <lyric number="6" placement="below" default-y="-252">
+          <syllabic>single</syllabic>
+          <text>can</text>
+        </lyric>
+        <lyric number="7" placement="below" default-y="-322">
+          <syllabic>single</syllabic>
+          <text>some</text>
+        </lyric>
+        <lyric number="8" placement="below" default-y="-357">
+          <syllabic>single</syllabic>
+          <text>play</text>
+        </lyric>
+        <lyric number="9" placement="below" default-y="-383">
+          <syllabic>single</syllabic>
+          <text>between</text>
+        </lyric>
+        <lyric number="10" placement="below" default-y="-418">
+          <syllabic>single</syllabic>
+          <text>to</text>
+        </lyric>
+      </note>
+      <note default-x="187">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="5">up</stem>
+        <beam number="1">begin</beam>
+        <lyric number="4" placement="below" default-y="-200">
+          <syllabic>single</syllabic>
+          <text>shape,</text>
+        </lyric>
+        <lyric number="5" placement="below" default-y="-226">
+          <syllabic>single</syllabic>
+          <text>spaces</text>
+        </lyric>
+        <lyric number="6" placement="below" default-y="-252">
+          <syllabic>single</syllabic>
+          <text>lead</text>
+        </lyric>
+        <lyric number="10" placement="below" default-y="-418">
+          <syllabic>single</syllabic>
+          <text>play</text>
+        </lyric>
+      </note>
+      <note default-x="222">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="1">up</stem>
+        <beam number="1">end</beam>
+        <lyric number="1" placement="below" default-y="-122">
+          <syllabic>single</syllabic>
+          <text>have</text>
+        </lyric>
+        <lyric number="2" placement="below" default-y="-148">
+          <syllabic>single</syllabic>
+          <text>more</text>
+        </lyric>
+        <lyric number="3" placement="below" default-y="-174">
+          <syllabic>single</syllabic>
+          <text>this</text>
+        </lyric>
+        <lyric number="4" placement="below" default-y="-200">
+          <syllabic>single</syllabic>
+          <text>for</text>
+        </lyric>
+        <lyric number="5" placement="below" default-y="-226">
+          <syllabic>single</syllabic>
+          <text>of</text>
+        </lyric>
+        <lyric number="6" placement="below" default-y="-252">
+          <syllabic>single</syllabic>
+          <text>the</text>
+        </lyric>
+        <lyric number="7" placement="below" default-y="-322">
+          <syllabic>single</syllabic>
+          <text>suggestions</text>
+        </lyric>
+        <lyric number="8" placement="below" default-y="-357">
+          <syllabic>single</syllabic>
+          <text>consecutive</text>
+        </lyric>
+        <lyric number="9" placement="below" default-y="-383">
+          <syllabic>single</syllabic>
+          <text>each</text>
+        </lyric>
+        <lyric number="10" placement="below" default-y="-418">
+          <syllabic>single</syllabic>
+          <text>the</text>
+        </lyric>
+      </note>
+      <note default-x="257">
+        <rest>
+          <display-step>B</display-step>
+          <display-octave>4</display-octave>
+        </rest>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+      </note>
+      <note default-x="290">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem default-y="-55">down</stem>
+        <lyric number="1" placement="below" default-y="-122">
+          <syllabic>single</syllabic>
+          <text>slightly</text>
+        </lyric>
+        <lyric number="2" placement="below" default-y="-148">
+          <syllabic>single</syllabic>
+          <text>notes,</text>
+        </lyric>
+        <lyric number="3" placement="below" default-y="-174">
+          <syllabic>single</syllabic>
+          <text>with</text>
+        </lyric>
+        <lyric number="4" placement="below" default-y="-200">
+          <syllabic>single</syllabic>
+          <text>example,</text>
+        </lyric>
+        <lyric number="5" placement="below" default-y="-226">
+          <syllabic>single</syllabic>
+          <text>time.</text>
+        </lyric>
+        <lyric number="6" placement="below" default-y="-252">
+          <syllabic>single</syllabic>
+          <text>to</text>
+        </lyric>
+        <lyric number="8" placement="below" default-y="-357">
+          <syllabic>single</syllabic>
+          <text>eighth</text>
+        </lyric>
+        <lyric number="9" placement="below" default-y="-383">
+          <syllabic>single</syllabic>
+          <text>shape.</text>
+        </lyric>
+        <lyric number="10" placement="below" default-y="-418">
+          <syllabic>single</syllabic>
+          <text>shape</text>
+        </lyric>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="17" width="250">
+      <direction placement="above">
+        <direction-type>
+          <dynamics default-y="47" relative-x="1">
+            <sf/>
+          </dynamics>
+        </direction-type>
+      </direction>
+      <note default-x="16">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-45">down</stem>
+        <beam number="1">begin</beam>
+        <lyric number="5" placement="below" default-y="-226">
+          <syllabic>single</syllabic>
+          <text>Playing</text>
+        </lyric>
+        <lyric number="6" placement="below" default-y="-252">
+          <syllabic>single</syllabic>
+          <text>some</text>
+        </lyric>
+        <lyric number="7" placement="below" default-y="-322">
+          <syllabic>single</syllabic>
+          <text>for</text>
+        </lyric>
+        <lyric number="10" placement="below" default-y="-418">
+          <syllabic>single</syllabic>
+          <text>starting</text>
+        </lyric>
+      </note>
+      <note default-x="50">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-50">down</stem>
+        <beam number="1">end</beam>
+        <lyric number="1" placement="below" default-y="-121">
+          <syllabic>single</syllabic>
+          <text>increased</text>
+        </lyric>
+        <lyric number="2" placement="below" default-y="-148">
+          <syllabic>single</syllabic>
+          <text>improviser</text>
+        </lyric>
+        <lyric number="3" placement="below" default-y="-174">
+          <syllabic>single</syllabic>
+          <text>motivic</text>
+        </lyric>
+        <lyric number="4" placement="below" default-y="-200">
+          <syllabic>single</syllabic>
+          <text>allows</text>
+        </lyric>
+        <lyric number="5" placement="below" default-y="-226">
+          <syllabic>single</syllabic>
+          <text>five</text>
+        </lyric>
+        <lyric number="6" placement="below" default-y="-252">
+          <syllabic>single</syllabic>
+          <text>polyrhythmic</text>
+        </lyric>
+        <lyric number="7" placement="below" default-y="-322">
+          <syllabic>single</syllabic>
+          <text>practicing</text>
+        </lyric>
+        <lyric number="8" placement="below" default-y="-357">
+          <syllabic>single</syllabic>
+          <text>notes</text>
+        </lyric>
+        <lyric number="10" placement="below" default-y="-418">
+          <syllabic>single</syllabic>
+          <text>on</text>
+        </lyric>
+      </note>
+      <note default-x="83">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem default-y="1">up</stem>
+        <lyric number="3" placement="below" default-y="-174">
+          <syllabic>single</syllabic>
+          <text>playing.</text>
+        </lyric>
+        <lyric number="4" placement="below" default-y="-200">
+          <syllabic>single</syllabic>
+          <text>you</text>
+        </lyric>
+        <lyric number="5" placement="below" default-y="-226">
+          <syllabic>single</syllabic>
+          <text>notes</text>
+        </lyric>
+        <lyric number="8" placement="below" default-y="-357">
+          <syllabic>single</syllabic>
+          <text>to</text>
+        </lyric>
+        <lyric number="10" placement="below" default-y="-418">
+          <syllabic>single</syllabic>
+          <text>a</text>
+        </lyric>
+      </note>
+      <note default-x="130">
+        <rest>
+          <display-step>B</display-step>
+          <display-octave>4</display-octave>
+        </rest>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+      </note>
+      <note default-x="164">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-45">down</stem>
+        <lyric number="2" placement="below" default-y="-148">
+          <syllabic>single</syllabic>
+          <text>begins</text>
+        </lyric>
+        <lyric number="4" placement="below" default-y="-200">
+          <syllabic>single</syllabic>
+          <text>place</text>
+        </lyric>
+        <lyric number="5" placement="below" default-y="-226">
+          <syllabic>single</syllabic>
+          <text>in</text>
+        </lyric>
+        <lyric number="7" placement="below" default-y="-322">
+          <syllabic>single</syllabic>
+          <text>shapes:</text>
+        </lyric>
+        <lyric number="8" placement="below" default-y="-357">
+          <syllabic>single</syllabic>
+          <text>used</text>
+        </lyric>
+        <lyric number="10" placement="below" default-y="-418">
+          <syllabic>single</syllabic>
+          <text>downbeat</text>
+        </lyric>
+      </note>
+      <note default-x="197">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <accidental>flat</accidental>
+        <stem default-y="-55">down</stem>
+        <lyric number="1" placement="below" default-y="-122">
+          <syllabic>single</syllabic>
+          <text>Practicing</text>
+        </lyric>
+        <lyric number="2" placement="below" default-y="-148">
+          <syllabic>single</syllabic>
+          <text>to</text>
+        </lyric>
+        <lyric number="3" placement="below" default-y="-174">
+          <syllabic>single</syllabic>
+          <text>Being</text>
+        </lyric>
+        <lyric number="4" placement="below" default-y="-200">
+          <syllabic>single</syllabic>
+          <text>that</text>
+        </lyric>
+        <lyric number="5" placement="below" default-y="-227">
+          <syllabic>single</syllabic>
+          <text>two</text>
+        </lyric>
+        <lyric number="6" placement="below" default-y="-252">
+          <syllabic>single</syllabic>
+          <text>playing;</text>
+        </lyric>
+        <lyric number="8" placement="below" default-y="-357">
+          <syllabic>single</syllabic>
+          <text>to</text>
+        </lyric>
+        <lyric number="10" placement="below" default-y="-418">
+          <syllabic>single</syllabic>
+          <text>and</text>
+        </lyric>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="18" width="538">
+      <note default-x="16">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-45">down</stem>
+        <beam number="1">begin</beam>
+        <lyric number="1" placement="below" default-y="-122">
+          <syllabic>single</syllabic>
+          <text>these</text>
+        </lyric>
+        <lyric number="2" placement="below" default-y="-148">
+          <syllabic>single</syllabic>
+          <text>the</text>
+        </lyric>
+        <lyric number="3" placement="below" default-y="-174">
+          <syllabic>single</syllabic>
+          <text>familiar</text>
+        </lyric>
+        <lyric number="4" placement="below" default-y="-200">
+          <syllabic>single</syllabic>
+          <text>grouping</text>
+        </lyric>
+        <lyric number="5" placement="below" default-y="-226">
+          <syllabic>single</syllabic>
+          <text>three</text>
+        </lyric>
+        <lyric number="6" placement="below" default-y="-252">
+          <syllabic>single</syllabic>
+          <text>can</text>
+        </lyric>
+        <lyric number="8" placement="below" default-y="-357">
+          <syllabic>single</syllabic>
+          <text>the</text>
+        </lyric>
+        <lyric number="10" placement="below" default-y="-418">
+          <syllabic>single</syllabic>
+          <text>also</text>
+        </lyric>
+      </note>
+      <note default-x="49">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-35">down</stem>
+        <beam number="1">end</beam>
+        <lyric number="3" placement="below" default-y="-174">
+          <syllabic>single</syllabic>
+          <text>with</text>
+        </lyric>
+        <lyric number="6" placement="below" default-y="-252">
+          <syllabic>single</syllabic>
+          <text>ﬂgu</text>
+        </lyric>
+        <lyric number="8" placement="below" default-y="-357">
+          <syllabic>single</syllabic>
+          <text>shape</text>
+        </lyric>
+        <lyric number="10" placement="below" default-y="-418">
+          <syllabic>single</syllabic>
+          <text>on</text>
+        </lyric>
+      </note>
+      <note default-x="82">
+        <rest>
+          <display-step>B</display-step>
+          <display-octave>4</display-octave>
+        </rest>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+      </note>
+      <note default-x="129">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-54">down</stem>
+        <beam number="1">begin</beam>
+        <lyric number="4" placement="below" default-y="-200">
+          <syllabic>single</syllabic>
+          <text>within</text>
+        </lyric>
+        <lyric number="6" placement="below" default-y="-252">
+          <syllabic>single</syllabic>
+          <text>it</text>
+        </lyric>
+        <lyric number="10" placement="below" default-y="-418">
+          <syllabic>single</syllabic>
+          <text>upbeat.</text>
+        </lyric>
+      </note>
+      <note default-x="162">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-58">down</stem>
+        <beam number="1">continue</beam>
+        <lyric number="1" placement="below" default-y="-121">
+          <syllabic>single</syllabic>
+          <text>of</text>
+        </lyric>
+        <lyric number="2" placement="below" default-y="-148">
+          <syllabic>single</syllabic>
+          <text>of</text>
+        </lyric>
+        <lyric number="3" placement="below" default-y="-174">
+          <syllabic>single</syllabic>
+          <text>sound</text>
+        </lyric>
+        <lyric number="4" placement="below" default-y="-200">
+          <syllabic>begin</syllabic>
+          <text>small</text>
+        </lyric>
+        <lyric number="5" placement="below" default-y="-226">
+          <syllabic>single</syllabic>
+          <text>or</text>
+        </lyric>
+        <lyric number="6" placement="below" default-y="-252">
+          <syllabic>single</syllabic>
+          <text>out!</text>
+        </lyric>
+        <lyric number="8" placement="below" default-y="-357">
+          <syllabic>single</syllabic>
+          <text>leaving</text>
+        </lyric>
+      </note>
+      <note default-x="196">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem default-y="-61">down</stem>
+        <beam number="1">continue</beam>
+        <lyric number="2" placement="below" default-y="-148">
+          <syllabic>single</syllabic>
+          <text>each</text>
+        </lyric>
+        <lyric number="3" placement="below" default-y="-173">
+          <syllabic>single</syllabic>
+          <text>of</text>
+        </lyric>
+        <lyric number="5" placement="below" default-y="-226">
+          <syllabic>single</syllabic>
+          <text>four</text>
+        </lyric>
+      </note>
+      <note default-x="230">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-65">down</stem>
+        <beam number="1">end</beam>
+      </note>
+      <backup>
+        <duration>8</duration>
+      </backup>
+      <barline location="right">
+        <bar-style>light-light</bar-style>
+      </barline>
+    </measure>
+    <!--=======================================================-->
+    <measure number="19" width="329">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>63</left-margin>
+            <right-margin>553</right-margin>
+          </system-margins>
+          <system-distance>507</system-distance>
+        </system-layout>
+      </print>
+      <attributes>
+        <time symbol="common">
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+      <note default-x="76">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="11">up</stem>
+        <beam number="1">begin</beam>
+        <notations>
+          <ornaments>
+            <inverted-mordent placement="above"></inverted-mordent>
+          </ornaments>
+        </notations>
+      </note>
+      <direction placement="below">
+        <direction-type>
+          <dynamics default-y="-98" relative-x="12">
+            <f/>
+          </dynamics>
+        </direction-type>
+        <sound dynamics="100"></sound>
+      </direction>
+      <note default-x="116">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="11">up</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="198">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="11">up</stem>
+        <beam number="1">end</beam>
+      </note>
+      <backup>
+        <duration>3</duration>
+      </backup>
+      <barline location="right">
+        <bar-style>light-light</bar-style>
+      </barline>
+    </measure>
+    <!--=======================================================-->
+    <measure number="20" width="330">
+      <note default-x="16">
+        <rest>
+          <display-step>B</display-step>
+          <display-octave>4</display-octave>
+        </rest>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+      </note>
+      <note default-x="56">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="1">up</stem>
+        <beam number="1">begin</beam>
+      </note>
+      <note default-x="98">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="6">up</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="139">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="10">up</stem>
+        <beam number="1">end</beam>
+      </note>
+      <note default-x="180">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="1">up</stem>
+      </note>
+      <note default-x="222">
+        <rest>
+          <display-step>B</display-step>
+          <display-octave>4</display-octave>
+        </rest>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+      </note>
+      <note default-x="263">
+        <rest>
+          <display-step>B</display-step>
+          <display-octave>4</display-octave>
+        </rest>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+      </note>
+      <barline location="right">
+        <bar-style>light-light</bar-style>
+      </barline>
+    </measure>
+    <!--=======================================================-->
+    <measure number="21" width="604">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>66</left-margin>
+            <right-margin>98</right-margin>
+          </system-margins>
+          <system-distance>276</system-distance>
+        </system-layout>
+      </print>
+      <attributes>
+        <time symbol="common">
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+      <direction placement="above">
+        <direction-type>
+          <words default-y="211" relative-x="-77" font-family="sans-serif" font-size="10">3. Play the shape without rests. Playing 3, 5, 6, or 7-note shapes without rests</words>
+        </direction-type>
+      </direction>
+      <direction placement="above">
+        <direction-type>
+          <words default-y="185" relative-x="-58" font-family="sans-serif" font-size="10">will give way to over the bar line phrasing in 3/8, 5l8, 6/8, or 7/8-phrases;</words>
+        </direction-type>
+      </direction>
+      <direction placement="above">
+        <direction-type>
+          <words default-y="150" relative-x="-78" font-family="sans-serif" font-size="10">4. Play the shape with different rhythms. You can change the duration of each</words>
+        </direction-type>
+      </direction>
+      <direction placement="above">
+        <direction-type>
+          <words default-y="124" relative-x="-56" font-family="sans-serif" font-size="10">note although it isn't necessary.</words>
+        </direction-type>
+      </direction>
+      <direction placement="above">
+        <direction-type>
+          <words default-y="80" relative-x="-76" font-family="sans-serif" font-size="10">Example:</words>
+        </direction-type>
+      </direction>
+      <note default-x="142">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-60">down</stem>
+        <beam number="1">begin</beam>
+      </note>
+      <note default-x="188">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <tie type="start"></tie>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-50">down</stem>
+        <beam number="1">end</beam>
+        <notations>
+          <tied type="start" orientation="over"></tied>
+        </notations>
+      </note>
+      <note default-x="236">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>2</duration>
+        <tie type="stop"></tie>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem default-y="-48">down</stem>
+        <notations>
+          <tied type="stop"></tied>
+        </notations>
+      </note>
+      <note default-x="300">
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-55">down</stem>
+        <beam number="1">begin</beam>
+      </note>
+      <note default-x="348">
+        <pitch>
+          <step>G</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <tie type="start"></tie>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-45">down</stem>
+        <beam number="1">end</beam>
+        <notations>
+          <tied type="start" orientation="over"></tied>
+        </notations>
+      </note>
+      <note default-x="416">
+        <pitch>
+          <step>G</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>4</duration>
+        <tie type="stop"></tie>
+        <voice>1</voice>
+        <type>half</type>
+        <stem default-y="-30">down</stem>
+        <notations>
+          <tied type="stop"></tied>
+        </notations>
+      </note>
+      <backup>
+        <duration>10</duration>
+      </backup>
+      <barline location="right">
+        <bar-style>light-light</bar-style>
+      </barline>
+    </measure>
+    <!--=======================================================-->
+    <measure number="22" width="310">
+      <note default-x="16">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem default-y="1">up</stem>
+      </note>
+      <note default-x="125">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem default-y="-49">down</stem>
+      </note>
+      <note default-x="179">
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem default-y="-54">down</stem>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="23" width="198">
+      <note default-x="102">
+        <rest>
+          <display-step>B</display-step>
+          <display-octave>4</display-octave>
+        </rest>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>half</type>
+      </note>
+      <barline location="right">
+        <bar-style>light-light</bar-style>
+      </barline>
+    </measure>
+    <!--=======================================================-->
+    <measure number="24" width="658">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>69</left-margin>
+            <right-margin>98</right-margin>
+          </system-margins>
+          <system-distance>228</system-distance>
+        </system-layout>
+      </print>
+      <attributes>
+        <time symbol="common">
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+      <direction placement="above">
+        <direction-type>
+          <words default-y="132" relative-x="-12" font-family="sans-serif" font-size="10">5. Try disconnecting the shape.</words>
+        </direction-type>
+      </direction>
+      <direction placement="above">
+        <direction-type>
+          <words default-y="87" relative-x="-12" font-family="sans-serif" font-size="10">Example:</words>
+        </direction-type>
+      </direction>
+      <direction placement="above">
+        <direction-type>
+          <words default-y="33" relative-x="-26" font-family="sans-serif" font-size="12">l</words>
+        </direction-type>
+      </direction>
+      <note default-x="79">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem default-y="6">up</stem>
+        <notations>
+          <ornaments>
+            <inverted-mordent placement="above"></inverted-mordent>
+          </ornaments>
+        </notations>
+        <lyric number="1" placement="below" default-y="-104">
+          <syllabic>single</syllabic>
+          <text>Try</text>
+        </lyric>
+        <lyric number="2" placement="below" default-y="-129">
+          <syllabic>single</syllabic>
+          <text>meters.</text>
+        </lyric>
+      </note>
+      <note default-x="262">
+        <rest>
+          <display-step>B</display-step>
+          <display-octave>4</display-octave>
+        </rest>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+      </note>
+      <direction placement="above">
+        <direction-type>
+          <words default-y="12" relative-x="-12" font-family="sans-serif" font-size="12">‘l t</words>
+        </direction-type>
+      </direction>
+      <note default-x="342">
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-54">down</stem>
+        <beam number="1">begin</beam>
+        <lyric number="1" placement="below" default-y="-103">
+          <syllabic>single</syllabic>
+          <text>think</text>
+        </lyric>
+      </note>
+      <note default-x="469">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-44">down</stem>
+        <beam number="1">end</beam>
+        <lyric number="1" placement="below" default-y="-103">
+          <syllabic>single</syllabic>
+          <text>make</text>
+        </lyric>
+      </note>
+      <note default-x="511">
+        <rest>
+          <display-step>B</display-step>
+          <display-octave>4</display-octave>
+        </rest>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+      </note>
+      <backup>
+        <duration>9</duration>
+      </backup>
+    </measure>
+    <!--=======================================================-->
+    <measure number="25" width="450">
+      <note default-x="16">
+        <rest>
+          <display-step>C</display-step>
+          <display-octave>5</display-octave>
+        </rest>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+      </note>
+      <note default-x="58">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>3</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem default-y="-38">down</stem>
+        <lyric number="1" placement="below" default-y="-104">
+          <syllabic>begin</syllabic>
+          <text>the</text>
+        </lyric>
+      </note>
+      <note default-x="134">
+        <rest>
+          <display-step>B</display-step>
+          <display-octave>4</display-octave>
+        </rest>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>half</type>
+      </note>
+      <backup>
+        <duration>8</duration>
+      </backup>
+      <barline location="right">
+        <bar-style>light-light</bar-style>
+      </barline>
+    </measure>
+    <!--=======================================================-->
+    <measure number="26" width="324">
+      <print new-page="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>77</left-margin>
+            <right-margin>78</right-margin>
+          </system-margins>
+          <top-system-distance>386</top-system-distance>
+        </system-layout>
+        <measure-numbering>system</measure-numbering>
+      </print>
+      <attributes>
+        <divisions>2</divisions>
+        <time symbol="common">
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+      <note default-x="80">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="21">up</stem>
+        <beam number="1">begin</beam>
+      </note>
+      <direction placement="above">
+        <direction-type>
+          <dynamics default-y="36" relative-x="-8">
+            <p/>
+          </dynamics>
+        </direction-type>
+        <sound dynamics="56"></sound>
+      </direction>
+      <note default-x="112">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="19">up</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="144">
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem default-y="17">up</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="176">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem default-y="15">up</stem>
+        <beam number="1">end</beam>
+      </note>
+      <note default-x="210">
+        <rest>
+          <display-step>B</display-step>
+          <display-octave>4</display-octave>
+        </rest>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+      </note>
+      <note default-x="255">
+        <rest>
+          <display-step>B</display-step>
+          <display-octave>4</display-octave>
+        </rest>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+      </note>
+      <note default-x="286">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-50">down</stem>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="27" width="260">
+      <note default-x="16">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="6">up</stem>
+        <beam number="1">begin</beam>
+        <notations>
+          <slur type="start" number="1" placement="above" default-x="17" default-y="28" bezier-x="3" bezier-y="7"></slur>
+        </notations>
+      </note>
+      <direction placement="above">
+        <direction-type>
+          <dynamics default-y="35" relative-x="2">
+            <p/>
+          </dynamics>
+        </direction-type>
+        <sound dynamics="56"></sound>
+      </direction>
+      <note default-x="48">
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem default-y="10">up</stem>
+        <beam number="1">continue</beam>
+        <notations>
+          <slur type="stop" number="1" default-x="3" default-y="33" bezier-x="-6" bezier-y="5"></slur>
+        </notations>
+      </note>
+      <note default-x="80">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem default-y="15">up</stem>
+        <beam number="1">end</beam>
+      </note>
+      <note default-x="113">
+        <rest>
+          <display-step>B</display-step>
+          <display-octave>4</display-octave>
+        </rest>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+      </note>
+      <note default-x="146">
+        <rest>
+          <display-step>B</display-step>
+          <display-octave>4</display-octave>
+        </rest>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+      </note>
+      <note default-x="190">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="21">up</stem>
+        <beam number="1">begin</beam>
+      </note>
+      <note default-x="222">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="11">up</stem>
+        <beam number="1">end</beam>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="28" width="272">
+      <direction placement="above">
+        <direction-type>
+          <dynamics default-y="34" relative-x="2">
+            <sf/>
+          </dynamics>
+        </direction-type>
+      </direction>
+      <note default-x="28">
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem default-y="17">up</stem>
+        <beam number="1">begin</beam>
+      </note>
+      <note default-x="60">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem default-y="16">up</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="92">
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>natural</accidental>
+        <stem default-y="14">up</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="124">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="12">up</stem>
+        <beam number="1">end</beam>
+        <notations>
+          <articulations>
+            <caesura default-x="144" default-y="301" placement="above"></caesura>
+          </articulations>
+        </notations>
+      </note>
+      <note default-x="158">
+        <rest>
+          <display-step>B</display-step>
+          <display-octave>4</display-octave>
+        </rest>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+      </note>
+      <note default-x="202">
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="15">up</stem>
+        <beam number="1">begin</beam>
+      </note>
+      <note default-x="234">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="5">up</stem>
+        <beam number="1">end</beam>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="29" width="266">
+      <note default-x="28">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem default-y="15">up</stem>
+        <beam number="1">begin</beam>
+        <notations>
+          <articulations>
+            <strong-accent type="up" placement="above" default-y="34"></strong-accent>
+          </articulations>
+        </notations>
+      </note>
+      <note default-x="60">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-18">up</stem>
+        <beam number="1">end</beam>
+      </note>
+      <note default-x="92">
+        <rest>
+          <display-step>B</display-step>
+          <display-octave>4</display-octave>
+        </rest>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+      </note>
+      <note default-x="136">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="16">up</stem>
+        <beam number="1">begin</beam>
+      </note>
+      <note default-x="168">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="15">up</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="198">
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem default-y="15">up</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="229">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="15">up</stem>
+        <beam number="1">end</beam>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="30" width="580">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>77</left-margin>
+            <right-margin>78</right-margin>
+          </system-margins>
+          <system-distance>108</system-distance>
+        </system-layout>
+      </print>
+      <attributes>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+      <direction placement="above">
+        <direction-type>
+          <words default-y="32" relative-x="2" font-family="sans-serif" font-size="9">DbA</words>
+        </direction-type>
+      </direction>
+      <note default-x="52">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="21">up</stem>
+        <beam number="1">begin</beam>
+      </note>
+      <note default-x="83">
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem default-y="17">up</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="114">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="14">up</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="146">
+        <pitch>
+          <step>G</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem default-y="11">up</stem>
+        <beam number="1">end</beam>
+      </note>
+      <note default-x="176">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="14">up</stem>
+        <beam number="1">begin</beam>
+      </note>
+      <note default-x="208">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="20">up</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="238">
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="24">up</stem>
+        <beam number="1">continue</beam>
+      </note>
+      <note default-x="270">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+        <stem default-y="27">up</stem>
+        <beam number="1">end</beam>
+      </note>
+      <backup>
+        <duration>8</duration>
+      </backup>
+    </measure>
+    <!--=======================================================-->
+    <measure number="31" width="224">
+      <direction placement="above">
+        <direction-type>
+          <words default-y="26" relative-x="0" font-family="sans-serif" font-size="10">CA</words>
+        </direction-type>
+      </direction>
+      <note default-x="28">
+        <pitch>
+          <step>F</step>
+          <alter>1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <accidental>sharp</accidental>
+        <stem default-y="1">up</stem>
+      </note>
+      <note default-x="71">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="10">up</stem>
+        <beam number="1">begin</beam>
+      </note>
+      <note default-x="101">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <tie type="start"></tie>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="5">up</stem>
+        <beam number="1">end</beam>
+        <notations>
+          <tied type="start" orientation="under"></tied>
+        </notations>
+      </note>
+      <note default-x="134">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <tie type="stop"></tie>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem default-y="5">up</stem>
+        <notations>
+          <tied type="stop"></tied>
+        </notations>
+      </note>
+      <note default-x="178">
+        <rest>
+          <display-step>B</display-step>
+          <display-octave>4</display-octave>
+        </rest>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+      </note>
+    </measure>
+    <!--=======================================================-->
+    <measure number="32" width="315">
+      <note default-x="150">
+        <rest measure="yes">
+          <display-step>D</display-step>
+          <display-octave>5</display-octave>
+        </rest>
+        <duration>8</duration>
+        <voice>1</voice>
+      </note>
+    </measure>
+  </part>
+</score-partwise>

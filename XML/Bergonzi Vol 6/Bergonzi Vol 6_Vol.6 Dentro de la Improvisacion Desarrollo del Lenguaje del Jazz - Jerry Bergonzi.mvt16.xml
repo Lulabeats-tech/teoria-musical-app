@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0.3 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
+<score-partwise version="4.0.3">
+  <movement-title>Example 1: The extraxnote in this example isthe</movement-title>
+  <identification>
+    <creator type="composer">HARMONIC gsvuces</creator>
+    <encoding>
+      <software>Audiveris 5.11.0</software>
+      <supports type="yes" element="print" attribute="new-system" value="yes"></supports>
+      <supports type="yes" element="print" attribute="new-page" value="yes"></supports>
+      <supports type="yes" element="accidental"></supports>
+      <supports type="yes" element="beam"></supports>
+      <supports type="yes" element="stem"></supports>
+      <software>ProxyMusic 4.0.3</software>
+      <encoding-date>2026-12-28</encoding-date>
+    </encoding>
+    <source>C:\Users\Facu\Desktop\TXT\PDF\OCR Final\Recortado\Vol.6 Dentro de la Improvisacion Desarrollo del Lenguaje del Jazz - Jerry Bergonzi.pdf</source>
+    <miscellaneous>
+      <miscellaneous-field name="source-file">C:\Users\Facu\Desktop\TXT\PDF\OCR Final\Recortado\Vol.6 Dentro de la Improvisacion Desarrollo del Lenguaje del Jazz - Jerry Bergonzi.pdf</miscellaneous-field>
+      <miscellaneous-field name="source-sheet-117">2</miscellaneous-field>
+      <miscellaneous-field name="source-sheet-118">1 2 3</miscellaneous-field>
+      <miscellaneous-field name="source-sheet-119">1 2</miscellaneous-field>
+    </miscellaneous>
+  </identification>
+  <defaults>
+    <scaling>
+      <millimeters>6.7733</millimeters>
+      <tenths>40</tenths>
+    </scaling>
+    <page-layout>
+      <page-height>1914</page-height>
+      <page-width>1436</page-width>
+      <page-margins type="both">
+        <left-margin>80</left-margin>
+        <right-margin>80</right-margin>
+        <top-margin>80</top-margin>
+        <bottom-margin>80</bottom-margin>
+      </page-margins>
+    </page-layout>
+    <lyric-font font-family="Sans Serif" font-size="10"></lyric-font>
+  </defaults>
+  <credit page="1">
+    <credit-words default-x="660" default-y="640" font-family="sans-serif" font-size="6">11</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="615" default-y="636" font-family="sans-serif" font-size="7">(&gt;</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="1238" default-y="95" font-family="sans-serif" font-size="7">129</credit-words>
+  </credit>
+  <credit page="2">
+    <credit-words default-x="208" default-y="1678" font-family="sans-serif" font-size="13">16. More Tonal EXpansions</credit-words>
+  </credit>
+  <credit page="2">
+    <credit-words default-x="208" default-y="1634" font-family="sans-serif" font-size="10">Try expanding on a iI—7 V7 progression by stacking major triads a half step</credit-words>
+  </credit>
+  <credit page="2">
+    <credit-words default-x="208" default-y="1608" font-family="sans-serif" font-size="10">apart.</credit-words>
+  </credit>
+  <credit page="2">
+    <credit-words default-x="208" default-y="1548" font-family="sans-serif" font-size="10">From the minor chord, the triads start on 3 and 9, from the dominant chord,</credit-words>
+  </credit>
+  <credit page="2">
+    <credit-words default-x="208" default-y="1522" font-family="sans-serif" font-size="10">they start on 7 and 13.</credit-words>
+  </credit>
+  <credit page="2">
+    <credit-words default-x="155" default-y="94" font-family="sans-serif" font-size="7">130</credit-words>
+  </credit>
+  <credit page="3">
+    <credit-type>composer</credit-type>
+    <credit-words default-x="1060" default-y="1748" font-family="sans-serif" font-size="10" font-weight="bold">HARMONIC gsvuces</credit-words>
+  </credit>
+  <credit page="3">
+    <credit-words default-x="490" default-y="1683" font-family="sans-serif" font-size="10">Using just two triads and adding one extra note forms a double harmonic</credit-words>
+  </credit>
+  <credit page="3">
+    <credit-words default-x="489" default-y="1657" font-family="sans-serif" font-size="10">minor-scale which you can play over a V7 or even a Il—7 V7.</credit-words>
+  </credit>
+  <credit page="3">
+    <credit-words default-x="488" default-y="1622" font-family="sans-serif" font-size="10">Example 1: The extraxnote in this example isthe</credit-words>
+  </credit>
+  <part-list>
+    <score-part id="P1">
+      <part-name>Voice</part-name>
+      <part-abbreviation>Voice</part-abbreviation>
+      <score-instrument id="P1-I1">
+        <instrument-name>Voice Oohs</instrument-name>
+      </score-instrument>
+      <midi-instrument id="P1-I1">
+        <midi-channel>1</midi-channel>
+        <midi-program>54</midi-program>
+        <volume>78</volume>
+      </midi-instrument>
+    </score-part>
+  </part-list>
+  <!--= = = = = = = = = = = = = = = = = = = = = = = = = = = = =-->
+  <part id="P1"></part>
+</score-partwise>
