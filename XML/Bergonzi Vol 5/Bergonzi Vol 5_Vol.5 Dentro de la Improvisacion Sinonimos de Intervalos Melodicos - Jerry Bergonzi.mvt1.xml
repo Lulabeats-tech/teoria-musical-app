@@ -1,0 +1,507 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0.3 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
+<score-partwise version="4.0.3">
+  <movement-number>F 1 1</movement-number>
+  <movement-title>Buch und als Beispiel von der Note C aus:</movement-title>
+  <identification>
+    <creator type="lyricist">This is a book of themes, a modern thesaurus of intervallic</creator>
+    <creator type="lyricist">melodies. These meiodies were composed by combining spe—</creator>
+    <creator type="lyricist">cific intervals with specific shapes. The system presented</creator>
+    <creator type="lyricist">here is a means for creating original lines and themes. One</creator>
+    <creator type="lyricist">of the most precious gifts a musician has is his or her own</creator>
+    <creator type="lyricist">intuition.The material in this book requires you to use your</creator>
+    <creator type="lyricist">intuition while at the same time it helps to develop and</creator>
+    <creator type="lyricist">stimulate that faculty.</creator>
+    <creator type="lyricist">Each page concentrates on three, four, or five specific</creator>
+    <creator type="lyricist">intervals. Combining these intervals with all of the possibil—</creator>
+    <creator type="lyricist">ities for moving in ascending or descending direction creates</creator>
+    <creator type="lyricist">an infinite variety of very distinctive melodies.</creator>
+    <creator type="lyricist">For example, if we specify a parameter and choose only</creator>
+    <creator type="lyricist">four specific intervals the resulting melodies can have 1.6</creator>
+    <creator type="lyricist">different shapes. That once you have chosen a starting</creator>
+    <creator type="lyricist">note, the next four notes can move in 16 possible directions.</creator>
+    <creator type="lyricist">Note that in the diagram on page 11 the directions have let—</creator>
+    <creator type="lyricist">ter names as do the specific intervals.</creator>
+    <creator type="lyricist">Let’s look at the first intervallic melody in the book and</creator>
+    <creator type="lyricist">take as an example F from starting note C:</creator>
+    <creator type="lyricist">11 is B</creator>
+    <creator type="lyricist">F1]</creator>
+    <encoding>
+      <software>Audiveris 5.11.0</software>
+      <supports type="yes" element="print" attribute="new-system" value="yes"></supports>
+      <supports type="yes" element="print" attribute="new-page" value="yes"></supports>
+      <supports type="yes" element="accidental"></supports>
+      <supports type="yes" element="beam"></supports>
+      <supports type="yes" element="stem"></supports>
+      <software>ProxyMusic 4.0.3</software>
+      <encoding-date>2026-12-28</encoding-date>
+    </encoding>
+    <source>C:\Users\Facu\Desktop\TXT\PDF\OCR Final\Recortado\Vol.5 Dentro de la Improvisacion Sinonimos de Intervalos Melodicos - Jerry Bergonzi.pdf</source>
+    <miscellaneous>
+      <miscellaneous-field name="source-file">C:\Users\Facu\Desktop\TXT\PDF\OCR Final\Recortado\Vol.5 Dentro de la Improvisacion Sinonimos de Intervalos Melodicos - Jerry Bergonzi.pdf</miscellaneous-field>
+      <miscellaneous-field name="source-sheet-1">1</miscellaneous-field>
+    </miscellaneous>
+  </identification>
+  <defaults>
+    <scaling>
+      <millimeters>6.7733</millimeters>
+      <tenths>40</tenths>
+    </scaling>
+    <page-layout>
+      <page-height>1914</page-height>
+      <page-width>1432</page-width>
+      <page-margins type="both">
+        <left-margin>80</left-margin>
+        <right-margin>80</right-margin>
+        <top-margin>80</top-margin>
+        <bottom-margin>80</bottom-margin>
+      </page-margins>
+    </page-layout>
+    <lyric-font font-family="Sans Serif" font-size="10"></lyric-font>
+  </defaults>
+  <credit page="1">
+    <credit-words default-x="598" default-y="1690" font-family="sans-serif" font-size="19">Introduction</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="720" default-y="1567" font-family="serif" font-size="11">Dieses Buch versteht sich als eine moderne Sammlung von</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-type>lyricist</credit-type>
+    <credit-words default-x="152" default-y="1566" font-family="serif" font-size="10">This is a book of themes, a modern thesaurus of intervallic</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="720" default-y="1538" font-family="serif" font-size="11">Themen und Melodien, die aus bestimmten Intervallen</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-type>lyricist</credit-type>
+    <credit-words default-x="152" default-y="1536" font-family="serif" font-size="10">melodies. These meiodies were composed by combining spe—</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="720" default-y="1508" font-family="serif" font-size="11">zusammengesetzt sind. Die Melodien wurden so kompo—</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-type>lyricist</credit-type>
+    <credit-words default-x="152" default-y="1506" font-family="serif" font-size="10">cific intervals with specific shapes. The system presented</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="720" default-y="1479" font-family="serif" font-size="11">niert, dass spezifische Intervalle mit bestimmten Melodie—</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-type>lyricist</credit-type>
+    <credit-words default-x="152" default-y="1476" font-family="serif" font-size="11">here is a means for creating original lines and themes. One</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="720" default-y="1450" font-family="serif" font-size="11">konturen verbunden wurden. Das hier pra'sentierte System</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-type>lyricist</credit-type>
+    <credit-words default-x="152" default-y="1447" font-family="serif" font-size="11">of the most precious gifts a musician has is his or her own</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="720" default-y="1420" font-family="serif" font-size="11">soll Sie in die Lage versetzen, eigene Linien und Themen zu</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-type>lyricist</credit-type>
+    <credit-words default-x="152" default-y="1418" font-family="serif" font-size="11">intuition.The material in this book requires you to use your</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="720" default-y="1390" font-family="serif" font-size="11">kreieren. Die kostbarste Gabe eines Musikers ist die eigene</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-type>lyricist</credit-type>
+    <credit-words default-x="152" default-y="1388" font-family="serif" font-size="10">intuition while at the same time it helps to develop and</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="720" default-y="1361" font-family="serif" font-size="11">Intuition. Das Material in diesem Buch erfordert es, die</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-type>lyricist</credit-type>
+    <credit-words default-x="151" default-y="1358" font-family="serif" font-size="10">stimulate that faculty.</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="720" default-y="1332" font-family="serif" font-size="11">eigene Intuition zu gebrauchen und hilft gleichzeitig, sie zu</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-type>lyricist</credit-type>
+    <credit-words default-x="175" default-y="1330" font-family="serif" font-size="10">Each page concentrates on three, four, or five specific</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="720" default-y="1302" font-family="serif" font-size="11">entwickeln und anzuregen.</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-type>lyricist</credit-type>
+    <credit-words default-x="152" default-y="1300" font-family="serif" font-size="10">intervals. Combining these intervals with all of the possibil—</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="749" default-y="1272" font-family="serif" font-size="11">Iede Seite beschrankt sich auf drei, vier oder funf bestim—</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-type>lyricist</credit-type>
+    <credit-words default-x="151" default-y="1270" font-family="serif" font-size="10">ities for moving in ascending or descending direction creates</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="720" default-y="1243" font-family="serif" font-size="11">mte Intervalle. Kombiniert man diese Intervalle mit allen</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-type>lyricist</credit-type>
+    <credit-words default-x="150" default-y="1241" font-family="serif" font-size="10">an infinite variety of very distinctive melodies.</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="720" default-y="1214" font-family="serif" font-size="11">Moglichkeiten der Auf— und Abwartsbewegung, so entsteht</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-type>lyricist</credit-type>
+    <credit-words default-x="174" default-y="1212" font-family="serif" font-size="11">For example, if we specify a parameter and choose only</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="720" default-y="1184" font-family="serif" font-size="11">eine unbegrenzte Anzahl von sehr charakteristischen Melo—</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-type>lyricist</credit-type>
+    <credit-words default-x="151" default-y="1182" font-family="serif" font-size="10">four specific intervals the resulting melodies can have 1.6</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-type>lyricist</credit-type>
+    <credit-words default-x="150" default-y="1152" font-family="serif" font-size="11">different shapes. That once you have chosen a starting</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="750" default-y="1125" font-family="serif" font-size="11">Wenn wir uns zum Beispiel auf nur vier bestimmte</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-type>lyricist</credit-type>
+    <credit-words default-x="150" default-y="1122" font-family="serif" font-size="10">note, the next four notes can move in 16 possible directions.</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="721" default-y="1096" font-family="serif" font-size="11">Intervalle beschra'nken, so konnen die daraus resultierenden</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-type>lyricist</credit-type>
+    <credit-words default-x="150" default-y="1093" font-family="serif" font-size="10">Note that in the diagram on page 11 the directions have let—</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="722" default-y="1066" font-family="serif" font-size="11">Melodien 16 unterschiedliche Konturen aufweisen. Beach-</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-type>lyricist</credit-type>
+    <credit-words default-x="150" default-y="1063" font-family="serif" font-size="10">ter names as do the specific intervals.</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="720" default-y="1036" font-family="serif" font-size="11">ten Sie, dass im Diagramm auf Seite 11 sowohl den unter-</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-type>lyricist</credit-type>
+    <credit-words default-x="174" default-y="1034" font-family="serif" font-size="10">Let’s look at the first intervallic melody in the book and</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="720" default-y="1007" font-family="serif" font-size="11">schiedlichen Konturen als auch den einzelnen lntervallen</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-type>lyricist</credit-type>
+    <credit-words default-x="149" default-y="1005" font-family="serif" font-size="10">take as an example F from starting note C:</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="720" default-y="977" font-family="serif" font-size="11">bestimmte Buchstaben zugeordnet sind.</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="236" default-y="947" font-family="serif" font-size="10">1‘</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="750" default-y="948" font-family="serif" font-size="11">Nehmen wir die erste intervallische Melodie in diesem</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="174" default-y="946" font-family="serif" font-size="10">Fis</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="721" default-y="918" font-family="serif" font-size="10">Buch und als Beispiel von der Note C aus:</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-type>lyricist</credit-type>
+    <credit-words default-x="173" default-y="916" font-family="serif" font-size="10">11 is B</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="377" default-y="888" font-family="serif" font-size="11">3</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="282" default-y="887" font-family="serif" font-size="6">—3</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="326" default-y="887" font-family="serif" font-size="6">—2</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-type>lyricist</credit-type>
+    <credit-words default-x="173" default-y="886" font-family="sans-serif" font-size="11">F1]</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="237" default-y="886" font-family="sans-serif" font-size="10">2</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="966" default-y="861" font-family="serif" font-size="9">1‘</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="822" default-y="860" font-family="serif" font-size="10">1‘</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="750" default-y="860" font-family="serif" font-size="11">F ist</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="750" default-y="830" font-family="serif" font-size="12">11 ist B C A D</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="750" default-y="801" font-family="sans-serif" font-size="10">F 1 1</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="823" default-y="801" font-family="sans-serif" font-size="10">2</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="870" default-y="801" font-family="serif" font-size="6">—3</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="914" default-y="801" font-family="serif" font-size="6">—2</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="966" default-y="801" font-family="sans-serif" font-size="10">3</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="764" default-y="731" font-family="serif" font-size="13">-2</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="646" default-y="730" font-family="serif" font-size="13">-3</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="880" default-y="731" font-family="sans-serif" font-size="11" font-weight="bold">3</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="534" default-y="730" font-family="sans-serif" font-size="11" font-weight="bold">2</credit-words>
+  </credit>
+  <part-list>
+    <score-part id="P1">
+      <part-name>Voice</part-name>
+      <part-abbreviation>Voice</part-abbreviation>
+      <score-instrument id="P1-I1">
+        <instrument-name>Voice Oohs</instrument-name>
+      </score-instrument>
+      <midi-instrument id="P1-I1">
+        <midi-channel>1</midi-channel>
+        <midi-program>54</midi-program>
+        <volume>78</volume>
+      </midi-instrument>
+    </score-part>
+  </part-list>
+  <!--= = = = = = = = = = = = = = = = = = = = = = = = = = = = =-->
+  <part id="P1">
+    <!--=======================================================-->
+    <measure number="1" width="616">
+      <print>
+        <system-layout>
+          <system-margins>
+            <left-margin>312</left-margin>
+            <right-margin>344</right-margin>
+          </system-margins>
+          <top-system-distance>1154</top-system-distance>
+        </system-layout>
+        <measure-numbering>system</measure-numbering>
+      </print>
+      <attributes>
+        <divisions>2</divisions>
+        <clef>
+          <sign>G</sign>
+          <line>2</line>
+        </clef>
+        <staff-details print-object="yes"></staff-details>
+      </attributes>
+      <note default-x="86">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>1</voice>
+        <type>whole</type>
+        <lyric number="2" placement="below" default-y="-104">
+          <syllabic>single</syllabic>
+          <text>kleine</text>
+        </lyric>
+        <lyric number="3" placement="below" default-y="-205">
+          <syllabic>single</syllabic>
+          <text>composed</text>
+        </lyric>
+        <lyric number="4" placement="below" default-y="-234">
+          <syllabic>single</syllabic>
+          <text>sound</text>
+        </lyric>
+        <lyric number="5" placement="below" default-y="-264">
+          <syllabic>single</syllabic>
+          <text>Listed</text>
+        </lyric>
+        <lyric number="6" placement="below" default-y="-294">
+          <syllabic>single</syllabic>
+          <text>this</text>
+        </lyric>
+        <lyric number="7" placement="below" default-y="-324">
+          <syllabic>single</syllabic>
+          <text>a</text>
+        </lyric>
+        <lyric number="10" placement="below" default-y="-480">
+          <syllabic>single</syllabic>
+          <text>on</text>
+        </lyric>
+      </note>
+      <note default-x="142">
+        <rest>
+          <display-step>D</display-step>
+          <display-octave>6</display-octave>
+        </rest>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+      </note>
+      <note default-x="201">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>1</voice>
+        <type>whole</type>
+        <lyric number="1" placement="below" default-y="-79">
+          <syllabic>single</syllabic>
+          <text>nd</text>
+        </lyric>
+        <lyric number="3" placement="below" default-y="-205">
+          <syllabic>single</syllabic>
+          <text>independent</text>
+        </lyric>
+        <lyric number="5" placement="below" default-y="-264">
+          <syllabic>single</syllabic>
+          <text>a</text>
+        </lyric>
+        <lyric number="7" placement="below" default-y="-324">
+          <syllabic>single</syllabic>
+          <text>and</text>
+        </lyric>
+      </note>
+      <note default-x="316">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>1</voice>
+        <type>whole</type>
+        <lyric number="1" placement="below" default-y="-79">
+          <syllabic>single</syllabic>
+          <text>rd</text>
+        </lyric>
+        <lyric number="2" placement="below" default-y="-104">
+          <syllabic>single</syllabic>
+          <text>kleine</text>
+        </lyric>
+        <lyric number="8" placement="below" default-y="-353">
+          <syllabic>single</syllabic>
+          <text>te</text>
+        </lyric>
+        <lyric number="9" placement="below" default-y="-382">
+          <syllabic>single</syllabic>
+          <text>ganz</text>
+        </lyric>
+        <lyric number="10" placement="below" default-y="-480">
+          <syllabic>single</syllabic>
+          <text>’*</text>
+        </lyric>
+      </note>
+      <note default-x="432">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>1</voice>
+        <type>whole</type>
+        <lyric number="1" placement="below" default-y="-79">
+          <syllabic>single</syllabic>
+          <text>nd</text>
+        </lyric>
+        <lyric number="2" placement="below" default-y="-104">
+          <syllabic>single</syllabic>
+          <text>Sekunde</text>
+        </lyric>
+        <lyric number="3" placement="below" default-y="-205">
+          <syllabic>single</syllabic>
+          <text>diese</text>
+        </lyric>
+        <lyric number="4" placement="below" default-y="-234">
+          <syllabic>single</syllabic>
+          <text>haben,</text>
+        </lyric>
+        <lyric number="5" placement="below" default-y="-264">
+          <syllabic>single</syllabic>
+          <text>gespielt</text>
+        </lyric>
+        <lyric number="7" placement="below" default-y="-323">
+          <syllabic>single</syllabic>
+          <text>System.</text>
+        </lyric>
+        <lyric number="8" placement="below" default-y="-353">
+          <syllabic>single</syllabic>
+          <text>auf</text>
+        </lyric>
+        <lyric number="9" placement="below" default-y="-382">
+          <syllabic>single</syllabic>
+          <text>besonders</text>
+        </lyric>
+        <lyric number="10" placement="below" default-y="-480">
+          <syllabic>single</syllabic>
+          <text>Permutation</text>
+        </lyric>
+      </note>
+      <note default-x="488">
+        <rest>
+          <display-step>E</display-step>
+          <display-octave>6</display-octave>
+        </rest>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+      </note>
+      <note default-x="546">
+        <pitch>
+          <step>G</step>
+          <alter>1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>1</voice>
+        <type>whole</type>
+        <accidental>sharp</accidental>
+        <lyric number="1" placement="below" default-y="-79">
+          <syllabic>single</syllabic>
+          <text>rd</text>
+        </lyric>
+        <lyric number="4" placement="below" default-y="-235">
+          <syllabic>begin</syllabic>
+          <text>sie</text>
+        </lyric>
+        <lyric number="5" placement="below" default-y="-264">
+          <syllabic>single</syllabic>
+          <text>werden.</text>
+        </lyric>
+        <lyric number="6" placement="below" default-y="-294">
+          <syllabic>single</syllabic>
+          <text>und</text>
+        </lyric>
+        <lyric number="7" placement="below" default-y="-323">
+          <syllabic>begin</syllabic>
+          <text>verinnerlicht</text>
+        </lyric>
+        <lyric number="9" placement="below" default-y="-382">
+          <syllabic>single</syllabic>
+          <text>fiir</text>
+        </lyric>
+        <lyric number="10" placement="below" default-y="-480">
+          <syllabic>single</syllabic>
+          <text>insgesa</text>
+        </lyric>
+      </note>
+    </measure>
+  </part>
+</score-partwise>
